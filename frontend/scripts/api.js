@@ -41,11 +41,25 @@ window.APEX_API = (function () {
       req('/api/login', { method: 'POST', body: JSON.stringify({ email, password }) }),
     logout: () => req('/api/logout', { method: 'POST' }),
     me: () => req('/api/me'),
+    // Every graded answer is sent to the server, which grades and records it
+    // (16 TAC §84.501(e)). Chapter completion requires a server-recorded 70%.
+    recordAnswer: (key, choice) =>
+      fetch('/api/quiz/answer', {
+        method: 'POST', credentials: 'include', keepalive: true,
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ key, choice }),
+      }).then(r => (r.ok ? r.json() : null)).catch(() => null),
     completeLesson: ({ lesson_id, minutes, xp }) =>
       req('/api/progress/lesson', { method: 'POST', body: JSON.stringify({ lesson_id, minutes, xp }) }),
     submitScore: ({ game_id, score, accuracy, duration_sec }) =>
       req('/api/games/score', { method: 'POST', body: JSON.stringify({ game_id, score, accuracy, duration_sec }) }),
     bestScore: (game_id) => req('/api/games/' + encodeURIComponent(game_id) + '/best'),
+    // Practice sim: rubric outcomes only. Inference runs on the student's
+    // device — no frame, image, or landmark is ever sent here.
+    submitPractice: (result) =>
+      req('/api/practice/sessions', { method: 'POST', body: JSON.stringify(result) }),
+    recentPractice: (limit = 10) =>
+      req('/api/practice/sessions/recent?limit=' + encodeURIComponent(limit)),
     leaderboard: ({ game_id, limit = 10 } = {}) => {
       const qs = new URLSearchParams();
       if (game_id) qs.set('game_id', game_id);

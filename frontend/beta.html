@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Goodlane · Beta features</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css" />
+<style>
+  body { background: var(--bg-1); padding: 0; min-height: 100vh; }
+  .wrap { max-width: 900px; margin: 0 auto; padding: 28px 22px 100px; }
+
+  .back {
+    color: var(--ink-500); font-size: 13px; font-weight: 600;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 10px; border-radius: 7px;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  .crumb {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px;
+    color: var(--signal-deep); letter-spacing: 0.20em;
+    text-transform: uppercase; font-weight: 700; margin-top: 18px;
+  }
+  h1 {
+    font-family: var(--font-display); font-size: 34px; font-weight: 700; letter-spacing: -0.03em;
+    color: var(--ink-50); margin: 6px 0 12px; line-height: 1.1;
+  }
+  .lede {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15.5px; color: var(--ink-500); line-height: 1.55;
+    max-width: 600px; margin: 0 0 28px;
+  }
+
+  /* Warning banner — makes it unmistakable these are optional */
+  .beta-banner {
+    background: #fff7e6; border: 1px solid #fde68a;
+    border-left: 3px solid #f59e0b;
+    padding: 14px 18px; border-radius: 8px;
+    margin-bottom: 32px;
+    font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
+    color: var(--ink-300); line-height: 1.55;
+  }
+  .beta-banner strong { color: var(--ink-50); font-weight: 700; }
+
+  /* Card grid — flat cards, hairline border, no colored top stripes */
+  .beta-grid {
+    display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px;
+  }
+  @media (max-width: 640px) { .beta-grid { grid-template-columns: 1fr; } }
+
+  .beta-card {
+    display: block;
+    background: var(--bg-2); border: 1px solid var(--hairline);
+    border-radius: 12px; padding: 20px 22px;
+    box-shadow: var(--shadow-sm);
+    transition: border-color 0.14s, transform 0.14s;
+    text-decoration: none; color: inherit;
+  }
+  .beta-card:hover {
+    border-color: var(--signal); transform: translateY(-1px);
+    box-shadow: var(--shadow);
+  }
+  .beta-icon {
+    width: 40px; height: 40px; border-radius: 9px;
+    background: var(--signal-bg); color: var(--signal-deep);
+    border: 1px solid var(--signal-soft);
+    display: flex; align-items: center; justify-content: center;
+    margin-bottom: 14px;
+  }
+  .beta-title {
+    font-family: var(--font-display); font-size: 18px; font-weight: 700;
+    letter-spacing: -0.02em; color: var(--ink-50); margin-bottom: 6px;
+  }
+  .beta-desc {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 13.5px;
+    color: var(--ink-500); line-height: 1.5; margin-bottom: 12px;
+  }
+  .beta-cta {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 13px;
+    color: var(--signal-deep); font-weight: 700;
+  }
+
+  .footer-note {
+    margin-top: 40px; padding-top: 20px;
+    border-top: 1px solid var(--hairline);
+    font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px;
+    color: var(--ink-500); line-height: 1.5;
+  }
+  .footer-note a { color: var(--signal-deep); font-weight: 600; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a class="back" href="dashboard.html">
+    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    <span data-en="Back to dashboard" data-es="Regresar al panel">Back to dashboard</span>
+  </a>
+
+  <div class="crumb">/ <span data-en="Beta features" data-es="Funciones beta">Beta features</span></div>
+  <h1 data-en="Optional practice tools" data-es="Herramientas de práctica opcionales">Optional practice tools</h1>
+  <p class="lede"
+     data-en="Experimental features that go beyond the required TDLR course. Time spent here does not count toward your course hours — that all happens in the reader."
+     data-es="Funciones experimentales que van más allá del curso TDLR requerido. El tiempo aquí no cuenta para las horas de tu curso — eso sucede en el lector.">
+    Experimental features that go beyond the required TDLR course. Time spent here does not count toward your course hours — that all happens in the reader.
+  </p>
+
+  <div class="beta-banner"
+       data-en="<strong>Beta.</strong> These tools are optional practice. They aren't part of your required course hours and don't affect your certificate. Use them if you want extra practice; skip them if you just want to finish the course."
+       data-es="<strong>Beta.</strong> Estas herramientas son práctica opcional. No forman parte de las horas requeridas del curso y no afectan tu certificado. Úsalas si quieres más práctica; sáltalas si solo quieres terminar el curso.">
+    <strong>Beta.</strong> These tools are optional practice. They aren't part of your required course hours and don't affect your certificate. Use them if you want extra practice; skip them if you just want to finish the course.
+  </p>
+
+  <div class="beta-grid">
+
+    <a href="practice.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+      </div>
+      <div class="beta-title" data-en="Practice Sim (camera)" data-es="Simulador de práctica (cámara)">Practice Sim (camera)</div>
+      <p class="beta-desc"
+         data-en="For anyone who has never driven. Hold an imaginary wheel and steer with your hands while your webcam checks the habits that matter: signal before you move, mirror, shoulder check, hands at 9 and 3. Everything runs on your device — no video is ever uploaded."
+         data-es="Para quien nunca ha manejado. Sostén un volante imaginario y gira con las manos mientras tu cámara revisa los hábitos que importan: señalizar antes de moverte, espejo, giro de hombro, manos en 9 y 3. Todo funciona en tu dispositivo — ningún video se sube.">
+        For anyone who has never driven. Hold an imaginary wheel and steer with your hands while your webcam checks the habits that matter: signal before you move, mirror, shoulder check, hands at 9 and 3. Everything runs on your device — no video is ever uploaded.
+      </p>
+      <div class="beta-cta" data-en="Start practicing →" data-es="Empezar a practicar →">Start practicing →</div>
+    </a>
+
+    <a href="drive.html?scenario=freedrive" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/><path d="M3 17h2M19 17h2M5 17l2-7h10l2 7M7 10l1-3h8l1 3"/></svg>
+      </div>
+      <div class="beta-title" data-en="3D Drive Simulator" data-es="Simulador de manejo 3D">3D Drive Simulator</div>
+      <p class="beta-desc"
+         data-en="Practice scenarios: 4-way stop, parallel park, lane change, pedestrian pop-up, wet weather, skid recovery. Real rubric scores signal-before-turn, full 3-second stops, speed limit, and collisions."
+         data-es="Escenarios de práctica: alto de 4 vías, estacionamiento paralelo, cambio de carril, peatón sorpresa, clima mojado, recuperación de derrape. Rúbrica real evalúa direccional-antes-de-girar, alto completo 3 segundos, límite de velocidad y colisiones.">
+        Practice scenarios: 4-way stop, parallel park, lane change, pedestrian pop-up, wet weather, skid recovery. Real rubric scores signal-before-turn, full 3-second stops, speed limit, and collisions.
+      </p>
+      <div class="beta-cta" data-en="Open simulator →" data-es="Abrir simulador →">Open simulator →</div>
+    </a>
+
+    <a href="hazard.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 22h20L12 2z"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="18" r="0.8" fill="currentColor"/></svg>
+      </div>
+      <div class="beta-title" data-en="Hazard Perception Drill" data-es="Práctica de percepción de peligros">Hazard Perception Drill</div>
+      <p class="beta-desc"
+         data-en="Spot potential hazards in road scenes before they become collisions. Trains the scanning reflex that studies show reduces novice-driver crash risk."
+         data-es="Detecta peligros en escenas viales antes de que sean colisiones. Entrena el reflejo de escaneo que los estudios muestran reduce el riesgo de choques en conductores nuevos.">
+        Spot potential hazards in road scenes before they become collisions. Trains the scanning reflex that studies show reduces novice-driver crash risk.
+      </p>
+      <div class="beta-cta" data-en="Start drill →" data-es="Iniciar práctica →">Start drill →</div>
+    </a>
+
+    <a href="game-signs.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 22 8.5 22 15.5 12 22 2 15.5 2 8.5 12 2"/></svg>
+      </div>
+      <div class="beta-title" data-en="Sign Match" data-es="Reconocer señales">Sign Match</div>
+      <p class="beta-desc"
+         data-en="Match traffic signs to their meanings against a 60-second clock. Fast warm-up before the signs chapter or the DPS test."
+         data-es="Empareja señales de tránsito con sus significados contra un reloj de 60 segundos. Calentamiento rápido antes del capítulo de señales o del examen DPS.">
+        Match traffic signs to their meanings against a 60-second clock. Fast warm-up before the signs chapter or the DPS test.
+      </p>
+      <div class="beta-cta" data-en="Play →" data-es="Jugar →">Play →</div>
+    </a>
+
+    <a href="game-rightofway.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18M7 7l10 10M17 7L7 17"/></svg>
+      </div>
+      <div class="beta-title" data-en="Right-of-Way Sequencer" data-es="Secuencia de derecho de paso">Right-of-Way Sequencer</div>
+      <p class="beta-desc"
+         data-en="Sequence who goes first at 4-way stops, uncontrolled intersections, and merges. Reinforces the rules from Module 4."
+         data-es="Secuencia quién pasa primero en altos de 4 vías, intersecciones sin control y en las incorporaciones. Refuerza las reglas del Módulo 4.">
+        Sequence who goes first at 4-way stops, uncontrolled intersections, and merges. Reinforces the rules from Module 4.
+      </p>
+      <div class="beta-cta" data-en="Play →" data-es="Jugar →">Play →</div>
+    </a>
+
+    <a href="roadmap.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 2v18M15 4v18M3 6h6M15 6h6M3 12h6M15 12h6M3 18h6M15 18h6"/></svg>
+      </div>
+      <div class="beta-title" data-en="Learning Path View" data-es="Vista del camino de aprendizaje">Learning Path View</div>
+      <p class="beta-desc"
+         data-en="Visual journey view showing all modules and milestones. Alternative to the reader if you prefer a map-style progression."
+         data-es="Vista visual del camino mostrando todos los módulos e hitos. Alternativa al lector si prefieres una progresión estilo mapa.">
+        Visual journey view showing all modules and milestones. Alternative to the reader if you prefer a map-style progression.
+      </p>
+      <div class="beta-cta" data-en="Open path view →" data-es="Abrir vista →">Open path view →</div>
+    </a>
+
+    <a href="garage.html" class="beta-card">
+      <div class="beta-icon">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12l2-7h14l2 7v7H3z"/><circle cx="7.5" cy="16" r="1.5"/><circle cx="16.5" cy="16" r="1.5"/></svg>
+      </div>
+      <div class="beta-title" data-en="Car Garage" data-es="Garaje">Car Garage</div>
+      <p class="beta-desc"
+         data-en="Choose the vehicle used in the 3D simulator. Cosmetic only — different cars have different top speeds but the rubric scores the same."
+         data-es="Elige el vehículo del simulador 3D. Solo cosmético — diferentes carros tienen diferentes velocidades máximas pero la rúbrica evalúa igual.">
+        Choose the vehicle used in the 3D simulator. Cosmetic only — different cars have different top speeds but the rubric scores the same.
+      </p>
+      <div class="beta-cta" data-en="Open garage →" data-es="Abrir garaje →">Open garage →</div>
+    </a>
+
+  </div>
+
+  <p class="footer-note"
+     data-en="Your TDLR-required course lives in <a href='dashboard.html'>the reader</a>. Everything on this page is bonus practice — good to try after you're comfortable with the reading, or if you just want a mental break between chapters."
+     data-es="Tu curso TDLR requerido vive en <a href='dashboard.html'>el lector</a>. Todo en esta página es práctica extra — bueno para probar después de leer o si quieres un descanso entre capítulos.">
+    Your TDLR-required course lives in <a href="dashboard.html">the reader</a>. Everything on this page is bonus practice — good to try after you're comfortable with the reading, or if you just want a mental break between chapters.
+  </p>
+</div>
+
+<script>
+// ---------- Simple bilingual toggle (matches settings.html pattern) ----------
+(function () {
+  function getLang() { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {} return 'en'; }
+  function applyLang(lang) {
+    document.querySelectorAll('[data-en]').forEach(el => {
+      const en = el.getAttribute('data-en'), es = el.getAttribute('data-es') || en;
+      // Some data-en values contain HTML (banner, footer note). Use innerHTML.
+      if (en.indexOf('<') >= 0 || es.indexOf('<') >= 0) el.innerHTML = lang === 'es' ? es : en;
+      else el.textContent = lang === 'es' ? es : en;
+    });
+    document.documentElement.lang = lang;
+    document.title = lang === 'es' ? 'Goodlane · Funciones beta' : 'Goodlane · Beta features';
+  }
+  applyLang(getLang());
+})();
+</script>
+</body>
+</html>

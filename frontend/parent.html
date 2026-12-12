@@ -13,7 +13,7 @@
   @media (min-width: 720px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
   .kpi { padding: 22px; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px; box-shadow: var(--shadow-sm); }
   .kpi .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; letter-spacing: 0.16em; color: var(--ink-700); text-transform: uppercase; }
-  .kpi .val { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin-top: 6px; line-height: 1; }
+  .kpi .val{ font-family: var(--font-display); font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin-top: 6px; line-height: 1; }
   .kpi .val .small { font-size: 16px; color: var(--ink-500); font-weight: 600; }
   .kpi .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 8px; }
   .kpi.signal .val { color: var(--signal-deep); }
@@ -75,7 +75,7 @@
     </a>
     <a class="nav-item" href="dmv-test.html">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h3M18 9h2a2 2 0 0 0 2-2V6a1 1 0 0 0-1-1h-3M6 9V3h12v6a6 6 0 0 1-12 0zM9 21h6M12 17v4"/></svg>
-      <span data-i18n="nav.dmv_sim">DMV Day Sim</span>
+      <span data-i18n="nav.dmv_sim">DPS Day Sim</span>
     </a>
     <div class="nav-section-label">Trust</div>
     <a class="nav-item" href="compliance.html">
@@ -94,11 +94,11 @@
     <div class="topbar" style="margin-bottom: 4px;">
       <div>
         <h1><span data-i18n="btw.title">Behind-the-wheel logbook</span></h1>
-        <p>TX requires <strong>30 hours</strong> of supervised driving (10 at night) before the road test. Goodlane captures GPS at start &amp; end and exports a TDLR DE-964 / DE-964E sheet for DPS.</p>
+        <p data-i18n="btw.subtitle">Parent-Taught requires 44 in-car hours: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice (at least 10 at night). This log tracks the 30 practice hours. Goodlane records GPS at the start and end of each drive and exports the log as a CSV.</p>
       </div>
       <div style="display: flex; gap: 8px; flex-wrap: wrap;">
         <a href="parent_learn.html" class="btn btn-primary"><span data-i18n="btw.parent_track">📘 Parent track →</span></a>
-        <button class="btn btn-secondary" onclick="downloadDE964()"><span data-i18n="btw.export">⬇ Export DE-964 CSV</span></button>
+        <button class="btn btn-secondary" onclick="downloadDE964()"><span data-i18n="btw.export">⬇ Export driving log (CSV)</span></button>
       </div>
     </div>
 
@@ -177,7 +177,7 @@
         </div>
         <div style="margin-top: 16px; display: flex; gap: 10px; align-items: center;">
           <button type="submit" class="btn btn-primary"><span data-i18n="btw.save_drive">Save drive</span></button>
-          <span style="font-size: 12.5px; color: var(--ink-500);">Saved drives sync to your TDLR DE-964 export.</span>
+          <span style="font-size: 12.5px; color: var(--ink-500);">Saved drives are added to your driving log export.</span>
         </div>
       </form>
     </div>
@@ -205,7 +205,7 @@
     const s = APEX.guard(); if (!s) return;
     document.getElementById('topbar').innerHTML = APEX_TOPBAR(
       'Parent companion · ' + (s.user || ''),
-      'Track every supervised drive · GPS-verified · DE-964 export ready'
+      'Track every supervised drive · GPS-verified · driving log export'
     );
     document.getElementById('f-date').value = new Date().toISOString().slice(0, 10);
     refresh();

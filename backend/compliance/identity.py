@@ -118,6 +118,22 @@ class CheckIn(BaseModel):
     response_ms: int = Field(ge=0, le=600_000)
 
 
+def module_validated(db: sqlite3.Connection, user_id: int, module: str) -> bool:
+    """True once the student has answered at least one challenge in this module."""
+    return db.execute(
+        "SELECT 1 FROM identity_challenges WHERE user_id = ? AND answered_at IS NOT NULL "
+        "AND (lesson_id = ? OR lesson_id LIKE ?)",
+        (user_id, module, module + ".%"),
+    ).fetchone() is not None
+
+
+def has_pending_challenge(db: sqlite3.Connection, user_id: int) -> bool:
+    return db.execute(
+        "SELECT 1 FROM identity_challenges WHERE user_id = ? AND answered_at IS NULL",
+        (user_id,),
+    ).fetchone() is not None
+
+
 def bind_routes(require_user, db_factory):
 
     @router.get("/prompts")
@@ -130,7 +146,12 @@ def bind_routes(require_user, db_factory):
             if item.prompt not in VALID_PROMPT_IDS:
                 raise HTTPException(status_code=422, detail=f"Unknown prompt id: {item.prompt}")
         with db_factory() as c:
-            c.execute("DELETE FROM identity_questions WHERE user_id = ?", (user["id"],))
+            # Seed once. Re-seeding used to DELETE the old questions, which
+            # cascaded away the challenge history and reset the >30%-wrong
+            # lockout counter (and destroyed records we must retain). Changing
+            # answers now goes through support, with an audit trail.
+            if c.execute("SELECT 1 FROM identity_questions WHERE user_id = ?", (user["id"],)).fetchone():
+                raise HTTPException(status_code=409, detail={"error": "identity_already_seeded"})
             for item in payload.answers:
                 c.execute(
                     "INSERT INTO identity_questions (user_id, prompt_id, prompt, answer_norm) VALUES (?, ?, ?, ?)",
@@ -141,12 +162,34 @@ def bind_routes(require_user, db_factory):
 
     @router.get("/next")
     def next_challenge(lesson_id: str, force: int = 0, user=Depends(require_user)):
-        """Return a new challenge if one is due for this lesson, else null.
+        """Return the challenge due for this lesson, else null. The SERVER decides:
 
-        Rule: at most one challenge per (user, lesson_id). On the first visit
-        a challenge is created with ~70% probability, unless force=1.
+        * An unanswered challenge is always re-served (closing the tab doesn't
+          dodge it; the 90 s window keeps running server-side, so a late answer
+          counts as wrong).
+        * The first chapter a student opens in each module always gets one, so
+          every major unit has at least one personal-validation question
+          (16 TAC §84.501(c)). Other chapters get one ~30% of the time.
+        * At most one challenge per (user, lesson).
         """
+        module = lesson_id.split(".", 1)[0]
         with db_factory() as c:
+            pending = c.execute(
+                "SELECT c.id, c.asked_at, q.prompt FROM identity_challenges c "
+                "JOIN identity_questions q ON q.id = c.question_id "
+                "WHERE c.user_id = ? AND c.answered_at IS NULL ORDER BY c.id LIMIT 1",
+                (user["id"],),
+            ).fetchone()
+            if pending:
+                try:
+                    elapsed = (datetime.utcnow() - datetime.fromisoformat(pending["asked_at"])).total_seconds()
+                except (TypeError, ValueError):
+                    elapsed = 0
+                return {
+                    "challenge_id": pending["id"],
+                    "prompt": pending["prompt"],
+                    "response_seconds": max(0, int(IDENTITY_RESPONSE_SECONDS - elapsed)),
+                }
             existing = c.execute(
                 "SELECT id FROM identity_challenges WHERE user_id = ? AND lesson_id = ?",
                 (user["id"], lesson_id),
@@ -154,7 +197,12 @@ def bind_routes(require_user, db_factory):
             if existing:
                 return None
 
-            if not force and random.random() > 0.70:
+            module_has_one = c.execute(
+                "SELECT 1 FROM identity_challenges WHERE user_id = ? AND "
+                "(lesson_id = ? OR lesson_id LIKE ?)",
+                (user["id"], module, module + ".%"),
+            ).fetchone() is not None
+            if module_has_one and not force and random.random() > 0.30:
                 return None
 
             qs = c.execute(
@@ -195,7 +243,14 @@ def bind_routes(require_user, db_factory):
             if ch["answered_at"] is not None:
                 raise HTTPException(status_code=409, detail="Already answered")
 
-            timed_out = payload.response_ms > IDENTITY_RESPONSE_SECONDS * 1000
+            # The 90-second window is measured on the server from asked_at; the
+            # client's response_ms is recorded for the audit trail only.
+            try:
+                asked = datetime.fromisoformat(ch["asked_at"])
+                server_ms = int((datetime.utcnow() - asked).total_seconds() * 1000)
+            except (TypeError, ValueError):
+                server_ms = payload.response_ms
+            timed_out = max(server_ms, payload.response_ms) > IDENTITY_RESPONSE_SECONDS * 1000
             correct_match = (
                 normalize_answer(payload.answer) == ch["answer_norm"]
                 and not timed_out
@@ -210,6 +265,7 @@ def bind_routes(require_user, db_factory):
                 "correct": correct_match,
                 "timed_out": timed_out,
                 "response_ms": payload.response_ms,
+                "server_ms": server_ms,
             })
 
             # Lockout math: total + wrong over the user's full history

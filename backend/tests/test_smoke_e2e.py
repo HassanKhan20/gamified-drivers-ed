@@ -21,14 +21,10 @@ def test_full_compliance_flow(signed_up_client):
     ]})
     assert r.status_code == 200, r.text
 
-    # 2. Tick 30 minutes (1800 sec) onto lesson 1.1
-    # PER_TICK_CAP_SECONDS = 120, so 15 ticks of 120s = 1800s
-    for _ in range(15):
-        rt = signed_up_client.post("/api/compliance/timer/tick", json={
-            "lesson_id": "1.1", "seconds": 120, "signals": [],
-        })
-        assert rt.status_code == 200, rt.text
-    assert rt.json()["total_seconds"] >= 1800
+    # 2. Credit 30 minutes (1800 sec) of real (fake-clock) time onto lesson 1.1
+    from backend.tests.conftest import credit_time, pass_quiz
+    assert credit_time(signed_up_client, "1.1", 1800) >= 1800
+    pass_quiz(signed_up_client, "1.1")
 
     # 3. Mark lesson complete - succeeds (1.1 floor = 30 min = 1800 sec)
     rc = signed_up_client.post("/api/progress/lesson", json={
@@ -36,15 +32,16 @@ def test_full_compliance_flow(signed_up_client):
     })
     assert rc.status_code == 200, rc.text
 
-    # 4. Force-open a lockout -> subsequent API call returns 423
+    # 4. Promote to admin (dev-only debug route), then force-open a lockout.
+    # Admins bypass track gates but NOT the lockout middleware.
+    signed_up_client.post("/api/compliance/_debug/set_admin")
     signed_up_client.post("/api/compliance/_debug/open_lockout", json={"reason": "manual"})
     blocked = signed_up_client.post("/api/progress/lesson", json={
         "lesson_id": "1.2", "minutes": 0, "xp": 0,
     })
     assert blocked.status_code == 423
 
-    # 5. Promote and close lockout
-    signed_up_client.post("/api/compliance/_debug/set_admin")
+    # 5. Close lockout as admin
     info = signed_up_client.get("/api/compliance/lockouts/me").json()
     lid = info["id"]
     closed = signed_up_client.post(f"/api/admin/lockouts/{lid}/close", json={"notes": "ok"})
@@ -55,3 +52,21 @@ def test_full_compliance_flow(signed_up_client):
         "lesson_id": "1.2", "minutes": 0, "xp": 0,
     })
     assert after.status_code != 423
+
+
+def test_export_and_soft_delete_keep_records(signed_up_client):
+    from backend.tests.conftest import credit_time, pass_quiz
+    credit_time(signed_up_client, "1.1", 120)
+    r = signed_up_client.get("/api/me/export")
+    assert r.status_code == 200, r.text
+    assert "chapter_seconds" in r.json()
+    d = signed_up_client.post("/api/me/delete", json={"password": "correcthorse1", "confirm": "DELETE"})
+    assert d.status_code == 200
+    assert signed_up_client.get("/api/me").status_code == 401
+    assert signed_up_client.post("/api/login", json={"email": "teen@example.com", "password": "correcthorse1"}).status_code == 401
+    # Course records retained (16 TAC §84.81) and the audit chain still verifies.
+    import backend.main as m
+    with m.db() as c:
+        assert c.execute("SELECT COUNT(*) n FROM chapter_seconds").fetchone()["n"] == 1
+        from backend.compliance.audit import verify_chain
+        assert verify_chain(c)["ok"] is True

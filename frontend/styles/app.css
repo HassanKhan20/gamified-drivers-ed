@@ -1,56 +1,59 @@
 /* Goodlane — neutral, professional theme.
-   White surfaces, single typeface (Inter), brand emerald accent.
-   No cream tones, no display-font flourishes, no monospace eyebrows. */
+   White surfaces, Inter typography, blue+amber brand.
+   Tokens declared in OKLCH (perceptually uniform) for consistent contrast
+   across hues; hex on the right is the equivalent for reference/tooling. */
 
 :root {
-  /* Surfaces — pure white page, subtle neutral grey for recessed surfaces */
-  --bg-0: #f3f4f6;        /* deepest neutral — section divider */
-  --bg-1: #ffffff;        /* default page background */
-  --bg-2: #ffffff;        /* elevated surface (cards, panels) */
-  --bg-3: #f6f7f8;        /* recessed surface (input fields, inset rows) */
+  color-scheme: light dark;  /* opt in to browser dark-mode surfaces (form controls, scrollbars) */
 
-  /* "Glass" replaced with opaque white */
-  --glass:   #ffffff;
-  --glass-2: #fafbfc;
+  /* Surfaces */
+  --bg-0: oklch(96.6% 0.003 264);         /* #f3f4f6  deepest neutral — section divider */
+  --bg-1: oklch(100% 0 0);                /* #ffffff  default page background */
+  --bg-2: oklch(100% 0 0);                /* #ffffff  elevated surface (cards, panels) */
+  --bg-3: oklch(97.6% 0.003 264);         /* #f6f7f8  recessed surface (inputs, inset rows) */
+
+  --glass:   oklch(100% 0 0);
+  --glass-2: oklch(98.6% 0.002 264);
 
   /* Borders — neutral grey hairlines */
-  --hairline:        #e5e7eb;
-  --hairline-strong: #d1d5db;
+  --hairline:        oklch(91.5% 0.006 264); /* #e5e7eb */
+  --hairline-strong: oklch(84.2% 0.010 264); /* #d1d5db */
 
-  /* Text — high contrast on white */
-  --ink-50:  #0f1419;     /* HEADLINE / strongest */
-  --ink-100: #1a202c;     /* primary body */
-  --ink-300: #374151;     /* secondary heading */
-  --ink-500: #6b7280;     /* body muted */
-  --ink-700: #9ca3af;     /* tertiary, captions */
-  --ink-900: #d1d5db;     /* placeholder / disabled */
+  /* Text — high contrast on white. All ratios ≥ 4.5:1 for body sizes. */
+  --ink-50:  oklch(16.2% 0.014 250);      /* #0f1419  HEADLINE / strongest */
+  --ink-100: oklch(21.0% 0.020 260);      /* #1a202c  primary body */
+  --ink-300: oklch(35.5% 0.020 258);      /* #374151  secondary heading */
+  --ink-500: oklch(53.0% 0.020 265);      /* #6b7280  body muted (~4.9:1 on white — AA) */
+  --ink-700: oklch(45.0% 0.020 262);      /* #666a72  tertiary, captions (~5.6:1 on white — AA normal) */
+  --ink-900: oklch(84.2% 0.010 264);      /* #d1d5db  placeholder / disabled */
 
-  /* Brand — Goodlane blue (matches the wordmark) */
-  --signal:       #1d4ed8;                 /* primary action / brand */
-  --signal-soft:  #3b82f6;                 /* lighter (hover, accents) */
-  --signal-deep:  #1e3a8a;                 /* darker (pressed, deep ink) */
-  --signal-glow:  rgba(29,78,216,0.20);    /* soft drop-shadow */
-  --signal-bg:    #dbeafe;                 /* tint background */
+  /* Brand — Goodlane blue (matches the wordmark).
+     OKLCH lightness picked so light/dark palettes have equivalent perceived weight. */
+  --signal:       oklch(48.8% 0.243 264);   /* #1d4ed8  primary action / brand */
+  --signal-soft:  oklch(62.3% 0.214 260);   /* #3b82f6  lighter (hover, accents) */
+  --signal-deep:  oklch(35.7% 0.198 265);   /* #1e3a8a  darker (pressed, deep ink) */
+  --signal-bg:    oklch(93.5% 0.038 254);   /* #dbeafe  tint background */
+  --signal-glow:  rgba(29,78,216,0.20);     /* soft drop-shadow (uses rgba for alpha) */
 
-  /* Secondary accent — Goodlane amber (matches the wordmark) */
-  --cyan:         #f59e0b;                 /* amber-500; alias kept for backward-compat */
+  /* Secondary accent — Goodlane amber (matches the wordmark). */
+  --cyan:         oklch(75.2% 0.171 66);    /* #f59e0b  amber-500 */
   --cyan-glow:    rgba(245,158,11,0.20);
 
   /* Status */
-  --danger:       #b91c1c;
+  --danger:       oklch(48.0% 0.193 27);    /* #b91c1c */
   --danger-glow:  rgba(185,28,28,0.20);
-  --warn:         #b76e16;
-  --info:         #1e40af;
+  --warn:         oklch(56.7% 0.148 60);    /* #b76e16 */
+  --info:         oklch(41.1% 0.221 264);   /* #1e40af */
 
   /* Legacy aliases (older templates reference these) */
   --racing:        var(--signal);
   --racing-light:  var(--signal-soft);
   --racing-dark:   var(--signal-deep);
   --racing-50:     var(--signal-bg);
-  --racing-100:    #bfdbfe;                /* blue-200 */
+  --racing-100:    oklch(87.1% 0.062 253);  /* #bfdbfe  blue-200 */
   --ember:         var(--cyan);
-  --ember-light:   #fbbf24;                /* amber-400 */
-  --ember-50:      #fef3c7;                /* amber-100 */
+  --ember-light:   oklch(82.4% 0.174 78);   /* #fbbf24  amber-400 */
+  --ember-50:      oklch(96.0% 0.058 96);   /* #fef3c7  amber-100 */
   --paper:         var(--bg-1);
   --paper-2:       var(--bg-3);
   --stone-200:     var(--hairline);
@@ -58,28 +61,150 @@
   --ink-950:       var(--ink-50);
   --ink-400:       var(--ink-700);
 
-  /* Shadows — soft, warm, not glow */
+  /* Shadows — soft, defined once. Never stack; never inline. */
   --shadow-sm: 0 1px 2px rgba(15,17,22,0.04);
-  --shadow:    0 6px 18px rgba(15,17,22,0.06);
-  --shadow-lg: 0 18px 40px rgba(15,17,22,0.10);
-  --shadow-primary: 0 10px 28px -8px rgba(14,124,93,0.30);
+  --shadow:    0 4px 14px rgba(15,17,22,0.05);
+  --shadow-lg: 0 18px 44px -16px rgba(15,17,22,0.12);
+  --shadow-primary: 0 12px 26px -10px rgba(29,78,216,0.30);
+}
+
+/* ---------- Dark mode ----------
+   Auto-switch on prefers-color-scheme: dark. Users can also force a mode
+   via <html data-theme="dark"> or <html data-theme="light"> (see settings.html).
+   Dark-mode brand blue is *lighter* and slightly *desaturated* so it doesn't
+   vibrate against the deep neutral background. Shadows are reduced heavily
+   and elevation is signaled with borders instead. */
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg-0: oklch(11.0% 0.010 260);         /* deepest neutral */
+    --bg-1: oklch(15.0% 0.012 260);         /* page background */
+    --bg-2: oklch(18.5% 0.014 260);         /* elevated surface */
+    --bg-3: oklch(22.5% 0.016 260);         /* recessed surface (inputs) */
+
+    --glass:   oklch(18.5% 0.014 260);
+    --glass-2: oklch(22.5% 0.016 260);
+
+    --hairline:        oklch(30.0% 0.020 260);
+    --hairline-strong: oklch(38.0% 0.025 260);
+
+    /* Inverted ink scale — near-white primary text, greyer captions. */
+    --ink-50:  oklch(97.0% 0.005 260);      /* HEADLINE */
+    --ink-100: oklch(92.0% 0.008 260);      /* primary body */
+    --ink-300: oklch(78.0% 0.014 260);      /* secondary heading */
+    --ink-500: oklch(62.0% 0.020 260);      /* body muted */
+    --ink-700: oklch(68.0% 0.020 260);      /* tertiary, captions (~5.2:1 on dark bg — AA) */
+    --ink-900: oklch(36.0% 0.020 260);      /* placeholder / disabled */
+
+    /* Lighten + slightly desaturate brand for dark mode. */
+    --signal:       oklch(70.0% 0.170 262);   /* was 48.8% in light */
+    --signal-soft:  oklch(78.0% 0.140 260);
+    --signal-deep:  oklch(56.0% 0.190 264);
+    --signal-bg:    oklch(28.0% 0.070 264);   /* dark tint (blue-shadowed) */
+    --signal-glow:  rgba(96,165,250,0.25);
+
+    --cyan:         oklch(82.0% 0.150 76);    /* amber lightened */
+    --cyan-glow:    rgba(251,191,36,0.25);
+
+    --danger:       oklch(65.0% 0.190 27);
+    --warn:         oklch(72.0% 0.140 62);
+    --info:         oklch(66.0% 0.170 262);
+
+    --racing-100:   oklch(38.0% 0.100 253);
+    --ember-light:  oklch(86.0% 0.155 78);
+    --ember-50:     oklch(30.0% 0.045 82);
+
+    /* Shadows in dark mode: much darker + smaller. Elevation is signaled
+       primarily by borders in dark mode (see article §3 dark-mode table). */
+    --shadow-sm:       0 1px 2px rgba(0,0,0,0.35);
+    --shadow:          0 4px 12px rgba(0,0,0,0.40);
+    --shadow-lg:       0 18px 40px -16px rgba(0,0,0,0.60);
+    --shadow-primary:  0 12px 24px -10px rgba(37,99,235,0.55);
+  }
+}
+
+/* Explicit theme override (dark) — always applies regardless of system pref */
+:root[data-theme="dark"] {
+  --bg-0: oklch(11.0% 0.010 260);
+  --bg-1: oklch(15.0% 0.012 260);
+  --bg-2: oklch(18.5% 0.014 260);
+  --bg-3: oklch(22.5% 0.016 260);
+  --glass:   oklch(18.5% 0.014 260);
+  --glass-2: oklch(22.5% 0.016 260);
+  --hairline:        oklch(30.0% 0.020 260);
+  --hairline-strong: oklch(38.0% 0.025 260);
+  --ink-50:  oklch(97.0% 0.005 260);
+  --ink-100: oklch(92.0% 0.008 260);
+  --ink-300: oklch(78.0% 0.014 260);
+  --ink-500: oklch(62.0% 0.020 260);
+  --ink-700: oklch(48.0% 0.020 260);
+  --ink-900: oklch(36.0% 0.020 260);
+  --signal:       oklch(70.0% 0.170 262);
+  --signal-soft:  oklch(78.0% 0.140 260);
+  --signal-deep:  oklch(56.0% 0.190 264);
+  --signal-bg:    oklch(28.0% 0.070 264);
+  --signal-glow:  rgba(96,165,250,0.25);
+  --cyan:         oklch(82.0% 0.150 76);
+  --cyan-glow:    rgba(251,191,36,0.25);
+  --danger:       oklch(65.0% 0.190 27);
+  --warn:         oklch(72.0% 0.140 62);
+  --info:         oklch(66.0% 0.170 262);
+  --racing-100:   oklch(38.0% 0.100 253);
+  --ember-light:  oklch(86.0% 0.155 78);
+  --ember-50:     oklch(30.0% 0.045 82);
+  --shadow-sm:       0 1px 2px rgba(0,0,0,0.35);
+  --shadow:          0 4px 12px rgba(0,0,0,0.40);
+  --shadow-lg:       0 18px 40px -16px rgba(0,0,0,0.60);
+  --shadow-primary:  0 12px 24px -10px rgba(37,99,235,0.55);
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
+:root {
+  /* Single neutral typeface across the app — Inter for everything.
+     Display variant just tightens tracking. No serif, no warmth. */
+  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+}
 body {
-  font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  font-family: var(--font-body);
   background: var(--bg-1);
   color: var(--ink-100);
   -webkit-font-smoothing: antialiased;
   letter-spacing: -0.005em;
+  line-height: 1.55;
 }
 a { color: inherit; text-decoration: none; }
-/* Single neutral typeface across the app. Display variant just tightens
-   tracking; mono variant adds letter-spacing for tag-style copy — no
-   actual monospace font (Inter handles both cleanly). */
-.font-display { font-family: 'Inter', -apple-system, system-ui, sans-serif; letter-spacing: -0.02em; font-weight: 700; }
-.font-mono    { font-family: 'Inter', -apple-system, system-ui, sans-serif; letter-spacing: 0.10em; font-weight: 600; }
+
+/* --- Global typographic hierarchy ---
+   Single-typeface app: Inter for everything. Headings differ from body only
+   by weight + tighter tracking, not by family. */
+h1, h2, h3, .font-display {
+  font-family: var(--font-display);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-weight: 700;
+  color: var(--ink-50);
+}
+h1 { letter-spacing: -0.035em; line-height: 1.05; }
+h2 { letter-spacing: -0.028em; }
+h3 { letter-spacing: -0.02em;  line-height: 1.15; }
+
+/* Small-heading + eyebrow style: sans, tighter block, wider tracking.
+   Kept as a class so pages can opt in without inheriting the serif. */
+.font-mono {
+  font-family: var(--font-body);
+  letter-spacing: 0.12em;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+/* Elements that must stay sans regardless of h1/h2/h3 rules above:
+   the brand wordmark should read as a logo lockup, not a magazine
+   pull-quote. Buttons need the crispness of sans at small sizes. */
+.brand-text, .sidebar-logo-text, .brand-wordmark, .btn,
+button, input, select, textarea {
+  font-family: var(--font-body);
+}
 
 /* No scan-line texture in light mode. */
 body::before { display: none !important; content: none; }
@@ -451,4 +576,18 @@ input::placeholder, textarea::placeholder { color: var(--ink-700); }
 input:focus, textarea:focus, select:focus {
   outline: none; border-color: var(--signal);
   box-shadow: 0 0 0 3px rgba(14,124,93,0.15);
+}
+
+/* ---------- Accessibility baseline (WCAG 2.1 AA) ---------- */
+/* Visible keyboard focus everywhere; mouse clicks don't show the ring. */
+:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
+:focus:not(:focus-visible) { outline: none; }
+/* Respect the OS "reduce motion" setting across every page. */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }

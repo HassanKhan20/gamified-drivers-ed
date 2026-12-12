@@ -22,14 +22,20 @@ router = APIRouter(prefix="/api/compliance/lockouts")
 admin_router = APIRouter(prefix="/api/admin")
 debug_router = APIRouter(prefix="/api/compliance/_debug")
 
-LOCKOUT_ALLOWLIST_PREFIXES = (
+# Locked-out students may read their own state and sign out, nothing else.
+# Notably NOT /api/me/delete (deleting + re-registering would escape the
+# lockout) and NOT the dev-only /_debug/ routes (set_admin would let a locked
+# student promote themselves and close their own lockout).
+LOCKOUT_ALLOWLIST_EXACT = (
     "/api/me",
+    "/api/me/export",
     "/api/logout",
     "/api/compliance/lockouts/me",
-    "/api/admin/",
     "/api/health",
     "/api/compliance/config",
-    "/api/compliance/_debug/",
+)
+LOCKOUT_ALLOWLIST_PREFIXES = (
+    "/api/admin/",  # admin routes carry their own require_admin check
 )
 
 
@@ -153,7 +159,7 @@ def make_lockout_middleware(db_factory, session_user_fn, SESSION_COOKIE):
 
     async def lockout_middleware(request: Request, call_next):
         path = request.url.path
-        if any(path.startswith(p) for p in LOCKOUT_ALLOWLIST_PREFIXES):
+        if path in LOCKOUT_ALLOWLIST_EXACT or any(path.startswith(p) for p in LOCKOUT_ALLOWLIST_PREFIXES):
             return await call_next(request)
         if not path.startswith("/api/"):
             return await call_next(request)

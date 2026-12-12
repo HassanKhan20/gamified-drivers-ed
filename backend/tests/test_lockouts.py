@@ -16,8 +16,8 @@ def test_open_lockout_blocks_non_allowlisted_routes(signed_up_client):
 
 
 def test_lockout_close_via_admin_clears_block(signed_up_client):
-    signed_up_client.post("/api/compliance/_debug/open_lockout", json={"reason": "manual"})
     signed_up_client.post("/api/compliance/_debug/set_admin")
+    signed_up_client.post("/api/compliance/_debug/open_lockout", json={"reason": "manual"})
     info = signed_up_client.get("/api/compliance/lockouts/me").json()
     lid = info["id"]
     r = signed_up_client.post(f"/api/admin/lockouts/{lid}/close", json={"notes": "verified"})
@@ -68,3 +68,10 @@ def test_admin_list_lockouts_requires_admin(signed_up_client):
     r2 = signed_up_client.get("/api/admin/lockouts")
     assert r2.status_code == 200
     assert isinstance(r2.json(), list)
+
+
+def test_locked_out_user_cannot_delete_account_or_self_promote(signed_up_client):
+    signed_up_client.post("/api/compliance/_debug/open_lockout", json={"reason": "manual"})
+    r = signed_up_client.post("/api/me/delete", json={"password": "correcthorse1", "confirm": "DELETE"})
+    assert r.status_code == 423
+    assert signed_up_client.post("/api/compliance/_debug/set_admin").status_code == 423

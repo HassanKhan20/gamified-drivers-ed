@@ -1,14 +1,20 @@
-"""APEX admin one-shot: create-or-update a user and unlock everything.
+"""Goodlane admin one-shot: create-or-update a user and unlock everything.
 
-Run from project root:
+Run from project root (DEV ONLY):
     python -m backend.admin_unlock <email> <password> [name]
 
 Idempotent — safe to re-run. Uses the same password hashing the live app uses,
 so the user can sign in normally afterwards.
+
+PRODUCTION SAFETY: This script REFUSES to run when APEX_ENV=production, because
+it grants full course entitlements + seeds identity answers to "test". Bypass
+requires setting APEX_ALLOW_UNLOCK=1 — do that only if you know what you're
+doing (e.g., emergency support intervention on a live database).
 """
 from __future__ import annotations
 
 import json
+import os
 import sqlite3
 import sys
 from datetime import datetime, timedelta
@@ -17,6 +23,19 @@ from pathlib import Path
 from backend.main import DB_PATH, hash_password
 from backend.billing import grant_entitlement
 from backend.compliance.timer import credit_seconds, chapter_seconds_for
+
+
+def _production_guard() -> None:
+    """Refuse to run in production unless the operator explicitly overrides."""
+    env = os.environ.get("APEX_ENV", "development").strip().lower()
+    override = os.environ.get("APEX_ALLOW_UNLOCK") == "1"
+    if env == "production" and not override:
+        sys.stderr.write(
+            "REFUSING to run in production (APEX_ENV=production).\n"
+            "This script grants full entitlements and seeds a 'test' identity.\n"
+            "If you truly need to run it, set APEX_ALLOW_UNLOCK=1 and re-run.\n"
+        )
+        sys.exit(2)
 
 # ---- Curriculum chapter IDs (source of truth: backend/compliance/curriculum_minutes.json) ----
 CHAPTER_IDS = [
@@ -59,6 +78,7 @@ GAME_CEILINGS = {"signs": 1500, "rightofway": 600, "hazard": 300}
 
 
 def main():
+    _production_guard()
     if len(sys.argv) < 3:
         print("usage: python -m backend.admin_unlock <email> <password> [name]")
         sys.exit(1)

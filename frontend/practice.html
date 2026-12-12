@@ -1,0 +1,1951 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Goodlane — Practice Sim</title>
+<meta name="description" content="Hold an imaginary wheel and drive with your hands. Goodlane's practice sim watches through your webcam — entirely on your device — and grades your mirror checks, blind-spot checks, and signal timing." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css" />
+
+<style>
+  body { padding: 0; margin: 0; overflow: hidden; background: var(--bg-0); color: var(--ink-100); }
+  body::before { display: none; }
+
+  #stage { position: fixed; inset: 0; }
+  canvas { display: block; outline: none; }
+
+  .mono-label {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 11px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase;
+  }
+
+  /* ---------- HUD scaffolding ---------- */
+  .hud { position: fixed; inset: 0; pointer-events: none; z-index: 5; }
+  .hud > * { pointer-events: auto; }
+
+  .panel {
+    background: var(--glass);
+    border: 1px solid var(--hairline);
+    border-radius: 12px;
+    box-shadow: var(--shadow);
+    backdrop-filter: blur(10px);
+  }
+
+  .hud-top-left { position: fixed; top: 16px; left: 16px; display: flex; gap: 8px; align-items: center; }
+  .pill {
+    padding: 9px 14px; border-radius: 8px;
+    background: var(--glass); border: 1px solid var(--hairline);
+    color: var(--ink-300); text-decoration: none;
+    display: inline-flex; align-items: center; gap: 6px;
+    box-shadow: var(--shadow-sm); cursor: pointer;
+    transition: color 0.15s, border-color 0.15s, background 0.15s;
+  }
+  .pill:hover { color: var(--signal-deep); border-color: var(--signal); background: var(--signal-bg); }
+  .pill.is-danger { color: var(--danger); }
+  .pill.is-danger:hover { border-color: var(--danger); background: var(--bg-3); color: var(--danger); }
+
+  /* ---------- Camera panel (top-right) ---------- */
+  .cam-panel {
+    position: fixed; top: 58px; right: 16px; width: 384px;
+    padding: 12px; display: flex; flex-direction: column; gap: 10px;
+  }
+  /* The self-view is how a beginner learns where their hands belong, so it is
+     sized to be genuinely usable rather than tucked away as a thumbnail. */
+  .cam-panel.compact { width: 232px; }
+  .cam-frame {
+    position: relative; width: 100%; aspect-ratio: 4 / 3;
+    border-radius: 9px; overflow: hidden; background: var(--bg-3);
+    border: 1px solid var(--hairline);
+  }
+  .cam-frame video, .cam-frame canvas { position: absolute; inset: 0; width: 100%; height: 100%; }
+  /* Mirrored so the student sees themselves the way a mirror shows them —
+     the landmark maths runs on the unmirrored frame underneath. */
+  .cam-frame video { object-fit: cover; transform: scaleX(-1); }
+  .cam-frame canvas { transform: scaleX(-1); }
+  .cam-frame.is-off { display: flex; align-items: center; justify-content: center; }
+  .cam-off-note {
+    color: var(--ink-500); font-size: 11.5px; text-align: center; padding: 0 14px; line-height: 1.4;
+  }
+
+  .cam-status { display: flex; align-items: center; gap: 7px; }
+  .dot { width: 8px; height: 8px; border-radius: 50%; background: var(--ink-900); flex-shrink: 0; }
+  .dot.live { background: var(--signal); box-shadow: 0 0 0 3px var(--signal-glow); }
+  .cam-status .txt { color: var(--ink-500); font-size: 11px; letter-spacing: 0.06em; }
+  .cam-status .spacer { flex: 1; }
+  .cam-size-btn {
+    background: transparent; border: 0; cursor: pointer; padding: 2px 6px;
+    color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif;
+    font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
+  }
+  .cam-size-btn:hover { color: var(--signal-deep); }
+
+  /* Framing badge on the self-view: the single most common reason tracking
+     fails is that the student is out of frame or in the dark. */
+  .frame-badge {
+    position: absolute; left: 8px; bottom: 8px; z-index: 2;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 5px 9px; border-radius: 7px;
+    background: rgba(15,17,22,0.72);
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em;
+    text-transform: uppercase; color: #fff;
+  }
+  .frame-badge .d { width: 7px; height: 7px; border-radius: 50%; background: var(--danger); }
+  .frame-badge.ok .d { background: var(--signal-soft); }
+
+  /* ---------- Live instruction bar — the app telling you what to do now ---------- */
+  .guide {
+    position: fixed; left: 50%; bottom: 104px; transform: translateX(-50%);
+    min-width: 440px; max-width: 620px; padding: 14px 20px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .guide .step-dot {
+    width: 34px; height: 34px; border-radius: 10px; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--signal-bg); color: var(--signal-deep);
+  }
+  .guide .step-dot svg { width: 19px; height: 19px; }
+  .guide .body { flex: 1; min-width: 0; }
+  .guide .k {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 700;
+    letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-700);
+  }
+  .guide .t {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
+    font-size: 17px; color: var(--ink-50); line-height: 1.25; letter-spacing: -0.015em;
+  }
+  .guide .s { font-size: 12.5px; color: var(--ink-500); margin-top: 2px; line-height: 1.35; }
+  .guide.urgent .step-dot { background: var(--danger); color: var(--bg-1); }
+  .guide.urgent .t { color: var(--danger); }
+  .guide.done .step-dot { background: var(--signal); color: var(--bg-1); }
+
+  .cam-readouts { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+  .readout {
+    background: var(--bg-3); border: 1px solid var(--hairline);
+    border-radius: 7px; padding: 6px 8px;
+  }
+  .readout .k { color: var(--ink-700); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+  .readout .v { color: var(--ink-50); font-weight: 700; font-size: 13px; margin-top: 1px; }
+  .readout.warn .v { color: var(--danger); }
+  .readout.good .v { color: var(--signal-deep); }
+
+  .cam-actions { display: flex; gap: 6px; }
+  .cam-actions button {
+    flex: 1; padding: 7px 6px; border-radius: 7px; cursor: pointer;
+    background: var(--bg-2); border: 1px solid var(--hairline-strong); color: var(--ink-300);
+    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase;
+  }
+  .cam-actions button:hover { background: var(--bg-3); color: var(--ink-50); }
+
+  /* ---------- Live objectives (left) ---------- */
+  .objectives {
+    position: fixed; left: 16px; top: 50%; transform: translateY(-50%);
+    width: 268px; padding: 14px; opacity: 0; transition: opacity 0.25s;
+  }
+  .objectives.show { opacity: 1; }
+  .obj-head { color: var(--ink-700); margin-bottom: 4px; }
+  .obj-title {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-size: 16px; color: var(--ink-50); letter-spacing: -0.02em; margin-bottom: 10px;
+  }
+  .obj-row {
+    display: flex; align-items: center; gap: 9px;
+    padding: 7px 9px; border-radius: 8px; margin-bottom: 5px;
+    background: var(--bg-3); border: 1px solid var(--hairline);
+    transition: background 0.2s, border-color 0.2s;
+  }
+  .obj-row .mark {
+    width: 20px; height: 20px; border-radius: 50%; flex-shrink: 0;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 12px; font-weight: 800; color: var(--bg-1); background: var(--ink-900);
+  }
+  .obj-row .lbl { font-size: 12.5px; color: var(--ink-300); font-weight: 600; line-height: 1.3; }
+  .obj-row.done { background: var(--signal-bg); border-color: var(--signal-soft); }
+  .obj-row.done .mark { background: var(--signal); }
+  .obj-row.done .lbl { color: var(--signal-deep); }
+  .obj-row.missed .mark { background: var(--danger); }
+  .obj-row.missed .lbl { color: var(--danger); }
+
+  /* ---------- Bottom instruments ---------- */
+  .instruments {
+    position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%);
+    display: flex; align-items: center; gap: 10px;
+  }
+  .inst { padding: 8px 14px; display: flex; flex-direction: column; align-items: center; min-width: 74px; }
+  .inst .k { color: var(--ink-700); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; }
+  .inst .v {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-size: 21px; color: var(--ink-50); line-height: 1.15;
+  }
+  .inst.over .v { color: var(--danger); }
+
+  .signal-bay { display: flex; gap: 6px; }
+  .sig {
+    width: 46px; height: 46px; border-radius: 10px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--glass); border: 1px solid var(--hairline);
+    color: var(--ink-900); box-shadow: var(--shadow-sm);
+  }
+  .sig svg { width: 22px; height: 22px; }
+  .sig.on { background: var(--cyan); border-color: var(--cyan); color: var(--bg-1); }
+
+  .wheel-gauge { width: 132px; }
+  .wheel-track {
+    position: relative; height: 8px; border-radius: 999px;
+    background: var(--bg-3); border: 1px solid var(--hairline); margin-top: 7px;
+  }
+  .wheel-track .centre { position: absolute; left: 50%; top: -3px; bottom: -3px; width: 1px; background: var(--hairline-strong); }
+  .wheel-track .fill {
+    position: absolute; top: 0; bottom: 0; left: 50%; width: 0;
+    background: var(--signal); border-radius: 999px; transition: none;
+  }
+  .wheel-gauge.loose .fill { background: var(--ink-900); }
+
+  /* ---------- Coach ---------- */
+  .coach {
+    position: fixed; bottom: 186px; left: 50%; transform: translateX(-50%) translateY(10px);
+    max-width: 460px; padding: 11px 16px;
+    display: flex; align-items: center; gap: 11px;
+    opacity: 0; transition: opacity 0.2s, transform 0.2s;
+  }
+  .coach.show { opacity: 1; transform: translateX(-50%) translateY(0); }
+  .coach .icon { font-size: 19px; line-height: 1; }
+  .coach .msg { font-size: 14px; color: var(--ink-100); font-weight: 600; line-height: 1.35; }
+  .coach.alert { border-color: var(--danger); }
+  .coach.alert .msg { color: var(--danger); }
+
+  .cue {
+    position: fixed; top: 18px; left: 50%; transform: translateX(-50%);
+    padding: 12px 22px; display: flex; align-items: center; gap: 12px;
+    opacity: 0; transition: opacity 0.25s;
+  }
+  .cue.show { opacity: 1; }
+  .cue .arrow { color: var(--cyan); display: flex; }
+  .cue .arrow svg { width: 26px; height: 26px; }
+  .cue .txt {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-size: 17px; color: var(--ink-50); letter-spacing: -0.02em;
+  }
+
+  /* ---------- Overlays ---------- */
+  .overlay {
+    position: fixed; inset: 0; z-index: 40;
+    background: rgba(15,17,22,0.55); backdrop-filter: blur(6px);
+    display: none; align-items: center; justify-content: center; padding: 24px;
+    overflow-y: auto;
+  }
+  .overlay.show { display: flex; }
+  .sheet {
+    background: var(--bg-2); border: 1px solid var(--hairline);
+    border-radius: 16px; box-shadow: var(--shadow-lg);
+    max-width: 640px; width: 100%; padding: 30px; margin: auto;
+  }
+  .sheet h2 {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-size: 26px; letter-spacing: -0.03em; color: var(--ink-50); margin: 0 0 10px;
+  }
+  .sheet p { color: var(--ink-300); font-size: 15px; line-height: 1.55; margin: 0 0 14px; }
+  .sheet-wide { max-width: 880px; }
+  .sheet .lede { font-size: 16px; line-height: 1.6; margin-bottom: 24px; }
+  .eyebrow { color: var(--signal); margin-bottom: 8px; }
+
+  /* ---------- Onboarding: how it works ---------- */
+  .how-grid {
+    display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 24px;
+  }
+  .how-card {
+    background: var(--bg-3); border: 1px solid var(--hairline);
+    border-radius: 12px; padding: 16px;
+  }
+  .how-ico {
+    width: 34px; height: 34px; border-radius: 9px; margin-bottom: 10px;
+    display: flex; align-items: center; justify-content: center;
+    background: var(--signal-bg); color: var(--signal-deep);
+  }
+  .how-ico svg { width: 19px; height: 19px; }
+  .how-title {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
+    font-size: 14.5px; color: var(--ink-50); margin-bottom: 5px; letter-spacing: -0.01em;
+  }
+  .how-body { font-size: 13px; color: var(--ink-300); line-height: 1.5; }
+
+  .sec-split { display: grid; grid-template-columns: 1fr 1fr; gap: 26px; margin-bottom: 24px; }
+  .sec-k { color: var(--ink-700); margin-bottom: 10px; }
+  .tick-list { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 7px; }
+  .tick-list li {
+    position: relative; padding-left: 22px;
+    font-size: 13.5px; color: var(--ink-300); line-height: 1.45;
+  }
+  .tick-list li strong { color: var(--ink-50); }
+  .tick-list li::before {
+    content: ''; position: absolute; left: 4px; top: 7px;
+    width: 6px; height: 6px; border-radius: 50%; background: var(--signal);
+  }
+  .tick-list.plain li::before { background: var(--ink-900); }
+
+  @media (max-width: 760px) {
+    .how-grid, .sec-split { grid-template-columns: 1fr; }
+    .sheet-wide { max-width: 100%; }
+  }
+
+  .privacy-list { list-style: none; padding: 0; margin: 0 0 20px; display: flex; flex-direction: column; gap: 10px; }
+  .privacy-list li {
+    display: flex; gap: 11px; align-items: flex-start;
+    background: var(--bg-3); border: 1px solid var(--hairline);
+    border-radius: 10px; padding: 12px 14px;
+  }
+  .privacy-list .ico { color: var(--signal); flex-shrink: 0; margin-top: 1px; }
+  .privacy-list .ico svg { width: 18px; height: 18px; }
+  .privacy-list .body { font-size: 13.5px; color: var(--ink-300); line-height: 1.45; }
+  .privacy-list .body strong { color: var(--ink-50); }
+
+  .sheet-actions { display: flex; gap: 10px; flex-wrap: wrap; }
+  .btn {
+    display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+    padding: 12px 22px; border-radius: 10px; border: 0; cursor: pointer;
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 15px;
+    transition: background 0.15s, transform 0.12s;
+  }
+  .btn-primary { background: var(--signal); color: var(--bg-1); box-shadow: var(--shadow-primary); }
+  .btn-primary:hover { background: var(--signal-deep); transform: translateY(-1px); }
+  .btn-ghost { background: var(--bg-2); color: var(--ink-50); border: 1px solid var(--hairline-strong); }
+  .btn-ghost:hover { background: var(--bg-3); }
+  .btn-block { width: 100%; }
+
+  .fine { font-size: 12.5px; color: var(--ink-500); line-height: 1.5; margin-top: 14px; }
+
+  /* ---------- Calibration ---------- */
+  .cal-stage { display: flex; gap: 22px; align-items: center; margin-bottom: 20px; }
+  .cal-cam {
+    width: 400px; aspect-ratio: 4 / 3; border-radius: 12px; overflow: hidden;
+    background: var(--bg-3); border: 1px solid var(--hairline); position: relative; flex-shrink: 0;
+  }
+  .cal-cam video, .cal-cam canvas { position: absolute; inset: 0; width: 100%; height: 100%; transform: scaleX(-1); }
+  .cal-cam video { object-fit: cover; }
+  .cal-copy { flex: 1; min-width: 0; }
+  .cal-step-num { color: var(--ink-700); margin-bottom: 6px; }
+  .cal-title {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 22px;
+    letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 6px; line-height: 1.2;
+  }
+  .cal-body { font-size: 14.5px; color: var(--ink-300); line-height: 1.55; }
+  /* Live "can we see you" readout, so a stalled step explains itself. */
+  .cal-see {
+    display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
+    padding: 6px 11px; border-radius: 999px;
+    background: var(--bg-3); border: 1px solid var(--hairline);
+    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500);
+  }
+  .cal-see .d { width: 7px; height: 7px; border-radius: 50%; background: var(--danger); }
+  .cal-see.ok { color: var(--signal-deep); border-color: var(--signal-soft); background: var(--signal-bg); }
+  .cal-see.ok .d { background: var(--signal); }
+  .cal-bar { height: 6px; border-radius: 999px; background: var(--bg-3); border: 1px solid var(--hairline); overflow: hidden; margin-top: 14px; }
+  .cal-bar .fill { height: 100%; width: 0; background: var(--signal); transition: width 0.12s linear; }
+
+  /* ---------- Report card ---------- */
+  .score-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 6px; }
+  .score-big {
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-size: 46px; letter-spacing: -0.04em; color: var(--ink-50); line-height: 1;
+  }
+  .score-sub { color: var(--ink-500); font-size: 14px; }
+
+  .focus-card {
+    background: var(--signal-bg); border: 1px solid var(--signal-soft);
+    border-radius: 11px; padding: 14px 16px; margin: 16px 0 20px;
+  }
+  .focus-card .k { color: var(--signal-deep); margin-bottom: 5px; }
+  .focus-card .h { font-weight: 700; font-size: 15.5px; color: var(--ink-50); }
+  .focus-card .d { font-size: 13.5px; color: var(--ink-300); margin-top: 3px; }
+
+  .man-block { border: 1px solid var(--hairline); border-radius: 12px; padding: 14px 16px; margin-bottom: 12px; background: var(--bg-3); }
+  .man-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 12px; }
+  .man-name { font-weight: 700; font-size: 14.5px; color: var(--ink-50); }
+  .man-tag { color: var(--ink-700); }
+  .man-tag.clean { color: var(--signal-deep); }
+
+  /* The timeline is the teaching artifact — it shows a late shoulder check
+     landing after the move, which a score alone can never explain. */
+  .timeline { position: relative; height: 46px; margin: 4px 0 12px; }
+  .timeline .track {
+    position: absolute; left: 0; right: 0; top: 19px; height: 5px;
+    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 999px;
+  }
+  .timeline .move {
+    position: absolute; top: 19px; height: 5px; border-radius: 999px;
+    background: var(--signal-soft);
+  }
+  .timeline .mark { position: absolute; top: 6px; transform: translateX(-50%); text-align: center; }
+  .timeline .mark .pin {
+    width: 12px; height: 12px; border-radius: 50%; margin: 0 auto;
+    border: 2px solid var(--bg-2); background: var(--signal);
+  }
+  .timeline .mark.late .pin { background: var(--danger); }
+  .timeline .mark .cap {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 9px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500); margin-top: 3px; white-space: nowrap;
+  }
+  .timeline .missing {
+    position: absolute; right: 0; top: 0;
+    font-size: 10.5px; color: var(--danger); font-weight: 700;
+  }
+
+  .check-row {
+    display: flex; align-items: flex-start; gap: 10px;
+    padding: 7px 0; border-top: 1px solid var(--hairline);
+  }
+  .check-row:first-of-type { border-top: 0; }
+  .check-row .mark {
+    width: 19px; height: 19px; border-radius: 50%; flex-shrink: 0; margin-top: 1px;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 800; color: var(--bg-1); background: var(--ink-900);
+  }
+  .check-row.pass .mark { background: var(--signal); }
+  .check-row.fail .mark { background: var(--danger); }
+  .check-row .body { flex: 1; min-width: 0; }
+  .check-row .lbl { font-size: 13.5px; color: var(--ink-100); font-weight: 600; line-height: 1.3; }
+  .check-row .det { font-size: 11.5px; color: var(--ink-500); margin-top: 1px; }
+  .check-row.na .lbl, .check-row.na .det { color: var(--ink-700); }
+  .check-row .pts { font-size: 11px; color: var(--ink-700); font-weight: 700; flex-shrink: 0; }
+
+  .na-note {
+    background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px;
+    padding: 11px 14px; font-size: 12.5px; color: var(--ink-500); line-height: 1.45; margin-bottom: 16px;
+  }
+
+  .toggle-row {
+    display: flex; align-items: center; gap: 10px; padding: 12px 14px;
+    background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px; margin-bottom: 16px;
+  }
+  .toggle-row input { width: 17px; height: 17px; accent-color: var(--signal); cursor: pointer; flex-shrink: 0; }
+  .toggle-row label { font-size: 13px; color: var(--ink-300); line-height: 1.45; cursor: pointer; }
+  .toggle-row label strong { color: var(--ink-50); }
+
+  .boot {
+    position: fixed; inset: 0; z-index: 60; background: var(--bg-1);
+    display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px;
+  }
+  .boot .ring {
+    width: 34px; height: 34px; border-radius: 50%;
+    border: 3px solid var(--hairline); border-top-color: var(--signal);
+    animation: spin 0.8s linear infinite;
+  }
+  @keyframes spin { to { transform: rotate(360deg); } }
+  .boot .lbl { color: var(--ink-500); }
+
+  @media (max-width: 900px) {
+    .objectives { display: none; }
+    .cam-panel { width: 168px; top: 52px; right: 10px; }
+    .cal-stage { flex-direction: column; align-items: stretch; }
+    .cal-cam { width: 100%; }
+  }
+</style>
+</head>
+<body>
+
+<div id="stage"></div>
+
+<!-- Camera feed. Never recorded, never uploaded; tracks are stopped on exit. -->
+<video id="cam" playsinline muted autoplay style="display:none"></video>
+
+<div class="hud">
+  <div class="hud-top-left">
+    <a class="pill mono-label" href="dashboard.html" id="exitLink" data-en="← Exit" data-es="← Salir">← Exit</a>
+    <span class="pill mono-label" id="drillPill" data-en="Lane changes" data-es="Cambios de carril">Lane changes</span>
+  </div>
+
+  <!-- Camera panel -->
+  <div class="panel cam-panel" id="camPanel">
+    <div class="cam-frame" id="camFrame">
+      <canvas id="camOverlay" width="480" height="360"></canvas>
+      <span class="frame-badge" id="frameBadge" style="display:none">
+        <span class="d"></span><span id="frameBadgeTxt">—</span>
+      </span>
+      <div class="cam-off-note" id="camOffNote" style="display:none"
+           data-en="Camera off — driving with the keyboard." data-es="Cámara apagada — conduciendo con el teclado.">
+        Camera off — driving with the keyboard.
+      </div>
+    </div>
+    <div class="cam-status">
+      <span class="dot" id="camDot"></span>
+      <span class="txt mono-label" id="camMode" data-en="Starting…" data-es="Iniciando…">Starting…</span>
+      <span class="spacer"></span>
+      <button class="cam-size-btn" id="btnCamSize" data-en="Smaller" data-es="Reducir">Smaller</button>
+    </div>
+    <div class="cam-readouts">
+      <div class="readout" id="roHands">
+        <div class="k" data-en="Hands" data-es="Manos">Hands</div>
+        <div class="v" id="vHands">—</div>
+      </div>
+      <div class="readout" id="roHead">
+        <div class="k" data-en="Head" data-es="Cabeza">Head</div>
+        <div class="v" id="vHead">—</div>
+      </div>
+    </div>
+    <div class="cam-actions">
+      <button id="btnRecal" data-en="Recalibrate" data-es="Recalibrar">Recalibrate</button>
+      <button id="btnCamOff" data-en="Camera off" data-es="Apagar cámara">Camera off</button>
+    </div>
+  </div>
+
+  <!-- Live objectives for the current maneuver -->
+  <div class="panel objectives" id="objectives">
+    <div class="obj-head mono-label" data-en="This maneuver" data-es="Esta maniobra">This maneuver</div>
+    <div class="obj-title" id="objTitle">—</div>
+    <div id="objRows"></div>
+  </div>
+
+  <!-- Maneuver cue -->
+  <div class="panel cue" id="cue">
+    <span class="arrow" id="cueArrow"></span>
+    <span class="txt" id="cueText">—</span>
+  </div>
+
+  <!-- Live instruction — always says the single next thing to do -->
+  <div class="panel guide" id="guide">
+    <span class="step-dot" id="guideIcon"></span>
+    <span class="body">
+      <span class="k" id="guideKicker" data-en="Do this now" data-es="Haz esto ahora">Do this now</span>
+      <div class="t" id="guideText">—</div>
+      <div class="s" id="guideSub"></div>
+    </span>
+  </div>
+
+  <!-- Coach -->
+  <div class="panel coach" id="coach">
+    <span class="icon" id="coachIcon">💡</span>
+    <span class="msg" id="coachMsg">—</span>
+  </div>
+
+  <!-- Instruments -->
+  <div class="instruments">
+    <div class="panel inst" id="speedInst">
+      <span class="k" data-en="Speed" data-es="Velocidad">Speed</span>
+      <span class="v" id="vSpeed">0</span>
+    </div>
+    <div class="signal-bay">
+      <div class="sig" id="sigLeft" title="Left signal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      </div>
+      <div class="sig" id="sigRight" title="Right signal">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </div>
+    </div>
+    <div class="panel inst wheel-gauge" id="wheelGauge">
+      <span class="k" data-en="Wheel" data-es="Volante">Wheel</span>
+      <div class="wheel-track"><span class="centre"></span><span class="fill" id="wheelFill"></span></div>
+    </div>
+  </div>
+</div>
+
+<!-- ============ Intro + privacy gate ============ -->
+<div class="overlay show" id="introOverlay">
+  <div class="sheet sheet-wide">
+    <div class="eyebrow mono-label" data-en="Practice sim &middot; included with your course" data-es="Simulador de pr&aacute;ctica &middot; incluido en tu curso">Practice sim &middot; included with your course</div>
+    <h2 data-en="Build the habits before you need the nerve." data-es="Forma los h&aacute;bitos antes de necesitar el valor.">Build the habits before you need the nerve.</h2>
+    <p class="lede" data-en="This drill is for anyone who has never sat in a driver&rsquo;s seat &mdash; or who has, and did not enjoy it. You will hold an imaginary steering wheel, drive a road on screen with your hands, and practise the four things that make a lane change safe, until they stop feeling like a checklist and start feeling automatic."
+       data-es="Este ejercicio es para quien nunca se ha sentado al volante &mdash; o lo hizo y no lo disfrut&oacute;. Sostendr&aacute;s un volante imaginario, conducir&aacute;s una carretera en pantalla con tus manos, y practicar&aacute;s las cuatro cosas que hacen seguro un cambio de carril, hasta que dejen de sentirse como una lista y se vuelvan autom&aacute;ticas.">
+      This drill is for anyone who has never sat in a driver&rsquo;s seat &mdash; or who has, and did not enjoy it. You will hold an imaginary steering wheel, drive a road on screen with your hands, and practise the four things that make a lane change safe, until they stop feeling like a checklist and start feeling automatic.
+    </p>
+
+    <div class="how-grid">
+      <div class="how-card">
+        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M4.2 16.5l5.2-3M19.8 16.5l-5.2-3"/></svg></div>
+        <div class="how-title" data-en="1 &middot; Steer with your hands" data-es="1 &middot; Gira con tus manos">1 &middot; Steer with your hands</div>
+        <div class="how-body" data-en="Hold both hands up where a wheel would be, at 9 and 3. Tilt them and the car turns. Let one drop and the drill notices &mdash; because in a real car, that matters."
+             data-es="Sost&eacute;n ambas manos donde estar&iacute;a el volante, en 9 y 3. Incl&iacute;nalas y el carro gira. Si bajas una, el ejercicio lo nota &mdash; porque en un carro real, eso importa.">
+          Hold both hands up where a wheel would be, at 9 and 3. Tilt them and the car turns. Let one drop and the drill notices &mdash; because in a real car, that matters.
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 10l6-6 6 6"/></svg></div>
+        <div class="how-title" data-en="2 &middot; Signal like a real stalk" data-es="2 &middot; Se&ntilde;aliza como una palanca real">2 &middot; Signal like a real stalk</div>
+        <div class="how-body" data-en="Push your left hand straight down for a left signal. Lift it straight up for a right. To switch a signal off, move your hand the other way, back to centre &mdash; that only cancels it. That is exactly how the lever works in an American car, so the motion transfers the day you get into one."
+             data-es="Baja tu mano izquierda para se&ntilde;alizar a la izquierda. S&uacute;bela para la derecha. Para apagar la se&ntilde;al, mueve la mano en sentido contrario, de vuelta al centro &mdash; eso solo la cancela. As&iacute; funciona la palanca en un carro americano, as&iacute; que el movimiento te sirve el d&iacute;a que te subas a uno.">
+          Push your left hand straight down for a left signal. Lift it straight up for a right. To switch a signal off, move your hand the other way, back to centre &mdash; that only cancels it. That is exactly how the lever works in an American car, so the motion transfers the day you get into one.
+        </div>
+      </div>
+      <div class="how-card">
+        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"/><path d="M5 10h9a5 5 0 0 1 5 5v4"/></svg></div>
+        <div class="how-title" data-en="3 &middot; Look before you move" data-es="3 &middot; Mira antes de moverte">3 &middot; Look before you move</div>
+        <div class="how-body" data-en="Mirror first, then turn your head and look over your shoulder. Your mirrors have a gap in them and a whole car fits inside it. Most drills put one there at least once."
+             data-es="Primero el espejo, luego gira la cabeza y mira sobre tu hombro. Tus espejos tienen un hueco y ah&iacute; cabe un carro entero. Casi todos los ejercicios ponen uno ah&iacute; al menos una vez.">
+          Mirror first, then turn your head and look over your shoulder. Your mirrors have a gap in them and a whole car fits inside it. Most drills put one there at least once.
+        </div>
+      </div>
+    </div>
+
+    <div class="sec-split">
+      <div class="sec-col">
+        <div class="sec-k mono-label" data-en="What gets graded" data-es="Qu&eacute; se eval&uacute;a">What gets graded</div>
+        <ul class="tick-list">
+          <li data-en="Signalling <strong>before</strong> you move, not as you move" data-es="Se&ntilde;alizar <strong>antes</strong> de moverte, no mientras te mueves">Signalling <strong>before</strong> you move, not as you move</li>
+          <li data-en="A mirror check on the side you are heading" data-es="Revisar el espejo del lado hacia donde vas">A mirror check on the side you are heading</li>
+          <li data-en="A real shoulder check into the blind spot" data-es="Un giro real de hombro hacia el punto ciego">A real shoulder check into the blind spot</li>
+          <li data-en="Doing them <strong>in that order</strong> &mdash; the part most people miss" data-es="Hacerlo <strong>en ese orden</strong> &mdash; lo que casi todos fallan">Doing them <strong>in that order</strong> &mdash; the part most people miss</li>
+          <li data-en="Hands on the wheel, eyes on the road, signal cancelled after" data-es="Manos en el volante, vista al frente, se&ntilde;al cancelada despu&eacute;s">Hands on the wheel, eyes on the road, signal cancelled after</li>
+        </ul>
+      </div>
+      <div class="sec-col">
+        <div class="sec-k mono-label" data-en="Set yourself up" data-es="Prep&aacute;rate">Set yourself up</div>
+        <ul class="tick-list plain">
+          <li data-en="Sit about an arm&rsquo;s length back, with your head and shoulders in the picture" data-es="Si&eacute;ntate a un brazo de distancia, con cabeza y hombros en la imagen">Sit about an arm&rsquo;s length back, with your head and shoulders in the picture</li>
+          <li data-en="Light in front of you &mdash; not a bright window behind you" data-es="Luz de frente &mdash; no una ventana brillante detr&aacute;s de ti">Light in front of you &mdash; not a bright window behind you</li>
+          <li data-en="Room to raise both arms and turn your head comfortably" data-es="Espacio para levantar ambos brazos y girar la cabeza c&oacute;modamente">Room to raise both arms and turn your head comfortably</li>
+          <li data-en="About five minutes, uninterrupted" data-es="Unos cinco minutos, sin interrupciones">About five minutes, uninterrupted</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="sec-k mono-label" data-en="About your camera" data-es="Sobre tu c&aacute;mara" style="margin-bottom:8px">About your camera</div>
+    <ul class="privacy-list">
+      <li>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <span class="body" data-en="<strong>The video never leaves this device.</strong> The analysis runs inside your browser. No frame, image, or body-position data is uploaded, recorded, or stored &mdash; there is no server that receives it, so there is nothing for anyone to look at later."
+              data-es="<strong>El video nunca sale de este dispositivo.</strong> El an&aacute;lisis ocurre dentro de tu navegador. Ning&uacute;n fotograma, imagen o dato de posici&oacute;n se sube, graba ni guarda &mdash; no hay servidor que lo reciba, as&iacute; que no hay nada que nadie pueda ver despu&eacute;s.">
+          <strong>The video never leaves this device.</strong> The analysis runs inside your browser. No frame, image, or body-position data is uploaded, recorded, or stored &mdash; there is no server that receives it, so there is nothing for anyone to look at later.
+        </span>
+      </li>
+      <li>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+        <span class="body" data-en="<strong>Only your score reaches your account.</strong> It reads like &ldquo;blind-spot check: passed&rdquo; &mdash; numbers, and nothing else."
+              data-es="<strong>Solo tu puntaje llega a tu cuenta.</strong> Se lee como &ldquo;punto ciego: aprobado&rdquo; &mdash; n&uacute;meros, y nada m&aacute;s.">
+          <strong>Only your score reaches your account.</strong> It reads like &ldquo;blind-spot check: passed&rdquo; &mdash; numbers, and nothing else.
+        </span>
+      </li>
+      <li>
+        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+        <span class="body" data-en="<strong>Optional, and reversible at any moment.</strong> Turn the camera off mid-drill and everything keeps working on the keyboard. Anything we could not see is marked &ldquo;not measured&rdquo; &mdash; never counted against you."
+              data-es="<strong>Opcional, y reversible en cualquier momento.</strong> Apaga la c&aacute;mara a mitad del ejercicio y todo sigue funcionando con el teclado. Lo que no pudimos ver se marca como &ldquo;no medido&rdquo; &mdash; nunca cuenta en tu contra.">
+          <strong>Optional, and reversible at any moment.</strong> Turn the camera off mid-drill and everything keeps working on the keyboard. Anything we could not see is marked &ldquo;not measured&rdquo; &mdash; never counted against you.
+        </span>
+      </li>
+    </ul>
+
+    <div class="sheet-actions">
+      <button class="btn btn-primary btn-lg" id="btnAllowCam" data-en="Turn on my camera and begin &rarr;" data-es="Encender mi c&aacute;mara y comenzar &rarr;">Turn on my camera and begin &rarr;</button>
+      <button class="btn btn-ghost" id="btnNoCam" data-en="Use the keyboard instead" data-es="Usar el teclado">Use the keyboard instead</button>
+    </div>
+    <p class="fine" data-en="Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything."
+       data-es="Tu navegador pedir&aacute; permiso a continuaci&oacute;n &mdash; ese aviso viene del navegador, no de nosotros. Los ejercicios de pr&aacute;ctica son adicionales: no cuentan para tus 32 horas TDLR requeridas, y nunca son obligatorios para terminar tu curso ni para aprobar nada.">
+      Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything.
+    </p>
+  </div>
+</div>
+
+<!-- ============ Calibration ============ -->
+<div class="overlay" id="calOverlay">
+  <div class="sheet">
+    <div class="eyebrow mono-label" data-en="Setup · about 20 seconds" data-es="Configuración · unos 20 segundos">Setup · about 20 seconds</div>
+    <h2 data-en="Let's learn your neutral." data-es="Aprendamos tu posición neutral.">Let's learn your neutral.</h2>
+    <p data-en="Everyone sits differently and every camera sits at a different angle. These three steps tell the grader what normal looks like for you."
+       data-es="Cada persona se sienta distinto y cada cámara está en un ángulo distinto. Estos tres pasos le enseñan al evaluador cómo es lo normal para ti.">
+      Everyone sits differently and every camera sits at a different angle. These three steps tell the grader what normal looks like for you.
+    </p>
+
+    <div class="cal-stage">
+      <div class="cal-cam"><canvas id="calOverlayCanvas" width="480" height="360"></canvas></div>
+      <div class="cal-copy">
+        <div class="cal-step-num mono-label" id="calStepNum">Step 1 of 3</div>
+        <div class="cal-title" id="calTitle">—</div>
+        <div class="cal-body" id="calBody">—</div>
+        <div class="cal-see" id="calSee"><span class="d"></span><span id="calSeeTxt">Looking for you…</span></div>
+        <div class="cal-bar"><div class="fill" id="calFill"></div></div>
+      </div>
+    </div>
+
+    <div class="sheet-actions">
+      <button class="btn btn-primary" id="btnCalNext" data-en="Start" data-es="Comenzar">Start</button>
+      <button class="btn btn-ghost" id="btnCalSkip" data-en="Skip setup" data-es="Omitir">Skip setup</button>
+    </div>
+    <p class="fine" id="calFine"
+       data-en="We measure how far you can comfortably turn your head and grade you against your own range — not someone else's. Never strain your neck for this."
+       data-es="Medimos cuánto puedes girar la cabeza cómodamente y te evaluamos según tu propio rango — no el de otra persona. Nunca fuerces el cuello.">
+      We measure how far you can comfortably turn your head and grade you against your own range — not someone else's. Never strain your neck for this.
+    </p>
+  </div>
+</div>
+
+<!-- ============ Report card ============ -->
+<div class="overlay" id="reportOverlay">
+  <div class="sheet">
+    <div class="eyebrow mono-label" id="repEyebrow" data-en="Drill complete" data-es="Ejercicio completo">Drill complete</div>
+    <div class="score-head">
+      <span class="score-big" id="repScore">0%</span>
+      <span class="score-sub" id="repSub">—</span>
+    </div>
+
+    <div class="focus-card" id="repFocus" style="display:none">
+      <div class="k mono-label" data-en="Work on this next" data-es="Trabaja en esto">Work on this next</div>
+      <div class="h" id="repFocusH">—</div>
+      <div class="d" id="repFocusD">—</div>
+    </div>
+
+    <div class="na-note" id="repNaNote" style="display:none"></div>
+    <div id="repManeuvers"></div>
+    <div id="repSession"></div>
+
+    <div class="toggle-row" id="repReducedRow" style="display:none">
+      <input type="checkbox" id="repReduced" />
+      <label for="repReduced"
+             data-en="<strong>Use reduced-mobility mode.</strong> If turning your head that far is uncomfortable or not possible, we'll accept a mirror check in place of the shoulder check and say so on your report."
+             data-es="<strong>Usar modo de movilidad reducida.</strong> Si girar tanto la cabeza es incómodo o no es posible, aceptaremos una revisión del espejo en lugar del giro de hombro y lo indicaremos en tu reporte.">
+        <strong>Use reduced-mobility mode.</strong> If turning your head that far is uncomfortable or not possible, we'll accept a mirror check in place of the shoulder check and say so on your report.
+      </label>
+    </div>
+
+    <div class="sheet-actions">
+      <button class="btn btn-primary" id="btnAgain" data-en="Drive again" data-es="Conducir otra vez">Drive again</button>
+      <a class="btn btn-ghost" href="dashboard.html" data-en="Back to dashboard" data-es="Volver al panel">Back to dashboard</a>
+    </div>
+    <p class="fine" id="repSaveNote"></p>
+  </div>
+</div>
+
+<div class="boot" id="boot">
+  <div class="ring"></div>
+  <div class="lbl mono-label" id="bootLabel" data-en="Loading the practice ground…" data-es="Cargando la pista de práctica…">Loading the practice ground…</div>
+</div>
+
+<script type="importmap">
+{
+  "imports": {
+    "three": "https://unpkg.com/three@0.160.0/build/three.module.js"
+  }
+}
+</script>
+
+<script src="scripts/api.js"></script>
+<script src="scripts/app.js"></script>
+<script src="scripts/lang-toggle.js"></script>
+
+<script type="module">
+import * as THREE from 'three';
+import { Detector, MODE, LM } from './scripts/cv/detector.js';
+import { GestureTracker, EV, startOf } from './scripts/cv/gestures.js';
+import { gradeSession, toSubmission, CV_MODE } from './scripts/cv/rubric.js';
+import {
+  createTraffic, stepTraffic, placeHazard, clearAfterContact, laneOfX,
+} from './scripts/cv/traffic.js';
+import {
+  CalibrationSession, STEPS, MIN_SAMPLES_PER_STEP,
+  loadCalibration, saveCalibration, clearCalibration,
+} from './scripts/cv/calibration.js';
+
+// ---------------------------------------------------------------- language
+const LANG = (() => {
+  try { return localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (_) { return 'en'; }
+})();
+const pick = (en, es) => (LANG === 'es' ? (es || en) : en);
+
+function applyLang(root = document) {
+  if (LANG !== 'es') return;
+  root.querySelectorAll('[data-es]').forEach((el) => {
+    const es = el.getAttribute('data-es');
+    if (!es) return;
+    if (/[<&]/.test(es)) el.innerHTML = es; else el.textContent = es;
+  });
+}
+applyLang();
+
+const $ = (id) => document.getElementById(id);
+
+// ---------------------------------------------------------------- constants
+const LANE_W = 3.6;
+const LANES = [-LANE_W, 0, LANE_W];       // three lanes, centre lane is 0
+const SPEED_LIMIT_MPH = 35;
+const CRUISE_MPH = 30;
+const MPH_TO_MS = 0.44704;
+const DRILL_MANEUVERS = 4;
+const CUE_GAP_MS = 16000;
+const MANEUVER_TIMEOUT_MS = 25000;
+const MAX_ATTEMPTS = DRILL_MANEUVERS + 4;   // room to decline a few unsafe cues
+
+// ---------------------------------------------------------------- 3D scene
+const stage = $('stage');
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xdce7f2);
+scene.fog = new THREE.Fog(0xdce7f2, 60, 320);
+
+const camera = new THREE.PerspectiveCamera(72, window.innerWidth / window.innerHeight, 0.1, 600);
+const renderer = new THREE.WebGLRenderer({ antialias: true });
+renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
+renderer.setSize(window.innerWidth, window.innerHeight);
+stage.appendChild(renderer.domElement);
+
+scene.add(new THREE.HemisphereLight(0xffffff, 0x8899aa, 1.05));
+const sun = new THREE.DirectionalLight(0xffffff, 0.65);
+sun.position.set(30, 60, 20);
+scene.add(sun);
+
+// Ground + road
+const ground = new THREE.Mesh(
+  new THREE.PlaneGeometry(400, 1200),
+  new THREE.MeshLambertMaterial({ color: 0x7f9367 }),
+);
+ground.rotation.x = -Math.PI / 2;
+ground.position.z = -400;
+scene.add(ground);
+
+const road = new THREE.Mesh(
+  new THREE.PlaneGeometry(LANE_W * 3 + 1.6, 1200),
+  new THREE.MeshLambertMaterial({ color: 0x4a4f57 }),
+);
+road.rotation.x = -Math.PI / 2;
+road.position.set(0, 0.01, -400);
+scene.add(road);
+
+// Lane markings + roadside posts, recycled as the car advances.
+const markGeo = new THREE.PlaneGeometry(0.16, 2.6);
+const markMat = new THREE.MeshBasicMaterial({ color: 0xf2f2f2 });
+const marks = [];
+for (let i = 0; i < 120; i++) {
+  for (const x of [-LANE_W / 2, LANE_W / 2]) {
+    const m = new THREE.Mesh(markGeo, markMat);
+    m.rotation.x = -Math.PI / 2;
+    m.position.set(x, 0.02, -i * 7);
+    scene.add(m);
+    marks.push(m);
+  }
+}
+const postGeo = new THREE.BoxGeometry(0.12, 1.1, 0.12);
+const postMat = new THREE.MeshLambertMaterial({ color: 0xe8e4d8 });
+const posts = [];
+for (let i = 0; i < 60; i++) {
+  for (const x of [-(LANE_W * 1.5 + 1.6), LANE_W * 1.5 + 1.6]) {
+    const p = new THREE.Mesh(postGeo, postMat);
+    p.position.set(x, 0.55, -i * 14);
+    scene.add(p);
+    posts.push(p);
+  }
+}
+
+function makeCar(color) {
+  const g = new THREE.Group();
+  const body = new THREE.Mesh(new THREE.BoxGeometry(1.8, 0.9, 4.3),
+    new THREE.MeshLambertMaterial({ color }));
+  body.position.y = 0.62;
+  const roof = new THREE.Mesh(new THREE.BoxGeometry(1.6, 0.62, 2.2),
+    new THREE.MeshLambertMaterial({ color: 0x2a2f38 }));
+  roof.position.set(0, 1.25, -0.15);
+  g.add(body, roof);
+  return g;
+}
+
+// Traffic. The behaviour — following distance, pacing, spawning, and who
+// caused a collision — lives in scripts/cv/traffic.js as plain objects; these
+// meshes just mirror it. `hazard` is the car deliberately placed in a blind
+// spot at cue time.
+const TRAFFIC_COLORS = [0xb44a4a, 0x3d6fb5, 0xd8d3c4, 0x4b7a52, 0x8a6fb0];
+const trafficCfg = { lanes: LANES, laneW: LANE_W, paceMph: CRUISE_MPH + 2 };
+let traffic = createTraffic(TRAFFIC_COLORS.length, CRUISE_MPH);
+const trafficMeshes = TRAFFIC_COLORS.map((color) => {
+  const mesh = makeCar(color);
+  scene.add(mesh);
+  return mesh;
+});
+
+// ---------------------------------------------------------------- car state
+const car = {
+  x: 0, prevX: 0, z: 0, heading: 0, speedMph: CRUISE_MPH,
+  lane: 1, steer: 0,
+};
+
+function resetWorld() {
+  car.x = 0; car.prevX = 0; car.z = 0; car.heading = 0; car.speedMph = CRUISE_MPH; car.lane = 1; car.steer = 0;
+  traffic = createTraffic(TRAFFIC_COLORS.length, CRUISE_MPH);
+}
+
+// ---------------------------------------------------------------- drill state
+const state = {
+  phase: 'intro',          // intro | calibrating | driving | done
+  cvMode: CV_MODE.KEYBOARD,
+  reducedMobility: false,
+  calibration: null,
+  gradeMode: CV_MODE.KEYBOARD,  // WORST capability seen during the run (see noteMode)
+  startedAt: 0,
+  frames: [],
+  maneuvers: [],           // completed, graded-ready
+  active: null,            // the maneuver in progress
+  attempts: 0,
+  nextCueAt: 0,
+  collisions: 0,
+  speedViolations: 0,
+  wasSpeeding: false,
+  lastHandsWarn: 0,
+  submitted: false,
+};
+
+// Grade against the WORST capability seen during the run, not the last one.
+// A student who switches the camera off halfway must not be graded as though
+// we watched the whole drill — those checks become "not measured" instead.
+const MODE_RANK = { [CV_MODE.KEYBOARD]: 0, [CV_MODE.POSE_ONLY]: 1, [CV_MODE.FULL]: 2 };
+function noteMode(mode) {
+  state.cvMode = mode;
+  if (MODE_RANK[mode] < MODE_RANK[state.gradeMode]) state.gradeMode = mode;
+}
+
+const detector = new Detector();
+let tracker = new GestureTracker();
+const camVideo = $('cam');
+
+// ---------------------------------------------------------------- live guidance
+//
+// The drill talks a beginner through each maneuver, one instruction at a time,
+// driven by what the camera can actually see. It never fakes progress: an
+// instruction only clears once the tracker has recorded the real action, so
+// the guidance and the grade always agree.
+
+const ICON = {
+  hand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8"/></svg>',
+  down: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>',
+  up:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>',
+  eye:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
+  turn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"/><path d="M5 10h9a5 5 0 0 1 5 5v4"/></svg>',
+  go:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>',
+  ok:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>',
+  wait: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+};
+
+let guideKey = null;
+
+function setGuide(key, icon, t_en, t_es, s_en, s_es, tone) {
+  if (key === guideKey) return;
+  guideKey = key;
+  const el = $('guide');
+  $('guideIcon').innerHTML = icon;
+  $('guideText').textContent = pick(t_en, t_es);
+  $('guideSub').textContent = pick(s_en || '', s_es || '');
+  el.classList.toggle('urgent', tone === 'urgent');
+  el.classList.toggle('done', tone === 'done');
+  $('guideKicker').textContent = tone === 'urgent'
+    ? pick('Fix this', 'Corrige esto')
+    : pick('Do this now', 'Haz esto ahora');
+}
+
+function updateGuide() {
+  const m = state.active;
+  const camOn = state.cvMode !== CV_MODE.KEYBOARD;
+  const side = m ? m.side : null;
+  const L = side === 'left';
+
+  // Framing and posture come first — nothing else can be graded until the
+  // camera can actually see the student.
+  if (camOn && lastFrame && !lastFrame.poseOk) {
+    setGuide('noperson', ICON.eye,
+      'Step back so your head and shoulders fill the picture.',
+      'Retrocede para que tu cabeza y hombros llenen la imagen.',
+      'Good light in front of you helps too — avoid a bright window behind you.',
+      'Buena luz de frente ayuda — evita una ventana brillante detrás de ti.', 'urgent');
+    return;
+  }
+  // Face lost while the body is still tracked: gaze is unknown, so it is not
+  // graded as looking away — but the student should know we cannot see it.
+  if (state.cvMode === CV_MODE.FULL && lastFrame && lastFrame.poseOk && !lastFrame.faceOk
+      && tracker.faceLostMs() > 2000) {
+    setGuide('noface', ICON.eye,
+      'Face the screen so we can see your eyes.',
+      'Mira hacia la pantalla para que podamos ver tus ojos.',
+      'We lost track of your face. Nothing is marked against you while it is gone.',
+      'Perdimos de vista tu cara. No se marca nada en tu contra mientras tanto.', 'urgent');
+    return;
+  }
+  if (camOn && state.calibration && lastFrame && !lastFrame.handsOnWheel && !m) {
+    setGuide('hands', ICON.hand,
+      'Both hands up, at 9 and 3.',
+      'Ambas manos arriba, en 9 y 3.',
+      'Hold them where a steering wheel would be. Tilt them to steer.',
+      'Sostenlas donde estaría el volante. Inclínalas para girar.');
+    return;
+  }
+
+  if (!m) {
+    setGuide('cruise', ICON.wait,
+      'Drive straight and keep scanning.',
+      'Conduce derecho y sigue revisando.',
+      'Glance at a mirror every few seconds, like you would on a real road.',
+      'Mira un espejo cada pocos segundos, como en una carretera real.');
+    return;
+  }
+
+  const st = objectiveState(m);
+  if (!st.signal && tracker.signal && tracker.signal !== side) {
+    // The wrong signal is on. Cancelling it is one motion; a second one from
+    // neutral then signals the right way.
+    setGuide('wrongsig', tracker.signal === 'left' ? ICON.up : ICON.down,
+      'Wrong signal — switch it off first.',
+      'Señal equivocada — apágala primero.',
+      !camOn ? (tracker.signal === 'left' ? 'Press Q again to switch it off.' : 'Press E again to switch it off.')
+        : tracker.signal === 'left' ? 'Lift your left hand back up to centre. That only switches it off.'
+          : 'Push your left hand back down to centre. That only switches it off.',
+      !camOn ? (tracker.signal === 'left' ? 'Presiona Q otra vez para apagarla.' : 'Presiona E otra vez para apagarla.')
+        : tracker.signal === 'left' ? 'Sube tu mano izquierda de vuelta al centro. Eso solo la apaga.'
+          : 'Baja tu mano izquierda de vuelta al centro. Eso solo la apaga.', 'urgent');
+  } else if (!st.signal) {
+    setGuide(camOn ? 'signal' : 'signal-kb', L ? ICON.down : ICON.up,
+      !camOn ? (L ? 'Signal left — press Q.' : 'Signal right — press E.')
+        : L ? 'Signal left — push your left hand straight down.'
+          : 'Signal right — lift your left hand straight up.',
+      !camOn ? (L ? 'Señaliza a la izquierda — presiona Q.' : 'Señaliza a la derecha — presiona E.')
+        : L ? 'Señaliza a la izquierda — baja tu mano izquierda.'
+          : 'Señaliza a la derecha — sube tu mano izquierda.',
+      camOn ? 'That is the real stalk motion: down for left, up for right.' : 'Keep it on until you are in the new lane.',
+      camOn ? 'Ese es el movimiento real de la palanca: abajo izquierda, arriba derecha.'
+        : 'Déjala encendida hasta estar en el nuevo carril.');
+  } else if (!st.mirror) {
+    setGuide('mirror', ICON.eye,
+      L ? 'Check your left mirror.' : 'Check your right mirror.',
+      L ? 'Revisa tu espejo izquierdo.' : 'Revisa tu espejo derecho.',
+      'A short look to the side, then eyes back on the road.',
+      'Una mirada corta al lado, luego la vista al frente.');
+  } else if (!st.blind) {
+    setGuide('blind', ICON.turn,
+      L ? 'Now look over your left shoulder.' : 'Now look over your right shoulder.',
+      L ? 'Ahora mira por encima del hombro izquierdo.' : 'Ahora mira por encima del hombro derecho.',
+      'The mirror does not show this. Turn your head far enough to see it.',
+      'El espejo no muestra esto. Gira la cabeza lo suficiente para verlo.');
+  } else if (!st.move) {
+    setGuide('move', ICON.go,
+      L ? 'All checked — move left when it is clear.' : 'All checked — move right when it is clear.',
+      L ? 'Todo revisado — muévete a la izquierda cuando esté libre.'
+        : 'Todo revisado — muévete a la derecha cuando esté libre.',
+      'Tilt your hands gently. If a car is there, wait for it to pass.',
+      'Inclina las manos suavemente. Si hay un carro, espera a que pase.', 'done');
+  } else {
+    // Matches the tracker: with a signal on, the opposite motion returns the
+    // stalk to centre and ONLY switches it off — it does not arm the other side.
+    setGuide(camOn ? 'cancel' : 'cancel-kb', L ? ICON.up : ICON.down,
+      'Cancel your signal.', 'Cancela tu señal.',
+      !camOn ? (L ? 'Press Q again to switch it off.' : 'Press E again to switch it off.')
+        : L ? 'Lift your left hand back up to centre to switch it off. It will not turn on the right signal.'
+          : 'Push your left hand back down to centre to switch it off. It will not turn on the left signal.',
+      !camOn ? (L ? 'Presiona Q otra vez para apagarla.' : 'Presiona E otra vez para apagarla.')
+        : L ? 'Sube tu mano izquierda de vuelta al centro para apagarla. No enciende la señal derecha.'
+          : 'Baja tu mano izquierda de vuelta al centro para apagarla. No enciende la señal izquierda.');
+  }
+}
+
+function updateFrameBadge() {
+  const badge = $('frameBadge');
+  if (state.cvMode === CV_MODE.KEYBOARD || !lastFrame) { badge.style.display = 'none'; return; }
+  badge.style.display = '';
+  const ok = !!lastFrame.poseOk;
+  badge.classList.toggle('ok', ok);
+  $('frameBadgeTxt').textContent = ok
+    ? pick('In frame', 'En cuadro')
+    : pick('Not in frame', 'Fuera de cuadro');
+}
+
+// ---------------------------------------------------------------- coach
+let coachUntil = 0;
+function coach(en, es, alert = false) {
+  const el = $('coach');
+  $('coachMsg').textContent = pick(en, es);
+  $('coachIcon').textContent = alert ? '⚠️' : '💡';
+  el.classList.toggle('alert', alert);
+  el.classList.add('show');
+  coachUntil = performance.now() + 3800;
+}
+
+// ---------------------------------------------------------------- cues
+const ARROW_LEFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>';
+const ARROW_RIGHT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+
+// Sides are decided at cue time from the lane the car is ACTUALLY in. A
+// pre-baked queue drifts out of sync the moment a maneuver is abandoned and
+// re-cued, and then asks for a lane change from a lane the student isn't in.
+function nextSide(index) {
+  if (car.lane === 0) return 'right';
+  if (car.lane === LANES.length - 1) return 'left';
+  return index % 2 === 0 ? 'left' : 'right';
+}
+
+function openManeuver(now) {
+  const side = nextSide(state.attempts);
+  const fromLane = car.lane;
+  const targetLane = side === 'left' ? fromLane - 1 : fromLane + 1;
+  state.attempts++;
+  state.active = {
+    id: 'm' + (state.maneuvers.length + 1),
+    type: 'lane_change_' + side,
+    side, fromLane, targetLane,
+    cueT: now,
+    moveStartT: null,
+    moveEndT: null,
+    driftT: null,          // first clear drift toward the target lane
+    settledSince: null,
+  };
+
+  // Roughly half the time, put a car where the student cannot see it without an
+  // actual shoulder check: alongside and slightly BEHIND, which is precisely
+  // the spot the mirrors miss. It overtakes and clears in about five seconds —
+  // long enough that a student who runs the full signal/mirror/shoulder
+  // sequence is safe, short enough that someone who yanks the wheel
+  // immediately hits it.
+  // Only into an empty stretch of lane — never on top of another car.
+  if (Math.random() < 0.55) {
+    placeHazard(traffic, targetLane, car.speedMph, trafficCfg);
+  }
+
+  $('cueArrow').innerHTML = side === 'left' ? ARROW_LEFT : ARROW_RIGHT;
+  $('cueText').textContent = side === 'left'
+    ? pick('Change lanes left when it is safe', 'Cambia al carril izquierdo cuando sea seguro')
+    : pick('Change lanes right when it is safe', 'Cambia al carril derecho cuando sea seguro');
+  $('cue').classList.add('show');
+  $('objTitle').textContent = side === 'left'
+    ? pick('Lane change — left', 'Cambio de carril — izquierda')
+    : pick('Lane change — right', 'Cambio de carril — derecha');
+  $('objectives').classList.add('show');
+  renderObjectives();
+}
+
+function closeManeuver(now, aborted) {
+  const m = state.active;
+  state.active = null;
+  $('cue').classList.remove('show');
+  $('objectives').classList.remove('show');
+  traffic.forEach((t) => { t.hazard = false; });
+  if (!m) return;
+
+  // A student who never left their lane declined the cue — they judged it
+  // unsafe, and failing them for waiting would teach the wrong lesson. But a
+  // student who STARTED to move and then bailed made an attempt, and it is
+  // graded like one: the signal and checks either happened or they didn't.
+  const startedT = m.moveStartT ?? m.driftT;
+  if (startedT === null) {
+    coach('We will come back to that one.', 'Volveremos a esa.');
+    return;
+  }
+  m.moveEndT = m.moveEndT ?? now;
+  state.maneuvers.push({
+    id: m.id, type: m.type, side: m.side,
+    cueT: m.cueT, moveStartT: startedT, moveEndT: m.moveEndT,
+    aborted: !!aborted,
+  });
+  if (aborted) {
+    coach('That lane change was not finished — it still counts as an attempt.',
+          'Ese cambio de carril no se terminó — igual cuenta como intento.');
+  }
+}
+
+/** Lane changes actually completed (abandoned attempts are graded, but don't count toward the drill). */
+const completedCount = () => state.maneuvers.filter((m) => !m.aborted).length;
+
+// ---------------------------------------------------------------- objectives panel
+const OBJ_ROWS = [
+  { id: 'signal', en: 'Signal', es: 'Señalizar' },
+  { id: 'mirror', en: 'Mirror check', es: 'Revisar espejo' },
+  { id: 'blind', en: 'Blind-spot check', es: 'Revisar punto ciego' },
+  { id: 'move', en: 'Change lanes', es: 'Cambiar de carril' },
+];
+
+function objectiveState(m) {
+  if (!m) return {};
+  const since = (type, side) => tracker.events.some(
+    (e) => e.type === type && startOf(e) >= m.cueT && (side === undefined || e.side === side));
+  // Same rule as the grader: a signal only counts if it went on after the cue
+  // and is still on now (or was still on when the car started moving).
+  const signalled = () => {
+    const at = m.moveStartT ?? Infinity;
+    let cur = null;
+    for (const e of tracker.events) {
+      if (e.t > at) break;
+      if (e.side !== m.side) continue;
+      if (e.type === EV.SIGNAL_ON && e.t >= m.cueT) cur = e;
+      else if (e.type === EV.SIGNAL_OFF && cur) cur = null;
+    }
+    return !!cur;
+  };
+  return {
+    signal: signalled(),
+    mirror: since(EV.MIRROR, m.side),
+    blind: state.reducedMobility
+      ? (since(EV.MIRROR, m.side) || since(EV.BLIND_SPOT, m.side))
+      : since(EV.BLIND_SPOT, m.side),
+    move: m.moveStartT !== null,
+  };
+}
+
+function renderObjectives() {
+  const m = state.active;
+  const st = objectiveState(m);
+  const rows = OBJ_ROWS.map((r) => {
+    const done = !!st[r.id];
+    // Once the car is moving, anything still outstanding was skipped.
+    const missed = !done && st.move && r.id !== 'move';
+    const cls = done ? 'done' : missed ? 'missed' : '';
+    const glyph = done ? '✓' : missed ? '✕' : '';
+    const label = pick(r.en, r.es);
+    return `<div class="obj-row ${cls}"><span class="mark">${glyph}</span><span class="lbl">${label}</span></div>`;
+  }).join('');
+  $('objRows').innerHTML = rows;
+}
+
+// ---------------------------------------------------------------- input
+const keys = Object.create(null);
+window.addEventListener('keydown', (e) => {
+  keys[e.key.toLowerCase()] = true;
+  if (state.phase !== 'driving') return;
+  const t = performance.now() - state.startedAt;
+  if (e.key.toLowerCase() === 'q') tracker.setSignalFromKey('left', t);
+  if (e.key.toLowerCase() === 'e') tracker.setSignalFromKey('right', t);
+});
+window.addEventListener('keyup', (e) => { keys[e.key.toLowerCase()] = false; });
+
+window.addEventListener('resize', () => {
+  camera.aspect = window.innerWidth / window.innerHeight;
+  camera.updateProjectionMatrix();
+  renderer.setSize(window.innerWidth, window.innerHeight);
+});
+
+// ---------------------------------------------------------------- perception wiring
+let lastFrame = null;
+let lastRaw = null;
+
+function onPerceptionFrame(frame) {
+  lastFrame = frame;
+  paintReadouts(frame);
+  if (state.phase !== 'driving') return;
+
+  // The detector clocks from when the camera started; maneuvers clock from when
+  // the drill started. Grading windows compare the two, so they have to be the
+  // same clock — rebase here, at the single point where the streams meet.
+  frame.t = performance.now() - state.startedAt;
+  if (state.frames.length < 40000) state.frames.push(frame);
+  const events = tracker.update(frame);
+
+  for (const ev of events) {
+    if (ev.type === EV.EYES_OFF) {
+      coach('Eyes back on the road.', 'Vuelve la vista a la carretera.', true);
+    } else if (ev.type === EV.STALE_SIGNAL) {
+      coach('Your signal is still on — cancel it.', 'Tu señal sigue encendida — cancélala.');
+    } else if (ev.type === EV.SIGNAL_ON) {
+      coach(
+        ev.side === 'left' ? 'Left signal on.' : 'Right signal on.',
+        ev.side === 'left' ? 'Señal izquierda encendida.' : 'Señal derecha encendida.');
+    }
+  }
+  if (state.active) renderObjectives();
+}
+
+function paintReadouts(frame) {
+  const hands = $('roHands');
+  const head = $('roHead');
+  if (state.cvMode === CV_MODE.KEYBOARD) {
+    $('vHands').textContent = '—';
+    $('vHead').textContent = '—';
+    return;
+  }
+  $('vHands').textContent = frame.handsOnWheel ? pick('On wheel', 'En volante') : pick('Off', 'Fuera');
+  hands.classList.toggle('good', frame.handsOnWheel);
+  hands.classList.toggle('warn', !frame.handsOnWheel);
+
+  if (state.cvMode === CV_MODE.POSE_ONLY) {
+    $('vHead').textContent = pick('Limited', 'Limitado');
+    return;
+  }
+  const yaw = frame.yawDeg || 0;
+  const bs = (state.calibration && state.calibration.blindSpotDeg) || 45;
+  let label = pick('Forward', 'Al frente');
+  let good = true;
+  if (Math.abs(yaw) >= bs) {
+    label = yaw < 0 ? pick('Left shoulder', 'Hombro izq.') : pick('Right shoulder', 'Hombro der.');
+  } else if (Math.abs(yaw) >= 12) {
+    label = yaw < 0 ? pick('Left mirror', 'Espejo izq.') : pick('Right mirror', 'Espejo der.');
+  } else if ((frame.pitchDeg || 0) >= 8) {
+    label = pick('Rearview', 'Retrovisor');
+  } else {
+    good = false;
+  }
+  $('vHead').textContent = label;
+  head.classList.toggle('good', good);
+  head.classList.remove('warn');
+}
+
+function onRaw(raw) { lastRaw = raw; }
+
+// ---------------------------------------------------------------- self-view overlay
+function drawOverlay(canvas, raw, cal) {
+  const ctx = canvas.getContext('2d');
+  const w = canvas.width, h = canvas.height;
+  ctx.clearRect(0, 0, w, h);
+  if (camVideo.readyState >= 2) {
+    ctx.drawImage(camVideo, 0, 0, w, h);
+  }
+  const lm = raw && raw.poseRes && raw.poseRes.landmarks && raw.poseRes.landmarks[0];
+  if (!lm) return;
+
+  if (cal) {
+    // The wheel box, so the student can see where to hold their hands.
+    ctx.strokeStyle = 'rgba(29,78,216,0.85)';
+    ctx.lineWidth = 2;
+    ctx.setLineDash([6, 5]);
+    ctx.strokeRect(
+      (cal.wheelX - cal.zoneW) * w, (cal.wheelY - cal.zoneH) * h,
+      cal.zoneW * 2 * w, cal.zoneH * 2 * h,
+    );
+    ctx.setLineDash([]);
+  }
+
+  const pt = (i) => lm[i];
+  const bones = [
+    [LM.LEFT_SHOULDER, LM.RIGHT_SHOULDER],
+    [LM.LEFT_SHOULDER, LM.LEFT_ELBOW], [LM.LEFT_ELBOW, LM.LEFT_WRIST],
+    [LM.RIGHT_SHOULDER, LM.RIGHT_ELBOW], [LM.RIGHT_ELBOW, LM.RIGHT_WRIST],
+  ];
+  ctx.strokeStyle = 'rgba(245,158,11,0.95)';
+  ctx.lineWidth = 3;
+  for (const [a, b] of bones) {
+    const pa = pt(a), pb = pt(b);
+    if (!pa || !pb) continue;
+    ctx.beginPath();
+    ctx.moveTo(pa.x * w, pa.y * h);
+    ctx.lineTo(pb.x * w, pb.y * h);
+    ctx.stroke();
+  }
+  ctx.fillStyle = 'rgba(29,78,216,0.95)';
+  for (const i of [LM.LEFT_WRIST, LM.RIGHT_WRIST, LM.NOSE]) {
+    const p = pt(i);
+    if (!p) continue;
+    ctx.beginPath();
+    ctx.arc(p.x * w, p.y * h, 5, 0, Math.PI * 2);
+    ctx.fill();
+  }
+}
+
+// ---------------------------------------------------------------- calibration flow
+let calSession = null;
+
+async function runCalibration() {
+  state.phase = 'calibrating';
+  calSession = new CalibrationSession();
+  $('calOverlay').classList.add('show');
+  showCalStep();
+}
+
+function paintCalVisibility() {
+  const seen = !!(lastRaw && lastRaw.poseRes && lastRaw.poseRes.landmarks
+                  && lastRaw.poseRes.landmarks[0]);
+  const el = $('calSee');
+  el.classList.toggle('ok', seen);
+  $('calSeeTxt').textContent = seen
+    ? pick('We can see you', 'Te vemos')
+    : pick('Looking for you…', 'Buscándote…');
+}
+
+function showCalStep() {
+  const step = calSession.step;
+  if (!step) return;
+  $('calStepNum').textContent = pick(
+    `Step ${calSession.stepIndex + 1} of ${STEPS.length}`,
+    `Paso ${calSession.stepIndex + 1} de ${STEPS.length}`);
+  $('calTitle').textContent = pick(step.title_en, step.title_es);
+  $('calBody').textContent = pick(step.body_en, step.body_es);
+  $('calFill').style.width = '0%';
+  $('calFill').style.width = '0%';
+  $('btnCalNext').textContent = pick('Start', 'Comenzar');
+  $('btnCalNext').disabled = false;
+}
+
+$('btnCalNext').addEventListener('click', () => {
+  if (!calSession || !calSession.step) return;
+  $('btnCalNext').disabled = true;
+  $('btnCalNext').textContent = pick('Hold still…', 'Quédate quieto…');
+  calSession.begin(performance.now());
+});
+
+$('btnCalSkip').addEventListener('click', () => {
+  finishCalibration(null);
+});
+
+function tickCalibration(now) {
+  if (!calSession || !calSession.collecting) return;
+  const done = calSession.observe({ poseRes: lastRaw && lastRaw.poseRes, faceRes: lastRaw && lastRaw.faceRes, t: now });
+  $('calFill').style.width = Math.round(calSession.progress(now) * 100) + '%';
+
+  // The hold can run out while the student is out of frame or in the dark. Say
+  // so, and keep collecting, so the step finishes the moment they're visible —
+  // rather than sitting on a full bar that never advances.
+  if (calSession.stalled(now)) {
+    const id = calSession.step ? calSession.step.id : '';
+    const seen = !!(lastRaw && lastRaw.poseRes && lastRaw.poseRes.landmarks
+                    && lastRaw.poseRes.landmarks[0]);
+    let en, es;
+    if (!seen) {
+      en = 'We cannot see you yet. Get your head and shoulders into the picture, with light in front of you.';
+      es = 'Todavía no te vemos. Pon tu cabeza y hombros en la imagen, con luz de frente.';
+    } else if (id === 'wheel') {
+      en = 'Raise both hands to where a wheel would be — up in front of your chest, about shoulder-width apart.';
+      es = 'Sube ambas manos donde estaría el volante — frente a tu pecho, separadas al ancho de tus hombros.';
+    } else if (id === 'shoulder') {
+      en = 'Turn your head further — far enough that you would actually see the lane beside you.';
+      es = 'Gira más la cabeza — lo suficiente para ver de verdad el carril de al lado.';
+    } else {
+      en = 'Hold still and look straight at the screen for a moment.';
+      es = 'Quédate quieto y mira al frente a la pantalla un momento.';
+    }
+    $('calBody').textContent = pick(en, es);
+    $('btnCalNext').textContent = pick('Waiting for you…', 'Esperándote…');
+  }
+
+  if (done) {
+    if (calSession.done) {
+      const cal = calSession.finish();
+      finishCalibration(cal.ok ? cal : null);
+    } else {
+      showCalStep();
+    }
+    return;
+  }
+}
+
+function finishCalibration(cal) {
+  $('calOverlay').classList.remove('show');
+  calSession = null;
+  if (cal) {
+    state.calibration = cal;
+    detector.setCalibration(cal);
+    saveCalibration(cal);
+    if (cal.suggestReducedMobility) {
+      state.reducedMobility = true;
+      coach(
+        'We noticed a limited head turn, so we switched on reduced-mobility mode. You can change it on your report.',
+        'Notamos un giro de cabeza limitado, así que activamos el modo de movilidad reducida. Puedes cambiarlo en tu reporte.');
+    }
+  } else if (!state.calibration) {
+    // Without a neutral pose there is no reference to measure against: head
+    // angles are absolute instead of relative, and the wheel box is unknown.
+    // Grading that would be inventing results, so the run drops to keyboard
+    // mode and every camera check is honestly marked "not measured".
+    detector.stop();
+    noteMode(CV_MODE.KEYBOARD);
+    updateCamChrome();
+    coach('Setup skipped — driving with the keyboard instead.',
+          'Configuración omitida — conducirás con el teclado.');
+  }
+  startDrill();
+}
+
+// ---------------------------------------------------------------- drill lifecycle
+function startDrill() {
+  resetWorld();
+  tracker = new GestureTracker(
+    state.calibration ? { blindSpotDeg: state.calibration.blindSpotDeg } : {});
+  state.frames = [];
+  state.maneuvers = [];
+  state.active = null;
+  state.attempts = 0;
+  state.gradeMode = state.cvMode;
+  state.collisions = 0;
+  state.speedViolations = 0;
+  state.wasSpeeding = false;
+  state.submitted = false;
+  state.startedAt = performance.now();
+  state.nextCueAt = 4000;
+  guideKey = null;
+  state.phase = 'driving';
+  $('boot').style.display = 'none';
+  updateCamChrome();
+  coach(
+    state.cvMode === CV_MODE.KEYBOARD
+      ? 'Use A and D to steer, Q and E to signal.'
+      : 'Hands up at 9 and 3. Tilt to steer. Speed is automatic — traffic ahead keeps its distance.',
+    state.cvMode === CV_MODE.KEYBOARD
+      ? 'Usa A y D para girar, Q y E para señalizar.'
+      : 'Manos arriba en 9 y 3. Inclina para girar. La velocidad es automática — el tráfico de adelante mantiene la distancia.');
+}
+
+function endDrill() {
+  state.phase = 'done';
+  tracker.finish(performance.now() - state.startedAt);
+  $('cue').classList.remove('show');
+  $('objectives').classList.remove('show');
+
+  const result = gradeSession({
+    drillId: 'lane_changes',
+    maneuvers: state.maneuvers,
+    events: tracker.events,
+    frames: state.frames,
+    cvMode: state.gradeMode,
+    reducedMobility: state.reducedMobility,
+    collisions: state.collisions,
+    speedViolations: state.speedViolations,
+    durationSec: (performance.now() - state.startedAt) / 1000,
+  });
+  renderReport(result);
+  submitResult(result);
+}
+
+// ---------------------------------------------------------------- report card
+function renderReport(result) {
+  if (result.incomplete) {
+    // No lane change was attempted, so there is nothing to score. Showing a
+    // percentage here — even 0% — would read as a grade.
+    $('repEyebrow').textContent = pick('Drill incomplete', 'Ejercicio incompleto');
+    $('repScore').textContent = pick('Incomplete', 'Incompleto');
+    $('repSub').textContent = pick(
+      'No lane change was attempted, so this run has no score. Drive again and try at least one.',
+      'No se intentó ningún cambio de carril, así que esta ronda no tiene puntaje. Conduce otra vez e intenta al menos uno.');
+  } else {
+    $('repEyebrow').textContent = pick('Drill complete', 'Ejercicio completo');
+    $('repScore').textContent = result.percent === null ? '—' : result.percent + '%';
+    const aborted = result.maneuversAborted || 0;
+    const completed = result.maneuversTotal - aborted;
+    $('repSub').textContent = pick(
+      `${result.score} of ${result.maxScore} points · ${result.maneuversClean} of ${completed} lane changes clean`
+        + (aborted ? ` · ${aborted} abandoned` : ''),
+      `${result.score} de ${result.maxScore} puntos · ${result.maneuversClean} de ${completed} cambios limpios`
+        + (aborted ? ` · ${aborted} abandonado${aborted === 1 ? '' : 's'}` : ''));
+  }
+
+  if (result.focus) {
+    $('repFocus').style.display = '';
+    $('repFocusH').textContent = pick(result.focus.label_en, result.focus.label_es);
+    $('repFocusD').textContent = pick(result.focus.detail_en, result.focus.detail_es);
+  } else {
+    $('repFocus').style.display = 'none';
+  }
+
+  if (result.naCount > 0) {
+    $('repNaNote').style.display = '';
+    $('repNaNote').textContent = pick(
+      `${result.naCount} checks could not be measured this run, so they were left out of your score entirely — they were not counted against you.`,
+      `${result.naCount} revisiones no se pudieron medir en esta ronda, así que quedaron fuera de tu puntaje — no contaron en tu contra.`);
+  } else {
+    $('repNaNote').style.display = 'none';
+  }
+
+  $('repManeuvers').innerHTML = result.maneuvers.map(renderManeuver).join('');
+  $('repSession').innerHTML = result.sessionChecks.length
+    ? `<div class="man-block"><div class="man-head"><span class="man-name">${
+        pick('Across the whole drive', 'En todo el recorrido')}</span></div>${
+        result.sessionChecks.map(renderCheck).join('')}</div>`
+    : '';
+
+  // Only offer the mode to someone whose shoulder check actually failed —
+  // dangling it in front of everyone turns an accessibility affordance into a
+  // shortcut.
+  const struggled = result.maneuvers.some((m) =>
+    m.checks.some((c) => c.id === 'blind_spot_check' && c.status === 'fail'));
+  $('repReducedRow').style.display = (struggled || state.reducedMobility) ? '' : 'none';
+  $('repReduced').checked = state.reducedMobility;
+
+  $('reportOverlay').classList.add('show');
+}
+
+function renderManeuver(m) {
+  const name = m.side === 'left'
+    ? pick('Lane change — left', 'Cambio de carril — izquierda')
+    : pick('Lane change — right', 'Cambio de carril — derecha');
+  const tag = m.aborted
+    ? pick(`Abandoned · ${m.failed} missed`, `Abandonado · ${m.failed} fallos`)
+    : m.clean ? pick('Clean', 'Limpio') : pick(`${m.failed} missed`, `${m.failed} fallos`);
+  return `<div class="man-block">
+    <div class="man-head">
+      <span class="man-name">${name}</span>
+      <span class="man-tag mono-label ${m.clean ? 'clean' : ''}">${tag}</span>
+    </div>
+    ${renderTimeline(m)}
+    ${m.checks.map(renderCheck).join('')}
+  </div>`;
+}
+
+function renderTimeline(m) {
+  const t = m.timeline;
+  const pctOf = (v) => (v === null || v === undefined ? null : Math.max(0, Math.min(100, v * 100)));
+  const marks = [
+    { at: pctOf(t.signal), cap: pick('Signal', 'Señal') },
+    { at: pctOf(t.mirror), cap: pick('Mirror', 'Espejo') },
+    { at: pctOf(t.blindSpot), cap: pick('Shoulder', 'Hombro') },
+  ];
+  const moveStart = pctOf(t.moveStart) ?? 0;
+  const moveEnd = pctOf(t.moveEnd) ?? 100;
+  const missing = marks.filter((x) => x.at === null).length;
+
+  const pins = marks.filter((x) => x.at !== null).map((x) => {
+    const late = x.at > moveStart;
+    return `<span class="mark ${late ? 'late' : ''}" style="left:${x.at}%">
+      <span class="pin"></span><span class="cap">${x.cap}</span></span>`;
+  }).join('');
+
+  return `<div class="timeline">
+    <span class="track"></span>
+    <span class="move" style="left:${moveStart}%;width:${Math.max(2, moveEnd - moveStart)}%"></span>
+    ${pins}
+    <span class="mark" style="left:${moveStart}%"><span class="pin"></span><span class="cap">${pick('Move', 'Mover')}</span></span>
+    ${missing ? `<span class="missing">${pick(`${missing} never happened`, `${missing} nunca ocurrió`)}</span>` : ''}
+  </div>`;
+}
+
+function renderCheck(c) {
+  const glyph = c.status === 'pass' ? '✓' : c.status === 'fail' ? '✕' : '–';
+  const pts = c.status === 'na'
+    ? (c.notAttempted ? pick('not attempted', 'no intentado') : pick('not measured', 'no medido'))
+    : `${c.status === 'pass' ? c.points : 0}/${c.points}`;
+  return `<div class="check-row ${c.status}">
+    <span class="mark">${glyph}</span>
+    <span class="body">
+      <span class="lbl">${pick(c.label_en, c.label_es)}</span>
+      ${c.detail_en ? `<span class="det">${pick(c.detail_en, c.detail_es)}</span>` : ''}
+    </span>
+    <span class="pts mono-label">${pts}</span>
+  </div>`;
+}
+
+async function submitResult(result) {
+  if (state.submitted) return;
+  state.submitted = true;
+  const note = $('repSaveNote');
+  try {
+    const res = await window.APEX_API.submitPractice(toSubmission(result));
+    note.textContent = pick(
+      `Saved to your account. +${res.xp_awarded} XP.`,
+      `Guardado en tu cuenta. +${res.xp_awarded} XP.`);
+  } catch (err) {
+    // A failed save must never look like a failed drill.
+    note.textContent = err && err.status === 402
+      ? pick('Practice drills come with the course — sign in to your course to save results.',
+             'Los ejercicios vienen con el curso — inicia sesión en tu curso para guardar resultados.')
+      : pick('Could not save this run — your score above is still accurate.',
+             'No se pudo guardar esta ronda — tu puntaje arriba sigue siendo correcto.');
+  }
+}
+
+$('btnAgain').addEventListener('click', () => {
+  $('reportOverlay').classList.remove('show');
+  startDrill();
+});
+$('repReduced').addEventListener('change', (e) => {
+  state.reducedMobility = e.target.checked;
+});
+
+// ---------------------------------------------------------------- camera chrome
+let camProblem = null;   // {en, es} — persists until the camera actually works
+
+function describeCameraProblem(kind, err) {
+  const name = (err && err.name) || '';
+  if (kind === 'models') {
+    return {
+      en: 'The tracking models could not load — check your connection, then press Camera on.',
+      es: 'No se pudieron cargar los modelos — revisa tu conexión y presiona Encender cámara.',
+    };
+  }
+  if (kind === 'face_model') {
+    return {
+      en: 'Head tracking could not start, so mirror and blind-spot checks will not be graded.',
+      es: 'El seguimiento de cabeza no pudo iniciar, así que no se evaluarán espejos ni punto ciego.',
+    };
+  }
+  if (!window.isSecureContext) {
+    // The commonest real-world cause: opened over a LAN address instead of
+    // localhost. Browsers refuse the camera outright and never prompt.
+    return {
+      en: 'Your browser only allows the camera on a secure address. Open this page at localhost or over https.',
+      es: 'Tu navegador solo permite la cámara en una dirección segura. Abre esta página en localhost o por https.',
+    };
+  }
+  if (name === 'NotAllowedError' || name === 'SecurityError') {
+    return {
+      en: 'The camera was blocked. Click the camera icon in your address bar, allow access, then press Camera on.',
+      es: 'La cámara fue bloqueada. Haz clic en el icono de cámara en la barra de direcciones, permite el acceso y presiona Encender cámara.',
+    };
+  }
+  if (name === 'NotFoundError' || name === 'OverconstrainedError') {
+    return {
+      en: 'No camera was found on this device. The drill still works with the keyboard.',
+      es: 'No se encontró cámara en este dispositivo. El ejercicio funciona con el teclado.',
+    };
+  }
+  if (name === 'NotReadableError' || name === 'AbortError') {
+    return {
+      en: 'Another app is using your camera. Close it, then press Camera on.',
+      es: 'Otra aplicación está usando tu cámara. Ciérrala y presiona Encender cámara.',
+    };
+  }
+  return {
+    en: 'The camera could not start' + (name ? ' (' + name + ').' : '.') + ' The drill still works with the keyboard.',
+    es: 'La cámara no pudo iniciar' + (name ? ' (' + name + ').' : '.') + ' El ejercicio funciona con el teclado.',
+  };
+}
+
+function updateCamChrome() {
+  const live = state.cvMode !== CV_MODE.KEYBOARD;
+  if (live && state.cvMode === CV_MODE.FULL) camProblem = null;
+  $('camDot').classList.toggle('live', live);
+  $('camOffNote').style.display = live ? 'none' : '';
+  if (!live) {
+    $('camOffNote').textContent = camProblem
+      ? pick(camProblem.en, camProblem.es)
+      : pick('Camera off — driving with the keyboard.', 'Cámara apagada — conduciendo con el teclado.');
+  }
+  $('camOverlay').style.display = live ? '' : 'none';
+  $('camFrame').classList.toggle('is-off', !live);
+  $('camMode').textContent = state.cvMode === CV_MODE.FULL
+    ? pick('On-device · full tracking', 'En el dispositivo · seguimiento completo')
+    : state.cvMode === CV_MODE.POSE_ONLY
+      ? pick('On-device · body only', 'En el dispositivo · solo cuerpo')
+      : pick('Camera off', 'Cámara apagada');
+  $('btnRecal').disabled = !live;
+  $('btnCamOff').textContent = live ? pick('Camera off', 'Apagar cámara') : pick('Camera on', 'Encender cámara');
+}
+
+$('btnCamOff').addEventListener('click', async () => {
+  if (state.cvMode !== CV_MODE.KEYBOARD) {
+    detector.stop();
+    noteMode(CV_MODE.KEYBOARD);
+    updateCamChrome();
+    coach('Camera off. Steering moved to the keyboard.', 'Cámara apagada. Dirección en el teclado.');
+  } else {
+    await bootCamera();
+  }
+});
+
+$('btnCamSize').addEventListener('click', () => {
+  const compact = $('camPanel').classList.toggle('compact');
+  $('btnCamSize').textContent = compact ? pick('Bigger', 'Agrandar') : pick('Smaller', 'Reducir');
+});
+
+$('btnRecal').addEventListener('click', () => {
+  clearCalibration();
+  state.calibration = null;
+  detector.setCalibration(null);
+  runCalibration();
+});
+
+// Stop the camera on any way out of the page — a track left running is a
+// camera light left on.
+function hardStop() { try { detector.stop(); } catch (_) {} }
+window.addEventListener('beforeunload', hardStop);
+window.addEventListener('pagehide', hardStop);
+document.addEventListener('visibilitychange', () => {
+  if (document.visibilityState === 'hidden' && state.phase === 'done') hardStop();
+});
+
+// ---------------------------------------------------------------- boot
+$('btnAllowCam').addEventListener('click', async () => {
+  $('introOverlay').classList.remove('show');
+  $('boot').style.display = '';
+  await bootCamera();
+});
+
+$('btnNoCam').addEventListener('click', () => {
+  $('introOverlay').classList.remove('show');
+  state.cvMode = CV_MODE.KEYBOARD;
+  updateCamChrome();
+  startDrill();
+});
+
+async function bootCamera() {
+  $('bootLabel').textContent = pick('Loading the tracking models…', 'Cargando los modelos…');
+  const saved = loadCalibration();
+  const mode = await detector.start({
+    video: camVideo,
+    onFrame: onPerceptionFrame,
+    onRaw,
+    onError: (what, err) => {
+      camProblem = describeCameraProblem(what, err);
+      updateCamChrome();
+      coach(camProblem.en, camProblem.es, true);
+    },
+    calibration: saved,
+  });
+  noteMode(mode === MODE.FULL ? CV_MODE.FULL
+    : mode === MODE.POSE_ONLY ? CV_MODE.POSE_ONLY : CV_MODE.KEYBOARD);
+  state.calibration = saved;
+  updateCamChrome();
+  $('boot').style.display = 'none';
+
+  // Re-enabling the camera mid-drill restores steering without restarting the
+  // run. The grading floor already recorded the gap, so nothing is credited
+  // for the stretch we could not see.
+  if (state.phase === 'driving') return;
+
+  if (state.cvMode === CV_MODE.KEYBOARD) { startDrill(); return; }
+  if (!saved) { runCalibration(); return; }
+  startDrill();
+}
+
+// ---------------------------------------------------------------- main loop
+let prevT = performance.now();
+
+function frame() {
+  requestAnimationFrame(frame);
+  const now = performance.now();
+  const dt = Math.min(0.05, (now - prevT) / 1000);
+  prevT = now;
+
+  if (state.cvMode !== CV_MODE.KEYBOARD) {
+    drawOverlay($('camOverlay'), lastRaw, state.calibration);
+    if (state.phase === 'calibrating') {
+      drawOverlay($('calOverlayCanvas'), lastRaw, null);
+      paintCalVisibility();
+      tickCalibration(now);
+    }
+  }
+
+  if (now > coachUntil) $('coach').classList.remove('show');
+
+  if (state.phase === 'driving') {
+    stepDriving(dt, now - state.startedAt);
+    updateGuide();
+    updateFrameBadge();
+    $('guide').style.display = '';
+  } else {
+    $('guide').style.display = 'none';
+  }
+
+  renderer.render(scene, camera);
+}
+
+function stepDriving(dt, t) {
+  // ---- steering: hands if we have them, keyboard otherwise ----
+  let steerInput = 0;
+  if (state.cvMode !== CV_MODE.KEYBOARD && lastFrame && state.calibration) {
+    steerInput = Detector.steerInput(lastFrame.wheelAngleDeg);
+    if (!lastFrame.handsOnWheel && t - state.lastHandsWarn > 6000) {
+      state.lastHandsWarn = t;
+      coach('Both hands on the wheel.', 'Ambas manos en el volante.', true);
+    }
+  }
+  if (keys['a'] || keys['arrowleft']) steerInput = -1;
+  if (keys['d'] || keys['arrowright']) steerInput = 1;
+  car.steer = car.steer * 0.7 + steerInput * 0.3;
+
+  // ---- speed ----
+  if (keys['w'] || keys['arrowup']) car.speedMph = Math.min(52, car.speedMph + 14 * dt);
+  else if (keys['s'] || keys['arrowdown']) car.speedMph = Math.max(0, car.speedMph - 26 * dt);
+  else car.speedMph += (CRUISE_MPH - car.speedMph) * Math.min(1, dt * 0.8);
+
+  const speeding = car.speedMph > SPEED_LIMIT_MPH + 1;
+  if (speeding && !state.wasSpeeding) {
+    state.speedViolations++;
+    coach('Over the speed limit.', 'Sobre el límite de velocidad.', true);
+  }
+  state.wasSpeeding = speeding;
+
+  // ---- motion ----
+  const ms = car.speedMph * MPH_TO_MS;
+  car.heading += car.steer * dt * 0.9 * Math.min(1, ms / 8);
+  car.heading *= 0.94;                       // self-centring, like real caster
+  car.heading = Math.max(-0.4, Math.min(0.4, car.heading));
+  car.x += Math.sin(car.heading) * ms * dt;
+  car.z -= Math.cos(car.heading) * ms * dt;
+  const edge = LANE_W * 1.5 + 0.4;
+  car.x = Math.max(-edge, Math.min(edge, car.x));
+
+  camera.position.set(car.x, 1.35, car.z);
+  camera.rotation.set(0, car.heading, 0);
+  // Ground and road are finite planes; slide them along so the student never
+  // drives off the end of the world.
+  ground.position.z = car.z - 400;
+  road.position.z = car.z - 400;
+
+  // ---- recycle scenery ----
+  for (const m of marks) if (m.position.z > car.z + 12) m.position.z -= 7 * 120;
+  for (const p of posts) if (p.position.z > car.z + 12) p.position.z -= 14 * 60;
+
+  // ---- lane, continuously — not only when a cued maneuver closes ----
+  car.lane = laneOfX(car.x, car.lane, trafficCfg);
+
+  // ---- traffic ----
+  // AI cars keep a safe gap behind anything in their lane (the student
+  // included), never spawn into occupied space, and pace ahead of the student
+  // so a camera driver — who has no brake — is never forced into a car. Only
+  // contacts the student caused come back from stepTraffic.
+  const { collisions } = stepTraffic(traffic,
+    { x: car.x, prevX: car.prevX, speedMph: car.speedMph }, dt, trafficCfg);
+  car.prevX = car.x;
+  for (const hit of collisions) {
+    state.collisions++;
+    if (hit.car.hazard) {
+      coach('Collision — that car was in your blind spot.',
+            'Colisión — ese carro estaba en tu punto ciego.', true);
+    } else if (hit.cause === 'rear_end') {
+      coach('Collision — you ran into the car ahead. Ease off the speed.',
+            'Colisión — chocaste con el carro de adelante. Baja la velocidad.', true);
+    } else {
+      coach('Collision — you moved into a car beside you.',
+            'Colisión — te metiste en un carro a tu lado.', true);
+    }
+    clearAfterContact(hit.car, traffic, trafficCfg);
+  }
+  traffic.forEach((t, i) => {
+    trafficMeshes[i].position.set(LANES[t.lane], 0, car.z + t.dz);
+  });
+
+  // ---- maneuver scheduling + detection ----
+  if (!state.active && completedCount() < DRILL_MANEUVERS
+      && state.attempts < MAX_ATTEMPTS && t > state.nextCueAt) {
+    openManeuver(t);
+  }
+  if (state.active) {
+    const m = state.active;
+    const fromCentre = LANES[m.fromLane];
+    const targetCentre = LANES[m.targetLane];
+    const offset = car.x - fromCentre;
+    const towardTarget = m.side === 'left' ? -offset : offset;
+
+    if (m.driftT === null && towardTarget > 0.5) m.driftT = t;
+    if (m.moveStartT === null && towardTarget > 0.7) {
+      m.moveStartT = t;
+      renderObjectives();
+    }
+    // Ended up in a lane that is neither where they started nor where they
+    // were asked to go: that is an attempt, made the wrong way.
+    if (car.lane !== m.fromLane && car.lane !== m.targetLane) {
+      if (m.moveStartT === null) m.moveStartT = m.driftT ?? t;
+      closeManeuver(t, true);
+      state.nextCueAt = t + 6000;
+    }
+  }
+  if (state.active) {
+    const m = state.active;
+    const targetCentre = LANES[m.targetLane];
+    if (m.moveStartT !== null && Math.abs(car.x - targetCentre) < 0.5) {
+      m.settledSince = m.settledSince ?? t;
+      if (t - m.settledSince > 400) {
+        m.moveEndT = t;
+        closeManeuver(t, false);
+        state.nextCueAt = t + CUE_GAP_MS;
+      }
+    } else {
+      m.settledSince = null;
+    }
+    if (t - m.cueT > MANEUVER_TIMEOUT_MS) {
+      closeManeuver(t, true);
+      state.nextCueAt = t + 6000;
+    }
+  }
+
+  // Finish on the target count, or when the student has declined enough cues
+  // that continuing to ask is just nagging.
+  if (!state.active
+      && (completedCount() >= DRILL_MANEUVERS || state.attempts >= MAX_ATTEMPTS)) {
+    endDrill();
+  }
+
+  // ---- instruments ----
+  $('vSpeed').textContent = Math.round(car.speedMph);
+  $('speedInst').classList.toggle('over', speeding);
+  const sig = tracker.signal;
+  $('sigLeft').classList.toggle('on', sig === 'left');
+  $('sigRight').classList.toggle('on', sig === 'right');
+  const pctSteer = Math.max(-50, Math.min(50, car.steer * 50));
+  const fill = $('wheelFill');
+  fill.style.left = (pctSteer < 0 ? 50 + pctSteer : 50) + '%';
+  fill.style.width = Math.abs(pctSteer) + '%';
+  $('wheelGauge').classList.toggle('loose',
+    state.cvMode !== CV_MODE.KEYBOARD && lastFrame && !lastFrame.handsOnWheel);
+}
+
+$('boot').style.display = 'none';
+frame();
+</script>
+</body>
+</html>

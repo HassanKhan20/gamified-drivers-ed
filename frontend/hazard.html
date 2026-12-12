@@ -70,11 +70,11 @@
     color: white; padding: 24px; border-radius: 16px; margin-top: 16px;
     display: flex; gap: 24px; align-items: center; flex-wrap: wrap;
   }
-  .score-num { font-family: 'Inter', system-ui, sans-serif; font-size: 48px; font-weight: 800; line-height: 1; }
+  .score-num{ font-family: var(--font-display); font-size: 48px; font-weight: 800; line-height: 1; }
   .score-label { font-size: 12px; color: rgba(255,255,255,0.6); font-weight: 700; text-transform: uppercase; letter-spacing: 0.08em; }
   .score-stat { display: flex; flex-direction: column; gap: 2px; }
 
-  .lesson-title { font-family: 'Inter', system-ui, sans-serif; font-size: 28px; font-weight: 700; margin: 6px 0; letter-spacing: -0.02em; }
+  .lesson-title{ font-family: var(--font-display); font-size: 28px; font-weight: 700; margin: 6px 0; letter-spacing: -0.02em; }
   .lesson-sub { color: var(--ink-500); font-size: 14px; margin: 0 0 24px; }
 
   .toast {
@@ -320,8 +320,8 @@
             <div class="score-label">XP earned</div>
           </div>
           <div class="score-stat">
-            <div class="score-num" id="rankNum">Top 12%</div>
-            <div class="score-label">Of new drivers</div>
+            <div class="score-num" id="rankNum">0</div>
+            <div class="score-label">Hazards missed</div>
           </div>
           <div style="flex: 1; min-width: 140px; text-align: right;">
             <a href="roadmap.html" class="btn btn-primary">Back to path →</a>
@@ -430,7 +430,7 @@
     document.getElementById('scoreNum').textContent = score + '/' + TOTAL;
     document.getElementById('xpEarned').textContent = '+' + xp;
     document.getElementById('rankNum').textContent =
-      score === TOTAL ? 'Top 12%' : score >= 4 ? 'Top 30%' : score >= 3 ? 'Top 55%' : 'Below avg';
+      String(TOTAL - score);
 
     // Build reveal grid
     let html = '';

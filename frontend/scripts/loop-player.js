@@ -182,6 +182,10 @@
       setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintDefensive : '';
     }
 
+    function recordGraded(key, choice) {
+      if (key && /:e?\d+$/.test(key) && window.APEX_API && APEX_API.recordAnswer) APEX_API.recordAnswer(key, choice);
+    }
+
     function renderChoiceQuestion(q, options, correct, whyFor, kickerLabel, kickerClass, key) {
       kicker.className = 'lp-kicker ' + kickerClass; kicker.textContent = kickerLabel;
       var prior = answered[idx];
@@ -199,7 +203,7 @@
           if (!right) buttons[correct].classList.add('right');
           var fb = card.querySelector('#lpFb'); fb.className = 'lp-fb show ' + (right ? 'good' : 'bad');
           fb.innerHTML = (right ? '✓ ' : '✗ ') + esc(whyFor(i));
-          if (key) onAttempt(key, right); setNext(true, L.cont);
+          if (key) onAttempt(key, right); recordGraded(key, i); setNext(true, L.cont);
         };
       });
       setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintPick : '';
@@ -228,7 +232,7 @@
           if (!right) buttons[b.q.correct].classList.add('right');
           var fb = card.querySelector('#lpFb'); fb.className = 'lp-fb show ' + (right ? 'good' : 'bad');
           fb.innerHTML = right ? L.correctMark : ('✗ ' + esc(b.q.why || ''));
-          onAttempt(b.key, right); setNext(true);
+          onAttempt(b.key, right); recordGraded(b.key, i); setNext(true);
         };
       });
       setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintPick : '';

@@ -23,7 +23,9 @@ export async function startTimer(lessonId) {
     postIv: null,
   };
   const onInput = () => { _state.lastInputAt = Date.now(); maybeResume(); };
-  const inputEvents = ['keydown', 'pointerdown', 'pointermove', 'wheel', 'scroll'];
+  // Deliberate input only. 'pointermove' was dropped: a jiggling mouse (or a
+  // mouse-jiggler device) is not evidence the student is reading.
+  const inputEvents = ['keydown', 'pointerdown', 'wheel', 'scroll', 'touchstart'];
   inputEvents.forEach(ev => window.addEventListener(ev, onInput, { passive: true }));
   document.addEventListener('visibilitychange', onVisibilityChange);
   window.addEventListener('blur', onBlur);
@@ -40,6 +42,9 @@ export async function startTimer(lessonId) {
     window.removeEventListener('beforeunload', flush);
   };
 }
+
+/** Push any pending active seconds now (e.g. before completing a chapter). */
+export function flushNow() { return flush(); }
 
 export function stopTimer() {
   if (!_state) return;
@@ -100,10 +105,16 @@ async function flush() {
       credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ lesson_id: _state.lessonId, seconds, signals: [] }),
+      keepalive: true,  // lets the final flush survive page unload
     });
     if (!r.ok) {
-      // Server rejected; carry the seconds forward for retry next interval.
-      _state.pendingSeconds += seconds;
+      // Retry only transient failures. A 4xx (unknown/locked chapter, not
+      // entitled, locked out) will never be accepted, so carrying the seconds
+      // forward would just grow a phantom balance.
+      if (r.status === 429 || r.status >= 500) _state.pendingSeconds += seconds;
+    } else {
+      const body = await r.json().catch(() => null);
+      if (body) document.dispatchEvent(new CustomEvent('apex:timer-credited', { detail: body }));
     }
   } catch (_) {
     // Network drop; carry the seconds forward for retry next interval.

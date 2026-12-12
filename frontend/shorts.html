@@ -11,6 +11,18 @@
 <style>
   body { padding: 0; margin: 0; overflow: hidden; }
 
+  /* Beta banner — pinned to the very top of the feed viewport so users know
+     shorts are optional practice, not part of the required TDLR hours. */
+  .beta-strip {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 60;
+    background: rgba(245,158,11,0.95); color: #0d1117;
+    font-family: 'Inter', system-ui, sans-serif; font-size: 11px;
+    letter-spacing: 0.12em; text-transform: uppercase; font-weight: 700;
+    text-align: center; padding: 6px 12px;
+    box-shadow: 0 1px 6px rgba(0,0,0,0.25);
+  }
+  .beta-strip b { font-weight: 800; }
+
   /* Vertical scroll-snap container — fills viewport, no horizontal overflow */
   .feed {
     position: fixed; inset: 0;
@@ -42,9 +54,9 @@
   }
   .progress > .bar { height: 100%; width: 0; background: var(--signal-soft); transition: width 0.1s linear; }
 
-  /* Top-left close + module tag */
+  /* Top-left close + module tag — pushed down so the beta strip stays visible */
   .top-row {
-    position: absolute; top: 16px; left: 16px; right: 16px; z-index: 12;
+    position: absolute; top: 42px; left: 16px; right: 16px; z-index: 12;
     display: flex; justify-content: space-between; align-items: center; gap: 10px;
   }
   .pill-light {
@@ -86,8 +98,8 @@
     color: var(--signal-soft); letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700;
     margin-bottom: 8px;
   }
-  .bottom h2 {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 28px; font-weight: 800;
+  .bottom h2{
+    font-family: var(--font-display); font-size: 28px; font-weight: 800;
     margin: 0 0 10px; letter-spacing: -0.02em;
     text-shadow: 0 2px 24px rgba(0,0,0,0.6);
   }
@@ -147,7 +159,7 @@
     padding: 28px 24px; max-width: 460px; width: 100%;
     box-shadow: var(--shadow-lg);
   }
-  .quiz-card h3 { font-family: 'Inter', system-ui, sans-serif; font-size: 19px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.015em; }
+  .quiz-card h3{ font-family: var(--font-display); font-size: 19px; font-weight: 700; margin: 0 0 14px; letter-spacing: -0.015em; }
   .quiz-opts { display: flex; flex-direction: column; gap: 8px; }
   .quiz-opt {
     padding: 13px 16px; border-radius: 10px;
@@ -169,7 +181,7 @@
     background: linear-gradient(180deg, #1a2230 0%, #0d1117 100%);
     color: #ffffff;
   }
-  .end-card h2 { font-family: 'Inter', system-ui, sans-serif; font-size: 28px; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
+  .end-card h2{ font-family: var(--font-display); font-size: 28px; font-weight: 800; margin: 0; letter-spacing: -0.02em; }
   .end-card p { color: rgba(255,255,255,0.7); margin: 0; max-width: 360px; line-height: 1.5; }
   .end-card a {
     display: inline-flex; align-items: center; gap: 6px;
@@ -192,11 +204,17 @@
     font-family: 'Inter', system-ui, sans-serif; letter-spacing: 0.10em; font-weight: 700;
     color: #ffffff;
   }
-  .end-progress .num { font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 800; color: var(--signal); }
+  .end-progress .num{ font-family: var(--font-display); font-size: 22px; font-weight: 800; color: var(--signal); }
   .end-progress .lbl { font-size: 11px; color: rgba(255,255,255,0.6); text-transform: uppercase; }
 </style>
 </head>
 <body>
+
+<div class="beta-strip"
+     data-en="🧪 <b>Beta</b> — optional practice, does not count toward the 32 TDLR hours."
+     data-es="🧪 <b>Beta</b> — práctica opcional, no cuenta para las 32 horas TDLR.">
+  🧪 <b>Beta</b> — optional practice, does not count toward the 32 TDLR hours.
+</div>
 
 <div class="feed" id="feed"></div>
 
@@ -465,7 +483,7 @@
   const SHORTS_FILTERED = topicObj
     ? topicShortIds.map(id => window.APEX_SHORTS_BY_ID && window.APEX_SHORTS_BY_ID[id]).filter(Boolean)
     : APEX_SHORTS; // legacy fallback only — every entry point should pass ?topic
-  const RETURN_HREF = topicObj ? ('topic.html?id=' + encodeURIComponent(topicObj.id)) : 'roadmap.html';
+  const RETURN_HREF = 'dashboard.html';
 
   // Empty playlist guard — bounce back to topic page so the user isn't stuck on a black screen.
   if (topicObj && SHORTS_FILTERED.length === 0) {
@@ -505,7 +523,7 @@
       <div class="progress"><div class="bar"></div></div>
       <div class="top-row">
         <a class="icon-btn" href="${RETURN_HREF}" title="Close" aria-label="Close">${svgIcon('x')}</a>
-        <span class="pill-light">${topicObj ? 'TOPIC ' + topicObj.id : 'M' + s.moduleNum} · ${TYPE_LABELS[s.type] || 'Tip'} · ${s.duration}s · ${i+1}/${SHORTS_FILTERED.length}</span>
+        <span class="pill-light">${(localStorage.getItem('apex_lang') === 'es') ? 'Repaso opcional · no cuenta para tus horas' : 'Optional review · does not count toward your hours'} · ${i+1}/${SHORTS_FILTERED.length}</span>
       </div>
       <div class="rail">
         <div class="stack ${isLiked ? 'liked' : ''}">

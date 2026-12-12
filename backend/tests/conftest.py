@@ -28,7 +28,39 @@ def client(tmp_path, monkeypatch):
     from fastapi.testclient import TestClient
     import importlib
     main_module = importlib.import_module("backend.main")
-    return TestClient(main_module.app)
+    # Deterministic server clock for the anti-forgery timer. Each read of the
+    # clock advances it by `clock.step` seconds (default 120 = a realistic gap
+    # between ticks); tests that prove forgery is blocked set step = 0.
+    timer_mod = importlib.import_module("backend.compliance.timer")
+    clock = FakeClock()
+    monkeypatch.setattr(timer_mod, "_now", clock)
+    tc = TestClient(main_module.app)
+    tc.clock = clock
+    return tc
+
+
+class FakeClock:
+    def __init__(self, start: float = 1_800_000_000.0, step: float = 120.0):
+        self.t = start
+        self.step = step
+
+    def __call__(self) -> float:
+        self.t += self.step
+        return self.t
+
+
+def credit_time(client, lesson_id: str, seconds: int) -> int:
+    """Tick realistic 120-second batches until `seconds` are credited. Returns total."""
+    total = 0
+    for _ in range(seconds // 30 + 5):
+        if total >= seconds:
+            break
+        r = client.post("/api/compliance/timer/tick", json={
+            "lesson_id": lesson_id, "seconds": min(120, seconds - total), "signals": [],
+        })
+        assert r.status_code == 200, r.text
+        total = r.json()["total_seconds"]
+    return total
 
 
 @pytest.fixture
@@ -63,3 +95,21 @@ def unpaid_client(client):
     })
     assert r.status_code == 200, r.text
     return client
+
+
+def pass_quiz(client, chapter_id: str) -> dict:
+    """Answer every graded question for a chapter correctly via the server."""
+    from backend.compliance.quiz import answer_keys
+    last = None
+    for key, spec in answer_keys()[chapter_id].items():
+        r = client.post("/api/quiz/answer", json={"key": key, "choice": spec["correct"]})
+        assert r.status_code == 200, r.text
+        last = r.json()
+    return last["chapter"]
+
+
+def complete_chapter(client, chapter_id: str) -> None:
+    credit_time(client, chapter_id, 3600 * 2)
+    pass_quiz(client, chapter_id)
+    r = client.post("/api/progress/lesson", json={"lesson_id": chapter_id})
+    assert r.status_code == 200, r.text

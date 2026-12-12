@@ -80,9 +80,37 @@ def test_identity_next_returns_null_when_already_challenged(signed_up_client):
     _seed(signed_up_client)
     r1 = signed_up_client.get("/api/compliance/identity/next?lesson_id=1.1&force=1").json()
     assert r1 is not None
+    signed_up_client.post("/api/compliance/identity/check", json={
+        "challenge_id": r1["challenge_id"], "answer": "whatever", "response_ms": 1000})
     r2 = signed_up_client.get("/api/compliance/identity/next?lesson_id=1.1&force=1")
     assert r2.status_code == 200
-    assert r2.json() is None  # same lesson_id, already challenged
+    assert r2.json() is None  # same lesson_id, already challenged and answered
+
+
+def test_unanswered_challenge_is_re_served(signed_up_client):
+    """Closing the tab must not dodge an identity check."""
+    _seed(signed_up_client)
+    r1 = signed_up_client.get("/api/compliance/identity/next?lesson_id=1.1&force=1").json()
+    r2 = signed_up_client.get("/api/compliance/identity/next?lesson_id=1.2").json()
+    assert r2 is not None and r2["challenge_id"] == r1["challenge_id"]
+
+
+def test_first_chapter_in_module_always_challenges(signed_up_client):
+    _seed(signed_up_client)
+    for _ in range(3):
+        r = signed_up_client.get("/api/compliance/identity/next?lesson_id=3.1").json()
+        assert r is not None
+
+
+def test_completion_blocked_while_identity_check_pending(signed_up_client):
+    from backend.tests.conftest import credit_time, pass_quiz
+    _seed(signed_up_client)
+    signed_up_client.get("/api/compliance/identity/next?lesson_id=1.1&force=1")
+    credit_time(signed_up_client, "1.1", 1800)
+    pass_quiz(signed_up_client, "1.1")
+    r = signed_up_client.post("/api/progress/lesson", json={"lesson_id": "1.1"})
+    assert r.status_code == 409
+    assert r.json()["detail"]["error"] == "identity_check_pending"
 
 
 def test_identity_check_correct_answer_passes(signed_up_client):

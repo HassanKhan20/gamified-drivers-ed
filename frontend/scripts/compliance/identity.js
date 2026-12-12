@@ -24,20 +24,23 @@ function renderChallenge(challenge, lessonId) {
 
     const overlay = document.createElement('div');
     overlay.id = 'apex-identity-modal';
+    overlay.setAttribute('role', 'dialog');
+    overlay.setAttribute('aria-modal', 'true');
+    overlay.setAttribute('aria-labelledby', 'apexIdTitle');
     overlay.style.cssText = `
       position: fixed; inset: 0; background: rgba(15,19,28,0.85); z-index: 99999;
       display: flex; align-items: center; justify-content: center; font-family: inherit;
     `;
     overlay.innerHTML = `
-      <div style="background:#fbfaf6;border-radius:14px;padding:28px;max-width:480px;width:90%;
-                   box-shadow:0 24px 80px rgba(0,0,0,.45);">
-        <h2 style="margin:0 0 8px;">${pick('Identity check', 'Verificación de identidad')}</h2>
-        <p style="margin:0 0 16px;color:#5d6776;">${pick('Texas rule 16 TAC §84.501. You have', 'Regla de Texas 16 TAC §84.501. Tienes')} <span id="cd">${secs}</span>s.</p>
+      <div style="background:var(--bg-2);color:var(--ink-50);border:1px solid var(--hairline);border-radius:14px;padding:28px;max-width:480px;width:90%;
+                   box-shadow:var(--shadow-lg);">
+        <h2 style="margin:0 0 8px;font-family:var(--font-display);" id="apexIdTitle">${pick('Identity check', 'Verificación de identidad')}</h2>
+        <p style="margin:0 0 16px;color:var(--ink-400);" aria-live="polite">${pick('Answer the personal question you set up. Time left:', 'Responde la pregunta personal que configuraste. Tiempo restante:')} <span id="cd">${secs}</span>s.</p>
         <p style="font-size:18px;font-weight:600;margin:0 0 12px;">${challenge.prompt}</p>
         <input id="ans" type="text" autofocus autocomplete="off"
-               style="width:100%;padding:10px;border:1px solid #ccc;border-radius:8px;font-size:16px;box-sizing:border-box;">
-        <p id="err" style="color:#b91c1c;min-height:1.2em;margin:8px 0 0;"></p>
-        <button id="submit" style="margin-top:12px;padding:10px 18px;background:#0e7c5d;color:white;
+               style="width:100%;padding:10px;border:1px solid var(--hairline-strong);background:var(--bg-1);color:var(--ink-50);border-radius:8px;font-size:16px;box-sizing:border-box;">
+        <p id="err" style="color:var(--danger);min-height:1.2em;margin:8px 0 0;"></p>
+        <button id="submit" style="margin-top:12px;padding:10px 18px;background:var(--signal);color:var(--bg-2);
                                     border:none;border-radius:8px;font-weight:600;cursor:pointer;">${pick('Submit', 'Enviar')}</button>
       </div>
     `;

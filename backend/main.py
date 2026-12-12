@@ -16,13 +16,13 @@ import sqlite3
 import time
 from datetime import date, datetime, timedelta
 from pathlib import Path
-from typing import Any, Optional
+from typing import Any, Literal, Optional
 
 from fastapi import Cookie, Depends, FastAPI, HTTPException, Request, Response, status
 from fastapi.middleware.cors import CORSMiddleware
 from fastapi.responses import FileResponse, JSONResponse
 from fastapi.staticfiles import StaticFiles
-from pydantic import BaseModel, EmailStr, Field
+from pydantic import BaseModel, ConfigDict, EmailStr, Field
 
 from backend.compliance.mastery import MASTERY_THRESHOLD, passes_mastery
 import json as _stdlib_json
@@ -38,28 +38,125 @@ STATIC_DIR = ROOT / "frontend"  # frontend/ holds all HTML/JS/CSS
 SESSION_COOKIE = "apex_sess"
 SESSION_DAYS = 30
 
-app = FastAPI(title="APEX Drivers Ed API", version="0.1.0")
+# --- Environment mode ------------------------------------------------------
+# APEX_ENV: "development" (default) or "production". Controls everything that
+# should NEVER ship publicly: debug routes, permissive CORS, no-cache headers,
+# admin-unlock helper, etc. Set explicitly in your production deploy env.
+APEX_ENV = os.environ.get("APEX_ENV", "development").strip().lower()
+IS_PRODUCTION = APEX_ENV == "production"
+
+# Loud startup warnings for insecure production configs.
+if IS_PRODUCTION:
+    import warnings
+    if os.environ.get("APEX_SECURE_COOKIE") != "1":
+        warnings.warn(
+            "APEX_ENV=production but APEX_SECURE_COOKIE!=1 — session cookies "
+            "will be sent over HTTP too. Set APEX_SECURE_COOKIE=1 behind HTTPS.",
+            RuntimeWarning,
+        )
+    if os.environ.get("APEX_HSTS") != "1":
+        warnings.warn(
+            "APEX_ENV=production but APEX_HSTS!=1 — Strict-Transport-Security "
+            "header is not being sent. Set APEX_HSTS=1 behind HTTPS.",
+            RuntimeWarning,
+        )
+    if not os.environ.get("APEX_ALLOWED_ORIGINS"):
+        warnings.warn(
+            "APEX_ENV=production but APEX_ALLOWED_ORIGINS is unset — "
+            "CORS will reject every real origin. Set it to your prod domain.",
+            RuntimeWarning,
+        )
+
+
+app = FastAPI(
+    title="Goodlane Drivers Ed API",
+    version="0.2.0",
+    # Hide auto-generated API docs in production. Attackers use them to enumerate
+    # endpoints; we don't need them public. Devs can still hit them locally.
+    docs_url=None if IS_PRODUCTION else "/docs",
+    redoc_url=None if IS_PRODUCTION else "/redoc",
+    openapi_url=None if IS_PRODUCTION else "/openapi.json",
+)
+
+# CORS — dev keeps loopback origins for local frontend dev servers; prod reads
+# from APEX_ALLOWED_ORIGINS (comma-separated, e.g. "https://goodlane.com,https://www.goodlane.com").
+def _cors_origins() -> list[str]:
+    env = os.environ.get("APEX_ALLOWED_ORIGINS", "").strip()
+    if env:
+        return [o.strip() for o in env.split(",") if o.strip()]
+    if IS_PRODUCTION:
+        return []  # No fallback in prod — misconfig should hard-fail, not silently accept anything.
+    return ["http://localhost:5173", "http://localhost:8000",
+            "http://127.0.0.1:5173", "http://127.0.0.1:8000"]
+
 app.add_middleware(
     CORSMiddleware,
-    allow_origins=["http://localhost:5173", "http://localhost:8000", "http://127.0.0.1:5173", "http://127.0.0.1:8000"],
+    allow_origins=_cors_origins(),
     allow_credentials=True,
     allow_methods=["*"],
     allow_headers=["*"],
 )
 
 # Security + cache headers. One pass:
-#  - browsers must always fetch the latest HTML/JS/CSS (dev productivity)
-#  - send a tight set of security headers on every response (defence-in-depth)
+#  - dev: no-cache everywhere (fast iteration)
+#  - prod: HTML no-store (never stale auth), JS/CSS cacheable (perf)
+#  - security headers always on
 @app.middleware("http")
 async def security_and_cache_headers(request: Request, call_next):
     response = await call_next(request)
     path = request.url.path
 
-    # No-cache for static-served HTML/JS/CSS during dev.
-    if path.endswith((".html", ".js", ".css")) or path == "/":
+    if path.endswith(".html") or path == "/":
+        # HTML always no-store — never risk stale auth state or a logged-out
+        # user seeing a cached "logged in" view.
         response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
         response.headers["Pragma"] = "no-cache"
         response.headers["Expires"] = "0"
+    elif path.endswith((".js", ".css")):
+        if IS_PRODUCTION:
+            # Static assets: 1 hour cache with revalidation. Adjust with a
+            # cache-buster query string (?v=…) when you ship a breaking change.
+            response.headers["Cache-Control"] = "public, max-age=3600, must-revalidate"
+        else:
+            response.headers["Cache-Control"] = "no-store, no-cache, must-revalidate, max-age=0"
+            response.headers["Pragma"] = "no-cache"
+            response.headers["Expires"] = "0"
+
+    # ---- Practice sim: the one page allowed to touch the camera ----
+    # The global policy below disables the camera site-wide, which is correct
+    # for every other page and silently blocks getUserMedia here — the browser
+    # refuses before it even prompts. Rather than widen the policy for the
+    # whole app, /practice.html gets its own headers granting exactly what the
+    # on-device tracking needs and nothing else:
+    #   camera=(self)          the camera, same-origin only, still no mic
+    #   'wasm-unsafe-eval'     MediaPipe runs its models as WebAssembly
+    #   cdn.jsdelivr.net       the tasks-vision ES module
+    #   storage.googleapis.com the .task model weights (fetched at runtime)
+    #   blob:                  the workers and object URLs the runtime creates
+    # Note connect-src stays free of any endpoint of ours: the page has nothing
+    # to upload, and this is one more thing standing between a webcam frame and
+    # the network.
+    if path == "/practice.html":
+        response.headers.setdefault(
+            "Permissions-Policy",
+            "camera=(self), microphone=(), payment=(), usb=(), "
+            "accelerometer=(), gyroscope=(), magnetometer=()",
+        )
+        response.headers.setdefault(
+            "Content-Security-Policy",
+            "default-src 'self'; "
+            "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' "
+            "https://unpkg.com https://cdn.jsdelivr.net; "
+            "style-src  'self' 'unsafe-inline' https://fonts.googleapis.com; "
+            "font-src   'self' https://fonts.gstatic.com data:; "
+            "img-src    'self' data: blob:; "
+            "media-src  'self' blob: mediastream:; "
+            "worker-src 'self' blob:; "
+            "connect-src 'self' https://cdn.jsdelivr.net https://storage.googleapis.com; "
+            "frame-ancestors 'none'; "
+            "base-uri 'self'; "
+            "form-action 'self'",
+        )
 
     # ---- Always-on security headers ----
     # Disallow embedding APEX in someone else's iframe (clickjacking).
@@ -108,7 +205,9 @@ def _client_ip(request: Request) -> str:
     if os.environ.get("APEX_TRUST_PROXY") == "1":
         fwd = request.headers.get("x-forwarded-for")
         if fwd:
-            return fwd.split(",")[0].strip()
+            # The LAST entry is the one our own proxy appended; earlier entries
+            # are client-controlled and would let anyone dodge the rate limit.
+            return fwd.split(",")[-1].strip()
     return request.client.host if request.client else "unknown"
 
 def _check_rate_limit(request: Request, route_key: str) -> None:
@@ -281,6 +380,27 @@ def init_db() -> None:
                 FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
             );
             CREATE INDEX IF NOT EXISTS idx_topic_progress_user ON topic_progress(user_id);
+
+            -- Camera-graded practice drills (frontend/practice.html).
+            -- Rubric outcomes ONLY. Inference runs on the student's device;
+            -- no frame, image, or landmark is ever transmitted or stored.
+            -- Deliberately separate from chapter_minutes: practice earns no
+            -- 16 TAC §84.501 time credit.
+            CREATE TABLE IF NOT EXISTS practice_sessions (
+                id INTEGER PRIMARY KEY AUTOINCREMENT,
+                user_id INTEGER NOT NULL,
+                drill_id TEXT NOT NULL,
+                duration_sec INTEGER NOT NULL,
+                maneuvers_total INTEGER DEFAULT 0,
+                maneuvers_clean INTEGER DEFAULT 0,
+                score INTEGER DEFAULT 0,
+                max_score INTEGER DEFAULT 0,
+                cv_mode TEXT NOT NULL DEFAULT 'keyboard',
+                rubric_json TEXT,
+                created_at TEXT DEFAULT CURRENT_TIMESTAMP,
+                FOREIGN KEY (user_id) REFERENCES users(id) ON DELETE CASCADE
+            );
+            CREATE INDEX IF NOT EXISTS idx_practice_user ON practice_sessions(user_id);
             """
         )
         # Idempotent column adds for users created before the schema change.
@@ -289,6 +409,12 @@ def init_db() -> None:
         # the CREATE TABLE above.
         try:
             c.execute("ALTER TABLE users ADD COLUMN date_of_birth TEXT")
+        except sqlite3.OperationalError:
+            pass
+        # Soft-delete marker. Accounts are anonymized, never hard-deleted, so the
+        # course records 16 TAC §84.81 requires us to keep (3 years) survive.
+        try:
+            c.execute("ALTER TABLE users ADD COLUMN deleted_at TEXT")
         except sqlite3.OperationalError:
             pass
 
@@ -305,6 +431,9 @@ def init_db() -> None:
         init_identity_schema(c)
         init_multimedia_schema(c)
         init_lockouts_schema(c)
+        from backend.compliance.quiz import init_quiz_schema
+        init_quiz_schema(c)
+        c.execute("CREATE TABLE IF NOT EXISTS practice_xp (user_id INTEGER NOT NULL, activity TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (user_id, activity, day))")
         init_spacedrep_schema(c)
         init_billing_schema(c)
 
@@ -314,11 +443,24 @@ init_db()
 
 # ---------- Password hashing (PBKDF2-SHA256, stdlib only) ----------
 
+# PBKDF2 iterations. OWASP 2023 recommends >=600k for PBKDF2-SHA256. Configurable
+# via APEX_PBKDF2_ITERS so we can bump without a code change. Old hashes verify
+# fine because verify_password() parses the iter count out of the stored string.
+_PBKDF2_ITERS = max(200_000, int(os.environ.get("APEX_PBKDF2_ITERS", "600000")))
+
+
 def hash_password(password: str) -> str:
     salt = secrets.token_bytes(16)
-    iters = 200_000
+    iters = _PBKDF2_ITERS
     derived = hashlib.pbkdf2_hmac("sha256", password.encode("utf-8"), salt, iters)
     return f"pbkdf2_sha256${iters}${salt.hex()}${derived.hex()}"
+
+
+def _dummy_hash() -> str:
+    global _DUMMY_HASH
+    if _DUMMY_HASH is None:
+        _DUMMY_HASH = hash_password("timing-equalizer-not-a-real-password")
+    return _DUMMY_HASH
 
 
 def verify_password(password: str, stored: str) -> bool:
@@ -343,13 +485,16 @@ def create_session(user_id: int) -> str:
     return token
 
 
+_DUMMY_HASH = None  # set lazily below once hash_password exists
+
+
 def session_user(token: Optional[str]) -> Optional[sqlite3.Row]:
     if not token:
         return None
     with db() as c:
         row = c.execute(
             "SELECT u.* FROM users u JOIN sessions s ON s.user_id = u.id "
-            "WHERE s.token = ? AND s.expires_at > ?",
+            "WHERE s.token = ? AND s.expires_at > ? AND u.deleted_at IS NULL",
             (token, datetime.utcnow().isoformat()),
         ).fetchone()
     return row
@@ -377,6 +522,11 @@ def _require_track(track: str):
     def dep(user: sqlite3.Row = Depends(require_user)) -> sqlite3.Row:
         if user["role"] == "admin":
             return user
+        # The teen course is for the student's own account. A parent account
+        # holding the PTDE bundle must not be able to take (or complete) the
+        # student course for them, and the age gate below only applies to teens.
+        if track == "teen" and user["role"] != "teen":
+            raise HTTPException(status_code=403, detail={"error": "student_account_required"})
         with db() as c:
             tracks = _billing.allowed_tracks(c, user["id"])
         if track not in tracks:
@@ -463,6 +613,36 @@ class DriveIn(BaseModel):
     checkpoints_hit: int = Field(default=0, ge=0, le=100)
     checkpoints_total: int = Field(default=0, ge=0, le=100)
     score: int = Field(default=0, ge=0, le=100_000)
+
+
+class PracticeCheckIn(BaseModel):
+    """One graded rubric row. `na` means the camera could not observe it — it is
+    scored as neither a pass nor a fail (see frontend/scripts/cv/rubric.js)."""
+    model_config = ConfigDict(extra="forbid")
+
+    id: str = Field(min_length=1, max_length=40, pattern=r"^[a-z0-9_]+$")
+    status: Literal["pass", "fail", "na"]
+    points: int = Field(ge=0, le=1000)
+
+
+class PracticeSessionIn(BaseModel):
+    """Result of one camera-graded practice drill.
+
+    Numbers only, and `extra="forbid"` keeps it that way: there is no field
+    here that could carry an image, a video frame, or a landmark, and an
+    attempt to add one is rejected rather than silently stored. Inference
+    happens entirely in the student's browser.
+    """
+    model_config = ConfigDict(extra="forbid")
+
+    drill_id: str = Field(min_length=1, max_length=40, pattern=r"^[a-z0-9_\-]+$")
+    duration_sec: int = Field(ge=0, le=7200)
+    maneuvers_total: int = Field(default=0, ge=0, le=200)
+    maneuvers_clean: int = Field(default=0, ge=0, le=200)
+    score: int = Field(default=0, ge=0, le=100_000)
+    max_score: int = Field(default=0, ge=0, le=100_000)
+    cv_mode: Literal["full", "pose_only", "keyboard"] = "keyboard"
+    rubric: list[PracticeCheckIn] = Field(default_factory=list, max_length=200)
 
 
 class CarSelectIn(BaseModel):
@@ -590,6 +770,11 @@ def signup(payload: SignupIn, request: Request, response: Response):
             status_code=422,
             detail="Goodlane is not available for users under 13.",
         )
+    if age_yrs < 18 and payload.role == "parent":
+        raise HTTPException(
+            status_code=422,
+            detail="Parent accounts are for adults 18 or older. Students should sign up as a student.",
+        )
     if age_yrs < 14 and (payload.role or "teen") == "teen":
         raise HTTPException(
             status_code=422,
@@ -630,7 +815,9 @@ def login(payload: LoginIn, request: Request, response: Response):
     email = payload.email.lower().strip()
     with db() as c:
         user = c.execute("SELECT * FROM users WHERE LOWER(email) = ?", (email,)).fetchone()
-    if not user or not verify_password(payload.password, user["password_hash"]):
+    if not user:
+        verify_password(payload.password, _dummy_hash())  # equalize timing
+    if not user or user["deleted_at"] or not verify_password(payload.password, user["password_hash"]):
         # Same message regardless of which field is wrong (no account enumeration).
         if user:
             try:
@@ -739,10 +926,10 @@ def export_my_data(user: sqlite3.Row = Depends(require_user)):
             "chapter_seconds":   rows("SELECT chapter_id, seconds, updated_at FROM chapter_seconds WHERE user_id = ?", uid),
             "topic_progress":    rows("SELECT topic_id, shorts_watched, article_read, quiz_score, game_score, drive_done, completed, updated_at FROM topic_progress WHERE user_id = ?", uid),
             "drives":            rows("SELECT scenario, car_id, duration_sec, distance_m, top_speed, checkpoints_hit, checkpoints_total, score, created_at FROM drives WHERE user_id = ?", uid),
-            "game_scores":       rows("SELECT game_id, score, accuracy, duration_sec, played_at FROM game_scores WHERE user_id = ?", uid),
+            "game_scores":       rows("SELECT game_id, score, accuracy, duration_sec, created_at FROM game_scores WHERE user_id = ?", uid),
             "btw_drives":        rows("SELECT date, start_time, end_time, duration_min, miles, is_night, weather, road_type, gps_verified, parent_name, parent_license, notes, created_at FROM btw_drives WHERE user_id = ?", uid),
-            "shorts_watched":    rows("SELECT short_id, watched_at FROM shorts_watched WHERE user_id = ?", uid),
-            "audit_events":      rows("SELECT event_type, lesson_id, payload_json, created_at FROM audit_events WHERE user_id = ?", uid),
+            "shorts_watched":    rows("SELECT short_id, completed_at FROM shorts_watched WHERE user_id = ?", uid),
+            "audit_events":      rows("SELECT event_type, lesson_id, payload_json, occurred_at FROM audit_events WHERE user_id = ?", uid),
         }
         try:
             from backend.compliance.audit import log_event
@@ -770,13 +957,21 @@ def delete_my_account(payload: AccountDeleteIn, request: Request, response: Resp
     with db() as c:
         try:
             from backend.compliance.audit import log_event
-            log_event(c, uid, "account_deleted", None, {"ip": _client_ip(request), "email": user["email"]})
+            log_event(c, uid, "account_deleted", None, {"ip": _client_ip(request)})
         except Exception:
             pass
-        # FK ON DELETE CASCADE clears sessions, progress, completed_lessons,
-        # topic_progress, chapter_minutes, chapter_seconds, drives,
-        # btw_drives, shorts_watched, game_scores, identity_*, lockouts, etc.
-        c.execute("DELETE FROM users WHERE id = ?", (uid,))
+        # Anonymize instead of DELETE. A hard delete would cascade away
+        # chapter_seconds, identity_challenges, completed_lessons and the
+        # audit_events rows (breaking the hash chain for every student), all of
+        # which TDLR requires us to retain for 3 years (16 TAC §84.81). The
+        # login identity, password and sessions go now; course records are
+        # purged by the retention job once retain_until passes.
+        c.execute(
+            "UPDATE users SET email = ?, name = NULL, password_hash = '!', "
+            "deleted_at = ? WHERE id = ?",
+            (f"deleted+{uid}@deleted.invalid", datetime.utcnow().isoformat(), uid),
+        )
+        c.execute("DELETE FROM sessions WHERE user_id = ?", (uid,))
     response.delete_cookie(SESSION_COOKIE, samesite="lax", secure=SECURE_COOKIE, httponly=True)
     return {"ok": True}
 
@@ -813,36 +1008,79 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
     # Anti-skip enforcement per 16 TAC SS 84.501: the chapter cannot be marked
     # complete until the student has accumulated the curriculum minimum.
     # Source of truth is chapter_seconds (populated by /api/compliance/timer/tick).
+    # Only real chapters can be completed, only in course order, and the
+    # minutes/XP recorded are derived on the server — the client's `minutes`
+    # and `xp` fields are ignored (kept in the schema for old clients).
+    from backend.compliance.timer import is_unlocked
     floor_min = _CURRICULUM_MINUTES.get(payload.lesson_id)
-    if floor_min is not None:
-        with db() as c:
-            row = c.execute(
-                "SELECT seconds FROM chapter_seconds WHERE user_id = ? AND chapter_id = ?",
-                (user["id"], payload.lesson_id),
-            ).fetchone()
-        have_seconds = int(row["seconds"]) if row else 0
-        if have_seconds < floor_min * 60:
-            raise HTTPException(
-                status_code=409,
-                detail={
-                    "error": "minutes_under_floor",
-                    "required_seconds": floor_min * 60,
-                    "have_seconds": have_seconds,
-                },
-            )
+    if floor_min is None:
+        raise HTTPException(status_code=422, detail={"error": "unknown_chapter"})
+    with db() as c:
+        row = c.execute(
+            "SELECT seconds FROM chapter_seconds WHERE user_id = ? AND chapter_id = ?",
+            (user["id"], payload.lesson_id),
+        ).fetchone()
+        unlocked = is_unlocked(c, user["id"], payload.lesson_id)
+        already = c.execute(
+            "SELECT 1 FROM completed_lessons WHERE user_id = ? AND lesson_id = ?",
+            (user["id"], payload.lesson_id),
+        ).fetchone() is not None
+    if not unlocked:
+        raise HTTPException(status_code=409, detail={"error": "chapter_locked"})
+    # Identity (16 TAC §84.501(c)): no completing while a check is unanswered,
+    # and a module's last chapter can't be completed until the student has
+    # answered at least one personal-validation question in that module.
+    from backend.compliance.identity import has_pending_challenge, module_validated
+    from backend.compliance.timer import chapter_order
+    module = payload.lesson_id.split(".", 1)[0]
+    module_ids = [cid for cid in chapter_order() if cid.split(".", 1)[0] == module]
+    with db() as c:
+        pending = has_pending_challenge(c, user["id"])
+        needs_validation = (module_ids and module_ids[-1] == payload.lesson_id
+                            and not module_validated(c, user["id"], module))
+    if pending:
+        raise HTTPException(status_code=409, detail={"error": "identity_check_pending"})
+    if needs_validation:
+        raise HTTPException(status_code=409, detail={"error": "identity_check_required"})
+    have_seconds = int(row["seconds"]) if row else 0
+    if have_seconds < floor_min * 60:
+        raise HTTPException(
+            status_code=409,
+            detail={
+                "error": "minutes_under_floor",
+                "required_seconds": floor_min * 60,
+                "have_seconds": have_seconds,
+            },
+        )
+    if already:
+        return serialize_progress(user["id"])
+    # Mastery: the server must have recorded >=70% on this chapter's graded
+    # questions (POI-DE / §84.501(d)). Answers are graded in /api/quiz/answer.
+    from backend.compliance.quiz import chapter_score
+    with db() as c:
+        score = chapter_score(c, user["id"], payload.lesson_id)
+    if not score["passed"]:
+        raise HTTPException(status_code=409, detail={"error": "quiz_not_passed", **score})
+    minutes = have_seconds // 60
     with db() as c:
         c.execute(
             "INSERT OR IGNORE INTO completed_lessons (user_id, lesson_id, minutes) VALUES (?, ?, ?)",
-            (user["id"], payload.lesson_id, payload.minutes),
+            (user["id"], payload.lesson_id, minutes),
         )
         c.execute(
             "INSERT INTO chapter_minutes (user_id, chapter_id, minutes) VALUES (?, ?, ?) "
-            "ON CONFLICT(user_id, chapter_id) DO UPDATE SET minutes = minutes + excluded.minutes",
-            (user["id"], payload.lesson_id, payload.minutes),
+            "ON CONFLICT(user_id, chapter_id) DO UPDATE SET minutes = excluded.minutes",
+            (user["id"], payload.lesson_id, minutes),
         )
+        try:
+            from backend.compliance.audit import log_event
+            log_event(c, user["id"], "chapter_completed", payload.lesson_id,
+                      {"credited_seconds": have_seconds, "floor_seconds": floor_min * 60})
+        except Exception:
+            pass
         # XP + level + streak
         prev = c.execute("SELECT xp, level, streak, last_active_date FROM progress WHERE user_id = ?", (user["id"],)).fetchone()
-        new_xp = prev["xp"] + payload.xp
+        new_xp = prev["xp"] + CHAPTER_XP
         new_level = prev["level"]
         while new_xp >= new_level * 100:
             new_level += 1
@@ -858,6 +1096,29 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
             (new_xp, new_level, new_streak, today, user["id"]),
         )
     return serialize_progress(user["id"])
+
+
+CHAPTER_XP = 50  # fixed, server-side; awarded once per chapter
+# Practice tools (games, sim drives, camera drills) are optional and their
+# scores are produced in the browser, so they can't be trusted for big XP.
+# Each activity pays a small fixed amount at most once per day; car unlocks
+# therefore track real course progress (54 chapters x 50 XP) first.
+PRACTICE_XP = 20
+
+
+def _award_practice_xp(c: sqlite3.Connection, user_id: int, activity: str, amount: int = PRACTICE_XP) -> int:
+    day = datetime.utcnow().date().isoformat()
+    cur = c.execute("INSERT OR IGNORE INTO practice_xp (user_id, activity, day) VALUES (?, ?, ?)",
+                    (user_id, activity, day))
+    if cur.rowcount == 0:
+        return 0
+    prev = c.execute("SELECT xp, level FROM progress WHERE user_id = ?", (user_id,)).fetchone()
+    new_xp = prev["xp"] + amount
+    new_level = prev["level"]
+    while new_xp >= new_level * 100:
+        new_level += 1
+    c.execute("UPDATE progress SET xp = ?, level = ? WHERE user_id = ?", (new_xp, new_level, user_id))
+    return amount
 
 
 # ---------- Game routes ----------
@@ -886,15 +1147,7 @@ def submit_game_score(payload: GameScoreIn, user: sqlite3.Row = Depends(require_
             "INSERT INTO game_scores (user_id, game_id, score, accuracy, duration_sec) VALUES (?, ?, ?, ?, ?)",
             (user["id"], payload.game_id, score, payload.accuracy, payload.duration_sec),
         )
-        # XP = score/10 capped at 100/submission. Already validated, but re-clamp for safety.
-        xp_award = max(0, min(100, score // 10))
-        if xp_award:
-            prev = c.execute("SELECT xp, level FROM progress WHERE user_id = ?", (user["id"],)).fetchone()
-            new_xp = prev["xp"] + xp_award
-            new_level = prev["level"]
-            while new_xp >= new_level * 100:
-                new_level += 1
-            c.execute("UPDATE progress SET xp = ?, level = ? WHERE user_id = ?", (new_xp, new_level, user["id"]))
+        xp_award = _award_practice_xp(c, user["id"], "game:" + payload.game_id) if score > 0 else 0
     return {"ok": True, "xp_awarded": xp_award, "progress": serialize_progress(user["id"])}
 
 
@@ -955,6 +1208,8 @@ def log_drive(payload: DriveIn, user: sqlite3.Row = Depends(require_teen)):
     car = CAR_BY_ID.get(payload.car_id)
     if not car:
         raise HTTPException(status_code=404, detail="Unknown car")
+    if get_or_create_progress(user["id"])["level"] < car["level"]:
+        raise HTTPException(status_code=403, detail="Car not unlocked yet")
     today = datetime.utcnow().date().isoformat()
     # Sanity-check that checkpoints_hit can't exceed total
     hit = max(0, min(payload.checkpoints_hit, payload.checkpoints_total or payload.checkpoints_hit))
@@ -972,15 +1227,7 @@ def log_drive(payload: DriveIn, user: sqlite3.Row = Depends(require_teen)):
             (user["id"], payload.scenario, payload.car_id, payload.duration_sec, payload.distance_m,
              payload.top_speed, hit, payload.checkpoints_total, payload.score),
         )
-        # XP = 10 per checkpoint hit + score/20, capped at 150 per submission
-        xp_award = min(150, hit * 10 + (payload.score // 20))
-        if xp_award:
-            prev = c.execute("SELECT xp, level FROM progress WHERE user_id = ?", (user["id"],)).fetchone()
-            new_xp = prev["xp"] + xp_award
-            new_level = prev["level"]
-            while new_xp >= new_level * 100:
-                new_level += 1
-            c.execute("UPDATE progress SET xp = ?, level = ? WHERE user_id = ?", (new_xp, new_level, user["id"]))
+        xp_award = _award_practice_xp(c, user["id"], "drive:" + payload.scenario) if hit > 0 else 0
     return {"ok": True, "xp_awarded": xp_award, "progress": serialize_progress(user["id"])}
 
 
@@ -1084,7 +1331,7 @@ def export_btw_csv(user: sqlite3.Row = Depends(require_user)):
 # ---------- Shorts ----------
 
 @app.post("/api/shorts/watched")
-def watch_short(payload: ShortWatchedIn, user: sqlite3.Row = Depends(require_user)):
+def watch_short(payload: ShortWatchedIn, user: sqlite3.Row = Depends(require_teen)):
     today = datetime.utcnow().date().isoformat()
     awarded = 0
     with db() as c:
@@ -1136,24 +1383,115 @@ def recent_drives(user: sqlite3.Row = Depends(require_user), limit: int = 10):
     return [dict(r) for r in rows]
 
 
+# ---------- Camera-graded practice drills (frontend/practice.html) ----------
+
+_PRACTICE_SESSIONS_PER_DAY = 40
+
+
+@app.post("/api/practice/sessions")
+def log_practice_session(payload: PracticeSessionIn, user: sqlite3.Row = Depends(require_teen)):
+    """Record one practice-drill result.
+
+    The drill ships inside the PTDE course, so it rides the same entitlement as
+    the rest of the teen track. It awards XP but deliberately earns NO 16 TAC
+    §84.501 time credit — nothing here writes to chapter_minutes. Practice is
+    not TDLR-approved classroom content and must never be counted as if it were.
+    """
+    clean = min(payload.maneuvers_clean, payload.maneuvers_total)
+    if payload.score > payload.max_score:
+        raise HTTPException(status_code=422, detail="score cannot exceed max_score")
+    pct = round(payload.score / payload.max_score * 100) if payload.max_score else 0
+    today = datetime.utcnow().date().isoformat()
+    rubric_json = _stdlib_json.dumps([r.model_dump() for r in payload.rubric])
+
+    with db() as c:
+        today_count = c.execute(
+            "SELECT COUNT(*) AS n FROM practice_sessions WHERE user_id = ? AND DATE(created_at) = ?",
+            (user["id"], today),
+        ).fetchone()["n"]
+        if today_count >= _PRACTICE_SESSIONS_PER_DAY:
+            raise HTTPException(status_code=429, detail="Too many practice submissions today.")
+
+        c.execute(
+            "INSERT INTO practice_sessions (user_id, drill_id, duration_sec, maneuvers_total, "
+            "maneuvers_clean, score, max_score, cv_mode, rubric_json) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
+            (user["id"], payload.drill_id, payload.duration_sec, payload.maneuvers_total,
+             clean, payload.score, payload.max_score, payload.cv_mode, rubric_json),
+        )
+
+        # XP rewards maneuvers done cleanly, not time spent in front of the
+        # camera — idling should never pay.
+        xp_award = _award_practice_xp(c, user["id"], "practice") if clean > 0 else 0
+
+        from backend.compliance.audit import log_event
+        log_event(c, user["id"], "practice_session", None, {
+            "drill_id": payload.drill_id,
+            "cv_mode": payload.cv_mode,
+            "score": payload.score,
+            "max_score": payload.max_score,
+            "percent": pct,
+            "maneuvers_total": payload.maneuvers_total,
+            "maneuvers_clean": clean,
+        })
+
+    return {
+        "ok": True,
+        "xp_awarded": xp_award,
+        "percent": pct,
+        "progress": serialize_progress(user["id"]),
+    }
+
+
+@app.get("/api/practice/sessions/recent")
+def recent_practice_sessions(user: sqlite3.Row = Depends(require_user), limit: int = 10):
+    limit = max(1, min(50, limit))
+    with db() as c:
+        rows = c.execute(
+            "SELECT drill_id, duration_sec, maneuvers_total, maneuvers_clean, score, "
+            "max_score, cv_mode, created_at FROM practice_sessions "
+            "WHERE user_id = ? ORDER BY created_at DESC LIMIT ?",
+            (user["id"], limit),
+        ).fetchall()
+    return [dict(r) for r in rows]
+
+
+def _scrub_leaderboard_name(raw: Optional[str], email: str) -> str:
+    """Escape HTML + truncate. Prevents stored-XSS if a user's display name is
+    interpolated into HTML client-side (e.g., leaderboard row)."""
+    import html
+    # Students are minors: show a first name only, never anything derived
+    # from the email address.
+    first = (raw or "").strip().split(" ")[0] if raw else ""
+    return html.escape(first)[:20] or "Student"
+
+
 @app.get("/api/leaderboard")
-def leaderboard(game_id: Optional[str] = None, limit: int = 10):
+def leaderboard(game_id: Optional[str] = None, limit: int = 10,
+                user: sqlite3.Row = Depends(require_user)):
+    """Auth-gated so we don't leak the full user list to unauthenticated scrapers.
+    Names are HTML-escaped in serialization so a hostile display name can't
+    inject script into whoever renders the leaderboard."""
+    limit = max(1, min(50, limit))
     with db() as c:
         if game_id:
             rows = c.execute(
                 "SELECT u.name, u.email, MAX(g.score) AS best "
                 "FROM game_scores g JOIN users u ON u.id = g.user_id "
-                "WHERE g.game_id = ? GROUP BY g.user_id ORDER BY best DESC LIMIT ?",
+                "WHERE g.game_id = ? AND u.role = 'teen' AND u.deleted_at IS NULL "
+                "GROUP BY g.user_id ORDER BY best DESC LIMIT ?",
                 (game_id, limit),
             ).fetchall()
         else:
             rows = c.execute(
                 "SELECT u.name, u.email, p.xp AS best "
                 "FROM progress p JOIN users u ON u.id = p.user_id "
+                "WHERE u.role = 'teen' AND u.deleted_at IS NULL "
                 "ORDER BY p.xp DESC LIMIT ?",
                 (limit,),
             ).fetchall()
-    return [{"name": r["name"] or r["email"].split("@")[0], "score": r["best"]} for r in rows]
+    return [{"name": _scrub_leaderboard_name(r["name"], r["email"]),
+             "score": r["best"]} for r in rows]
 
 
 # ---------- Topic progress ----------
@@ -1223,7 +1561,6 @@ def update_topic_progress(
     """
     if not _TOPIC_ID_RX.match(topic_id):
         raise HTTPException(status_code=400, detail="Invalid topic id")
-    _check_rate_limit(__import__("starlette").requests.Request(scope={"type": "http"}), "topic_progress") if False else None  # noop
     with db() as c:
         row = c.execute(
             "SELECT * FROM topic_progress WHERE user_id = ? AND topic_id = ?",
@@ -1313,28 +1650,122 @@ from backend.compliance import spacedrep as compliance_spacedrep
 import backend.billing as billing
 app.include_router(compliance_config_router)
 compliance_audit.bind_routes(require_user, db)
-compliance_timer.bind_routes(require_user, db)
+compliance_timer.bind_routes(require_user, db, require_student=require_teen)
+from backend.compliance import quiz as compliance_quiz
+compliance_quiz.bind_routes(require_teen, db, compliance_timer.is_unlocked)
+app.include_router(compliance_quiz.router)
 compliance_identity.bind_routes(require_user, db)
 compliance_multimedia.bind_routes(require_user, db)
-compliance_multimedia.bind_debug_routes(require_user, db)
 compliance_lockouts.bind_routes(require_user, require_admin, db)
-compliance_lockouts.bind_debug_routes(require_user, db)
 compliance_spacedrep.bind_routes(require_user, db)
 billing.bind_routes(require_user, db)
-app.include_router(compliance_audit.router)
 app.include_router(compliance_timer.router)
 app.include_router(compliance_identity.router)
 app.include_router(compliance_multimedia.router)
-app.include_router(compliance_multimedia.debug_router)
 app.include_router(compliance_lockouts.router)
 app.include_router(compliance_lockouts.admin_router)
-app.include_router(compliance_lockouts.debug_router)
 app.include_router(compliance_spacedrep.router)
 app.include_router(billing.router)
+
+# Debug / test-only routers — never expose in production. They accept authed
+# writes that would let a normal user manufacture audit events, force-close
+# lockouts, or grade fake multimedia clip answers.
+if not IS_PRODUCTION:
+    compliance_multimedia.bind_debug_routes(require_user, db)
+    compliance_lockouts.bind_debug_routes(require_user, db)
+    app.include_router(compliance_multimedia.debug_router)
+    app.include_router(compliance_lockouts.debug_router)
+    app.include_router(compliance_audit.router)  # /_debug/log, /_debug/audit — dev only
+
+
+# Production-safe chain-verify: TDLR auditors need to prove the audit log
+# hasn't been tampered with. Admin-gated so a regular user can't fingerprint
+# the head hash to plan an attack.
+@app.get("/api/admin/audit/verify")
+def admin_audit_verify(limit: Optional[int] = None,
+                       user: sqlite3.Row = Depends(require_admin)):
+    from backend.compliance.audit import verify_chain
+    with db() as c:
+        return verify_chain(c, limit=limit)
 
 # Lockout middleware: returns 423 on non-allowlisted routes when user has open lockout.
 app.middleware("http")(compliance_lockouts.make_lockout_middleware(db, session_user, SESSION_COOKIE))
 
 
 # Mount the static frontend AFTER the API routes are defined.
+# ---------- Page + content guard ----------
+# Page "gating" used to be a JavaScript redirect that ran after the page and
+# the full course (curriculum.js, with every quiz answer) had already loaded.
+# Now the server decides before anything is sent:
+#   * course content files go only to accounts entitled to them; everyone
+#     else gets a titles-only outline (backend/compliance/curriculum_outline.js)
+#   * signed-in pages redirect to /login.html without a session
+#   * admin pages need an admin; unreleased courses / dev tools are hidden.
+from starlette.responses import RedirectResponse, Response as _RawResponse
+
+_OUTLINE_PATH = Path(__file__).resolve().parent / "compliance" / "curriculum_outline.js"
+_SIGNED_IN_PAGES = {
+    "/dashboard.html", "/settings.html", "/checkout.html", "/identity-setup.html",
+    "/lesson.html", "/read.html", "/topic.html", "/drive.html", "/hazard.html",
+    "/garage.html", "/roadmap.html", "/dmv-test.html", "/game-signs.html",
+    "/game-rightofway.html", "/shorts.html", "/practice.html", "/parent.html",
+    "/parent_learn.html", "/lockout.html", "/beta.html",
+}
+_ADMIN_PAGES = {"/admin-lockouts.html"}
+# Not sellable yet ("Coming soon") or dev-only: admins only.
+_UNRELEASED = {
+    "/adult_learn.html", "/defensive_learn.html", "/preview-loop.html",
+    "/scripts/adult_topics.js", "/scripts/defensive_topics.js",
+}
+_TEEN_CONTENT = {"/scripts/curriculum.js", "/scripts/curriculum_es.js"}
+_PARENT_CONTENT = {"/scripts/parent_topics.js"}
+
+
+def _session_tracks(request: Request):
+    user = session_user(request.cookies.get(SESSION_COOKIE))
+    if not user:
+        return None, set()
+    if user["role"] == "admin":
+        return user, {"teen", "parent", "admin"}
+    import backend.billing as _billing
+    with db() as c:
+        tracks = set(_billing.allowed_tracks(c, user["id"]))
+    if user["role"] != "teen":
+        tracks.discard("teen")  # the student course is for student accounts
+    return user, tracks
+
+
+@app.middleware("http")
+async def page_and_content_guard(request: Request, call_next):
+    path = request.url.path
+    if path.startswith("/api/") or request.method not in ("GET", "HEAD"):
+        return await call_next(request)
+    guarded = (path in _SIGNED_IN_PAGES or path in _ADMIN_PAGES or path in _UNRELEASED
+               or path in _TEEN_CONTENT or path in _PARENT_CONTENT)
+    if not guarded:
+        return await call_next(request)
+    user, tracks = _session_tracks(request)
+    no_store = {"Cache-Control": "no-store"}
+    if path in _TEEN_CONTENT or path in _PARENT_CONTENT:
+        needed = "teen" if path in _TEEN_CONTENT else "parent"
+        if needed in tracks:
+            resp = await call_next(request)
+            resp.headers["Cache-Control"] = "no-store"
+            return resp
+        if path == "/scripts/curriculum.js":
+            return _RawResponse(_OUTLINE_PATH.read_text(encoding="utf-8"),
+                                media_type="application/javascript", headers=no_store)
+        return _RawResponse("/* Available with an active Goodlane course. */\n",
+                            media_type="application/javascript", headers=no_store)
+    if path in _UNRELEASED or path in _ADMIN_PAGES:
+        if "admin" in tracks:
+            return await call_next(request)
+        if user is None and path in _ADMIN_PAGES:
+            return RedirectResponse("/login.html", status_code=302)
+        return JSONResponse(status_code=404, content={"detail": "Not Found"})
+    if user is None:
+        return RedirectResponse("/login.html", status_code=302)
+    return await call_next(request)
+
+
 app.mount("/", StaticFiles(directory=str(STATIC_DIR), html=True), name="static")

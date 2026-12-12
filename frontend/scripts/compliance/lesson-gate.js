@@ -47,7 +47,7 @@ export async function attachLessonGate(lessonId) {
   _state.tickIv = setInterval(localTick, TICK_INTERVAL_MS);
 
   // Watch input for the same activity-pause rule the timer uses
-  ['keydown', 'pointerdown', 'pointermove', 'wheel', 'scroll'].forEach(ev =>
+  ['keydown', 'pointerdown', 'wheel', 'scroll', 'touchstart'].forEach(ev =>
     window.addEventListener(ev, onInput, { passive: true })
   );
   document.addEventListener('visibilitychange', () => paint());
@@ -58,7 +58,7 @@ export function detachLessonGate() {
   clearInterval(_state.pollIv);
   clearInterval(_state.tickIv);
   _state.bar?.remove();
-  ['keydown', 'pointerdown', 'pointermove', 'wheel', 'scroll'].forEach(ev =>
+  ['keydown', 'pointerdown', 'wheel', 'scroll', 'touchstart'].forEach(ev =>
     window.removeEventListener(ev, onInput)
   );
   _state = null;

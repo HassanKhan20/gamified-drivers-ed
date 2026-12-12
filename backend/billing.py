@@ -26,7 +26,7 @@ PLAN_CATALOG: dict[str, dict] = {
         "price_cents": 2900,
         "status": "available",
         "tracks": ["teen", "parent"],
-        "blurb": "The full 32-hour Texas teen course, taught parent-supervised. Includes the teen curriculum, parent track, and BTW logbook.",
+        "blurb": "The complete Texas teen course (more than the state's 24-hour minimum), parent-taught. Includes the teen curriculum, parent track, and BTW logbook.",
     },
     "teen": {
         "name": "Teen Drivers Ed (Instructor-Taught)",
@@ -111,7 +111,16 @@ class PaymentProvider:
 
 
 class SimulatedProvider(PaymentProvider):
+    """Dev-only: grants entitlement without charging anything. Refuses to run
+    in production so a mis-deploy can't silently give away paid courses."""
     def checkout(self, db: sqlite3.Connection, user_id: int, sku: str) -> dict:
+        import os
+        from fastapi import HTTPException
+        if os.environ.get("APEX_ENV", "development").strip().lower() == "production":
+            raise HTTPException(
+                status_code=503,
+                detail="Payment provider not configured. Please try again shortly.",
+            )
         grant_entitlement(db, user_id, sku, source="simulated")
         return {"ok": True, "granted": sku, "provider": "simulated"}
 

@@ -31,8 +31,8 @@
   .nav-cta { background: var(--signal); color: #ffffff; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 8px; box-shadow: var(--shadow-primary); }
 
   .hero { padding: 80px 0 40px; }
-  h1 { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(36px, 5.5vw, 60px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
-  h2 { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 26px; letter-spacing: -0.02em; color: var(--ink-50); margin: 36px 0 12px; }
+  h1{ font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 5.5vw, 60px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
+  h2{ font-family: var(--font-display); font-weight: 700; font-size: 26px; letter-spacing: -0.02em; color: var(--ink-50); margin: 36px 0 12px; }
   p.lead { color: var(--ink-300); font-size: 17.5px; line-height: 1.6; max-width: 660px; }
   p { color: var(--ink-500); line-height: 1.65; font-size: 15px; }
   p strong { color: var(--ink-100); }
@@ -42,7 +42,7 @@
   .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
   .cred { padding: 22px; border-radius: 12px; background: var(--bg-2); border: 1px solid var(--hairline); box-shadow: var(--shadow-sm); }
   .cred .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-700); margin-bottom: 8px; }
-  .cred .val { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 18px; color: var(--ink-50); letter-spacing: -0.01em; }
+  .cred .val{ font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--ink-50); letter-spacing: -0.01em; }
   .cred .val.signal { color: var(--signal); }
   .cred .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 6px; line-height: 1.5; }
 
@@ -50,7 +50,7 @@
   .principle { display: grid; grid-template-columns: 80px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--hairline); }
   .principle:last-child { border-bottom: 0; }
   .principle .num { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal); letter-spacing: 0.20em; padding-top: 4px; }
-  .principle h3 { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 20px; letter-spacing: -0.015em; color: var(--ink-50); margin-bottom: 10px; }
+  .principle h3{ font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.015em; color: var(--ink-50); margin-bottom: 10px; }
   .principle p { color: var(--ink-300); font-size: 14.5px; line-height: 1.6; }
 
   footer { padding: 40px 0 60px; border-top: 1px solid var(--hairline); margin-top: 60px; }
@@ -85,7 +85,7 @@
   <div class="container">
     <div class="eyebrow">/ About</div>
     <h1>Drivers ed without the<br/>dark patterns.</h1>
-    <p class="lead">Goodlane is a Texas TDLR-track drivers-ed school built on one rule: the product can't trick you. No forced timers. No auto-renewals. No "free roadside trial" that bills $5/mo for the next four years. The course is the product. We charge once. You finish, you get your TDLR-issued certificate.</p>
+    <p class="lead">Goodlane is a Texas TDLR-track drivers-ed school built on one rule: the product can't trick you. No forced timers. No auto-renewals. No "free roadside trial" that bills $5/mo for the next four years. The course is the product. We charge once. You finish, you get your completion certificate.</p>
   </div>
 </section>
 
@@ -120,7 +120,7 @@
       <div class="cred">
         <div class="lbl">Certificates</div>
         <div class="val">DE-964 / ADE-1317 / Driving Safety</div>
-        <div class="sub">All certificates are issued from TDLR-approved templates with TDLR-purchased certificate numbers.</div>
+        <div class="sub">Certificates are issued by Goodlane as the course provider, on TDLR-controlled certificate numbers, once approval is final.</div>
       </div>
       <div class="cred">
         <div class="lbl">Refund window</div>
@@ -141,14 +141,14 @@
       <div class="num">01</div>
       <div>
         <h3>One charge. Forever.</h3>
-        <p>You pay $29–$129 depending on your course tier. That's it. No subscription. No "complimentary" roadside-assistance trial that auto-converts. No re-bill if you take longer than 30 days.</p>
+        <p>You pay once for your course — $29 for Parent-Taught. That's it. No subscription. No "complimentary" roadside-assistance trial that auto-converts. No re-bill if you take longer than 30 days.</p>
       </div>
     </div>
     <div class="principle">
       <div class="num">02</div>
       <div>
         <h3>State minutes from real engagement.</h3>
-        <p>Texas requires 32 instructional hours for the teen course. Other schools enforce that with per-slide timers (60–90 seconds locked) and call it compliance. We track active engagement: scenarios, decisions, mastery quizzes. Idle = paused. The total still hits 32 TDLR hours, you just don't sit watching a countdown.</p>
+        <p>Texas sets a 24-hour classroom minimum for the teen course. Other schools enforce that with per-slide timers (60–90 seconds locked) and call it compliance. We track active engagement: scenarios, decisions, mastery quizzes. Idle = paused. Our course runs longer than the state minimum, and you don't sit watching a countdown.</p>
       </div>
     </div>
     <div class="principle">
@@ -162,7 +162,7 @@
       <div class="num">04</div>
       <div>
         <h3>Bilingual is not a translation layer.</h3>
-        <p>A Auto, NHSA, Aceable all sell "Spanish drivers ed" — usually a Google-translated text dump. Goodlane ships native voice instruction in Spanish, scripted by a licensed bilingual TX instructor, with cultural framing ("imagínate que estás en una glorieta en Houston"), not a dictionary swap.</p>
+        <p>A Auto, NHSA, Aceable all sell "Spanish drivers ed" — usually a Google-translated text dump. Goodlane's Spanish lessons are written in Texas-Mexican Spanish, with cultural framing ("imagínate que estás en una glorieta en Houston"), not a dictionary swap.</p>
       </div>
     </div>
     <div class="principle">
@@ -176,7 +176,7 @@
       <div class="num">06</div>
       <div>
         <h3>If it can't pass TDLR, we don't ship it.</h3>
-        <p>Every course goes through TDLR curriculum review and licensed-instructor co-authoring before public sale. We do not market a course as state-approved before it actually is — full stop.</p>
+        <p>Every course is built to TDLR's curriculum requirements and goes through TDLR review. We do not market a course as state-approved before it actually is — full stop.</p>
       </div>
     </div>
   </div>

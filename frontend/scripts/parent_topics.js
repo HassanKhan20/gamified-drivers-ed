@@ -1,4 +1,4 @@
-// APEX — parent-track curriculum.
+// Goodlane — parent-track curriculum.
 // 8 topics, each delivered as 3-5 short cards (no quizzes, no simulator).
 // The signed-off acknowledgement at the end of each topic counts toward the
 // parent's "supervisor certification" badge — TX doesn't legally require this
@@ -15,22 +15,22 @@ window.APEX_PARENT_TOPICS = [
       {
         title_en: 'Curfew window: midnight to 5am.',
         title_es: 'Toque de queda: 12am a 5am.',
-        body_en: 'For 12 months OR until age 18 (whichever comes first), your teen cannot drive between 12am and 5am EXCEPT for school, work, or medical reasons. You CAN ride with them in this window — but only if they\'re still in Phase 1 (learner permit).',
-        body_es: 'Por 12 meses O hasta los 18 (lo que venga primero), tu adolescente no puede manejar entre las 12am y 5am EXCEPTO por escuela, trabajo o emergencia médica.',
+        body_en: 'For the first 12 months after your teen gets a provisional license (while under 18), they cannot drive between midnight and 5am EXCEPT for work, a school-related activity, or a medical emergency.',
+        body_es: 'Durante los primeros 12 meses después de obtener la licencia provisional (mientras sea menor de 18), tu adolescente no puede manejar entre la medianoche y las 5am EXCEPTO por trabajo, una actividad escolar o una emergencia médica.',
         visual: 'p-curfew',
       },
       {
         title_en: 'No phone. At all. Hands-free included.',
         title_es: 'Sin teléfono. Para nada. Incluso manos libres.',
-        body_en: 'Texas GDL bans ALL wireless device use while driving for the first 12 months — including hands-free. The fine is up to $99 first offense, plus license suspension. Common-misconception alert: this is stricter than the adult rule.',
-        body_es: 'El GDL de Texas prohíbe TODO uso de dispositivos inalámbricos los primeros 12 meses — incluso manos libres. Multa hasta $99 la primera vez.',
+        body_en: 'Texas bans ALL wireless device use while driving for every driver under 18 — learner license and provisional license holders alike, hands-free included, except in an emergency (Transp. Code §545.424). This lasts until 18, not just the first 12 months. It is stricter than the adult rule.',
+        body_es: 'Texas prohíbe TODO uso de dispositivos inalámbricos al manejar a todo conductor menor de 18 — con permiso de aprendizaje o licencia provisional, incluso manos libres, salvo en una emergencia (Código de Transporte §545.424). Dura hasta los 18, no solo los primeros 12 meses.',
         visual: 'p-phone',
       },
       {
         title_en: 'One non-family minor passenger. Maximum.',
         title_es: 'Máximo un pasajero menor no familiar.',
-        body_en: 'One. NOT two. Crash rates double with each additional teen passenger — this rule is backed by 20 years of NHTSA data. Family members of any age don\'t count toward the limit.',
-        body_es: 'Uno. NO dos. Las tasas de choque se duplican con cada pasajero adolescente adicional.',
+        body_en: 'One. NOT two. For the first 12 months, your teen may carry no more than one passenger under 21 who isn\'t a family member. Crash risk rises with each additional teen passenger. Family members don\'t count toward the limit.',
+        body_es: 'Uno. NO dos. Durante los primeros 12 meses, tu adolescente no puede llevar más de un pasajero menor de 21 que no sea de la familia. El riesgo de choque sube con cada pasajero adolescente adicional. Los familiares no cuentan para el límite.',
         visual: 'p-passengers',
       },
     ],
@@ -40,21 +40,21 @@ window.APEX_PARENT_TOPICS = [
 
   {
     id: 'P2',
-    title_en: 'The 30 hours of behind-the-wheel — what counts',
-    title_es: 'Las 30 horas al volante — qué cuenta',
+    title_en: 'The 44 in-car hours — what counts',
+    title_es: 'Las 44 horas en el carro — qué cuenta',
     minutes: 7,
     shorts: [
       {
-        title_en: '30 hours total. 10 of them at night.',
-        title_es: '30 horas totales. 10 de ellas de noche.',
-        body_en: 'Texas requires 30 hours of supervised behind-the-wheel practice with you (or another licensed adult 21+) before the road test. AT LEAST 10 of those hours must be after sunset. APEX tracks both buckets automatically.',
-        body_es: 'Texas requiere 30 horas de práctica supervisada contigo (o un adulto licenciado 21+). MÍNIMO 10 horas deben ser después del atardecer.',
+        title_en: '44 hours: 7 + 7 + 30. At least 10 at night.',
+        title_es: '44 horas: 7 + 7 + 30. Al menos 10 de noche.',
+        body_en: 'The Parent-Taught program requires 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice — AT LEAST 10 of the practice hours at night. Any adult supervising practice must be 21+ and have held a license for at least one year. Goodlane totals the practice and night hours for you.',
+        body_es: 'El programa impartido por los padres exige 7 horas de instrucción al volante, 7 horas de observación dentro del carro y 30 horas de práctica supervisada — AL MENOS 10 de las horas de práctica de noche. Cualquier adulto que supervise la práctica debe tener 21+ años y licencia de al menos un año. Goodlane suma las horas de práctica y de noche por ti.',
         visual: 'p-hours',
       },
       {
         title_en: 'You sign every drive. Falsifying = state offense.',
         title_es: 'Tú firmas cada práctica. Falsificar = delito estatal.',
-        body_en: 'When your teen logs a drive in APEX, you e-sign it from your phone. The signature is your legally binding attestation that the drive happened as recorded. Falsifying TDLR-regulated records is a state-level offense — TDLR audits randomly.',
+        body_en: 'When your teen logs a drive in Goodlane, you e-sign it from your phone. The signature is your attestation that the drive happened as recorded. Falsifying driver education records can be a criminal offense in Texas.',
         body_es: 'Cuando tu adolescente registra una práctica, tú la firmas desde tu teléfono. Tu firma es una atestación legalmente vinculante.',
         visual: 'p-sign',
       },
@@ -66,8 +66,8 @@ window.APEX_PARENT_TOPICS = [
         visual: 'p-variety',
       },
     ],
-    ack_en: 'I will log all 30 hours honestly and include night + varied conditions.',
-    ack_es: 'Registraré las 30 horas con honestidad e incluiré noche y condiciones variadas.',
+    ack_en: 'I will log all 44 in-car hours honestly and include night + varied conditions.',
+    ack_es: 'Registraré las 44 horas en el carro con honestidad e incluiré noche y condiciones variadas.',
   },
 
   {
@@ -150,7 +150,7 @@ window.APEX_PARENT_TOPICS = [
       {
         title_en: 'Good-student discount: 10–25% if GPA ≥ 3.0.',
         title_es: 'Descuento por buen estudiante: 10–25% si el GPA ≥ 3.0.',
-        body_en: 'Most carriers (Progressive, GEICO, Allstate, State Farm) cut 10–25% off teen premiums for a B-average. Ask explicitly — they often don\'t volunteer it. Driver-ed completion (the certificate APEX issues) typically adds another 5–10%.',
+        body_en: 'Most carriers (Progressive, GEICO, Allstate, State Farm) cut 10–25% off teen premiums for a B-average. Ask explicitly — they often don\'t volunteer it. Some carriers also discount for a driver-ed completion certificate — ask.',
         body_es: 'Aseguradoras como Progressive, GEICO, Allstate cortan 10–25% por GPA de B+. Pregunta explícitamente.',
         visual: 'p-discount',
       },
@@ -232,8 +232,8 @@ window.APEX_PARENT_TOPICS = [
       {
         title_en: 'Bring everything. They will ask for everything.',
         title_es: 'Trae todo. Te van a pedir todo.',
-        body_en: 'Required at the DPS: learner permit (original), proof of identity, proof of insurance for the vehicle, vehicle registration, vehicle inspection (current), the APEX completion certificate, your DE-964 BTW log, and the parent ID. Missing any one = come back another day.',
-        body_es: 'Requerido en el DPS: permiso, identificación, prueba de seguro del vehículo, registro, inspección vehicular vigente, certificado APEX, formato DE-964, ID de padre.',
+        body_en: 'Bring to DPS: the learner license, proof of identity, the DE-964 driver education certificate (issued by the course provider), the Impact Texas Teen Drivers (ITTD) certificate (completed within the last 90 days), proof of insurance for the vehicle, current registration and inspection, and the parent ID. Check the DPS website for the current list before you go. Missing any one = come back another day.',
+        body_es: 'Lleva al DPS: el permiso de aprendizaje, identificación, el certificado de educación vial DE-964 (emitido por el proveedor del curso), el certificado de Impact Texas Teen Drivers (ITTD) (completado en los últimos 90 días), prueba de seguro del vehículo, registro e inspección vigentes, e ID del padre. Revisa la lista actual en el sitio del DPS antes de ir.',
         visual: 'p-checklist',
       },
       {

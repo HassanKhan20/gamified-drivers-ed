@@ -13,8 +13,8 @@
   .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 100px; line-height: 1.65; color: var(--ink-300, #2a313b); }
   .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 7px; }
   .back:hover { background: var(--bg-3); color: var(--ink-50); }
-  h1 { font-family: 'Inter', system-ui, sans-serif; font-size: 32px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); margin: 18px 0 6px; }
-  h2 { font-family: 'Inter', system-ui, sans-serif; font-size: 19px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink-50); margin: 32px 0 8px; }
+  h1{ font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); margin: 18px 0 6px; }
+  h2{ font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink-50); margin: 32px 0 8px; }
   p, li { font-size: 14.5px; }
   ul { padding-left: 20px; }
   .crumb { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
@@ -109,13 +109,22 @@
     <h2>7. Students under 13 (COPPA)</h2>
     <p>Goodlane is not aimed at children under 13. Texas driver education starts at 14. If you're under 13, please don't create an account. If you're a parent and your child under 13 has one, email us and we'll delete it.</p>
 
-    <h2>8. Cookies</h2>
+    <h2>8. Camera use in the practice sim</h2>
+    <p>The practice sim (Beta features &rarr; Practice Sim) asks for your webcam so it can tell whether you checked your mirror, looked over your shoulder, and kept your hands on the wheel. Three things are true about it, and we mean them literally:</p>
+    <ul>
+      <li><strong>No video ever leaves your device.</strong> The analysis runs inside your browser. We do not upload, record, store, or transmit any frame, image, still, or body-position data — and neither we nor anyone else can see your camera feed. There is no server that receives it.</li>
+      <li><strong>Only the score is saved.</strong> What reaches your account is the rubric result: which checks you passed, which you missed, and your points. Numbers, nothing more.</li>
+      <li><strong>It is optional and reversible.</strong> You can decline the camera, turn it off mid-drill, or never open the drill at all. The course does not require it, and checks we cannot see are marked "not measured" rather than counted against you.</li>
+    </ul>
+    <p>Your browser asks for camera permission separately and you can revoke it at any time in your browser settings. When you leave the page, the camera stream is stopped.</p>
+
+    <h2>9. Cookies</h2>
     <p>One cookie: <code>apex_sess</code>. It holds a random session token, lives 30 days, and is HttpOnly. We use no advertising or analytics cookies.</p>
 
-    <h2>9. Changes to this page</h2>
+    <h2>10. Changes to this page</h2>
     <p>If we change something material, we'll post a notice on your dashboard the next time you sign in. The "Last updated" date at the top always reflects the current version.</p>
 
-    <h2>10. Contact</h2>
+    <h2>11. Contact</h2>
     <p>Questions, requests, or complaints: <strong>privacy@goodlane.example</strong>. We answer.</p>
   </section>
 
@@ -188,13 +197,22 @@
     <h2>7. Estudiantes menores de 13 (COPPA)</h2>
     <p>Goodlane no es para menores de 13. La educación vial en Texas empieza a los 14. Si tienes menos de 13, por favor no crees cuenta. Si eres padre y tu hijo menor de 13 ya tiene una, escríbenos y la borramos.</p>
 
-    <h2>8. Cookies</h2>
+    <h2>8. Uso de la cámara en el simulador de práctica</h2>
+    <p>El simulador de práctica (Funciones beta &rarr; Simulador de práctica) pide tu cámara para saber si revisaste el espejo, miraste por encima del hombro y mantuviste las manos en el volante. Tres cosas son ciertas, y las decimos literalmente:</p>
+    <ul>
+      <li><strong>Ningún video sale de tu dispositivo.</strong> El análisis ocurre dentro de tu navegador. No subimos, grabamos, guardamos ni transmitimos ningún fotograma, imagen ni dato de posición corporal — ni nosotros ni nadie más puede ver tu cámara. No hay servidor que lo reciba.</li>
+      <li><strong>Solo se guarda el puntaje.</strong> Lo que llega a tu cuenta es el resultado de la rúbrica: qué revisiones aprobaste, cuáles fallaste y tus puntos. Números, nada más.</li>
+      <li><strong>Es opcional y reversible.</strong> Puedes rechazar la cámara, apagarla a mitad del ejercicio, o nunca abrir el ejercicio. El curso no lo requiere, y las revisiones que no podemos ver se marcan como "no medido" en vez de contar en tu contra.</li>
+    </ul>
+    <p>Tu navegador pide el permiso de cámara por separado y puedes revocarlo cuando quieras en la configuración de tu navegador. Al salir de la página, la transmisión de la cámara se detiene.</p>
+
+    <h2>9. Cookies</h2>
     <p>Una cookie: <code>apex_sess</code>. Guarda un token de sesión aleatorio, vive 30 días, y es HttpOnly. No usamos cookies publicitarias ni analíticas.</p>
 
-    <h2>9. Cambios a esta página</h2>
+    <h2>10. Cambios a esta página</h2>
     <p>Si cambiamos algo importante, lo avisamos en tu panel la próxima vez que inicies sesión. La fecha de "Última actualización" arriba siempre refleja la versión vigente.</p>
 
-    <h2>10. Contacto</h2>
+    <h2>11. Contacto</h2>
     <p>Preguntas, solicitudes o quejas: <strong>privacy@goodlane.example</strong>. Respondemos.</p>
   </section>
 </div>

@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Goodlane · Reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css" />
+<style>
+  /* ---------- Lean reader.
+       Text-first. No gamification, no XP, no streaks, no 3D.
+       Just: read → quiz → next. Compliance is invisible + enforced. ---------- */
+  html, body { background: var(--bg-1); color: var(--ink-100); }
+  body { padding: 0; }
+
+  /* Top bar — sticky, minimal, just crumb + progress + lang toggle */
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: var(--bg-1);
+    border-bottom: 1px solid var(--hairline);
+    padding: 12px 22px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .topbar .back {
+    color: var(--ink-500); font-size: 13px; font-weight: 600;
+    font-family: 'Inter', system-ui, sans-serif;
+    padding: 4px 8px; border-radius: 6px;
+  }
+  .topbar .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  .topbar .crumb {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 11px;
+    color: var(--ink-500); flex: 1; letter-spacing: 0.14em;
+    text-transform: uppercase; font-weight: 700;
+  }
+  .topbar .lang, .topbar .prog {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 12px;
+    padding: 4px 10px; border-radius: 6px; cursor: pointer;
+  }
+  .topbar .lang { color: var(--ink-500); }
+  .topbar .lang:hover { background: var(--bg-3); color: var(--ink-50); }
+  .topbar .prog { color: var(--signal-deep); font-weight: 700; cursor: default; }
+  .prog-line { position: sticky; top: 45px; z-index: 39; height: 2px; background: var(--bg-3); }
+  .prog-line .fill { height: 100%; background: var(--signal); transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
+
+  /* Reading content — serif body, wide margins, calm rhythm */
+  .reader {
+    max-width: 640px; margin: 0 auto; padding: 44px 22px 140px;
+    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    font-size: 19px; line-height: 1.7;
+    color: var(--ink-100);
+  }
+  .reader h1 {
+    font-family: var(--font-display); font-size: clamp(28px, 4.2vw, 36px); font-weight: 700;
+    letter-spacing: -0.03em; line-height: 1.1;
+    margin: 0 0 8px; color: var(--ink-50);
+  }
+  .reader .chapter-meta {
+    font-family: 'Inter', system-ui, sans-serif; font-size: 12px;
+    color: var(--ink-500); letter-spacing: 0.14em;
+    text-transform: uppercase; font-weight: 600; margin-bottom: 34px;
+  }
+  .reader h2 {
+    font-family: var(--font-display); font-size: 22px; font-weight: 700; letter-spacing: -0.02em;
+    color: var(--ink-50); margin: 38px 0 12px;
+  }
+  .reader p { margin: 0 0 22px; }
+  .reader ul { margin: 0 0 22px; padding-left: 22px; }
+  .reader li { margin-bottom: 8px; }
+
+  /* Rule callout — restrained, no gradient, no icon */
+  .rule-callout {
+    background: var(--signal-bg);
+    border-left: 3px solid var(--signal);
+    padding: 20px 24px; border-radius: 6px;
+    margin: 28px 0; font-family: 'Inter', system-ui, sans-serif;
+    font-size: 15px; line-height: 1.55;
+  }
+  .rule-callout .tag {
+    display: block; font-size: 10.5px; letter-spacing: 0.16em;
+    text-transform: uppercase; font-weight: 700;
+    color: var(--signal-deep); margin-bottom: 6px;
+  }
+  .rule-callout .rtitle {
+    font-family: var(--font-display); font-size: 18px; font-weight: 700;
+    color: var(--ink-50); margin-bottom: 8px; line-height: 1.3;
+  }
+  .rule-callout .stat {
+    margin-top: 14px; display: flex; align-items: baseline; gap: 14px;
+    padding-top: 14px; border-top: 1px solid var(--signal-soft);
+  }
+  .rule-callout .stat-num {
+    font-family: var(--font-display); font-size: 26px; font-weight: 800;
+    color: var(--signal-deep); line-height: 1;
+  }
+  .rule-callout .stat-body { font-size: 14px; color: var(--ink-300); }
+
+  /* Key points — quiet background box */
+  .keypoints {
+    background: var(--bg-3); padding: 18px 22px; border-radius: 6px;
+    margin: 28px 0; font-family: 'Inter', system-ui, sans-serif; font-size: 15px;
+  }
+  .keypoints .kp-heading {
+    font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase;
+    font-weight: 700; color: var(--ink-500); margin-bottom: 10px;
+  }
+  .keypoints ul { margin: 0; padding-left: 20px; font-family: 'Inter', system-ui, sans-serif; }
+  .keypoints li { margin-bottom: 6px; }
+
+  /* Quiz gate at end of chapter — plain, sequential */
+  .quiz-gate {
+    margin-top: 48px; padding-top: 32px;
+    border-top: 1px solid var(--hairline);
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  .quiz-gate h3 {
+    font-family: var(--font-display); font-size: 22px; font-weight: 700;
+    letter-spacing: -0.02em; color: var(--ink-50); margin: 0 0 8px;
+  }
+  .quiz-gate .quiz-sub {
+    font-size: 13.5px; color: var(--ink-500); margin: 0 0 24px;
+  }
+  .quiz-q { margin-bottom: 26px; }
+  .quiz-q .qtext {
+    font-size: 16px; font-weight: 600; color: var(--ink-100);
+    margin-bottom: 12px; line-height: 1.45;
+  }
+  .quiz-opt {
+    display: block; width: 100%; text-align: left;
+    padding: 12px 16px; border-radius: 8px;
+    background: var(--bg-2); border: 1px solid var(--hairline);
+    margin-bottom: 8px; font: inherit; font-size: 15px;
+    color: var(--ink-100); cursor: pointer;
+    transition: border-color 0.14s, background 0.14s;
+  }
+  .quiz-opt:hover:not(:disabled) { border-color: var(--signal); background: var(--signal-bg); }
+  .quiz-opt.selected { border-color: var(--signal); background: var(--signal-bg); font-weight: 600; }
+  .quiz-opt.correct { border-color: var(--signal); background: var(--signal-bg); color: var(--signal-deep); font-weight: 700; }
+  .quiz-opt.wrong { border-color: var(--danger); background: #fce8e8; color: var(--danger); font-weight: 600; }
+  .quiz-opt:disabled { cursor: default; }
+  .quiz-explain {
+    margin-top: 6px; font-size: 13px; color: var(--ink-500);
+    padding: 10px 14px; background: var(--bg-3); border-radius: 6px; line-height: 1.5;
+  }
+  .quiz-result {
+    margin-top: 20px; padding: 14px 18px; border-radius: 8px;
+    font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
+  }
+  .quiz-result.pass { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft); }
+  .quiz-result.fail { background: #fce8e8; color: var(--danger); border: 1px solid #f5c6c6; }
+
+  /* Next / retry CTA */
+  .next-cta { margin-top: 32px; text-align: center; }
+  .next-cta .btn {
+    padding: 14px 28px; border-radius: 10px; font-size: 15px;
+    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
+    background: var(--signal); color: #fff; border: 0; cursor: pointer;
+    box-shadow: var(--shadow-primary);
+  }
+  .next-cta .btn:disabled {
+    background: var(--bg-3); color: var(--ink-500); cursor: not-allowed;
+    box-shadow: none;
+  }
+  .next-cta .btn.secondary {
+    background: var(--bg-2); color: var(--ink-50);
+    border: 1px solid var(--hairline-strong); box-shadow: none;
+  }
+  .next-cta .hint {
+    display: block; margin-top: 10px; font-family: 'Inter', system-ui, sans-serif;
+    font-size: 12px; color: var(--ink-500);
+  }
+
+  /* Bottom bar — sticky, time-on-task + save */
+  .bottombar {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+    background: var(--bg-2); border-top: 1px solid var(--hairline);
+    padding: 10px 22px;
+    display: flex; align-items: center; gap: 18px;
+    font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px;
+    color: var(--ink-500);
+  }
+  .bottombar .time { display: flex; align-items: center; gap: 6px; }
+  .bottombar .time b { color: var(--ink-50); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bottombar .time.met { color: var(--signal-deep); }
+  .bottombar .time.met b { color: var(--signal-deep); }
+  .bottombar .spacer { flex: 1; }
+  .bottombar .save {
+    color: var(--ink-500); font-size: 13px; padding: 6px 12px; border-radius: 6px;
+  }
+  .bottombar .save:hover { color: var(--ink-50); background: var(--bg-3); }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="back" href="dashboard.html">← Dashboard</a>
+  <div class="crumb" id="crumb">Loading…</div>
+  <div class="lang" id="langBtn" title="Switch language">EN / ES</div>
+  <div class="prog" id="progText">—</div>
+</div>
+<div class="prog-line"><div class="fill" id="progFill" style="width: 0%"></div></div>
+
+<div class="reader" id="reader">
+  <p style="color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif; font-size: 14px;">
+    Loading chapter…
+  </p>
+</div>
+
+<div class="bottombar">
+  <div class="time" id="timeBox">
+    <span>Time on chapter:</span> <b id="timeText">0:00</b> / <span id="timeFloor">—</span>
+  </div>
+  <div class="spacer"></div>
+  <a class="save" href="dashboard.html">Save + close</a>
+</div>
+
+<script src="scripts/api.js"></script>
+<script src="scripts/app.js"></script>
+<script src="scripts/curriculum.js"></script>
+<script src="scripts/curriculum_es.js"></script>
+<script>
+(async function () {
+  // ---------- State ----------
+  const params = new URLSearchParams(location.search);
+  const chapterId = params.get('id') || '1.1';
+  let lang = (localStorage.getItem('apex_lang') === 'es') ? 'es' : 'en';
+  const T = (en, es) => lang === 'es' ? es : en;
+
+  // Look up chapter from curriculum.
+  const C = window.APEX_CURRICULUM;
+  if (!C) { document.getElementById('reader').innerHTML = '<p>Curriculum not loaded.</p>'; return; }
+  const chapter = C.byId(chapterId);
+  if (!chapter) { document.getElementById('reader').innerHTML = '<p>Chapter not found.</p>'; return; }
+
+  // Reader only handles pure reading chapters. Scenarios + checkpoints fall
+  // back to the legacy full lesson renderer.
+  if (chapter.type !== 'reading') {
+    location.href = 'lesson.html?id=' + encodeURIComponent(chapter.id);
+    return;
+  }
+
+  // ---------- Bilingual overlay (uses curriculum_es for content) ----------
+  const esData = (window.APEX_CURRICULUM_ES && window.APEX_CURRICULUM_ES[chapter.id]) || null;
+  function chapterField(field) {
+    if (lang === 'es' && esData && esData[field]) return esData[field];
+    return chapter[field];
+  }
+
+  // ---------- Render ----------
+  function render() {
+    const title  = chapterField('title');
+    const body   = chapterField('body') || [];
+    const rule   = chapterField('rule') || chapter.rule;
+    const kp     = chapterField('keyPoints') || chapter.keyPoints || [];
+    const quiz   = chapter.quiz || [];  // quiz answers stay in English for now
+
+    // Crumb + progress
+    document.getElementById('crumb').textContent =
+      T('Module ' + chapter.moduleNum, 'Módulo ' + chapter.moduleNum) +
+      ' · ' + T('Chapter', 'Capítulo') + ' ' + chapter.id;
+    document.title = 'Goodlane · ' + chapter.id + ' · ' + title;
+
+    // Course progress
+    const s = (window.APEX && APEX.load) ? APEX.load() : { completedLessons: [] };
+    const done = (s.completedLessons || []).length;
+    const total = C.allChapters.length;
+    const pct = Math.round(done / total * 100);
+    document.getElementById('progText').textContent = pct + '%';
+    document.getElementById('progFill').style.width = pct + '%';
+
+    // Body
+    const parts = [];
+    parts.push('<h1>' + escapeHtml(title) + '</h1>');
+    parts.push('<div class="chapter-meta">' +
+      T(chapter.minutes + ' min · reading', chapter.minutes + ' min · lectura') +
+      '</div>');
+    body.forEach(p => parts.push('<p>' + escapeHtml(p) + '</p>'));
+
+    if (rule && (rule.title || rule.body)) {
+      parts.push('<div class="rule-callout">');
+      parts.push('<span class="tag">' + escapeHtml(rule.tag || T('THE RULE', 'LA REGLA')) + '</span>');
+      if (rule.title) parts.push('<div class="rtitle">' + escapeHtml(rule.title) + '</div>');
+      if (rule.body)  parts.push('<div>' + escapeHtml(String(rule.body).replace(/<[^>]+>/g, '')) + '</div>');
+      if (rule.stat)  {
+        parts.push('<div class="stat">');
+        parts.push('<div class="stat-num">' + escapeHtml(rule.stat.num || '') + '</div>');
+        parts.push('<div class="stat-body">' + escapeHtml(rule.stat.body || '') + '</div>');
+        parts.push('</div>');
+      }
+      parts.push('</div>');
+    }
+
+    if (kp.length) {
+      parts.push('<div class="keypoints">');
+      parts.push('<div class="kp-heading">' + T('KEY POINTS', 'PUNTOS CLAVE') + '</div>');
+      parts.push('<ul>' + kp.map(x => '<li>' + escapeHtml(x) + '</li>').join('') + '</ul>');
+      parts.push('</div>');
+    }
+
+    // Quiz gate at end (mastery threshold enforced server-side; here we
+    // require pass to enable the Next button.)
+    if (quiz.length) {
+      parts.push('<div class="quiz-gate">');
+      parts.push('<h3>' + T('Check for understanding', 'Verificación de comprensión') + '</h3>');
+      parts.push('<p class="quiz-sub">' +
+        T('Answer to unlock the next chapter. You can retake.',
+          'Responde para desbloquear el siguiente capítulo. Puedes reintentarlo.') +
+        '</p>');
+      quiz.forEach((q, i) => {
+        parts.push('<div class="quiz-q" data-qi="' + i + '">');
+        parts.push('<div class="qtext">' + (i + 1) + '. ' + escapeHtml(q.q) + '</div>');
+        (q.options || []).forEach((opt, oi) => {
+          parts.push('<button class="quiz-opt" data-oi="' + oi + '">' + escapeHtml(opt) + '</button>');
+        });
+        parts.push('<div class="quiz-explain" style="display:none;"></div>');
+        parts.push('</div>');
+      });
+      parts.push('<div class="quiz-result" id="quizResult" style="display:none;"></div>');
+      parts.push('</div>');
+    }
+
+    // Next CTA
+    parts.push('<div class="next-cta">');
+    const next = C.nextChapter(chapter.id);
+    parts.push('<button class="btn" id="nextBtn" disabled>' +
+      T((next ? 'Next: ' + next.id + ' →' : 'Finish course →'),
+        (next ? 'Siguiente: ' + next.id + ' →' : 'Terminar el curso →')) +
+      '</button>');
+    parts.push('<span class="hint" id="nextHint">' +
+      T('Complete the check + reach the time floor to continue.',
+        'Completa la verificación y alcanza el tiempo mínimo para continuar.') +
+      '</span>');
+    parts.push('</div>');
+
+    document.getElementById('reader').innerHTML = parts.join('');
+    wireQuiz(quiz, next);
+  }
+
+  // ---------- Quiz behavior ----------
+  const answers = {}; // qi -> selected oi
+  let quizPassed = false;
+
+  function wireQuiz(quiz, next) {
+    document.querySelectorAll('.quiz-q').forEach(qEl => {
+      const qi = +qEl.dataset.qi;
+      const opts = qEl.querySelectorAll('.quiz-opt');
+      const explain = qEl.querySelector('.quiz-explain');
+      opts.forEach(btn => {
+        btn.addEventListener('click', () => {
+          if (answers[qi] !== undefined) return; // one shot per question
+          const oi = +btn.dataset.oi;
+          answers[qi] = oi;
+          if (window.APEX_API && APEX_API.recordAnswer) APEX_API.recordAnswer(chapter.id + ':' + qi, oi);
+          const correct = quiz[qi].correct;
+          opts.forEach((b, i) => {
+            b.disabled = true;
+            if (i === correct) b.classList.add('correct');
+            else if (i === oi) b.classList.add('wrong');
+          });
+          if (quiz[qi].why) {
+            explain.textContent = (oi === correct ? T('Correct. ', 'Correcto. ') : T('Not quite. ', 'No exactamente. ')) + quiz[qi].why;
+            explain.style.display = 'block';
+          }
+          checkQuizComplete(quiz, next);
+        });
+      });
+    });
+    document.getElementById('nextBtn').addEventListener('click', onNext);
+  }
+
+  function resetQuiz() {
+    for (const k of Object.keys(answers)) delete answers[k];
+    document.querySelectorAll('.quiz-q').forEach(qEl => {
+      qEl.querySelectorAll('.quiz-opt').forEach(b => { b.disabled = false; b.classList.remove('correct', 'wrong'); });
+      const ex = qEl.querySelector('.quiz-explain');
+      if (ex) { ex.style.display = 'none'; ex.textContent = ''; }
+    });
+    const result = document.getElementById('quizResult');
+    result.style.display = 'none';
+    result.textContent = '';
+    const first = document.querySelector('.quiz-q');
+    if (first) first.scrollIntoView({ behavior: 'smooth', block: 'center' });
+  }
+
+  function completionErrorText(detail) {
+    const err = detail && detail.error;
+    if (err === 'minutes_under_floor') {
+      const rem = Math.max(1, Math.ceil(((detail.required_seconds || 0) - (detail.have_seconds || 0)) / 60));
+      return T('About ' + rem + ' more minute(s) of reading time are needed for this chapter.',
+               'Se necesitan unos ' + rem + ' minuto(s) más de lectura en este capítulo.');
+    }
+    if (err === 'quiz_not_passed') return T('Answer the chapter questions and score at least 70% to continue.',
+                                            'Responde las preguntas del capítulo con al menos 70% para continuar.');
+    if (err === 'chapter_locked') return T('Finish the previous chapter first.', 'Termina primero el capítulo anterior.');
+    return T('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.');
+  }
+
+  function checkQuizComplete(quiz, next) {
+    const answered = Object.keys(answers).length;
+    if (answered < quiz.length) return;
+    let correct = 0;
+    for (const qi in answers) if (answers[qi] === quiz[qi].correct) correct++;
+    const pct = correct / quiz.length;
+    const passed = pct >= 0.70;
+    const result = document.getElementById('quizResult');
+    result.style.display = 'block';
+    if (passed) {
+      quizPassed = true;
+      result.className = 'quiz-result pass';
+      result.textContent = T('Passed — ' + correct + ' of ' + quiz.length + ' correct.',
+                             'Aprobado — ' + correct + ' de ' + quiz.length + ' correctas.');
+    } else {
+      result.className = 'quiz-result fail';
+      result.textContent = T('You got ' + correct + '/' + quiz.length + '. You need 70% to continue. ',
+                             'Obtuviste ' + correct + '/' + quiz.length + '. Necesitas 70% para continuar. ');
+      const retry = document.createElement('button');
+      retry.className = 'btn btn-ghost';
+      retry.type = 'button';
+      retry.textContent = T('Try the questions again', 'Intentar las preguntas de nuevo');
+      retry.addEventListener('click', resetQuiz);
+      result.appendChild(retry);
+    }
+    tryEnableNext();
+  }
+
+  // ---------- Compliance timer ----------
+  // Time is measured by the shared compliance timer (scripts/compliance/
+  // timer.js): it pauses when the tab is hidden or after 60s with no input,
+  // and the server credits at most the real time that has passed. This box
+  // only DISPLAYS it (server total + locally-active seconds since the last
+  // accepted tick). Next unlocks on the server's total, not the local count.
+  let timerFloorSec = 0;
+  let timerAccumSec = 0;
+  let localActive = 0;
+  let floorMet = false;
+  let lastInputAt = Date.now();
+  const IDLE_MS = 60000;
+  ['keydown', 'pointerdown', 'wheel', 'scroll', 'touchstart'].forEach(ev =>
+    window.addEventListener(ev, () => { lastInputAt = Date.now(); }, { passive: true }));
+
+  async function loadFloorStatus() {
+    try {
+      const r = await fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'include' });
+      if (r.ok) {
+        const st = await r.json();
+        timerFloorSec = st.required_seconds || 0;
+        timerAccumSec = st.accumulated_seconds || 0;
+        localActive = 0;
+        floorMet = !!st.met;
+        renderTimeBox();
+        tryEnableNext();
+      }
+    } catch (e) {}
+  }
+
+  function isPaused() {
+    return document.hidden || (Date.now() - lastInputAt > IDLE_MS);
+  }
+
+  function renderTimeBox() {
+    const shown = timerAccumSec + localActive;
+    const displaySec = timerFloorSec ? Math.min(timerFloorSec, shown) : shown;
+    const paused = isPaused() && !floorMet;
+    document.getElementById('timeText').textContent =
+      (paused ? T('Paused', 'En pausa') + ' · ' : '') + fmt(displaySec);
+    document.getElementById('timeFloor').textContent = timerFloorSec ? fmt(timerFloorSec) : T('no minimum', 'sin mínimo');
+    const box = document.getElementById('timeBox');
+    box.classList.toggle('met', floorMet);
+    box.title = paused
+      ? T('Timer paused: scroll, tap or press a key to keep counting.',
+          'Temporizador en pausa: desplázate, toca o presiona una tecla para seguir.')
+      : '';
+  }
+  function fmt(sec) {
+    const m = Math.floor(sec / 60), s = sec % 60;
+    return m + ':' + (s < 10 ? '0' : '') + s;
+  }
+
+  setInterval(() => {
+    if (!isPaused()) localActive += 1;
+    renderTimeBox();
+  }, 1000);
+
+  // The shared timer announces every tick the server accepted.
+  document.addEventListener('apex:timer-credited', (e) => {
+    if (typeof e.detail.total_seconds === 'number') timerAccumSec = e.detail.total_seconds;
+    localActive = 0;
+    if (timerFloorSec && timerAccumSec >= timerFloorSec && !floorMet) {
+      floorMet = true;
+      tryEnableNext();
+    }
+    renderTimeBox();
+  });
+
+  function tryEnableNext() {
+    const btn = document.getElementById('nextBtn');
+    const hint = document.getElementById('nextHint');
+    if (!btn) return;
+    const canProceed = quizPassed && floorMet;
+    btn.disabled = !canProceed;
+    if (canProceed) {
+      hint.textContent = T('Ready to continue.', 'Listo para continuar.');
+    } else if (!quizPassed) {
+      hint.textContent = T('Answer the questions above to continue.',
+                          'Responde las preguntas arriba para continuar.');
+    } else {
+      const rem = Math.max(1, Math.ceil((timerFloorSec - (timerAccumSec + localActive)) / 60));
+      hint.textContent = T('About ' + rem + ' more minute(s) required (Texas §84.501).',
+                          'Faltan unos ' + rem + ' minuto(s) (§84.501 de Texas).');
+    }
+  }
+
+  async function onNext() {
+    if (window.__apexFlushTimer) await window.__apexFlushTimer();
+    await loadFloorStatus();
+    // Server-side completion — the endpoint enforces the floor server-side too.
+    try {
+      const r = await fetch('/api/progress/lesson', {
+        method: 'POST', credentials: 'include',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ lesson_id: chapter.id, minutes: chapter.minutes, xp: 50 })
+      });
+      if (!r.ok) {
+        const body = await r.json().catch(() => ({}));
+        document.getElementById('nextHint').textContent = completionErrorText(body.detail);
+        return;
+      }
+    } catch (e) {
+      document.getElementById('nextHint').textContent = T('Network error. Try again.', 'Error de red. Intenta de nuevo.');
+      return;
+    }
+    // Optimistic local update
+    if (window.APEX && APEX.completeLesson) APEX.completeLesson(chapter.id);
+    const next = C.nextChapter(chapter.id);
+    location.href = next ? ('read.html?id=' + encodeURIComponent(next.id)) : 'dashboard.html?done=1';
+  }
+
+  // ---------- Lang toggle ----------
+  document.getElementById('langBtn').addEventListener('click', () => {
+    lang = (lang === 'en') ? 'es' : 'en';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    render();
+    tryEnableNext();
+  });
+
+  // ---------- Escape ----------
+  function escapeHtml(s) {
+    return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  }
+
+  // ---------- Boot ----------
+  try { if (window.APEX && APEX.refresh) await APEX.refresh(); } catch (e) {}
+  render();
+  loadFloorStatus();
+})();
+</script>
+<script type="module">
+  // TDLR compliance: shared anti-skip timer + tamper signals + identity check
+  import { startTimer, flushNow } from './scripts/compliance/timer.js';
+  import { startTamperWatch } from './scripts/compliance/tamper.js';
+  import { maybeChallenge } from './scripts/compliance/identity.js';
+  const _cid = new URLSearchParams(location.search).get('id') || '1.1';
+  if (_cid) {
+    startTimer(_cid).catch(() => {});
+    startTamperWatch(_cid);
+    maybeChallenge(_cid);
+    window.__apexFlushTimer = flushNow;
+  }
+</script>
+<script type="module" src="scripts/compliance/bootstrap.js"></script>
+</body>
+</html>

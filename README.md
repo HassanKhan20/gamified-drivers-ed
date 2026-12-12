@@ -50,6 +50,7 @@ gamified-drivers-ed/
 | `course.html` | List view of the curriculum tree (alternative to roadmap) |
 | `lesson.html?id=X.Y` | Data-driven lesson player (scenario / reading / checkpoint) |
 | `drive.html?scenario=...` | Three.js driving simulator (free / parking / checkpoint / finaltest) |
+| `practice.html` | Camera-graded practice sim — steer with your hands, graded on mirror / blind-spot / signal habits. All inference on-device. |
 | `garage.html` | All 6 cars w/ live 3D previews + lock states |
 | `games.html` | Game corner hub w/ leaderboard |
 | `game-signs.html` | Drag-drop traffic-sign matching |

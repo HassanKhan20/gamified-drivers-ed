@@ -14,13 +14,13 @@
   .lesson-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
   .back-link { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
   .back-link:hover { color: var(--ink-900); }
-  .lesson-title { font-family: 'Inter', system-ui, sans-serif; font-size: 24px; font-weight: 700; margin: 14px 0 6px; letter-spacing: -0.02em; }
+  .lesson-title{ font-family: var(--font-display); font-size: 24px; font-weight: 700; margin: 14px 0 6px; letter-spacing: -0.02em; }
   .lesson-sub { color: var(--ink-500); font-size: 14px; margin: 0 0 24px; }
 
   .step { display: none; }
   .step.active { display: block; }
 
-  .question { font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 700; margin: 24px 0 18px; letter-spacing: -0.02em; }
+  .question{ font-family: var(--font-display); font-size: 22px; font-weight: 700; margin: 24px 0 18px; letter-spacing: -0.02em; }
   .lesson-actions { display: flex; gap: 10px; margin-top: 24px; justify-content: flex-end; }
 
   .feedback { padding: 18px; border-radius: 12px; margin-top: 20px; border: 1px solid; display: flex; gap: 14px; align-items: flex-start; backdrop-filter: blur(20px); }
@@ -41,7 +41,7 @@
   .rule-card p { color: var(--ink-300); }
   .rule-card strong { color: var(--ink-50); }
   .rule-stat { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 10px; padding: 14px; margin-top: 16px; display: flex; align-items: center; gap: 14px; }
-  .rule-stat-num { font-family: 'Inter', system-ui, sans-serif; font-size: 30px; font-weight: 800; color: var(--signal); line-height: 1; }
+  .rule-stat-num{ font-family: var(--font-display); font-size: 30px; font-weight: 800; color: var(--signal); line-height: 1; }
   .rule-stat > div { color: var(--ink-300); }
 
   .reading-card { background: var(--glass); border: 1px solid var(--hairline); border-radius: 14px; padding: 24px; line-height: 1.65; color: var(--ink-300); backdrop-filter: blur(20px); }
@@ -67,7 +67,7 @@
 
   .reward-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
   .reward { background: var(--glass); border: 1px solid var(--hairline); border-radius: 10px; padding: 16px; text-align: center; }
-  .reward .num { font-family: 'Inter', system-ui, sans-serif; font-size: 26px; font-weight: 800; color: var(--signal); }
+  .reward .num{ font-family: var(--font-display); font-size: 26px; font-weight: 800; color: var(--signal); }
   .reward .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; margin-top: 6px; }
 
   .time-pill {
@@ -133,8 +133,8 @@
     font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--signal-soft);
     letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; margin-bottom: 8px;
   }
-  .ls-content h3 {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 22px;
+  .ls-content h3{
+    font-family: var(--font-display); font-weight: 800; font-size: 22px;
     letter-spacing: -0.015em; margin: 0 0 10px;
     text-shadow: 0 2px 18px rgba(0,0,0,0.6);
   }
@@ -170,7 +170,7 @@
     color: #fff; text-align: center; padding: 40px 24px; gap: 12px;
     display: flex; flex-direction: column; align-items: center; justify-content: center;
   }
-  .ls-end h3 { font-family: 'Inter', system-ui, sans-serif; font-size: 22px; font-weight: 800; margin: 0; letter-spacing: -0.015em; }
+  .ls-end h3{ font-family: var(--font-display); font-size: 22px; font-weight: 800; margin: 0; letter-spacing: -0.015em; }
   .ls-end p { color: rgba(255,255,255,0.7); margin: 0; max-width: 320px; line-height: 1.5; font-size: 14px; }
   .ls-end .row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
   .ls-end button {
@@ -206,9 +206,9 @@
 <div class="lesson-frame">
 
   <div class="lesson-header">
-    <a href="roadmap.html" class="back-link">
+    <a href="dashboard.html" class="back-link">
       <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-      Back to path
+      <span data-en="Back to course" data-es="Volver al curso">Back to course</span>
     </a>
     <div style="display: flex; align-items: center; gap: 10px;">
       <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: 'Inter', system-ui, sans-serif;" onclick="toggleReadAloud()" title="Read this chapter aloud">🔊</button>
@@ -744,14 +744,16 @@
         finishLesson();
       } else {
         document.getElementById('stepHost').querySelector('.step.active').innerHTML = `
-          <div class="reading-card" style="border-color: var(--danger); background: #fce8e8;">
-            <h3 style="color: var(--danger); margin-top: 0;">Not yet — try again.</h3>
-            <p>You got ${examState.correct} of ${chapter.exam.length}. You need ${examState.passNeeded} to pass.</p>
-            <p>Review the chapters in this module on the path, then come back.</p>
+          <div class="reading-card" style="border-color: var(--danger); background: var(--bg-2);">
+            <h3 style="color: var(--danger); margin-top: 0;">${L2('Not yet. Try again.', 'Todavía no. Intenta de nuevo.')}</h3>
+            <p>${L2('You got ' + examState.correct + ' of ' + chapter.exam.length + '. You need ' + examState.passNeeded + ' to pass.',
+                   'Obtuviste ' + examState.correct + ' de ' + chapter.exam.length + '. Necesitas ' + examState.passNeeded + ' para aprobar.')}</p>
+            <p>${L2('Review the chapters in this module from your course page, then come back.',
+                   'Repasa los capítulos de este módulo desde tu página del curso y luego regresa.')}</p>
           </div>
           <div class="lesson-actions">
-            <button class="btn btn-secondary btn-lg" onclick="location.reload()">Retake the exam</button>
-            <a class="btn btn-primary btn-lg" href="roadmap.html">Back to path →</a>
+            <button class="btn btn-secondary btn-lg" onclick="location.reload()">${L2('Retake the exam', 'Volver a presentar el examen')}</button>
+            <a class="btn btn-primary btn-lg" href="dashboard.html">${L2('Back to course →', 'Volver al curso →')}</a>
           </div>
         `;
       }
@@ -805,8 +807,8 @@
     const next = (window.APEX_CURRICULUM && APEX_CURRICULUM.nextChapter)
       ? APEX_CURRICULUM.nextChapter(chapter.id) : null;
     const nextBtn = next
-      ? `<a href="lesson.html?id=${encodeURIComponent(next.id)}" class="btn btn-primary btn-lg">${L2('Next chapter · ' + next.id + ' →', 'Siguiente capítulo · ' + next.id + ' →')}</a>`
-      : `<a href="roadmap.html" class="btn btn-primary btn-lg">${L2('Back to path →', 'Regresar al camino →')}</a>`;
+      ? `<a href="${next.type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(next.id)}" class="btn btn-primary btn-lg">${L2('Next chapter · ' + next.id + ' →', 'Siguiente capítulo · ' + next.id + ' →')}</a>`
+      : `<a href="dashboard.html?done=1" class="btn btn-primary btn-lg">${L2('Back to course →', 'Volver al curso →')}</a>`;
     return `
       <div class="complete-frame">
         <div class="complete-circle">
@@ -820,7 +822,7 @@
           <div class="reward"><div class="num" id="completedCount">—</div><div class="lbl">${L2('Chapters', 'Capítulos')}</div></div>
         </div>
         <div style="display: flex; gap: 10px; justify-content: center; margin-top: 24px;">
-          <a href="roadmap.html" class="btn btn-secondary btn-lg">${L2('Back to path', 'Regresar')}</a>
+          <a href="dashboard.html" class="btn btn-secondary btn-lg">${L2('Back to course', 'Volver al curso')}</a>
           ${nextBtn}
         </div>
       </div>
@@ -943,18 +945,27 @@
         }
       }
     } catch (e) { /* if status unavailable, fall through (server still enforces) */ }
+    // The server is the authority: it checks time, order and the recorded
+    // quiz score. Only mark the chapter done locally once it agrees.
+    try {
+      await APEX_API.completeLesson({ lesson_id: chapter.id });
+    } catch (e) {
+      const d = e && e.body && e.body.detail;
+      const err = d && d.error;
+      alert(err === 'quiz_not_passed'
+        ? L2('You need at least 70% on this chapter\'s questions to finish. Go back through the questions you missed and try again.',
+             'Necesitas al menos 70% en las preguntas de este capítulo para terminar. Repasa las que fallaste e intenta de nuevo.')
+        : err === 'chapter_locked'
+        ? L2('Finish the previous chapter first.', 'Termina primero el capítulo anterior.')
+        : L2('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.'));
+      return;
+    }
     stopTimer();
     if (_finishFloorTimer) { clearInterval(_finishFloorTimer); _finishFloorTimer = null; }
-    APEX.awardXP(50);
     APEX.bumpStreak();
     APEX.completeLesson(chapter.id);
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
-    // Credit either real engaged time, or the chapter's planned minutes if shorter is suspicious.
-    const engagedMin = Math.max(1, Math.floor(engagedSec / 60));
-    const credit = Math.min(chapter.minutes, engagedMin || chapter.minutes);
-    APEX.addChapterMinutes(chapter.id, credit);
-    // Server sync (fire-and-forget — local already updated optimistically).
-    APEX.finishLessonOnServer(chapter.id, credit, 50);
+    try { await APEX.refresh(); } catch (e) {}
 
     // Render complete panel. With the loop player active the step DOM is gone,
     // so always build the completion panel into stepHost. (Legacy scenario flow
@@ -970,7 +981,7 @@
     const cc = document.getElementById('completedCount');
     if (cc) cc.textContent = `${completed}/${total}`;
     const blurb = document.getElementById('completeBlurb');
-    if (blurb) blurb.textContent = L2(`Credited ${credit} min toward your 32 TDLR hours.`, `Se acreditaron ${credit} min hacia tus 32 horas TDLR.`);
+    if (blurb) blurb.textContent = L2(`Credited ${credit} min toward your course hours.`, `Se acreditaron ${credit} min hacia las horas de tu curso.`);
     fireXpBurst(50);
     fireConfetti(120);
   }

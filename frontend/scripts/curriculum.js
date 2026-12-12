@@ -1,4 +1,4 @@
-// APEX — TX Teen Driver Education curriculum (full authored content).
+// Goodlane — TX Teen Driver Education curriculum (full authored content).
 // Expanded for interactive loop-player delivery (see docs/superpowers/specs/2026-05-28-...).
 // Schema: chapter.type = 'reading' | 'scenario' | 'checkpoint'
 //   reading   -> body[], keyPoints[], quiz[], optional worked{}, optional miniScenario{}
@@ -17,64 +17,65 @@ window.APEX_CURRICULUM = {
       "chapters": [
         {
           "id": "1.1",
-          "title": "Welcome — what this course gives you",
+          "title": "Welcome — how this course works",
           "minutes": 30,
           "type": "reading",
           "body": [
-            "Welcome to APEX. You're here because Texas won't hand a 15-year-old a license on a promise to be careful. The state requires 32 instructional hours of driver education before you can take the DPS road test as a teen, and that number isn't something a school made up to fill a semester. It comes straight from the Texas Education Code Chapter 1001 and the rules TDLR (the Texas Department of Licensing and Regulation) writes to enforce it. Every legitimate Texas teen course, online or in a classroom, has to deliver those same 32 hours.",
-            "Here's why the state cares so much. Crashes are the number one killer of American teenagers, and the most dangerous stretch of any driver's life is the first six to twelve months on the road alone. Not because teens are reckless on purpose, but because they haven't built the pattern-recognition that turns a surprise into a non-event. The 32 hours exist to front-load some of that pattern-recognition before you're the one at the wheel with no instructor in the passenger seat. That's the whole bet, and it's a good one.",
-            "Now, most courses honor those 32 hours in the cheapest way possible: they lock each slide for 60 seconds, gray out the 'Next' button, and call the resulting boredom 'compliance.' You've probably already met software like that. You read the paragraph in nine seconds and then stare at a countdown for fifty-one. Multiply that across 32 hours and you've spent most of a workweek watching timers expire. That isn't learning. It's a hostage situation with a progress bar.",
-            "APEX is built on a different idea: the clock should measure attention, not patience. Instead of timing how long a slide sits on your screen, this course tracks active engagement — the scenarios you work through, the decisions you make, the quizzes you have to actually get right. When you're answering and deciding, the clock runs. When you walk away to grab a snack, the clock pauses. The total still has to reach the legally required 32 hours and APEX reports that real total to TDLR, but you spend those hours doing instead of waiting.",
-            "Let's be precise about one number, because it trips people up. A TDLR 'instructional hour' is not 60 minutes — it's 55 minutes of actual instruction, with the other 5 minutes reserved as break time. That's defined in TDLR rule 84.500. So when you see a chapter marked '50 minutes,' that's most of one credited instructional hour. It matters for your records: the certificate you eventually earn is built on these credited minutes adding up correctly.",
-            "The 32 classroom hours are only one half of becoming legal to drive in Texas. The other half is behind-the-wheel (BTW) practice: at least 30 hours of supervised driving with a licensed adult, and 10 of those 30 must be at night. That requirement exists because reading about a left turn across traffic and physically executing one are completely different skills. This course gives you the knowledge; the BTW hours wire it into your hands and feet. You need both, and the state checks for both.",
-            "So what should you actually be able to do when you finish? Three things. One: pass the DPS written knowledge test, the one that asks about speed limits, right-of-way, and signs. Two: show up to your road test already comfortable with the maneuvers, instead of practicing them for the first time in front of an examiner. Three — and this is the only one that matters once you're alone on the freeway — actually be a safer driver than the median teen who clicked through a slide deck without absorbing a word of it.",
-            "A note on how to use APEX so you get the third thing and not just the first two. When a scenario asks you to make a call, make it for real — decide what you'd do before you click, the way you'll have to decide at an intersection with no 'undo' button. When a quiz question stings because you got it wrong, that sting is the point; that's a mistake you just made for free in a chair instead of for real at 45 mph. Treat the wrong answers as the cheapest driving lessons you will ever buy.",
-            "Finally, the honest framing: nobody can promise that finishing this course makes you crash-proof. Experience is the variable nothing replaces, and you don't have it yet. What this course can do is make sure that when the bad situations show up — and they will — you've already seen the shape of them once, thought through the right move, and aren't meeting it cold. That head start is the entire value of driver's ed. Let's go earn it."
+            "Welcome to Goodlane's Texas teen driver education course. This course is delivered through the Parent-Taught Driver Education (PTDE) program: you complete the classroom portion online, and an eligible parent or guardian teaches the in-car portion. This first chapter explains how the course is organized, what the state requires, who is responsible for what, and how the highway transportation system you are joining fits together.",
+            "The course is divided into 12 modules and 54 chapters. Each chapter is one of three types. Readings explain a topic and end with a short quiz. Scenarios place you in a specific traffic situation, ask you to choose a response, and explain the outcome and the rule behind it. Checkpoints at the end of each module review that module's material. Module One covers the first six hours of classroom instruction, which you must finish before you can apply for a learner license.",
+            "Texas sets a minimum amount of classroom instruction for teen driver education. Under the rules of the Texas Department of Licensing and Regulation (TDLR), that minimum is currently 24 hours. This course is longer than the state minimum, so finishing every chapter more than satisfies it. Each chapter also has a minimum time, and you need to pass its quiz before moving on.",
+            "Because this course is taken online, the state requires certain checks. The course timer runs only while you are actively working and pauses when you are idle. During the course you will be asked personal validation questions to confirm that you are the person taking it. These checks protect the value of your certificate; they are not there to slow you down.",
+            "When you complete Module One, the course provider issues the first part of the Texas driver education certificate (form DE-964), which you need to apply for a learner license. When you complete the full course, the provider issues the second part, which you need for your provisional license. The certificate is issued by the course provider, not by TDLR or DPS.",
+            "Classroom work is only part of the process. In the Parent-Taught program the student must also complete 44 hours of in-car work: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice driving, at least 10 of them at night. Any adult supervising practice driving must be at least 21 and have held a license for at least one year. Before the driving test you must also complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, within 90 days before the test.",
+            "The roles are divided clearly. The student completes the lessons, quizzes, and checkpoints, and takes the in-car practice seriously. The parent-instructor teaches the in-car lessons, keeps the driving log accurate, and decides when the student is ready for more difficult conditions such as night, rain, or freeway driving. Parents should follow the matching parent guide for each module so the in-car lessons build on the classroom material.",
+            "Driving takes place inside the highway transportation system, which has three parts: people, vehicles, and roadways. People include drivers, passengers, pedestrians, cyclists, and the officials who make and enforce traffic laws. Vehicles range from bicycles and motorcycles to cars, buses, and 18-wheelers, each with a different size, weight, and stopping distance. Roadways include city streets, rural roads, and freeways, along with the signs, signals, and markings that control them. In Texas, the Legislature writes the traffic laws, DPS licenses drivers and gives the tests, TDLR regulates driver education courses, and local and state officers enforce the law.",
+            "Most crashes happen when one part of the system fails — a distracted driver, a worn tire, a hidden curve — and the other parts cannot make up for it. Motor vehicle crashes are a leading cause of death for U.S. teenagers, and risk is highest in the first months of driving alone, when experience is lowest. This course gives you the knowledge; supervised practice turns it into skill. When a scenario asks you to make a decision, choose what you would actually do on the road, and treat a missed quiz question as a signal to review that material."
           ],
           "keyPoints": [
-            "TX requires 32 instructional hours of driver ed before the teen road test (Ed. Code Ch. 1001)",
-            "One TDLR 'instructional hour' = 55 minutes of instruction (rule 84.500), not 60",
-            "You also need 30+ hours of behind-the-wheel practice, 10 of them at night",
-            "APEX times active engagement, not slide-staring — idle time pauses the clock",
-            "The TDLR-issued completion certificate is built from real credited minutes",
-            "Goal: pass the DPS written test, arrive road-test-ready, and actually be a safer driver"
+            "Texas sets a 24-hour minimum for teen classroom instruction; this course is longer than the minimum",
+            "Module One covers the first 6 hours and is required before you apply for a learner license",
+            "The timer counts active work only, and identity checks run throughout the course",
+            "The course provider issues the DE-964 completion certificate in two parts",
+            "Parent-Taught in-car work: 7 h instruction + 7 h observation + 30 h practice (10 at night) = 44 hours",
+            "Complete Impact Texas Teen Drivers (ITTD) within 90 days before the driving test",
+            "The highway transportation system has three parts: people, vehicles, and roadways"
           ],
           "quiz": [
             {
-              "q": "How many hours of TDLR-credited instruction does the Texas teen course require?",
+              "q": "What is the Texas minimum number of classroom hours for the teen driver education course?",
               "options": [
                 "16",
                 "24",
                 "32",
                 "40"
               ],
-              "correct": 2,
-              "why": "TX Education Code Chapter 1001 specifies 32 hours of classroom-equivalent instruction for the teen course."
+              "correct": 1,
+              "why": "TDLR rules set a 24-hour classroom minimum for teen courses. This course is longer than the minimum, which the rules allow."
             },
             {
-              "q": "One TDLR 'instructional hour' equals how many real-world minutes?",
+              "q": "In the Parent-Taught program, who teaches the in-car lessons?",
               "options": [
-                "45 minutes",
-                "50 minutes",
-                "55 minutes",
-                "60 minutes"
+                "A DPS examiner",
+                "A driving school instructor",
+                "An eligible parent or guardian",
+                "Any licensed friend age 18 or older"
               ],
               "correct": 2,
-              "why": "TDLR rule 84.500 defines an instructional hour as 55 minutes of instruction, with 5 minutes reserved as break time."
+              "why": "In PTDE, an eligible parent or guardian serves as the instructor for the in-car portion of the course."
             },
             {
               "q": "Behind-the-wheel practice hours with a licensed adult are…",
               "options": [
                 "Optional",
                 "Required only if your parent insists",
-                "Required in addition to the 32 classroom hours",
+                "Required in addition to the classroom hours",
                 "A substitute for the classroom hours"
               ],
               "correct": 2,
-              "why": "Texas requires 30+ hours of supervised driving (10 at night) on TOP of the 32 classroom hours — they're separate requirements, not interchangeable."
+              "why": "The Parent-Taught program requires 44 hours of in-car work (7 instruction, 7 observation, and 30 practice with 10 at night) on top of the classroom course. They are separate requirements."
             },
             {
-              "q": "Of the 30 required behind-the-wheel hours, how many must be at night?",
+              "q": "Of the 30 hours of supervised practice driving, how many must be at night?",
               "options": [
                 "0",
                 "5",
@@ -82,18 +83,18 @@ window.APEX_CURRICULUM = {
                 "All 30"
               ],
               "correct": 2,
-              "why": "10 of the 30 supervised driving hours must be done at night, because night driving is a distinct, higher-risk skill."
+              "why": "At least 10 of the 30 practice hours must be at night, because night driving is a distinct, higher-risk skill."
             },
             {
-              "q": "Why does APEX track active engagement instead of just timing each slide?",
+              "q": "Why does the course timer count only active work?",
               "options": [
                 "To finish the course faster than the law allows",
-                "Because sitting still in front of a timer isn't learning, and engagement is what builds safer drivers",
+                "Because idle time is not instruction, and online courses must measure actual participation",
                 "To skip the TDLR hour requirement",
                 "Because slide timers are illegal in Texas"
               ],
               "correct": 1,
-              "why": "The 32 hours still must be met and reported, but measuring attention rather than patience means the time is spent learning instead of waiting."
+              "why": "Online driver education must record real participation. Pausing the timer when you are idle keeps the recorded time accurate."
             },
             {
               "q": "The single metric that matters most once you're driving alone is:",
@@ -104,10 +105,10 @@ window.APEX_CURRICULUM = {
                 "How many slides you clicked through"
               ],
               "correct": 2,
-              "why": "Passing tests is the gate; actual safe-driving skill is the point. At 65 mph, only the third one keeps you alive."
+              "why": "Passing tests is required, but safe driving skill is what protects you on the road."
             },
             {
-              "q": "Crashes are the leading cause of death for American teenagers, and the most dangerous period is:",
+              "q": "Crashes are a leading cause of death for American teenagers. The most dangerous period for a new driver is:",
               "options": [
                 "The day of the road test",
                 "The first 6–12 months of driving alone",
@@ -115,44 +116,44 @@ window.APEX_CURRICULUM = {
                 "Only when driving at night"
               ],
               "correct": 1,
-              "why": "The first several months solo are highest-risk because pattern-recognition hasn't been built yet — which is exactly what the course and BTW hours start to develop."
+              "why": "The first several months solo are highest-risk because pattern-recognition hasn't been built yet — which is exactly what the course and the in-car hours start to develop."
             },
             {
-              "q": "The completion certificate APEX issues is:",
+              "q": "The course completion certificate (DE-964) is:",
               "options": [
-                "A 'we say so' PDF the school prints itself",
-                "TDLR-recognized, built from your real credited instructional minutes",
+                "Available to download before you start the course",
+                "Issued by the course provider after you complete the required instruction",
                 "Optional for the road test",
                 "Valid in any state automatically"
               ],
               "correct": 1,
-              "why": "The certificate is tied to TDLR-credited minutes adding up correctly, which is why the engagement clock has to be honest about the real total."
+              "why": "The course provider issues the DE-964 in two parts: one after Module One for the learner license, and one at course completion for the provisional license."
             }
           ],
           "worked": {
-            "setup": "Maria is 15 and just started APEX. She wants to know the fastest legal route to driving her younger brother to school. She's done 6 hours of the course so far and figures she's almost there. Walk through what Texas actually requires before she can do that.",
-            "walkthrough": "First, the 6 hours she's done only qualifies her to apply for a learner permit — it does not let her drive alone or carry passengers. With a permit she can only drive with a licensed adult 21+ in the front seat. To drive solo she needs a provisional license, and that requires finishing all 32 classroom hours, completing 30+ behind-the-wheel hours (10 at night), holding the permit for at least 6 months, and being at least 16. Even then, the provisional license bars her from carrying her brother as a passenger unless he's family — which he is, so that part's fine — but it still bans driving between midnight and 5 a.m. and any phone use behind the wheel. Bottom line: 'almost there' at 6 hours is closer to 'just getting started.' The realistic timeline is the better part of a year, and most of it is the supervised driving, not the course."
+            "setup": "Maria is 15 and just started the course. She wants to know the fastest legal route to driving her younger brother to school. She's done 6 hours of the course so far and figures she's almost there. Walk through what Texas actually requires before she can do that.",
+            "walkthrough": "First, the 6 hours she's done (Module One) only qualify her to apply for a learner license once she passes the knowledge test. A learner license does not let her drive alone: an adult who is at least 21 and has held a license for at least a year must be in the front seat. To drive alone she needs a provisional license, and that requires finishing the full classroom course, completing the 44 hours of in-car work (including 30 hours of practice, 10 at night), holding the learner license for at least 6 months, being at least 16, completing Impact Texas Teen Drivers within 90 days before the road test, and passing the road test. Once licensed, she can drive her brother, because family members don't count toward the passenger limit. But for the first 12 months she can't drive between midnight and 5 a.m. (with limited exceptions), and until she turns 18 she can't use a phone while driving. Bottom line: at 6 hours she is at the start of the process. The realistic timeline is most of a year, and most of that time is supervised driving, not the course."
           },
           "miniScenario": {
-            "prompt": "You're flying through the reading because you already 'kind of know this stuff.' A quiz question asks how many real-world minutes a TDLR instructional hour is, and you guess 60 and get it wrong. What's the smart response?",
+            "prompt": "You're moving quickly through the reading because you already 'kind of know this stuff.' A quiz question asks how long you must hold a learner license before the road test. You guess 3 months and get it wrong. What's the smart response?",
             "options": [
-              "Brush it off — it's a trivia detail that won't matter when you're actually driving.",
-              "Note that 55, not 60, is the rule, and slow down a notch since you just learned you don't know this as well as you thought.",
+              "Brush it off — it's a detail you can look up later.",
+              "Note that the answer is 6 months, and slow down a little, since you just learned you don't know this as well as you thought.",
               "Get annoyed and click through faster to make up the lost time."
             ],
             "correct": 1,
             "feedback": {
               "0": {
                 "good": false,
-                "body": "It's true this specific number won't save you at an intersection. But the bigger signal — that you were confident and wrong — is exactly the thing to pay attention to. Overconfidence is the most expensive trait a new driver can have."
+                "body": "The number is easy to look up, but the bigger signal — that you were confident and wrong — is the thing to pay attention to. Overconfidence is a costly trait in a new driver."
               },
               "1": {
                 "good": true,
-                "body": "Right. The fact itself is minor; the lesson is that 'I kind of know this' was wrong once already, so it might be wrong again. Slowing down where you feel cocky is how you catch the gaps before the road does."
+                "body": "Right. The fact itself is easy to fix; the lesson is that 'I kind of know this' was wrong once, so it may be wrong again. Slowing down where you feel sure of yourself is how you find the gaps before the road does."
               },
               "2": {
                 "good": false,
-                "body": "Speeding up after a miss is exactly backward. You just got evidence you're going too fast to absorb the material — the move is to slow down, not floor it."
+                "body": "Speeding up after a miss is backward. You just got evidence that you're going too fast to absorb the material. The better move is to slow down."
               }
             }
           }
@@ -164,22 +165,22 @@ window.APEX_CURRICULUM = {
           "type": "reading",
           "body": [
             "Texas doesn't flip a switch from 'no license' to 'full license.' It uses a graduated driver licensing system — GDL — that walks you through three stages, each one loosening the leash a little as you prove you can handle more. The logic is simple and backed by crash data from every state that's tried it: let inexperience meet the low-risk situations first, and don't expose a brand-new driver to night driving, freeways, and a car full of friends all on day one. Every restriction you're about to read about exists because, statistically, removing it early gets teens hurt.",
-            "Stage one is the learner permit, sometimes called the instruction permit. You can apply at 15, but not empty-handed — you must have completed at least 6 hours of classroom driver education first (which is why APEX front-loads the basics). The permit is a learning license, not a freedom license. The hard rule: whenever you drive, a licensed adult 21 or older has to be in the front passenger seat, awake and able to take over. No solo trips, no friends in the car instead of a supervising adult. The permit's entire job is to give you supervised reps.",
-            "While you hold the permit, the clock is running on two requirements at once. You have to hold the permit for a minimum of 6 months before you can move up — there's no testing your way out of that waiting period early. And during those months you're logging your 30 behind-the-wheel hours (10 at night) with that supervising adult. Plenty of teens finish the classroom work fast and then get stuck because they didn't start the 6-month permit clock or the driving log early enough. Start both the day you get the permit.",
-            "Stage two is the provisional license, and this is the one most people mean when they say a teen 'got their license.' To get it you must be at least 16, have held the permit for at least 6 months, and have finished the full 32 classroom hours plus the 30 behind-the-wheel hours. Then you pass the DPS road test. The word 'provisional' is doing real work here: you can now drive alone, but the state still has rules clipped to your license until you turn 18.",
-            "The first provisional restriction is the nighttime curfew. You may not drive between 12:00 a.m. and 5:00 a.m. — with specific exceptions for driving to or from work, a school activity, or a medical emergency. This isn't your parents being cautious; it's Texas law, and late-night hours are statistically the deadliest for teen drivers because of fatigue, lower visibility, and the kinds of trips that happen after midnight.",
-            "The second provisional restriction is the passenger limit: no more than one passenger under 21 who isn't a member of your immediate family. The reason is one of the most consistent findings in traffic safety research — a teen driver's crash risk climbs sharply with each additional teen passenger in the car. One friend roughly doubles the risk; two or three makes it dramatically worse. The car full of friends feels like the whole point of getting a license, and it's exactly the configuration the law is trying to delay.",
-            "The third provisional restriction is a total ban on using a wireless device while driving — no texting, no scrolling, no hands-free calls. For drivers under 18 in Texas, even hands-free phone use is illegal. (Statewide, texting while driving is banned for everyone under §545.4251, but the under-18 rule is stricter and covers more.) The phone goes in the glove box before the car moves. There's no version of this rule you get to negotiate.",
-            "Stage three is the unrestricted license, which arrives when you turn 18. At that point the curfew, the passenger cap, and the under-18 phone rules all drop away, and you hold an adult driver license. Notice what didn't change: the texting ban still applies, because that one's for everybody. Reaching 18 doesn't make you a veteran driver — it just means the state has decided you've had enough supervised runway to fly without the training wheels.",
-            "One practical warning that catches teens off guard: these restrictions have teeth, and violating them can cost you. Tickets for curfew, passenger, or phone violations go on your record, can extend how long you're stuck in the provisional stage, and can spike the insurance your family pays. The GDL system isn't a suggestion you age out of by ignoring — it's the actual legal framework you're driving inside until 18. Treat the restrictions as the price of the privilege, because that's exactly what they are."
+            "Stage one is the learner license, often called a learner permit. You can apply at 15, but not empty-handed: you must have completed the first 6 hours of classroom driver education (Module One of this course) and passed the knowledge test. The permit is a learning license, not a freedom license. The hard rule: whenever you drive, a licensed adult who is at least 21 and has held a license for at least one year must be in the front passenger seat, awake and able to take over. No solo trips, no friends in the car instead of a supervising adult. The permit's entire job is to give you supervised reps.",
+            "While you hold the permit, the clock is running on two requirements at once. You have to hold the permit for a minimum of 6 months before you can take the driving test — there's no testing your way out of that waiting period early. And during those months you complete the in-car work the Parent-Taught program requires: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice driving, at least 10 of them at night — 44 hours in all. Plenty of teens finish the classroom work fast and then get stuck because they didn't start the 6-month permit clock or the driving log early enough. Start both the day you get the permit.",
+            "Stage two is the provisional license, and this is the one most people mean when they say a teen 'got their license.' To get it you must be at least 16, have held the permit for at least 6 months, and have finished the full classroom course plus the 44 hours of in-car work. You must also complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, no more than 90 days before your driving test. Then you pass the driving test. The word 'provisional' matters: you can now drive alone, but the state still attaches restrictions to your license — the curfew and passenger limits for your first 12 months, and the phone ban until you turn 18.",
+            "The first provisional restriction is the nighttime curfew. For your first 12 months with the license, you may not drive between 12:00 a.m. and 5:00 a.m. — with specific exceptions for driving to or from work, a school activity, or a medical emergency. This isn't your parents being cautious; it's Texas law, and late-night hours are statistically the deadliest for teen drivers because of fatigue, lower visibility, and the kinds of trips that happen after midnight.",
+            "The second provisional restriction, also for your first 12 months, is the passenger limit: no more than one passenger under 21 who isn't a member of your immediate family. The reason is one of the most consistent findings in traffic safety research — a teen driver's crash risk rises with each additional teen passenger in the car. The car full of friends feels like the whole point of getting a license, and it's exactly the configuration the law is trying to delay.",
+            "The third restriction is a total ban on using a wireless device while driving — no texting, no scrolling, no hands-free calls. Under Transportation Code §545.424, drivers under 18 may not use a wireless communication device while driving except in an emergency, and this applies to learner license holders too. (Statewide, texting while driving is banned for everyone under §545.4251, but the under-18 rule is stricter and covers more.) The phone goes in the glove box before the car moves. This rule lasts until your 18th birthday, not just the first 12 months.",
+            "Stage three is the unrestricted license. The curfew and passenger limits end after your first 12 months with the provisional license, and the under-18 phone ban ends when you turn 18. Notice what doesn't change: the texting ban still applies, because that one's for everybody. Reaching 18 doesn't make you a veteran driver — it just means the state has decided you've had enough supervised experience to drive without the extra limits.",
+            "One practical warning that catches teens off guard: these restrictions are enforced. Tickets for curfew, passenger, or phone violations go on your driving record and can raise the insurance your family pays. The GDL system isn't a suggestion — it's the legal framework you drive inside as a new driver. Treat the restrictions as the price of the privilege, because that's exactly what they are."
           ],
           "keyPoints": [
-            "Permit at 15, after 6 classroom hours; must drive with a licensed adult 21+ in the front seat",
-            "Hold the permit 6+ months and log 30 BTW hours (10 night) before moving up",
-            "Provisional license at 16: solo driving allowed, but restrictions stay until 18",
-            "Provisional curfew: no driving 12 a.m.–5 a.m. (school/work/medical exceptions)",
-            "Provisional limits: ≤1 non-family passenger under 21, and NO wireless device use under 18",
-            "Unrestricted license at 18; the texting ban (§545.4251) still applies to everyone"
+            "Learner license at 15, after Module One (6 classroom hours) and the knowledge test; an adult 21+ licensed at least 1 year must ride in the front seat",
+            "Hold the learner license 6+ months and complete 44 in-car hours: 7 instruction, 7 observation, 30 practice (10 at night)",
+            "Provisional license at 16+; complete Impact Texas Teen Drivers (ITTD) within 90 days before the driving test",
+            "First 12 months: no driving 12 a.m.–5 a.m. (work, school activity, or medical emergency exceptions) and ≤1 non-family passenger under 21",
+            "Under 18: no wireless device use while driving, hands-free included (§545.424)",
+            "The texting ban (§545.4251) applies to every driver at every age"
           ],
           "quiz": [
             {
@@ -235,7 +236,7 @@ window.APEX_CURRICULUM = {
                 "No limit"
               ],
               "correct": 1,
-              "why": "Maximum one non-family passenger under 21. Crash risk rises sharply with each additional teen passenger."
+              "why": "Maximum one non-family passenger under 21 during the first 12 months. Crash risk rises with each additional teen passenger."
             },
             {
               "q": "For a Texas driver under 18, using a wireless device while driving is:",
@@ -309,7 +310,7 @@ window.APEX_CURRICULUM = {
             "A": {
               "good": false,
               "title": "Bad call. A pedestrian steps out from behind the van.",
-              "body": "You hadn't reduced speed and your sight line was blocked. At 35 mph on dry pavement your stopping distance is ~120 ft. You don't have it. This is the most common type of urban pedestrian collision."
+              "body": "You hadn't reduced speed and your sight line was blocked. At 35 mph on dry pavement your total stopping distance is about 135 ft. You don't have it. This is a common pattern in urban pedestrian crashes."
             },
             "B": {
               "good": true,
@@ -327,8 +328,8 @@ window.APEX_CURRICULUM = {
             "title": "Get the big picture.",
             "body": "Anything that blocks your view — a parked van, a hedge, an SUV in the lane next to you — could be hiding a hazard. When you can't see, you must <strong>act as if there's something to see</strong>. Cover the brake. Reduce speed. Scan for movement at edges (between vehicles, next to curbs).",
             "stat": {
-              "num": "23%",
-              "body": "of urban pedestrian collisions involve vehicles where the driver's sight line was blocked by a parked vehicle. The fix is mostly about scanning, not braking."
+              "num": "1.5 SEC",
+              "body": "is a typical reaction time before your foot reaches the brake. Covering the brake shortens it; scanning the edges gives you a head start."
             }
           },
           "quiz": [
@@ -414,7 +415,7 @@ window.APEX_CURRICULUM = {
               "40 mph",
               "Day"
             ],
-            "description": "You're 60 feet from the stop bar. The light turns yellow. You're going 40 mph. Stop or go?"
+            "description": "You're about 200 feet from the stop bar. The light turns yellow. You're going 40 mph. Stop or go?"
           },
           "options": [
             {
@@ -423,7 +424,7 @@ window.APEX_CURRICULUM = {
             },
             {
               "letter": "B",
-              "text": "Brake firmly. At 40 mph and 60 feet, you can stop on dry pavement."
+              "text": "Brake firmly. At 40 mph with about 200 feet of room, you can stop on dry pavement."
             },
             {
               "letter": "C",
@@ -435,12 +436,12 @@ window.APEX_CURRICULUM = {
             "A": {
               "good": false,
               "title": "Light goes red as you enter the intersection.",
-              "body": "A car starting from the cross street T-bones your front-right quarter. Yellow lights are 3–5 seconds in TX. The bet \"I can make it\" loses 1 in 8 times — and the loss is enormous when it loses."
+              "body": "A car starting from the cross street T-bones your front-right quarter. Yellow lights are 3–5 seconds in TX. The \"I can make it\" bet doesn't have to lose often to be a bad bet — and the loss is enormous when it does."
             },
             "B": {
               "good": true,
-              "title": "Clean stop, two feet behind the line.",
-              "body": "At 40 mph with normal reaction (1.5s), total stop is ~120 ft. You had 60 ft of stopping room AND ~60 ft you covered while reacting. Tight but legal. You did the math without thinking."
+              "title": "Clean stop, behind the line.",
+              "body": "At 40 mph (about 59 ft per second), a normal 1.5-second reaction covers about 88 ft before your foot reaches the brake, and braking on dry pavement takes about 77 ft more — roughly 165 ft in all. With about 200 ft of room, you stop behind the line with a little to spare."
             },
             "C": {
               "good": false,
@@ -451,7 +452,7 @@ window.APEX_CURRICULUM = {
           "rule": {
             "tag": "TX TRAFFIC CODE §544.007",
             "title": "Yellow means stop, when safe.",
-            "body": "A yellow light is a warning the green is ending. You must stop before the intersection unless stopping would be unsafe (e.g., car right on your bumper). The \"I can make it\" instinct is wrong about 12% of the time, and that 12% is where most adult-driver T-bone fatalities happen.",
+            "body": "A yellow light is a warning the green is ending. You must stop before the intersection unless stopping would be unsafe (e.g., car right on your bumper). The \"I can make it\" instinct is often wrong, and red-light running is a major cause of deadly side-impact crashes at intersections.",
             "stat": {
               "num": "~3 SEC",
               "body": "is the typical TX yellow-light duration. At 40 mph that's 176 feet of travel — barely enough to clear most intersections from the yellow trigger point."
@@ -472,13 +473,13 @@ window.APEX_CURRICULUM = {
             {
               "q": "At 40 mph on dry pavement, your total stopping distance (reaction + braking) is approximately:",
               "options": [
-                "60 feet",
-                "120 feet",
-                "180 feet",
-                "240 feet"
+                "85 feet",
+                "165 feet",
+                "250 feet",
+                "330 feet"
               ],
               "correct": 1,
-              "why": "About 60 ft of reaction distance + about 60 ft of braking = roughly 120 ft. It roughly doubles on wet pavement."
+              "why": "At 40 mph you cover about 59 ft per second. A 1.5-second reaction is about 88 ft, and dry-pavement braking adds about 77 ft — roughly 165 ft total. On wet pavement the braking part gets much longer."
             },
             {
               "q": "If you can't stop safely when the light turns yellow, you should:",
@@ -528,7 +529,7 @@ window.APEX_CURRICULUM = {
           "body": [
             "The yellow light is one of the most misread signals on the road, and the misreading is almost always the same: drivers treat yellow as 'hurry up' when the law treats it as 'stop, if you safely can.' Under Texas Transportation Code §544.007, a steady yellow is a warning that the green is ending and a red is coming — it is the signal to prepare to stop, not to floor it. The only time you continue through is when stopping would itself be unsafe, like when a car is right on your bumper and a hard stop would cause a rear-end crash.",
             "The trap is the 'I can make it' bet, and it's a worse bet than it feels. A Texas yellow is typically only about 3 seconds long. The instinct to accelerate through is built on a confident guess about your speed, the intersection's width, and exactly when the light will turn red — three estimates a teen driver hasn't made enough times to be good at. When the guess is wrong you don't just run a red light; you arrive in the intersection at the exact moment cross-traffic gets its green, which is how T-bone collisions — the deadliest common crash type — happen.",
-            "The defense is to make the decision before the light forces it, and that means knowing your stopping distance as a number, not a vibe. At 40 mph on dry pavement, your total stopping distance is roughly 120 feet: about 60 feet covered while you react (around 1.5 seconds) plus about 60 feet of actual braking. So the honest question at a fresh yellow isn't 'can I make it?' — it's 'am I close enough that stopping is no longer safe?' If you have room to stop, you stop. If you're already so close that braking would be violent or get you rear-ended, you commit to clearing the intersection. What you never do is the third thing: drift along undecided and let the light decide for you."
+            "The defense is to make the decision before the light forces it, and that means knowing your stopping distance as a number, not a vibe. At 40 mph on dry pavement, your total stopping distance is roughly 165 feet: about 88 feet covered while you react (around 1.5 seconds) plus about 77 feet of actual braking. So the honest question at a fresh yellow isn't 'can I make it?' — it's 'am I close enough that stopping is no longer safe?' If you have room to stop, you stop. If you're already so close that braking would be violent or get you rear-ended, you commit to clearing the intersection. What you never do is the third thing: drift along undecided and let the light decide for you."
           ]
         },
         {
@@ -538,14 +539,14 @@ window.APEX_CURRICULUM = {
           "type": "checkpoint",
           "exam": [
             {
-              "q": "Texas teens need how many classroom hours?",
+              "q": "Minimum classroom hours Texas requires for teens:",
               "options": [
                 "16",
                 "24",
                 "32",
                 "40"
               ],
-              "correct": 2
+              "correct": 1
             },
             {
               "q": "Earliest age to apply for a TX learner permit:",
@@ -1263,15 +1264,15 @@ window.APEX_CURRICULUM = {
           "options": [
             {
               "letter": "A",
-              "text": "About 200 feet — same as dry road."
+              "text": "About 340 feet — same as on a dry road."
             },
             {
               "letter": "B",
-              "text": "About 400 feet — the wet pavement doubles your braking distance."
+              "text": "About 540 feet — wet pavement roughly doubles the braking part."
             },
             {
               "letter": "C",
-              "text": "About 100 feet — modern ABS makes wet stops fast."
+              "text": "About 150 feet — modern ABS makes wet stops fast."
             }
           ],
           "correct": "B",
@@ -1284,7 +1285,7 @@ window.APEX_CURRICULUM = {
             "B": {
               "good": true,
               "title": "You stopped because you knew the math.",
-              "body": "Reaction (~140 ft) + wet braking (~250 ft) = ~390 ft. You were following at the rain-adjusted 5-second rule (≈480 ft at 65 mph), so you had room."
+              "body": "Reaction (~140 ft) + wet braking (~400 ft) ≈ 540 ft. You were keeping a rain-adjusted gap of 5 seconds or more, so you had time to react and brake before reaching the car ahead."
             },
             "C": {
               "good": false,
@@ -1297,8 +1298,8 @@ window.APEX_CURRICULUM = {
             "title": "Energy scales with v², not v.",
             "body": "Doubling speed quadruples the kinetic energy that has to be dumped through the brakes. Halving the friction (wet) doubles the stopping distance. Both effects compound.",
             "stat": {
-              "num": "~390 FT",
-              "body": "wet stopping distance at 65 mph (1.5s reaction + ~250 ft braking). On dry pavement: ~210 ft."
+              "num": "~540 FT",
+              "body": "wet stopping distance at 65 mph (1.5 s reaction + ~400 ft braking). On dry pavement: ~340 ft."
             }
           },
           "quiz": [
@@ -1373,8 +1374,8 @@ window.APEX_CURRICULUM = {
             "Most new drivers think stopping is about reflexes — see the brake lights, hit the pedal, stop. But your reflexes are only one piece, and they're the small piece. The real story of stopping a car is two separate distances added together, and almost nobody is taught to think about them apart. Once you do, you'll understand why tailgating is so deadly and why 'I'll just brake' fails at highway speed.",
             "The first piece is reaction distance — how far the car travels in the time between your eyes seeing the hazard and your foot actually pressing the brake. For an alert driver that's about 1.5 seconds. That sounds tiny, but at 65 mph you're covering 95 feet every second, so 1.5 seconds is roughly 140 feet of travel before the brakes do anything at all. You haven't slowed down one bit during that stretch. You're just a passenger watching it happen.",
             "The second piece is braking distance — how far the car travels once the brakes are actually clamping down, until you're stopped. This is where physics gets unforgiving. Kinetic energy follows the formula KE equals one-half mass times velocity squared, and that squared term is the whole ballgame. Double your speed and you don't double the energy your brakes have to dump — you quadruple it. That's why braking distance grows so much faster than speed does.",
-            "Put real numbers on it. On dry pavement, stopping from 30 mph takes roughly 75 feet total. From 60 mph it's not 150 feet — it's around 240 feet, because the braking portion roughly quadrupled while the speed only doubled. This is the trap behind 'I had plenty of room.' The gap that felt safe at 35 mph in a Houston neighborhood is nowhere near enough on a 65 mph stretch of I-45.",
-            "Now make it wet, because in Texas it goes from dry to flooding in about ten minutes. Water cuts the friction between tire and road by roughly half. Your reaction distance doesn't change — that 140 feet at 65 mph is the same wet or dry, because it happens before braking. But the braking distance roughly doubles. So your total stopping distance at 65 mph jumps from around 210 feet dry to nearly 390 feet wet, the length of a football field plus both end zones.",
+            "Put real numbers on it. On dry pavement, stopping from 30 mph takes roughly 110 feet total. From 60 mph it's not 220 feet — it's around 300 feet, because the braking portion roughly quadrupled while the speed only doubled. This is the trap behind 'I had plenty of room.' The gap that felt safe at 35 mph in a Houston neighborhood is nowhere near enough on a 65 mph stretch of I-45.",
+            "Now make it wet, because in Texas it goes from dry to flooding in about ten minutes. Water cuts the friction between tire and road by roughly half. Your reaction distance doesn't change — that 140 feet at 65 mph is the same wet or dry, because it happens before braking. But the braking distance roughly doubles. So your total stopping distance at 65 mph jumps from around 340 feet dry to roughly 540 feet wet — about one and a half football fields.",
             "The first ten or fifteen minutes of rain are the most dangerous of all. Oil, rubber, and dust have been building up on the road since the last rain, and a light sprinkle floats all of it into a greasy film instead of washing it away. Texas drivers get caught by this constantly on the access roads and overpasses around Dallas and Austin. The road looks barely wet and behaves like it's been buttered.",
             "This is where the rule of thumb comes from: leave a following distance of at least 3 seconds on dry pavement, and stretch it to 5 or more in rain. You measure it by picking a fixed point — an overpass shadow, a sign — and counting how long after the car ahead passes it until you do. Notice this is a time gap, not a fixed distance, which is exactly right, because a time gap automatically grows in feet as you go faster.",
             "One more piece of gear that gets misunderstood: anti-lock brakes, or ABS. People assume ABS stops you shorter. It usually doesn't — on some loose surfaces it even stops you slightly longer. What ABS actually does is keep your wheels from locking up and skidding, which means you can still steer while you're braking hard. So ABS doesn't shrink the math you're about to work through. It lets you brake at maximum and swerve around the thing at the same time, instead of plowing straight into it with locked tires."
@@ -3339,7 +3340,7 @@ window.APEX_CURRICULUM = {
       "chapters": [
         {
           "id": "7.1",
-          "title": "BAC, the legal limit, and what 0.02 means for under-21",
+          "title": "BAC, the legal limit, and zero tolerance for under-21",
           "minutes": 50,
           "type": "reading",
           "body": [
@@ -4570,24 +4571,24 @@ window.APEX_CURRICULUM = {
           "minutes": 45,
           "type": "reading",
           "body": [
-            "Texas doesn't hand a 16-year-old the same license as a 40-year-old, and the reason is brutally simple: crash risk for new drivers is highest in the first months and drops sharply with experience. The Graduated Driver License (GDL) system, built into Transportation Code §521.204 and related sections, is a ramp — it lets you build skill in lower-risk conditions before unlocking the riskier ones. Think of it as the difference between training wheels and a racing bike: same machine, very different settings.",
-            "Phase 1 is the learner permit, available starting at age 15 once you're enrolled in or have completed an approved driver-ed course. A permit is supervised driving ONLY: a licensed driver who is at least 21 must be in the front passenger seat every single time the car moves. Not in the back, not following in another car, not 'available by phone' — in the front seat, awake, sober, and able to grab the wheel. You must hold the permit for at least six months before you can move up.",
-            "That six-month minimum is not a formality you can buy your way out of — it's a deliberate floor designed to force you through a full season of driving conditions: day and night, dry and wet, light and heavy traffic. Texas also requires you to log behind-the-wheel hours during this phase (including night hours) as part of the parent-taught or instructor-taught requirement. The clock and the hours both have to be satisfied; you can't shortcut either.",
-            "Phase 2 is the provisional license, available at 16 after you've held the permit six months and passed the road test. Now you can finally drive unsupervised — but for the first 12 months OR until you turn 18 (whichever comes first), four real restrictions apply. They are the heart of the whole system and the part most likely to be tested, so know them cold.",
-            "Provisional restriction one: a nighttime curfew. You may not drive between midnight and 5 a.m. unless it's for school, work, a medical emergency, or another narrow necessity. This window exists because late-night driving combines fatigue, lower visibility, and a higher share of impaired drivers on the road — the deadliest hours for a new driver.",
-            "Provisional restriction two: no wireless devices at all. Not handheld, not hands-free, not 'just navigation' — nothing. Provisional drivers are the one group Texas bars from phone use entirely while driving, because a brand-new driver has zero spare attention to lend a screen. Restriction three: no more than one passenger under 21 who isn't a member of your immediate family. A car full of teenage friends is statistically one of the most dangerous things a new driver can do, so the law caps it at one.",
-            "Provisional restriction four, the one everyone forgets: seat belts and the standard traffic laws still fully apply, and the GDL adds teeth. A violation of ANY provisional restriction is a traffic citation with a fine roughly in the $25–$200 range, but the bigger sting is what it does to your clock — a first violation RESETS the 12-month restriction period back to zero, so your restrictions start over. Rack up a second violation and the provisional license can be suspended outright.",
-            "Phase 3 is the unrestricted license, which arrives at 18. At that point the curfew, the phone ban, and the passenger limit all drop away — you hold a full adult license. Notice what that means in practice: if you get your provisional at 16 and never violate a restriction, you're fully unrestricted at 17 (the 12 months elapse first). If you wait and get licensed at 17.5, you ride the restrictions until 18 because the 'until 18' clause wins.",
-            "Here's the mindset that makes the GDL feel less like a cage and more like a cheat code: every restriction targets a known killer of new drivers — night, distraction, peer passengers. You are statistically safest doing exactly what the law forces you to do anyway. Drivers who treat the restrictions as the floor for their own habits, not as rules to skirt, are the ones who reach 18 with a clean record and an actual feel for the car.",
-            "And the practical payoff is concrete: violations don't just cost a fine, they show up on your record, they can raise the insurance your family pays, and a reset clock means you're stuck in restricted status longer than the friend who followed the rules. The fastest, cheapest route to a free, unrestricted license is the boring one — don't drive the hours you're barred from, leave the phone alone, and keep the back seat empty until you've earned it."
+            "Texas doesn't hand a 16-year-old the same license as a 40-year-old, and the reason is simple: crash risk for new drivers is highest in the first months and drops sharply with experience. The Graduated Driver License (GDL) system, built into Transportation Code §521.204 and related sections, is a ramp — it lets you build skill in lower-risk conditions before unlocking the riskier ones. Think of it as the difference between training wheels and a racing bike: same machine, very different settings.",
+            "Phase 1 is the learner license, available starting at age 15 after you complete the first six hours of classroom instruction (Module One) and pass the knowledge test. A learner license is supervised driving ONLY: a licensed driver who is at least 21 and has held a license for at least one year must be in the front passenger seat every single time the car moves. Not in the back, not following in another car, not 'available by phone' — in the front seat, awake, sober, and able to grab the wheel. You must hold the learner license for at least six months and be at least 16 before you can take the road test.",
+            "That six-month minimum is not a formality you can buy your way out of — it's a deliberate floor designed to put you through a range of driving conditions: day and night, dry and wet, light and heavy traffic. In the Parent-Taught program you also complete 44 hours of in-car work during this phase: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice, at least 10 of them at night. And within 90 days before your road test you must complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours. The clock and the hours both have to be satisfied; you can't shortcut either.",
+            "Phase 2 is the provisional license, available at 16 after you've held the learner license six months and passed the road test. Now you can drive unsupervised — but restrictions still apply. For the first 12 months, there is a curfew and a passenger limit. Until you turn 18, there is a ban on wireless devices. These rules are the heart of the system and the part most likely to be tested, so know them well.",
+            "Provisional restriction one: a nighttime curfew. For the first 12 months, you may not drive between midnight and 5 a.m. unless it's for work, a school-related activity, or a medical emergency. This window exists because late-night driving combines fatigue, lower visibility, and a higher share of impaired drivers on the road — the deadliest hours for a new driver.",
+            "Restriction two: no wireless devices. Not handheld, not hands-free, not 'just navigation' — nothing, except to call for help in an emergency. Under Transportation Code §545.424, this applies to every driver under 18, including learner license holders, because a new driver has no spare attention to give a screen. Restriction three, also for the first 12 months: no more than one passenger under 21 who isn't a member of your immediate family. A car full of teenage friends is one of the most dangerous situations for a new driver, so the law caps it at one.",
+            "The GDL rules sit on top of every other traffic law, which still fully applies — seat belts, speed limits, and the statewide texting ban included. Violating a provisional restriction is a traffic offense: it can bring a fine, it goes on your driving record, and it can raise what your family pays for insurance.",
+            "Phase 3 is the unrestricted license. Notice how the timing works: if you get your provisional license at 16, the curfew and passenger limits end after 12 months, but the phone ban continues until your 18th birthday. If you get licensed at 17 and a half, all of the restrictions end when you turn 18, because they apply only to drivers under 18.",
+            "Here's a practical way to think about the GDL: every restriction targets a known cause of crashes among new drivers — night driving, distraction, and peer passengers. Following the rules also matches what safety research recommends. Drivers who treat the restrictions as a minimum standard for their own habits, not as rules to work around, are the ones who reach 18 with a clean record and real experience behind the wheel.",
+            "The practical payoff is concrete: violations cost more than a fine. They show up on your record and can raise your family's insurance. The cheapest route to a full license is the simple one — don't drive during the hours you're barred from, leave the phone alone, and keep the passenger count within the limit."
           ],
           "keyPoints": [
-            "Phase 1 Permit (15+): supervised only — licensed adult 21+ in the FRONT seat, every trip; hold 6 months minimum",
-            "Phase 2 Provisional (16+): four restrictions for 12 months OR until 18, whichever comes first",
-            "Provisional curfew: no driving midnight–5 a.m. (school/work/medical exceptions)",
-            "Provisional phone: NO device at all — hands-free included; passengers: ≤1 non-family under 21",
-            "First restriction violation RESETS the 12-month clock; second can suspend the license",
-            "Phase 3 (18+): unrestricted — curfew, phone ban, and passenger limit all drop"
+            "Phase 1 Learner license (15+): after Module One + knowledge test; adult 21+ licensed 1+ year in the FRONT seat; hold 6 months minimum",
+            "Parent-Taught in-car work: 7 h instruction + 7 h observation + 30 h practice (10 at night); ITTD within 90 days before the road test",
+            "Provisional (16+), first 12 months: no driving midnight–5 a.m. (work, school activity, or medical emergency exceptions)",
+            "First 12 months: no more than 1 passenger under 21 who isn't immediate family",
+            "Under 18 (learner or provisional): NO wireless device use while driving, hands-free included (§545.424)",
+            "Violations bring fines, go on your record, and can raise insurance costs"
           ],
           "quiz": [
             {
@@ -4599,7 +4600,7 @@ window.APEX_CURRICULUM = {
                 "At least 18, anywhere in the car"
               ],
               "correct": 1,
-              "why": "The permit requires a licensed driver 21 or older in the front passenger seat every time the car moves — awake, sober, and able to take the wheel."
+              "why": "The learner license requires a licensed driver 21 or older, who has held a license for at least one year, in the front passenger seat every time the car moves — awake, sober, and able to take the wheel."
             },
             {
               "q": "Minimum time you must hold a TX learner permit before moving to a provisional license:",
@@ -4621,7 +4622,7 @@ window.APEX_CURRICULUM = {
                 "1 a.m. and 6 a.m."
               ],
               "correct": 2,
-              "why": "Midnight to 5 a.m., with exceptions for school, work, and medical necessity — the deadliest hours for new drivers."
+              "why": "Midnight to 5 a.m. during the first 12 months, with exceptions for work, school-related activities, and medical emergencies — the deadliest hours for new drivers."
             },
             {
               "q": "Phone use on a TX provisional license is:",
@@ -4632,7 +4633,7 @@ window.APEX_CURRICULUM = {
                 "Allowed if you're 17 or older"
               ],
               "correct": 2,
-              "why": "Provisional drivers face a total ban on wireless device use, hands-free included — stricter than the general anti-texting law."
+              "why": "Texas bans all wireless device use by drivers under 18, hands-free included, except in an emergency (Transp. Code §545.424). It's stricter than the general texting ban."
             },
             {
               "q": "Passenger limit on a TX provisional license:",
@@ -4643,44 +4644,44 @@ window.APEX_CURRICULUM = {
                 "Up to three friends"
               ],
               "correct": 1,
-              "why": "At most one non-family passenger under 21 — peer passengers are one of the biggest crash-risk multipliers for new drivers."
+              "why": "At most one non-family passenger under 21 during the first 12 months — peer passengers are one of the biggest crash-risk multipliers for new drivers."
             },
             {
-              "q": "A FIRST violation of any TX provisional restriction:",
+              "q": "The curfew and passenger limits on a TX provisional license apply:",
               "options": [
-                "Has no consequence",
-                "Resets the 12-month restriction clock back to zero",
-                "Suspends the license immediately",
-                "Adds two years to the restriction"
+                "Only for the first 30 days",
+                "For the first 12 months after the license is issued (while you're under 18)",
+                "Until you turn 21",
+                "Only on school nights"
               ],
               "correct": 1,
-              "why": "A first violation resets the 12-month restriction period; a second violation can lead to suspension of the provisional license."
+              "why": "Both limits apply for the first 12 months after an under-18 driver gets the license. The wireless device ban is separate and lasts until 18."
             }
           ],
           "worked": {
             "setup": "Maria got her provisional license the day she turned 16. It's now four months later, a Friday night. Her shift at the movie theater ends at 11:40 p.m., and two coworkers — both 17, neither family — ask her for a ride home. The drive would put her on the road until about 12:15 a.m.",
-            "walkthrough": "Walk the four restrictions one at a time. Curfew: she'd be driving past midnight, but the trip starts as a drive home from work, and work is a listed exception — driving home directly from a job is generally covered, so the curfew alone isn't the problem here. Passengers: TWO non-family passengers under 21 is one too many — the limit is exactly one. That's a clear violation. Phone: if she so much as touches navigation, that's a third issue. So the single ride home breaks the passenger rule. The consequence isn't just a fine in the $25–$200 range — a first violation RESETS her 12-month restriction clock back to zero, meaning the four months of clean driving she banked are wiped and she starts the year over. The fix is boring and free: she drives one coworker home, or they split between two cars, and her clock keeps ticking toward freedom."
+            "walkthrough": "Walk the restrictions one at a time. Curfew: she'd be driving past midnight, but the trip is a drive home from work, and work is a listed exception — driving home directly from a job is generally covered, so the curfew alone isn't the problem here. Passengers: she's in her first 12 months, and TWO non-family passengers under 21 is one too many — the limit is exactly one. That's a clear violation. Phone: if she so much as touches navigation, that's a third issue, since she's under 18. So the single ride home breaks the passenger rule. The consequence is a citation with a fine, a mark on her driving record, and possibly higher insurance for her family. The fix is simple and free: she drives one coworker home, or they split between two cars."
           },
           "miniScenario": {
-            "prompt": "You've had your provisional license for 11 months with a clean record — you're one month from the restrictions dropping. A friend asks you to use hands-free voice texting 'since it's not handheld.' What do you do?",
+            "prompt": "You're 16 and have had your provisional license for 11 months with a clean record — the curfew and passenger limits end next month. A friend asks you to use hands-free voice texting 'since it's not handheld.' What do you do?",
             "options": [
-              "Use it — hands-free isn't 'real' phone use and you're almost done anyway.",
-              "Decline — provisional drivers can't use ANY device, and a violation now resets your whole 12-month clock.",
+              "Use it — hands-free isn't 'real' phone use and the restrictions are almost over anyway.",
+              "Decline — drivers under 18 can't use any wireless device while driving, hands-free included, and that rule doesn't end at the 12-month mark.",
               "Use it only if you're stopped at a light."
             ],
             "correct": 1,
             "feedback": {
               "0": {
                 "good": false,
-                "body": "Hands-free is explicitly included in the provisional device ban — there's no 'it's not handheld' loophole. And the timing makes it worse: a violation in month 11 resets the clock to zero, costing you nearly a full year of progress one month before you'd have been free."
+                "body": "Hands-free is included in the under-18 device ban — there's no 'it's not handheld' loophole. And the timing doesn't help: the phone ban isn't one of the 12-month restrictions. It lasts until you turn 18."
               },
               "1": {
                 "good": true,
-                "body": "Exactly. The provisional ban covers every device, hands-free included, and the reset-the-clock penalty means a single slip-up this late erases almost a year. Wait the last month out clean."
+                "body": "Exactly. The under-18 ban covers every device, hands-free included, and it continues after the curfew and passenger limits end. Keep the phone away until you're 18 — and ideally after."
               },
               "2": {
                 "good": false,
-                "body": "Stopped at a light still counts as operating the vehicle, and provisional drivers have a total device ban. The risk isn't worth wiping out 11 months of clean record."
+                "body": "Stopped at a light, you are still operating the vehicle, and drivers under 18 can't use a wireless device while driving. A ticket isn't worth it, and neither is the distraction."
               }
             }
           }
@@ -5128,14 +5129,14 @@ window.APEX_CURRICULUM = {
           "type": "checkpoint",
           "exam": [
             {
-              "q": "TX teen course classroom hours:",
+              "q": "TX minimum classroom hours for the teen course:",
               "options": [
                 "16",
                 "24",
                 "32",
                 "40"
               ],
-              "correct": 2
+              "correct": 1
             },
             {
               "q": "Pedestrian in a crosswalk vs your green light:",
@@ -5342,14 +5343,14 @@ window.APEX_CURRICULUM = {
           "body": [
             "Per TX Transportation Code §545.420, \"racing on a highway\" doesn't just mean two cars lined up at a light revving engines. The statute covers any attempt to outdistance another vehicle, test the physical endurance or speed of a vehicle, or make a speed record — on any public road, with or without a prearranged agreement. Two cars accelerating hard from a green light to \"see who gets there first\" is racing. A drift meetup that spills onto a public street is racing. A solo top-speed run on a frontage road is racing.",
             "First offense is a Class B misdemeanor: up to 180 days in jail and a $2,000 fine. If you have a prior or you're intoxicated, it escalates to a Class A (up to a year in jail, $4,000). If someone gets seriously injured, it's a third-degree felony — 2 to 10 years in state prison. If anyone dies, it's a second-degree felony — 2 to 20 years. Texas also forfeits the vehicle: under §545.420(h), a court can permanently take the car used in the race, even if it belongs to your parents.",
-            "License consequences are separate from the criminal penalties. DPS suspends your license for a year on the first conviction (longer on subsequent ones), and TX adds 6 demerit points — enough to trigger the Driver Responsibility surcharges that follow you for three years. You also become an uninsurable risk: most carriers either non-renew or quote you at SR-22 rates for the next 3-5 years. The Honda Civic you raced is worth less than one year of that insurance increase."
+            "License consequences are separate from the criminal penalties. A racing conviction can lead to suspension of your driver license, and police can impound the vehicle involved. Expect your insurance costs to rise sharply for years afterward, and some carriers may decline to renew your policy at all. The car you raced is likely worth less than a few years of that insurance increase."
           ],
           "keyPoints": [
             "TX Transp. Code §545.420 — racing includes any attempt to outdistance or test speed",
             "First offense: Class B misdemeanor (up to 180 days jail, $2,000 fine)",
             "Serious injury → 3rd-degree felony; death → 2nd-degree felony (up to 20 years)",
             "Vehicle forfeiture available — even if the car is your parents'",
-            "1-year license suspension + insurance ruin for 3-5 years"
+            "License suspension possible, plus years of higher insurance costs"
           ],
           "quiz": [
             {
@@ -5389,24 +5390,24 @@ window.APEX_CURRICULUM = {
         },
         {
           "id": "11.3",
-          "title": "Work zones — SB 1366 and the Move Over law",
+          "title": "Work zones and the Move Over law",
           "minutes": 15,
           "type": "reading",
           "body": [
-            "Texas SB 1366 took effect May 1, 2026, and it changed the math on work-zone driving. Any traffic fine you receive in an active work zone — speeding, following too close, unsafe lane change — is now automatically doubled when workers are present. Cause a crash that injures a worker and you're looking at a state jail felony (180 days to 2 years). Cause one that kills a worker and it becomes a second-degree felony: 2 to 20 years in prison and up to a $10,000 fine. This is on top of any civil liability, which routinely runs seven figures.",
-            "Work zones are statistically dangerous in a way most teen drivers underestimate. TxDOT counted 26,143 work-zone crashes in 2024 — 198 of them fatal. Most of those deaths were drivers and their passengers, not workers. The hazards stack: sudden lane shifts, narrower lanes, concrete barriers inches from your mirror, equipment entering and exiting traffic, and the driver in front of you braking for cones they didn't see until the last second. Phone glances that you \"get away with\" on an empty highway turn into rear-end crashes in a work zone almost immediately.",
-            "The TX Move Over / Slow Down law (Transp. Code §545.157) intersects with work zones constantly. Whenever a stopped vehicle on the shoulder or in a closed lane has activated flashing lights — TxDOT trucks, police, tow, utility — you must either change lanes away from it OR slow to 20 mph below the posted limit (or to 5 mph if the posted limit is 25 or below). In a work zone with SB 1366 in play, violating this is the kind of mistake that turns a $500 ticket into a felony if anyone gets hurt. Treat orange cones the way you'd treat a school zone with kids visible — speed down, phone away, hands at 9-and-3."
+            "Texas law treats work zones seriously. Traffic fines for offenses committed in a marked construction or maintenance work zone are doubled when workers are present — speeding, following too close, unsafe lane changes. Causing a crash that injures or kills a worker can lead to criminal charges, including felony charges, on top of civil liability that can be very large.",
+            "Work zones are dangerous in ways most teen drivers underestimate, and many of the people hurt in work-zone crashes are drivers and passengers, not just workers. The hazards stack: sudden lane shifts, narrower lanes, concrete barriers inches from your mirror, equipment entering and exiting traffic, and the driver in front of you braking for cones they didn't see until the last second. Phone glances that you \"get away with\" on an empty highway turn into rear-end crashes in a work zone almost immediately.",
+            "The TX Move Over / Slow Down law (Transp. Code §545.157) intersects with work zones constantly. Whenever a stopped vehicle on the shoulder or in a closed lane has activated flashing lights — TxDOT trucks, police, tow, utility — you must either change lanes away from it OR slow to 20 mph below the posted limit (or to 5 mph if the posted limit is 25 or below). In a work zone, violating this is the kind of mistake that turns a ticket into a criminal case if anyone gets hurt. Treat orange cones the way you'd treat a school zone with kids visible — speed down, phone away, hands at 9-and-3."
           ],
           "keyPoints": [
-            "SB 1366 (effective May 1, 2026) doubles fines when workers are present",
-            "Injuring a worker = state jail felony; killing a worker = 2nd-degree felony (up to 20 years)",
-            "2024: 26,143 TX work-zone crashes / 198 fatalities — mostly drivers, not workers",
+            "Texas doubles traffic fines in work zones when workers are present",
+            "Injuring or killing a worker can bring felony charges",
+            "Work-zone crashes injure and kill drivers and passengers, not just workers",
             "TX Move Over §545.157: change lanes OR slow to limit-minus-20 (or 5 mph if limit ≤ 25)",
             "Phone away, speed down, no exceptions"
           ],
           "quiz": [
             {
-              "q": "Under SB 1366 (effective May 2026), you're cited for going 15 over in an active work zone with workers present. The base fine would normally be $200. What do you actually pay?",
+              "q": "You're cited for going 15 over in an active work zone with workers present. The base fine would normally be $200. What do you actually pay?",
               "options": [
                 "$200 — the base fine.",
                 "$300 — base plus a 50% work-zone surcharge.",
@@ -5414,7 +5415,7 @@ window.APEX_CURRICULUM = {
                 "$1,000 — work zones carry a flat penalty."
               ],
               "correct": 2,
-              "why": "SB 1366 doubles any moving-violation fine in an active work zone when workers are present. $200 becomes $400. If you injure a worker, the penalty leaves \"fine\" territory entirely and becomes a state jail felony."
+              "why": "Texas doubles traffic fines in a work zone when workers are present. $200 becomes $400. If you injure a worker, the case can move beyond a fine to criminal charges."
             },
             {
               "q": "You're on a 65-mph TX freeway and a TxDOT crash-attenuator truck is parked on the shoulder with amber lights flashing. The left lane is occupied. Per TX Transp. Code §545.157, you must:",
@@ -5436,7 +5437,7 @@ window.APEX_CURRICULUM = {
                 "A second-degree felony (2 to 20 years)."
               ],
               "correct": 3,
-              "why": "Under SB 1366, causing a worker's death in a work zone is a second-degree felony — 2 to 20 years and up to a $10,000 fine. Injury (not death) is the state jail felony tier. \"I was just looking at a notification\" is not a defense; that's exactly the conduct the statute targets."
+              "why": "A death caused by a distracted driver in a work zone can be prosecuted as a felony, and the most serious charges carry 2 to 20 years in prison. \"I was just looking at a notification\" is not a defense."
             }
           ]
         },
@@ -5540,7 +5541,7 @@ window.APEX_CURRICULUM = {
               "correct": 2
             },
             {
-              "q": "SB 1366 (eff. 2026-05-01) work-zone fine when workers present:",
+              "q": "Texas work-zone fine when workers are present:",
               "options": [
                 "No change",
                 "Plus 50%",
@@ -5587,11 +5588,11 @@ window.APEX_CURRICULUM = {
       "id": "M12",
       "num": 12,
       "title": "Personal Responsibilities",
-      "blurb": "Anatomical gifts at the DMV and the TX Driving with Disabilities voluntary registry.",
+      "blurb": "Anatomical gifts at DPS and the TX Driving with Disabilities voluntary registry.",
       "chapters": [
         {
           "id": "12.1",
-          "title": "Anatomical gifts — the donor question at the DMV",
+          "title": "Anatomical gifts — the donor question at DPS",
           "minutes": 15,
           "type": "reading",
           "body": [

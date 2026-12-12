@@ -60,11 +60,11 @@
     display: flex; gap: 24px; align-items: flex-end;
     box-shadow: var(--shadow);
   }
-  .speed-block .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-700); letter-spacing: 0.20em; text-transform: uppercase; }
-  .speed-block .val { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 56px; line-height: 1; color: var(--ink-50); letter-spacing: -0.04em; }
+  .speed-block .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
+  .speed-block .val{ font-family: var(--font-display); font-weight: 800; font-size: 56px; line-height: 1; color: var(--ink-50); letter-spacing: -0.04em; }
   .speed-block .unit { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-500); letter-spacing: 0.16em; }
   .gear-block { display: flex; flex-direction: column; gap: 4px; }
-  .gear-block .gear { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 28px; color: var(--ink-700); letter-spacing: -0.02em; }
+  .gear-block .gear{ font-family: var(--font-display); font-weight: 800; font-size: 28px; color: var(--ink-500); letter-spacing: -0.02em; }
   .gear-block .gear.active { color: var(--signal); }
 
   /* Right: throttle + brake bars */
@@ -140,7 +140,7 @@
     background: var(--bg-2); border: 1px solid var(--signal); border-radius: 16px;
     box-shadow: var(--shadow-lg);
   }
-  .onboard-card h2 { font-family: 'Inter', system-ui, sans-serif; font-size: 24px; font-weight: 800; margin: 0 0 6px; color: var(--ink-50); letter-spacing: -0.02em; }
+  .onboard-card h2{ font-family: var(--font-display); font-size: 24px; font-weight: 800; margin: 0 0 6px; color: var(--ink-50); letter-spacing: -0.02em; }
   .onboard-card p { color: var(--ink-500); margin: 0 0 14px; font-size: 14px; line-height: 1.5; }
   .onboard-steps { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 22px; }
   .onboard-step { display: flex; gap: 12px; align-items: flex-start; padding: 12px; background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px; }
@@ -175,16 +175,17 @@
     display: flex; gap: 18px; align-items: center;
   }
   .help-panel kbd { padding: 2px 6px; border-radius: 4px; background: var(--bg-3); border: 1px solid var(--hairline); color: var(--ink-50); font-family: inherit; font-size: 10.5px; }
+  .help-panel { bottom: 108px; z-index: 6; }
   @media (max-width: 640px) { .help-panel { display: none; } }
 
   /* ---------- Coach card (bottom-left context tip) ---------- */
   .coach-card {
     position: fixed; bottom: 110px; left: 16px; z-index: 6;
     max-width: 320px; padding: 12px 14px;
-    background: rgba(255,255,255,0.96); border: 1px solid var(--hairline);
+    background: var(--bg-2); border: 1px solid var(--hairline-strong);
     border-left: 4px solid var(--signal);
     border-radius: 10px;
-    box-shadow: var(--shadow);
+    box-shadow: var(--shadow-lg);
     font-family: 'Inter', sans-serif;
     display: none; gap: 10px; align-items: flex-start;
   }
@@ -209,11 +210,11 @@
   .ghost-arrows { position: fixed; inset: 0; pointer-events: none; z-index: 4; }
 
   /* Toast */
-  .toast {
+  .toast{
     position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0.6);
     padding: 18px 28px; border-radius: 10px;
     background: var(--signal); border: 1px solid var(--signal-deep);
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 22px; color: #ffffff;
+    font-family: var(--font-display); font-weight: 700; font-size: 22px; color: #ffffff;
     letter-spacing: -0.01em; box-shadow: var(--shadow-lg);
     opacity: 0; pointer-events: none; transition: all 0.3s cubic-bezier(0.16,1,0.3,1);
     z-index: 100;
@@ -231,11 +232,11 @@
     background: var(--bg-2); border: 1px solid var(--signal); border-radius: 14px;
     text-align: center; box-shadow: var(--shadow-lg);
   }
-  .end-card h2 { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 30px; color: var(--ink-50); margin: 0 0 6px; }
+  .end-card h2{ font-family: var(--font-display); font-weight: 800; font-size: 30px; color: var(--ink-50); margin: 0 0 6px; }
   .end-card p { color: var(--ink-500); margin: 0 0 18px; }
   .end-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
   .end-stat { padding: 14px 10px; border-radius: 10px; background: var(--bg-3); border: 1px solid var(--hairline); }
-  .end-stat .num { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 22px; color: var(--signal); }
+  .end-stat .num{ font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--signal); }
   .end-stat .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 4px; }
 
   /* ---------- Turn signal indicators (top center, next to guide bar) ---------- */
@@ -246,9 +247,9 @@
   @media (max-width: 760px) { .signal-bay { right: 16px; top: 64px; } }
   .signal-light {
     width: 38px; height: 38px; border-radius: 8px;
-    background: rgba(255,255,255,0.92); border: 1px solid var(--hairline);
+    background: var(--bg-2); border: 1px solid var(--hairline-strong);
     box-shadow: var(--shadow-sm); display: flex; align-items: center; justify-content: center;
-    color: #b9aa6b; transition: background 0.08s, color 0.08s, transform 0.12s;
+    color: var(--ink-500); transition: background 0.08s, color 0.08s, transform 0.12s;
     cursor: pointer; user-select: none;
   }
   .signal-light svg { width: 18px; height: 18px; }
@@ -284,7 +285,7 @@
   .stop-hold svg { transform: rotate(-90deg); }
   .stop-hold .ring-bg { stroke: #e6dfcc; }
   .stop-hold .ring-fg { stroke: var(--signal); stroke-dasharray: 169.6; transition: stroke-dashoffset 0.12s linear; }
-  .stop-hold .count { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 22px; color: var(--ink-50); }
+  .stop-hold .count{ position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--ink-50); }
   .stop-hold .label { font-size: 10px; letter-spacing: 0.18em; color: var(--ink-500); font-weight: 700; }
 
   /* ---------- Rubric list on end screen ---------- */
@@ -293,13 +294,62 @@
   .rubric-row .mark { width: 22px; height: 22px; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; font-weight: 800; font-size: 13px; color: #fff; margin-top: 1px; }
   .rubric-row.pass .mark { background: var(--signal); }
   .rubric-row.fail .mark { background: var(--danger); }
-  .rubric-row.pending .mark { background: #94a3b8; }
+  .rubric-row.pending .mark, .rubric-row.na .mark { background: var(--ink-700); }
+  .rubric-row.na { border-style: dashed; }
+  .rubric-row.na .lbl { color: var(--ink-300); }
   .rubric-row .body { flex: 1; }
   .rubric-row .lbl { font-size: 13.5px; color: var(--ink-50); font-weight: 600; line-height: 1.35; }
   .rubric-row .det { font-size: 11.5px; color: var(--ink-500); margin-top: 2px; font-family: 'Inter', system-ui, sans-serif; letter-spacing: 0.05em; }
   .rubric-row .pts { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-300); letter-spacing: 0.08em; }
   .rubric-row.fail .pts { color: var(--danger); }
   .rubric-row.pass .pts { color: var(--signal-deep); }
+
+  /* ---------- Persistent objectives panel (right side, always visible during a scored scenario) ----------
+     Positioned BELOW the minimap (minimap is 180px tall starting at top:16 → ends Y=196).
+     Uses solid --bg-2 background so text stays readable against bright driving-scene skyboxes. */
+  .objectives-panel {
+    position: fixed; top: 210px; right: 16px; z-index: 7;
+    width: 244px; max-height: calc(100vh - 380px); overflow-y: auto;
+    background: var(--bg-2);
+    border: 1px solid var(--hairline-strong); border-radius: 12px;
+    padding: 12px 14px 10px;
+    box-shadow: var(--shadow);
+    display: none;
+    font-family: 'Inter', system-ui, sans-serif;
+  }
+  /* If viewport has no minimap (below 768px), pull the panel to the top slot */
+  @media (max-width: 767px) { .objectives-panel { top: 78px; } }
+  .objectives-panel.show { display: block; }
+  .objectives-panel h4 {
+    font-family: 'Inter', system-ui, sans-serif;
+    font-size: 10.5px; font-weight: 700;
+    letter-spacing: 0.16em; text-transform: uppercase;
+    color: var(--ink-500); margin: 0 0 10px;
+  }
+  .obj-item {
+    display: flex; align-items: flex-start; gap: 8px;
+    padding: 7px 0; border-bottom: 1px solid var(--hairline);
+    font-size: 12.5px; line-height: 1.35;
+  }
+  .obj-item:last-child { border-bottom: 0; }
+  .obj-mark {
+    flex-shrink: 0; width: 18px; height: 18px; border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    font-size: 11px; font-weight: 800;
+    border: 1.5px solid var(--hairline-strong); background: var(--bg-1);
+    color: var(--ink-700); margin-top: 1px;
+  }
+  .obj-item.pass .obj-mark { background: var(--signal); border-color: var(--signal); color: #fff; }
+  .obj-item.fail .obj-mark { background: var(--danger); border-color: var(--danger); color: #fff; }
+  .obj-item .obj-text { flex: 1; color: var(--ink-300); }
+  .obj-item.pass .obj-text { color: var(--ink-100); }
+  .obj-item.fail .obj-text { color: var(--danger); }
+  .obj-item .obj-pts { flex-shrink: 0; font-size: 11px; color: var(--ink-500); font-weight: 700; }
+  .obj-item.pass .obj-pts { color: var(--signal-deep); }
+  .obj-item.fail .obj-pts { color: var(--danger); }
+  .obj-item.na .obj-mark { border-style: dashed; color: var(--ink-500); }
+  .obj-item.na .obj-text { color: var(--ink-500); }
+  @media (max-width: 760px) { .objectives-panel.show { display: none; } }
 
   /* Boot */
   #boot { position: fixed; inset: 0; background: var(--bg-1); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 200; gap: 14px; }
@@ -308,6 +358,28 @@
   @keyframes spin { to { transform: rotate(360deg); } }
 
   #unsupported { display: none; padding: 20px; text-align: center; }
+
+  /* Language blocks with markup inside (onboarding). */
+  [data-lang][hidden] { display: none; }
+
+  /* Speed-assist pill (graded runs cap speed at the posted limit + 4 mph) */
+  .hud-pill.assist { color: var(--signal-deep); border-color: var(--signal); background: var(--signal-bg); }
+
+  /* Touch-only notice: the simulator needs a keyboard */
+  .touch-notice {
+    position: fixed; inset: 0; z-index: 210; padding: 16px;
+    background: rgba(13,17,23,0.55); backdrop-filter: blur(8px);
+    display: none; align-items: center; justify-content: center;
+  }
+  .touch-notice.show { display: flex; }
+  .touch-card {
+    max-width: 420px; width: 100%; padding: 24px;
+    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px;
+    box-shadow: var(--shadow-lg);
+  }
+  .touch-card h2 { font-family: var(--font-display); font-optical-sizing: auto; font-size: 22px; font-weight: 700; letter-spacing: -0.02em; color: var(--ink-50); margin: 0 0 8px; }
+  .touch-card p { color: var(--ink-500); font-size: 14px; line-height: 1.55; margin: 0 0 18px; }
+  .touch-card .row { display: flex; gap: 10px; flex-wrap: wrap; }
 </style>
 </head>
 <body>
@@ -324,29 +396,30 @@
   <div class="hud-top-left">
     <a class="hud-back" href="roadmap.html">
       <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-      EXIT
+      <span data-en="EXIT" data-es="SALIR">EXIT</span>
     </a>
     <span class="hud-pill" id="scenarioBadge">FREE DRIVE</span>
     <span class="hud-pill signal" id="checkpointBadge" style="display:none;">CHECKPOINTS 0 / 0</span>
+    <span class="hud-pill assist" id="assistBadge" style="display:none;" title="Speed assist caps your speed near the posted limit during graded drills" data-en="SPEED ASSIST ON" data-es="ASISTENCIA DE VELOCIDAD">SPEED ASSIST ON</span>
   </div>
 
   <div class="hud-top-right">
     <select id="scenarioPicker" class="hud-pill">
-      <option value="freedrive">▸ Free Drive</option>
-      <option value="parking">▸ Lot Warm-up (3 stops)</option>
-      <option value="parallel_park">▸ Parallel Park (guided)</option>
-      <option value="three_point">▸ 3-Point Turn (guided)</option>
-      <option value="pedestrian">▸ Pedestrian Pop-Up</option>
-      <option value="yellow">▸ Late-Yellow Decision</option>
-      <option value="lane_change">▸ SMOG Lane Change</option>
-      <option value="four_way">▸ 4-Way Stop</option>
-      <option value="wet_weather">▸ Wet Weather</option>
-      <option value="skid">▸ Skid Recovery</option>
-      <option value="checkpoint">▸ Checkpoint Run</option>
-      <option value="finaltest" data-final="1">▸ Road Test (final)</option>
+      <option value="freedrive" data-en="▸ Free Drive (tutorial)" data-es="▸ Manejo libre (tutorial)">▸ Free Drive (tutorial)</option>
+      <option value="parking" data-en="▸ Lot Warm-up (3 stops)" data-es="▸ Calentamiento (3 paradas)">▸ Lot Warm-up (3 stops)</option>
+      <option value="parallel_park" data-en="▸ Parallel Park (guided)" data-es="▸ Estacionamiento paralelo (guiado)">▸ Parallel Park (guided)</option>
+      <option value="three_point" data-en="▸ 3-Point Turn (guided)" data-es="▸ Vuelta en 3 puntos (guiada)">▸ 3-Point Turn (guided)</option>
+      <option value="pedestrian" data-en="▸ Pedestrian Pop-Up" data-es="▸ Peatón sorpresa">▸ Pedestrian Pop-Up</option>
+      <option value="yellow" data-en="▸ Late-Yellow Decision" data-es="▸ Decisión de amarillo tardío">▸ Late-Yellow Decision</option>
+      <option value="lane_change" data-en="▸ SMOG Lane Change" data-es="▸ Cambio de carril SMOG">▸ SMOG Lane Change</option>
+      <option value="four_way" data-en="▸ 4-Way Stop" data-es="▸ Alto de 4 vías">▸ 4-Way Stop</option>
+      <option value="wet_weather" data-en="▸ Wet Weather" data-es="▸ Clima mojado">▸ Wet Weather</option>
+      <option value="skid" data-en="▸ Skid Recovery" data-es="▸ Recuperación de derrape">▸ Skid Recovery</option>
+      <option value="checkpoint" data-en="▸ Checkpoint Run" data-es="▸ Recorrido de control">▸ Checkpoint Run</option>
+      <option value="finaltest" data-final="1" data-en="▸ Road Test (final)" data-es="▸ Examen práctico (final)">▸ Road Test (final)</option>
     </select>
     <button class="hud-pill" id="cameraBtn">CAM · 3RD</button>
-    <button class="hud-pill" id="restartBtn">RESTART</button>
+    <button class="hud-pill" id="restartBtn" data-en="RESTART" data-es="REINICIAR">RESTART</button>
   </div>
 
   <div class="hud-bottom-left">
@@ -381,12 +454,21 @@
   <div class="reticle" id="reticle"></div>
   <canvas class="minimap" id="minimap" width="180" height="180"></canvas>
 
+  <!-- Always-on controls help (hidden on narrow screens) -->
+  <div class="help-panel" id="helpPanel" aria-label="Controls">
+    <span><kbd>W</kbd> <span data-en="gas" data-es="acelerar">gas</span></span>
+    <span><kbd>S</kbd> <span data-en="brake (holds at 0)" data-es="freno (se queda en 0)">brake (holds at 0)</span></span>
+    <span><kbd>X</kbd> <span data-en="hold to reverse" data-es="mantén para reversa">hold to reverse</span></span>
+    <span><kbd>A</kbd> <kbd>D</kbd> <span data-en="steer" data-es="girar">steer</span></span>
+    <span><kbd>Q</kbd> <kbd>E</kbd> <span data-en="signals" data-es="direccionales">signals</span></span>
+  </div>
+
   <!-- Step-by-step guide (top center) -->
   <div class="guide-bar" id="guideBar">
     <div class="step-num" id="guideStep">1</div>
     <div class="text">
-      <span id="guideText">Press W to start driving.</span>
-      <span class="small" id="guideHint">W/↑ accelerate · S/↓ brake · A D / ← → steer · C camera</span>
+      <span id="guideText" data-en="Press W to start driving." data-es="Presiona W para empezar a manejar.">Press W to start driving.</span>
+      <span class="small" id="guideHint" data-en="W/↑ accelerate · S/↓ brake · X reverse · A D / ← → steer · C camera" data-es="W/↑ acelerar · S/↓ frenar · X reversa · A D / ← → girar · C cámara">W/↑ accelerate · S/↓ brake · X reverse · A D / ← → steer · C camera</span>
     </div>
   </div>
 
@@ -407,6 +489,9 @@
     <div class="num" id="speedLimitNum">30</div>
   </div>
 
+  <!-- Persistent objectives panel — right side, live rubric checklist for guided scenarios -->
+  <div class="objectives-panel" id="objectivesPanel"></div>
+
   <!-- Stop-hold countdown ring (shown only when player is stopped at a stop bar) -->
   <div class="stop-hold" id="stopHold">
     <div class="ring-wrap">
@@ -416,7 +501,7 @@
       </svg>
       <div class="count" id="stopHoldCount">3</div>
     </div>
-    <div class="label">HOLD STOP</div>
+    <div class="label" data-en="HOLD STOP" data-es="MANTÉN EL ALTO">HOLD STOP</div>
   </div>
 
   <!-- Compass arrow pointing at the active checkpoint -->
@@ -424,23 +509,34 @@
     <div class="arrow" id="compassArrow">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4l8 16-8-4-8 4z"/></svg>
     </div>
-    <span>NEXT</span>
+    <span data-en="NEXT" data-es="SIGUE">NEXT</span>
     <span class="dist" id="compassDist">0 m</span>
   </div>
 
   <!-- First-time onboarding overlay -->
   <div class="onboard-mask" id="onboardMask">
     <div class="onboard-card">
-      <h2>Welcome to your simulator.</h2>
-      <p>This is a 3D driving practice ground. Pick a scenario in the top-right when you're ready — Free Drive to roam, or Checkpoint Run / Road Test for guided exercises.</p>
-      <div class="onboard-steps">
-        <div class="onboard-step"><div class="num">1</div><div class="body"><strong>Keyboard:</strong> <span class="keys">W</span> or <span class="keys">↑</span> = accelerate. <span class="keys">S</span> or <span class="keys">↓</span> = brake. <span class="keys">A</span> <span class="keys">D</span> or <span class="keys">←</span> <span class="keys">→</span> = steer. <span class="keys">Q</span> = left signal. <span class="keys">E</span> = right signal.</div></div>
-        <div class="onboard-step"><div class="num">⚑</div><div class="body"><strong>You're being graded.</strong> Each scenario checks for things like a full 3-second stop at the line, signalling before turns or lane changes, staying under the speed-limit sign on the left, and not hitting anything. The end card shows what you missed.</div></div>
-        <div class="onboard-step"><div class="num">2</div><div class="body"><strong>Touch (mobile):</strong> tap and hold the <span class="keys">THR</span> bar (right side) to accelerate, the <span class="keys">BR</span> bar to brake. Drag a finger left/right anywhere on the screen to steer.</div></div>
-        <div class="onboard-step"><div class="num">3</div><div class="body">Follow the <strong style="color: var(--signal-deep);">green flagpoles</strong>. The compass at the bottom of the screen always points at your next target. The coach card on the bottom-left tells you what to do next.</div></div>
-        <div class="onboard-step"><div class="num">4</div><div class="body"><strong>Camera:</strong> <span class="keys">C</span> toggles 1st/3rd person. <span class="keys">R</span> restarts the current scenario. Stuck? Hit <span class="keys">EXIT</span> top-left to go back.</div></div>
+      <div data-lang="en">
+        <h2>Welcome to your simulator.</h2>
+        <p>This is a 3D driving practice ground. Pick a drill in the top-right when you're ready. Free Drive starts with a short tutorial.</p>
+        <div class="onboard-steps">
+          <div class="onboard-step"><div class="num">1</div><div class="body"><strong>Keyboard:</strong> <span class="keys">W</span> or <span class="keys">↑</span> = gas. <span class="keys">S</span> or <span class="keys">↓</span> = brake (holds the car at 0). <span class="keys">X</span> (hold) = reverse. <span class="keys">A</span> <span class="keys">D</span> or <span class="keys">←</span> <span class="keys">→</span> = steer. <span class="keys">Q</span> = left signal. <span class="keys">E</span> = right signal.</div></div>
+          <div class="onboard-step"><div class="num">2</div><div class="body"><strong>You're being graded.</strong> Drills check a full 3-second stop behind the line, signalling at least 100 ft before turns and lane changes, staying under the speed limit, and not hitting anything. Anything you didn't do shows as "not attempted". Speed assist keeps every car near the limit during graded drills.</div></div>
+          <div class="onboard-step"><div class="num">3</div><div class="body">Follow the <strong>green marker</strong>. The compass at the bottom always points at your next target, and steps only count in order. The coach card on the bottom-left tells you what to do next.</div></div>
+          <div class="onboard-step"><div class="num">4</div><div class="body"><strong>Camera:</strong> <span class="keys">C</span> toggles 1st/3rd person. <span class="keys">R</span> restarts the drill. Stuck? Hit <span class="keys">EXIT</span> top-left to go back.</div></div>
+        </div>
       </div>
-      <button class="btn btn-primary btn-lg btn-block" onclick="closeOnboarding()">Got it — let's drive →</button>
+      <div data-lang="es" hidden>
+        <h2>Bienvenido a tu simulador.</h2>
+        <p>Este es un campo de práctica de manejo en 3D. Elige un ejercicio arriba a la derecha cuando estés listo. Manejo libre empieza con un tutorial corto.</p>
+        <div class="onboard-steps">
+          <div class="onboard-step"><div class="num">1</div><div class="body"><strong>Teclado:</strong> <span class="keys">W</span> o <span class="keys">↑</span> = acelerar. <span class="keys">S</span> o <span class="keys">↓</span> = frenar (deja el carro en 0). <span class="keys">X</span> (mantén) = reversa. <span class="keys">A</span> <span class="keys">D</span> o <span class="keys">←</span> <span class="keys">→</span> = girar. <span class="keys">Q</span> = direccional izquierda. <span class="keys">E</span> = direccional derecha.</div></div>
+          <div class="onboard-step"><div class="num">2</div><div class="body"><strong>Se te califica.</strong> Los ejercicios revisan un alto completo de 3 segundos detrás de la línea, poner la direccional al menos 100 pies antes de dar vuelta o cambiar de carril, respetar el límite de velocidad y no chocar. Lo que no hagas aparece como "no intentado". La asistencia de velocidad mantiene a todos los carros cerca del límite en los ejercicios calificados.</div></div>
+          <div class="onboard-step"><div class="num">3</div><div class="body">Sigue la <strong>marca verde</strong>. La brújula abajo siempre apunta a tu siguiente objetivo, y los pasos solo cuentan en orden. La tarjeta del instructor abajo a la izquierda te dice qué hacer.</div></div>
+          <div class="onboard-step"><div class="num">4</div><div class="body"><strong>Cámara:</strong> <span class="keys">C</span> cambia entre 1ra y 3ra persona. <span class="keys">R</span> reinicia el ejercicio. ¿Atorado? Usa <span class="keys">SALIR</span> arriba a la izquierda.</div></div>
+        </div>
+      </div>
+      <button class="btn btn-primary btn-lg btn-block" onclick="closeOnboarding()" data-en="Got it — let's drive →" data-es="Listo — ¡a manejar! →">Got it — let's drive →</button>
     </div>
   </div>
 
@@ -460,15 +556,27 @@
       <h2 id="endTitle">Run complete.</h2>
       <p id="endBlurb">Score saved to your account.</p>
       <div class="end-stats">
-        <div class="end-stat"><div class="num" id="endTime">0s</div><div class="lbl">Time</div></div>
-        <div class="end-stat"><div class="num" id="endTopSpeed">0</div><div class="lbl">Top mph</div></div>
+        <div class="end-stat"><div class="num" id="endTime">0s</div><div class="lbl" data-en="Time" data-es="Tiempo">Time</div></div>
+        <div class="end-stat"><div class="num" id="endTopSpeed">0</div><div class="lbl" data-en="Top mph" data-es="Máx. mph">Top mph</div></div>
         <div class="end-stat"><div class="num" id="endXp">+0</div><div class="lbl">XP</div></div>
       </div>
       <div class="rubric-list" id="rubricList"></div>
-      <div style="display:flex;gap:10px;justify-content:center;">
-        <button class="btn btn-secondary" onclick="document.getElementById('endOverlay').classList.remove('show'); restart();">Drive again</button>
-        <a class="btn btn-primary" href="roadmap.html">Back to path →</a>
+      <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
+        <button class="btn btn-secondary" onclick="document.getElementById('endOverlay').classList.remove('show'); restart();" data-en="Drive again" data-es="Manejar otra vez">Drive again</button>
+        <a class="btn btn-primary" href="roadmap.html" data-en="Back to path →" data-es="Regresar al camino →">Back to path →</a>
       </div>
+    </div>
+  </div>
+</div>
+
+<!-- Touch-only devices: the simulator needs a keyboard -->
+<div class="touch-notice" id="touchNotice" role="dialog" aria-modal="true" aria-labelledby="touchNoticeTitle">
+  <div class="touch-card">
+    <h2 id="touchNoticeTitle" data-en="Driving practice works best on a computer with a keyboard." data-es="La práctica de manejo funciona mejor en una computadora con teclado.">Driving practice works best on a computer with a keyboard.</h2>
+    <p data-en="The simulator is controlled with W, A, S, D, X, Q and E. There are no touch controls yet, so open this page on a laptop or desktop to drive." data-es="El simulador se controla con W, A, S, D, X, Q y E. Todavía no hay controles táctiles, así que abre esta página en una laptop o computadora para manejar.">The simulator is controlled with W, A, S, D, X, Q and E. There are no touch controls yet, so open this page on a laptop or desktop to drive.</p>
+    <div class="row">
+      <a class="btn btn-primary" href="dashboard.html" data-en="Back to dashboard" data-es="Volver al panel">Back to dashboard</a>
+      <button class="btn btn-secondary" id="touchContinue" type="button" data-en="I have a keyboard" data-es="Tengo teclado">I have a keyboard</button>
     </div>
   </div>
 </div>
@@ -491,6 +599,32 @@
 
 <script type="module">
   import * as THREE from 'three';
+  import * as G from './scripts/drive/grading.js';
+  import { SCENARIOS, SCENARIO_IDS } from './scripts/drive/scenarios.js';
+
+  // ---------- Language ----------
+  const LANG = (() => {
+    try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {}
+    try { return (window.APEX_TOPICS && window.APEX_TOPICS.lang()) || 'en'; } catch (e) { return 'en'; }
+  })();
+  const T = (en, es) => (LANG === 'es' ? es : en);
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-en]').forEach(el => { el.textContent = T(el.getAttribute('data-en'), el.getAttribute('data-es') || el.getAttribute('data-en')); });
+  document.querySelectorAll('[data-lang]').forEach(el => { el.hidden = el.getAttribute('data-lang') !== LANG; });
+
+  // ---------- Touch-only devices: keyboard required ----------
+  // The simulator is driven from a keyboard. On a touch-only device show a
+  // clear notice instead of a scene nobody can steer.
+  (function () {
+    const fine = window.matchMedia && window.matchMedia('(any-pointer: fine)').matches;
+    const touch = (navigator.maxTouchPoints || 0) > 0 || ('ontouchstart' in window);
+    if (!fine && touch) {
+      const n = document.getElementById('touchNotice');
+      if (n) n.classList.add('show');
+      const btn = document.getElementById('touchContinue');
+      if (btn) btn.addEventListener('click', () => n.classList.remove('show'));
+    }
+  })();
 
   // ---------- Boot guards ----------
   const bootEl = document.getElementById('boot');
@@ -533,7 +667,7 @@
   const carDef = window.APEX_CAR_BY_ID[selectedCarId] || window.APEX_CARS[0];
 
   document.getElementById('carName').textContent = carDef.name;
-  document.getElementById('carClass').textContent = `CLASS ${carDef.class} · LVL ${carDef.level}`;
+  document.getElementById('carClass').textContent = T('CLASS ' + carDef.class + ' · LVL ' + carDef.level, 'CLASE ' + carDef.class + ' · NVL ' + carDef.level);
 
   // ---------- Renderer ----------
   let renderer;
@@ -660,8 +794,8 @@
   // ---------- Buildings ----------
   const buildingGeo = new THREE.BoxGeometry(1, 1, 1);
   const buildingPalette = [0xd6cdb6, 0xc4b994, 0xb09375, 0x9a8268, 0x8a8e9a, 0x6e7686, 0xb5b3a8, 0xc8a87a];
-  // AABB list of building footprints for collision detection — populated by spawnBuildings().
-  const buildingAABBs = [];
+  // Building footprints as collision boxes { x, z, hw, hl, rot } — populated by spawnBuildings().
+  const buildingBoxes = [];
   function spawnBuildings() {
     for (let bx = -2; bx <= 2; bx++) {
       for (let bz = -2; bz <= 2; bz++) {
@@ -691,7 +825,7 @@
           b.castShadow = true; b.receiveShadow = true;
           scene.add(b);
           // Record footprint for collision (with a small buffer so the car doesn't visually intersect the wall).
-          buildingAABBs.push({ minX: px - w/2 - 0.4, maxX: px + w/2 + 0.4, minZ: pz - d/2 - 0.4, maxZ: pz + d/2 + 0.4 });
+          buildingBoxes.push({ x: px, z: pz, hw: w / 2 + 0.1, hl: d / 2 + 0.1, rot: 0, kind: 'building' });
 
           // ---- Variation: 1-in-3 buildings get a stepped roof ----
           if (Math.random() < 0.34) {
@@ -924,7 +1058,7 @@
   const car = makeCar(carDef);
   scene.add(car.group);
 
-  // ---------- Checkpoints (for run modes) ----------
+  // ---------- Checkpoints (route runs) ----------
   let checkpoints = [];
   function makeCheckpoint(x, z, idx, isFinal = false) {
     const grp = new THREE.Group();
@@ -952,47 +1086,89 @@
     scene.add(grp);
     return grp;
   }
+  function greyOutCheckpoint(cp) {
+    cp.userData.hit = true;
+    cp.children[0].material.color.setHex(0xc8d0d8);
+    cp.children[0].material.emissive.setHex(0x000000);
+    cp.children[0].material.emissiveIntensity = 0;
+    if (cp.children[1]) cp.children[1].material.color.setHex(0xc8d0d8);
+    if (cp.children[3]) cp.children[3].material.color.setHex(0xc8d0d8);
+  }
 
-  // ---------- GUIDED-SCENARIO STATE ----------
-  // Each guided scenario has: a list of "step gates" (target position + radius)
-  // and a per-step voice/tip line. As the car enters each gate, the next step
-  // unlocks. This produces the "follow the voice tutor" feel.
-  let scenarioSteps = [];     // [{ pos: {x,z}, radius, en, es, hint, voice }]
+  // ---------- SCENARIO STATE ----------
+  // Layouts, rubric items and step gates live in scripts/drive/scenarios.js;
+  // the pass/fail logic lives in scripts/drive/grading.js (pure, node-tested).
+  let scn = SCENARIOS.freedrive;
   let scenarioStepIdx = 0;
-  let scenarioMarkers = [];   // visual cones / boxes added per scenario
-  let parkedCars = [];        // collision boxes added by parallel-park
+  let routeNext = 0;           // index of the ONLY checkpoint that can register next
+  let scenarioMarkers = [];    // meshes added per scenario
+  let obstacles = [];          // per-scenario collision boxes { x, z, hw, hl, rot, kind }
+  let extraRoadRects = [];     // scenario asphalt that counts as road
+  let framesSinceSetup = 0;
+  let odo = 0, stepForwardM = 0, stepReverseM = 0;
+  let signalLog = G.createSignalLog();
+  let signalsDone = {};
+  let gapDone = false;
 
   // ---------- DRIVING RUBRIC ----------
-  // Each scenario seeds a rubric of named checks; the tick loop marks pass/fail.
-  // The end card shows the breakdown; the score is the sum of passed point values.
-  let rubric = [];            // [{ id, label_en, label_es, points, status, detail_en, detail_es }]
+  // Items: { id, en, es, points, invariant, status: pending|pass|fail|na, detail_en, detail_es }
+  let rubric = [];
   let speedLimitMph = 30;
-  let stopBar = null;         // { x, z, holdMs, satisfied } — when active, a "must stop" zone
-  let stopHoldStart = null;   // ms when speed first dropped near stopBar (null = not started)
-  let stopBarOverrunWarned = false;
-  function addCheck(id, label_en, label_es, points) {
-    rubric.push({ id, label_en, label_es, points, status: 'pending' });
+  let stopZone = null;         // G.makeStopZone(...) when the scenario has a stop line
+  let stopState = null;        // G.createStopState()
+  let stopZoneMesh = null;
+  function addCheck(def) {
+    rubric.push({ id: def.id, en: def.en, es: def.es, points: def.points, invariant: !!def.invariant, status: 'pending' });
   }
   function setCheck(id, status, detail_en, detail_es) {
+    if (runEnded) return;
     const it = rubric.find(r => r.id === id);
     if (!it) return;
-    // 'fail' is sticky — once you blow it, you can't un-blow it. 'pass' upgrades pending.
+    // 'fail' is sticky — once you blow it, you can't un-blow it.
     if (it.status === 'fail') return;
+    if (it.status === status && !detail_en && !detail_es) return;
     it.status = status;
     if (detail_en) it.detail_en = detail_en;
     if (detail_es) it.detail_es = detail_es;
+    renderObjectives();
   }
   function getCheck(id) { return rubric.find(r => r.id === id); }
-  function flashViolation(title_en, title_es, msg_en, msg_es) {
-    const lang = (window.APEX_TOPICS && window.APEX_TOPICS.lang()) || 'en';
-    const t = lang === 'es' ? title_es : title_en;
-    const m = lang === 'es' ? msg_es : msg_en;
-    showCoach('⚠️', t, m, 'bad');
+  function isGraded() { return rubric.length > 0 && !runEnded; }
+
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  function statusMark(status) {
+    return status === 'pass' ? '✓' : status === 'fail' ? '✕' : status === 'na' ? '–' : '·';
   }
+
+  // Persistent objectives panel — reads `rubric` and paints a live checklist.
+  function renderObjectives() {
+    const el = document.getElementById('objectivesPanel');
+    if (!el) return;
+    if (!rubric.length) { el.classList.remove('show'); el.innerHTML = ''; return; }
+    const parts = ['<h4>' + esc(T('Objectives', 'Objetivos')) + '</h4>'];
+    rubric.forEach(function (r) {
+      parts.push(
+        '<div class="obj-item ' + esc(r.status) + '">' +
+        '<div class="obj-mark">' + esc(statusMark(r.status)) + '</div>' +
+        '<div class="obj-text">' + esc(T(r.en, r.es)) + '</div>' +
+        '<div class="obj-pts">' + Number(r.points || 0) + '</div>' +
+        '</div>'
+      );
+    });
+    el.innerHTML = parts.join('');
+    el.classList.add('show');
+  }
+  function flashViolation(title_en, title_es, msg_en, msg_es) {
+    showCoach('⚠️', T(title_en, title_es), T(msg_en, msg_es), 'bad');
+  }
+
+  // ---------- Scenario props ----------
   function clearScenarioMarkers() {
     scenarioMarkers.forEach(m => scene.remove(m));
     scenarioMarkers = [];
-    parkedCars = [];
+    obstacles = [];
+    extraRoadRects = [];
+    stopZoneMesh = null;
   }
   function addCone(x, z, color = 0xff7a3c) {
     const cone = new THREE.Mesh(
@@ -1001,9 +1177,10 @@
     );
     cone.position.set(x, 0.55, z); cone.castShadow = true;
     scene.add(cone); scenarioMarkers.push(cone);
+    obstacles.push({ x, z, hw: 0.3, hl: 0.3, rot: 0, kind: 'cone' });
     return cone;
   }
-  function addParkedCar(x, z, rotY = 0, color = 0x8a8f99) {
+  function makeParkedCarMesh(color) {
     const grp = new THREE.Group();
     const body = new THREE.Mesh(new THREE.BoxGeometry(2.0, 1.3, 4.5), new THREE.MeshStandardMaterial({ color, roughness: 0.5 }));
     body.position.y = 0.85; body.castShadow = true;
@@ -1011,19 +1188,31 @@
     const cabin = new THREE.Mesh(new THREE.BoxGeometry(1.7, 0.85, 2.4), new THREE.MeshStandardMaterial({ color: 0x222831 }));
     cabin.position.set(0, 1.85, -0.2);
     grp.add(cabin);
+    return grp;
+  }
+  function addParkedCar(x, z, rotY = 0, color = 0x8a8f99) {
+    const grp = makeParkedCarMesh(color);
     grp.position.set(x, 0, z); grp.rotation.y = rotY;
     scene.add(grp); scenarioMarkers.push(grp);
-    // Add to AABB collision list (rotation 0 here — parallel-park layout uses straight cars)
-    const halfL = 2.4, halfW = 1.1;
-    buildingAABBs.push({ minX: x - halfW, maxX: x + halfW, minZ: z - halfL, maxZ: z + halfL });
-    parkedCars.push({ x, z, halfL, halfW });
+    // Oriented collision box matching the 2.0 x 4.5 m body (cleared on scenario reset).
+    obstacles.push({ x, z, hw: 1.0, hl: 2.25, rot: rotY, kind: 'car' });
     return grp;
   }
   function addCurb(x, z, w, d, color = 0xc8ccd2) {
     const g = new THREE.Mesh(new THREE.BoxGeometry(w, 0.18, d), new THREE.MeshStandardMaterial({ color }));
     g.position.set(x, 0.09, z); g.receiveShadow = true;
     scene.add(g); scenarioMarkers.push(g);
+    obstacles.push({ x, z, hw: w / 2, hl: d / 2, rot: 0, kind: 'curb' });
     return g;
+  }
+  function addFlatRect(rect, color, opacity, y) {
+    const w = rect.maxX - rect.minX, d = rect.maxZ - rect.minZ;
+    const m = new THREE.Mesh(new THREE.PlaneGeometry(w, d),
+      new THREE.MeshBasicMaterial({ color, transparent: opacity < 1, opacity, depthWrite: opacity >= 1 }));
+    m.rotation.x = -Math.PI / 2;
+    m.position.set((rect.minX + rect.maxX) / 2, y, (rect.minZ + rect.maxZ) / 2);
+    scene.add(m); scenarioMarkers.push(m);
+    return m;
   }
   // Painted ground line (white or yellow) — flat plane just above the road
   function addPaintedLine(x1, z1, x2, z2, color = 0xffffff, width = 0.18) {
@@ -1039,24 +1228,27 @@
     return m;
   }
   // Painted parking spot rectangle (4 lines)
-  function addParkingSpot(cx, cz, w, l, color = 0xffffff) {
-    addPaintedLine(cx - w/2, cz - l/2, cx + w/2, cz - l/2, color);
-    addPaintedLine(cx - w/2, cz + l/2, cx + w/2, cz + l/2, color);
-    addPaintedLine(cx - w/2, cz - l/2, cx - w/2, cz + l/2, color);
-    addPaintedLine(cx + w/2, cz - l/2, cx + w/2, cz + l/2, color);
+  function addParkingSpot(rect, color = 0xffffff) {
+    addPaintedLine(rect.minX, rect.minZ, rect.maxX, rect.minZ, color);
+    addPaintedLine(rect.minX, rect.maxZ, rect.maxX, rect.maxZ, color);
+    addPaintedLine(rect.minX, rect.minZ, rect.minX, rect.maxZ, color);
+    addPaintedLine(rect.maxX, rect.minZ, rect.maxX, rect.maxZ, color);
   }
-  // Ghost arrow (green chevron on ground) showing the path
-  function addGhostArrow(x, z, rotY = 0) {
-    const grp = new THREE.Group();
-    const mat = new THREE.MeshBasicMaterial({ color: 0x14a37e, transparent: true, opacity: 0.55 });
-    const a1 = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.20), mat);
-    a1.rotation.x = -Math.PI / 2; a1.rotation.z = Math.PI / 4; a1.position.set(-0.3, 0.06, 0);
-    const a2 = new THREE.Mesh(new THREE.PlaneGeometry(1.2, 0.20), mat);
-    a2.rotation.x = -Math.PI / 2; a2.rotation.z = -Math.PI / 4; a2.position.set(0.3, 0.06, 0);
-    grp.add(a1); grp.add(a2);
-    grp.position.set(x, 0, z); grp.rotation.y = rotY;
-    scene.add(grp); scenarioMarkers.push(grp);
-    return grp;
+  function addStopSign(x, z) {
+    const sign = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.45, 0.45, 0.04, 8),
+      new THREE.MeshStandardMaterial({ color: 0xdc2626 })
+    );
+    sign.rotation.x = Math.PI / 2;
+    sign.position.set(x, 1.6, z);
+    scene.add(sign); scenarioMarkers.push(sign);
+    const post = new THREE.Mesh(
+      new THREE.CylinderGeometry(0.04, 0.04, 1.6, 6),
+      new THREE.MeshStandardMaterial({ color: 0xa39e91 })
+    );
+    post.position.set(x, 0.8, z);
+    scene.add(post); scenarioMarkers.push(post);
+    obstacles.push({ x, z, hw: 0.15, hl: 0.15, rot: 0, kind: 'sign' });
   }
   // Pedestrian shape — simple body + head, not a cone
   function addPedestrian(x, z, color = 0xb45309) {
@@ -1083,26 +1275,63 @@
     scene.add(grp); scenarioMarkers.push(grp);
     return grp;
   }
+  // Traffic light: pole + head with three lamps. Returns the lamp materials.
+  function addTrafficLight(x, z) {
+    const pole = new THREE.Mesh(new THREE.CylinderGeometry(0.08, 0.08, 4.2, 8), new THREE.MeshStandardMaterial({ color: 0x5d6470 }));
+    pole.position.set(x, 2.1, z);
+    scene.add(pole); scenarioMarkers.push(pole);
+    const head = new THREE.Mesh(new THREE.BoxGeometry(0.5, 1.4, 0.4), new THREE.MeshStandardMaterial({ color: 0x1f242c }));
+    head.position.set(x, 4.6, z);
+    scene.add(head); scenarioMarkers.push(head);
+    const lamps = {};
+    [['red', 0xff2a2a, 5.05], ['yellow', 0xffc21a, 4.6], ['green', 0x22c55e, 4.15]].forEach(([k, c, y]) => {
+      const mat = new THREE.MeshStandardMaterial({ color: 0x2a2f36, emissive: c, emissiveIntensity: 0 });
+      const lamp = new THREE.Mesh(new THREE.CircleGeometry(0.15, 16), mat);
+      lamp.position.set(x, y, z - 0.21);
+      lamp.rotation.y = Math.PI; // face oncoming (-Z side) traffic
+      scene.add(lamp); scenarioMarkers.push(lamp);
+      lamps[k] = mat;
+    });
+    obstacles.push({ x, z, hw: 0.15, hl: 0.15, rot: 0, kind: 'sign' });
+    return lamps;
+  }
+  function setLight(color) {
+    if (!trafficLight) return;
+    trafficLight.state = color;
+    trafficLight.since = performance.now();
+    for (const k of ['red', 'yellow', 'green']) trafficLight.lamps[k].emissiveIntensity = (k === color) ? 1.6 : 0;
+  }
+  function buildProps(list) {
+    (list || []).forEach(p => {
+      if (p.type === 'parkedCar') addParkedCar(p.x, p.z, p.rot || 0, p.color || 0x8a8f99);
+      else if (p.type === 'curb') addCurb(p.x, p.z, p.w, p.d);
+      else if (p.type === 'cone') addCone(p.x, p.z);
+      else if (p.type === 'stopSign') addStopSign(p.x, p.z);
+      else if (p.type === 'stopLine') addPaintedLine(p.x0, p.z, p.x1, p.z, 0xffffff, 0.5);
+      else if (p.type === 'stopLineX') addPaintedLine(p.x, p.z0, p.x, p.z1, 0xffffff, 0.5);
+      else if (p.type === 'spot') addParkingSpot(p.rect);
+      else if (p.type === 'crosswalk') { for (let x = p.x0; x <= p.x1 + 1e-6; x += 1.0) addPaintedLine(x, p.z0, x, p.z1, 0xffffff, 0.5); }
+      else if (p.type === 'asphalt') { addFlatRect(p.rect, 0x4a4f57, 1, 0.025); extraRoadRects.push(p.rect); }
+    });
+  }
+
   // Voice tutor — uses browser SpeechSynthesis if available
   function speakLine(text) {
     try {
       if (!('speechSynthesis' in window)) return;
       window.speechSynthesis.cancel();
       const u = new SpeechSynthesisUtterance(text);
-      const lang = (window.APEX_TOPICS && window.APEX_TOPICS.lang() === 'es') ? 'es-MX' : 'en-US';
-      u.lang = lang; u.rate = 1.0; u.pitch = 1.0;
+      u.lang = LANG === 'es' ? 'es-MX' : 'en-US'; u.rate = 1.0; u.pitch = 1.0;
       window.speechSynthesis.speak(u);
     } catch (e) {}
   }
   function applyScenarioStep(idx) {
-    const s = scenarioSteps[idx];
+    const s = scn.steps && scn.steps[idx];
     if (!s) return;
-    const lang = (window.APEX_TOPICS && window.APEX_TOPICS.lang()) || 'en';
-    const txt = (lang === 'es' && s.es) || s.en;
-    const hint = (lang === 'es' && s.hint_es) || s.hint || '';
-    setGuide(idx + 1, txt, hint || ('Step ' + (idx + 1) + ' of ' + scenarioSteps.length));
-    showCoach(s.coach_icon || '🎯', s.coach_title || 'COACH', txt);
-    if (s.voice !== false) speakLine(txt);
+    const txt = T(s.en, s.es);
+    setGuide(idx + 1, txt, T('Step ' + (idx + 1) + ' of ' + scn.steps.length, 'Paso ' + (idx + 1) + ' de ' + scn.steps.length));
+    showCoach(s.icon || '🎯', s.title ? T(s.title[0], s.title[1]) : T('COACH', 'INSTRUCTOR'), txt);
+    speakLine(txt);
   }
 
   // ---------- COACH CARD ----------
@@ -1110,7 +1339,7 @@
   function showCoach(icon, title, msg, kind /* 'ok' | 'warn' | 'bad' */) {
     const card = document.getElementById('coachCard');
     document.getElementById('coachIcon').textContent = icon || '💡';
-    document.getElementById('coachTit').textContent = title || 'COACH';
+    document.getElementById('coachTit').textContent = title || T('COACH', 'INSTRUCTOR');
     document.getElementById('coachMsg').textContent = msg || '';
     card.classList.remove('warn', 'bad');
     if (kind === 'warn') card.classList.add('warn');
@@ -1121,384 +1350,209 @@
   }
   function hideCoach() { document.getElementById('coachCard').classList.remove('show'); }
 
+  const SCENARIO_BADGES = {
+    freedrive:     ['FREE DRIVE', 'MANEJO LIBRE'],
+    parking:       ['LOT WARM-UP', 'CALENTAMIENTO DE LOTE'],
+    parallel_park: ['PARALLEL PARK · GUIDED', 'ESTACIONAMIENTO PARALELO · GUIADO'],
+    three_point:   ['3-POINT TURN · GUIDED', 'VUELTA EN 3 PUNTOS · GUIADA'],
+    pedestrian:    ['PEDESTRIAN POP-UP', 'PEATÓN SORPRESA'],
+    yellow:        ['LATE-YELLOW DRILL', 'AMARILLO TARDÍO'],
+    lane_change:   ['SMOG LANE CHANGE', 'CAMBIO DE CARRIL SMOG'],
+    four_way:      ['4-WAY STOP', 'ALTO DE 4 VÍAS'],
+    wet_weather:   ['WET WEATHER', 'CLIMA MOJADO'],
+    skid:          ['SKID RECOVERY', 'RECUPERACIÓN DE DERRAPE'],
+    checkpoint:    ['CHECKPOINT RUN', 'RECORRIDO DE CONTROL'],
+    finaltest:     ['ROAD TEST · FINAL', 'EXAMEN PRÁCTICO · FINAL'],
+  };
+
   function setupScenario(name) {
+    scn = SCENARIOS[name] || SCENARIOS.freedrive;
     // Clear old checkpoints + markers
     checkpoints.forEach(cp => scene.remove(cp));
     checkpoints = [];
     clearScenarioMarkers();
-    scenarioSteps = []; scenarioStepIdx = 0;
-    document.getElementById('checkpointBadge').style.display = 'none';
-    document.getElementById('scenarioBadge').textContent = ({
-      freedrive:    'FREE DRIVE',
-      parking:      'LOT WARM-UP',
-      parallel_park:'PARALLEL PARK · GUIDED',
-      three_point:  '3-POINT TURN · GUIDED',
-      pedestrian:   'PEDESTRIAN POP-UP',
-      yellow:       'LATE-YELLOW DRILL',
-      lane_change:  'SMOG LANE CHANGE',
-      four_way:     '4-WAY STOP',
-      wet_weather:  'WET WEATHER',
-      skid:         'SKID RECOVERY',
-      checkpoint:   'CHECKPOINT RUN',
-      finaltest:    'ROAD TEST · FINAL',
-    })[name] || name.toUpperCase();
+    scenarioStepIdx = 0; routeNext = 0;
+    const badge = SCENARIO_BADGES[name] || [name.toUpperCase(), name.toUpperCase()];
+    document.getElementById('scenarioBadge').textContent = T(badge[0], badge[1]);
 
-    // Reset car position (center spawn, facing +Z)
-    car.group.position.set(0, 0, -BLOCK + 8);
-    car.group.rotation.y = 0;
+    // Spawn
+    car.group.position.set(scn.spawn.x, 0, scn.spawn.z);
+    car.group.rotation.y = scn.spawn.rot;
     velocity = 0; steer = 0; runStart = performance.now(); runEnded = false;
     topSpeedReached = 0;
     hideCoach();
 
     // ---- Reset rubric + driving state ----
-    rubric = []; stopBar = null; stopHoldStart = null; stopBarOverrunWarned = false;
+    rubric = []; stopZone = null; stopState = null;
     leftSignal = false; rightSignal = false;
+    signalLog = G.createSignalLog(); signalsDone = {}; gapDone = false;
+    odo = 0; stepForwardM = 0; stepReverseM = 0; framesSinceSetup = 0; overSpeedMs = 0;
+    _ctrlUsed = { w: false, s: false, a: false, d: false };
+    pedestrianMover = null; trafficCar = null; trafficLight = null;
+    skidState = { active: false, yawRate: 0, occurred: false, braked: false, startHeading: 0, exitedIce: false };
+    hydro = { active: false, until: 0, occurred: false, entered: false, throttleMs: 0, braked: false };
     document.getElementById('signalLeft').classList.remove('on');
     document.getElementById('signalRight').classList.remove('on');
     document.getElementById('stopHold').classList.remove('show');
-    speedLimitMph = ({
-      freedrive: 30, parking: 15, parallel_park: 10, three_point: 15,
-      pedestrian: 25, yellow: 30, lane_change: 35, four_way: 25,
-      wet_weather: 30, skid: 25, checkpoint: 30, finaltest: 30,
-    })[name] || 30;
+    speedLimitMph = scn.limitMph || 30;
     document.getElementById('speedLimitNum').textContent = String(speedLimitMph);
     document.getElementById('speedLimit').classList.remove('over');
 
-    // Seed per-scenario rubric items + stop bars. Each scenario gets its own
-    // set of named checks; the tick loop marks pass/fail as the driver acts.
-    if (name === 'four_way') {
-      addCheck('full_stop_at_bar', 'Came to a complete stop behind the line', 'Paraste completamente detrás de la línea', 40);
-      addCheck('held_stop_3sec',  'Held the stop for 3 full seconds',         'Mantuviste el alto por 3 segundos',          30);
-      addCheck('within_limit',    'Stayed at or under the 25 mph speed limit', 'Te mantuviste al límite de 25 mph',         15);
-      addCheck('no_collision',    'No collisions with signs, cones, or curbs', 'Sin colisiones con señales, conos o banqueta', 15);
-      stopBar = { x: 0, z: -4, holdMs: 3000, satisfied: false, radius: 3.5 };
-    } else if (name === 'yellow') {
-      addCheck('full_stop_at_bar', 'Stopped behind the white stop bar',       'Paraste detrás de la línea blanca',         50);
-      addCheck('held_stop_3sec',  'Held the stop for 3 full seconds',         'Mantuviste el alto por 3 segundos',          20);
-      addCheck('within_limit',    'Approached at or below the 30 mph limit',  'Llegaste al límite de 30 mph o menos',       15);
-      addCheck('no_collision',    'No collisions with cones',                 'Sin colisiones con conos',                   15);
-      stopBar = { x: 0, z: 7.5, holdMs: 3000, satisfied: false, radius: 3.0 };
-    } else if (name === 'lane_change') {
-      addCheck('signaled_left',   'Signaled LEFT (Q) before the lane change', 'Pusiste direccional IZQ (Q) antes del cambio', 35);
-      addCheck('within_limit',    'Stayed at or under the 35 mph limit',      'Te mantuviste al límite de 35 mph',          20);
-      addCheck('no_collision',    'No collision with the adjacent car',       'Sin chocar con el carro de al lado',         30);
-      addCheck('canceled_signal', 'Canceled the signal after merging',        'Apagaste la direccional después',            15);
-    } else if (name === 'three_point') {
-      addCheck('signaled_left',   'Signaled LEFT (Q) before starting the turn','Pusiste direccional IZQ (Q) antes',         30);
-      addCheck('within_limit',    'Stayed at or under the 15 mph limit',      'Te mantuviste al límite de 15 mph',          20);
-      addCheck('no_collision',    'Did not hit the curb',                     'No tocaste la banqueta',                     30);
-      addCheck('full_completion', 'Reached the final step',                   'Llegaste al paso final',                     20);
-    } else if (name === 'parallel_park') {
-      addCheck('signaled_right',  'Signaled RIGHT (E) before pulling over',   'Pusiste direccional DER (E) antes',          25);
-      addCheck('within_limit',    'Stayed at or under the 10 mph limit',      'Te mantuviste al límite de 10 mph',          15);
-      addCheck('no_collision',    'No collision with parked cars or curb',    'Sin chocar con carros estacionados o banqueta', 35);
-      addCheck('full_completion', 'Reached the final spot',                   'Llegaste al espacio final',                  25);
-    } else if (name === 'pedestrian') {
-      addCheck('full_stop_at_bar', 'Stopped before the crosswalk',            'Paraste antes del cruce peatonal',           50);
-      addCheck('held_stop_3sec',  'Held the stop while the pedestrian crossed','Mantuviste el alto mientras cruzaba',       20);
-      addCheck('within_limit',    'Approached at or below the 25 mph limit',  'Llegaste al límite de 25 mph o menos',       15);
-      addCheck('no_collision',    'No collision with the pedestrian or van',  'Sin chocar con el peatón o la camioneta',    15);
-      stopBar = { x: 0, z: 7.0, holdMs: 2500, satisfied: false, radius: 3.0 };
-    } else if (name === 'wet_weather' || name === 'skid') {
-      addCheck('within_limit',    'Kept speed under control (≤ ' + speedLimitMph + ' mph)', 'Mantuviste la velocidad ≤ ' + speedLimitMph + ' mph', 50);
-      addCheck('no_collision',    'No collisions',                            'Sin colisiones',                             20);
-      addCheck('full_completion', 'Recovered and reached the end',            'Recuperaste y llegaste al final',            30);
-    } else if (name === 'parking' || name === 'checkpoint' || name === 'finaltest') {
-      addCheck('within_limit',    'Stayed at or under the ' + speedLimitMph + ' mph limit', 'Te mantuviste al límite', 30);
-      addCheck('no_collision',    'No collisions with buildings or cones',    'Sin colisiones',                             20);
-      addCheck('full_completion', 'Hit every checkpoint',                     'Pasaste por cada checkpoint',                50);
+    (scn.checks || []).forEach(addCheck);
+    buildProps(scn.props);
+
+    // Stop line zone: drawn on the road; turns green while the hold fills.
+    if (scn.stopZone) {
+      stopZone = scn.stopZone;
+      stopState = G.createStopState();
+      stopZoneMesh = addFlatRect(stopZone.rect, 0xffffff, 0.16, 0.045);
+    }
+    // One-way two-lane stretch (lane change): cover the yellow centre dashes
+    // and paint a white dashed lane divider instead.
+    if (scn.oneWay) {
+      addFlatRect({ minX: -0.35, maxX: 0.35, minZ: scn.oneWay.z0, maxZ: scn.oneWay.z1 }, 0x4a4f57, 1, 0.045);
+      for (let z = scn.oneWay.z0 + 2; z < scn.oneWay.z1; z += 6) addPaintedLine(0, z, 0, z + 3, 0xffffff, 0.2);
+    }
+    if (scn.puddle) addFlatRect(scn.puddle.rect, 0x6f8fae, 0.55, 0.046);
+    if (scn.ice) addFlatRect(scn.ice.rect, 0xdbe9f5, 0.75, 0.046);
+    if (scn.pedestrian) {
+      const p = scn.pedestrian;
+      const mesh = addPedestrian(p.startX, p.z);
+      pedestrianMover = { mesh, ...p, phase: 'hidden', startedAt: 0, box: { x: p.startX, z: p.z, hw: 0.3, hl: 0.3, rot: 0, kind: 'pedestrian' } };
+    }
+    if (scn.traffic) {
+      const t = scn.traffic;
+      const mesh = makeParkedCarMesh(0x556070);
+      mesh.position.set(t.x, 0, t.startZ);
+      scene.add(mesh); scenarioMarkers.push(mesh);
+      trafficCar = { mesh, ...t, z: t.startZ, phase: 'pacing', pacedMs: 0, speed: 0, box: { x: t.x, z: t.startZ, hw: 1.0, hl: 2.25, rot: 0, kind: 'traffic' } };
+    }
+    if (scn.light) {
+      trafficLight = { lamps: addTrafficLight(scn.light.x, scn.light.z), state: 'green', since: performance.now(), ...scn.light };
+      setLight('green');
     }
 
-    if (name === 'freedrive') {
-      setGuide(1, 'Free drive — explore the city.', 'No goal. W/↑ go. S/↓ brake. A D / ← → steer. Try the camera toggle.');
-      document.getElementById('compass').classList.remove('show');
+    if (scn.route) {
+      scn.route.forEach((p, i) => checkpoints.push(makeCheckpoint(p.x, p.z, i, i === scn.route.length - 1)));
+      document.getElementById('checkpointBadge').style.display = 'inline-flex';
+      setGuide(1,
+        T('Stop 1 of ' + scn.route.length + ': drive through the green flag.', 'Parada 1 de ' + scn.route.length + ': pasa por la bandera verde.'),
+        T('Flags count only in order. The compass points at the next one.', 'Las banderas cuentan solo en orden. La brújula apunta a la siguiente.'));
+    } else {
+      document.getElementById('checkpointBadge').style.display = 'none';
+    }
+    if (scn.steps) applyScenarioStep(0);
+    updateCheckpointBadge();
+    updateAssistBadge();
+    renderObjectives();
+  }
+
+  // ---------- Per-frame grading ----------
+  function stepCtx() {
+    const p = car.group.position, rot = car.group.rotation.y;
+    return {
+      x: p.x, z: p.z, heading: rot, startHeading: scn.spawn.rot,
+      mph: Math.abs(msToMph(velocity)),
+      carBox: G.carBox(p.x, p.z, rot, car.length, car.width),
+      stepForwardM, stepReverseM, odo,
+      stopResult: stopState ? stopState.result : null,
+      trafficPassed: !!(trafficCar && trafficCar.passed),
+      skidActive: skidState.active,
+    };
+  }
+  function signalDetail(res, side) {
+    const sideEn = side === 'left' ? 'LEFT' : 'RIGHT', sideEs = side === 'left' ? 'IZQ' : 'DER';
+    const ft = Math.round(res.distM * 3.281);
+    if (res.code === 'off') return [
+      'No ' + sideEn + ' signal was on when you started the move',
+      'No tenías la direccional ' + sideEs + ' encendida al empezar la maniobra'];
+    if (res.code === 'wrong_side') return [
+      'Wrong signal — you needed ' + sideEn, 'Direccional equivocada — necesitabas ' + sideEs];
+    if (res.code === 'too_late') return [
+      'Signal was on for only ' + ft + ' ft — Texas law requires 100 ft',
+      'La direccional estuvo encendida solo ' + ft + ' pies — la ley de Texas pide 100 pies'];
+    return ['Signal on for ' + ft + ' ft before the move', 'Direccional encendida ' + ft + ' pies antes de la maniobra'];
+  }
+  function evaluateSignalCheck(sig) {
+    if (signalsDone[sig.check]) return;
+    signalsDone[sig.check] = true;
+    const res = G.evaluateSignal(signalLog, sig.side, odo, sig.minDistM);
+    const [en, es] = signalDetail(res, sig.side);
+    setCheck(sig.check, res.status, en, es);
+    if (res.status === 'fail') {
+      flashViolation('SIGNAL', 'DIRECCIONAL', en, es);
+    }
+  }
+  function evaluateManeuverTriggers(ctx) {
+    (scn.signals || []).forEach(sig => {
+      if (signalsDone[sig.check] || sig.at === 'gate') return;
+      if (scenarioStepIdx <= sig.step && G.gateReached(sig.at, ctx)) evaluateSignalCheck(sig);
+    });
+    if (scn.gapCheck && !gapDone && G.gateReached(scn.gapCheck.at, ctx)) {
+      gapDone = true;
+      if (ctx.trafficPassed) {
+        setCheck(scn.gapCheck.check, 'pass');
+      } else {
+        setCheck(scn.gapCheck.check, 'fail', 'Moved over while a car was in your blind spot', 'Te cambiaste con un carro en tu punto ciego');
+        flashViolation('BLIND SPOT', 'PUNTO CIEGO', 'A car was right beside you. Wait for it to pass.', 'Había un carro a tu lado. Espera a que pase.');
+      }
+    }
+  }
+  function onStepComplete(idx) {
+    (scn.signals || []).forEach(sig => { if (sig.step === idx) evaluateSignalCheck(sig); });
+    if (currentScenario === 'freedrive' && idx === 2) setCheck('full_stop_practiced', 'pass');
+    if (currentScenario === 'yellow' && idx === 0 && trafficLight) setLight('yellow');
+  }
+  function checkScenarioStep() {
+    if (!scn.steps || runEnded || framesSinceSetup < 2) return;
+    const ctx = stepCtx();
+    evaluateManeuverTriggers(ctx);
+    const s = scn.steps[scenarioStepIdx];
+    if (!s || !G.gateReached(s.gate, ctx)) return;
+    onStepComplete(scenarioStepIdx);
+    scenarioStepIdx += 1;
+    stepForwardM = 0; stepReverseM = 0;
+    if (scenarioStepIdx < scn.steps.length) { applyScenarioStep(scenarioStepIdx); return; }
+    // Every step done, in order → the run is complete.
+    setCheck('full_completion', 'pass');
+    if (getCheck('canceled_signal')) {
+      if (!leftSignal && !rightSignal) setCheck('canceled_signal', 'pass');
+      else setCheck('canceled_signal', 'fail', 'Signal left on after the lane change', 'La direccional se quedó encendida');
+    }
+    endRun(true);
+  }
+  function checkRoute() {
+    if (!scn.route || runEnded || framesSinceSetup < 2) return;
+    const n = G.advanceCheckpoint(scn.route, routeNext, car.group.position);
+    if (n === routeNext) return;
+    const cp = checkpoints[routeNext];
+    if (cp) greyOutCheckpoint(cp);
+    routeNext = n;
+    const total = scn.route.length;
+    showToast(routeNext === total ? T('FINAL CHECKPOINT', 'ÚLTIMO PUNTO') : T('CHECKPOINT ' + routeNext, 'PUNTO ' + routeNext));
+    updateCheckpointBadge();
+    if (routeNext >= total) {
+      setGuide('✓', T('All stops cleared.', 'Todas las paradas completadas.'), T('Score saving to your account.', 'Guardando tu puntaje.'));
+      setCheck('full_completion', 'pass');
+      endRun(true);
       return;
     }
-    if (name === 'parking') {
-      checkpoints.push(makeCheckpoint(0, BLOCK - 12, 0));
-      checkpoints.push(makeCheckpoint(BLOCK, 0, 1));
-      checkpoints.push(makeCheckpoint(0, -BLOCK + 12, 2));
-      setGuide(1, 'Stop 1: drive north and pull up to the green flagpole.', 'Use the compass below to find it. Slow down as you arrive.');
-    }
-    if (name === 'parallel_park') {
-      // Two parked cars + curb + painted parking-spot box + ghost-arrow path
-      const lane_x = 4.5;       // street lane center for moving traffic
-      const curb_x = 7.5;       // curb edge
-      const front_z = -2;       // front car
-      const back_z  = 9.5;      // back car (~22 ft gap)
-      addCurb(curb_x + 0.6, 4, 1.2, 26);
-      addParkedCar(curb_x - 1.2, front_z, 0);
-      addParkedCar(curb_x - 1.2, back_z, 0);
-      // Painted yellow curb stripe (no-park edge) + the white parking-spot rectangle
-      addPaintedLine(curb_x - 0.4, -10, curb_x - 0.4, 16, 0xfde68a, 0.12);
-      addParkingSpot(curb_x - 1.3, (front_z + back_z) / 2, 2.0, (back_z - front_z) - 1.0);
-      // Ghost-arrow path showing the parallel-park sweep
-      addGhostArrow(lane_x, front_z + 1, 0);
-      addGhostArrow(curb_x - 2.6, front_z + 4, -0.7);
-      addGhostArrow(curb_x - 1.5, front_z + 7, -1.2);
-      addGhostArrow(curb_x - 1.3, (front_z + back_z) / 2, -Math.PI);
-      car.group.position.set(lane_x, 0, front_z - 6);
-      car.group.rotation.y = 0;
-      scenarioSteps = [
-        { pos: { x: lane_x, z: front_z + 0.3 }, radius: 2.2,
-          en: '1) Pull alongside the front car, 2 ft out, bumpers aligned. Stop.',
-          es: '1) Ponte al lado del carro de adelante, a 2 pies de distancia, defensas alineadas. Para.',
-          coach_icon: '🅿️', coach_title: 'STEP 1' },
-        { pos: { x: lane_x, z: front_z + 1.0 }, radius: 1.8,
-          en: '2) Shift to reverse. Turn the wheel hard right.',
-          es: '2) Pon reversa. Gira el volante todo a la derecha.',
-          coach_icon: '↩️', coach_title: 'STEP 2' },
-        { pos: { x: curb_x - 2.5, z: front_z + 4.0 }, radius: 2.2,
-          en: '3) Back slowly until your right mirror lines up with the rear car\'s bumper.',
-          es: '3) Retrocede despacio hasta que tu espejo derecho se alinee con la defensa del carro trasero.',
-          coach_icon: '🪞', coach_title: 'STEP 3' },
-        { pos: { x: curb_x - 1.5, z: front_z + 6.5 }, radius: 2.0,
-          en: '4) Straighten the wheel. Continue back at 45°.',
-          es: '4) Endereza el volante. Sigue retrocediendo a 45°.',
-          coach_icon: '↘️', coach_title: 'STEP 4' },
-        { pos: { x: curb_x - 1.4, z: front_z + 8.5 }, radius: 1.8,
-          en: '5) Turn wheel hard left as your front bumper clears the front car.',
-          es: '5) Gira todo a la izquierda cuando tu defensa frontal pase el carro de adelante.',
-          coach_icon: '↙️', coach_title: 'STEP 5' },
-        { pos: { x: curb_x - 1.3, z: (front_z + back_z) / 2 }, radius: 1.8,
-          en: '6) Straighten and pull forward to center in the spot. Done.',
-          es: '6) Endereza y avanza para quedar centrado. Listo.',
-          coach_icon: '✅', coach_title: 'FINISHED' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(curb_x - 1.3, (front_z + back_z) / 2, 0, true));
-    }
-    if (name === 'three_point') {
-      // Two-lane road bordered by curbs. Goal: turn around facing the opposite way.
-      addCurb(-7, 0, 1, 30);
-      addCurb( 7, 0, 1, 30);
-      // Painted center divider + ghost-arrow turn path
-      addPaintedLine(0, -15, 0, 15, 0xfde68a, 0.10);
-      addGhostArrow(-3, -8, 0);
-      addGhostArrow( 5, -2, -1.0);
-      addGhostArrow(-5,  4,  1.2);
-      addGhostArrow( 0,  8,  Math.PI);
-      car.group.position.set(-3, 0, -8);
-      scenarioSteps = [
-        { pos: { x: -3, z: -8 }, radius: 1.5,
-          en: '1) Signal left. Check both ways. Pull forward turning hard left toward the far curb.',
-          es: '1) Señala a la izquierda. Mira en ambos sentidos. Avanza girando todo a la izquierda hacia la banqueta.' ,
-          coach_icon: '⬅️', coach_title: 'STEP 1' },
-        { pos: { x: 5, z: -2 }, radius: 2.5,
-          en: '2) Stop just before the far curb. Shift to reverse. Turn the wheel hard right.',
-          es: '2) Para antes de tocar la banqueta. Pon reversa. Gira el volante todo a la derecha.',
-          coach_icon: '↩️', coach_title: 'STEP 2' },
-        { pos: { x: -5, z: 4 }, radius: 2.5,
-          en: '3) Back up turning right until you face the original side. Stop. Shift to drive.',
-          es: '3) Retrocede girando a la derecha hasta apuntar al lado original. Para. Pon drive.',
-          coach_icon: '↘️', coach_title: 'STEP 3' },
-        { pos: { x: 0, z: 8 }, radius: 2.0,
-          en: '4) Pull forward and continue in the new direction.',
-          es: '4) Avanza y continúa en la nueva dirección.',
-          coach_icon: '✅', coach_title: 'FINISHED' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 8, 0, true));
-    }
-    if (name === 'pedestrian') {
-      // Parked van blocks sight line; an actual pedestrian shape steps out
-      addParkedCar(4, 6, 0, 0x444b56);
-      addPedestrian(2.4, 11);
-      // Painted crosswalk
-      for (let i = -3; i <= 3; i += 1.5) addPaintedLine(i, 9, i, 11, 0xffffff, 0.6);
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: -2 }, radius: 2,
-          en: 'Cover the brake. The van blocks your view of the curb — slow down and scan.',
-          es: 'Cubre el freno. La camioneta bloquea tu vista — reduce la velocidad y escanea.',
-          coach_icon: '👀', coach_title: 'COVER THE BRAKE' },
-        { pos: { x: 0, z: 8 }, radius: 2,
-          en: 'A pedestrian could step out. Stop within 5 feet of the parked van.',
-          es: 'Un peatón podría salir. Para a menos de 5 pies de la camioneta.',
-          coach_icon: '🚶', coach_title: 'STOP & YIELD' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 8, 0, true));
-    }
-    if (name === 'yellow') {
-      // Approach an intersection — voice prompt to stop on yellow
-      addCone(-3, 8); addCone(3, 8); // stop bar markers
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: 0 }, radius: 3,
-          en: 'Light just turned yellow. At your speed, can you stop safely?',
-          es: 'Acaba de cambiar a amarillo. ¿Puedes parar con seguridad a esta velocidad?',
-          coach_icon: '🟡', coach_title: 'YELLOW' },
-        { pos: { x: 0, z: 7.5 }, radius: 2,
-          en: 'Stop two feet behind the white stop bar.',
-          es: 'Para dos pies detrás de la línea blanca.',
-          coach_icon: '🛑', coach_title: 'STOP' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 7.5, 0, true));
-    }
-    if (name === 'lane_change') {
-      // Two-lane straight + one car in adjacent lane (blind-spot setup)
-      addParkedCar(-4, 4, 0, 0x556070);
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: -3 }, radius: 2,
-          en: 'Signal left. Check rearview, then your left mirror.',
-          es: 'Señala izquierda. Revisa retrovisor y luego espejo izquierdo.',
-          coach_icon: '↖️', coach_title: 'SMOG · SIGNAL · MIRROR' },
-        { pos: { x: 0, z: 2 }, radius: 2,
-          en: 'OVER-the-shoulder check. There IS a car in your blind spot — abort.',
-          es: 'Checa por encima del hombro. HAY un carro en tu punto ciego — aborta.',
-          coach_icon: '👀', coach_title: 'BLIND SPOT — ABORT' },
-        { pos: { x: 0, z: 9 }, radius: 2,
-          en: 'Wait. Re-check. Now move over smoothly.',
-          es: 'Espera. Revisa de nuevo. Ahora cámbiate suavemente.',
-          coach_icon: '✅', coach_title: 'CLEAR · GO' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(-4, 9, 0, true));
-    }
-    if (name === 'four_way') {
-      // 4-way stop intersection — painted stop bars on every approach
-      addPaintedLine(-3, -5, 3, -5, 0xffffff, 0.6); // south approach
-      addPaintedLine(-3,  5, 3,  5, 0xffffff, 0.6); // north approach
-      addPaintedLine(-5, -3, -5, 3, 0xffffff, 0.6); // east approach
-      addPaintedLine( 5, -3,  5, 3, 0xffffff, 0.6); // west approach
-      // 4 octagonal stop signs at corners (boxy octagon proxy)
-      [[-6,-6],[6,-6],[-6,6],[6,6]].forEach(([x,z]) => {
-        const sign = new THREE.Mesh(
-          new THREE.CylinderGeometry(0.45, 0.45, 0.04, 8),
-          new THREE.MeshStandardMaterial({ color: 0xdc2626 })
-        );
-        sign.rotation.x = Math.PI / 2;
-        sign.position.set(x, 1.6, z);
-        scene.add(sign); scenarioMarkers.push(sign);
-        const post = new THREE.Mesh(
-          new THREE.CylinderGeometry(0.04, 0.04, 1.6, 6),
-          new THREE.MeshStandardMaterial({ color: 0xa39e91 })
-        );
-        post.position.set(x, 0.8, z);
-        scene.add(post); scenarioMarkers.push(post);
-      });
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: -4 }, radius: 2,
-          en: 'Come to a complete stop behind the line for 3 full seconds.',
-          es: 'Para completamente detrás de la línea por 3 segundos.',
-          coach_icon: '🛑', coach_title: 'FULL STOP' },
-        { pos: { x: 0, z: 0 }, radius: 2,
-          en: 'First to stop = first to go. Yield to anyone who arrived before you.',
-          es: 'El primero que paró se va primero. Cede al que llegó antes.',
-          coach_icon: '↔️', coach_title: 'ORDER OF ARRIVAL' },
-        { pos: { x: 0, z: 8 }, radius: 2,
-          en: 'Proceed straight. Done.',
-          es: 'Sigue recto. Listo.',
-          coach_icon: '✅', coach_title: 'FINISHED' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 8, 0, true));
-    }
-    if (name === 'wet_weather') {
-      // Just a long straight with voice tips
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: -2 }, radius: 2,
-          en: 'Wet pavement — increase following distance to 4-5 seconds.',
-          es: 'Pavimento mojado — aumenta la distancia de seguimiento a 4-5 segundos.',
-          coach_icon: '🌧️', coach_title: 'EASE OFF' },
-        { pos: { x: 0, z: 6 }, radius: 2,
-          en: 'If steering feels light, ease off the gas. No brakes. No sharp inputs.',
-          es: 'Si el volante se siente ligero, suelta el acelerador. Sin frenos ni movimientos bruscos.',
-          coach_icon: '💧', coach_title: 'HYDROPLANE' },
-        { pos: { x: 0, z: 14 }, radius: 2,
-          en: 'You did it without panicking. Done.',
-          es: 'Lo hiciste sin entrar en pánico. Listo.',
-          coach_icon: '✅', coach_title: 'FINISHED' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 14, 0, true));
-    }
-    if (name === 'skid') {
-      car.group.position.set(0, 0, -10);
-      scenarioSteps = [
-        { pos: { x: 0, z: 0 }, radius: 2,
-          en: 'Skid! Look where you want to go. Steer that way smoothly.',
-          es: '¡Derrape! Mira hacia donde quieres ir. Gira suavemente en esa dirección.',
-          coach_icon: '🌀', coach_title: 'EYES = HANDS' },
-        { pos: { x: 0, z: 10 }, radius: 2,
-          en: 'No brake. Let off the gas. Recover, then accelerate gently.',
-          es: 'Sin frenar. Suelta el gas. Recupera, luego acelera suave.',
-          coach_icon: '✅', coach_title: 'RECOVERED' },
-      ];
-      applyScenarioStep(0);
-      checkpoints.push(makeCheckpoint(0, 10, 0, true));
-    }
-    if (name === 'checkpoint') {
-      [[0, BLOCK - 8],[BLOCK, BLOCK],[BLOCK, -BLOCK],[-BLOCK, -BLOCK],[-BLOCK, BLOCK],[0, 0]].forEach((p, i) => checkpoints.push(makeCheckpoint(p[0], p[1], i)));
-      setGuide(1, 'Stop 1 of 6: head to the green flagpole.', 'Score = checkpoints hit + finish time. Compass below points at your next one.');
-    }
-    if (name === 'finaltest') {
-      const route = [
-        [0, BLOCK - 6], [BLOCK - 6, BLOCK], [BLOCK, 0], [BLOCK - 6, -BLOCK + 6],
-        [0, -BLOCK + 6], [-BLOCK + 6, 0], [0, 0]
-      ];
-      route.forEach((p, i) => checkpoints.push(makeCheckpoint(p[0], p[1], i, i === route.length - 1)));
-      setGuide(1, 'Road Test — 7 stops, last one is the final.', 'Drive smoothly. Stop near each green flag. The amber flag is the final.');
-    }
-    document.getElementById('checkpointBadge').style.display = 'inline-flex';
-    updateCheckpointBadge();
+    const nextNum = routeNext + 1;
+    setGuide(nextNum,
+      routeNext === total - 1
+        ? T('Final stop · drive to the amber flag.', 'Última parada · ve a la bandera ámbar.')
+        : T('Stop ' + nextNum + ' of ' + total + ': head to the next green flag.', 'Parada ' + nextNum + ' de ' + total + ': ve a la siguiente bandera verde.'),
+      T('Compass below points at it. ' + (total - nextNum) + ' more after this.', 'La brújula apunta hacia ella. Faltan ' + (total - nextNum) + ' después.'));
   }
 
-  // Step gate progression — call this every frame after movement
-  function checkScenarioStep() {
-    if (!scenarioSteps.length || scenarioStepIdx >= scenarioSteps.length) return;
-    const s = scenarioSteps[scenarioStepIdx];
-    const dx = s.pos.x - car.group.position.x;
-    const dz = s.pos.z - car.group.position.z;
-    if (Math.sqrt(dx*dx + dz*dz) < (s.radius || 2)) {
-      scenarioStepIdx += 1;
-      // Step-1 entry triggers the "did you signal first?" rubric checks.
-      if (scenarioStepIdx === 1) {
-        const recentLeft  = leftSignal  || (performance.now() - leftSignalChangedAt)  < 5000;
-        const recentRight = rightSignal || (performance.now() - rightSignalChangedAt) < 5000;
-        if (getCheck('signaled_left')) {
-          if (recentLeft) setCheck('signaled_left', 'pass');
-          else { setCheck('signaled_left', 'fail', 'No left signal before the turn', 'Sin direccional izq antes del giro');
-            flashViolation('NO SIGNAL', 'SIN DIRECCIONAL', 'You need to signal LEFT (press Q) before turning.', 'Pon direccional IZQ (Q) antes de girar.'); }
-        }
-        if (getCheck('signaled_right')) {
-          if (recentRight) setCheck('signaled_right', 'pass');
-          else { setCheck('signaled_right', 'fail', 'No right signal before pulling over', 'Sin direccional der antes de orillar');
-            flashViolation('NO SIGNAL', 'SIN DIRECCIONAL', 'You need to signal RIGHT (press E) before pulling over.', 'Pon direccional DER (E) antes de orillar.'); }
-        }
-      }
-      if (scenarioStepIdx < scenarioSteps.length) applyScenarioStep(scenarioStepIdx);
-      // Last step reached → completion + check signal cancel for lane_change.
-      if (scenarioStepIdx === scenarioSteps.length) {
-        if (getCheck('full_completion')) setCheck('full_completion', 'pass');
-        if (getCheck('canceled_signal')) {
-          if (!leftSignal && !rightSignal) setCheck('canceled_signal', 'pass');
-          else setCheck('canceled_signal', 'fail', 'Signal left on after the maneuver', 'La direccional se quedó encendida');
-        }
-        endRun();
-      }
-    }
-  }
-
-  // ---------- Context-aware tip pulses (every scenario) ----------
+  // ---------- Context-aware tip pulses ----------
   let lastTipAt = 0;
   function checkContextTips() {
     const now = performance.now();
-    if (now - lastTipAt < 2200) return;
-    const speedMph = Math.round(velocity * 2.237);
-    if (speedMph > 35 && currentScenario === 'wet_weather') {
-      showCoach('🌧️', 'TOO FAST FOR WET', 'Hydroplaning starts at ~35 mph in heavy rain. Ease off.', 'warn');
-      lastTipAt = now;
-    } else if (speedMph > 45 && currentScenario.startsWith('parallel') ) {
-      showCoach('⚠️', 'SLOW DOWN', 'Parking maneuvers below 5 mph.', 'warn');
-      lastTipAt = now;
-    } else if (currentScenario === 'pedestrian' && speedMph > 25 && car.group.position.z > -4) {
-      showCoach('👀', 'COVER THE BRAKE', 'You can\'t react to what you can\'t see.', 'warn');
+    if (now - lastTipAt < 2200 || runEnded) return;
+    const speedMph = Math.round(Math.abs(velocity) * 2.237);
+    if (currentScenario === 'pedestrian' && speedMph > 20 && car.group.position.z > -16 && car.group.position.z < 4) {
+      showCoach('👀', T('COVER THE BRAKE', 'CUBRE EL FRENO'), T("You can't react to what you can't see.", 'No puedes reaccionar a lo que no ves.'), 'warn');
       lastTipAt = now;
     }
   }
@@ -1510,20 +1564,13 @@
     document.getElementById('guideHint').textContent = hint;
   }
 
-  // Compass arrow + distance to current target checkpoint
-  // Pick the "next thing to drive toward":
-  //   1. Next unfired scenario-step gate (for guided drills like parallel-park)
-  //   2. Otherwise the next un-hit checkpoint flag (free drives, road test)
+  // Compass target: the current step's target, else the next checkpoint in order.
   function nextTargetPos() {
-    if (scenarioSteps && scenarioSteps.length && scenarioStepIdx < scenarioSteps.length) {
-      const s = scenarioSteps[scenarioStepIdx];
-      return { x: s.pos.x, z: s.pos.z };
-    }
-    const cp = checkpoints.find(c => !c.userData.hit);
-    if (cp) return { x: cp.position.x, z: cp.position.z };
+    if (runEnded) return null;
+    if (scn.steps && scenarioStepIdx < scn.steps.length) return scn.steps[scenarioStepIdx].target || null;
+    if (scn.route && routeNext < scn.route.length) return scn.route[routeNext];
     return null;
   }
-
   // ---- 3D Guidance system: beacon at target + forward arrow on car hood + ground line ----
   // MODULE-SCOPED (not on window) so they get rebuilt cleanly on every page load.
   let guideBeacon = null;     // vertical pole + ring + downward chevron at target
@@ -1672,36 +1719,54 @@
   }
 
   function updateCheckpointBadge() {
-    const total = checkpoints.length;
-    const hit = checkpoints.filter(cp => cp.userData.hit).length;
-    document.getElementById('checkpointBadge').textContent = `CHECKPOINTS ${hit} / ${total}`;
+    const total = scn.route ? scn.route.length : 0;
+    const hit = scn.route ? routeNext : 0;
+    document.getElementById('checkpointBadge').textContent = T('CHECKPOINTS ', 'PUNTOS ') + hit + ' / ' + total;
   }
 
   // ---------- Controls ----------
   const keys = {};
   window.addEventListener('keydown', e => {
+    // Never steer the car from a focused form control (e.g. the scenario
+    // picker), and never let a focused control eat the arrow keys.
+    const tag = e.target && e.target.tagName;
+    if (tag === 'SELECT' || tag === 'INPUT' || tag === 'TEXTAREA') return;
     const k = e.key.toLowerCase();
+    if (k === 'arrowup' || k === 'arrowdown' || k === 'arrowleft' || k === 'arrowright' || k === ' ') e.preventDefault();
     keys[k] = true;
+    if (e.repeat) return;
     if (k === 'c') toggleCamera();
     if (k === 'r') restart();
     if (k === 'q') toggleSignal('left');
     if (k === 'e') toggleSignal('right');
   });
   window.addEventListener('keyup', e => { keys[e.key.toLowerCase()] = false; });
+  window.addEventListener('blur', () => { Object.keys(keys).forEach(k => { keys[k] = false; }); });
 
-  // Turn-signal state (toggle on/off).
+  // Turn-signal state (toggle on/off). The signal log remembers when the
+  // current side came ON (as an odometer reading) — turning it OFF clears it.
   let leftSignal = false, rightSignal = false;
-  let leftSignalChangedAt = 0, rightSignalChangedAt = 0;
+
+  // Freedrive-tutorial detector: which core controls the player has touched.
+  let _ctrlUsed = { w: false, s: false, a: false, d: false };
+
+  // Scripted actors / hazards (null when the scenario doesn't use them).
+  let pedestrianMover = null;
+  let trafficCar = null;
+  let trafficLight = null;
+  let skidState = { active: false, yawRate: 0, occurred: false, braked: false, startHeading: 0, exitedIce: false };
+  let hydro = { active: false, until: 0, occurred: false, entered: false, throttleMs: 0, braked: false };
+  let overSpeedMs = 0;
+
   function toggleSignal(side) {
     if (side === 'left') {
       leftSignal = !leftSignal;
-      leftSignalChangedAt = performance.now();
       if (leftSignal) rightSignal = false;
     } else {
       rightSignal = !rightSignal;
-      rightSignalChangedAt = performance.now();
       if (rightSignal) leftSignal = false;
     }
+    signalLog = G.signalChanged(signalLog, leftSignal, rightSignal, odo);
     document.getElementById('signalLeft').classList.toggle('on', leftSignal);
     document.getElementById('signalRight').classList.toggle('on', rightSignal);
   }
@@ -1711,11 +1776,12 @@
   function input() {
     const throttle = (keys['w'] || keys['arrowup']) ? 1 : 0;
     const brake    = (keys['s'] || keys['arrowdown']) ? 1 : 0;
+    const reverse  = keys['x'] ? 1 : 0;
     let st = 0;
     if (keys['a'] || keys['arrowleft'])  st += 1;
     if (keys['d'] || keys['arrowright']) st -= 1;
     const handbrake = keys[' '] ? 1 : 0;
-    return { throttle, brake, steer: st, handbrake };
+    return { throttle, brake, reverse, steer: st, handbrake };
   }
 
   // ---------- Physics (arcade) ----------
@@ -1723,52 +1789,51 @@
   let steer = 0;
   let shookAt = 0;
   const MAX_SPEED_MPH = carDef.topSpeed;
-  const MAX_REVERSE_MPH = 25;
+  const MAX_REVERSE_MPH = 8;
   const ACCEL = 18 / Math.max(1.5, carDef.accel);
-  const BRAKE_DECEL = 28;
+  const GRADED_ACCEL = 3.0;      // speed assist also evens out acceleration in graded runs
+  const REVERSE_ACCEL = 2.0;
+  const BRAKE_DECEL = 10;        // ~1 g: firm, realistic stopping distances
   const COAST = 4;
   const STEER_RATE = 2.4;
   const STEER_RETURN = 4.0;
   const MAX_STEER = THREE.MathUtils.degToRad(34);
+  const WHEELBASE = 2.8;         // m — gives a real ~4-5 m low-speed turning radius
   const WORLD_HALF = 230; // soft world boundary
 
   function mphToMs(m) { return m * 0.44704; }
   function msToMph(m) { return m / 0.44704; }
 
   // True if the car position is on a road tile (within ROAD_WIDTH/2 of any of the
-  // 5 horizontal or 5 vertical street centerlines).
+  // 5 horizontal or 5 vertical street centerlines) or on scenario asphalt.
   function onRoad(x, z) {
     const half = ROAD_WIDTH / 2 + 0.5;
     for (let i = -2; i <= 2; i++) {
       if (Math.abs(z - i * BLOCK) <= half) return true;
       if (Math.abs(x - i * BLOCK) <= half) return true;
     }
-    return false;
+    return extraRoadRects.some(r => G.pointInRect(x, z, r));
   }
 
-  // Test the car center against the building AABB list. Returns a push-back vector
-  // (the smallest delta that moves the car out of any intersected building's footprint).
-  function buildingPushBack(x, z) {
-    const carRadius = Math.max(car.length, car.width) / 2 + 0.2;
-    let pushX = 0, pushZ = 0, hit = false;
-    for (const b of buildingAABBs) {
-      if (x + carRadius < b.minX || x - carRadius > b.maxX) continue;
-      if (z + carRadius < b.minZ || z - carRadius > b.maxZ) continue;
-      // Compute axis of least penetration
-      const overlapX1 = (x + carRadius) - b.minX;   // push left
-      const overlapX2 = b.maxX - (x - carRadius);   // push right
-      const overlapZ1 = (z + carRadius) - b.minZ;   // push back
-      const overlapZ2 = b.maxZ - (z - carRadius);   // push forward
-      const minOverlap = Math.min(overlapX1, overlapX2, overlapZ1, overlapZ2);
-      if (minOverlap === overlapX1)      pushX -= overlapX1;
-      else if (minOverlap === overlapX2) pushX += overlapX2;
-      else if (minOverlap === overlapZ1) pushZ -= overlapZ1;
-      else                                pushZ += overlapZ2;
-      hit = true;
-    }
-    return { x: pushX, z: pushZ, hit };
+  // Oriented-box collision against buildings, scenario props and moving actors.
+  function collideCar(x, z, rot) {
+    const box = G.carBox(x, z, rot, car.length, car.width);
+    const near = [];
+    const consider = o => {
+      const reach = Math.max(o.hw, o.hl) + Math.max(box.hw, box.hl) + 1;
+      if (Math.abs(o.x - x) < reach && Math.abs(o.z - z) < reach) near.push(o);
+    };
+    buildingBoxes.forEach(consider);
+    obstacles.forEach(consider);
+    if (pedestrianMover && pedestrianMover.phase !== 'hidden') consider(pedestrianMover.box);
+    if (trafficCar) consider(trafficCar.box);
+    return G.resolveCollisions(box, near);
   }
 
+  function updateAssistBadge() {
+    const el = document.getElementById('assistBadge');
+    if (el) el.style.display = isGraded() ? 'inline-flex' : 'none';
+  }
   // ---------- Engine audio (WebAudio, no asset files) ----------
   // Two oscillators (sub + body) + a small noise band, low-pass filtered, tied to RPM.
   // First user gesture (click/key) unlocks the AudioContext (browser autoplay policy).
@@ -1802,53 +1867,166 @@
   ['keydown', 'pointerdown', 'click'].forEach(ev => window.addEventListener(ev, ensureAudio, { once: true }));
 
   function tick(dt) {
-    const { throttle, brake, steer: stIn, handbrake } = input();
+    const inp = input();
+    const { throttle, brake, reverse, steer: stIn, handbrake } = inp;
+    const now = performance.now();
+    const graded = isGraded();
+    framesSinceSetup += 1;
 
-    // ---- Off-road dampening ----
-    const isOffRoad = !onRoad(car.group.position.x, car.group.position.z);
-    const offroadFactor = isOffRoad ? 0.55 : 1.0; // softer accel + lower top speed on grass
+    // ---- Surface: off-road grass, wet pavement, ice, standing water ----
+    const pos = car.group.position;
+    const isOffRoad = !onRoad(pos.x, pos.z);
+    const isWet     = currentScenario === 'wet_weather';
+    const onIce     = !!(scn.ice && G.pointInRect(pos.x, pos.z, scn.ice.rect));
+    const inPuddle  = !!(scn.puddle && G.pointInRect(pos.x, pos.z, scn.puddle.rect));
+    const offroadFactor = isOffRoad ? 0.55 : 1.0;
+    const wetFactor     = isWet ? 0.60 : 1.0;
+    const gripFactor    = offroadFactor * wetFactor;
 
-    // Longitudinal
-    if (throttle) velocity += ACCEL * dt * offroadFactor;
-    if (brake) {
-      if (velocity > 0) velocity -= BRAKE_DECEL * dt;
-      else velocity -= ACCEL * 0.6 * dt;
-    }
-    if (!throttle && !brake) {
-      const dec = COAST * dt * (handbrake ? 4 : 1) * (isOffRoad ? 2.2 : 1);
-      if (velocity > 0) velocity = Math.max(0, velocity - dec);
-      else if (velocity < 0) velocity = Math.min(0, velocity + dec);
-    }
-    if (handbrake) velocity *= (1 - 2.4 * dt);
+    // ---- Longitudinal: brake holds at 0; reverse is its own key (X) ----
+    // Speed assist (graded runs): cap at posted limit + small margin and even out
+    // acceleration so a fast unlocked car never makes a test harder.
+    const topMph = G.governedTopMph(MAX_SPEED_MPH, speedLimitMph, graded);
+    velocity = G.stepSpeed(velocity, inp, {
+      accel: (graded ? Math.min(ACCEL, GRADED_ACCEL) : ACCEL) * gripFactor,
+      reverseAccel: REVERSE_ACCEL * offroadFactor,
+      brakeDecel: BRAKE_DECEL * wetFactor * (onIce ? 0.35 : 1),
+      coast: COAST * (isOffRoad ? 2.2 : 1) * (isWet ? 0.75 : 1),
+      topMs: mphToMs(topMph) * offroadFactor,
+      reverseMaxMs: mphToMs(MAX_REVERSE_MPH),
+      handbrakeRate: 2.4 * wetFactor,
+    }, dt);
 
-    const topMs = mphToMs(MAX_SPEED_MPH) * offroadFactor;
-    velocity = Math.max(-mphToMs(MAX_REVERSE_MPH), Math.min(topMs, velocity));
-
-    // ---- Steering with return-to-center ----
-    const targetSteer = stIn * MAX_STEER;
+    // ---- Steering with return-to-center; less lock at speed ----
+    const steerLimit = MAX_STEER / (1 + Math.pow(Math.abs(velocity) / 9, 2));
+    const targetSteer = stIn * steerLimit;
     const sDelta = targetSteer - steer;
     const ease = stIn === 0 ? STEER_RETURN : STEER_RATE;
     const stepMag = Math.min(Math.abs(sDelta), ease * dt);
     steer += Math.sign(sDelta || 0) * stepMag;
     if (Math.abs(steer) < 0.001) steer = 0;
 
-    // ---- Heading + position update ----
+    // ---- Heading (bicycle model) ----
     const speed = velocity;
-    const yaw = (speed / 8) * steer * dt;
-    car.group.rotation.y += yaw;
+    const effSteer = hydro.active ? steer * 0.1 : steer;   // hydroplaning: steering goes light
+    car.group.rotation.y += (speed * Math.tan(effSteer) / WHEELBASE) * dt;
 
+    // ---- Hydroplane (wet weather: standing water taken too fast) ----
+    if (scn.puddle && inPuddle && !hydro.entered && !runEnded) {
+      hydro.entered = true;
+      const mphIn = Math.abs(msToMph(velocity));
+      if (mphIn <= scn.puddle.maxMph) {
+        setCheck('slowed_for_water', 'pass', 'Entered at ' + Math.round(mphIn) + ' mph', 'Entraste a ' + Math.round(mphIn) + ' mph');
+      } else {
+        setCheck('slowed_for_water', 'fail', 'Hit the water at ' + Math.round(mphIn) + ' mph', 'Entraste al agua a ' + Math.round(mphIn) + ' mph');
+        hydro.active = true; hydro.occurred = true; hydro.until = now + scn.puddle.hydroplaneMs;
+        hydro.drift = (Math.random() > 0.5 ? 1 : -1) * 0.25;
+        addCheck({ id: 'hydroplane_response', points: 20,
+          en: 'While hydroplaning: eased off the gas, no braking', es: 'Al hidroplanear: soltaste el gas, sin frenar' });
+        renderObjectives();
+        showCoach('💧', T('HYDROPLANING', 'HIDROPLANEO'), T('Ease off the gas. No brakes. Keep the wheel steady.', 'Suelta el gas. Sin frenos. Mantén el volante firme.'), 'bad');
+      }
+    }
+    if (hydro.active) {
+      car.group.rotation.y += hydro.drift * dt;
+      if (throttle) hydro.throttleMs += dt * 1000;
+      if (brake || handbrake) hydro.braked = true;
+      if (now >= hydro.until) {
+        hydro.active = false;
+        if (!hydro.braked && hydro.throttleMs < 300) setCheck('hydroplane_response', 'pass');
+        else setCheck('hydroplane_response', 'fail',
+          hydro.braked ? 'Braked while hydroplaning' : 'Stayed on the gas while hydroplaning',
+          hydro.braked ? 'Frenaste al hidroplanear' : 'Seguiste acelerando al hidroplanear');
+      }
+    }
+
+    // ---- Skid (ice patch): eyes = hands; counter-steer, ease off, no brake ----
+    if (scn.ice && !runEnded) {
+      const mphNowAbs = Math.abs(msToMph(velocity));
+      if (onIce && !skidState.occurred && mphNowAbs >= scn.ice.minMph) {
+        skidState.occurred = true; skidState.active = true;
+        skidState.yawRate = (Math.random() > 0.5 ? 1 : -1) * 0.65;
+        skidState.startHeading = car.group.rotation.y;
+        showCoach('🌀', T('SKID!', '¡DERRAPE!'), T('Ease off the gas. Steer where you want to go. Do not brake.', 'Suelta el gas. Gira hacia donde quieres ir. No frenes.'), 'bad');
+      }
+      if (!onIce && !skidState.occurred && !skidState.exitedIce && pos.z > scn.ice.rect.maxZ) {
+        skidState.exitedIce = true;
+        showCoach('🌀', T('NO SKID', 'SIN DERRAPE'),
+          T('You crossed the ice below ' + scn.ice.minMph + ' mph, so the recovery was not practiced. Restart (R) to try it.',
+            'Cruzaste el hielo a menos de ' + scn.ice.minMph + ' mph, así que no practicaste la recuperación. Reinicia (R) para intentarlo.'), 'warn');
+      }
+      if (skidState.active) {
+        car.group.rotation.y += skidState.yawRate * dt;
+        const counterSteer = stIn !== 0 && Math.sign(stIn) === -Math.sign(skidState.yawRate);
+        const easedOffGas = throttle === 0;
+        if (brake || handbrake) skidState.braked = true;
+        if (brake > 0) skidState.yawRate *= 1.03;                         // braking makes it worse
+        else if (counterSteer && easedOffGas) skidState.yawRate *= 0.90;  // strong decay
+        else if (counterSteer || easedOffGas) skidState.yawRate *= 0.97;  // mild decay
+        const spun = Math.abs(G.angleDiff(car.group.rotation.y, skidState.startHeading)) > G.degToRad(75);
+        if (spun || Math.abs(skidState.yawRate) < 0.05) {
+          skidState.active = false; skidState.yawRate = 0;
+          if (spun) {
+            setCheck('recovered_skid', 'fail', 'Spun out', 'Diste un trompo');
+          } else if (skidState.braked) {
+            setCheck('recovered_skid', 'fail', 'Braked during the skid', 'Frenaste durante el derrape');
+          } else {
+            setCheck('recovered_skid', 'pass');
+            showCoach('✅', T('RECOVERED', 'RECUPERADO'), T('Nice recovery. Now finish the run smoothly.', 'Buena recuperación. Termina el recorrido con calma.'));
+          }
+        }
+      }
+    }
+
+    // ---- Moving pedestrian: walks out when you get close ----
+    let pedestrianClear = true;
+    if (pedestrianMover && !runEnded) {
+      const p = pedestrianMover;
+      const bumper = G.frontBumper(pos.x, pos.z, car.group.rotation.y, car.length);
+      if (p.phase === 'hidden' && bumper.z > p.triggerBumperZ) {
+        p.phase = 'walking';
+        p.startedAt = now;
+        showCoach('🚶', T('PEDESTRIAN!', '¡PEATÓN!'), T('Someone is stepping into the crosswalk. Stop.', 'Alguien entra al cruce peatonal. Para.'), 'bad');
+      }
+      if (p.phase === 'walking') {
+        const t = Math.min(1, (now - p.startedAt) / p.walkMs);
+        p.mesh.position.x = p.startX + (p.endX - p.startX) * t;
+        p.box.x = p.mesh.position.x;
+        if (t >= 1) p.phase = 'crossed';
+      }
+      pedestrianClear = p.phase === 'crossed';
+    }
+
+    // ---- Scripted traffic car (lane change): paces you in your blind spot, then passes ----
+    if (trafficCar) {
+      const tc = trafficCar;
+      if (tc.phase === 'pacing') {
+        tc.z = pos.z - tc.paceGap;
+        if (Math.abs(velocity) > 0.5) tc.pacedMs += dt * 1000;
+        if (odo >= tc.releaseOdoM && tc.pacedMs >= tc.releaseMs) {
+          tc.phase = 'passing';
+          tc.speed = Math.max(Math.abs(velocity), 6) + tc.passBoost;
+        }
+      } else {
+        tc.z += tc.speed * dt;
+      }
+      tc.passed = (tc.z - pos.z) > (car.length / 2 + 2.25 + 2);
+      tc.mesh.position.set(tc.x, 0, tc.z);
+      tc.box.z = tc.z;
+    }
+
+    // ---- Position + collision (oriented boxes sized to the car) ----
     const fwd = new THREE.Vector3(0, 0, 1).applyEuler(car.group.rotation);
-    const proposedX = car.group.position.x + fwd.x * speed * dt;
-    const proposedZ = car.group.position.z + fwd.z * speed * dt;
-
-    // Building collision — push-back on AABB intersection, kills speed.
-    const push = buildingPushBack(proposedX, proposedZ);
-    car.group.position.x = proposedX + push.x;
-    car.group.position.z = proposedZ + push.z;
+    const proposedX = pos.x + fwd.x * speed * dt;
+    const proposedZ = pos.z + fwd.z * speed * dt;
+    const push = collideCar(proposedX, proposedZ, car.group.rotation.y);
+    const prevX = pos.x, prevZ = pos.z;
+    pos.x = proposedX + push.x;
+    pos.z = proposedZ + push.z;
     if (push.hit) {
       velocity *= 0.18; // bonk
-      if (!shookAt || (performance.now() - shookAt) > 250) {
-        shookAt = performance.now();
+      if (!shookAt || (now - shookAt) > 250) {
+        shookAt = now;
         const stage = document.getElementById('stage');
         stage.style.transition = 'transform 0.06s';
         stage.style.transform = 'translate(' + (Math.random() * 6 - 3) + 'px,' + (Math.random() * 6 - 3) + 'px)';
@@ -1856,17 +2034,20 @@
       }
     }
 
-    // OOB respawn — beyond the soft boundary, spawn back on the central road.
-    if (Math.abs(car.group.position.x) > WORLD_HALF || Math.abs(car.group.position.z) > WORLD_HALF) {
-      car.group.position.set(0, 0, -BLOCK + 8);
-      car.group.rotation.y = 0;
+    // ---- Odometer (drives the signal-distance check and step gates) ----
+    const moved = Math.hypot(pos.x - prevX, pos.z - prevZ);
+    odo += moved;
+    if (speed >= 0) stepForwardM += moved; else stepReverseM += moved;
+
+    // OOB respawn — beyond the soft boundary, spawn back at the scenario start.
+    if (Math.abs(pos.x) > WORLD_HALF || Math.abs(pos.z) > WORLD_HALF) {
+      pos.set(scn.spawn.x, 0, scn.spawn.z);
+      car.group.rotation.y = scn.spawn.rot;
       velocity = 0;
-      showToast('OUT OF BOUNDS — RESPAWNED');
+      showToast(T('OUT OF BOUNDS — RESPAWNED', 'FUERA DE LÍMITES — REAPARECISTE'));
     }
 
-    // ---- Wheels: cylinder geo was rotateZ(PI/2), so its long-axis now points along X.
-    // To "roll" the wheel, spin the inner mesh around its local X. The pivot group rotates
-    // Y so front wheels visibly steer.
+    // ---- Wheels: spin + front-wheel steer ----
     const wheelRot = (speed * dt) / 0.36;
     car.wheels.forEach(w => {
       w.mesh.rotation.x += wheelRot;
@@ -1874,143 +2055,126 @@
     });
 
     // brake lights
-    const isBraking = brake > 0 || handbrake > 0;
+    const isBraking = brake > 0 || handbrake > 0 || (reverse && velocity > 0.05);
     car.brakeMats.forEach(m => { m.emissiveIntensity = isBraking ? 1.4 : 0.0; });
 
     // turn-signal blinking (~2 Hz cycle, on/off)
-    const blink = (Math.floor(performance.now() / 320) % 2) === 0 ? 1.7 : 0.0;
+    const blink = (Math.floor(now / 320) % 2) === 0 ? 1.7 : 0.0;
     if (car.signalLeftMats)  car.signalLeftMats.forEach(m  => { m.emissiveIntensity = leftSignal  ? blink : 0.0; });
     if (car.signalRightMats) car.signalRightMats.forEach(m => { m.emissiveIntensity = rightSignal ? blink : 0.0; });
 
     // ---- Driving rubric: speeding ----
-    const mphNow = Math.max(0, Math.abs(msToMph(velocity)));
-    const over = mphNow > speedLimitMph + 2;
+    const mphNow = Math.abs(msToMph(velocity));
+    const over = graded && G.isSpeeding(mphNow, speedLimitMph);
     document.getElementById('speedLimit').classList.toggle('over', over);
-    if (over && getCheck('within_limit') && getCheck('within_limit').status !== 'fail') {
+    // The sign pulses as a warning; the check fails if you stay over for 1.5 s.
+    overSpeedMs = over ? overSpeedMs + dt * 1000 : 0;
+    if (overSpeedMs >= 1500 && getCheck('within_limit') && getCheck('within_limit').status !== 'fail') {
       setCheck('within_limit', 'fail',
-        'Exceeded ' + speedLimitMph + ' mph — peaked at ' + Math.round(topSpeedReached) + ' mph',
-        'Pasaste ' + speedLimitMph + ' mph');
+        'Went over ' + speedLimitMph + ' mph (' + Math.round(mphNow) + ' mph)',
+        'Pasaste ' + speedLimitMph + ' mph (' + Math.round(mphNow) + ' mph)');
       flashViolation('SPEEDING', 'EXCESO DE VELOCIDAD',
         'You went over the ' + speedLimitMph + ' mph limit.',
         'Pasaste el límite de ' + speedLimitMph + ' mph.');
     }
 
-    // ---- Driving rubric: stop bar (full stop + 3-second hold) ----
-    if (stopBar) {
-      const sdx = stopBar.x - car.group.position.x;
-      const sdz = stopBar.z - car.group.position.z;
-      const inZone = (sdx*sdx + sdz*sdz) < (stopBar.radius * stopBar.radius);
-      const stoppedNow = mphNow < 1.0;
-      if (inZone) {
-        if (stoppedNow) {
-          if (stopHoldStart === null) {
-            stopHoldStart = performance.now();
-            setCheck('full_stop_at_bar', 'pass');
-            document.getElementById('stopHold').classList.add('show');
-          }
-          const elapsed = performance.now() - stopHoldStart;
-          const ratio = Math.min(1, elapsed / stopBar.holdMs);
-          const remaining = Math.max(0, Math.ceil((stopBar.holdMs - elapsed) / 1000));
-          document.getElementById('stopHoldCount').textContent = String(remaining || 0);
-          document.getElementById('stopHoldFg').setAttribute('stroke-dashoffset', String(169.6 * (1 - ratio)));
-          if (elapsed >= stopBar.holdMs && !stopBar.satisfied) {
-            stopBar.satisfied = true;
-            setCheck('held_stop_3sec', 'pass');
-            showCoach('✅', 'GOOD STOP', 'Full 3-second stop. You can roll forward now.');
-          }
-        } else {
-          // Rolling through the zone — fail full-stop unless already satisfied.
-          if (!stopBar.satisfied && stopHoldStart === null && !stopBarOverrunWarned && mphNow > 5) {
-            stopBarOverrunWarned = true;
-            setCheck('full_stop_at_bar', 'fail',
-              'You rolled through at ' + Math.round(mphNow) + ' mph',
-              'Pasaste rodando a ' + Math.round(mphNow) + ' mph');
-            flashViolation('INCOMPLETE STOP', 'ALTO INCOMPLETO',
-              "You can't just slow down. Stop fully behind the line.",
-              'No basta con frenar. Para por completo detrás de la línea.');
-          }
-          // Reset the hold timer if they started moving before completing 3s.
-          if (stopHoldStart !== null && !stopBar.satisfied) {
-            stopHoldStart = null;
-            document.getElementById('stopHold').classList.remove('show');
-            setCheck('held_stop_3sec', 'fail', 'Rolled off before 3 seconds', 'Te moviste antes de los 3 seg');
-            flashViolation('HELD TOO SHORT', 'ALTO MUY CORTO',
-              'You moved before the 3-second hold finished — start over.',
-              'Te moviste antes de completar 3 seg. Reinicia.');
-          }
+    // ---- Traffic light timing (yellow drill) ----
+    if (trafficLight && trafficLight.state === 'yellow' && now - trafficLight.since > trafficLight.yellowMs) setLight('red');
+
+    // ---- Stop line: full stop + hold, measured at the front bumper ----
+    if (stopZone && stopState && !runEnded) {
+      const bumper = G.frontBumper(pos.x, pos.z, car.group.rotation.y, car.length);
+      const where = G.stopZoneWhere(stopZone, bumper);
+      const out = G.stepStop(stopState, { where, mph: mphNow, now, holdMs: stopZone.holdMs, holdReady: pedestrianClear });
+      stopState = out.state;
+      out.events.forEach(ev => {
+        if (ev.type === 'full_stop') setCheck('full_stop_at_bar', 'pass');
+        if (ev.type === 'hold_done') {
+          setCheck('held_stop_3sec', 'pass');
+          showCoach('✅', T('GOOD STOP', 'BUEN ALTO'), T('Full stop, held. You can go when it is clear.', 'Alto completo y sostenido. Avanza cuando esté libre.'));
         }
-      } else {
-        document.getElementById('stopHold').classList.remove('show');
-        // Past the bar without stopping → fail (sticky)
-        if (!stopBar.satisfied && car.group.position.z > stopBar.z + 1.5) {
-          if (getCheck('full_stop_at_bar') && getCheck('full_stop_at_bar').status !== 'pass') {
-            setCheck('full_stop_at_bar', 'fail', 'Passed the line without stopping', 'Pasaste sin parar');
-          }
+        if (ev.type === 'rolling_stop') {
+          setCheck('full_stop_at_bar', 'fail',
+            'Rolling stop — slowest was ' + Math.round(ev.minMph) + ' mph', 'Alto rodando — lo más lento fue ' + Math.round(ev.minMph) + ' mph');
+          setCheck('held_stop_3sec', 'fail', 'Never stopped behind the line', 'Nunca paraste detrás de la línea');
+          flashViolation('INCOMPLETE STOP', 'ALTO INCOMPLETO',
+            "You can't just slow down. Stop fully behind the line.",
+            'No basta con frenar. Para por completo detrás de la línea.');
         }
+        if (ev.type === 'rolled_off' || ev.type === 'left_early') {
+          setCheck('held_stop_3sec', 'fail', 'Moved before the hold was finished', 'Te moviste antes de terminar el alto');
+          flashViolation('HELD TOO SHORT', 'ALTO MUY CORTO',
+            'You moved before the hold finished.', 'Te moviste antes de terminar el alto.');
+        }
+      });
+      if (stopState.result && trafficLight && trafficLight.state !== 'green') setLight('green');
+      // Zone paint + countdown ring
+      const holding = stopState.holdStart !== null && !stopState.result;
+      document.getElementById('stopHold').classList.toggle('show', holding);
+      if (holding) {
+        const remaining = Math.max(0, Math.ceil((stopZone.holdMs - (now - stopState.holdStart)) / 1000));
+        document.getElementById('stopHoldCount').textContent = String(remaining);
+        document.getElementById('stopHoldFg').setAttribute('stroke-dashoffset', String(169.6 * (1 - stopState.progress)));
       }
+      if (stopZoneMesh) {
+        const m = stopZoneMesh.material;
+        if (stopState.result === 'pass') { m.color.setHex(0x14a37e); m.opacity = 0.45; }
+        else if (stopState.result === 'fail') { m.color.setHex(0xdc2626); m.opacity = 0.30; }
+        else if (holding) { m.color.setHex(0x14a37e); m.opacity = 0.18 + 0.37 * stopState.progress; }
+        else { m.color.setHex(0xffffff); m.opacity = 0.16; }
+      }
+    } else if (!stopZone) {
+      document.getElementById('stopHold').classList.remove('show');
     }
 
     // ---- Collision tracking ----
-    if (push && push.hit) {
-      setCheck('no_collision', 'fail', 'Hit an object', 'Chocaste con un objeto');
-      flashViolation('COLLISION', 'COLISIÓN', 'You hit something — drive more carefully.', 'Chocaste con algo — maneja con más cuidado.');
+    if (push.hit && graded) {
+      const kinds = push.hits.map(h => h.kind);
+      if (kinds.includes('pedestrian')) {
+        setCheck('no_collision', 'fail', 'Hit the pedestrian', 'Golpeaste al peatón');
+        flashViolation('HIT PEDESTRIAN', 'ATROPELLASTE',
+          'You hit the pedestrian. This is why we stop and scan behind vans.',
+          'Golpeaste al peatón. Por eso paramos y observamos detrás de las camionetas.');
+      } else {
+        const what = kinds.includes('curb') ? ['the curb', 'la banqueta']
+          : kinds.includes('car') || kinds.includes('traffic') ? ['another car', 'otro carro']
+          : kinds.includes('cone') ? ['a cone', 'un cono']
+          : kinds.includes('sign') ? ['a sign', 'una señal'] : ['a building', 'un edificio'];
+        setCheck('no_collision', 'fail', 'Hit ' + what[0], 'Chocaste con ' + what[1]);
+        flashViolation('COLLISION', 'COLISIÓN', 'You hit ' + what[0] + ' — drive more carefully.', 'Chocaste con ' + what[1] + ' — maneja con más cuidado.');
+      }
+    }
+
+    // ---- Freedrive tutorial: did they use every core control? ----
+    if (graded && getCheck('basic_controls')) {
+      if (throttle > 0) _ctrlUsed.w = true;
+      if (brake > 0) _ctrlUsed.s = true;
+      if (stIn > 0) _ctrlUsed.a = true;
+      if (stIn < 0) _ctrlUsed.d = true;
+      if (_ctrlUsed.w && _ctrlUsed.s && (_ctrlUsed.a || _ctrlUsed.d)) setCheck('basic_controls', 'pass');
     }
 
     // engine audio tied to speed
     updateEngineAudio(velocity);
 
     // HUD
-    const mph = Math.max(0, Math.abs(msToMph(speed)));
+    const mph = Math.abs(msToMph(speed));
     document.getElementById('speedVal').textContent = String(Math.round(mph)).padStart(3, '0');
     document.getElementById('throttleFill').style.height = (throttle * 100) + '%';
     document.getElementById('brakeFill').style.height = ((brake || handbrake) * 100) + '%';
-    const goingFwd = speed > 0.5, goingRev = speed < -0.5;
-    document.getElementById('gear-d').classList.toggle('active', goingFwd || (speed >= -0.5 && !goingRev));
+    const goingRev = speed < -0.05 || (reverse && Math.abs(speed) <= 0.05);
+    const stoppedNow = Math.abs(speed) <= 0.05;
     document.getElementById('gear-r').classList.toggle('active', goingRev);
-    document.getElementById('gear-n').classList.toggle('active', Math.abs(speed) <= 0.5);
+    document.getElementById('gear-d').classList.toggle('active', !goingRev && (speed > 0.05 || throttle > 0));
+    document.getElementById('gear-n').classList.toggle('active', !goingRev && stoppedNow && !throttle);
     if (mph > topSpeedReached) topSpeedReached = mph;
 
-    // Checkpoints
-    if (checkpoints.length && !runEnded) {
-      const carPos = car.group.position;
-      for (const cp of checkpoints) {
-        if (cp.userData.hit) continue;
-        const dx = carPos.x - cp.position.x, dz = carPos.z - cp.position.z;
-        if (dx*dx + dz*dz < 4 * 4) {
-          cp.userData.hit = true;
-          cp.children[0].material.color.setHex(0xc8d0d8);
-          cp.children[0].material.emissive.setHex(0x000000);
-          cp.children[0].material.emissiveIntensity = 0;
-          // grey out the inner disc + flag too
-          if (cp.children[1]) cp.children[1].material.color.setHex(0xc8d0d8);
-          if (cp.children[3]) cp.children[3].material.color.setHex(0xc8d0d8);
-          showToast(cp.userData.isFinal ? 'FINAL CHECKPOINT' : `CHECKPOINT ${cp.userData.idx + 1}`);
-          updateCheckpointBadge();
-          // Advance the guide bar to the next stop
-          const remaining = checkpoints.filter(c => !c.userData.hit);
-          const total = checkpoints.length;
-          const done = total - remaining.length;
-          if (remaining.length === 0) {
-            setGuide('✓', 'All stops cleared. Run finishing…', 'Score saving to your account.');
-          } else {
-            const nextNum = done + 1;
-            const nextIsFinal = remaining.length === 1 && checkpoints[total - 1].userData.isFinal;
-            setGuide(nextNum,
-              nextIsFinal ? `Final stop · drive to the amber flagpole.` : `Stop ${nextNum} of ${total}: head to the next green flagpole.`,
-              `Compass below points at it. ${remaining.length - 1} more after this.`);
-          }
-          if (cp.userData.isFinal || checkpoints.every(c => c.userData.hit)) {
-            if (getCheck('full_completion')) setCheck('full_completion', 'pass');
-            endRun();
-          }
-        }
-      }
-    }
-
-    // Compass + guide
+    // Checkpoints (in order) + scenario steps (in order)
+    checkRoute();
     updateCompass();
     checkScenarioStep();
     checkContextTips();
+    updateAssistBadge();
 
     // Camera
     updateCamera(dt);
@@ -2108,79 +2272,89 @@
   let topSpeedReached = 0;
   let currentScenario = 'freedrive';
 
-  function endRun() {
+  // A run only ends when every step / checkpoint is done in order
+  // (completed = true). Checks still pending then become "not attempted".
+  function endRun(completed) {
     if (runEnded) return;
-    runEnded = true;
     const durationSec = Math.max(1, Math.floor((performance.now() - runStart) / 1000));
-    const hit = checkpoints.filter(cp => cp.userData.hit).length;
-    const total = checkpoints.length;
+    rubric = G.finalizeRubric(rubric, { completed: !!completed });
+    runEnded = true;
+    document.getElementById('stopHold').classList.remove('show');
+    document.getElementById('speedLimit').classList.remove('over');
+    renderObjectives();
+    updateAssistBadge();
 
-    // Auto-promote any remaining 'pending' checks to 'pass' — survived the run
-    // without ever tripping the failure condition. (Fails are sticky, set earlier.)
-    rubric.forEach(r => { if (r.status === 'pending') r.status = 'pass'; });
-    const rubricEarned = rubric.filter(r => r.status === 'pass').reduce((s, r) => s + r.points, 0);
-    const rubricMax    = rubric.reduce((s, r) => s + r.points, 0);
-    const failedCount  = rubric.filter(r => r.status === 'fail').length;
+    const sc = G.scoreRubric(rubric);
+    const progressHit = scn.route ? routeNext : scenarioStepIdx;
+    const progressTotal = scn.route ? scn.route.length : (scn.steps ? scn.steps.length : 0);
+    // No time bonus — rushing a driving test must never raise the score.
+    const score = G.runScore({ progressHit, rubricEarned: sc.earned });
+    const xp = Math.min(150, progressHit * 10 + Math.floor(score / 20));
 
-    // Final score blends checkpoint progress, time bonus, and the rubric.
-    const baseScore = hit * 100 + Math.max(0, 600 - durationSec * 4);
-    const score = baseScore + rubricEarned * 4;
-    const xp = Math.min(150, hit * 10 + Math.floor(score / 20));
-
+    const toFix = sc.failed + sc.notAttempted;
     document.getElementById('endTitle').textContent =
-      failedCount === 0 ? (currentScenario === 'finaltest' ? 'Road test cleared.' : 'Run complete — clean.') :
-      (failedCount === 1 ? '1 thing to fix.' : failedCount + ' things to fix.');
-    document.getElementById('endBlurb').textContent =
-      (rubricMax > 0)
-        ? `Driving score ${rubricEarned} / ${rubricMax} · ${durationSec}s`
-        : (total > 0 ? `${hit}/${total} checkpoints · ${durationSec}s` : `Free drive · ${durationSec}s`);
+      toFix === 0
+        ? (currentScenario === 'finaltest' ? T('Road test cleared.', 'Examen práctico aprobado.') : T('Run complete — clean.', 'Recorrido completo — limpio.'))
+        : (toFix === 1 ? T('1 thing to work on.', '1 cosa por mejorar.') : T(toFix + ' things to work on.', toFix + ' cosas por mejorar.'));
+    document.getElementById('endBlurb').textContent = sc.max > 0
+      ? T('Driving score ' + sc.earned + ' / ' + sc.max + ' · ' + durationSec + 's', 'Puntaje de manejo ' + sc.earned + ' / ' + sc.max + ' · ' + durationSec + 's')
+      : T('Free drive · ' + durationSec + 's', 'Manejo libre · ' + durationSec + 's');
     document.getElementById('endTime').textContent = durationSec + 's';
     document.getElementById('endTopSpeed').textContent = Math.round(topSpeedReached);
     document.getElementById('endXp').textContent = '+' + xp;
 
-    // Render rubric rows (pass first, then fail) so the user sees fails at a glance.
-    const lang = (window.APEX_TOPICS && window.APEX_TOPICS.lang()) || 'en';
+    // Rubric rows: fails first, then not attempted, then passes.
     const list = document.getElementById('rubricList');
     list.innerHTML = '';
     if (rubric.length === 0) {
       list.style.display = 'none';
     } else {
       list.style.display = 'flex';
-      const ordered = rubric.slice().sort((a, b) =>
-        (a.status === 'fail' ? 0 : 1) - (b.status === 'fail' ? 0 : 1));
+      const rank = { fail: 0, na: 1, pass: 2 };
+      const ordered = rubric.slice().sort((a, b) => (rank[a.status] ?? 1) - (rank[b.status] ?? 1));
       ordered.forEach(r => {
-        const label = (lang === 'es' ? r.label_es : r.label_en) || r.label_en || r.id;
-        const det   = (lang === 'es' ? r.detail_es : r.detail_en) || '';
-        const mark  = r.status === 'pass' ? '✓' : r.status === 'fail' ? '✕' : '·';
+        let det = T(r.detail_en || '', r.detail_es || r.detail_en || '');
+        if (r.status === 'na') det = T('Not attempted — this never happened during your run', 'No intentado — esto no ocurrió en tu recorrido');
+        const pts = r.status === 'pass' ? '+' + r.points : r.status === 'fail' ? '−' + r.points : '0 / ' + r.points;
         const row = document.createElement('div');
         row.className = 'rubric-row ' + r.status;
         row.innerHTML =
-          '<div class="mark">' + mark + '</div>' +
-          '<div class="body"><div class="lbl">' + label + '</div>' +
-            (det ? '<div class="det">' + det + '</div>' : '') +
+          '<div class="mark">' + esc(statusMark(r.status)) + '</div>' +
+          '<div class="body"><div class="lbl">' + esc(T(r.en, r.es)) + '</div>' +
+            (det ? '<div class="det">' + esc(det) + '</div>' : '') +
           '</div>' +
-          '<div class="pts">' + (r.status === 'pass' ? '+' : '−') + r.points + '</div>';
+          '<div class="pts">' + esc(pts) + '</div>';
         list.appendChild(row);
       });
     }
+    if (currentScenario === 'freedrive') {
+      setGuide('✓', T('Tutorial done — the city is yours.', 'Tutorial terminado — la ciudad es tuya.'),
+        T('Speed assist is off for free roam. Press R to retake the tutorial.', 'La asistencia de velocidad está apagada en manejo libre. Presiona R para repetir el tutorial.'));
+    }
     document.getElementById('endOverlay').classList.add('show');
     if (window.fireXpBurst) fireXpBurst(xp);
-    if (window.fireConfetti) fireConfetti(80);
-    // Send to backend (best-effort)
+    if (window.fireConfetti && toFix === 0) fireConfetti(80);
+    // Send to backend (best-effort). The response carries the new level, which
+    // drives the "new car unlocked" notice.
     fetch('/api/drives', {
       method: 'POST', credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
         scenario: currentScenario, car_id: carDef.id,
-        duration_sec: durationSec, distance_m: 0, top_speed: topSpeedReached,
-        checkpoints_hit: hit, checkpoints_total: total, score,
+        duration_sec: durationSec, distance_m: Math.round(odo), top_speed: topSpeedReached,
+        checkpoints_hit: progressHit, checkpoints_total: progressTotal, score,
       })
+    }).then(r => (r.ok ? r.json() : null)).then(data => {
+      const level = data && data.progress && data.progress.level;
+      if (level && window.APEX_CAR_UNLOCKS) {
+        window.APEX_CAR_UNLOCKS.notify(level, { onSelected: () => location.reload() });
+      }
     }).catch(() => {});
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
     if (window.Goodlane) APEX.awardXP(xp);
     // Hook into topic progress: a guided drill maps back to its topic
     const topicId = new URLSearchParams(location.search).get('topic');
-    if (topicId && window.APEX_TOPICS && hit >= total && total > 0) {
+    if (topicId && window.APEX_TOPICS && completed) {
       try { window.APEX_TOPICS.recordDriveDone(topicId); window.APEX_TOPICS.markCompleteIfReady(topicId); } catch(e){}
     }
   }
@@ -2193,6 +2367,9 @@
   document.getElementById('scenarioPicker').addEventListener('change', (e) => {
     currentScenario = e.target.value;
     setupScenario(currentScenario);
+    // Hand focus back to the page so arrow keys drive the car instead of
+    // switching the scenario mid-drive.
+    e.target.blur();
   });
 
   // ---------- Resize ----------
@@ -2206,8 +2383,7 @@
   // Scenario can be deep-linked via ?scenario=...
   const initialScenario = (() => {
     const v = new URLSearchParams(location.search).get('scenario');
-    const ALLOWED = ['freedrive','parking','parallel_park','three_point','pedestrian','yellow','lane_change','four_way','wet_weather','skid','checkpoint','finaltest'];
-    return ALLOWED.includes(v) ? v : 'freedrive';
+    return SCENARIO_IDS.includes(v) ? v : 'freedrive';
   })();
   currentScenario = initialScenario;
   document.getElementById('scenarioPicker').value = initialScenario;

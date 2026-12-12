@@ -8,7 +8,7 @@ window.APEX_SHORTS = [
     moduleNum: 1, moduleId: 'M1', tags: ['pedestrian', 'right-of-way'],
     title: 'The Pedestrian Pop-Up',
     hook: 'A van blocks the sidewalk. What\'s your move?',
-    body: 'Cover the brake. Reduce speed. Scan for movement at edges (between vehicles, next to curbs). 23% of urban pedestrian collisions involve blocked sight lines.',
+    body: 'Cover the brake. Reduce speed. Scan for movement at edges (between vehicles, next to curbs). Vehicles that block your view are a common factor in pedestrian crashes.',
     rule: { tag: 'SMITH SYSTEM #2', text: 'Get the big picture. Treat anything that blocks your view as a hazard until proven otherwise.' },
     visual: 'scene-pedestrian',
     deeper: { label: 'Full lesson', href: 'lesson.html?id=1.3' },

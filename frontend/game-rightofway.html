@@ -23,7 +23,7 @@
   .hud-pill.signal { color: var(--signal-deep); border-color: #b9e0cf; background: var(--signal-bg); }
   .hud-pill.danger { color: var(--danger, #b34534); border-color: #f3c4b8; background: #fdeeee; }
 
-  h1 { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin: 8px 0 4px; }
+  h1{ font-family: var(--font-display); font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin: 8px 0 4px; }
   .sub { color: var(--ink-500); font-size: 14px; margin-bottom: 22px; }
 
   .scenario {
@@ -145,7 +145,7 @@
   .end-circle { width: 84px; height: 84px; border-radius: 50%; background: var(--signal); margin: 0 auto 18px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-primary); }
   .end-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 480px; margin: 22px auto 26px; }
   .end-stat { padding: 14px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--hairline); }
-  .end-stat .num { font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 24px; color: var(--signal); }
+  .end-stat .num{ font-family: var(--font-display); font-weight: 800; font-size: 24px; color: var(--signal); }
   .end-stat .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 6px; }
 </style>
 </head>
@@ -171,7 +171,7 @@
       <li>Each car shows its <strong>arrival time</strong> in seconds when it stopped (smaller = arrived earlier).</li>
       <li>Click the car that should go FIRST, then the next, etc.</li>
       <li>Tie-breaker: if two cars arrived at the same second, the car on the RIGHT goes first. This is "yield to the right" — TX Transportation Code §545.151.</li>
-      <li>Right turns clear faster than straight or left turns when arrival times match.</li>
+      <li data-en="Your right depends on the direction you're driving: a car coming from the north (heading south) has the WEST car on its right; from the east, the NORTH car; from the south, the EAST car; from the west, the SOUTH car." data-es="Tu derecha depende de hacia dónde manejas: un carro que viene del norte (hacia el sur) tiene al carro del OESTE a su derecha; del este, al del NORTE; del sur, al del ESTE; del oeste, al del SUR.">Your right depends on the direction you're driving: a car coming from the north (heading south) has the WEST car on its right; from the east, the NORTH car; from the south, the EAST car; from the west, the SOUTH car.</li>
     </ol>
   </details>
 
@@ -212,46 +212,62 @@
 <script src="scripts/shorts.js"></script>
 <script src="scripts/topics.js"></script>
 <script>
-  // Each round: 4 cars at N/E/S/W with arrival-time t-values (lower = arrived earlier).
-  // Tie-breaker: right-most yields to right. Order from N is W, from E is N, from S is E, from W is S
-  // (i.e. the car whose right is occupied yields). We pre-compute the correct order per round.
+  // Each round: up to 4 cars at N/E/S/W with arrival-time t-values (lower = arrived earlier).
+  // Texas rule (Transp. Code §545.151): first to stop goes first; when cars stop at the
+  // same time, yield to the vehicle on your RIGHT. A car arriving from the north is
+  // heading south, so its right is WEST; from the east → north; from the south → east;
+  // from the west → south.
   const DIRS = ['N','E','S','W'];
   const CAR_COLORS = ['#00f5a0','#00d4ff','#ffb020','#ff3b5c'];
   const PLATES = ['HUE-203','MNT-417','TX-880','LXR-091','RGN-554','BNK-122','CYN-735','SYN-301'];
 
-  function rightOf(dir) { return ({N:'E',E:'S',S:'W',W:'N'})[dir]; }
+  // The approach on the driver's right-hand side, keyed by the approach they come FROM.
+  function rightOf(dir) { return ({N:'W',E:'N',S:'E',W:'S'})[dir]; }
 
-  // Compute correct departure order from arrivals (map dir -> arrival t)
+  // Compute correct departure order from arrivals (map dir -> arrival t).
+  // Repeatedly: take the earliest-stopped group still waiting; the car that goes is
+  // the one with no other car of that group on its right. (Yield-to-right cascades.)
   function correctOrder(arrivals) {
-    const present = Object.keys(arrivals);
-    // Sort by arrival ascending. If tie, the car whose right is also tied yields to that car.
-    return present.slice().sort((a, b) => {
-      if (arrivals[a] !== arrivals[b]) return arrivals[a] - arrivals[b];
-      // Same arrival time. The car with another tied car on its right yields.
-      // i.e. if 'a's right (rightOf(a)) is also tied, a yields, so b first.
-      const aRight = rightOf(a);
-      const bRight = rightOf(b);
-      const aYields = present.includes(aRight) && arrivals[aRight] === arrivals[a];
-      const bYields = present.includes(bRight) && arrivals[bRight] === arrivals[b];
-      if (aYields && !bYields) return 1;
-      if (bYields && !aYields) return -1;
-      return 0;
-    });
+    const remaining = Object.keys(arrivals);
+    const order = [];
+    while (remaining.length) {
+      const first = Math.min.apply(null, remaining.map(d => arrivals[d]));
+      const tied = remaining.filter(d => arrivals[d] === first);
+      // A true four-way tie has no legal winner (drivers must communicate); no round uses one.
+      const go = tied.find(d => !tied.includes(rightOf(d))) || tied[0];
+      order.push(go);
+      remaining.splice(remaining.indexOf(go), 1);
+    }
+    return order;
   }
+
+  const LANG = (function () { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {} return 'en'; })();
+  const L = (en, es) => (LANG === 'es' ? es : en);
+  document.querySelectorAll('[data-en]').forEach(el => { el.textContent = L(el.getAttribute('data-en'), el.getAttribute('data-es') || el.getAttribute('data-en')); });
 
   // Round generators of escalating difficulty
   function generateRounds() {
     return [
       // R1 — clean arrivals, 1s apart
-      { arrivals: { N: 1, E: 2, S: 3, W: 4 }, hint: 'All four arrive in sequence. First-in, first-out.' },
+      { arrivals: { N: 1, E: 2, S: 3, W: 4 },
+        hint: L('All four stop one after another. First to stop, first to go: N, E, S, W.',
+                'Los cuatro paran uno tras otro. El primero en parar avanza primero: N, E, S, W.') },
       // R2 — two-way tie, simple yield-to-right
-      { arrivals: { N: 1, E: 1, S: 3, W: 4 }, hint: 'N and E arrive together. E is on N\'s right — N goes first.' },
+      { arrivals: { N: 1, E: 1, S: 3, W: 4 },
+        hint: L('N and E stopped together. The E driver is heading west, so N is on their right — E yields and N goes first. Then E, S, W.',
+                'N y E pararon juntos. El conductor de E va hacia el oeste, así que N está a su derecha — E cede y N avanza primero. Luego E, S, W.') },
       // R3 — only 3 cars, with a tie
-      { arrivals: { N: 2, E: 2, W: 1 }, hint: '3 cars only. W arrived first; N and E tied.' },
+      { arrivals: { N: 2, E: 2, W: 1 },
+        hint: L('W stopped first and goes first. N and E tied: N is on E\'s right, so N goes next, then E.',
+                'W paró primero y avanza primero. N y E empataron: N está a la derecha de E, así que N sigue y luego E.') },
       // R4 — tricky 3-way tie
-      { arrivals: { N: 1, E: 1, W: 1 }, hint: 'All three arrive together — yield-to-right cascades.' },
-      // R5 — 4-way simultaneous (textbook deadlock; standard answer N → E → S → W by yielding right)
-      { arrivals: { N: 1, E: 1, S: 1, W: 1 }, hint: 'All four arrive at once. The textbook resolution: yield to your right, cascading clockwise from N.' },
+      { arrivals: { N: 1, E: 1, W: 1 },
+        hint: L('Three-way tie. W\'s right (south) is empty, so W goes first. Then N (W has cleared its right), then E.',
+                'Empate de tres. La derecha de W (sur) está libre, así que W avanza primero. Luego N (W ya liberó su derecha), luego E.') },
+      // R5 — three tied + one late arrival
+      { arrivals: { E: 1, S: 1, W: 1, N: 2 },
+        hint: L('E, S and W tied; N stopped later. E\'s right is N, who arrived after, so E goes first. Then S, then W. N stopped last and goes last.',
+                'E, S y W empataron; N paró después. La derecha de E es N, que llegó después, así que E avanza primero. Luego S, luego W. N paró al último y avanza al último.') },
     ];
   }
 
@@ -294,7 +310,7 @@
     const r = rounds[roundIdx];
     const dirs = Object.keys(r.arrivals);
     correctSeq = correctOrder(r.arrivals);
-    promptEl.textContent = `▸ ROUND ${roundIdx+1} · CLICK ${dirs.length} CARS IN ORDER`;
+    promptEl.textContent = L(`▸ ROUND ${roundIdx+1} · CLICK ${dirs.length} CARS IN ORDER`, `▸ RONDA ${roundIdx+1} · TOCA ${dirs.length} CARROS EN ORDEN`);
     arrivalEl.innerHTML = dirs.map(d => `${d}·t${r.arrivals[d]}`).join(' &nbsp; ');
     roundEl.textContent = 'ROUND ' + (roundIdx+1) + ' / 5';
     dirs.forEach((dir, i) => {
@@ -340,13 +356,13 @@
       flash('-25', 'bad');
       car.style.animation = 'shake 0.4s';
       setTimeout(() => car.style.animation = '', 400);
-      showFeedback(false, 'Not quite. ' + rounds[roundIdx].hint + ' Expected: ' + expected + ' next.');
+      showFeedback(false, L('Not quite. ', 'Casi. ') + rounds[roundIdx].hint + L(' Expected: ' + expected + ' next.', ' Seguía: ' + expected + '.'));
     }
     updateHud();
   }
 
   function showFeedback(good, text) {
-    fbEl.textContent = (good ? '▸ NAILED IT — ' : '▸ — ') + text;
+    fbEl.textContent = (good ? L('▸ NAILED IT — ', '▸ ¡BIEN! — ') : '▸ — ') + text;
     fbEl.classList.add('show');
     fbEl.classList.toggle('good', good);
     fbEl.classList.toggle('bad', !good);

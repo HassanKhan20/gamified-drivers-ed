@@ -109,12 +109,13 @@
     "Driver": "Conductor",
     "driver": "conductor",
     "No fake timers in APEX.": "Sin temporizadores falsos en APEX.",
+    "No fake timers in Goodlane.": "Sin temporizadores falsos en Goodlane.",
     "Don't break the streak — one lesson a day keeps it alive.":
       "No rompas la racha — una lección al día la mantiene viva.",
     "chapters · 32 TDLR hrs": "capítulos · 32 hrs TDLR",
     "/ 32 TDLR hours credited.": "/ 32 horas TDLR acreditadas.",
-    "42 topics · one road · every video, article, quiz, game, and drive lives inside its topic.":
-      "42 temas · un camino · todo video, artículo, cuestionario, juego y manejo está dentro de su tema.",
+    "54 chapters · one road · every video, article, quiz, game, and drive lives inside its chapter.":
+      "54 capítulos · un camino · todo video, artículo, cuestionario, juego y manejo está dentro de su capítulo.",
     "Open the path and tap the next unlocked topic. The simulator and games are reached through their topic — they're not separate menus.":
       "Abre el camino y toca el siguiente tema desbloqueado. El simulador y los juegos se acceden a través de su tema — no son menús separados.",
     "State hour requirements come from real interaction — scenarios, decisions, mastery quizzes. Idle time doesn't count. So the more you actually engage, the faster you finish.":
@@ -249,6 +250,7 @@
     "Final score": "Puntaje final",
     "Accuracy": "Precisión",
     "XP earned": "XP ganada",
+    "Hazards missed": "Peligros no vistos",
     "All 8 signs matched. Time bonus applied.": "Las 8 señales emparejadas. Bono de tiempo aplicado.",
     "Time's up. Score saved.": "Se acabó el tiempo. Puntaje guardado.",
     "How to play (open me first)": "Cómo jugar (ábreme primero)",

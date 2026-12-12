@@ -21,7 +21,7 @@
   .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; }
   .nav-logo { display: flex; align-items: center; gap: 10px; }
   .nav-logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--signal); color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 17px; box-shadow: var(--shadow-primary); }
-  .nav-logo-text { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 17px; letter-spacing: -0.02em; color: var(--ink-50); }
+  .nav-logo-text{ font-family: var(--font-display); font-weight: 700; font-size: 17px; letter-spacing: -0.02em; color: var(--ink-50); }
   .nav-links { display: none; gap: 28px; font-size: 13.5px; color: var(--ink-500); }
   @media (min-width: 768px) { .nav-links { display: flex; } }
   .nav-links a { color: var(--ink-500); }
@@ -30,7 +30,7 @@
   .nav-cta { background: var(--signal); color: #ffffff; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 8px; box-shadow: var(--shadow-primary); }
 
   .hero { padding: 80px 0 30px; }
-  .hero h1 { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(36px, 5.5vw, 64px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
+  .hero h1{ font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 5.5vw, 64px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
   .hero p.lead { color: var(--ink-500); font-size: 17px; max-width: 640px; line-height: 1.55; }
 
   .lang-toggle { display: inline-flex; padding: 4px; border-radius: 8px; background: var(--glass); border: 1px solid var(--hairline); margin-bottom: 28px; }
@@ -53,9 +53,9 @@
   .plan-tag { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-500); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
   .plan-tag .badge-best { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--signal); color: #ffffff; letter-spacing: 0.12em; }
   .plan-tag .badge-soon { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--glass); color: var(--ink-500); border: 1px solid var(--hairline); letter-spacing: 0.12em; }
-  .plan-name { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 19px; color: var(--ink-50); letter-spacing: -0.015em; line-height: 1.25; margin-bottom: 4px; }
+  .plan-name{ font-family: var(--font-display); font-weight: 700; font-size: 19px; color: var(--ink-50); letter-spacing: -0.015em; line-height: 1.25; margin-bottom: 4px; }
   .plan-who { color: var(--ink-500); font-size: 12.5px; line-height: 1.5; min-height: 38px; }
-  .plan-price { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 44px; letter-spacing: -0.03em; color: var(--ink-50); margin: 18px 0 4px; line-height: 1; }
+  .plan-price{ font-family: var(--font-display); font-weight: 700; font-size: 44px; letter-spacing: -0.03em; color: var(--ink-50); margin: 18px 0 4px; line-height: 1; }
   .plan-price .currency { font-size: 22px; vertical-align: super; color: var(--ink-500); margin-right: 4px; }
   .plan-vs { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-700); letter-spacing: 0.10em; }
   .plan-vs s { color: var(--ink-500); }
@@ -74,7 +74,7 @@
   .plan-cta.locked { background: var(--bg-3); color: var(--ink-700); cursor: not-allowed; border: 1px solid var(--hairline); }
 
   .compare-strip { padding: 60px 0; border-top: 1px solid var(--hairline); }
-  .compare-strip h2 { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 14px; }
+  .compare-strip h2{ font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 14px; }
   .compare-strip p { color: var(--ink-500); max-width: 560px; line-height: 1.55; margin-bottom: 28px; }
   .vs-table { border: 1px solid var(--hairline); border-radius: 12px; background: var(--bg-2); overflow: hidden; box-shadow: var(--shadow-sm); }
   .vs-row { display: grid; grid-template-columns: 1.6fr repeat(2, 1fr); border-bottom: 1px solid var(--hairline); font-size: 13px; }
@@ -146,15 +146,15 @@
           <span class="badge-soon">COMING SOON</span>
         </div>
         <div class="plan-name" data-i18n="sku.teen.name">Teen Drivers Ed</div>
-        <div class="plan-who" data-i18n="sku.teen.who">Ages 14–17 · 32 hrs of TDLR-credited instruction · scenario-driven, mastery-gated.</div>
+        <div class="plan-who" data-i18n="sku.teen.who">Ages 14–17 · exceeds the state's 24-hr classroom minimum · scenario-driven, mastery-gated.</div>
         <div class="plan-price"><span class="currency">$</span>59</div>
         <div class="plan-vs"><s>$89 ACEABLE · $99 DRIVERSED</s></div>
         <div class="plan-cert">
           <span class="label">Certificate</span>
-          <span class="value">DE-964 · TDLR-issued</span>
+          <span class="value">DE-964 · provider-issued</span>
         </div>
         <ul class="plan-list">
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.teen.f1">42 chapter tree · 10 modules</span></li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.teen.f1">54 chapters · 12 modules</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.teen.f2">Daily hazard-perception drill</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.teen.f3">Streaks, XP, friend leaderboard</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.teen.f4">Parent dashboard + drive logbook</span></li>
@@ -170,12 +170,12 @@
           <span class="badge-best">AVAILABLE NOW</span>
         </div>
         <div class="plan-name" data-i18n="sku.ptde.name">Parent-Taught Teen Ed</div>
-        <div class="plan-who" data-i18n="sku.ptde.who">Ages 14–17 · 32 hrs classroom + 44 hrs behind-the-wheel with you. The cheaper path TX allows.</div>
+        <div class="plan-who" data-i18n="sku.ptde.who">Ages 14–17 · classroom course (exceeds the 24-hr state minimum) + 44 in-car hrs with you. The cheaper path TX allows.</div>
         <div class="plan-price"><span class="currency">$</span>29</div>
         <div class="plan-vs"><s>$115 KAPLAN · $89 ACEABLE</s></div>
         <div class="plan-cert">
           <span class="label">Certificate</span>
-          <span class="value">DE-964E · TDLR-issued</span>
+          <span class="value">DE-964 · provider-issued</span>
         </div>
         <ul class="plan-list">
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.ptde.f1">Classroom curriculum + parent toolkit</span></li>
@@ -199,12 +199,12 @@
         <div class="plan-vs"><s>$39 A AUTO · $50 ACEABLE</s></div>
         <div class="plan-cert">
           <span class="label">Certificate</span>
-          <span class="value">ADE-1317 · TDLR-issued</span>
+          <span class="value">ADE-1317 · provider-issued</span>
         </div>
         <ul class="plan-list">
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f1">6 hours, finish in one sitting</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f2">Same scenario engine — not slides</span></li>
-          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f3">Instant ADE-1317 certificate download</span></li>
+          <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f3">Provider-issued ADE-1317 certificate</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f4">EN + ES native voice</span></li>
           <li><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg><span data-i18n="sku.adult.f5">14-day refund · no auto-renew</span></li>
         </ul>
@@ -243,7 +243,7 @@
 <section class="compare-strip">
   <div class="container">
     <h2 data-i18n="cmp.title">Same regulator. Better product.</h2>
-    <p data-i18n="cmp.lead">A Auto Driving School (TDLR #C3630) gets the basics right at $29–39. Goodlane matches every spec — and ships the things they can't: scenario-based mastery learning, parent dashboard, hazard drill, streak engine, no surprise charges.</p>
+    <p data-i18n="cmp.lead">A Auto Driving School (TDLR #C3630) gets the basics right at $29–39. Goodlane is built to the same TDLR spec (approval in progress) — and adds the things they don't: scenario-based mastery learning, parent dashboard, hazard drill, streak engine, no surprise charges.</p>
 
     <div class="vs-table">
       <div class="vs-row head">
@@ -251,16 +251,14 @@
         <div class="col-vendor">A Auto · C3630</div>
         <div class="col-vendor us">Goodlane</div>
       </div>
-      <div class="vs-row"><div class="col-name">TDLR-approved (TX)</div><div class="check y">YES</div><div class="check us">YES</div></div>
+      <div class="vs-row"><div class="col-name">TDLR-approved (TX)</div><div class="check y">YES</div><div class="check us">IN PROGRESS</div></div>
       <div class="vs-row"><div class="col-name">Bilingual EN/ES</div><div class="check y">YES</div><div class="check us">YES — native voice</div></div>
       <div class="vs-row"><div class="col-name">Mobile / tablet / desktop</div><div class="check y">YES</div><div class="check us">YES</div></div>
-      <div class="vs-row"><div class="col-name">Instant cert download</div><div class="check y">YES</div><div class="check us">YES</div></div>
       <div class="vs-row"><div class="col-name">Scenario-driven engine</div><div class="check n">NO</div><div class="check us">YES</div></div>
       <div class="vs-row"><div class="col-name">Daily hazard-perception drill</div><div class="check n">NO</div><div class="check us">YES</div></div>
-      <div class="vs-row"><div class="col-name">Streaks · XP · leagues</div><div class="check n">NO</div><div class="check us">YES</div></div>
+      <div class="vs-row"><div class="col-name">Streaks · XP</div><div class="check n">NO</div><div class="check us">YES</div></div>
       <div class="vs-row"><div class="col-name">Parent dashboard + drive log</div><div class="check n">NO</div><div class="check us">YES</div></div>
       <div class="vs-row"><div class="col-name">Engagement-based (no fake timers)</div><div class="check n">NO</div><div class="check us">YES</div></div>
-      <div class="vs-row"><div class="col-name">Pass Guarantee tier</div><div class="check n">NO</div><div class="check us">YES — $129</div></div>
       <div class="vs-row"><div class="col-name">14-day refund · no auto-renew</div><div class="check n">UNCLEAR</div><div class="check us">YES — written</div></div>
     </div>
   </div>
@@ -315,11 +313,11 @@
     en: {},
     es: {
       'plans.title': 'Elige el curso que realmente necesitas.',
-      'plans.lead': 'Cuatro cursos certificados por TDLR, cuatro precios reales. Sin suscripciones de "asistencia en carretera" que no pediste. Pagas una vez, terminas, recibes tu certificado.',
+      'plans.lead': 'Cuatro cursos alineados con el TDLR, cuatro precios reales. Sin suscripciones de "asistencia en carretera" que no pediste. Pagas una vez, terminas, recibes tu certificado.',
       'sku.teen.tag': 'Adolescente · Con instructor',
       'sku.teen.name': 'Curso para Adolescentes',
-      'sku.teen.who': '14–17 años · 32 horas de instrucción acreditada por TDLR · basado en escenarios reales.',
-      'sku.teen.f1': '42 capítulos · 10 módulos',
+      'sku.teen.who': '14–17 años · supera el mínimo estatal de 24 horas de aula · basado en escenarios reales.',
+      'sku.teen.f1': '54 capítulos · 12 módulos',
       'sku.teen.f2': 'Práctica diaria de percepción de peligros',
       'sku.teen.f3': 'Rachas, XP, tabla de amigos',
       'sku.teen.f4': 'Panel para padres + bitácora',
@@ -327,7 +325,7 @@
       'sku.teen.cta': 'Abrir prototipo →',
       'sku.ptde.tag': 'Adolescente · Enseñado por padres',
       'sku.ptde.name': 'Curso PTDE',
-      'sku.ptde.who': '14–17 años · 32 horas de aula + 44 horas al volante contigo. La opción más económica que TX permite.',
+      'sku.ptde.who': '14–17 años · curso de aula (supera el mínimo estatal de 24 horas) + 44 horas en el carro contigo. La opción más económica que TX permite.',
       'sku.ptde.f1': 'Currículo + kit para padres',
       'sku.ptde.f2': 'Bitácora con totales automáticos de 44 hrs',
       'sku.ptde.f3': 'Lecciones diarias para usar al manejar',
@@ -339,7 +337,7 @@
       'sku.adult.who': '18+ · 6 horas · evita el examen escrito. Requerido si tienes 18–24 y es tu primera licencia.',
       'sku.adult.f1': '6 horas, en una sola sesión',
       'sku.adult.f2': 'Mismo motor de escenarios',
-      'sku.adult.f3': 'Certificado ADE-1317 al instante',
+      'sku.adult.f3': 'Certificado ADE-1317 emitido por el proveedor',
       'sku.adult.f4': 'Voz nativa en EN + ES',
       'sku.adult.f5': '14 días de reembolso',
       'sku.adult.cta': 'Q2 — únete a la lista',
@@ -353,7 +351,7 @@
       'sku.def.f5': '14 días de reembolso',
       'sku.def.cta': 'Q3 — únete a la lista',
       'cmp.title': 'Mismo regulador. Mejor producto.',
-      'cmp.lead': 'A Auto Driving School (TDLR #C3630) cumple lo básico a $29–39. Goodlane iguala cada especificación y entrega lo que ellos no: aprendizaje basado en escenarios, panel para padres, práctica de peligros, rachas, sin cargos sorpresa.'
+      'cmp.lead': 'A Auto Driving School (TDLR #C3630) cumple lo básico a $29–39. Goodlane está hecho con la misma especificación del TDLR (aprobación en proceso) y agrega lo que ellos no: aprendizaje basado en escenarios, panel para padres, práctica de peligros, rachas, sin cargos sorpresa.'
     }
   };
 
