@@ -30,10 +30,10 @@ async function presentQuestion(videoEl, clipId, q) {
     `;
     const optsHtml = q.options.map((o, i) => `
       <button data-idx="${i}" class="opt-btn" style="display:block;width:100%;text-align:left;
-        padding:10px;margin:6px 0;border:1px solid #ccc;border-radius:6px;background:white;cursor:pointer;">${o}</button>
+        padding:10px;margin:6px 0;border:1px solid var(--hairline);border-radius:12px;background:var(--bg-2);color:var(--ink-50);cursor:pointer;">${o}</button>
     `).join('');
     overlay.innerHTML = `
-      <div style="background:#fbfaf6;border-radius:14px;padding:28px;max-width:540px;width:90%;">
+      <div style="background:var(--bg-2);color:var(--ink-50);border-radius:22px;padding:28px;max-width:540px;width:90%;">
         <h3 style="margin:0 0 16px;">${pick('Quick check', 'Repaso rápido')}</h3>
         <p style="font-size:17px;margin:0 0 16px;">${q.prompt}</p>
         <div id="opts">${optsHtml}</div>

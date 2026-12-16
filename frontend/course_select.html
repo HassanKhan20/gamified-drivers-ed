@@ -6,16 +6,16 @@
 <title>Goodlane — Pick your course</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { background: var(--paper-2, #faf6ec); padding: 0; }
+  body { background: var(--bg-1); padding: 0; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 100px; }
 
-  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 7px; }
+  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
   .back:hover { background: var(--bg-3); color: var(--ink-50); }
 
-  h1{ font-family: var(--font-display); font-size: 36px; font-weight: 800; font-style: italic; letter-spacing: -0.025em; color: var(--ink-50); margin: 18px 0 8px; }
+  h1{ font-family: var(--font-display); font-size: 36px; font-weight: 800;  letter-spacing: -0.025em; color: var(--ink-50); margin: 18px 0 8px; }
   .lede { color: var(--ink-500); font-size: 15px; line-height: 1.55; margin: 0 0 28px; max-width: 640px; }
 
   .grid { display: grid; grid-template-columns: 1fr; gap: 14px; }
@@ -28,43 +28,43 @@
     text-decoration: none; color: inherit;
     transition: all 0.18s; overflow: hidden;
   }
-  .course:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -16px rgba(15,17,22,0.18); }
+  .course:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -16px rgba(14,40,26,0.18); }
   .course::before {
     content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 6px;
-    background: repeating-linear-gradient(180deg, #15191f 0 12px, #faf6ec 12px 24px);
+    background: transparent; display: none;
   }
-  .course .eyebrow { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px; }
-  .course h2{ font-family: var(--font-display); font-size: 22px; font-weight: 800; font-style: italic; letter-spacing: -0.02em; margin: 0 0 8px; color: var(--ink-50); }
+  .course .eyebrow { font-family: var(--font-body); font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px; }
+  .course h2{ font-family: var(--font-display); font-size: 22px; font-weight: 800;  letter-spacing: -0.02em; margin: 0 0 8px; color: var(--ink-50); }
   .course p { color: var(--ink-500); font-size: 14px; line-height: 1.5; margin: 0; }
   .course .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
   .course .pill {
     padding: 4px 9px; border-radius: 999px;
     background: var(--bg-3); border: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     letter-spacing: 0.10em; color: var(--ink-300);
   }
   .course .cta {
     margin-top: auto; padding-top: 18px; display: flex; align-items: center; justify-content: space-between;
   }
   .course .cta .arrow {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
+    font-family: var(--font-body); font-size: 11px; font-weight: 700;
     letter-spacing: 0.18em; color: var(--ink-50);
   }
 
   /* Per-course accents */
-  .course.teen      .eyebrow { color: #1e3a8a; }
-  .course.adult     .eyebrow { color: #3b82f6; }
-  .course.defensive .eyebrow { color: #f59e0b; }
-  .course.parent    .eyebrow { color: #fbbf24; }
-  .course.teen      { border-color: #b9e0cf; }
-  .course.adult     { border-color: #b9e0cf; }
+  .course.teen      .eyebrow { color: var(--signal-deep); }
+  .course.adult     .eyebrow { color: var(--signal-soft); }
+  .course.defensive .eyebrow { color: var(--warn); }
+  .course.parent    .eyebrow { color: var(--lp-glow-strong); }
+  .course.teen      { border-color: var(--hairline); }
+  .course.adult     { border-color: var(--hairline); }
   .course.defensive { border-color: #f3d7b1; }
-  .course.parent    { border-color: var(--hairline); background: linear-gradient(135deg, #15191f, #1f242c); color: #faf6ec; }
-  .course.parent .eyebrow { color: #fbbf24; }
-  .course.parent h2 { color: #faf6ec; }
+  .course.parent    { border-color: var(--hairline); background: linear-gradient(135deg, var(--lp-pine-900), var(--lp-pine-700)); color: var(--lp-on-dark); }
+  .course.parent .eyebrow { color: var(--lp-glow-strong); }
+  .course.parent h2 { color: var(--lp-on-dark); }
   .course.parent p { color: rgba(250,246,236,0.78); }
-  .course.parent .pill { background: rgba(250,246,236,0.10); border-color: rgba(250,246,236,0.20); color: #faf6ec; }
-  .course.parent .cta .arrow { color: #fbbf24; }
+  .course.parent .pill { background: rgba(250,246,236,0.10); border-color: rgba(250,246,236,0.20); color: var(--lp-on-dark); }
+  .course.parent .cta .arrow { color: var(--lp-glow-strong); }
 </style>
 </head>
 <body>

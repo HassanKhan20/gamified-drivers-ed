@@ -239,19 +239,33 @@ SECURE_COOKIE = os.environ.get("APEX_SECURE_COOKIE") == "1"
 
 # ---------- DB ----------
 
+DB_BUSY_TIMEOUT_SEC = 5.0
+
+
 def db() -> sqlite3.Connection:
     # 5-second timeout: if another writer holds the lock, wait instead of
     # returning "database is locked" immediately. Combined with WAL mode this
     # raises practical concurrency from ~1 writer at a time to hundreds of
     # readers + 1 writer with no contention, which is what we actually have
     # (heartbeat ticks are tiny writes; everything else is reads).
-    conn = sqlite3.connect(DB_PATH, timeout=5.0, isolation_level=None)
+    conn = sqlite3.connect(DB_PATH, timeout=DB_BUSY_TIMEOUT_SEC, isolation_level=None)
     conn.row_factory = sqlite3.Row
     conn.execute("PRAGMA foreign_keys = ON")
     conn.execute("PRAGMA journal_mode = WAL")     # readers don't block writers
     conn.execute("PRAGMA synchronous = NORMAL")   # safe with WAL, ~3x faster
-    conn.execute("PRAGMA busy_timeout = 5000")    # 5s instead of failing fast
+    conn.execute(f"PRAGMA busy_timeout = {int(DB_BUSY_TIMEOUT_SEC * 1000)}")
     return conn
+
+
+@app.exception_handler(sqlite3.OperationalError)
+async def _db_busy_handler(request: Request, exc: sqlite3.OperationalError):
+    # A load test with 20 simultaneous tick writers occasionally outlasted the
+    # busy timeout. That is transient contention, not a bug: tell the client to
+    # retry (timer.js re-credits pending seconds on any 5xx) rather than 500.
+    if "locked" in str(exc) or "busy" in str(exc):
+        return JSONResponse(status_code=503, content={"detail": "busy_retry"},
+                            headers={"Retry-After": "2"})
+    raise exc
 
 
 def init_db() -> None:

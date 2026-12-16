@@ -7,10 +7,10 @@
 <meta name="description" content="How Goodlane is built to comply with TDLR, ROSCA, and COPPA — and how that's different from the incumbents." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { background: white; }
+  body { background: var(--bg-2); }
   .compliance-frame { max-width: 1080px; margin: 0 auto; padding: 28px 24px 80px; }
   .nav-back { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-500); font-size: 13px; font-weight: 600; margin-bottom: 24px; }
   .nav-back:hover { color: var(--ink-900); }
@@ -24,35 +24,35 @@
   .hero::before { content: ''; position: absolute; top: -60px; right: -60px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(239,43,29,0.2), transparent 70%); }
   .hero h1{ font-family: var(--font-display); font-size: 44px; font-weight: 800; letter-spacing: -0.025em; margin: 0 0 14px; line-height: 1.05; max-width: 720px; }
   .hero p { font-size: 17px; color: var(--ink-700); max-width: 600px; line-height: 1.55; margin: 0; }
-  .hero .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background: white; border: 1px solid #fecaca; font-size: 11px; font-weight: 700; color: var(--racing); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px; }
+  .hero .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background: var(--bg-2); border: 1px solid #fecaca; font-size: 11px; font-weight: 700; color: var(--racing); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px; }
   .hero .pill-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--racing); animation: pulse-dot 2s ease-in-out infinite; }
   @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
 
   .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 36px; }
   .pillar {
-    background: white; border: 1px solid var(--stone-200); border-radius: 16px; padding: 24px;
+    background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; padding: 24px;
     position: relative;
   }
   .pillar-icon {
     width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
     margin-bottom: 16px; color: white;
   }
-  .pillar h3 { font-family: 'Inter', system-ui, sans-serif; font-size: 17px; font-weight: 700; margin: 0 0 8px; }
+  .pillar h3 { font-family: var(--font-body); font-size: 17px; font-weight: 700; margin: 0 0 8px; }
   .pillar p { font-size: 14px; color: var(--ink-500); margin: 0; line-height: 1.55; }
   .pillar-status { display: inline-block; margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
 
   .section-h{ font-family: var(--font-display); font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 6px; }
   .section-sub { color: var(--ink-500); font-size: 15px; margin: 0 0 22px; }
 
-  .deny-list { background: white; border: 1px solid var(--stone-200); border-radius: 16px; padding: 28px; margin-bottom: 36px; }
+  .deny-list { background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; padding: 28px; margin-bottom: 36px; }
   .deny-row { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--stone-200); align-items: flex-start; }
   .deny-row:last-child { border-bottom: none; }
   .deny-cross { width: 28px; height: 28px; border-radius: 8px; background: var(--racing-50); color: var(--racing); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid #fecaca; font-weight: 700; }
-  .deny-content h4 { font-family: 'Inter', system-ui, sans-serif; font-size: 15px; font-weight: 700; margin: 0 0 4px; }
+  .deny-content h4 { font-family: var(--font-body); font-size: 15px; font-weight: 700; margin: 0 0 4px; }
   .deny-content p { font-size: 13px; color: var(--ink-500); margin: 0; line-height: 1.55; }
   .deny-cite { font-size: 11px; color: var(--ink-400); margin-top: 6px; font-weight: 600; }
 
-  .compare-table { background: white; border: 1px solid var(--stone-200); border-radius: 16px; overflow: hidden; margin-bottom: 36px; }
+  .compare-table { background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; overflow: hidden; margin-bottom: 36px; }
   .compare-table table { width: 100%; border-collapse: collapse; font-size: 14px; }
   .compare-table th, .compare-table td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--stone-200); }
   .compare-table th { background: var(--paper-2); font-weight: 700; color: var(--ink-700); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; }

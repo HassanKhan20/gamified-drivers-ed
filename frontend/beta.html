@@ -6,8 +6,8 @@
 <title>Goodlane · Beta features</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
   body { background: var(--bg-1); padding: 0; min-height: 100vh; }
   .wrap { max-width: 900px; margin: 0 auto; padding: 28px 22px 100px; }
@@ -15,32 +15,31 @@
   .back {
     color: var(--ink-500); font-size: 13px; font-weight: 600;
     display: inline-flex; align-items: center; gap: 6px;
-    padding: 6px 10px; border-radius: 7px;
-    font-family: 'Inter', system-ui, sans-serif;
+    padding: 6px 10px; border-radius: 999px;
+    font-family: var(--font-body);
   }
   .back:hover { background: var(--bg-3); color: var(--ink-50); }
   .crumb {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px;
+    font-family: var(--font-body); font-size: 10.5px;
     color: var(--signal-deep); letter-spacing: 0.20em;
     text-transform: uppercase; font-weight: 700; margin-top: 18px;
   }
   h1 {
-    font-family: var(--font-display); font-size: 34px; font-weight: 700; letter-spacing: -0.03em;
+    font-family: var(--font-display); font-size: 34px; font-weight: 800; letter-spacing: -0.03em;
     color: var(--ink-50); margin: 6px 0 12px; line-height: 1.1;
   }
   .lede {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
     font-size: 15.5px; color: var(--ink-500); line-height: 1.55;
     max-width: 600px; margin: 0 0 28px;
   }
 
   /* Warning banner — makes it unmistakable these are optional */
   .beta-banner {
-    background: #fff7e6; border: 1px solid #fde68a;
-    border-left: 3px solid #f59e0b;
-    padding: 14px 18px; border-radius: 8px;
+    background: var(--signal-bg); border: 1px solid var(--hairline);
+    padding: 16px 20px; border-radius: 18px;
     margin-bottom: 32px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
+    font-family: var(--font-body); font-size: 14px;
     color: var(--ink-300); line-height: 1.55;
   }
   .beta-banner strong { color: var(--ink-50); font-weight: 700; }
@@ -54,45 +53,56 @@
   .beta-card {
     display: block;
     background: var(--bg-2); border: 1px solid var(--hairline);
-    border-radius: 12px; padding: 20px 22px;
+    border-radius: 20px; padding: 20px 22px;
     box-shadow: var(--shadow-sm);
     transition: border-color 0.14s, transform 0.14s;
     text-decoration: none; color: inherit;
   }
   .beta-card:hover {
-    border-color: var(--signal); transform: translateY(-1px);
+    border-color: var(--hairline-strong); transform: translateY(-2px);
     box-shadow: var(--shadow);
   }
   .beta-icon {
-    width: 40px; height: 40px; border-radius: 9px;
+    width: 48px; height: 48px; border-radius: 14px;
     background: var(--signal-bg); color: var(--signal-deep);
-    border: 1px solid var(--signal-soft);
+    border: 0;
     display: flex; align-items: center; justify-content: center;
     margin-bottom: 14px;
   }
   .beta-title {
-    font-family: var(--font-display); font-size: 18px; font-weight: 700;
+    font-family: var(--font-display); font-size: 19px; font-weight: 800;
     letter-spacing: -0.02em; color: var(--ink-50); margin-bottom: 6px;
   }
   .beta-desc {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 13.5px;
+    font-family: var(--font-body); font-size: 13.5px;
     color: var(--ink-500); line-height: 1.5; margin-bottom: 12px;
   }
   .beta-cta {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 13px;
+    font-family: var(--font-body); font-size: 13px;
     color: var(--signal-deep); font-weight: 700;
   }
 
   .footer-note {
     margin-top: 40px; padding-top: 20px;
     border-top: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px;
+    font-family: var(--font-body); font-size: 12.5px;
     color: var(--ink-500); line-height: 1.5;
   }
   .footer-note a { color: var(--signal-deep); font-weight: 600; }
 </style>
 </head>
 <body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="dashboard.html" data-en="My course" data-es="Mi curso">My course</a>
+      <a href="beta.html" data-en="Practice" data-es="Práctica" aria-current="page">Practice</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
+  </div>
+</header>
+
 <div class="wrap">
   <a class="back" href="dashboard.html">
     <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
@@ -111,7 +121,7 @@
        data-en="<strong>Beta.</strong> These tools are optional practice. They aren't part of your required course hours and don't affect your certificate. Use them if you want extra practice; skip them if you just want to finish the course."
        data-es="<strong>Beta.</strong> Estas herramientas son práctica opcional. No forman parte de las horas requeridas del curso y no afectan tu certificado. Úsalas si quieres más práctica; sáltalas si solo quieres terminar el curso.">
     <strong>Beta.</strong> These tools are optional practice. They aren't part of your required course hours and don't affect your certificate. Use them if you want extra practice; skip them if you just want to finish the course.
-  </p>
+  </div>
 
   <div class="beta-grid">
 

@@ -6,10 +6,10 @@
 <title>Goodlane — DMV Day Simulator</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { padding: 0; margin: 0; overflow: hidden; background: #cfddea; }
+  body { padding: 0; margin: 0; overflow: hidden; background: var(--bg-1); }
   body::before { display: none; }
   #stage { position: fixed; inset: 0; }
   canvas { display: block; outline: none; }
@@ -21,7 +21,7 @@
     padding: 9px 14px; border-radius: 8px;
     background: rgba(255,255,255,0.94); border: 1px solid var(--hairline);
     backdrop-filter: blur(8px); box-shadow: var(--shadow-sm);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
+    font-family: var(--font-body); font-size: 11px; font-weight: 700;
     color: var(--ink-300); letter-spacing: 0.12em; text-transform: uppercase;
     text-decoration: none; transition: all 0.15s; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
   }
@@ -38,8 +38,8 @@
     border-radius: 10px; padding: 12px 14px; box-shadow: var(--shadow);
     max-width: 320px;
   }
-  .site-card .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.18em; }
-  .site-card .name { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 16px; color: var(--ink-50); margin-top: 4px; letter-spacing: -0.01em; }
+  .site-card .lbl { font-family: var(--font-body); font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.18em; }
+  .site-card .name { font-family: var(--font-body); font-weight: 700; font-size: 16px; color: var(--ink-50); margin-top: 4px; letter-spacing: -0.01em; }
   .site-card .addr { font-size: 11.5px; color: var(--ink-500); margin-top: 2px; }
 
   /* Gate panel — rolling list of gates with status pips */
@@ -49,7 +49,7 @@
     border-radius: 10px; padding: 14px 16px; box-shadow: var(--shadow);
     width: 300px;
   }
-  .gate-panel h4 { margin: 0 0 10px; font-family: 'Inter', system-ui, sans-serif; font-size: 14px; color: var(--ink-50); font-weight: 700; }
+  .gate-panel h4 { margin: 0 0 10px; font-family: var(--font-body); font-size: 14px; color: var(--ink-50); font-weight: 700; }
   .gate-row { display: flex; align-items: center; gap: 10px; padding: 8px 0; border-top: 1px solid var(--hairline); font-size: 13px; color: var(--ink-300); }
   .gate-row:first-of-type { border-top: 0; }
   .gate-row.current { color: var(--signal-deep); font-weight: 600; }
@@ -58,8 +58,8 @@
   .gate-row.current .pip { background: var(--signal); border-color: var(--signal); animation: pulse 1.6s ease-in-out infinite; }
   .gate-row.done .pip { background: var(--signal); border-color: var(--signal); }
   .gate-row.failed .pip { background: var(--danger); border-color: var(--danger); }
-  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(29,78,216,0.4); } 50% { box-shadow: 0 0 0 6px rgba(29,78,216,0); } }
-  .gate-row .points { margin-left: auto; font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; letter-spacing: 0.10em; color: var(--ink-500); }
+  @keyframes pulse { 0%,100% { box-shadow: 0 0 0 0 rgba(46,125,91,0.4); } 50% { box-shadow: 0 0 0 6px rgba(46,125,91,0); } }
+  .gate-row .points { margin-left: auto; font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.10em; color: var(--ink-500); }
 
   /* Bottom HUD: speed + score + objective */
   .hud-bottom {
@@ -71,9 +71,9 @@
     background: rgba(255,255,255,0.95); border: 1px solid var(--hairline); box-shadow: var(--shadow);
     display: flex; gap: 18px; align-items: flex-end;
   }
-  .speed-card .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; letter-spacing: 0.20em; color: var(--ink-700); text-transform: uppercase; }
+  .speed-card .lbl { font-family: var(--font-body); font-size: 10px; letter-spacing: 0.20em; color: var(--ink-700); text-transform: uppercase; }
   .speed-card .val{ font-family: var(--font-display); font-weight: 800; font-size: 44px; line-height: 1; color: var(--ink-50); letter-spacing: -0.04em; }
-  .speed-card .unit { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-500); letter-spacing: 0.16em; }
+  .speed-card .unit { font-family: var(--font-body); font-size: 11px; color: var(--ink-500); letter-spacing: 0.16em; }
 
   .score-card {
     padding: 14px 18px; border-radius: 12px;
@@ -81,18 +81,18 @@
     display: flex; flex-direction: column; gap: 4px; align-items: center;
   }
   .score-card .num{ font-family: var(--font-display); font-weight: 800; font-size: 36px; color: var(--signal-deep); letter-spacing: -0.025em; line-height: 1; }
-  .score-card .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-700); letter-spacing: 0.18em; text-transform: uppercase; }
+  .score-card .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-700); letter-spacing: 0.18em; text-transform: uppercase; }
 
   .objective {
     padding: 14px 18px; border-radius: 12px;
-    background: var(--signal); color: #fff;
+    background: var(--signal); color: var(--on-signal);
     box-shadow: var(--shadow-primary);
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 15px;
+    font-family: var(--font-body); font-weight: 700; font-size: 15px;
     flex: 1; min-width: 280px;
   }
-  .objective .tag { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); margin-bottom: 4px; }
+  .objective .tag { font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.18em; color: rgba(255,255,255,0.85); margin-bottom: 4px; }
 
-  .help { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); padding: 6px 12px; border-radius: 7px; background: rgba(255,255,255,0.92); font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-500); display: none; }
+  .help { position: fixed; bottom: 16px; left: 50%; transform: translateX(-50%); padding: 6px 12px; border-radius: 7px; background: rgba(255,255,255,0.92); font-family: var(--font-body); font-size: 10.5px; color: var(--ink-500); display: none; }
 
   /* Compass arrow pointing at current gate */
   .compass {
@@ -101,12 +101,12 @@
     border-radius: 999px; padding: 8px 14px;
     box-shadow: var(--shadow);
     display: none; align-items: center; gap: 10px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.10em; color: var(--ink-300);
+    font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.10em; color: var(--ink-300);
   }
   .compass.show { display: inline-flex; }
   .compass .arrow {
     width: 22px; height: 22px; border-radius: 50%;
-    background: var(--signal); color: #fff;
+    background: var(--signal); color: var(--on-signal);
     display: flex; align-items: center; justify-content: center;
     transform: rotate(0deg); transition: transform 0.18s ease;
   }
@@ -118,24 +118,24 @@
   .eval-mask.show { display: flex; }
   .eval-card {
     max-width: 540px; width: 100%; padding: 28px 24px;
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px;
+    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px;
     box-shadow: var(--shadow-lg);
   }
   .eval-card .stamp {
-    display: inline-block; font-family: 'Inter', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.16em; padding: 4px 10px; border-radius: 6px;
+    display: inline-block; font-family: var(--font-body); font-size: 11px; letter-spacing: 0.16em; padding: 4px 10px; border-radius: 6px;
   }
-  .eval-card .stamp.pass { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid rgba(29,78,216,0.3); }
+  .eval-card .stamp.pass { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid rgba(46,125,91,0.3); }
   .eval-card .stamp.fail { background: #fce8e8; color: var(--danger); border: 1px solid #f5c6c6; }
   .eval-card h2{ font-family: var(--font-display); font-size: 26px; font-weight: 800; margin: 12px 0 4px; color: var(--ink-50); letter-spacing: -0.02em; }
   .eval-card p { color: var(--ink-500); margin: 0 0 14px; }
   .eval-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin: 14px 0 18px; }
   .eval-item { padding: 10px 12px; background: var(--bg-3); border-radius: 8px; border: 1px solid var(--hairline); font-size: 13px; display: flex; justify-content: space-between; align-items: center; }
-  .eval-item.pass { border-color: rgba(29,78,216,0.3); background: var(--signal-bg); color: var(--signal-deep); }
+  .eval-item.pass { border-color: rgba(46,125,91,0.3); background: var(--signal-bg); color: var(--signal-deep); }
   .eval-item.fail { border-color: rgba(185,28,28,0.3); background: #fce8e8; color: var(--danger); }
 
   #boot { position: fixed; inset: 0; background: var(--bg-1); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 200; gap: 14px; }
   #boot .ring { width: 50px; height: 50px; border: 3px solid var(--hairline); border-top-color: var(--signal); border-radius: 50%; animation: spin 0.9s linear infinite; }
-  #boot .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal-deep); letter-spacing: 0.20em; }
+  #boot .lbl { font-family: var(--font-body); font-size: 11px; color: var(--signal-deep); letter-spacing: 0.20em; }
   @keyframes spin { to { transform: rotate(360deg); } }
 </style>
 </head>
@@ -635,7 +635,7 @@
       const cls = r.status === 'pass' ? 'pass' : (r.status === 'partial' ? '' : 'fail');
       return `<div class="eval-item ${cls}">
         <span>${r.label}</span>
-        <span style="font-family: 'Inter', system-ui, sans-serif; font-size: 11px;">${r.deduction === 0 ? '✓ 0 pts' : '−' + r.deduction + ' pts'}</span>
+        <span style="font-family: var(--font-body); font-size: 11px;">${r.deduction === 0 ? '✓ 0 pts' : '−' + r.deduction + ' pts'}</span>
       </div>`;
     }).join('');
     document.getElementById('evalMask').classList.add('show');

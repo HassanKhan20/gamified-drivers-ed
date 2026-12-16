@@ -11,14 +11,14 @@
 - Backend: FastAPI + SQLite (WAL mode), Python 3.10+. Tests via pytest.
 - Frontend: vanilla HTML + vanilla CSS + vanilla JS. Three.js for the drive
   simulator (via importmap, no build). No React, no Tailwind, no bundler.
-- Fonts: Fraunces (display) + Inter (body). Loaded from Google Fonts.
-- Palette: Goodlane blue (`#1d4ed8`) + amber (`#f59e0b`) + neutral ink scale.
+- Font: Manrope for everything (landing + app). Loaded from Google Fonts.
+- Palette: eco — pine ink (`#173828`), leaf-sage CTAs (`#57b48c`), white background. Matches the logo.
 
 ## Non-negotiable rules
 
 1. **Don't introduce a framework.** No React, Vue, Tailwind, shadcn/ui, or
    bundler. This is a deliberate constraint. See `DESIGN.md` §1.
-2. **Don't add a third typeface.** Fraunces + Inter, forever. See `DESIGN.md` §2.
+2. **Don't add another typeface.** Manrope only. See `DESIGN.md` §2.
 3. **Don't hardcode colors.** Use tokens from `frontend/styles/app.css`. See `DESIGN.md` §3.
 4. **Don't add colored top-border stripes on cards.** See `DESIGN.md` §5.
 5. **Don't break bilingual support.** Every new user-visible string needs
@@ -29,7 +29,7 @@
 
 ## Working conventions
 
-- **Backend edits** must not break `pytest` (currently 93/93). Run
+- **Backend edits** must not break `pytest` (currently 94/94). Run
   `PYTHONIOENCODING=utf-8 python -m pytest backend/tests/ -q` before claiming done.
 - **Frontend edits** must keep the server responding — hit
   `http://127.0.0.1:8000/api/health` after any change to backend routing.

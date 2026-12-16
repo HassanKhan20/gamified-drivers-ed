@@ -3,710 +3,474 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Texas Drivers Ed for teens, parent-taught, $29</title>
-<meta name="description" content="Texas parent-taught driver education, built to TDLR's Program of Instruction (approval in progress). A full course that exceeds the state's 24-hour classroom minimum, written to read. Bilingual EN + ES. Read a chapter, answer the quiz, move on. Optional practice tools available. One-time $29." />
+<title>Goodlane — Texas driver's ed for $29</title>
+<meta name="description" content="Texas parent-taught driver education for $29, one time. The full online classroom course, at your own pace, in English and Spanish." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<!-- Icons: Lucide (lucide.dev, ISC license), inlined. Photos: CC0, see img/CREDITS.md -->
 <style>
-  :root {
-    --bg-1: #ffffff; --bg-2: #ffffff; --bg-3: #f6f7f8;
-    --hairline: #e5e7eb; --hairline-strong: #d1d5db;
-    --ink-50: #0f1419; --ink-100: #1a202c; --ink-300: #374151;
-    --ink-500: #6b7280; --ink-700: #4b5563;
-    --signal: #1d4ed8; --signal-soft: #3b82f6; --signal-deep: #1e3a8a;
-    --signal-bg: #dbeafe; --signal-glow: rgba(29,78,216,0.20);
-    --amber: #f59e0b; --amber-bg: #fef3c7;
-    --danger: #b91c1c;
-    --shadow-sm: 0 1px 2px rgba(15,17,22,0.04);
-    --shadow:    0 4px 14px rgba(15,17,22,0.05);
-    --shadow-lg: 0 18px 44px -16px rgba(15,17,22,0.12);
-    --shadow-primary: 0 12px 26px -10px rgba(29,78,216,0.30);
-  }
-  * { box-sizing: border-box; margin: 0; padding: 0; }
+  *, *::before, *::after { box-sizing: border-box; }
   html { scroll-behavior: smooth; }
+  section[id] { scroll-margin-top: 72px; }
   body {
-    font-family: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-    color: var(--ink-100);
-    background: #ffffff;
-    -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
-    line-height: 1.55;
+    margin: 0;
+    font-family: 'Manrope', system-ui, sans-serif;
+    color: var(--lp-text);
+    background: var(--lp-ground);
+    -webkit-font-smoothing: antialiased;
   }
-  a { color: inherit; text-decoration: none; }
-  img, svg { display: block; max-width: 100%; }
-  .container { max-width: 1140px; margin: 0 auto; padding: 0 22px; }
-  .font-display {
-    font-family: 'Inter', -apple-system, system-ui, sans-serif;
-    letter-spacing: -0.03em; line-height: 1.05;
-  }
-  .mono { font-family: 'Inter', -apple-system, system-ui, sans-serif; letter-spacing: 0.12em; font-weight: 700; text-transform: uppercase; }
+  a { color: inherit; }
+  h1, h2, h3, h4 { font-family: inherit; color: var(--lp-pine-ink); }
+  img { display: block; max-width: 100%; }
+  .wrap { max-width: 1200px; margin: 0 auto; padding: 0 32px; }
+  .ic { width: 20px; height: 20px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; flex: 0 0 auto; }
 
-  /* ---------- NAV ---------- */
-  .nav {
-    position: sticky; top: 0; z-index: 50;
-    background: rgba(251,250,246,0.86);
-    backdrop-filter: saturate(140%) blur(12px);
-    border-bottom: 1px solid var(--hairline);
+  /* ---------- buttons ---------- */
+  .btn-go {
+    display: inline-flex; align-items: center; gap: 12px;
+    background: var(--lp-emerald); color: var(--lp-emerald-ink);
+    font-weight: 700; font-size: 16px; text-decoration: none;
+    padding: 8px 8px 8px 24px; border-radius: 999px;
+    box-shadow: var(--lp-shadow-sm);
+    transition: background .15s ease, transform .15s ease;
   }
-  .nav-inner { display: flex; align-items: center; justify-content: space-between; padding: 14px 0; }
-  .brand { display: inline-flex; align-items: center; gap: 10px; }
-  .brand-mark {
-    width: 32px; height: 32px; border-radius: 9px;
-    background: #ffffff; border: 1px solid var(--hairline);
-    display: flex; align-items: center; justify-content: center;
-    box-shadow: var(--shadow-sm);
-  }
-  .brand-mark svg { width: 22px; height: 22px; }
-  .brand-text { font-family: 'Inter'; font-weight: 800; font-size: 18px; letter-spacing: -0.025em; color: var(--ink-50); }
-  .nav-links { display: flex; align-items: center; gap: 28px; }
-  .nav-links a { font-size: 14px; color: var(--ink-300); font-weight: 500; }
-  .nav-links a:hover { color: var(--signal-deep); }
-  .nav-cta { display: flex; align-items: center; gap: 10px; }
-  .nav-cta .signin { font-size: 14px; color: var(--ink-300); font-weight: 600; padding: 8px 14px; border-radius: 8px; }
-  .nav-cta .signin:hover { background: var(--bg-3); color: var(--ink-50); }
-  .btn {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 10px 18px; border-radius: 9px; border: 0;
-    font-family: 'Inter'; font-weight: 700; font-size: 14.5px; cursor: pointer;
-    transition: transform 0.12s, box-shadow 0.12s, background 0.12s;
-  }
-  .btn-primary { background: var(--signal); color: #fff; box-shadow: var(--shadow-primary); }
-  .btn-primary:hover { background: var(--signal-deep); transform: translateY(-1px); }
-  .btn-secondary { background: var(--bg-2); color: var(--ink-50); border: 1px solid var(--hairline-strong); }
-  .btn-secondary:hover { background: var(--bg-3); }
-  .btn-lg { padding: 14px 26px; font-size: 16px; border-radius: 10px; }
+  .btn-go:hover { background: var(--lp-emerald-hover); transform: translateY(-1px); }
+  .btn-go .arrow { width: 36px; height: 36px; border-radius: 50%; background: var(--lp-pine); color: var(--lp-on-dark); display: grid; place-items: center; }
+  .btn-go .arrow .ic { width: 17px; height: 17px; stroke-width: 2.4; }
+  .btn-go.sm { font-size: 14px; padding: 6px 6px 6px 18px; gap: 10px; }
+  .btn-go.sm .arrow { width: 28px; height: 28px; }
+  .btn-go.sm .arrow .ic { width: 14px; height: 14px; }
+  .btn-text { font-weight: 700; font-size: 16px; color: var(--lp-pine); text-decoration: none; padding: 12px 6px; border-bottom: 2px solid transparent; }
+  .btn-text:hover { border-bottom-color: var(--lp-emerald); }
 
-  /* Mobile hamburger — hidden on desktop, replaces nav-links on narrow */
-  .nav-hamburger {
-    display: none; background: transparent; border: 0;
-    padding: 8px; border-radius: 8px; cursor: pointer;
-    color: var(--ink-300);
-  }
-  .nav-hamburger:hover { background: var(--bg-3); color: var(--ink-50); }
-  .nav-hamburger svg { display: block; }
-  .nav-mobile-panel {
-    display: none; position: absolute; top: 100%; left: 0; right: 0;
-    background: var(--bg-2); border-bottom: 1px solid var(--hairline);
-    box-shadow: var(--shadow-sm); padding: 12px 22px 16px;
-  }
-  .nav-mobile-panel.open { display: block; }
-  .nav-mobile-panel a {
-    display: block; padding: 12px 4px; font-size: 15px; color: var(--ink-300);
-    font-weight: 500; border-bottom: 1px solid var(--hairline);
-  }
-  .nav-mobile-panel a:last-child { border-bottom: 0; }
-  @media (max-width: 760px) {
-    .nav-links { display: none; }
-    .nav-hamburger { display: inline-flex; align-items: center; }
-    .nav-cta .signin { display: none; }
-  }
+  /* ---------- nav ---------- */
+  .nav { position: sticky; top: 0; z-index: 50; background: var(--lp-card-glass); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--lp-line); }
+  .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 72px; }
+  .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: var(--lp-pine); font-weight: 800; font-size: 20px; letter-spacing: -0.01em; }
+  .brand-logo { display: block; height: 34px; width: auto; }
+  footer .brand-logo { height: 30px; }
+  .nav-links { display: flex; gap: 34px; }
+  .nav-links a { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--lp-text); }
+  .nav-links a:hover { color: var(--lp-pine); }
+  .nav-right { display: flex; align-items: center; gap: 18px; }
+  .nav-right .signin { font-size: 14px; font-weight: 700; text-decoration: none; color: var(--lp-pine); }
+  .lang-btn { font: inherit; font-size: 13px; font-weight: 700; color: var(--lp-pine); background: transparent; border: 1px solid var(--lp-line); border-radius: 999px; padding: 6px 12px; cursor: pointer; }
+  .lang-btn:hover { background: var(--lp-ground-2); }
 
-  /* ---------- Sticky bottom CTA (appears after scrolling past hero) ---------- */
-  .sticky-cta {
-    position: fixed; left: 0; right: 0; bottom: 0; z-index: 40;
-    background: var(--bg-2); border-top: 1px solid var(--hairline);
-    box-shadow: 0 -8px 20px -12px rgba(15,17,22,0.12);
-    padding: 12px 22px;
-    display: flex; align-items: center; justify-content: space-between; gap: 16px;
-    transform: translateY(110%); transition: transform 0.28s cubic-bezier(0.16,1,0.3,1);
-  }
-  .sticky-cta.show { transform: translateY(0); }
-  .sticky-cta .msg { font-size: 13.5px; color: var(--ink-300); font-weight: 500; }
-  .sticky-cta .msg b { color: var(--ink-50); font-weight: 700; }
-  .sticky-cta .btn { padding: 11px 20px; font-size: 14px; white-space: nowrap; }
-  @media (max-width: 560px) {
-    .sticky-cta .msg { display: none; }
-    .sticky-cta { justify-content: center; }
-  }
+  /* ---------- hero (full-bleed photo) ---------- */
+  .hero { position: relative; overflow: hidden; display: flex; align-items: center; min-height: min(780px, calc(100vh - 72px)); background: var(--lp-pine-900); }
+  .hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 62% 45%; }
+  .hero::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, var(--lp-scrim) 0%, var(--lp-scrim) 34%, var(--lp-scrim-fade) 78%); }
+  .hero-inner { position: relative; z-index: 2; width: 100%; display: grid; grid-template-columns: 1fr; align-items: end; gap: 48px; padding: 96px 32px; }
+  .hero h1 { margin: 0 0 40px; font-weight: 600; text-transform: uppercase; font-size: clamp(44px, 6.2vw, 86px); line-height: 0.98; letter-spacing: -0.035em; color: var(--lp-on-dark); }
+  .hero h1 .l3 { display: block; }
+  .hero h1 .price { color: var(--lp-emerald); }
+  .hero-cta { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
+  .hero .btn-text { color: var(--lp-on-dark); }
 
-  /* ---------- Risk-reversal band (below hero) ---------- */
-  .reversal-band {
-    background: var(--bg-3); border-top: 1px solid var(--hairline);
-    border-bottom: 1px solid var(--hairline);
-  }
-  .reversal-inner {
-    display: flex; gap: 34px; align-items: center; justify-content: center; flex-wrap: wrap;
-    padding: 18px 22px; color: var(--ink-300); font-size: 13.5px;
-  }
-  .reversal-inner span {
-    display: inline-flex; align-items: center; gap: 8px; font-weight: 500;
-  }
-  .reversal-inner svg { color: var(--signal); width: 16px; height: 16px; flex-shrink: 0; }
-  .reversal-inner b { color: var(--ink-50); font-weight: 700; }
+  /* ---------- shared ---------- */
+  .section { padding: 120px 0; }
+  .h2 { margin: 0; font-weight: 700; font-size: clamp(32px, 3.8vw, 52px); line-height: 1.05; letter-spacing: -0.035em; color: var(--lp-pine-ink); }
 
-  /* ---------- Credibility micro-strip (under hero CTA row) ---------- */
-  .cred-strip {
-    margin-top: 14px; display: flex; align-items: center; gap: 14px; flex-wrap: wrap;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12px; color: var(--ink-500);
-  }
-  .cred-strip .dot {
-    width: 4px; height: 4px; border-radius: 50%; background: var(--ink-700);
-  }
-  .cred-strip strong { color: var(--ink-50); font-weight: 700; }
+  /* ---------- leaf sprigs (decorative, fade into the ground) ---------- */
+  .section { position: relative; overflow-x: clip; }
+  .section > .wrap { position: relative; z-index: 1; }
+  .deco { position: absolute; z-index: 0; width: 280px; height: 580px; color: var(--lp-emerald); pointer-events: none;
+          opacity: .75; transition: opacity 1.4s ease, transform 1.4s cubic-bezier(.2,.7,.2,1); }
+  .deco svg { display: block; width: 100%; height: 100%; overflow: visible; }
+  .deco.right { right: 0; -webkit-mask-image: linear-gradient(270deg, #000 30%, transparent 100%); mask-image: linear-gradient(270deg, #000 30%, transparent 100%); }
+  .deco.left  { left: 0;  -webkit-mask-image: linear-gradient(90deg, #000 30%, transparent 100%);  mask-image: linear-gradient(90deg, #000 30%, transparent 100%); }
+  .deco.left svg { transform: scaleX(-1); }
+  .deco-anim .deco:not(.in) { opacity: 0; }
+  .deco-anim .deco.right:not(.in) { transform: translateX(40px) rotate(4deg); }
+  .deco-anim .deco.left:not(.in)  { transform: translateX(-40px) rotate(-4deg); }
 
-  /* ---------- HERO ---------- */
-  .hero { position: relative; overflow: hidden; padding: 64px 0 80px; }
-  .hero::before {
-    content: ''; position: absolute; inset: 0;
-    background:
-      radial-gradient(900px 480px at 90% -10%, rgba(29,78,216,0.10), transparent 65%),
-      radial-gradient(700px 420px at -10% 30%, rgba(245,158,11,0.06), transparent 60%);
-    pointer-events: none;
-  }
-  .hero-inner { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center; position: relative; }
-  @media (max-width: 940px) { .hero-inner { grid-template-columns: 1fr; gap: 36px; } }
+  /* ---------- price ---------- */
+  .price-grid { display: grid; grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: start; }
+  .big-price { margin: 36px 0 32px; display: flex; align-items: baseline; gap: 16px; }
+  .big-price b { font-size: clamp(88px, 11vw, 148px); font-weight: 700; letter-spacing: -0.06em; line-height: 0.85; color: var(--lp-pine); }
+  .big-price span { font-size: 20px; font-weight: 700; color: var(--lp-pine-ink); }
+  .includes-title { margin: 8px 0 20px; font-size: 22px; font-weight: 800; letter-spacing: -0.015em; color: var(--lp-pine-ink); }
+  .includes { margin: 0; padding-left: 22px; }
+  .includes li { margin: 0 0 14px; padding-left: 6px; font-size: 19px; font-weight: 500; line-height: 1.5; color: var(--lp-pine-ink); }
+  .includes li::marker { color: var(--lp-emerald); }
+  .others { margin: 36px 0 0; font-size: 19px; font-weight: 500; line-height: 1.5; color: var(--lp-pine-ink); }
+  .others b { font-weight: 800; color: var(--lp-pine); }
 
-  .eyebrow {
-    display: inline-flex; align-items: center; gap: 8px;
-    padding: 6px 12px; border-radius: 999px;
-    background: var(--signal-bg); color: var(--signal-deep);
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 11px;
-    letter-spacing: 0.16em; text-transform: uppercase;
-    margin-bottom: 18px;
-  }
-  .hero h1 {
-    font-family: 'Inter', -apple-system, system-ui, sans-serif;
-    font-weight: 700;
-    font-size: clamp(40px, 5.4vw, 62px);
-    line-height: 1.02; letter-spacing: -0.038em; color: var(--ink-50);
-    margin-bottom: 20px;
-  }
-  .hero h1 em { font-style: italic; font-weight: 600; }
-  .hero h1 em.accent { color: var(--signal-deep); }
-  .hero h1 .accent { color: var(--signal-deep); }
-  .hero .lede { font-size: 17.5px; color: var(--ink-300); margin-bottom: 28px; max-width: 540px; }
-  .hero-cta-row { display: flex; gap: 12px; flex-wrap: wrap; align-items: center; }
-  .price-pill {
-    display: inline-flex; align-items: baseline; gap: 6px;
-    padding: 6px 12px; border-radius: 8px; background: var(--bg-2);
-    border: 1px solid var(--hairline-strong); font-family: 'Inter', system-ui, sans-serif;
-    font-size: 12px; color: var(--ink-300); letter-spacing: 0.08em;
-  }
-  .price-pill b { font-family: 'Inter'; color: var(--ink-50); font-size: 14px; letter-spacing: 0; }
+  /* ---------- how it works ---------- */
+  .how { position: relative; background: linear-gradient(180deg, var(--lp-ground) 0%, var(--lp-ground-2) 100%); overflow: hidden; }
+  .how .h2 { text-align: center; margin-bottom: 56px; }
+  .ring { position: absolute; left: 50%; top: 58%; width: 760px; height: 760px; transform: translate(-50%, -50%); border-radius: 50%; border: 2px dashed var(--lp-glow-strong); opacity: .75; pointer-events: none; }
+  .ring::before { content: ''; position: absolute; inset: 70px; border-radius: 50%; border: 1px solid var(--lp-glow); }
+  .steps { position: relative; display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; padding-bottom: 72px; }
+  .step { background: var(--lp-emerald); color: var(--lp-emerald-ink); border-radius: 22px; padding: 28px; min-height: 260px; display: flex; flex-direction: column; box-shadow: var(--lp-shadow); }
+  .step:nth-child(2) { transform: translateY(36px); }
+  .step:nth-child(3) { transform: translateY(72px); }
+  .step-top { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: auto; }
+  .step-ic { width: 52px; height: 52px; border-radius: 14px; background: var(--lp-card); color: var(--lp-pine); display: grid; place-items: center; }
+  .step-ic .ic { width: 24px; height: 24px; }
+  .step-num { font-size: 34px; font-weight: 700; letter-spacing: -0.03em; }
+  .step h3 { color: var(--lp-emerald-ink); margin: 40px 0 10px; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.2; }
+  .step p { margin: 0; font-size: 16px; font-weight: 600; line-height: 1.5; }
 
-  .trust-strip {
-    margin-top: 28px; display: flex; gap: 22px; flex-wrap: wrap; align-items: center;
-    color: var(--ink-500); font-size: 12.5px; font-weight: 500;
-  }
-  .trust-strip span { display: inline-flex; align-items: center; gap: 6px; }
-  .trust-strip svg { width: 14px; height: 14px; color: var(--signal); }
+  /* ---------- practice ---------- */
+  .practice-grid { display: grid; grid-template-columns: 1.2fr 1fr; gap: 64px; align-items: start; margin-top: 56px; }
+  .sim { position: sticky; top: 104px; border-radius: 22px; overflow: hidden; box-shadow: var(--lp-shadow); }
+  .sim img { width: 100%; height: auto; }
+  .plist { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--lp-line); }
+  .plist li { padding: 24px 0; border-bottom: 1px solid var(--lp-line); }
+  .plist h3 { margin: 0 0 6px; font-size: 20px; font-weight: 800; letter-spacing: -0.015em; display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+  .plist p { margin: 0; font-size: 16px; line-height: 1.55; color: var(--lp-text); }
 
-  /* Hero visual — a fake "course card" stack */
-  .hero-art { position: relative; min-height: 420px; }
-  .stack-card {
-    position: absolute; background: var(--bg-2); border: 1px solid var(--hairline);
-    border-radius: 16px; box-shadow: var(--shadow-lg);
-    padding: 18px;
-  }
-  .stack-card.lesson {
-    top: 0; left: 0; right: 26%;
-  }
-  .stack-card.sim {
-    bottom: 20px; right: 0; width: 56%;
-  }
-  .stack-card.badge {
-    top: 36%; right: 38%; padding: 14px 16px;
-    background: linear-gradient(135deg, #1d4ed8, #3b82f6); color: #fff;
-    transform: rotate(-3deg);
-  }
-  .stack-card h4 { font-family: 'Inter'; font-weight: 700; font-size: 14px; margin-bottom: 4px; color: var(--ink-50); }
-  .stack-card .crumb { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; letter-spacing: 0.18em; color: var(--ink-500); text-transform: uppercase; }
-  .stack-card.lesson .crumb { color: var(--signal-deep); }
-  .stack-card .preview { margin-top: 10px; height: 6px; border-radius: 3px; background: var(--bg-3); overflow: hidden; }
-  .stack-card .preview .fill { height: 100%; width: 62%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 3px; }
-  .stack-card .lesson-body { display: flex; gap: 8px; margin-top: 12px; }
-  .stack-card .lesson-body span { padding: 3px 8px; border-radius: 6px; background: var(--bg-3); font-size: 10.5px; font-weight: 600; color: var(--ink-500); }
-  .stack-card.sim .sim-stage {
-    height: 110px; border-radius: 8px; margin-top: 10px;
-    background:
-      linear-gradient(180deg, #cbe0d6 0%, #1f3e35 100%);
-    position: relative; overflow: hidden;
-  }
-  .stack-card.sim .sim-road {
-    position: absolute; bottom: 0; left: 50%; transform: translateX(-50%);
-    width: 70%; height: 60%;
-    background: linear-gradient(180deg, #2a3138 0%, #15181b 100%);
-    clip-path: polygon(35% 0, 65% 0, 100% 100%, 0 100%);
-  }
-  .stack-card.sim .sim-line {
-    position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%);
-    width: 4px; height: 50%; background: repeating-linear-gradient(180deg, #fbbf24 0 14px, transparent 14px 28px);
-  }
-  .stack-card.badge .b-title { font-family: 'Inter'; font-weight: 800; font-size: 13px; letter-spacing: 0.04em; }
-  .stack-card.badge .b-num { font-family: 'Inter'; font-weight: 800; font-size: 28px; line-height: 1; }
-  .stack-card.badge .b-sub { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; letter-spacing: 0.18em; opacity: 0.85; margin-top: 2px; }
-
-  @media (max-width: 940px) {
-    .hero-art { min-height: 360px; }
-  }
-
-  /* ---------- LOGO STRIP ---------- */
-  .logos {
-    border-top: 1px solid var(--hairline); border-bottom: 1px solid var(--hairline);
-    background: var(--bg-2);
-  }
-  .logos-inner { padding: 18px 0; display: flex; gap: 36px; flex-wrap: wrap; justify-content: center; align-items: center; }
-  .logo-item { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.14em; color: var(--ink-500); text-transform: uppercase; }
-  .logo-item b { color: var(--signal-deep); }
-
-  /* ---------- SECTION SHELL ---------- */
-  .section { padding: 86px 0; position: relative; }
-  .section + .section { border-top: 1px solid var(--hairline); }
-  .section-head { max-width: 720px; margin: 0 auto 44px; text-align: center; }
-  .section-eyebrow {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
-    letter-spacing: 0.20em; text-transform: uppercase; color: var(--signal-deep);
-    margin-bottom: 10px;
-  }
-  .section-head h2 {
-    font-family: 'Inter', -apple-system, system-ui, sans-serif;
-    font-weight: 700;
-    font-size: clamp(30px, 3.6vw, 42px);
-    line-height: 1.1; letter-spacing: -0.03em; color: var(--ink-50);
-    margin-bottom: 12px;
-  }
-  .section-head p { font-size: 16.5px; color: var(--ink-500); }
-
-  /* ---------- HOW IT WORKS ---------- */
-  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
-  @media (max-width: 860px) { .steps { grid-template-columns: 1fr; } }
-  .step {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 16px;
-    padding: 28px 24px; box-shadow: var(--shadow-sm); position: relative;
-  }
-  .step-num {
-    width: 36px; height: 36px; border-radius: 10px;
-    background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft);
-    display: flex; align-items: center; justify-content: center;
-    font-family: 'Inter'; font-weight: 800; font-size: 15px;
-    margin-bottom: 14px;
-  }
-  .step h3 { font-family: 'Inter', -apple-system, system-ui, sans-serif; font-weight: 700; font-size: 20px; color: var(--ink-50); margin-bottom: 6px; letter-spacing: -0.02em; }
-  .step p { font-size: 14.5px; color: var(--ink-500); }
-
-  /* ---------- FEATURES ---------- */
-  .features { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-  @media (max-width: 860px) { .features { grid-template-columns: 1fr 1fr; } }
-  @media (max-width: 560px) { .features { grid-template-columns: 1fr; } }
-  .feature {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px;
-    padding: 22px; box-shadow: var(--shadow-sm);
-  }
-  .feature-ic {
-    width: 38px; height: 38px; border-radius: 9px;
-    background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft);
-    display: flex; align-items: center; justify-content: center; margin-bottom: 12px;
-  }
-  .feature h4 { font-family: 'Inter'; font-weight: 700; font-size: 16px; color: var(--ink-50); margin-bottom: 4px; }
-  .feature p { font-size: 13.5px; color: var(--ink-500); }
-
-  /* ---------- BILINGUAL ---------- */
-  .bilingual {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px;
-    padding: 36px 36px 32px; box-shadow: var(--shadow);
-    display: grid; grid-template-columns: 1fr 1fr; gap: 36px;
-  }
-  @media (max-width: 760px) { .bilingual { grid-template-columns: 1fr; padding: 28px 24px; } }
-  .bi-col h3 { font-family: 'Inter', -apple-system, system-ui, sans-serif; font-weight: 700; font-size: 24px; letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 6px; }
-  .bi-col .flag {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
-    letter-spacing: 0.20em; text-transform: uppercase; color: var(--signal-deep); margin-bottom: 8px;
-  }
-  .bi-col p { color: var(--ink-500); font-size: 14.5px; }
-
-  /* ---------- COMPARE ---------- */
-  .compare-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
-  .compare {
-    width: 100%; border-collapse: collapse;
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px;
-    overflow: hidden;
-  }
-  .compare th, .compare td { padding: 14px 16px; border-bottom: 1px solid var(--hairline); font-size: 14px; text-align: left; }
-  .compare th { background: var(--bg-3); font-family: 'Inter'; font-weight: 700; color: var(--ink-50); font-size: 13.5px; }
-  .compare th.col-us { color: var(--signal-deep); background: var(--signal-bg); }
-  .compare td.cell-us { background: rgba(231,245,239,0.5); font-weight: 600; color: var(--ink-50); }
-  .compare td.cell-y { color: var(--signal-deep); font-weight: 700; }
-  .compare td.cell-n { color: var(--ink-500); }
-  .compare tr:last-child td { border-bottom: 0; }
-
-  /* ---------- FAQ ---------- */
-  .faq { max-width: 760px; margin: 0 auto; display: flex; flex-direction: column; gap: 10px; }
-  .qa {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 12px;
-    padding: 18px 22px; transition: border-color 0.15s, box-shadow 0.15s;
-  }
-  .qa[open] { border-color: var(--signal-soft); box-shadow: var(--shadow-sm); }
-  .qa summary { cursor: pointer; font-family: 'Inter'; font-weight: 700; font-size: 16px; color: var(--ink-50); list-style: none; display: flex; justify-content: space-between; align-items: center; gap: 18px; }
+  /* ---------- faq ---------- */
+  .faq-grid { display: grid; grid-template-columns: 0.8fr 1.2fr; gap: 72px; align-items: start; }
+  .faq { border-top: 1px solid var(--lp-line); }
+  .qa { border-bottom: 1px solid var(--lp-line); }
+  .qa summary { cursor: pointer; list-style: none; padding: 24px 0; font-size: 19px; font-weight: 700; color: var(--lp-pine-ink); display: flex; justify-content: space-between; align-items: center; gap: 16px; }
   .qa summary::-webkit-details-marker { display: none; }
-  .qa summary::after { content: '+'; font-family: 'Inter'; font-weight: 700; font-size: 22px; color: var(--signal-deep); line-height: 1; }
-  .qa[open] summary::after { content: '−'; }
-  .qa p { margin-top: 10px; color: var(--ink-500); font-size: 14.5px; line-height: 1.6; }
+  .qa summary .ic { color: var(--lp-pine); transition: transform .2s ease; }
+  .qa[open] summary .ic { transform: rotate(45deg); }
+  .qa p { margin: 0 0 24px; font-size: 16px; line-height: 1.65; color: var(--lp-text); max-width: 640px; }
+  .qa a { color: var(--lp-pine); font-weight: 700; }
 
-  /* ---------- FINAL CTA ---------- */
-  .final-cta {
-    margin: 60px auto; max-width: 920px;
-    background: linear-gradient(135deg, var(--signal-deep) 0%, var(--signal) 100%);
-    color: #fff; border-radius: 22px; padding: 48px 40px;
-    box-shadow: var(--shadow-lg); text-align: center;
-    position: relative; overflow: hidden;
-  }
-  .final-cta::before {
-    content: ''; position: absolute; top: -40%; right: -10%; width: 380px; height: 380px;
-    background: radial-gradient(circle, rgba(255,255,255,0.10), transparent 60%); pointer-events: none;
-  }
-  .final-cta h2 { font-family: 'Inter', -apple-system, system-ui, sans-serif; font-weight: 700; font-size: clamp(28px, 3.2vw, 38px); letter-spacing: -0.03em; line-height: 1.1; margin-bottom: 10px; }
-  .final-cta p { font-size: 16px; opacity: 0.92; margin-bottom: 22px; }
-  .final-cta .btn-primary { background: #fff; color: var(--signal-deep); }
-  .final-cta .btn-primary:hover { background: var(--bg-3); }
+  /* ---------- final (photo banner) ---------- */
+  .final { padding: 0 0 120px; }
+  .banner { position: relative; border-radius: 28px; overflow: hidden; min-height: 420px; display: flex; align-items: center; }
+  .banner img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 40%; }
+  .banner::before { content: ''; position: absolute; inset: 0; z-index: 1; background: linear-gradient(90deg, var(--lp-scrim) 0%, var(--lp-scrim) 32%, var(--lp-scrim-fade) 72%); }
+  .banner-copy { position: relative; z-index: 2; padding: 64px; max-width: 620px; }
+  .banner h2 { margin: 0 0 32px; color: var(--lp-on-dark); font-size: clamp(32px, 3.8vw, 52px); font-weight: 700; letter-spacing: -0.035em; line-height: 1.05; }
 
-  /* ---------- FOOTER ---------- */
-  footer {
-    border-top: 1px solid var(--hairline); background: var(--bg-2);
-    padding: 36px 0 42px;
+  /* ---------- footer ---------- */
+  footer { border-top: 1px solid var(--lp-line); padding: 48px 0 40px; }
+  .foot { display: flex; justify-content: space-between; gap: 32px; flex-wrap: wrap; align-items: center; }
+  .foot-links { display: flex; gap: 28px; flex-wrap: wrap; }
+  .foot-links a { text-decoration: none; font-size: 14px; font-weight: 600; color: var(--lp-text); }
+  .foot-links a:hover { color: var(--lp-pine); }
+  .foot-legal { margin-top: 28px; font-size: 13px; color: var(--lp-text-soft); }
+
+  /* ---------- responsive ---------- */
+  @media (max-width: 1000px) {
+    .nav-links { display: none; }
+    .hero-inner { grid-template-columns: 1fr; gap: 36px; }
+    .hero::before { background: linear-gradient(0deg, var(--lp-scrim) 0%, var(--lp-scrim) 55%, var(--lp-scrim-fade) 100%); }
+    .price-grid, .practice-grid, .faq-grid { grid-template-columns: 1fr; gap: 40px; }
+    .steps { grid-template-columns: 1fr; padding-bottom: 0; }
+    .step:nth-child(2), .step:nth-child(3) { transform: none; }
+    .ring { display: none; }
+    .sim { position: static; }
+    .deco { width: 170px; height: 350px; opacity: .4; }
   }
-  .foot-inner { display: grid; grid-template-columns: 1.4fr 1fr 1fr 1fr; gap: 30px; }
-  @media (max-width: 760px) { .foot-inner { grid-template-columns: 1fr 1fr; } }
-  .foot-col h5 { font-family: 'Inter'; font-weight: 700; font-size: 13px; color: var(--ink-50); margin-bottom: 10px; }
-  .foot-col a { display: block; font-size: 13px; color: var(--ink-500); padding: 4px 0; }
-  .foot-col a:hover { color: var(--signal-deep); }
-  .foot-meta {
-    margin-top: 28px; padding-top: 18px; border-top: 1px solid var(--hairline);
-    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 12px;
-    color: var(--ink-500); font-size: 12px;
+  @media (max-width: 620px) {
+    .wrap { padding: 0 20px; }
+    .hero-inner { padding: 120px 20px 48px; }
+    .nav-right .signin { display: none; }
+    .section { padding: 84px 0; }
+    .includes li, .others { font-size: 17px; }
+    .deco { width: 150px; height: 310px; opacity: .22; }
+    .banner { min-height: 460px; align-items: flex-end; }
+    .banner::before { background: linear-gradient(0deg, var(--lp-scrim) 0%, var(--lp-scrim) 45%, var(--lp-scrim-fade) 85%); }
+    .banner-copy { padding: 32px 28px; }
   }
-  .foot-tag { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; letter-spacing: 0.16em; }
-  .foot-brand { font-family: 'Inter'; font-weight: 700; font-size: 16px; color: var(--ink-50); margin-bottom: 10px; }
-  .foot-blurb { font-size: 13px; color: var(--ink-500); margin-bottom: 14px; line-height: 1.55; max-width: 320px; }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .btn-go, .qa summary .ic, .deco { transition: none; } }
 </style>
 </head>
 <body>
 
+<!-- Lucide icons (ISC), inlined as symbols -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></symbol>
+  <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14"/><path d="M12 5v14"/></symbol>
+  <symbol id="i-user" viewBox="0 0 24 24"><circle cx="12" cy="8" r="5"/><path d="M20 21a8 8 0 0 0-16 0"/></symbol>
+  <symbol id="i-laptop" viewBox="0 0 24 24"><path d="M20 16V7a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v9m16 0H4m16 0 1.28 2.55a1 1 0 0 1-.9 1.45H3.62a1 1 0 0 1-.9-1.45L4 16"/></symbol>
+  <symbol id="i-car" viewBox="0 0 24 24"><path d="m21 8-2 2-1.5-3.7A2 2 0 0 0 15.646 5H8.4a2 2 0 0 0-1.903 1.257L5 10 3 8"/><path d="M7 14h.01"/><path d="M17 14h.01"/><rect width="18" height="8" x="3" y="10" rx="2"/><path d="M5 18v2"/><path d="M19 18v2"/></symbol>
+  <!-- Decorative leaf sprig, styled after the logo leaf -->
+  <defs><g id="leaf"><path d="M0 0 C26 -14 66 -15 100 0 C66 15 26 14 0 0Z" fill="currentColor"/><path d="M6 0 Q50 -2 92 0" fill="none" stroke="var(--lp-ground)" stroke-opacity=".6" stroke-width="1.6" stroke-linecap="round"/></g></defs>
+  <symbol id="sprig" viewBox="0 0 280 580" overflow="visible">
+    <path d="M262 560 C196 420 96 330 84 28" fill="none" stroke="currentColor" stroke-opacity=".5" stroke-width="2.6" stroke-linecap="round"/>
+    <use href="#leaf" transform="translate(237 511) rotate(-71) scale(0.65)" fill-opacity="0.62"/>
+    <use href="#leaf" transform="translate(223 486) rotate(-168) scale(0.63)" fill-opacity="0.45"/>
+    <use href="#leaf" transform="translate(208 461) rotate(-72) scale(0.61)" fill-opacity="0.7"/>
+    <use href="#leaf" transform="translate(194 435) rotate(-167) scale(0.59)" fill-opacity="0.5"/>
+    <use href="#leaf" transform="translate(179 408) rotate(-70) scale(0.56)" fill-opacity="0.58"/>
+    <use href="#leaf" transform="translate(165 381) rotate(-164) scale(0.55)" fill-opacity="0.4"/>
+    <use href="#leaf" transform="translate(151 351) rotate(-66) scale(0.52)" fill-opacity="0.66"/>
+    <use href="#leaf" transform="translate(138 320) rotate(-159) scale(0.50)" fill-opacity="0.62"/>
+    <use href="#leaf" transform="translate(126 286) rotate(-60) scale(0.48)" fill-opacity="0.45"/>
+    <use href="#leaf" transform="translate(115 249) rotate(-153) scale(0.46)" fill-opacity="0.7"/>
+    <use href="#leaf" transform="translate(105 208) rotate(-54) scale(0.43)" fill-opacity="0.5"/>
+    <use href="#leaf" transform="translate(97 164) rotate(-147) scale(0.42)" fill-opacity="0.58"/>
+    <use href="#leaf" transform="translate(91 116) rotate(-48) scale(0.39)" fill-opacity="0.4"/>
+    <use href="#leaf" transform="translate(86 63) rotate(-142) scale(0.37)" fill-opacity="0.66"/>
+    <use href="#leaf" transform="translate(84 28) rotate(-92) scale(0.34)" fill-opacity=".6"/>
+  </symbol>
+</svg>
+
 <!-- ============ NAV ============ -->
 <nav class="nav">
-  <div class="container nav-inner">
-    <a href="index.html" class="brand" aria-label="Goodlane">
-      <div class="brand-mark">
-        <svg viewBox="0 0 32 32" fill="none" width="22" height="22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-          <g stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round">
-            <path d="M 14 4 C 6 12, 22 18, 12 24 C 6 28, 16 30, 14 30"/>
-            <path d="M 20 4 C 28 12, 12 18, 22 24 C 28 28, 18 30, 20 30"/>
-          </g>
-        </svg>
-      </div>
-      <span class="brand-text">Goodlane</span>
-    </a>
+  <div class="wrap nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
     <div class="nav-links">
-      <a href="#how">How it works</a>
-      <a href="#features">What's inside</a>
-      <a href="#compare">Compare</a>
-      <a href="#faq">FAQ</a>
+      <a href="#price" data-en="Price" data-es="Precio">Price</a>
+      <a href="#how" data-en="How it works" data-es="Cómo funciona">How it works</a>
+      <a href="#practice" data-en="Practice tools" data-es="Práctica">Practice tools</a>
+      <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
     </div>
-    <div class="nav-cta">
-      <a href="login.html" class="signin">Sign in</a>
-      <a href="signup.html" class="btn btn-primary">Get started · $29 →</a>
-      <button class="nav-hamburger" id="navHamburger" aria-label="Menu" aria-expanded="false">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
-      </button>
+    <div class="nav-right">
+      <button class="lang-btn" id="langBtn" type="button" aria-label="Español / English">ES</button>
+      <a href="login.html" class="signin" data-en="Sign in" data-es="Iniciar sesión">Sign in</a>
+      <a href="signup.html" class="btn-go sm">
+        <span data-en="Get started" data-es="Empezar">Get started</span>
+        <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
     </div>
-  </div>
-  <div class="nav-mobile-panel" id="navMobilePanel">
-    <a href="#how">How it works</a>
-    <a href="#features">What's inside</a>
-    <a href="#compare">Compare</a>
-    <a href="#faq">FAQ</a>
-    <a href="login.html">Sign in</a>
   </div>
 </nav>
 
 <!-- ============ HERO ============ -->
 <section class="hero">
-  <div class="container hero-inner">
+  <img class="hero-bg" src="img/drive-backseat.jpg" width="1024" height="683" alt="A new driver at the wheel with a passenger beside them" data-en-alt="A new driver at the wheel with a passenger beside them" data-es-alt="Un conductor nuevo al volante con un acompañante a su lado" />
+  <div class="wrap hero-inner">
     <div class="hero-copy">
-      <div class="eyebrow">
-        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-        Built for Texas · Parent-taught
-      </div>
       <h1>
-        Texas driver's ed. <em class="accent">Just text. At your own pace.</em>
+        <span data-en="Texas" data-es="Curso de">Texas</span><br>
+        <span data-en="driver’s ed" data-es="manejo de Texas">driver’s ed</span>
+        <span class="l3"><span data-en="for" data-es="por">for</span> <span class="price">$29</span></span>
       </h1>
-      <p class="lede">
-        A complete Texas Parent-Taught course that exceeds the state's 24-hour classroom minimum, written to read. No videos to sit through. No games to grind. Bilingual EN + ES. Read, quiz, next chapter — that's it. One-time $29.
-      </p>
-      <div class="hero-cta-row">
-        <a class="btn btn-primary btn-lg" href="signup.html">Get started · $29 →</a>
-        <a class="btn btn-secondary btn-lg" href="#how">How it works</a>
-        <span class="price-pill">One-time <b>$29</b> · no auto-renew</span>
+      <div class="hero-cta">
+        <a href="signup.html" class="btn-go">
+          <span data-en="Start the course" data-es="Empieza el curso">Start the course</span>
+          <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
+        </a>
+        <a href="#how" class="btn-text" data-en="How it works" data-es="Cómo funciona">How it works</a>
       </div>
-
-      <div class="cred-strip">
-        <span>Aligned with <strong>16 TAC §84.501</strong></span>
-        <span class="dot"></span>
-        <span><strong>Bilingual</strong> EN + ES from day one</span>
-        <span class="dot"></span>
-        <span>Built in <strong>Texas</strong> · No investors, no ads</span>
-      </div>
-
-      <div class="trust-strip">
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          Built to TDLR's Program of Instruction · approval in progress
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          English + Spanish
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          Works on phones, tablets, laptops
-        </span>
-        <span>
-          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-          No subscriptions
-        </span>
-      </div>
-    </div>
-
-    <!-- Hero visual: lesson card + 3D sim card + completion badge -->
-    <div class="hero-art" aria-hidden="true">
-      <div class="stack-card lesson">
-        <div class="crumb">Chapter 4.2 · Quiz check</div>
-        <h4>Right-of-way at a 4-way stop</h4>
-        <div class="lesson-body">
-          <span>· 2 ft 3 sec</span>
-          <span>· No signal = ✗</span>
-          <span>· Over speed limit = ✗</span>
-        </div>
-        <div class="preview"><div class="fill"></div></div>
-      </div>
-
     </div>
   </div>
 </section>
 
-<!-- ============ LOGO STRIP (trust line) ============ -->
-<section class="logos">
-  <div class="container logos-inner">
-    <div class="logo-item">Built for <b>Texas teens</b></div>
-    <div class="logo-item">Aligned with <b>16 TAC §84.501</b></div>
-    <div class="logo-item">Driving log <b>export</b></div>
-    <div class="logo-item"><b>Bilingual</b> EN · ES</div>
-    <div class="logo-item"><b>0</b> ad pixels</div>
+<!-- ============ PRICE ============ -->
+<section class="section" id="price">
+  <div class="deco right" style="top:20px" aria-hidden="true"><svg><use href="#sprig"/></svg></div>
+  <div class="wrap price-grid">
+    <div>
+      <h2 class="h2" data-en="One course.<br>One price." data-es="Un curso.<br>Un precio.">One course.<br>One price.</h2>
+      <div class="big-price"><b>$29</b><span data-en="one time" data-es="un solo pago">one time</span></div>
+      <a href="signup.html" class="btn-go">
+        <span data-en="Start the course" data-es="Empieza el curso">Start the course</span>
+        <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
+      </a>
+    </div>
+    <div>
+      <h3 class="includes-title" data-en="What you get" data-es="Lo que incluye">What you get</h3>
+      <ul class="includes">
+        <li data-en="The full Texas parent-taught classroom course" data-es="El curso completo de clase del programa de Texas enseñado por los padres">The full Texas parent-taught classroom course</li>
+        <li data-en="54 chapters, more than the state’s 24-hour minimum" data-es="54 capítulos, más del mínimo estatal de 24 horas">54 chapters, more than the state’s 24-hour minimum</li>
+        <li data-en="A driving log for your hours with your parent" data-es="Una bitácora para tus horas de manejo con tu papá o mamá">A driving log for your hours with your parent</li>
+        <li data-en="Every chapter in English and Spanish" data-es="Cada capítulo en inglés y español">Every chapter in English and Spanish</li>
+        <li data-en="The practice tools: 3D simulator, AR camera practice and games" data-es="Las herramientas de práctica: simulador 3D, práctica AR con cámara y juegos">The practice tools: 3D simulator, AR camera practice and games</li>
+        <li data-en="No subscription and nothing else to buy" data-es="Sin suscripción y nada más que comprar">No subscription and nothing else to buy</li>
+      </ul>
+      <p class="others" data-en="Other Texas parent-taught courses list for <b>$40 to $120</b> (December 2026)." data-es="Otros cursos de Texas enseñados por los padres cuestan <b>de $40 a $120</b> (diciembre de 2026).">Other Texas parent-taught courses list for <b>$40 to $120</b> (December 2026).</p>
+    </div>
   </div>
 </section>
 
 <!-- ============ HOW IT WORKS ============ -->
-<section class="section" id="how">
-  <div class="container">
-    <div class="section-head">
-      <div class="section-eyebrow">How it works</div>
-      <h2>Sign up, learn at your pace, print your certificate.</h2>
-      <p>The same three steps every Texas parent-taught student goes through — without the dropouts.</p>
-    </div>
-
+<section class="section how" id="how">
+  <div class="deco left" style="top:60px" aria-hidden="true"><svg><use href="#sprig"/></svg></div>
+  <div class="ring" aria-hidden="true"></div>
+  <div class="wrap">
+    <h2 class="h2" data-en="How it works" data-es="Cómo funciona">How it works</h2>
     <div class="steps">
       <div class="step">
-        <div class="step-num">1</div>
-        <h3>Create your account</h3>
-        <p>Sign up in under a minute. Pick five quick personal questions (TDLR §84.501 identity check). Pay the one-time $29 — no auto-renew, no card on file.</p>
+        <div class="step-top">
+          <div class="step-ic" aria-hidden="true"><svg class="ic"><use href="#i-user"/></svg></div>
+          <div class="step-num">01</div>
+        </div>
+        <h3 data-en="Sign up" data-es="Regístrate">Sign up</h3>
+        <p data-en="Make an account and pay $29. It takes about a minute." data-es="Crea una cuenta y paga $29. Toma como un minuto.">Make an account and pay $29. It takes about a minute.</p>
       </div>
       <div class="step">
-        <div class="step-num">2</div>
-        <h3>Read a chapter, answer the quiz, move on</h3>
-        <p>Fifty-four short reading chapters, each with a quick check-for-understanding quiz. More than the state's 24-hour classroom minimum, tracked as active reading time — walk away and the clock pauses. Optional practice tools (3D sim, hazard drill, camera sim) live in a separate Beta area for anyone who wants extras.</p>
+        <div class="step-top">
+          <div class="step-ic" aria-hidden="true"><svg class="ic"><use href="#i-laptop"/></svg></div>
+          <div class="step-num">02</div>
+        </div>
+        <h3 data-en="Do the course online" data-es="Toma el curso en línea">Do the course online</h3>
+        <p data-en="Read each chapter and pass its quiz. Stop any time and pick up where you left off." data-es="Lee cada capítulo y pasa su examen. Para cuando quieras y sigue donde te quedaste.">Read each chapter and pass its quiz. Stop any time and pick up where you left off.</p>
       </div>
       <div class="step">
-        <div class="step-num">3</div>
-        <h3>Pass the exam, print the certificate</h3>
-        <p>Module checkpoints + a final exam. Your parent-instructor logs the in-car hours. As the course provider, we issue your DE-964 completion certificate once our TDLR approval is final.</p>
+        <div class="step-top">
+          <div class="step-ic" aria-hidden="true"><svg class="ic"><use href="#i-car"/></svg></div>
+          <div class="step-num">03</div>
+        </div>
+        <h3 data-en="Drive with your parent" data-es="Maneja con tu papá o mamá">Drive with your parent</h3>
+        <p data-en="Log your driving hours in the app, then take your road test." data-es="Registra tus horas de manejo en la app y luego presenta tu examen de manejo.">Log your driving hours in the app, then take your road test.</p>
       </div>
     </div>
   </div>
 </section>
 
-<!-- ============ FEATURES ============ -->
-<section class="section" id="features">
-  <div class="container">
-    <div class="section-head">
-      <div class="section-eyebrow">What's inside</div>
-      <h2>Text-first. Every chapter, every quiz, both languages.</h2>
-      <p>Everything Texas requires, written to read. Optional practice tools sit behind a Beta tab for anyone who wants extras.</p>
-    </div>
-
-    <div class="features">
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19V5a2 2 0 0 1 2-2h10l4 4v12a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2z"/><path d="M7 9h7M7 13h10M7 17h6"/></svg></div>
-        <h4>12 modules, 54 chapters</h4>
-        <p>Every TDLR-mandated unit covered, from "what driving is" to the implied-consent law.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg></div>
-        <h4>2,055 minutes, no fake timers</h4>
-        <p>Active-time accumulator. Switch tabs and the clock pauses. Texas §84.501-compliant.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="9 11 12 14 22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg></div>
-        <h4>Quiz after every chapter</h4>
-        <p>Answer 5-8 questions to unlock the next chapter. Get it wrong, see why, retry. 70% to pass — the same threshold TDLR uses on the state exam.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8M8 10h8M8 14h6"/></svg></div>
-        <h4>Optional practice tools (Beta)</h4>
-        <p>If you want extras: a 3D drive simulator, hazard-perception drill, sign-match game, and a camera-based practice sim. Live in a separate Beta tab. Not required for TDLR.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 10h18M8 4v16"/></svg></div>
-        <h4>Behind-the-wheel logbook</h4>
-        <p>Log the 30 hours of supervised practice (10 at night), parent-signed, with optional GPS verification. Export the log anytime.</p>
-      </div>
-      <div class="feature">
-        <div class="feature-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 4 3 16 0 20M12 2c-3 4-3 16 0 20"/></svg></div>
-        <h4>English & Spanish</h4>
-        <p>Switch languages anytime. Texas-Mexican Spanish, not a Google Translate slop. Family can study together.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ BILINGUAL CALLOUT ============ -->
-<section class="section" style="background: var(--bg-2);">
-  <div class="container">
-    <div class="bilingual">
-      <div class="bi-col">
-        <div class="flag">English</div>
-        <h3>Learn however you think.</h3>
-        <p>Every chapter and every quiz in both languages. Toggle EN↔ES anytime. Parents who speak Spanish can supervise without losing the thread.</p>
-      </div>
-      <div class="bi-col">
-        <div class="flag">Español</div>
-        <h3>Aprende como pienses.</h3>
-        <p>Todos los capítulos y exámenes en los dos idiomas. Cambia EN↔ES cuando quieras. Padres hispanohablantes pueden supervisar sin perderse del tema.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<!-- ============ COMPARE ============ -->
-<section class="section" id="compare">
-  <div class="container">
-    <div class="section-head">
-      <div class="section-eyebrow">Why Goodlane</div>
-      <h2>Built for the way teens actually learn.</h2>
-      <p>The Texas online-driver-ed market hasn't changed in a decade. We rebuilt it.</p>
-    </div>
-
-    <div class="compare-wrap">
-      <table class="compare">
-        <thead>
-          <tr>
-            <th></th>
-            <th class="col-us">Goodlane</th>
-            <th>Typical TX online course</th>
-          </tr>
-        </thead>
-        <tbody>
-          <tr><td>Price</td><td class="cell-us">$29 one-time</td><td>$60–$90 + upsells</td></tr>
-          <tr><td>3D drive simulator (Beta, optional)</td><td class="cell-us cell-y">Included — real rubric</td><td class="cell-n">Slideshow video</td></tr>
-          <tr><td>Hazard perception drill (Beta, optional)</td><td class="cell-us cell-y">Included</td><td class="cell-n">Rarely</td></tr>
-          <tr><td>Driving log + export</td><td class="cell-us cell-y">Built-in</td><td class="cell-n">PDF you print</td></tr>
-          <tr><td>Bilingual (EN + ES)</td><td class="cell-us cell-y">Native, switch anytime</td><td class="cell-n">English only or paid add-on</td></tr>
-          <tr><td>Auto-renewal subscription</td><td class="cell-us cell-y">Never</td><td class="cell-n">Often</td></tr>
-          <tr><td>Ad pixels / data brokers</td><td class="cell-us cell-y">Zero</td><td class="cell-n">Many</td></tr>
-          <tr><td>Time-floor enforcement (§84.501)</td><td class="cell-us cell-y">Active-time accumulator, tab-pause</td><td class="cell-n">Idle stopwatch</td></tr>
-        </tbody>
-      </table>
+<!-- ============ PRACTICE ============ -->
+<section class="section" id="practice">
+  <div class="deco right" style="top:140px" aria-hidden="true"><svg><use href="#sprig"/></svg></div>
+  <div class="wrap">
+    <h2 class="h2" data-en="Optional practice, included" data-es="Práctica opcional, incluida">Optional practice, included</h2>
+    <div class="practice-grid">
+      <div class="sim"><img src="img/drive-sim.jpg?v=3" width="1292" height="724" alt="Goodlane’s 3D drive simulator" data-en-alt="Goodlane’s 3D drive simulator" data-es-alt="El simulador de manejo 3D de Goodlane" /></div>
+      <ul class="plist">
+        <li>
+          <h3 data-en="AR practice with your webcam" data-es="Práctica AR con tu cámara">AR practice with your webcam</h3>
+          <p data-en="Hold an imaginary wheel and drive a practice route. Computer vision watches your hands, mirror checks, shoulder checks and signals, and grades each move. It runs on its own, separate from the 3D simulator, and video never leaves your device." data-es="Sostén un volante imaginario y maneja una ruta de práctica. La visión por computadora revisa tus manos, espejos, giros de hombro y direccionales, y califica cada movimiento. Funciona por separado del simulador 3D y el video nunca sale de tu dispositivo.">Hold an imaginary wheel and drive a practice route. Computer vision watches your hands, mirror checks, shoulder checks and signals, and grades each move. It runs on its own, separate from the 3D simulator, and video never leaves your device.</p>
+        </li>
+        <li>
+          <h3 data-en="3D drive simulator" data-es="Simulador de manejo 3D">3D drive simulator</h3>
+          <p data-en="Practice stops, turns, signals and parking before you get in a real car." data-es="Practica altos, vueltas, direccionales y estacionamiento antes de subirte a un carro real.">Practice stops, turns, signals and parking before you get in a real car.</p>
+        </li>
+        <li>
+          <h3 data-en="Hazard spotting and road-sign games" data-es="Detección de peligros y juegos de señales">Hazard spotting and road-sign games</h3>
+          <p data-en="Quick rounds on spotting danger, road signs and who goes first." data-es="Rondas rápidas para detectar peligros, aprender señales y saber quién pasa primero.">Quick rounds on spotting danger, road signs and who goes first.</p>
+        </li>
+        <li>
+          <h3 data-en="Unlock new cars" data-es="Desbloquea carros nuevos">Unlock new cars</h3>
+          <p data-en="Finish chapters to level up and unlock cars for the simulator." data-es="Termina capítulos para subir de nivel y desbloquear carros para el simulador.">Finish chapters to level up and unlock cars for the simulator.</p>
+        </li>
+      </ul>
     </div>
   </div>
 </section>
 
 <!-- ============ FAQ ============ -->
 <section class="section" id="faq">
-  <div class="container">
-    <div class="section-head">
-      <div class="section-eyebrow">FAQ</div>
-      <h2>The questions we get every week.</h2>
-      <p>Don't see your question? Email <a href="mailto:hello@goodlane.example" style="color: var(--signal-deep); text-decoration: underline;">hello@goodlane.example</a>.</p>
-    </div>
-
+  <div class="deco left" style="top:120px" aria-hidden="true"><svg><use href="#sprig"/></svg></div>
+  <div class="wrap faq-grid">
+    <h2 class="h2" data-en="Questions" data-es="Preguntas">Questions</h2>
     <div class="faq">
       <details class="qa">
-        <summary>Is this TDLR-approved?</summary>
-        <p>The curriculum is built around the TDLR Program of Instruction guide and 16 TAC §84.501 minimums (the 24-hour classroom minimum, time floors, identity checks, mastery thresholds). Provider approval is in progress; certificates are issued only after that's final. You can take the course now; the certificate ships the day approval lands.</p>
+        <summary><span data-en="Is this course approved by TDLR?" data-es="¿Este curso está aprobado por TDLR?">Is this course approved by TDLR?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="Approval is in progress. The course is built to the TDLR program of instruction and the state’s minimums. Completion certificates are issued only after approval is final." data-es="La aprobación está en proceso. El curso sigue el programa de instrucción de TDLR y los mínimos del estado. Los certificados se emiten solo cuando la aprobación sea final.">Approval is in progress. The course is built to the TDLR program of instruction and the state’s minimums. Completion certificates are issued only after approval is final.</p>
       </details>
       <details class="qa">
-        <summary>Why parent-taught?</summary>
-        <p>Texas lets a parent or guardian be the instructor of record. We supply the curriculum, you supply the supervised driving hours. It's the cheapest legal path and the most flexible — no driving school appointments.</p>
+        <summary><span data-en="What does parent-taught mean?" data-es="¿Qué significa enseñado por los padres?">What does parent-taught mean?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="Texas lets an eligible parent or guardian teach the in-car part. You do the classroom part online with us, and your parent rides with you for the driving hours." data-es="Texas permite que un padre o tutor elegible enseñe la parte en el carro. Tú haces la parte de clase en línea con nosotros, y tu papá o mamá maneja contigo durante las horas de práctica.">Texas lets an eligible parent or guardian teach the in-car part. You do the classroom part online with us, and your parent rides with you for the driving hours.</p>
       </details>
       <details class="qa">
-        <summary>How long does it take?</summary>
-        <p>About 34 hours of classroom content — more than the state's 24-hour minimum — plus 44 hours of in-car work with your parent: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice (at least 10 at night). Most teens finish the classroom side in 4–6 weeks of evenings. The in-car work takes longer because you can only drive so much in a day. Before the road test you'll also complete Impact Texas Teen Drivers (ITTD), a free 2-hour DPS program, within 90 days of the test.</p>
+        <summary><span data-en="How long does it take?" data-es="¿Cuánto tiempo toma?">How long does it take?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="About 34 hours of classroom work, which is more than the 24 hours Texas requires. Most teens finish it in a few weeks of evenings. The in-car part is 44 hours with your parent, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS." data-es="Unas 34 horas de clase, más de las 24 horas que Texas exige. La mayoría termina en unas semanas por las tardes. La parte en el carro son 44 horas con tu papá o mamá, incluidas 10 de noche. Antes del examen de manejo también tomas Impact Texas Teen Drivers, un programa gratuito de 2 horas del DPS.">About 34 hours of classroom work, which is more than the 24 hours Texas requires. Most teens finish it in a few weeks of evenings. The in-car part is 44 hours with your parent, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS.</p>
       </details>
       <details class="qa">
-        <summary>Is the simulator part of the required course?</summary>
-        <p>No. All the required classroom hours are reading + quizzes in the main course. The 3D simulator, hazard drill, and other practice tools live in a Beta area — use them if you want extra practice, skip them if you just want to finish the course. Nothing there counts toward or blocks the certificate.</p>
+        <summary><span data-en="Are there other fees?" data-es="¿Hay otros costos?">Are there other fees?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="Not from us. Texas charges its own fees for the parent-taught program and for your license. Those are paid to the state." data-es="De nuestra parte, no. Texas cobra sus propias tarifas por el programa enseñado por los padres y por tu licencia. Esas se pagan al estado.">Not from us. Texas charges its own fees for the parent-taught program and for your license. Those are paid to the state.</p>
       </details>
       <details class="qa">
-        <summary>What if I don't finish in one sitting?</summary>
-        <p>That's the whole point. You can stop and resume anywhere. The chapter timer pauses when you switch tabs. Your streak runs whether you do one chapter a day or five — but five is rare and we tell you to slow down.</p>
+        <summary><span data-en="Do I have to use the simulator?" data-es="¿Tengo que usar el simulador?">Do I have to use the simulator?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="No. The practice tools are optional and don’t count toward your course hours. Use them if you want extra practice." data-es="No. Las herramientas de práctica son opcionales y no cuentan para las horas del curso. Úsalas si quieres practicar más.">No. The practice tools are optional and don’t count toward your course hours. Use them if you want extra practice.</p>
       </details>
       <details class="qa">
-        <summary>Can my parents do this with me in Spanish?</summary>
-        <p>Yes. Every lesson and chapter quiz is available in Spanish — toggle EN↔ES anytime from the top right. Parent-supervisor materials are also bilingual. Spanish versions of some optional Beta practice tools are still being translated.</p>
+        <summary><span data-en="Can my family use it in Spanish?" data-es="¿Mi familia lo puede usar en español?">Can my family use it in Spanish?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="Yes. Every chapter is in English and Spanish, and you can switch at any time." data-es="Sí. Todos los capítulos están en inglés y español, y puedes cambiar cuando quieras.">Yes. Every chapter is in English and Spanish, and you can switch at any time.</p>
       </details>
       <details class="qa">
-        <summary>Do you sell my data?</summary>
-        <p>No. We don't run ads. We don't track you across other sites. The only third party that sees your info is the payment processor at checkout. Read the <a href="privacy.html" style="color: var(--signal-deep); text-decoration: underline;">privacy policy</a> — it's short and in plain English.</p>
+        <summary><span data-en="Do you sell my data?" data-es="¿Venden mis datos?">Do you sell my data?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="No. There are no ads and no tracking across other sites. Read the <a href='privacy.html'>privacy policy</a>." data-es="No. No hay anuncios ni rastreo en otros sitios. Lee la <a href='privacy.html'>política de privacidad</a>.">No. There are no ads and no tracking across other sites. Read the <a href="privacy.html">privacy policy</a>.</p>
       </details>
       <details class="qa">
-        <summary>How do I get a refund?</summary>
-        <p>If you haven't started the course yet, full refund — email us. Once you've started, we follow the TDLR refund rules in 16 TAC §84.502.</p>
+        <summary><span data-en="Can I get a refund?" data-es="¿Me pueden devolver el dinero?">Can I get a refund?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
+        <p data-en="Yes, a full refund if you haven’t started the course. After you start, refunds follow the Texas rules for driver education schools." data-es="Sí, te devolvemos todo si no has empezado el curso. Después de empezar, los reembolsos siguen las reglas de Texas para escuelas de manejo.">Yes, a full refund if you haven’t started the course. After you start, refunds follow the Texas rules for driver education schools.</p>
       </details>
     </div>
   </div>
 </section>
 
-<!-- ============ FINAL CTA ============ -->
-<section class="container">
-  <div class="final-cta">
-    <h2>Get your Texas permit. The good way.</h2>
-    <p>One-time $29. Full course, parent-taught, bilingual. No upsells.</p>
-    <a class="btn btn-primary btn-lg" href="signup.html">Get started · $29 →</a>
+<!-- ============ FINAL ============ -->
+<section class="final">
+  <div class="wrap">
+    <div class="banner">
+      <img src="img/keys.jpg" width="960" height="640" alt="" />
+      <div class="banner-copy">
+        <h2 data-en="Start your Texas driver’s ed today." data-es="Empieza hoy tu curso de manejo de Texas.">Start your Texas driver’s ed today.</h2>
+        <a href="signup.html" class="btn-go">
+          <span data-en="Start for $29" data-es="Empieza por $29">Start for $29</span>
+          <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
 <!-- ============ FOOTER ============ -->
 <footer>
-  <div class="container foot-inner">
-    <div class="foot-col">
-      <div class="foot-brand">Goodlane</div>
-      <p class="foot-blurb">Texas drivers ed for teens. A complete parent-taught course that exceeds the state's classroom minimum, written to read. Bilingual EN + ES. One-time $29.</p>
-      <p class="foot-tag">© 2026 Goodlane (working name)</p>
+  <div class="wrap">
+    <div class="foot">
+      <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+      <div class="foot-links">
+        <a href="#price" data-en="Price" data-es="Precio">Price</a>
+        <a href="#how" data-en="How it works" data-es="Cómo funciona">How it works</a>
+        <a href="#faq" data-en="FAQ" data-es="Preguntas">FAQ</a>
+        <a href="login.html" data-en="Sign in" data-es="Iniciar sesión">Sign in</a>
+        <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+        <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+        <a href="mailto:hello@goodlane.example" data-en="Contact" data-es="Contacto">Contact</a>
+      </div>
     </div>
-    <div class="foot-col">
-      <h5>Product</h5>
-      <a href="#how">How it works</a>
-      <a href="#features">What's inside</a>
-      <a href="#compare">Compare</a>
-      <a href="plans.html">Pricing</a>
-      <a href="signup.html">Get started</a>
-    </div>
-    <div class="foot-col">
-      <h5>Account</h5>
-      <a href="login.html">Sign in</a>
-      <a href="signup.html">Sign up</a>
-      <a href="settings.html">Settings</a>
-    </div>
-    <div class="foot-col">
-      <h5>Legal</h5>
-      <a href="privacy.html">Privacy</a>
-      <a href="terms.html">Terms</a>
-      <a href="mailto:hello@goodlane.example">Contact</a>
-    </div>
-  </div>
-  <div class="container foot-meta">
-    <span class="foot-tag">Built to 16 TAC §84.501 · TDLR approval in progress</span>
-    <span>Made in Texas · For Texas teens · By a Texas teen</span>
+    <div class="foot-legal" data-en="© 2026 Goodlane · Texas parent-taught driver education · TDLR approval in progress" data-es="© 2026 Goodlane · Educación vial de Texas enseñada por los padres · Aprobación de TDLR en proceso">© 2026 Goodlane · Texas parent-taught driver education · TDLR approval in progress</div>
   </div>
 </footer>
 
+<script>
+  (function () {
+    var lang = 'en';
+    try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+    var btn = document.getElementById('langBtn');
+    function apply() {
+      document.documentElement.lang = lang;
+      document.querySelectorAll('[data-en]').forEach(function (el) {
+        var v = el.getAttribute('data-' + lang);
+        if (v != null) el.innerHTML = v;
+      });
+      document.querySelectorAll('[data-en-alt]').forEach(function (el) {
+        var v = el.getAttribute('data-' + lang + '-alt');
+        if (v != null) el.setAttribute('alt', v);
+      });
+      btn.textContent = lang === 'es' ? 'EN' : 'ES';
+      document.title = lang === 'es' ? 'Goodlane — Curso de manejo de Texas por $29' : 'Goodlane — Texas driver’s ed for $29';
+    }
+    btn.addEventListener('click', function () {
+      lang = lang === 'es' ? 'en' : 'es';
+      try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+      apply();
+    });
+    if (lang === 'es') apply();
+  })();
+</script>
+<script>
+  (function () {
+    var els = [].slice.call(document.querySelectorAll('.deco'));
+    if (!els.length || !('IntersectionObserver' in window)) return;
+    var still = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (!still) document.documentElement.classList.add('deco-anim');
+    var io = new IntersectionObserver(function (entries) {
+      entries.forEach(function (e) { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } });
+    }, { threshold: 0.15 });
+    els.forEach(function (el) { io.observe(el); });
+    if (still) return;
+    var queued = false;
+    function drift() {
+      queued = false;
+      var vh = window.innerHeight;
+      els.forEach(function (el) {
+        var r = el.getBoundingClientRect();
+        var p = (r.top + r.height / 2 - vh / 2) / vh;
+        if (p < -1.5 || p > 1.5) return;
+        el.style.translate = '0 ' + (p * -70).toFixed(1) + 'px';
+        el.style.rotate = (p * (el.classList.contains('left') ? 5 : -5)).toFixed(2) + 'deg';
+      });
+    }
+    window.addEventListener('scroll', function () { if (!queued) { queued = true; requestAnimationFrame(drift); } }, { passive: true });
+    drift();
+  })();
+</script>
 </body>
 </html>

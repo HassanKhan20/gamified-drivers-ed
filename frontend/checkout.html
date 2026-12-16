@@ -4,41 +4,47 @@
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Enroll · Goodlane</title>
-<link rel="stylesheet" href="styles/app.css" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { background: var(--paper-2, #faf6ec); }
+  body { background: var(--bg-1); }
   .wrap { max-width: 520px; margin: 0 auto; padding: 56px 20px; }
-  .card { background: #fff; border: 1px solid var(--hairline, #e6dfcc); border-radius: 18px;
-          padding: 28px; box-shadow: 0 12px 40px -20px rgba(15,17,22,.18); }
-  .plan-name { font-family: 'Inter', system-ui, sans-serif, system-ui, sans-serif; font-weight: 800; font-size: 24px; margin: 0 0 6px; }
-  .price { font-size: 44px; font-weight: 800; letter-spacing: -.02em; margin: 12px 0 2px; }
-  .price .c { font-size: 22px; vertical-align: super; color: var(--ink-500, #5d6776); }
-  .blurb { color: var(--ink-500, #5d6776); line-height: 1.55; margin: 8px 0 20px; }
+  .card { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 24px;
+          padding: 32px; box-shadow: var(--shadow-lg); }
+  .plan-name { font-family: var(--font-body), system-ui, sans-serif; font-weight: 800; font-size: 24px; margin: 0 0 6px; }
+  .price { font-size: 52px; font-weight: 800; letter-spacing: -.03em; color: var(--ink-50); margin: 12px 0 2px; }
+  .price .c { font-size: 22px; vertical-align: super; color: var(--ink-500); }
+  .blurb { color: var(--ink-500); line-height: 1.55; margin: 8px 0 20px; }
   ul.feat { list-style: none; padding: 0; margin: 0 0 22px; }
-  ul.feat li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid var(--hairline,#e6dfcc); }
-  ul.feat li:before { content: '✓'; position: absolute; left: 0; color: #1d4ed8; font-weight: 800; }
-  .btn-go { display: block; width: 100%; padding: 15px; border: 0; border-radius: 12px;
-            background: #1d4ed8; color: #fff; font-weight: 700; font-size: 16px; cursor: pointer; }
-  .btn-go:disabled { background: #a4b8b0; cursor: default; }
-  .proto { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; letter-spacing: .1em;
-           text-transform: uppercase; color: #f59e0b; text-align: center; margin-top: 14px; }
-  .err { color: #b91c1c; min-height: 1.2em; margin-top: 10px; text-align: center; }
-  .muted { color: var(--ink-500, #5d6776); font-size: 13px; text-align: center; margin-top: 18px; }
+  ul.feat li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid var(--hairline); }
+  ul.feat li:before { content: '✓'; position: absolute; left: 0; color: var(--signal); font-weight: 800; }
+  .btn-go { display: block; width: 100%; padding: 16px; border: 0; border-radius: 999px; box-shadow: var(--shadow-primary);
+            background: var(--signal-soft); color: var(--signal-ink); font-weight: 700; font-size: 16px; cursor: pointer; }
+  .btn-go:disabled { background: var(--ink-900); cursor: default; }
+  .proto { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em;
+           text-transform: uppercase; color: var(--ink-500); text-align: center; margin-top: 14px; }
+  .err { color: var(--danger); min-height: 1.2em; margin-top: 10px; text-align: center; }
+  .muted { color: var(--ink-500); font-size: 13px; text-align: center; margin-top: 18px; }
 </style>
 </head>
 <body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+  </div>
+</header>
+
   <main class="wrap">
     <div class="card">
-      <p style="font-family: 'Inter', system-ui, sans-serif;font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:#5d6776;margin:0 0 10px;" id="eyebrow">Enroll</p>
+      <p style="font-family: var(--font-body);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal-deep);font-weight:700;margin:0 0 10px;" id="eyebrow">Enroll</p>
       <h1 class="plan-name" id="planName">Parent-Taught Teen Driver Ed</h1>
       <p class="blurb" id="blurb"></p>
       <div class="price"><span class="c">$</span><span id="price">29</span></div>
-      <p style="color:var(--ink-500,#5d6776);font-size:12.5px;margin:0 0 18px;" id="oneTime">One-time · no auto-renew</p>
+      <p style="color:var(--ink-500);font-size:12.5px;margin:0 0 18px;" id="oneTime">One-time · no auto-renew</p>
       <ul class="feat" id="feat"></ul>
       <button class="btn-go" id="go" disabled>…</button>
       <p class="err" id="err"></p>
       <p class="proto" id="proto">Secure one-time enrollment · No subscriptions</p>
-      <p class="muted"><a href="dashboard.html" id="later" style="color:#1d4ed8;">Maybe later</a></p>
+      <p class="muted"><a href="dashboard.html" id="later" style="color:var(--signal);">Maybe later</a></p>
     </div>
   </main>
 
@@ -78,7 +84,7 @@
         document.getElementById('planName').textContent = plan.name;
         document.getElementById('price').textContent = Math.round(plan.price_cents / 100);
         document.getElementById('blurb').textContent = T(
-          'The complete Texas teen course (more than the state's 24-hour minimum), parent-taught — curriculum, parent track, and BTW logbook.',
+          'The complete Texas teen course (more than the state’s 24-hour minimum), parent-taught — curriculum, parent track, and BTW logbook.',
           'El curso completo para adolescentes de Texas, con supervisión de un padre — currículo, módulo para padres y bitácora de manejo.'
         );
       }

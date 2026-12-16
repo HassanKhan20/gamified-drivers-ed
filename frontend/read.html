@@ -6,8 +6,8 @@
 <title>Goodlane · Reader</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
   /* ---------- Lean reader.
        Text-first. No gamification, no XP, no streaks, no 3D.
@@ -18,52 +18,60 @@
   /* Top bar — sticky, minimal, just crumb + progress + lang toggle */
   .topbar {
     position: sticky; top: 0; z-index: 40;
-    background: var(--bg-1);
+    background: color-mix(in srgb, var(--bg-2) 80%, transparent);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
     border-bottom: 1px solid var(--hairline);
-    padding: 12px 22px;
+    padding: 0 22px; height: 60px;
     display: flex; align-items: center; gap: 14px;
   }
   .topbar .back {
     color: var(--ink-500); font-size: 13px; font-weight: 600;
-    font-family: 'Inter', system-ui, sans-serif;
-    padding: 4px 8px; border-radius: 6px;
+    font-family: var(--font-body);
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--bg-2);
   }
   .topbar .back:hover { background: var(--bg-3); color: var(--ink-50); }
   .topbar .crumb {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px;
+    font-family: var(--font-body); font-size: 11px;
     color: var(--ink-500); flex: 1; letter-spacing: 0.14em;
     text-transform: uppercase; font-weight: 700;
   }
-  .topbar .lang, .topbar .prog {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12px;
-    padding: 4px 10px; border-radius: 6px; cursor: pointer;
+  .topbar .brand .brand-logo { height: 26px; }
+  @media (max-width: 600px) {
+    .topbar { padding: 0 12px; gap: 8px; }
+    .topbar .crumb { display: none; }
+    .topbar .brand { margin-right: auto; }
+    .topbar .brand .brand-logo { height: 22px; }
   }
-  .topbar .lang { color: var(--ink-500); }
+  .topbar .lang, .topbar .prog {
+    font-family: var(--font-body); font-size: 12px; font-weight: 700;
+    padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  }
+  .topbar .lang { color: var(--signal-deep); border: 1px solid var(--hairline); }
   .topbar .lang:hover { background: var(--bg-3); color: var(--ink-50); }
-  .topbar .prog { color: var(--signal-deep); font-weight: 700; cursor: default; }
-  .prog-line { position: sticky; top: 45px; z-index: 39; height: 2px; background: var(--bg-3); }
-  .prog-line .fill { height: 100%; background: var(--signal); transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
+  .topbar .prog { color: var(--signal-deep); background: var(--signal-bg); font-weight: 700; cursor: default; }
+  .prog-line { position: sticky; top: 60px; z-index: 39; height: 3px; background: var(--bg-3); }
+  .prog-line .fill { height: 100%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 0 999px 999px 0; transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
 
   /* Reading content — serif body, wide margins, calm rhythm */
   .reader {
     max-width: 640px; margin: 0 auto; padding: 44px 22px 140px;
-    font-family: 'Inter', -apple-system, system-ui, sans-serif;
+    font-family: var(--font-body);
     font-size: 19px; line-height: 1.7;
     color: var(--ink-100);
   }
   .reader h1 {
-    font-family: var(--font-display); font-size: clamp(28px, 4.2vw, 36px); font-weight: 700;
-    letter-spacing: -0.03em; line-height: 1.1;
+    font-family: var(--font-display); font-size: clamp(30px, 4.6vw, 42px); font-weight: 800;
+    letter-spacing: -0.035em; line-height: 1.08;
     margin: 0 0 8px; color: var(--ink-50);
   }
   .reader .chapter-meta {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12px;
-    color: var(--ink-500); letter-spacing: 0.14em;
-    text-transform: uppercase; font-weight: 600; margin-bottom: 34px;
+    font-family: var(--font-body); font-size: 12px;
+    color: var(--signal-deep); letter-spacing: 0.14em;
+    text-transform: uppercase; font-weight: 700; margin-bottom: 34px;
   }
   .reader h2 {
-    font-family: var(--font-display); font-size: 22px; font-weight: 700; letter-spacing: -0.02em;
-    color: var(--ink-50); margin: 38px 0 12px;
+    font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: -0.025em;
+    color: var(--ink-50); margin: 40px 0 12px;
   }
   .reader p { margin: 0 0 22px; }
   .reader ul { margin: 0 0 22px; padding-left: 22px; }
@@ -72,9 +80,9 @@
   /* Rule callout — restrained, no gradient, no icon */
   .rule-callout {
     background: var(--signal-bg);
-    border-left: 3px solid var(--signal);
-    padding: 20px 24px; border-radius: 6px;
-    margin: 28px 0; font-family: 'Inter', system-ui, sans-serif;
+    border: 1px solid var(--hairline);
+    padding: 22px 26px; border-radius: 20px;
+    margin: 28px 0; font-family: var(--font-body);
     font-size: 15px; line-height: 1.55;
   }
   .rule-callout .tag {
@@ -98,25 +106,26 @@
 
   /* Key points — quiet background box */
   .keypoints {
-    background: var(--bg-3); padding: 18px 22px; border-radius: 6px;
-    margin: 28px 0; font-family: 'Inter', system-ui, sans-serif; font-size: 15px;
+    background: var(--bg-2); border: 1px solid var(--hairline); box-shadow: var(--shadow-sm);
+    padding: 22px 26px; border-radius: 20px;
+    margin: 28px 0; font-family: var(--font-body); font-size: 15px;
   }
   .keypoints .kp-heading {
     font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase;
-    font-weight: 700; color: var(--ink-500); margin-bottom: 10px;
+    font-weight: 700; color: var(--signal-deep); margin-bottom: 10px;
   }
-  .keypoints ul { margin: 0; padding-left: 20px; font-family: 'Inter', system-ui, sans-serif; }
+  .keypoints ul { margin: 0; padding-left: 20px; font-family: var(--font-body); }
   .keypoints li { margin-bottom: 6px; }
 
   /* Quiz gate at end of chapter — plain, sequential */
   .quiz-gate {
     margin-top: 48px; padding-top: 32px;
     border-top: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
   }
   .quiz-gate h3 {
-    font-family: var(--font-display); font-size: 22px; font-weight: 700;
-    letter-spacing: -0.02em; color: var(--ink-50); margin: 0 0 8px;
+    font-family: var(--font-display); font-size: 26px; font-weight: 800;
+    letter-spacing: -0.025em; color: var(--ink-50); margin: 0 0 8px;
   }
   .quiz-gate .quiz-sub {
     font-size: 13.5px; color: var(--ink-500); margin: 0 0 24px;
@@ -128,7 +137,7 @@
   }
   .quiz-opt {
     display: block; width: 100%; text-align: left;
-    padding: 12px 16px; border-radius: 8px;
+    padding: 13px 18px; border-radius: 20px;
     background: var(--bg-2); border: 1px solid var(--hairline);
     margin-bottom: 8px; font: inherit; font-size: 15px;
     color: var(--ink-100); cursor: pointer;
@@ -137,25 +146,25 @@
   .quiz-opt:hover:not(:disabled) { border-color: var(--signal); background: var(--signal-bg); }
   .quiz-opt.selected { border-color: var(--signal); background: var(--signal-bg); font-weight: 600; }
   .quiz-opt.correct { border-color: var(--signal); background: var(--signal-bg); color: var(--signal-deep); font-weight: 700; }
-  .quiz-opt.wrong { border-color: var(--danger); background: #fce8e8; color: var(--danger); font-weight: 600; }
+  .quiz-opt.wrong { border-color: var(--danger); background: var(--ember-50); color: var(--danger); font-weight: 600; }
   .quiz-opt:disabled { cursor: default; }
   .quiz-explain {
     margin-top: 6px; font-size: 13px; color: var(--ink-500);
-    padding: 10px 14px; background: var(--bg-3); border-radius: 6px; line-height: 1.5;
+    padding: 10px 14px; background: var(--bg-3); border-radius: 12px; line-height: 1.5;
   }
   .quiz-result {
-    margin-top: 20px; padding: 14px 18px; border-radius: 8px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
+    margin-top: 20px; padding: 14px 18px; border-radius: 14px;
+    font-family: var(--font-body); font-size: 14px;
   }
   .quiz-result.pass { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft); }
-  .quiz-result.fail { background: #fce8e8; color: var(--danger); border: 1px solid #f5c6c6; }
+  .quiz-result.fail { background: var(--ember-50); color: var(--danger); border: 1px solid var(--hairline); }
 
   /* Next / retry CTA */
   .next-cta { margin-top: 32px; text-align: center; }
   .next-cta .btn {
-    padding: 14px 28px; border-radius: 10px; font-size: 15px;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
-    background: var(--signal); color: #fff; border: 0; cursor: pointer;
+    padding: 14px 28px; border-radius: 999px; font-size: 15px;
+    font-family: var(--font-body); font-weight: 700;
+    background: var(--signal-soft); color: var(--signal-ink); border: 0; cursor: pointer;
     box-shadow: var(--shadow-primary);
   }
   .next-cta .btn:disabled {
@@ -167,17 +176,19 @@
     border: 1px solid var(--hairline-strong); box-shadow: none;
   }
   .next-cta .hint {
-    display: block; margin-top: 10px; font-family: 'Inter', system-ui, sans-serif;
+    display: block; margin-top: 10px; font-family: var(--font-body);
     font-size: 12px; color: var(--ink-500);
   }
 
   /* Bottom bar — sticky, time-on-task + save */
   .bottombar {
     position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
-    background: var(--bg-2); border-top: 1px solid var(--hairline);
-    padding: 10px 22px;
+    background: color-mix(in srgb, var(--bg-2) 86%, transparent);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--hairline);
+    padding: 12px 22px;
     display: flex; align-items: center; gap: 18px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12.5px;
+    font-family: var(--font-body); font-size: 12.5px;
     color: var(--ink-500);
   }
   .bottombar .time { display: flex; align-items: center; gap: 6px; }
@@ -186,7 +197,7 @@
   .bottombar .time.met b { color: var(--signal-deep); }
   .bottombar .spacer { flex: 1; }
   .bottombar .save {
-    color: var(--ink-500); font-size: 13px; padding: 6px 12px; border-radius: 6px;
+    color: var(--signal-deep); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--hairline);
   }
   .bottombar .save:hover { color: var(--ink-50); background: var(--bg-3); }
 </style>
@@ -194,6 +205,7 @@
 <body>
 
 <div class="topbar">
+  <a class="brand" href="dashboard.html" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
   <a class="back" href="dashboard.html">← Dashboard</a>
   <div class="crumb" id="crumb">Loading…</div>
   <div class="lang" id="langBtn" title="Switch language">EN / ES</div>
@@ -202,7 +214,7 @@
 <div class="prog-line"><div class="fill" id="progFill" style="width: 0%"></div></div>
 
 <div class="reader" id="reader">
-  <p style="color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif; font-size: 14px;">
+  <p style="color: var(--ink-500); font-family: var(--font-body); font-size: 14px;">
     Loading chapter…
   </p>
 </div>
@@ -238,6 +250,19 @@
   if (chapter.type !== 'reading') {
     location.href = 'lesson.html?id=' + encodeURIComponent(chapter.id);
     return;
+  }
+
+
+  // Locked chapter (opened by URL before finishing the previous one): show a
+  // clear message instead of content the server won't credit.
+  window.__apexGate = fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'same-origin' })
+    .then(r => r.ok ? r.json() : {}).then(j => j.unlocked !== false).catch(() => true);
+  function showLocked(el) {
+    const es = (localStorage.getItem('apex_lang') === 'es');
+    el.innerHTML = '<div style="max-width:520px;margin:96px auto;text-align:center;font-family:var(--font-body,Inter),system-ui,sans-serif;">'
+      + '<h1 style="font-family:var(--font-display,Fraunces),serif;font-size:28px;color:var(--ink-50);margin:0 0 12px;">' + (es ? 'Este capítulo está bloqueado' : 'This chapter is locked') + '</h1>'
+      + '<p style="color:var(--ink-400);font-size:15px;line-height:1.6;margin:0 0 24px;">' + (es ? 'Los capítulos se abren en orden. Termina el capítulo anterior para continuar.' : 'Chapters open in order. Finish the previous chapter to continue.') + '</p>'
+      + '<a href="dashboard.html" class="btn btn-primary">' + (es ? 'Volver a mi curso' : 'Back to my course') + '</a></div>';
   }
 
   // ---------- Bilingual overlay (uses curriculum_es for content) ----------
@@ -551,6 +576,7 @@
 
   // ---------- Boot ----------
   try { if (window.APEX && APEX.refresh) await APEX.refresh(); } catch (e) {}
+  if (!(await window.__apexGate)) { showLocked(document.getElementById('reader')); document.querySelectorAll('.bottombar, .prog-line').forEach(n => { n.style.display = 'none'; }); document.getElementById('crumb').textContent = ''; return; }
   render();
   loadFloorStatus();
 })();
@@ -561,7 +587,7 @@
   import { startTamperWatch } from './scripts/compliance/tamper.js';
   import { maybeChallenge } from './scripts/compliance/identity.js';
   const _cid = new URLSearchParams(location.search).get('id') || '1.1';
-  if (_cid) {
+  if (_cid && await (window.__apexGate || Promise.resolve(true))) {
     startTimer(_cid).catch(() => {});
     startTamperWatch(_cid);
     maybeChallenge(_cid);

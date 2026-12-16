@@ -6,8 +6,8 @@
 <title>Goodlane — Drive</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 
 <style>
   body { padding: 0; margin: 0; overflow: hidden; background: #cfddea; color: var(--ink-100); }
@@ -29,7 +29,7 @@
     padding: 9px 14px; border-radius: 8px;
     background: rgba(255,255,255,0.94); border: 1px solid var(--hairline);
     backdrop-filter: blur(8px);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
+    font-family: var(--font-body); font-size: 11px; font-weight: 700;
     color: var(--ink-300); letter-spacing: 0.12em; text-transform: uppercase;
     text-decoration: none; transition: all 0.15s; cursor: pointer; display: inline-flex; align-items: center; gap: 6px;
     box-shadow: var(--shadow-sm);
@@ -60,9 +60,9 @@
     display: flex; gap: 24px; align-items: flex-end;
     box-shadow: var(--shadow);
   }
-  .speed-block .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
+  .speed-block .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
   .speed-block .val{ font-family: var(--font-display); font-weight: 800; font-size: 56px; line-height: 1; color: var(--ink-50); letter-spacing: -0.04em; }
-  .speed-block .unit { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-500); letter-spacing: 0.16em; }
+  .speed-block .unit { font-family: var(--font-body); font-size: 11px; color: var(--ink-500); letter-spacing: 0.16em; }
   .gear-block { display: flex; flex-direction: column; gap: 4px; }
   .gear-block .gear{ font-family: var(--font-display); font-weight: 800; font-size: 28px; color: var(--ink-500); letter-spacing: -0.02em; }
   .gear-block .gear.active { color: var(--signal); }
@@ -79,30 +79,30 @@
   .pedal-fill { position: absolute; bottom: 0; left: 0; right: 0; transition: height 0.06s linear; }
   .pedal.t .pedal-fill { background: linear-gradient(180deg, var(--signal-soft) 0%, var(--signal-deep) 100%); }
   .pedal.b .pedal-fill { background: linear-gradient(180deg, var(--danger) 0%, #7a1414 100%); }
-  .pedal-lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 9px; color: var(--ink-500); letter-spacing: 0.16em; text-align: center; margin-top: 6px; }
+  .pedal-lbl { font-family: var(--font-body); font-size: 9px; color: var(--ink-500); letter-spacing: 0.16em; text-align: center; margin-top: 6px; }
 
   /* ---------- Step-by-step guide bar (top center) ---------- */
   .guide-bar {
     position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 6;
     max-width: min(560px, calc(100vw - 280px));
     padding: 10px 16px; border-radius: 12px;
-    background: var(--signal); color: #fff;
+    background: var(--signal); color: var(--on-signal);
     box-shadow: var(--shadow-primary);
     display: flex; gap: 12px; align-items: center;
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
   }
   .guide-bar .step-num {
     width: 26px; height: 26px; border-radius: 50%;
     background: rgba(255,255,255,0.22); color: #fff;
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 13px;
+    font-family: var(--font-body); font-weight: 800; font-size: 13px;
     flex-shrink: 0;
   }
   .guide-bar .text {
     font-size: 13.5px; font-weight: 600; line-height: 1.35; letter-spacing: -0.005em;
   }
   .guide-bar .text .small {
-    display: block; font-family: 'Inter', system-ui, sans-serif; font-size: 10px;
+    display: block; font-family: var(--font-body); font-size: 10px;
     font-weight: 500; letter-spacing: 0.14em; opacity: 0.85; margin-top: 2px;
   }
   @media (max-width: 760px) {
@@ -116,12 +116,12 @@
     border-radius: 999px; padding: 8px 14px;
     box-shadow: var(--shadow);
     display: none; align-items: center; gap: 10px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.10em; color: var(--ink-300);
+    font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.10em; color: var(--ink-300);
   }
   .compass.show { display: inline-flex; }
   .compass .arrow {
     width: 22px; height: 22px; border-radius: 50%;
-    background: var(--signal); color: #fff;
+    background: var(--signal); color: var(--on-signal);
     display: flex; align-items: center; justify-content: center;
     transform: rotate(0deg); transition: transform 0.18s ease;
   }
@@ -144,9 +144,9 @@
   .onboard-card p { color: var(--ink-500); margin: 0 0 14px; font-size: 14px; line-height: 1.5; }
   .onboard-steps { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 22px; }
   .onboard-step { display: flex; gap: 12px; align-items: flex-start; padding: 12px; background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px; }
-  .onboard-step .num { width: 26px; height: 26px; border-radius: 50%; background: var(--signal); color: #fff; display: flex; align-items: center; justify-content: center; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 13px; flex-shrink: 0; }
+  .onboard-step .num { width: 26px; height: 26px; border-radius: 50%; background: var(--signal); color: var(--on-signal); display: flex; align-items: center; justify-content: center; font-family: var(--font-body); font-weight: 800; font-size: 13px; flex-shrink: 0; }
   .onboard-step .body { font-size: 14px; color: var(--ink-50); line-height: 1.45; }
-  .onboard-step .body .keys { display: inline-block; margin-right: 4px; padding: 1px 6px; border-radius: 4px; background: var(--bg-2); border: 1px solid var(--hairline); font-family: 'Inter', system-ui, sans-serif; font-size: 11px; }
+  .onboard-step .body .keys { display: inline-block; margin-right: 4px; padding: 1px 6px; border-radius: 4px; background: var(--bg-2); border: 1px solid var(--hairline); font-family: var(--font-body); font-size: 11px; }
 
   /* Center crosshair / target reticle (first person) */
   .reticle { position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%); width: 60px; height: 60px; pointer-events: none; opacity: 0.5; display: none; }
@@ -171,7 +171,7 @@
     padding: 10px 16px; border-radius: 8px;
     background: rgba(255,255,255,0.94); border: 1px solid var(--hairline);
     backdrop-filter: blur(8px); box-shadow: var(--shadow-sm);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-300); letter-spacing: 0.10em;
+    font-family: var(--font-body); font-size: 11px; color: var(--ink-300); letter-spacing: 0.10em;
     display: flex; gap: 18px; align-items: center;
   }
   .help-panel kbd { padding: 2px 6px; border-radius: 4px; background: var(--bg-3); border: 1px solid var(--hairline); color: var(--ink-50); font-family: inherit; font-size: 10.5px; }
@@ -186,7 +186,7 @@
     border-left: 4px solid var(--signal);
     border-radius: 10px;
     box-shadow: var(--shadow-lg);
-    font-family: 'Inter', sans-serif;
+    font-family: var(--font-body);
     display: none; gap: 10px; align-items: flex-start;
   }
   .coach-card.show { display: flex; }
@@ -198,10 +198,10 @@
     display: inline-flex; align-items: center; justify-content: center;
     flex-shrink: 0; font-size: 14px;
   }
-  .coach-card.warn .icon { background: #fef3e3; color: #f59e0b; }
+  .coach-card.warn .icon { background: #fef3e3; color: var(--warn); }
   .coach-card.bad .icon  { background: #fdeeee; color: #8a3925; }
   .coach-card .body .tit {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     color: var(--ink-700); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 3px;
   }
   .coach-card .body .msg { font-size: 13.5px; color: var(--ink-50); line-height: 1.4; font-weight: 600; }
@@ -237,7 +237,7 @@
   .end-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin-bottom: 20px; }
   .end-stat { padding: 14px 10px; border-radius: 10px; background: var(--bg-3); border: 1px solid var(--hairline); }
   .end-stat .num{ font-family: var(--font-display); font-weight: 800; font-size: 22px; color: var(--signal); }
-  .end-stat .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 4px; }
+  .end-stat .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 4px; }
 
   /* ---------- Turn signal indicators (top center, next to guide bar) ---------- */
   .signal-bay {
@@ -262,7 +262,7 @@
     width: 60px; height: 78px; border-radius: 10px 10px 22px 22px;
     background: #ffffff; border: 3px solid #111418; box-shadow: var(--shadow);
     display: flex; flex-direction: column; align-items: center; justify-content: center;
-    font-family: 'Inter', system-ui, sans-serif; color: #111418;
+    font-family: var(--font-body); color: #111418;
     transition: box-shadow 0.18s, border-color 0.18s;
   }
   .speed-limit .top { font-size: 9.5px; font-weight: 700; letter-spacing: 0.10em; margin-top: 4px; line-height: 1; }
@@ -278,7 +278,7 @@
     display: none; flex-direction: column; align-items: center; gap: 6px;
     padding: 12px 18px; border-radius: 14px;
     background: rgba(255,255,255,0.96); border: 1px solid var(--hairline); box-shadow: var(--shadow);
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
   }
   .stop-hold.show { display: flex; }
   .stop-hold .ring-wrap { position: relative; width: 56px; height: 56px; }
@@ -299,8 +299,8 @@
   .rubric-row.na .lbl { color: var(--ink-300); }
   .rubric-row .body { flex: 1; }
   .rubric-row .lbl { font-size: 13.5px; color: var(--ink-50); font-weight: 600; line-height: 1.35; }
-  .rubric-row .det { font-size: 11.5px; color: var(--ink-500); margin-top: 2px; font-family: 'Inter', system-ui, sans-serif; letter-spacing: 0.05em; }
-  .rubric-row .pts { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-300); letter-spacing: 0.08em; }
+  .rubric-row .det { font-size: 11.5px; color: var(--ink-500); margin-top: 2px; font-family: var(--font-body); letter-spacing: 0.05em; }
+  .rubric-row .pts { font-family: var(--font-body); font-size: 11px; color: var(--ink-300); letter-spacing: 0.08em; }
   .rubric-row.fail .pts { color: var(--danger); }
   .rubric-row.pass .pts { color: var(--signal-deep); }
 
@@ -315,13 +315,13 @@
     padding: 12px 14px 10px;
     box-shadow: var(--shadow);
     display: none;
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
   }
   /* If viewport has no minimap (below 768px), pull the panel to the top slot */
   @media (max-width: 767px) { .objectives-panel { top: 78px; } }
   .objectives-panel.show { display: block; }
   .objectives-panel h4 {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
     font-size: 10.5px; font-weight: 700;
     letter-spacing: 0.16em; text-transform: uppercase;
     color: var(--ink-500); margin: 0 0 10px;
@@ -354,7 +354,7 @@
   /* Boot */
   #boot { position: fixed; inset: 0; background: var(--bg-1); display: flex; flex-direction: column; align-items: center; justify-content: center; z-index: 200; gap: 14px; }
   #boot .ring { width: 50px; height: 50px; border: 3px solid var(--hairline); border-top-color: var(--signal); border-radius: 50%; animation: spin 0.9s linear infinite; }
-  #boot .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal-deep); letter-spacing: 0.20em; }
+  #boot .lbl { font-family: var(--font-body); font-size: 11px; color: var(--signal-deep); letter-spacing: 0.20em; }
   @keyframes spin { to { transform: rotate(360deg); } }
 
   #unsupported { display: none; padding: 20px; text-align: center; }
@@ -435,7 +435,7 @@
     </div>
     <div class="speed-block" style="margin-left: 12px;">
       <div class="lbl">Car</div>
-      <div style="font-family: 'Inter', system-ui, sans-serif;font-weight:700;font-size:18px;color:var(--ink-50);" id="carName">Origin Sedan</div>
+      <div style="font-family: var(--font-body);font-weight:700;font-size:18px;color:var(--ink-50);" id="carName">Origin Sedan</div>
       <div class="unit" id="carClass">CLASS A · LVL 1</div>
     </div>
   </div>
@@ -2235,7 +2235,7 @@
     mmCtx.stroke();
     // checkpoints
     checkpoints.forEach(cp => {
-      mmCtx.fillStyle = cp.userData.hit ? '#b3bac8' : (cp.userData.isFinal ? '#f59e0b' : '#1d4ed8');
+      mmCtx.fillStyle = cp.userData.hit ? '#b3bac8' : (cp.userData.isFinal ? '#f59e0b' : '#2e7d5b');
       const px = cx + cp.position.x * scale, py = cy + cp.position.z * scale;
       mmCtx.beginPath(); mmCtx.arc(px, py, 4, 0, Math.PI * 2); mmCtx.fill();
     });
@@ -2245,7 +2245,7 @@
     mmCtx.save();
     mmCtx.translate(pxp, pyp);
     mmCtx.rotate(-car.group.rotation.y);
-    mmCtx.fillStyle = '#1d4ed8';
+    mmCtx.fillStyle = '#2e7d5b';
     mmCtx.strokeStyle = '#ffffff';
     mmCtx.lineWidth = 1.5;
     mmCtx.beginPath();
@@ -2419,17 +2419,7 @@
 </script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
-<script type="module">
-  // TDLR compliance: anti-skip timer + tamper signals + identity challenge
-  import { startTimer } from './scripts/compliance/timer.js';
-  import { startTamperWatch } from './scripts/compliance/tamper.js';
-  import { maybeChallenge } from './scripts/compliance/identity.js';
-  const _scenario = new URLSearchParams(location.search).get('scenario') || 'free';
-  const _lessonId = 'drive:' + _scenario;
-  startTimer(_lessonId).catch(() => {});
-  startTamperWatch(_lessonId);
-  maybeChallenge(_lessonId);
-</script>
+<!-- Optional practice: no course timer or identity check here (time doesn't count toward course hours). -->
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
 </body>

@@ -35,13 +35,14 @@ ALLOWED_TOKEN_SOURCES = {
 SCAN_EXTS = (".html", ".css")
 
 # --- Approved fonts (per DESIGN.md §2) ---
-APPROVED_FONTS = {"fraunces", "inter"}
+APPROVED_FONTS = {"manrope"}
 # System fallbacks are fine
 APPROVED_FALLBACKS = {
     "system-ui", "sans-serif", "serif", "ui-serif", "ui-sans-serif",
     "monospace", "ui-monospace",
     "-apple-system", "blinkmacsystemfont",
     "georgia", "times new roman", "arial",
+    "inherit",
 }
 
 # --- Regexes ---
@@ -210,13 +211,13 @@ def lint():
                     if hit.startswith("? "):
                         findings.append(Finding(
                             path, lineno, "unknown-font",
-                            f"Unknown font-family '{hit[2:]}' — must be Fraunces or Inter (DESIGN.md §2)",
+                            f"Unknown font-family '{hit[2:]}' — must be Manrope (DESIGN.md §2)",
                             severity="warning",
                         ))
                     else:
                         findings.append(Finding(
                             path, lineno, "banned-font",
-                            f"Banned font-family '{hit}' — must be Fraunces or Inter (DESIGN.md §2)",
+                            f"Banned font-family '{hit}' — must be Manrope (DESIGN.md §2)",
                         ))
 
                 # Raw hex outside app.css — WARNING (technical debt from pre-token era;

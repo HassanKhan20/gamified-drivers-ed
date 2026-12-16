@@ -7,34 +7,34 @@
 <meta name="description" content="Pick your TDLR-track course. Teen Driver Ed, Parent-Taught Teen, Adult, or Defensive Driving — one price, no auto-renew, EN or ES." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
   body { padding: 0; }
-  .top-strip { background: var(--ink-50); border-bottom: 1px solid var(--ink-50); color: #f5f1e8; font-family: 'Inter', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 9px 0; text-align: center; position: relative; z-index: 60; }
+  .top-strip { background: var(--ink-50); border-bottom: 1px solid var(--ink-50); color: #f5f1e8; font-family: var(--font-body); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 9px 0; text-align: center; position: relative; z-index: 60; }
   .top-strip a { color: var(--signal-soft); }
   .top-strip .pulse { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--signal-soft); margin-right: 8px; vertical-align: middle; animation: tspulse 1.6s ease-in-out infinite; }
   @keyframes tspulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
 
-  .nav-wrap { position: sticky; top: 0; z-index: 50; background: rgba(251,250,246,0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--hairline); }
+  .nav-wrap { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-2) 85%, transparent); backdrop-filter: blur(20px); border-bottom: 1px solid var(--hairline); }
   .container { max-width: 1180px; margin: 0 auto; padding: 0 24px; }
   .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; }
   .nav-logo { display: flex; align-items: center; gap: 10px; }
-  .nav-logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--signal); color: #ffffff; display: flex; align-items: center; justify-content: center; font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 17px; box-shadow: var(--shadow-primary); }
+  .nav-logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--signal); color: var(--on-signal); display: flex; align-items: center; justify-content: center; font-family: var(--font-body); font-weight: 800; font-size: 17px; box-shadow: var(--shadow-primary); }
   .nav-logo-text{ font-family: var(--font-display); font-weight: 700; font-size: 17px; letter-spacing: -0.02em; color: var(--ink-50); }
   .nav-links { display: none; gap: 28px; font-size: 13.5px; color: var(--ink-500); }
   @media (min-width: 768px) { .nav-links { display: flex; } }
   .nav-links a { color: var(--ink-500); }
   .nav-links a:hover { color: var(--ink-50); }
   .nav-links a.active { color: var(--signal); }
-  .nav-cta { background: var(--signal); color: #ffffff; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 8px; box-shadow: var(--shadow-primary); }
+  .nav-cta { background: var(--signal-soft); color: var(--signal-ink); font-family: var(--font-body); font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-primary); }
 
   .hero { padding: 80px 0 30px; }
   .hero h1{ font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 5.5vw, 64px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
   .hero p.lead { color: var(--ink-500); font-size: 17px; max-width: 640px; line-height: 1.55; }
 
   .lang-toggle { display: inline-flex; padding: 4px; border-radius: 8px; background: var(--glass); border: 1px solid var(--hairline); margin-bottom: 28px; }
-  .lang-toggle button { background: transparent; border: 0; color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700; letter-spacing: 0.16em; padding: 7px 14px; border-radius: 6px; cursor: pointer; }
+  .lang-toggle button { background: transparent; border: 0; color: var(--ink-500); font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.16em; padding: 7px 14px; border-radius: 6px; cursor: pointer; }
   .lang-toggle button.active { background: var(--signal-bg); color: var(--signal); border: 1px solid rgba(0,245,160,0.30); }
 
   .plans-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin: 36px 0 60px; }
@@ -43,32 +43,32 @@
 
   .plan {
     position: relative; background: var(--bg-2); border: 1px solid var(--hairline);
-    border-radius: 14px; padding: 24px; box-shadow: var(--shadow-sm);
+    border-radius: 20px; padding: 24px; box-shadow: var(--shadow-sm);
     display: flex; flex-direction: column;
     transition: all 0.18s;
   }
-  .plan:hover { border-color: rgba(29,78,216,0.30); transform: translateY(-2px); box-shadow: var(--shadow); }
+  .plan:hover { border-color: rgba(46,125,91,0.30); transform: translateY(-2px); box-shadow: var(--shadow); }
   .plan.featured { border-color: var(--signal); box-shadow: var(--shadow-primary); }
   .plan.featured::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--signal); }
-  .plan-tag { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-500); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
-  .plan-tag .badge-best { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--signal); color: #ffffff; letter-spacing: 0.12em; }
-  .plan-tag .badge-soon { font-family: 'Inter', system-ui, sans-serif; font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--glass); color: var(--ink-500); border: 1px solid var(--hairline); letter-spacing: 0.12em; }
+  .plan-tag { font-family: var(--font-body); font-size: 10.5px; color: var(--ink-500); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 12px; display: flex; align-items: center; justify-content: space-between; }
+  .plan-tag .badge-best { font-family: var(--font-body); font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--signal); color: var(--on-signal); letter-spacing: 0.12em; }
+  .plan-tag .badge-soon { font-family: var(--font-body); font-size: 9.5px; padding: 3px 8px; border-radius: 4px; background: var(--glass); color: var(--ink-500); border: 1px solid var(--hairline); letter-spacing: 0.12em; }
   .plan-name{ font-family: var(--font-display); font-weight: 700; font-size: 19px; color: var(--ink-50); letter-spacing: -0.015em; line-height: 1.25; margin-bottom: 4px; }
   .plan-who { color: var(--ink-500); font-size: 12.5px; line-height: 1.5; min-height: 38px; }
   .plan-price{ font-family: var(--font-display); font-weight: 700; font-size: 44px; letter-spacing: -0.03em; color: var(--ink-50); margin: 18px 0 4px; line-height: 1; }
   .plan-price .currency { font-size: 22px; vertical-align: super; color: var(--ink-500); margin-right: 4px; }
-  .plan-vs { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-700); letter-spacing: 0.10em; }
+  .plan-vs { font-family: var(--font-body); font-size: 10.5px; color: var(--ink-700); letter-spacing: 0.10em; }
   .plan-vs s { color: var(--ink-500); }
-  .plan-cert { margin: 14px 0; padding: 10px 12px; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--hairline); font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-300); letter-spacing: 0.05em; }
+  .plan-cert { margin: 14px 0; padding: 10px 12px; border-radius: 8px; background: var(--bg-2); border: 1px solid var(--hairline); font-family: var(--font-body); font-size: 11px; color: var(--ink-300); letter-spacing: 0.05em; }
   .plan-cert .label { color: var(--ink-700); display: block; margin-bottom: 2px; font-size: 9.5px; letter-spacing: 0.18em; text-transform: uppercase; }
   .plan-cert .value { color: var(--signal); font-weight: 700; }
 
   .plan-list { list-style: none; padding: 0; margin: 14px 0 22px; flex: 1; display: flex; flex-direction: column; gap: 9px; }
   .plan-list li { display: flex; gap: 10px; align-items: flex-start; font-size: 13px; color: var(--ink-300); line-height: 1.45; }
   .plan-list li svg { flex-shrink: 0; color: var(--signal); margin-top: 3px; }
-  .plan-cta { display: block; width: 100%; padding: 13px; border-radius: 10px; text-align: center; font-family: 'Inter', system-ui, sans-serif; font-weight: 600; font-size: 13.5px; transition: all 0.15s; }
-  .plan-cta.primary { background: var(--signal); color: #ffffff; box-shadow: var(--shadow-primary); }
-  .plan-cta.primary:hover { background: var(--signal-deep); transform: translateY(-1px); }
+  .plan-cta { display: block; width: 100%; padding: 13px; border-radius: 999px; text-align: center; font-family: var(--font-body); font-weight: 600; font-size: 13.5px; transition: all 0.15s; }
+  .plan-cta.primary { background: var(--signal-soft); color: var(--signal-ink); box-shadow: var(--shadow-primary); }
+  .plan-cta.primary:hover { background: var(--signal-soft-hover); transform: translateY(-1px); }
   .plan-cta.ghost { background: var(--bg-2); color: var(--ink-100); border: 1px solid var(--hairline); box-shadow: var(--shadow-sm); }
   .plan-cta.ghost:hover { background: var(--bg-3); }
   .plan-cta.locked { background: var(--bg-3); color: var(--ink-700); cursor: not-allowed; border: 1px solid var(--hairline); }
@@ -76,24 +76,24 @@
   .compare-strip { padding: 60px 0; border-top: 1px solid var(--hairline); }
   .compare-strip h2{ font-family: var(--font-display); font-weight: 700; font-size: clamp(28px, 4vw, 44px); letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 14px; }
   .compare-strip p { color: var(--ink-500); max-width: 560px; line-height: 1.55; margin-bottom: 28px; }
-  .vs-table { border: 1px solid var(--hairline); border-radius: 12px; background: var(--bg-2); overflow: hidden; box-shadow: var(--shadow-sm); }
+  .vs-table { border: 1px solid var(--hairline); border-radius: 20px; background: var(--bg-2); overflow: hidden; box-shadow: var(--shadow-sm); }
   .vs-row { display: grid; grid-template-columns: 1.6fr repeat(2, 1fr); border-bottom: 1px solid var(--hairline); font-size: 13px; }
   .vs-row:last-child { border-bottom: 0; }
   .vs-row.head { background: var(--bg-3); }
   .vs-row > div { padding: 14px 14px; border-right: 1px solid var(--hairline); display: flex; align-items: center; }
   .vs-row > div:last-child { border-right: 0; }
   .vs-row .col-name { font-weight: 600; color: var(--ink-100); }
-  .vs-row .col-vendor { justify-content: center; color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif; font-size: 11.5px; letter-spacing: 0.04em; }
+  .vs-row .col-vendor { justify-content: center; color: var(--ink-500); font-family: var(--font-body); font-size: 11.5px; letter-spacing: 0.04em; }
   .vs-row .col-vendor.us { color: var(--signal); font-weight: 700; }
-  .vs-row .check { justify-content: center; font-family: 'Inter', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.10em; }
+  .vs-row .check { justify-content: center; font-family: var(--font-body); font-size: 11px; letter-spacing: 0.10em; }
   .vs-row .check.y { color: var(--signal); }
   .vs-row .check.n { color: var(--danger); }
   .vs-row .check.us { color: var(--signal); font-weight: 700; }
 
   .trust-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 12px; margin-top: 28px; }
   .trust-item { padding: 18px; border-radius: 10px; background: var(--glass); border: 1px solid var(--hairline); }
-  .trust-item .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-700); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 6px; }
-  .trust-item .val { font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 16px; color: var(--ink-50); letter-spacing: -0.01em; }
+  .trust-item .lbl { font-family: var(--font-body); font-size: 10.5px; color: var(--ink-700); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 6px; }
+  .trust-item .val { font-family: var(--font-body); font-weight: 700; font-size: 16px; color: var(--ink-50); letter-spacing: -0.01em; }
   .trust-item .val.signal { color: var(--signal); }
   .trust-item .sub { font-size: 12px; color: var(--ink-500); margin-top: 6px; }
 
@@ -122,7 +122,7 @@
       <a href="compliance.html">Compliance</a>
       <a href="contact.html">Contact</a>
     </nav>
-    <a href="login.html" style="font-size:13.5px;font-weight:600;color:var(--ink-500,#5d6776);padding:8px 12px;text-decoration:none;">Sign in</a>
+    <a href="login.html" style="font-size:13.5px;font-weight:600;color:var(--ink-500);padding:8px 12px;text-decoration:none;">Sign in</a>
       <a href="plans.html" class="nav-cta">Get started</a>
   </div>
 </div>
@@ -247,7 +247,7 @@
 
     <div class="vs-table">
       <div class="vs-row head">
-        <div class="col-name" style="color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif; font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;">Spec</div>
+        <div class="col-name" style="color: var(--ink-500); font-family: var(--font-body); font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase;">Spec</div>
         <div class="col-vendor">A Auto · C3630</div>
         <div class="col-vendor us">Goodlane</div>
       </div>
@@ -295,7 +295,7 @@
 <footer>
   <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--ink-700); font-size: 13px;">
     <div style="display: flex; align-items: center; gap: 10px;">
-      <div style="width: 24px; height: 24px; border-radius: 6px; background: linear-gradient(135deg, var(--signal), var(--cyan)); display: flex; align-items: center; justify-content: center; color: var(--bg-0); font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 13px;">A</div>
+      <div style="width: 24px; height: 24px; border-radius: 6px; background: linear-gradient(135deg, var(--signal), var(--cyan)); display: flex; align-items: center; justify-content: center; color: var(--bg-0); font-family: var(--font-body); font-weight: 800; font-size: 13px;">A</div>
       <span class="font-display" style="font-weight: 700; color: var(--ink-100);">Goodlane</span>
       <span>© 2026</span>
     </div>

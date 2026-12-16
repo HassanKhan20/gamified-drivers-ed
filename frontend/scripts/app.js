@@ -212,7 +212,7 @@ window.APEX = {
 // Confetti burst
 window.fireConfetti = function (count) {
   count = count || 80;
-  const colors = ['#ef2b1d', '#f97316', '#fbbf24', '#16a34a', '#3b82f6'];
+  const colors = ['#ef2b1d', '#f97316', '#fbbf24', '#16a34a', '#57b48c'];
   for (let i = 0; i < count; i++) {
     const c = document.createElement('div');
     c.className = 'confetti';

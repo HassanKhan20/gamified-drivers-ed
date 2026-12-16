@@ -4,14 +4,14 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lockouts · Goodlane Admin</title>
-  <link rel="stylesheet" href="styles/app.css">
+  <link rel="stylesheet" href="styles/app.css?v=20261216">
   <style>
     .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px; }
-    table { width: 100%; border-collapse: collapse; margin-top: 18px; background: white; }
-    th, td { padding: 10px 12px; border-bottom: 1px solid #e5e0d4; text-align: left; }
-    th { font-weight: 600; color: #5d6776; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
-    .empty { padding: 36px; text-align: center; color: #5d6776; }
-    .close-btn { padding: 6px 14px; background: #1d4ed8; color: white; border: none;
+    table { width: 100%; border-collapse: collapse; margin-top: 18px; background: var(--bg-2); }
+    th, td { padding: 10px 12px; border-bottom: 1px solid var(--hairline); text-align: left; }
+    th { font-weight: 600; color: var(--ink-500); font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+    .empty { padding: 36px; text-align: center; color: var(--ink-500); }
+    .close-btn { padding: 6px 14px; background: var(--signal); color: white; border: none;
                  border-radius: 6px; font-weight: 600; cursor: pointer; }
     .reason-pill { display: inline-block; padding: 2px 10px; background: #fef3c7; color: #92400e;
                    border-radius: 999px; font-size: 12px; font-weight: 600; }
@@ -20,7 +20,7 @@
 <body>
   <main class="wrap">
     <h1 style="margin:0 0 6px;">Open lockouts</h1>
-    <p style="color:#5d6776;">
+    <p style="color:var(--ink-500);">
       Students whose accounts are paused pending identity verification (16 TAC §84.501) or clip-gate failure.
     </p>
     <div id="container"></div>

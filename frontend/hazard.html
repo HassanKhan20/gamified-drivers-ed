@@ -6,8 +6,8 @@
 <title>Goodlane — Daily Hazard Drill</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
   .hazard-frame { max-width: 980px; margin: 0 auto; padding: 28px 24px 80px; }
   .hazard-stage {
@@ -57,7 +57,7 @@
   .reveal-card.show { display: block; }
   .reveal-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
   .reveal-item { padding: 14px; border-radius: 12px; border: 1px solid; display: flex; gap: 12px; align-items: flex-start; }
-  .reveal-item.found { background: #f0fdf4; border-color: #bbf7d0; }
+  .reveal-item.found { background: var(--signal-bg); border-color: #bbf7d0; }
   .reveal-item.missed { background: var(--racing-50); border-color: #fecaca; }
   .reveal-icon { width: 28px; height: 28px; border-radius: 8px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
   .reveal-item.found .reveal-icon { background: #16a34a; color: white; }
@@ -91,8 +91,7 @@
 <div class="app-layout">
   <aside class="sidebar">
     <a href="dashboard.html" class="sidebar-logo">
-      <div class="sidebar-logo-mark" style="background:#ffffff;border:1px solid var(--hairline);box-shadow:var(--shadow-sm);"><svg viewBox="0 0 32 32" fill="none" width="22" height="22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"><path d="M 14 4 C 6 12, 22 18, 12 24 C 6 28, 16 30, 14 30"/><path d="M 20 4 C 28 12, 12 18, 22 24 C 28 28, 18 30, 20 30"/></g></svg></div>
-      <span class="sidebar-logo-text"><span style="color:#1d4ed8;">Good</span><span style="color:#f59e0b;">Lane</span></span>
+      <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
     </a>
     <div class="nav-section-label">Learn</div>
     <a class="nav-item" href="dashboard.html">
@@ -168,9 +167,9 @@
           <!-- School zone speed limit sign — HAZARD 5 (subtle) -->
           <g>
             <rect x="525" y="120" width="48" height="60" rx="3" fill="#fbbf24" stroke="#0a0a0a" stroke-width="2"/>
-            <text x="549" y="138" text-anchor="middle" font-size="9" font-weight="700" fill="#0a0a0a" font-family="Inter">SCHOOL</text>
-            <text x="549" y="151" text-anchor="middle" font-size="9" font-weight="700" fill="#0a0a0a" font-family="Inter">ZONE</text>
-            <text x="549" y="170" text-anchor="middle" font-size="14" font-weight="900" fill="#0a0a0a" font-family="Inter">20</text>
+            <text x="549" y="138" text-anchor="middle" font-size="9" font-weight="700" fill="#0a0a0a" font-family="Manrope">SCHOOL</text>
+            <text x="549" y="151" text-anchor="middle" font-size="9" font-weight="700" fill="#0a0a0a" font-family="Manrope">ZONE</text>
+            <text x="549" y="170" text-anchor="middle" font-size="14" font-weight="900" fill="#0a0a0a" font-family="Manrope">20</text>
             <line x1="549" y1="180" x2="549" y2="280" stroke="#52525b" stroke-width="3"/>
           </g>
 
@@ -185,15 +184,15 @@
 
           <!-- PARKED CAR LEFT (with door starting to open — HAZARD 4) -->
           <g>
-            <rect x="60" y="300" width="140" height="60" rx="6" fill="#3b82f6"/>
-            <rect x="76" y="312" width="50" height="22" fill="#1e3a8a" opacity="0.7"/>
-            <rect x="138" y="312" width="50" height="22" fill="#1e3a8a" opacity="0.7"/>
+            <rect x="60" y="300" width="140" height="60" rx="6" fill="#57b48c"/>
+            <rect x="76" y="312" width="50" height="22" fill="#1e4634" opacity="0.7"/>
+            <rect x="138" y="312" width="50" height="22" fill="#1e4634" opacity="0.7"/>
             <circle cx="90" cy="365" r="11" fill="#0a0a0a"/>
             <circle cx="180" cy="365" r="11" fill="#0a0a0a"/>
             <!-- Door slightly ajar — note the gap and rotation -->
             <g transform="translate(60 320) rotate(-25 0 20)">
-              <rect x="0" y="0" width="48" height="40" fill="#2563eb" stroke="#1e3a8a" stroke-width="1"/>
-              <rect x="6" y="6" width="36" height="16" fill="#1e3a8a" opacity="0.8"/>
+              <rect x="0" y="0" width="48" height="40" fill="#3f9670" stroke="#1e4634" stroke-width="1"/>
+              <rect x="6" y="6" width="36" height="16" fill="#1e4634" opacity="0.8"/>
             </g>
           </g>
 
@@ -211,7 +210,7 @@
             <rect x="494" y="312" width="38" height="22" fill="#1e293b" opacity="0.7"/>
             <circle cx="455" cy="365" r="11" fill="#0a0a0a"/>
             <circle cx="535" cy="365" r="11" fill="#0a0a0a"/>
-            <text x="490" y="345" text-anchor="middle" font-size="9" fill="#1e293b" font-weight="700" font-family="Inter">VAN</text>
+            <text x="490" y="345" text-anchor="middle" font-size="9" fill="#1e293b" font-weight="700" font-family="Manrope">VAN</text>
           </g>
 
           <!-- Pedestrian peeking from behind van — HAZARD 1 -->
@@ -221,7 +220,7 @@
             <!-- hair -->
             <path d="M551 304 Q558 296 565 304" fill="#7c2d12"/>
             <!-- shoulders/torso peek -->
-            <path d="M555 313 L562 313 L562 332 L555 332 Z" fill="#1e40af"/>
+            <path d="M555 313 L562 313 L562 332 L555 332 Z" fill="#245f45"/>
           </g>
 
           <!-- CYCLIST APPROACHING ON RIGHT — HAZARD 3 -->

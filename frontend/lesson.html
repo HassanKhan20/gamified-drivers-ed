@@ -6,10 +6,10 @@
 <title>Goodlane — Lesson</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { background: var(--paper-2); }
+  body { background: var(--bg-1); }
   .lesson-frame { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
   .lesson-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 18px; }
   .back-link { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; }
@@ -34,25 +34,25 @@
   .rule-tag {
     display: inline-block; background: var(--signal-bg); color: var(--signal);
     padding: 4px 10px; border-radius: 6px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     letter-spacing: 0.16em; margin-bottom: 12px; text-transform: uppercase;
     border: 1px solid rgba(0,245,160,0.30);
   }
   .rule-card p { color: var(--ink-300); }
   .rule-card strong { color: var(--ink-50); }
-  .rule-stat { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 10px; padding: 14px; margin-top: 16px; display: flex; align-items: center; gap: 14px; }
+  .rule-stat { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; padding: 14px; margin-top: 16px; display: flex; align-items: center; gap: 14px; }
   .rule-stat-num{ font-family: var(--font-display); font-size: 30px; font-weight: 800; color: var(--signal); line-height: 1; }
   .rule-stat > div { color: var(--ink-300); }
 
   .reading-card { background: var(--glass); border: 1px solid var(--hairline); border-radius: 14px; padding: 24px; line-height: 1.65; color: var(--ink-300); backdrop-filter: blur(20px); }
-  .reading-card h3 { font-family: 'Inter', system-ui, sans-serif; font-size: 18px; margin: 0 0 8px; color: var(--ink-50); }
+  .reading-card h3 { font-family: var(--font-body); font-size: 18px; margin: 0 0 8px; color: var(--ink-50); }
   .reading-card p { margin: 10px 0; }
   .reading-card ul { margin: 8px 0 8px 18px; padding: 0; }
 
   .draft-banner {
     background: rgba(255,176,32,0.08); border: 1px dashed rgba(255,176,32,0.40);
     color: var(--warn); border-radius: 10px; padding: 12px 14px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.04em; margin-bottom: 18px;
+    font-family: var(--font-body); font-size: 12px; letter-spacing: 0.04em; margin-bottom: 18px;
   }
 
   .complete-frame { text-align: center; padding: 40px 0; }
@@ -68,12 +68,12 @@
   .reward-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
   .reward { background: var(--glass); border: 1px solid var(--hairline); border-radius: 10px; padding: 16px; text-align: center; }
   .reward .num{ font-family: var(--font-display); font-size: 26px; font-weight: 800; color: var(--signal); }
-  .reward .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; margin-top: 6px; }
+  .reward .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; margin-top: 6px; }
 
   .time-pill {
     display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; border-radius: 6px;
     background: var(--glass); border: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     color: var(--signal); letter-spacing: 0.10em; text-transform: uppercase;
   }
 
@@ -96,7 +96,7 @@
     overflow-y: scroll; scroll-snap-type: y mandatory;
     -webkit-overflow-scrolling: touch;
     border: 1px solid var(--hairline);
-    background: #0d1117;
+    background: var(--lp-pine-900);
     box-shadow: var(--shadow);
   }
   .shorts-feed::-webkit-scrollbar { width: 0; }
@@ -123,14 +123,14 @@
   .ls-pill {
     padding: 5px 10px; border-radius: 999px;
     background: rgba(255,255,255,0.18); backdrop-filter: blur(10px); color: #fff;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10px; font-weight: 700;
     letter-spacing: 0.14em; text-transform: uppercase;
   }
   .ls-content {
     position: relative; z-index: 5; padding: 18px 20px 64px; color: #fff;
   }
   .ls-tag {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--signal-soft);
+    font-family: var(--font-body); font-size: 10.5px; color: var(--signal-soft);
     letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; margin-bottom: 8px;
   }
   .ls-content h3{
@@ -145,7 +145,7 @@
     box-shadow: 0 12px 28px -12px rgba(0,0,0,0.5);
   }
   .ls-keypoints .kt {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px;
+    font-family: var(--font-body); font-size: 10.5px;
     color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-bottom: 6px;
   }
   .ls-keypoints ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 6px; }
@@ -157,7 +157,7 @@
   .ls-hint {
     position: absolute; bottom: 16px; left: 50%; transform: translateX(-50%); z-index: 4;
     color: rgba(255,255,255,0.65);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10px; letter-spacing: 0.20em; text-transform: uppercase;
+    font-family: var(--font-body); font-size: 10px; letter-spacing: 0.20em; text-transform: uppercase;
     animation: lshint 1.6s ease-in-out infinite;
     pointer-events: none;
   }
@@ -174,21 +174,21 @@
   .ls-end p { color: rgba(255,255,255,0.7); margin: 0; max-width: 320px; line-height: 1.5; font-size: 14px; }
   .ls-end .row { display: flex; gap: 8px; flex-wrap: wrap; justify-content: center; margin-top: 12px; }
   .ls-end button {
-    padding: 11px 18px; border-radius: 10px; cursor: pointer;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 13.5px; border: 0;
+    padding: 11px 18px; border-radius: 999px; cursor: pointer;
+    font-family: var(--font-body); font-weight: 700; font-size: 13.5px; border: 0;
   }
-  .ls-end .primary { background: var(--signal); color: #fff; box-shadow: var(--shadow-primary); }
+  .ls-end .primary { background: var(--signal-soft); color: var(--signal-ink); box-shadow: var(--shadow-primary); }
   .ls-end .ghost { background: rgba(255,255,255,0.16); color: #fff; backdrop-filter: blur(8px); }
 
   /* Article details disclosure */
   .article-disclosure {
-    margin-top: 18px; border: 1px solid var(--hairline); border-radius: 12px;
+    margin-top: 18px; border: 1px solid var(--hairline); border-radius: 20px;
     background: var(--bg-2); box-shadow: var(--shadow-sm); overflow: hidden;
   }
   .article-disclosure summary {
     list-style: none; cursor: pointer; padding: 14px 18px;
     display: flex; align-items: center; gap: 10px;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; color: var(--ink-50);
+    font-family: var(--font-body); font-weight: 700; color: var(--ink-50);
   }
   .article-disclosure summary::-webkit-details-marker { display: none; }
   .article-disclosure summary .chev { transition: transform 0.2s; color: var(--ink-500); }
@@ -211,10 +211,10 @@
       <span data-en="Back to course" data-es="Volver al curso">Back to course</span>
     </a>
     <div style="display: flex; align-items: center; gap: 10px;">
-      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: 'Inter', system-ui, sans-serif;" onclick="toggleReadAloud()" title="Read this chapter aloud">🔊</button>
+      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: var(--font-body);" onclick="toggleReadAloud()" title="Read this chapter aloud">🔊</button>
       <div class="lang-pill" style="display:inline-flex;padding:3px;border-radius:7px;background:var(--bg-3);border:1px solid var(--hairline);">
-        <button data-lang="en" onclick="setLang('en')" class="lp" style="border:0;background:transparent;font-family: 'Inter', system-ui, sans-serif;font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">EN</button>
-        <button data-lang="es" onclick="setLang('es')" class="lp" style="border:0;background:transparent;font-family: 'Inter', system-ui, sans-serif;font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">ES</button>
+        <button data-lang="en" onclick="setLang('en')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">EN</button>
+        <button data-lang="es" onclick="setLang('es')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">ES</button>
       </div>
       <span class="time-pill" id="timePill">0 MIN</span>
       <div style="font-size: 12px; font-weight: 700; color: var(--ink-500); letter-spacing: 0.08em;">CHAPTER <span id="chapNum">—</span></div>
@@ -253,6 +253,20 @@
     document.getElementById('lessonSub').textContent = 'Try going back to the path.';
     throw new Error('No chapter ' + lessonId);
   }
+
+  // Locked chapter opened by URL: replace the page with a clear message (the
+  // server refuses time + completion for it anyway).
+  fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(lessonId), { credentials: 'same-origin' })
+    .then(r => r.ok ? r.json() : {})
+    .then(j => {
+      if (j.unlocked !== false) return;
+      const es = (localStorage.getItem('apex_lang') === 'es');
+      for (let i = 1; i < 10000; i++) clearInterval(i);  // stop the local lesson timer on this dead-end page
+      document.body.innerHTML = '<div style="max-width:520px;margin:96px auto;padding:0 20px;text-align:center;font-family:var(--font-body,Inter),system-ui,sans-serif;">'
+        + '<h1 style="font-family:var(--font-display,Fraunces),serif;font-size:28px;color:var(--ink-50);margin:0 0 12px;">' + (es ? 'Este capítulo está bloqueado' : 'This chapter is locked') + '</h1>'
+        + '<p style="color:var(--ink-400);font-size:15px;line-height:1.6;margin:0 0 24px;">' + (es ? 'Los capítulos se abren en orden. Termina el capítulo anterior para continuar.' : 'Chapters open in order. Finish the previous chapter to continue.') + '</p>'
+        + '<a href="dashboard.html" class="btn btn-primary">' + (es ? 'Volver a mi curso' : 'Back to my course') + '</a></div>';
+    }).catch(() => {});
 
   // Apply Spanish overlay if user language is ES and a translation exists for this chapter.
   let chapter = baseChapter;
@@ -620,8 +634,8 @@
         </summary>
         <div class="body">
           ${bodyHtml}
-          ${keyHtml ? `<div style="margin-top: 14px; padding: 14px; border-radius: 10px; background: var(--signal-bg); border: 1px solid rgba(29,78,216,0.30);">
-            <div style="font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-bottom: 8px;">Key points</div>
+          ${keyHtml ? `<div style="margin-top: 14px; padding: 14px; border-radius: 10px; background: var(--signal-bg); border: 1px solid rgba(46,125,91,0.30);">
+            <div style="font-family: var(--font-body); font-size: 11px; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-bottom: 8px;">Key points</div>
             <ul style="list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 8px;">${keyHtml}</ul>
           </div>` : ''}
         </div>
@@ -668,7 +682,7 @@
       </section>
       <section class="step" data-step="2">
         <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">Question <span id="qNum">1</span> / ${total}</h2>
-        <div id="examScore" style="font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--ink-500); letter-spacing: 0.14em; margin-bottom: 18px;">CORRECT 0 · WRONG 0 · NEED ${passNeeded}</div>
+        <div id="examScore" style="font-family: var(--font-body); font-size: 11px; color: var(--ink-500); letter-spacing: 0.14em; margin-bottom: 18px;">CORRECT 0 · WRONG 0 · NEED ${passNeeded}</div>
         <div id="quizContent"></div>
       </section>
       <section class="step" data-step="3">${completePanel()}</section>

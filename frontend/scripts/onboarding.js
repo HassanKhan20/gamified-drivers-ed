@@ -77,10 +77,10 @@
   ];
 
   const CSS = `
-  .gl-ob-backdrop { position: fixed; inset: 0; background: rgba(15,17,22,0.55); display: flex;
+  .gl-ob-backdrop { position: fixed; inset: 0; background: rgba(14,40,26,0.55); display: flex;
     align-items: center; justify-content: center; padding: 20px; z-index: 1000; }
   .gl-ob { background: var(--bg-2); color: var(--ink-50); border: 1px solid var(--hairline);
-    border-radius: 14px; box-shadow: var(--shadow-lg); width: 100%; max-width: 560px;
+    border-radius: 22px; box-shadow: var(--shadow-lg); width: 100%; max-width: 560px;
     max-height: calc(100vh - 40px); overflow: auto; padding: 28px 28px 22px; font-family: var(--font-body); }
   .gl-ob-step { font-size: 11px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700;
     color: var(--signal-deep); margin-bottom: 8px; }
@@ -93,9 +93,9 @@
   .gl-ob-dot { width: 8px; height: 8px; border-radius: 50%; background: var(--hairline-strong); }
   .gl-ob-dot.on { background: var(--signal); }
   .gl-ob-actions { display: flex; justify-content: space-between; align-items: center; gap: 12px; }
-  .gl-ob-btn { font: 600 14px var(--font-body); border-radius: 10px; padding: 11px 18px; cursor: pointer;
+  .gl-ob-btn { font: 700 14px var(--font-body); border-radius: 999px; padding: 11px 18px; cursor: pointer;
     border: 1px solid var(--hairline-strong); background: transparent; color: var(--ink-300); }
-  .gl-ob-btn.primary { background: var(--signal); border-color: var(--signal); color: var(--bg-2); }
+  .gl-ob-btn.primary { background: var(--signal-soft); border-color: var(--signal-soft); color: var(--signal-ink); }
   .gl-ob-btn:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
   @media (prefers-reduced-motion: no-preference) { .gl-ob { animation: gl-ob-in 0.18s ease-out; } }
   @keyframes gl-ob-in { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }

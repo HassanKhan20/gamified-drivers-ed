@@ -6,22 +6,22 @@
 <title>Goodlane — Right-of-Way Sequencer</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
-  body { padding: 0; background: var(--paper-2, #faf6ec); position: relative; min-height: 100vh; overflow-x: hidden; }
+  body { padding: 0; background: var(--bg-1); position: relative; min-height: 100vh; overflow-x: hidden; }
   body::before {
     content: ''; position: fixed; inset: 0; pointer-events: none; z-index: -1;
     background: linear-gradient(180deg, #d6e4ee 0%, #ede4d0 65%, #f0d8ba 100%);
   }
   .frame { max-width: 880px; margin: 0 auto; padding: 22px 22px 80px; }
   .top { display: flex; justify-content: space-between; align-items: center; margin-bottom: 22px; }
-  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 7px; }
+  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
   .back:hover { color: var(--ink-50); background: var(--bg-3); }
   .hud-row { display: flex; gap: 8px; align-items: center; }
-  .hud-pill { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,0.92); border: 1px solid var(--hairline); font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700; color: var(--ink-300); letter-spacing: 0.10em; box-shadow: 0 2px 6px -2px rgba(15,17,22,0.10); }
-  .hud-pill.signal { color: var(--signal-deep); border-color: #b9e0cf; background: var(--signal-bg); }
-  .hud-pill.danger { color: var(--danger, #b34534); border-color: #f3c4b8; background: #fdeeee; }
+  .hud-pill { display: inline-flex; align-items: center; gap: 6px; padding: 7px 13px; border-radius: 999px; background: rgba(255,255,255,0.92); border: 1px solid var(--hairline); font-family: var(--font-body); font-size: 11px; font-weight: 700; color: var(--ink-300); letter-spacing: 0.10em; box-shadow: 0 2px 6px -2px rgba(14,40,26,0.10); }
+  .hud-pill.signal { color: var(--signal-deep); border-color: var(--hairline); background: var(--signal-bg); }
+  .hud-pill.danger { color: var(--danger); border-color: #f3c4b8; background: #fdeeee; }
 
   h1{ font-family: var(--font-display); font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin: 8px 0 4px; }
   .sub { color: var(--ink-500); font-size: 14px; margin-bottom: 22px; }
@@ -32,14 +32,14 @@
       radial-gradient(circle at 50% 38%, #ede9d9 0%, #d8d2bf 70%);
     border: 1px solid var(--hairline); border-radius: 18px;
     overflow: hidden;
-    box-shadow: 0 14px 36px -16px rgba(15,17,22,0.20);
+    box-shadow: 0 14px 36px -16px rgba(14,40,26,0.20);
   }
   .center-node {
     position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%);
-    width: 30%; height: 30%; border: 2px dashed rgba(29,78,216,0.50); border-radius: 12px;
+    width: 30%; height: 30%; border: 2px dashed rgba(46,125,91,0.50); border-radius: 12px;
     background: rgba(255,255,255,0.45);
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal-deep); letter-spacing: 0.16em; font-weight: 700;
+    font-family: var(--font-body); font-size: 11px; color: var(--signal-deep); letter-spacing: 0.16em; font-weight: 700;
   }
   /* Roads — asphalt look with painted lane lines */
   .road-h, .road-v {
@@ -73,14 +73,14 @@
   .car .plate {
     position: absolute; bottom: 6px; left: 50%; transform: translateX(-50%);
     background: rgba(0,0,0,0.6); padding: 2px 6px; border-radius: 3px;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: #fff; letter-spacing: 0.10em;
+    font-family: var(--font-body); font-size: 10px; color: #fff; letter-spacing: 0.10em;
   }
   .car .order {
     position: absolute; top: 6px; right: 6px;
     background: var(--signal); color: var(--bg-0);
     width: 22px; height: 22px; border-radius: 50%;
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 12px;
+    font-family: var(--font-body); font-weight: 800; font-size: 12px;
     box-shadow: 0 0 12px var(--signal-glow);
   }
   .car .stop-sign {
@@ -89,7 +89,7 @@
     background: var(--danger); border: 1.5px solid #fff;
     clip-path: polygon(30% 4%, 70% 4%, 96% 30%, 96% 70%, 70% 96%, 30% 96%, 4% 70%, 4% 30%);
     display: flex; align-items: center; justify-content: center;
-    font-family: 'Inter'; font-weight: 800; font-size: 6px; color: #fff;
+    font-family: var(--font-body); font-weight: 800; font-size: 6px; color: #fff;
   }
 
   /* car positions: north (top), east (right), south (bottom), west (left) */
@@ -115,38 +115,38 @@
     padding: 8px 12px; border-radius: 999px;
     background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
     border: 1px solid #b9e0cf;
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; color: var(--signal-deep);
+    font-family: var(--font-body); font-size: 11px; color: var(--signal-deep);
     letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700;
-    z-index: 5; box-shadow: 0 2px 6px -2px rgba(15,17,22,0.10);
+    z-index: 5; box-shadow: 0 2px 6px -2px rgba(14,40,26,0.10);
   }
   .arrival {
     position: absolute; top: 14px; right: 14px;
     padding: 8px 12px; border-radius: 999px;
     background: rgba(255,255,255,0.92); backdrop-filter: blur(8px);
     border: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--ink-300);
+    font-family: var(--font-body); font-size: 10.5px; color: var(--ink-300);
     letter-spacing: 0.10em; font-weight: 700;
-    z-index: 5; box-shadow: 0 2px 6px -2px rgba(15,17,22,0.10);
+    z-index: 5; box-shadow: 0 2px 6px -2px rgba(14,40,26,0.10);
   }
 
   .feedback {
     margin-top: 22px; padding: 14px 18px; border-radius: 12px;
     background: rgba(255,255,255,0.95); border: 1px solid var(--hairline);
     font-size: 14px; color: var(--ink-300); line-height: 1.5;
-    box-shadow: 0 6px 16px -8px rgba(15,17,22,0.10);
+    box-shadow: 0 6px 16px -8px rgba(14,40,26,0.10);
     display: none;
   }
   .feedback.show { display: block; }
-  .feedback.good { border-color: #b9e0cf; background: var(--signal-bg); color: var(--signal-deep); }
+  .feedback.good { border-color: var(--hairline); background: var(--signal-bg); color: var(--signal-deep); }
   .feedback.bad  { border-color: #f3c4b8; background: #fdeeee; color: #8a3925; }
 
-  .end-screen { display: none; padding: 32px; background: linear-gradient(135deg, #fef3c7, var(--bg-2)); border: 1px solid #f3d7b1; border-radius: 18px; text-align: center; box-shadow: 0 18px 40px -12px rgba(15,17,22,0.18); margin-top: 24px; }
+  .end-screen { display: none; padding: 32px; background: linear-gradient(135deg, #fef3c7, var(--bg-2)); border: 1px solid #f3d7b1; border-radius: 18px; text-align: center; box-shadow: 0 18px 40px -12px rgba(14,40,26,0.18); margin-top: 24px; }
   .end-screen.show { display: block; }
   .end-circle { width: 84px; height: 84px; border-radius: 50%; background: var(--signal); margin: 0 auto 18px; display: flex; align-items: center; justify-content: center; box-shadow: var(--shadow-primary); }
   .end-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; max-width: 480px; margin: 22px auto 26px; }
-  .end-stat { padding: 14px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--hairline); }
+  .end-stat { padding: 14px; border-radius: 20px; background: var(--bg-2); border: 1px solid var(--hairline); }
   .end-stat .num{ font-family: var(--font-display); font-weight: 800; font-size: 24px; color: var(--signal); }
-  .end-stat .lbl { font-family: 'Inter', system-ui, sans-serif; font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 6px; }
+  .end-stat .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 6px; }
 </style>
 </head>
 <body>
@@ -166,7 +166,7 @@
   <h1>Right-of-Way Sequencer</h1>
   <p class="sub">Four cars at a 4-way stop. Click them in correct departure order. <strong>Rule: whoever stopped FIRST goes first. If two cars stopped at the same time, the one on the RIGHT goes first</strong> (the other yields to the right). 100 pts per round, -25 per misclick.</p>
   <details style="background: rgba(255,255,255,0.92); border: 1px solid var(--hairline); border-radius: 12px; padding: 12px 16px; margin-bottom: 22px; font-size: 13.5px;">
-    <summary style="cursor: pointer; font-family: 'Inter', system-ui, sans-serif; font-weight: 700; color: var(--ink-50);">How to play (open me first)</summary>
+    <summary style="cursor: pointer; font-family: var(--font-body); font-weight: 700; color: var(--ink-50);">How to play (open me first)</summary>
     <ol style="margin: 10px 0 4px 18px; line-height: 1.6; color: var(--ink-300);">
       <li>Each car shows its <strong>arrival time</strong> in seconds when it stopped (smaller = arrived earlier).</li>
       <li>Click the car that should go FIRST, then the next, etc.</li>
@@ -383,7 +383,7 @@
   function flash(text, kind) {
     const el = document.createElement('div');
     el.textContent = text;
-    el.style.cssText = `position:fixed;top:30%;left:50%;transform:translate(-50%,-50%);font-family: 'Inter', system-ui, sans-serif;font-weight:800;font-size:42px;z-index:9999;pointer-events:none;animation:flash 0.9s ease-out forwards;color:${kind==='good'?'var(--signal)':'var(--danger)'};text-shadow:0 0 30px ${kind==='good'?'var(--signal-glow)':'rgba(255,59,92,0.5)'};`;
+    el.style.cssText = `position:fixed;top:30%;left:50%;transform:translate(-50%,-50%);font-family: var(--font-body);font-weight:800;font-size:42px;z-index:9999;pointer-events:none;animation:flash 0.9s ease-out forwards;color:${kind==='good'?'var(--signal)':'var(--danger)'};text-shadow:0 0 30px ${kind==='good'?'var(--signal-glow)':'rgba(255,59,92,0.5)'};`;
     document.body.appendChild(el);
     setTimeout(() => el.remove(), 900);
   }

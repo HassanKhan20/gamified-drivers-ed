@@ -192,6 +192,7 @@ def bind_routes(require_user, db_factory, require_student=None):
         floor_min = _load_curriculum_minutes().get(lesson_id)
         with db_factory() as c:
             total = chapter_seconds_for(c, user["id"], lesson_id)
+            unlocked = floor_min is None or is_unlocked(c, user["id"], lesson_id)
         if floor_min is None:
             # No floor for this lesson_id - UI should not gate.
             return {
@@ -208,6 +209,7 @@ def bind_routes(require_user, db_factory, require_student=None):
             "accumulated_seconds": total,
             "remaining_seconds": max(0, required - total),
             "met": total >= required,
+            "unlocked": unlocked,
         }
 
     @router.post("/event")

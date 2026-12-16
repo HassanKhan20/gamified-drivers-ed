@@ -1,59 +1,61 @@
-/* Goodlane — neutral, professional theme.
-   White surfaces, Inter typography, blue+amber brand.
-   Tokens declared in OKLCH (perceptually uniform) for consistent contrast
-   across hues; hex on the right is the equivalent for reference/tooling. */
+/* Goodlane — eco theme (pine / leaf sage), shared by the landing page and
+   every in-course page. Matched to the Goodlane logo: pine type, leaf-sage
+   actions, soft green-white ground, white cards. Manrope typography.
+   Contrast: every text token is >= 4.5:1 on --bg-1 and --bg-2. */
 
 :root {
-  color-scheme: light dark;  /* opt in to browser dark-mode surfaces (form controls, scrollbars) */
+  color-scheme: light;  /* always light: the course is white even when the OS is in dark mode */
 
   /* Surfaces */
-  --bg-0: oklch(96.6% 0.003 264);         /* #f3f4f6  deepest neutral — section divider */
-  --bg-1: oklch(100% 0 0);                /* #ffffff  default page background */
-  --bg-2: oklch(100% 0 0);                /* #ffffff  elevated surface (cards, panels) */
-  --bg-3: oklch(97.6% 0.003 264);         /* #f6f7f8  recessed surface (inputs, inset rows) */
+  --bg-0: #e9f2e7;                 /* deeper ground — section divider */
+  --bg-1: #ffffff;                 /* page background (white) */
+  --bg-2: #ffffff;                 /* elevated surface (cards, panels) */
+  --bg-3: #f0f5ed;                 /* recessed surface (inputs, inset rows) */
 
-  --glass:   oklch(100% 0 0);
-  --glass-2: oklch(98.6% 0.002 264);
+  --glass:   #ffffff;
+  --glass-2: #f9fbf7;
 
-  /* Borders — neutral grey hairlines */
-  --hairline:        oklch(91.5% 0.006 264); /* #e5e7eb */
-  --hairline-strong: oklch(84.2% 0.010 264); /* #d1d5db */
+  /* Borders — soft sage hairlines */
+  --hairline:        #d8e5d9;
+  --hairline-strong: #bcd2c1;
 
-  /* Text — high contrast on white. All ratios ≥ 4.5:1 for body sizes. */
-  --ink-50:  oklch(16.2% 0.014 250);      /* #0f1419  HEADLINE / strongest */
-  --ink-100: oklch(21.0% 0.020 260);      /* #1a202c  primary body */
-  --ink-300: oklch(35.5% 0.020 258);      /* #374151  secondary heading */
-  --ink-500: oklch(53.0% 0.020 265);      /* #6b7280  body muted (~4.9:1 on white — AA) */
-  --ink-700: oklch(45.0% 0.020 262);      /* #666a72  tertiary, captions (~5.6:1 on white — AA normal) */
-  --ink-900: oklch(84.2% 0.010 264);      /* #d1d5db  placeholder / disabled */
+  /* Text — pine inks */
+  --ink-50:  #173828;              /* HEADLINE / strongest */
+  --ink-100: #28483a;              /* primary body */
+  --ink-300: #2f5241;              /* secondary heading */
+  --ink-500: #52695d;              /* body muted (~5.5:1 on ground) */
+  --ink-700: #56695e;              /* tertiary, captions */
+  --ink-900: #b9cbbd;              /* placeholder / disabled */
 
-  /* Brand — Goodlane blue (matches the wordmark).
-     OKLCH lightness picked so light/dark palettes have equivalent perceived weight. */
-  --signal:       oklch(48.8% 0.243 264);   /* #1d4ed8  primary action / brand */
-  --signal-soft:  oklch(62.3% 0.214 260);   /* #3b82f6  lighter (hover, accents) */
-  --signal-deep:  oklch(35.7% 0.198 265);   /* #1e3a8a  darker (pressed, deep ink) */
-  --signal-bg:    oklch(93.5% 0.038 254);   /* #dbeafe  tint background */
-  --signal-glow:  rgba(29,78,216,0.20);     /* soft drop-shadow (uses rgba for alpha) */
+  /* Brand — leaf green. --signal carries white text (5:1). */
+  --signal:       #2e7d5b;         /* primary brand / links / active */
+  --signal-soft:  #57b48c;         /* leaf sage (CTA fill, accents) */
+  --signal-deep:  #1e4634;         /* pine (pressed, deep ink) */
+  --signal-bg:    #e3f1e6;         /* tint background */
+  --signal-glow:  rgba(46,125,91,0.20);
+  --signal-ink:   #0f2c1e;         /* text on --signal-soft */
+  --on-signal:    #ffffff;         /* text on --signal */
+  --signal-soft-hover: #4aa57e;    /* hover for --signal-soft fills */
 
-  /* Secondary accent — Goodlane amber (matches the wordmark). */
-  --cyan:         oklch(75.2% 0.171 66);    /* #f59e0b  amber-500 */
-  --cyan-glow:    rgba(245,158,11,0.20);
+  /* Secondary accent — warm sun (streaks, highlights). */
+  --cyan:         #c98512;
+  --cyan-glow:    rgba(201,133,18,0.20);
 
   /* Status */
-  --danger:       oklch(48.0% 0.193 27);    /* #b91c1c */
-  --danger-glow:  rgba(185,28,28,0.20);
-  --warn:         oklch(56.7% 0.148 60);    /* #b76e16 */
-  --info:         oklch(41.1% 0.221 264);   /* #1e40af */
+  --danger:       #b42318;
+  --danger-glow:  rgba(180,35,24,0.20);
+  --warn:         #965a0b;
+  --info:         #2b6c80;
 
   /* Legacy aliases (older templates reference these) */
   --racing:        var(--signal);
   --racing-light:  var(--signal-soft);
   --racing-dark:   var(--signal-deep);
   --racing-50:     var(--signal-bg);
-  --racing-100:    oklch(87.1% 0.062 253);  /* #bfdbfe  blue-200 */
+  --racing-100:    #c9e5d2;
   --ember:         var(--cyan);
-  --ember-light:   oklch(82.4% 0.174 78);   /* #fbbf24  amber-400 */
-  --ember-50:      oklch(96.0% 0.058 96);   /* #fef3c7  amber-100 */
+  --ember-light:   #f2c46a;
+  --ember-50:      #fbf1dc;
   --paper:         var(--bg-1);
   --paper-2:       var(--bg-3);
   --stone-200:     var(--hairline);
@@ -61,122 +63,57 @@
   --ink-950:       var(--ink-50);
   --ink-400:       var(--ink-700);
 
-  /* Shadows — soft, defined once. Never stack; never inline. */
-  --shadow-sm: 0 1px 2px rgba(15,17,22,0.04);
-  --shadow:    0 4px 14px rgba(15,17,22,0.05);
-  --shadow-lg: 0 18px 44px -16px rgba(15,17,22,0.12);
-  --shadow-primary: 0 12px 26px -10px rgba(29,78,216,0.30);
+  /* Shadows — soft, pine-tinted. Never stack; never inline. */
+  --shadow-sm: 0 1px 2px rgba(30,70,52,0.05);
+  --shadow:    0 8px 24px -10px rgba(30,70,52,0.20);
+  --shadow-lg: 0 24px 60px -24px rgba(30,70,52,0.24);
+  --shadow-primary: 0 8px 24px -10px rgba(30,70,52,0.30);
+
+  /* Shape */
+  --radius-card: 20px;
+  --radius-field: 12px;
 }
 
 /* ---------- Dark mode ----------
-   Auto-switch on prefers-color-scheme: dark. Users can also force a mode
-   via <html data-theme="dark"> or <html data-theme="light"> (see settings.html).
-   Dark-mode brand blue is *lighter* and slightly *desaturated* so it doesn't
-   vibrate against the deep neutral background. Shadows are reduced heavily
-   and elevation is signaled with borders instead. */
-@media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
-    --bg-0: oklch(11.0% 0.010 260);         /* deepest neutral */
-    --bg-1: oklch(15.0% 0.012 260);         /* page background */
-    --bg-2: oklch(18.5% 0.014 260);         /* elevated surface */
-    --bg-3: oklch(22.5% 0.016 260);         /* recessed surface (inputs) */
-
-    --glass:   oklch(18.5% 0.014 260);
-    --glass-2: oklch(22.5% 0.016 260);
-
-    --hairline:        oklch(30.0% 0.020 260);
-    --hairline-strong: oklch(38.0% 0.025 260);
-
-    /* Inverted ink scale — near-white primary text, greyer captions. */
-    --ink-50:  oklch(97.0% 0.005 260);      /* HEADLINE */
-    --ink-100: oklch(92.0% 0.008 260);      /* primary body */
-    --ink-300: oklch(78.0% 0.014 260);      /* secondary heading */
-    --ink-500: oklch(62.0% 0.020 260);      /* body muted */
-    --ink-700: oklch(68.0% 0.020 260);      /* tertiary, captions (~5.2:1 on dark bg — AA) */
-    --ink-900: oklch(36.0% 0.020 260);      /* placeholder / disabled */
-
-    /* Lighten + slightly desaturate brand for dark mode. */
-    --signal:       oklch(70.0% 0.170 262);   /* was 48.8% in light */
-    --signal-soft:  oklch(78.0% 0.140 260);
-    --signal-deep:  oklch(56.0% 0.190 264);
-    --signal-bg:    oklch(28.0% 0.070 264);   /* dark tint (blue-shadowed) */
-    --signal-glow:  rgba(96,165,250,0.25);
-
-    --cyan:         oklch(82.0% 0.150 76);    /* amber lightened */
-    --cyan-glow:    rgba(251,191,36,0.25);
-
-    --danger:       oklch(65.0% 0.190 27);
-    --warn:         oklch(72.0% 0.140 62);
-    --info:         oklch(66.0% 0.170 262);
-
-    --racing-100:   oklch(38.0% 0.100 253);
-    --ember-light:  oklch(86.0% 0.155 78);
-    --ember-50:     oklch(30.0% 0.045 82);
-
-    /* Shadows in dark mode: much darker + smaller. Elevation is signaled
-       primarily by borders in dark mode (see article §3 dark-mode table). */
-    --shadow-sm:       0 1px 2px rgba(0,0,0,0.35);
-    --shadow:          0 4px 12px rgba(0,0,0,0.40);
-    --shadow-lg:       0 18px 40px -16px rgba(0,0,0,0.60);
-    --shadow-primary:  0 12px 24px -10px rgba(37,99,235,0.55);
-  }
-}
-
-/* Explicit theme override (dark) — always applies regardless of system pref */
+   Opt-in only via <html data-theme="dark">. The OS dark-mode setting is
+   deliberately ignored: the course is always white. */
 :root[data-theme="dark"] {
-  --bg-0: oklch(11.0% 0.010 260);
-  --bg-1: oklch(15.0% 0.012 260);
-  --bg-2: oklch(18.5% 0.014 260);
-  --bg-3: oklch(22.5% 0.016 260);
-  --glass:   oklch(18.5% 0.014 260);
-  --glass-2: oklch(22.5% 0.016 260);
-  --hairline:        oklch(30.0% 0.020 260);
-  --hairline-strong: oklch(38.0% 0.025 260);
-  --ink-50:  oklch(97.0% 0.005 260);
-  --ink-100: oklch(92.0% 0.008 260);
-  --ink-300: oklch(78.0% 0.014 260);
-  --ink-500: oklch(62.0% 0.020 260);
-  --ink-700: oklch(48.0% 0.020 260);
-  --ink-900: oklch(36.0% 0.020 260);
-  --signal:       oklch(70.0% 0.170 262);
-  --signal-soft:  oklch(78.0% 0.140 260);
-  --signal-deep:  oklch(56.0% 0.190 264);
-  --signal-bg:    oklch(28.0% 0.070 264);
-  --signal-glow:  rgba(96,165,250,0.25);
-  --cyan:         oklch(82.0% 0.150 76);
-  --cyan-glow:    rgba(251,191,36,0.25);
-  --danger:       oklch(65.0% 0.190 27);
-  --warn:         oklch(72.0% 0.140 62);
-  --info:         oklch(66.0% 0.170 262);
-  --racing-100:   oklch(38.0% 0.100 253);
-  --ember-light:  oklch(86.0% 0.155 78);
-  --ember-50:     oklch(30.0% 0.045 82);
-  --shadow-sm:       0 1px 2px rgba(0,0,0,0.35);
-  --shadow:          0 4px 12px rgba(0,0,0,0.40);
-  --shadow-lg:       0 18px 40px -16px rgba(0,0,0,0.60);
-  --shadow-primary:  0 12px 24px -10px rgba(37,99,235,0.55);
+  --bg-0: #0b1712; --bg-1: #0f1f18; --bg-2: #14281f; --bg-3: #1a3027;
+  --glass: #14281f; --glass-2: #1a3027;
+  --hairline: #26402f; --hairline-strong: #34553f;
+  --ink-50: #eef6ec; --ink-100: #dbe8db; --ink-300: #bcd0c1;
+  --ink-500: #97ae9f; --ink-700: #a3b9aa; --ink-900: #3d5a48;
+  --signal: #6cc49c; --signal-soft: #8fd4b4; --signal-deep: #a9dec3;
+  --signal-bg: #1c3a2c; --signal-glow: rgba(108,196,156,0.25); --on-signal: #0f2c1e; --signal-soft-hover: #7ccaa6;
+  --cyan: #e8b04f; --cyan-glow: rgba(232,176,79,0.25);
+  --danger: #f07a6e; --warn: #e5a54a; --info: #7cc0d4;
+  --racing-100: #2c5240; --ember-light: #f2c46a; --ember-50: #33291a;
+  --shadow-sm: 0 1px 2px rgba(0,0,0,0.35);
+  --shadow:    0 4px 12px rgba(0,0,0,0.40);
+  --shadow-lg: 0 18px 40px -16px rgba(0,0,0,0.60);
+  --shadow-primary: 0 12px 24px -10px rgba(0,0,0,0.55);
 }
 
 * { box-sizing: border-box; }
 html, body { margin: 0; padding: 0; }
 :root {
-  /* Single neutral typeface across the app — Inter for everything.
-     Display variant just tightens tracking. No serif, no warmth. */
-  --font-body:    'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
-  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  /* Single typeface across the app — Manrope (matches the landing page).
+     Display variant just tightens tracking. */
+  --font-body:    'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+  --font-display: 'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 }
 body {
   font-family: var(--font-body);
   background: var(--bg-1);
   color: var(--ink-100);
   -webkit-font-smoothing: antialiased;
-  letter-spacing: -0.005em;
-  line-height: 1.55;
+  letter-spacing: -0.003em;
+  line-height: 1.6;
 }
 a { color: inherit; text-decoration: none; }
 
 /* --- Global typographic hierarchy ---
-   Single-typeface app: Inter for everything. Headings differ from body only
+   Single-typeface app: Manrope for everything. Headings differ from body only
    by weight + tighter tracking, not by family. */
 h1, h2, h3, .font-display {
   font-family: var(--font-display);
@@ -230,26 +167,28 @@ body::before { display: none !important; content: none; }
   padding: 6px 8px 18px; margin-bottom: 8px;
   border-bottom: 1px solid var(--hairline);
 }
+.brand-logo { display: block; height: 30px; width: auto; }
+.sidebar-logo .brand-logo { height: 30px; }
 .sidebar-logo-mark {
   width: 32px; height: 32px; border-radius: 8px;
-  background: #ffffff; border: 1px solid var(--hairline);
+  background: var(--bg-2); border: 1px solid var(--hairline);
   display: flex; align-items: center; justify-content: center;
   box-shadow: var(--shadow-sm);
 }
 .sidebar-logo-mark svg { width: 22px; height: 22px; }
 .sidebar-logo-text {
-  font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 17px; letter-spacing: -0.025em;
+  font-family: var(--font-body); font-weight: 800; font-size: 17px; letter-spacing: -0.025em;
   color: var(--ink-50);
 }
 .nav-section-label {
   padding: 14px 12px 6px;
-  font-family: 'Inter', system-ui, sans-serif;
+  font-family: var(--font-body);
   font-size: 10px; font-weight: 600;
   color: var(--ink-700); letter-spacing: 0.18em; text-transform: uppercase;
 }
 .nav-item {
   display: flex; align-items: center; gap: 10px;
-  padding: 9px 12px; border-radius: 8px;
+  padding: 9px 14px; border-radius: 999px;
   color: var(--ink-300); font-size: 13.5px; font-weight: 500;
   transition: all 0.15s;
   cursor: pointer;
@@ -259,12 +198,12 @@ body::before { display: none !important; content: none; }
 .nav-item:hover { background: var(--bg-3); color: var(--ink-50); }
 .nav-item.active {
   background: var(--signal-bg); color: var(--signal-deep);
-  border-color: rgba(14,124,93,0.18);
-  font-weight: 600;
+  border-color: var(--hairline);
+  font-weight: 700;
 }
 .nav-item svg { width: 18px; height: 18px; flex-shrink: 0; }
 .nav-item .badge-soon {
-  margin-left: auto; font-family: 'Inter', system-ui, sans-serif;
+  margin-left: auto; font-family: var(--font-body);
   font-size: 9px; padding: 2px 6px; border-radius: 4px;
   background: var(--bg-3); color: var(--ink-500);
   font-weight: 600; letter-spacing: 0.08em;
@@ -279,7 +218,7 @@ body::before { display: none !important; content: none; }
   margin-bottom: 32px; gap: 16px; flex-wrap: wrap;
 }
 .topbar h1 {
-  font-family: 'Inter', system-ui, sans-serif; font-size: 30px; font-weight: 700;
+  font-family: var(--font-body); font-size: 32px; font-weight: 800;
   margin: 0; letter-spacing: -0.025em; color: var(--ink-50);
 }
 .topbar p { color: var(--ink-500); font-size: 14px; margin: 6px 0 0; }
@@ -289,24 +228,24 @@ body::before { display: none !important; content: none; }
   padding: 7px 14px; border-radius: 999px;
   background: var(--bg-2); border: 1px solid var(--hairline);
   font-size: 12.5px; font-weight: 600; color: var(--ink-300);
-  font-family: 'Inter', system-ui, sans-serif; letter-spacing: 0.02em;
+  font-family: var(--font-body); letter-spacing: 0.02em;
 }
 .stat-pill svg { width: 14px; height: 14px; }
-.stat-pill.streak { color: var(--cyan); border-color: #f3d7b1; background: var(--ember-50); }
-.stat-pill.xp     { color: var(--signal-deep); border-color: #b9e0cf; background: var(--signal-bg); }
+.stat-pill.streak { color: var(--warn); border-color: var(--hairline); background: var(--ember-50); }
+.stat-pill.xp     { color: var(--signal-deep); border-color: var(--hairline); background: var(--signal-bg); }
 .profile-chip {
   width: 36px; height: 36px; border-radius: 50%;
   background: var(--signal);
-  color: #ffffff; display: flex; align-items: center; justify-content: center;
-  font-weight: 700; font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
+  color: var(--bg-2); display: flex; align-items: center; justify-content: center;
+  font-weight: 700; font-family: var(--font-body); font-size: 14px;
 }
 
 /* ---------- CARDS ---------- */
 .card {
   background: var(--bg-2);
   border: 1px solid var(--hairline);
-  border-radius: 14px;
-  padding: 22px;
+  border-radius: var(--radius-card);
+  padding: 24px;
   box-shadow: var(--shadow-sm);
   position: relative;
 }
@@ -315,7 +254,7 @@ body::before { display: none !important; content: none; }
   cursor: pointer; display: block;
 }
 .card-hover:hover {
-  border-color: rgba(14,124,93,0.40);
+  border-color: var(--hairline-strong);
   transform: translateY(-2px);
   box-shadow: var(--shadow);
 }
@@ -323,16 +262,16 @@ body::before { display: none !important; content: none; }
 /* ---------- BUTTONS ---------- */
 .btn {
   display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-  padding: 12px 20px; border-radius: 10px;
-  font-weight: 600; font-size: 13.5px; letter-spacing: 0.01em;
+  padding: 12px 22px; border-radius: 999px;
+  font-weight: 700; font-size: 14px; letter-spacing: 0;
   border: 1px solid transparent; cursor: pointer; font-family: inherit;
   transition: all 0.15s; text-decoration: none;
 }
 .btn-primary {
-  background: var(--signal); color: #ffffff;
+  background: var(--signal-soft); color: var(--signal-ink);
   box-shadow: var(--shadow-primary);
 }
-.btn-primary:hover { background: var(--signal-deep); transform: translateY(-1px); box-shadow: 0 14px 32px -8px rgba(14,124,93,0.40); }
+.btn-primary:hover { background: var(--signal-soft-hover); transform: translateY(-1px); }
 .btn-secondary {
   background: var(--bg-2); color: var(--ink-50);
   border: 1px solid var(--hairline); box-shadow: var(--shadow-sm);
@@ -340,7 +279,7 @@ body::before { display: none !important; content: none; }
 .btn-secondary:hover { background: var(--bg-3); border-color: var(--hairline-strong); }
 .btn-ghost { background: transparent; color: var(--ink-300); }
 .btn-ghost:hover { background: var(--bg-3); color: var(--ink-50); }
-.btn-lg { padding: 14px 26px; font-size: 14px; }
+.btn-lg { padding: 15px 28px; font-size: 15px; }
 .btn-block { width: 100%; }
 
 /* ---------- PROGRESS ---------- */
@@ -358,14 +297,14 @@ body::before { display: none !important; content: none; }
 /* ---------- BADGES ---------- */
 .badge {
   display: inline-flex; align-items: center; gap: 6px;
-  padding: 4px 10px; border-radius: 6px;
-  font-family: 'Inter', system-ui, sans-serif;
+  padding: 4px 10px; border-radius: 999px;
+  font-family: var(--font-body);
   font-size: 10.5px; font-weight: 700; text-transform: uppercase; letter-spacing: 0.12em;
   border: 1px solid;
 }
-.badge-red    { background: #fce8e8; color: var(--danger);    border-color: #f5c6c6; }
-.badge-green  { background: var(--signal-bg); color: var(--signal-deep); border-color: #c5e3d4; }
-.badge-amber  { background: var(--ember-50); color: var(--cyan); border-color: #f3d7b1; }
+.badge-red    { background: var(--bg-3); color: var(--danger);    border-color: var(--hairline); }
+.badge-green  { background: var(--signal-bg); color: var(--signal-deep); border-color: var(--hairline); }
+.badge-amber  { background: var(--ember-50); color: var(--warn); border-color: var(--hairline); }
 .badge-stone  { background: var(--bg-3); color: var(--ink-500); border-color: var(--hairline); }
 
 /* ---------- STREAK ---------- */
@@ -379,7 +318,7 @@ body::before { display: none !important; content: none; }
 .streak-day .day-num { font-size: 12px; font-weight: 700; }
 .streak-day .day-label { font-size: 9px; opacity: 0.7; }
 .streak-day.active {
-  background: var(--signal); color: #ffffff; border-color: var(--signal);
+  background: var(--signal); color: var(--on-signal); border-color: var(--signal);
   box-shadow: var(--shadow-primary);
 }
 .streak-day.today { border-color: var(--signal); color: var(--signal-deep); background: var(--signal-bg); }
@@ -387,10 +326,10 @@ body::before { display: none !important; content: none; }
 /* ---------- BADGE TILES ---------- */
 .badge-tile {
   background: var(--bg-2); border: 1px solid var(--hairline);
-  border-radius: 10px; padding: 14px;
+  border-radius: 16px; padding: 14px;
   display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center;
 }
-.badge-tile.unlocked { background: var(--signal-bg); border-color: rgba(14,124,93,0.20); }
+.badge-tile.unlocked { background: var(--signal-bg); border-color: var(--hairline); }
 .badge-tile.locked { opacity: 0.55; filter: grayscale(0.7); }
 .badge-tile-icon {
   width: 44px; height: 44px; border-radius: 50%;
@@ -399,7 +338,7 @@ body::before { display: none !important; content: none; }
   border: 1px solid var(--hairline);
 }
 .badge-tile.unlocked .badge-tile-icon {
-  background: var(--signal); color: #ffffff; border-color: var(--signal);
+  background: var(--signal); color: var(--on-signal); border-color: var(--signal);
   box-shadow: var(--shadow-primary);
 }
 .badge-tile-name { font-size: 11px; font-weight: 700; color: var(--ink-50); letter-spacing: 0.02em; }
@@ -413,16 +352,16 @@ body::before { display: none !important; content: none; }
   border-radius: 3px 0 0 3px;
 }
 .race-num {
-  font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-style: italic;
+  font-family: var(--font-body); font-weight: 800; font-style: italic;
   letter-spacing: -0.02em; color: var(--ink-50);
 }
 .lap-pill {
   display: inline-flex; align-items: center; gap: 7px;
   padding: 5px 11px; border-radius: 7px;
-  background: linear-gradient(135deg, #15191f, #2a313b); color: #faf6ec;
-  font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+  background: linear-gradient(135deg, var(--lp-pine-900), var(--lp-pine-700)); color: var(--lp-on-dark);
+  font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
   letter-spacing: 0.18em; text-transform: uppercase;
-  border: 1px solid #2a313b;
+  border: 1px solid var(--lp-pine-700);
 }
 .lap-pill::before {
   content: ''; width: 10px; height: 10px;
@@ -448,14 +387,14 @@ body::before { display: none !important; content: none; }
 .fade-in-slow { animation: fade-in 0.9s ease-out forwards; }
 
 .xp-counter {
-  font-family: 'Inter', system-ui, sans-serif; font-weight: 700; color: var(--signal-deep);
+  font-family: var(--font-body); font-weight: 700; color: var(--signal-deep);
 }
 
 /* ---------- LESSON CHOICES ---------- */
 .choice {
   display: flex; align-items: center; gap: 14px;
   width: 100%; padding: 18px 20px;
-  background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 12px;
+  background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px;
   font-size: 14.5px; font-weight: 500; text-align: left;
   cursor: pointer; transition: all 0.15s;
   font-family: inherit; color: var(--ink-50);
@@ -470,16 +409,16 @@ body::before { display: none !important; content: none; }
   width: 32px; height: 32px; flex-shrink: 0; border-radius: 8px;
   background: var(--bg-3); color: var(--ink-300);
   display: flex; align-items: center; justify-content: center;
-  font-weight: 700; font-family: 'Inter', system-ui, sans-serif;
+  font-weight: 700; font-family: var(--font-body);
   border: 1px solid var(--hairline);
 }
-.choice:hover .choice-letter { background: var(--signal); color: #ffffff; border-color: var(--signal); }
+.choice:hover .choice-letter { background: var(--signal); color: var(--on-signal); border-color: var(--signal); }
 .choice.selected { border-color: var(--signal); background: var(--signal-bg); }
-.choice.selected .choice-letter { background: var(--signal); color: #ffffff; }
+.choice.selected .choice-letter { background: var(--signal); color: var(--on-signal); }
 .choice.correct { border-color: var(--signal); background: var(--signal-bg); }
-.choice.correct .choice-letter { background: var(--signal); color: #ffffff; border-color: var(--signal); }
-.choice.wrong { border-color: var(--danger); background: #fce8e8; }
-.choice.wrong .choice-letter { background: var(--danger); color: #ffffff; border-color: var(--danger); }
+.choice.correct .choice-letter { background: var(--signal); color: var(--on-signal); border-color: var(--signal); }
+.choice.wrong { border-color: var(--danger); background: var(--ember-50); }
+.choice.wrong .choice-letter { background: var(--danger); color: var(--on-signal); border-color: var(--danger); }
 .choice:disabled { cursor: not-allowed; }
 
 /* ---------- STEP TRACKER ---------- */
@@ -491,11 +430,11 @@ body::before { display: none !important; content: none; }
 /* ---------- XP BURST ---------- */
 .xp-burst {
   position: fixed; top: 50%; left: 50%; transform: translate(-50%, -50%) scale(0);
-  font-family: 'Inter', system-ui, sans-serif; font-size: 80px; font-weight: 800;
+  font-family: var(--font-body); font-size: 80px; font-weight: 800;
   color: var(--signal);
   z-index: 9998; pointer-events: none;
   animation: xp-burst-anim 1.6s cubic-bezier(0.16,1,0.3,1) forwards;
-  text-shadow: 0 6px 24px rgba(14,124,93,0.20);
+  text-shadow: 0 6px 24px var(--signal-glow);
 }
 @keyframes xp-burst-anim {
   0%   { transform: translate(-50%, -50%) scale(0); opacity: 0; }
@@ -527,8 +466,8 @@ body::before { display: none !important; content: none; }
 .scenario-tag {
   position: absolute; top: 14px; left: 14px;
   padding: 5px 10px; border-radius: 6px;
-  background: #ffffff; color: var(--signal-deep);
-  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-2); color: var(--signal-deep);
+  font-family: var(--font-body);
   font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em;
   border: 1px solid var(--hairline);
   box-shadow: var(--shadow-sm);
@@ -536,8 +475,8 @@ body::before { display: none !important; content: none; }
 .scenario-meta { position: absolute; top: 14px; right: 14px; display: flex; gap: 6px; }
 .scenario-meta-pill {
   padding: 5px 10px; border-radius: 6px;
-  background: #ffffff; color: var(--ink-300);
-  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-2); color: var(--ink-300);
+  font-family: var(--font-body);
   font-size: 10.5px; font-weight: 600; letter-spacing: 0.10em;
   border: 1px solid var(--hairline);
   box-shadow: var(--shadow-sm);
@@ -549,8 +488,9 @@ body::before { display: none !important; content: none; }
   content: 'COMING SOON';
   position: absolute; inset: 0; z-index: 2;
   display: flex; align-items: center; justify-content: center;
-  background: rgba(255,255,255,0.92);
-  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--glass);
+  opacity: 0.94;
+  font-family: var(--font-body);
   font-size: 12px; font-weight: 700; letter-spacing: 0.30em;
   color: var(--signal-deep);
 }
@@ -568,14 +508,14 @@ body::before { display: none !important; content: none; }
 /* ---------- FORMS ---------- */
 input, textarea, select {
   background: var(--bg-2); border: 1px solid var(--hairline);
-  color: var(--ink-50); border-radius: 10px;
+  color: var(--ink-50); border-radius: var(--radius-field);
   padding: 12px 14px; font-family: inherit; font-size: 14px;
   transition: border-color 0.15s, box-shadow 0.15s;
 }
 input::placeholder, textarea::placeholder { color: var(--ink-700); }
 input:focus, textarea:focus, select:focus {
   outline: none; border-color: var(--signal);
-  box-shadow: 0 0 0 3px rgba(14,124,93,0.15);
+  box-shadow: 0 0 0 3px var(--signal-glow);
 }
 
 /* ---------- Accessibility baseline (WCAG 2.1 AA) ---------- */
@@ -591,3 +531,82 @@ input:focus, textarea:focus, select:focus {
     scroll-behavior: auto !important;
   }
 }
+
+/* ===== Landing palette (eco: pine / leaf sage) =====
+   Used by index.html. Matched to the Goodlane logo: pine type (#1e4634),
+   leaf-sage calls to action (#57b48c), soft green-white ground. */
+:root {
+  --lp-ground:        #f6f9f3;
+  --lp-ground-2:      #e9f2e7;
+  --lp-glow:          #d3ead9;
+  --lp-glow-strong:   #9ccfb2;
+  --lp-pine:          #1e4634;
+  --lp-pine-ink:      #173828;
+  --lp-pine-900:      #12301f;
+  --lp-pine-800:      #183d2a;
+  --lp-pine-700:      #214e37;
+  --lp-emerald:       #57b48c;
+  --lp-emerald-hover: #4aa57e;
+  --lp-emerald-ink:   #0f2c1e;
+  --lp-text:          #28483a;
+  --lp-text-soft:     #52695d;
+  --lp-line:          #d8e5d9;
+  --lp-card:          #ffffff;
+  --lp-card-glass:    rgba(255, 255, 255, 0.72);
+  --lp-on-dark:       #f1f8ef;
+  --lp-on-dark-soft:  #c4dccb;
+  --lp-dark-card:     rgba(255, 255, 255, 0.10);
+  --lp-dark-line:     rgba(255, 255, 255, 0.16);
+  --lp-shadow:        0 24px 60px -24px rgba(30, 70, 52, 0.24);
+  --lp-shadow-sm:     0 8px 24px -10px rgba(30, 70, 52, 0.20);
+  --lp-scrim:         rgba(14, 40, 26, 0.76);
+  --lp-scrim-fade:    rgba(14, 40, 26, 0);
+}
+
+/* ===== App top bar — same glass bar + logo as the landing nav ===== */
+.app-nav {
+  position: sticky; top: 0; z-index: 50;
+  background: color-mix(in srgb, var(--bg-2) 80%, transparent);
+  backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+  border-bottom: 1px solid var(--hairline);
+}
+.app-nav-inner {
+  max-width: 1100px; margin: 0 auto; padding: 0 24px;
+  height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 16px;
+}
+.app-nav .brand { display: flex; align-items: center; }
+.app-nav .brand-logo { height: 30px; }
+.app-nav-links { display: flex; align-items: center; gap: 6px; }
+.app-nav-links a {
+  font-size: 14px; font-weight: 600; color: var(--ink-300);
+  padding: 8px 14px; border-radius: 999px; text-decoration: none;
+}
+.app-nav-links a:hover { background: var(--bg-3); color: var(--ink-50); }
+.app-nav-links a[aria-current="page"] { background: var(--signal-bg); color: var(--signal-deep); font-weight: 700; }
+@media (max-width: 560px) {
+  .app-nav-inner { padding: 0 14px; height: 58px; }
+  .app-nav .brand-logo { height: 24px; }
+  .app-nav-links a { padding: 7px 10px; font-size: 13px; }
+}
+
+/* Landing-style pill CTA with arrow disc (mirrors index.html .btn-go) */
+.btn-go {
+  display: inline-flex; align-items: center; gap: 12px;
+  background: var(--signal-soft); color: var(--signal-ink);
+  font-weight: 700; font-size: 15px; text-decoration: none;
+  padding: 7px 7px 7px 22px; border-radius: 999px; border: 0;
+  box-shadow: var(--shadow-primary);
+  transition: background .15s ease, transform .15s ease;
+}
+.btn-go:hover { background: var(--signal-soft-hover); transform: translateY(-1px); }
+.btn-go .arrow {
+  width: 34px; height: 34px; border-radius: 50%;
+  background: var(--signal-deep); color: var(--bg-1);
+  display: grid; place-items: center; flex: 0 0 auto;
+}
+.btn-go .arrow svg { width: 16px; height: 16px; }
+
+/* Dark mode: flip the pine wordmark to a light leaf tone (hue preserved).
+   Only when dark is forced via data-theme. */
+}
+:root[data-theme="dark"] :is(.app-nav, .sidebar-logo, .topbar, .foot-row, .auth-frame) .brand-logo { filter: invert(1) hue-rotate(180deg); }

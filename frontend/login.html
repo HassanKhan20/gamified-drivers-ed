@@ -6,27 +6,20 @@
 <title>Goodlane — Sign in</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 <style>
   body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-  .auth-frame { position: relative; max-width: 420px; width: 100%; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 14px; padding: 36px; box-shadow: var(--shadow-lg); }
-  .auth-frame::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--signal); border-radius: 14px 14px 0 0; }
-  .auth-corners::before, .auth-corners::after, .auth-corners > i::before, .auth-corners > i::after { content: ''; position: absolute; width: 14px; height: 14px; border-color: var(--signal); border-style: solid; border-width: 0; opacity: 0.45; }
-  .auth-corners::before { top: 12px; left: 12px; border-top-width: 1.5px; border-left-width: 1.5px; }
-  .auth-corners::after  { top: 12px; right: 12px; border-top-width: 1.5px; border-right-width: 1.5px; }
-  .auth-corners > i::before { bottom: 12px; left: 12px; border-bottom-width: 1.5px; border-left-width: 1.5px; }
-  .auth-corners > i::after  { bottom: 12px; right: 12px; border-bottom-width: 1.5px; border-right-width: 1.5px; }
-  .auth-corners > i { position: absolute; inset: 0; pointer-events: none; }
+  .auth-frame { position: relative; max-width: 420px; width: 100%; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; padding: 36px; box-shadow: var(--shadow-lg); }
 
-  label { display: block; font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; }
-  input[type=email], input[type=password] { width: 100%; padding: 11px 13px; border-radius: 9px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-100); font-size: 14.5px; font-family: inherit; }
-  input:focus { outline: none; border-color: var(--signal); box-shadow: 0 0 0 3px rgba(29,78,216,0.15); }
+  label { display: block; font-family: var(--font-body); font-size: 10.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; }
+  input[type=email], input[type=password] { width: 100%; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-100); font-size: 14.5px; font-family: inherit; }
+  input:focus { outline: none; border-color: var(--signal); box-shadow: 0 0 0 3px rgba(46,125,91,0.15); }
 
-  .auth-eyebrow { font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; color: var(--signal); letter-spacing: 0.20em; text-transform: uppercase; margin-bottom: 14px; }
-  h1{ font-family: var(--font-display); font-size: 28px; font-weight: 700; margin: 0 0 6px; letter-spacing: -0.025em; color: var(--ink-50); }
+  .auth-eyebrow { font-family: var(--font-body); font-size: 11px; font-weight: 700; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px; }
+  h1{ font-family: var(--font-display); font-size: 28px; font-weight: 800; margin: 0 0 6px; letter-spacing: -0.025em; color: var(--ink-50); }
   .sub { color: var(--ink-500); font-size: 13.5px; margin: 0 0 24px; }
-  .err { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 8px; background: #fce8e8; border: 1px solid #f5c6c6; color: var(--danger); font-family: 'Inter', system-ui, sans-serif; font-size: 12px; letter-spacing: 0.05em; }
+  .err { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--ember-50); border: 1px solid var(--hairline); color: var(--danger); font-family: var(--font-body); font-size: 12px; letter-spacing: 0.05em; }
   .alt-link { font-size: 13px; color: var(--ink-500); text-align: center; margin-top: 20px; }
   .alt-link a { color: var(--signal); }
 </style>
@@ -35,8 +28,7 @@
   <div class="auth-frame auth-corners fade-in">
     <i></i>
     <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;">
-      <div class="sidebar-logo-mark" style="background:#ffffff;border:1px solid var(--hairline);box-shadow:var(--shadow-sm);width:30px;height:30px;font-size:15px;"><svg viewBox="0 0 32 32" fill="none" width="22" height="22" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><g stroke="#1d4ed8" stroke-width="2.4" stroke-linecap="round"><path d="M 14 4 C 6 12, 22 18, 12 24 C 6 28, 16 30, 14 30"/><path d="M 20 4 C 28 12, 12 18, 22 24 C 28 28, 18 30, 20 30"/></g></svg></div>
-      <span class="sidebar-logo-text" style="font-size:15px;"><span style="color:#1d4ed8;">Good</span><span style="color:#f59e0b;">Lane</span></span>
+      <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
     </a>
 
     <div class="auth-eyebrow">/ Sign in</div>

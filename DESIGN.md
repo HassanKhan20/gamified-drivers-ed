@@ -23,146 +23,132 @@ by it.
 - Duolingo — too playful, too gamified-cartoon
 - Notion / Linear defaults — too flat-cold-startup, no warmth
 - "AI slop" hallmarks: pastel gradients, floating cards with rainbow drop shadows,
-  cartoon 3D emoji icons, `rounded-full` pills everywhere, hero backgrounds
+  cartoon 3D emoji icons, hero backgrounds
   with animated blobs, colored top-border stripes on cards
-- Serif-heavy legal/law-firm sites — Fraunces is used for warmth, not gravitas
+- Serif-heavy legal/law-firm sites
 
 **Reference brands (aesthetic direction, not copying):**
 - Stripe.com marketing pages — quiet confidence, tight typography, restrained color
 - Vercel.com — cleanliness, but with more warmth than they use
-- Any editorial site that uses Fraunces well (Basecamp Books, Fraunces.com itself)
+- Calm eco / outdoor brands — soft green ground, pine type, photography over illustration
 
 ---
 
 ## 2. Typography
 
-### Font pair (loaded from Google Fonts, single request)
+### One typeface (loaded from Google Fonts)
 
-- **Display / headings**: `Fraunces` (variable, `opsz 9..144`, weights `500 600 700 800`)
-- **Body / UI**: `Inter` (variable, weights `400 500 600 700 800`)
-- **No third typeface.** No monospace font — the `.mono` utility class uses
-  Inter uppercase with wide tracking to achieve the same eyebrow-tag effect.
+- **Everything**: `Manrope` (weights `400 500 600 700 800`) — landing page and
+  every in-course page. Headings differ from body by weight and tracking only.
+- **No second or third typeface.** No serif, no monospace — eyebrow tags use
+  Manrope uppercase with wide tracking.
 
 ### CSS token names (defined in `frontend/styles/app.css`)
 
 ```css
---font-display: 'Fraunces', ui-serif, Georgia, 'Times New Roman', serif;
---font-body:    'Inter', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+--font-body:    'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
+--font-display: 'Manrope', -apple-system, BlinkMacSystemFont, system-ui, sans-serif;
 ```
 
-### When each font is used
+Every page loads `family=Manrope:wght@400;500;600;700;800`. Never write a
+font name in a page's CSS — use `var(--font-body)` / `var(--font-display)`.
 
-| Element | Font | Weight | Tracking | Line-height |
-|---|---|---|---|---|
-| Hero h1 (landing) | Fraunces | 700 | `-0.038em` | `1.02` |
-| Section h2 | Fraunces | 700 | `-0.03em`  | `1.10` |
-| Card h3 / feature h3 | Fraunces | 700 | `-0.02em`  | `1.15` |
-| Body copy (p, li) | Inter | 400 | `-0.005em` | `1.55` |
-| Buttons | Inter | 700 | `-0.005em` | `1.20` |
-| Nav links | Inter | 500 | `0` | `1.30` |
-| Wordmark ("GoodLane" in nav / sidebar) | Inter | 800 | `-0.025em` | `1.00` |
-| Form labels | Inter | 600 uppercase | `0.14em` | `1.30` |
-| Small eyebrows / tags (`.mono`) | Inter | 700 uppercase | `0.12em` | `1.30` |
-| Numbers (rewards, prices, stats) | Inter | 800 | `-0.005em` | `1.00` |
+### Scale
 
-### Rules
+| Element | Weight | Tracking | Line-height |
+|---|---|---|---|
+| Hero h1 (landing, uppercase) | 600 | `-0.035em` | `0.98` |
+| Page h1 (app) | 800 | `-0.035em` | `1.05` |
+| Section h2 | 800 | `-0.025em` | `1.10` |
+| Card h3 | 700–800 | `-0.02em` | `1.15` |
+| Body copy | 400 | `-0.003em` | `1.6` |
+| Buttons | 700 | `0` | `1.2` |
+| Eyebrows / labels | 700 uppercase | `0.12–0.16em` | `1.3` |
+| Numbers (prices, stats) | 800 | `-0.02em` | `1.0` |
 
-- **Fraunces italic** (`<em>`) is a signature move — use it once per hero, sparingly on section h2s. Don't use it in buttons, tags, or body copy.
-- **`font-optical-sizing: auto`** MUST be set on any Fraunces element. Set `font-variation-settings: 'opsz' <N>` where N ≈ px size for optimal rendering.
-- **Never use `text-transform: uppercase` on Fraunces.** Serif uppercase reads awkwardly. Uppercase is Inter-only, always with wide tracking.
-- **Never mix a third typeface.** Adding Space Grotesk / IBM Plex / JetBrains Mono is the fastest way to make Goodlane look "AI-designed."
+### Logo
+
+The wordmark is the image `frontend/img/logo.png` (pine "goodlane" + leaf).
+Never re-type it as text or rebuild it in SVG:
+
+```html
+<img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
+```
 
 ---
 
 ## 3. Color Tokens
 
-All colors are defined as CSS variables in `frontend/styles/app.css`. **Never
-hardcode a hex value in HTML or inline styles.** If you need a color that
-doesn't exist in the token system, add a new variable — don't paste a hex.
+All colors are CSS variables in `frontend/styles/app.css`. **Never hardcode a
+hex value in HTML or inline styles.** If you need a color that doesn't exist,
+add a variable — don't paste a hex. (Exceptions: scene art inside the drive
+sim, hazard drill and road-sign graphics, where real-world colors are content.)
 
-**Color space: OKLCH primary, hex reference.** All tokens in `app.css` are
-declared with OKLCH values (perceptually uniform — matched lightness across
-hues gives matched perceived weight). Hex on the right is the equivalent
-for tooling / eyeballing. When adding a new token, declare in OKLCH first.
+The palette is **eco: pine ink, leaf-sage actions, white background** —
+matched to the logo. The landing page and the app share it.
 
-### Surfaces (backgrounds)
+### Surfaces
 
-| Token | OKLCH (primary) | Hex ref | Use |
-|---|---|---|---|
-| `--bg-1` | `oklch(100% 0 0)` | `#ffffff` | Default page background |
-| `--bg-2` | `oklch(100% 0 0)` | `#ffffff` | Elevated surface (cards, panels) |
-| `--bg-3` | `oklch(97.6% 0.003 264)` | `#f6f7f8` | Recessed surface (inputs, table headers) |
-| `--bg-0` | `oklch(96.6% 0.003 264)` | `#f3f4f6` | Section divider |
+| Token | Value | Use |
+|---|---|---|
+| `--bg-1` | `#ffffff` | Course page background (white). The landing keeps its green-white `--lp-ground` (`#f6f9f3`). |
+| `--bg-2` | `#ffffff` | Cards, panels, modals |
+| `--bg-3` | `#f0f5ed` | Recessed (inputs, inset rows) |
+| `--bg-0` | `#e9f2e7` | Section divider |
 
 ### Ink (text)
 
 | Token | Value | Use |
 |---|---|---|
-| `--ink-50`  | `#0f1419` | Strongest — page h1, wordmark |
-| `--ink-100` | `#1a202c` | Primary body |
-| `--ink-300` | `#374151` | Secondary heading, subheads |
-| `--ink-500` | `#6b7280` | Muted body, captions, labels |
-| `--ink-700` | `#9ca3af` | Tertiary, timestamps |
-| `--ink-900` | `#d1d5db` | Placeholder, disabled text |
+| `--ink-50`  | `#173828` | Headlines |
+| `--ink-100` | `#28483a` | Body |
+| `--ink-300` | `#2f5241` | Secondary heading |
+| `--ink-500` | `#52695d` | Muted body, captions, labels |
+| `--ink-700` | `#56695e` | Tertiary |
+| `--ink-900` | `#b9cbbd` | Placeholder, disabled |
 
 ### Borders
 
 | Token | Value | Use |
 |---|---|---|
-| `--hairline`        | `#e5e7eb` | Default 1px border on cards, inputs, dividers |
-| `--hairline-strong` | `#d1d5db` | Secondary button border, table row separators |
+| `--hairline`        | `#d8e5d9` | Default 1px border |
+| `--hairline-strong` | `#bcd2c1` | Secondary button border, hover border |
 
-### Brand — Goodlane blue (matches the winding-road wordmark)
-
-| Token | Value | Use |
-|---|---|---|
-| `--signal`       | `#1d4ed8` | Primary action, buttons, focus rings |
-| `--signal-soft`  | `#3b82f6` | Lighter (hover, subtle accents) |
-| `--signal-deep`  | `#1e3a8a` | Darker (pressed, deep ink on tinted backgrounds) |
-| `--signal-bg`    | `#dbeafe` | Tint background (badges, "Good" text) |
-| `--signal-glow`  | `rgba(29,78,216,0.20)` | Button shadow |
-
-### Accent — Goodlane amber (matches the wordmark)
+### Brand — leaf green
 
 | Token | Value | Use |
 |---|---|---|
-| `--cyan` (alias for amber, legacy name kept) | `#f59e0b` | Secondary accent, "Lane" text, celebration |
-| `--cyan-glow` | `rgba(245,158,11,0.20)` | Amber shadow |
+| `--signal`       | `#2e7d5b` | Links, active states, filled chips with white text (`--on-signal`) |
+| `--signal-soft`  | `#57b48c` | **Primary CTA fill** (with `--signal-ink` text) |
+| `--signal-soft-hover` | `#4aa57e` | CTA hover |
+| `--signal-deep`  | `#1e4634` | Pine — deep ink on tints, eyebrows |
+| `--signal-bg`    | `#e3f1e6` | Tint background |
+| `--signal-ink`   | `#0f2c1e` | Text on `--signal-soft` |
+| `--on-signal`    | `#ffffff` | Text on `--signal` (dark-mode safe) |
 
-### Status
+The `--lp-*` tokens (pine 700/800/900, on-dark, glow) are for dark pine
+panels (landing hero/banner, dashboard "Up next" card). Use them, not hex.
+
+### Accent and status
 
 | Token | Value | Use |
 |---|---|---|
-| `--danger` | `#b91c1c` | Errors, delete actions, failed rubric items |
-| `--warn`   | `#b76e16` | Warnings, "you missed" states |
-| `--info`   | `#1e40af` | Informational callouts |
+| `--cyan` (legacy name) | `#c98512` | Warm sun accent — streaks, celebration. Sparingly. |
+| `--danger` | `#b42318` | Errors, failed rubric items |
+| `--warn`   | `#965a0b` | Warnings |
+| `--info`   | `#2b6c80` | Informational callouts |
 
 ### Rules
 
-- **Never use raw hex in HTML or inline styles.** Use the tokens. `scripts/design_lint.py` warns on every offender.
-- **Never introduce a new accent color** (no purple, no green, no pink) without editing this document first.
-- **Never use rainbow gradients or pastel washes.** Goodlane's palette is blue + amber + ink. That's it.
-- The **amber accent** is used sparingly — for the "Lane" half of the wordmark, for celebration moments, for warnings-that-aren't-errors. Not for buttons, not for links.
-- **Never use "AI slop" gradients** like `linear-gradient(135deg, #667eea 0%, #764ba2 100%)`. If you need a gradient, use `linear-gradient(180deg, var(--signal) 0%, var(--signal-soft) 100%)` — brand-only.
-- **Declare new tokens in OKLCH first, hex as reference comment.** OKLCH's perceptually-uniform lightness axis is what makes the dark-mode mirroring below work with matched contrast across hues.
+- **Never use raw hex in HTML or inline styles.** Use the tokens.
+- **Never introduce a new accent color** (no blue, purple, pink) without editing this document first.
+- Gradients: brand-only — `var(--signal)` → `var(--signal-soft)`, or the pine trio for dark panels.
 
 ### Dark mode
 
-Dark mode auto-activates on `@media (prefers-color-scheme: dark)`. Users can
-override via `<html data-theme="dark">` or `<html data-theme="light">`. Tokens
-mirror the light palette with lightness inverted and brand colors lightened
-+ desaturated to prevent visual vibration against the deep neutral background.
-
-| Semantic role | Light | Dark | Strategy |
-|---|---|---|---|
-| `--bg-1` (page) | `oklch(100% 0 0)` (pure white) | `oklch(15% 0.012 260)` (deep neutral) | High contrast with primary text |
-| `--ink-50` (primary text) | `oklch(16.2% 0.014 250)` | `oklch(97% 0.005 260)` (near-white) | Absolute 4.5:1 minimum |
-| `--hairline` (borders) | `oklch(91.5% 0.006 264)` | `oklch(30% 0.020 260)` | Subtle delineation; borders replace shadows in dark mode |
-| `--signal` (brand) | `oklch(48.8% 0.243 264)` (deep blue) | `oklch(70% 0.170 262)` (lighter, softer blue) | Prevent visual vibration on dark surfaces |
-| `--shadow-*` | `rgba(15,17,22, 0.04–0.30)` | `rgba(0,0,0, 0.30–0.60)` | Deeper alpha; smaller spread. Elevation cues shift to borders. |
-
-New components MUST work in both modes. Test with DevTools → Rendering →
-Emulate prefers-color-scheme: dark before shipping.
+Auto on `prefers-color-scheme: dark`, or forced via `<html data-theme>`.
+Deep pine ground (`#0f1f18`), light leaf accents (`--signal: #6cc49c`).
+Use `--on-signal` (not `#fff`) for text on `--signal` so it flips correctly.
 
 ---
 
@@ -172,14 +158,13 @@ Emulate prefers-color-scheme: dark before shipping.
 
 ### Border radius scale
 
-| Token / value | Use |
+| Value | Use |
 |---|---|
-| `6px`  | Small pills, tags, input focus borders |
-| `8px`  | Buttons, small cards |
-| `10px` | Standard cards, modals |
-| `12px` | Large cards, hero visuals |
-| `14px` | Panel-level containers |
-| `999px` | Only true pills (badges, dot indicators) — never on buttons |
+| `999px` | **All buttons**, nav links, chips, badges, tags |
+| `12px`  | Inputs (`--radius-field`) |
+| `14–16px` | Quiz options, small tiles, icon tiles |
+| `18–20px` | Cards (`--radius-card`), banners |
+| `22–24px` | Modals, hero/feature panels |
 
 **Never use `border-radius: 50%` on anything except:**
 - Avatars (32-48px circles)
@@ -191,10 +176,10 @@ Emulate prefers-color-scheme: dark before shipping.
 Goodlane uses shadows **sparingly and only for real elevation**. Three defined shadows:
 
 ```css
---shadow-sm:      0 1px 2px rgba(15,17,22,0.04);   /* subtle card lift */
---shadow:         0 4px 14px rgba(15,17,22,0.05);  /* modal, floating menu */
---shadow-lg:      0 18px 44px -16px rgba(15,17,22,0.12); /* hero visuals only */
---shadow-primary: 0 12px 26px -10px rgba(29,78,216,0.30); /* primary buttons only */
+--shadow-sm:      0 1px 2px rgba(30,70,52,0.05);          /* card lift */
+--shadow:         0 8px 24px -10px rgba(30,70,52,0.20);   /* hover, floating menu */
+--shadow-lg:      0 24px 60px -24px rgba(30,70,52,0.24);  /* modals, hero panels */
+--shadow-primary: 0 8px 24px -10px rgba(30,70,52,0.30);   /* primary buttons */
 ```
 
 **Never use inline `box-shadow` values.** Reference a token.
@@ -224,15 +209,14 @@ these, reject the diff:
 | Trope | Why banned |
 |---|---|
 | Colored top-border stripes on cards (`border-top: 4px solid green`) | Vibe-coded signature. Removed sitewide. |
-| `rounded-full` pill-shaped buttons | Reads as consumer-app cheap. Buttons use 8-10px radius. |
 | Floating white cards with heavy rainbow shadow | Use `--shadow-sm` or a `--hairline` border, not both. |
 | Pastel gradient backgrounds | Reserved for hero radial glow ONLY, using brand rgba. |
-| Purple, pink, or neon accents | Palette is blue + amber. Full stop. |
+| Purple, pink, blue or neon accents | Palette is pine + leaf + ink. Full stop. |
 | Emoji as UI primitives (❌ ✅ 🚀 as functional icons) | Use inline SVG from the existing icon set. Emojis are for content (drive-sim coach card), not UI. |
 | Status dots for every list item | Only used when status is a real property (online/offline, complete/pending). |
 | All-caps subtitles with 0.30em tracking | Max tracking is `0.20em`. Anything wider looks like a fintech landing page. |
-| Multiple typefaces beyond Fraunces + Inter | See §2. |
-| Cream / warm off-white backgrounds | Removed sitewide in the un-vibecode pass. Pure white only. |
+| Any typeface besides Manrope | See §2. |
+| Cream / beige / tinted course backgrounds | Course pages are white `--bg-1`; only the landing uses `--lp-ground`. |
 
 ---
 
@@ -249,8 +233,9 @@ Preferred patterns for common UI needs:
 ```
 
 Rules:
-- Radius `9-10px`
-- Primary: `background: var(--signal)`, white text, `--shadow-primary`
+- Pill radius `999px`, weight 700
+- Primary: `background: var(--signal-soft)`, `color: var(--signal-ink)`, `--shadow-primary`; hover `--signal-soft-hover`
+- Hero-size CTA: `.btn-go` with the pine arrow disc (`<span class="arrow">`), same as the landing page
 - Secondary: white background, `--hairline-strong` border, ink-50 text
 - Icon inside button: 14-16px, gap 8px
 - Never use pure `background: transparent` for primary CTAs
@@ -268,7 +253,7 @@ Rules:
 Rules:
 - `background: var(--bg-2)` (white)
 - `border: 1px solid var(--hairline)`
-- `border-radius: 14px`
+- `border-radius: var(--radius-card)` (20px)
 - `box-shadow: var(--shadow-sm)` — that's it, no more
 - NO colored top stripe
 - Internal padding 22-24px
@@ -279,7 +264,7 @@ Rules:
 <span class="mono">Texas-approved · Parent-taught</span>
 ```
 
-Small Inter uppercase text, tracking 0.12-0.16em, color `--signal-deep` or `--ink-500`.
+Small Manrope uppercase text, weight 700, tracking 0.12-0.16em, color `--signal-deep` or `--ink-500`.
 
 ### Section head
 
@@ -298,8 +283,14 @@ collapse to 2 columns; on < 560px collapse to 1.
 
 ### Modals
 
-Solid white card, `border: 1px solid var(--hairline)`, `border-radius: 14px`,
-`box-shadow: var(--shadow-lg)`. Backdrop: `rgba(13,17,23,0.55)` with `backdrop-filter: blur(6-8px)`.
+Solid white card, `border: 1px solid var(--hairline)`, `border-radius: 22px`,
+`box-shadow: var(--shadow-lg)`. Backdrop: pine scrim `rgba(14,40,26,0.55–0.78)`.
+
+### App top bar
+
+Student pages open with the same sticky glass bar as the landing nav:
+`<header class="app-nav">` → logo + pill links (`aria-current="page"` marks
+the active one). Defined in `app.css`.
 
 ---
 
@@ -308,7 +299,7 @@ Solid white card, `border: 1px solid var(--hairline)`, `border-radius: 14px`,
 **WCAG 2.1 AA is the minimum, not the goal.** Every new component must:
 
 - Use semantic HTML (`<button>` not `<div onclick>`, `<nav>`, `<main>`, `<section>`, proper heading order)
-- Have visible focus states (default browser focus is fine if the component doesn't override it; if you override, use `box-shadow: 0 0 0 3px rgba(29,78,216,0.15)` + `border-color: var(--signal)`)
+- Have visible focus states (default browser focus is fine if the component doesn't override it; if you override, use `box-shadow: 0 0 0 3px var(--signal-glow)` + `border-color: var(--signal)`)
 - Meet contrast ratios: **4.5:1 for body text, 3.0:1 for large text (18px+) and interactive borders**
 - Have keyboard-only equivalents for any mouse/webcam interaction (see §8 for drive-sim rubric)
 - Include `aria-label` on icon-only buttons
@@ -318,15 +309,18 @@ Solid white card, `border: 1px solid var(--hairline)`, `border-radius: 14px`,
 
 | Foreground | Background | Ratio | WCAG |
 |---|---|---|---|
-| `--ink-50` (`#0f1419`) | `--bg-1` (`#ffffff`) | 17.6 | AAA |
-| `--ink-100` (`#1a202c`) | `--bg-1` | 14.7 | AAA |
-| `--ink-500` (`#6b7280`) | `--bg-1` | 4.83 | AA |
-| `--signal` (`#1d4ed8`) | `--bg-1` | 7.3 | AAA |
-| `--signal-deep` (`#1e3a8a`) | `--signal-bg` (`#dbeafe`) | 8.4 | AAA |
-| `--danger` (`#b91c1c`) | `--bg-1` | 6.4 | AAA |
+| `--ink-50` (`#173828`) | `--bg-1` (`#ffffff`) | 12.1 | AAA |
+| `--ink-100` (`#28483a`) | `--bg-1` | 9.5 | AAA |
+| `--ink-500` (`#52695d`) | `--bg-1` | 5.6 | AA |
+| `--signal` (`#2e7d5b`) | `--bg-1` | 4.7 | AA |
+| `--on-signal` (`#ffffff`) | `--signal` | 5.0 | AA |
+| `--signal-ink` (`#0f2c1e`) | `--signal-soft` (`#57b48c`) | 5.9 | AA |
+| `--signal-deep` (`#1e4634`) | `--signal-bg` (`#e3f1e6`) | 9.1 | AAA |
+| `--danger` (`#b42318`) | `--bg-1` | 6.2 | AA |
+| `--warn` (`#965a0b`) | `--bg-1` | 5.3 | AA |
+| `--lp-on-dark` (`#f1f8ef`) | `--lp-pine` (`#1e4634`) | 9.8 | AAA |
 
-`--ink-700` (`#9ca3af`) on white is 2.85 — **FAIL for body text**. Use only for
-non-critical captions ≥ 16px, or metadata that's not required for comprehension.
+`--cyan` (`#c98512`) on white is 3.1 — large text / icons only, never body copy.
 
 ### Language
 
@@ -407,6 +401,7 @@ landing page is the reference implementation of every rule above.
 | 2026-08-10 | This document written | design contract |
 | 2026-08-15 | OKLCH tokens; dark mode via prefers-color-scheme; `scripts/design_lint.py` drift linter | perceptual color + dark mode + CI |
 | 2026-09-02 | Practice sim: camera panel, live objectives panel, maneuver timeline component | practice-sim build |
+| 2026-12-15 | Eco system: pine/leaf palette, Manrope only, pill buttons, 20px cards, logo image, app top bar — app matched to the landing page | eco restyle |
 
 ---
 

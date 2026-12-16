@@ -89,3 +89,23 @@ def test_timer_status_for_unknown_chapter_reports_met(signed_up_client):
     body = r.json()
     assert body["required_seconds"] == 0
     assert body["met"] is True
+
+
+def test_tick_returns_503_not_500_when_db_is_busy(signed_up_client, monkeypatch):
+    """Under heavy write contention SQLite can still report 'database is locked'
+    after the busy timeout. That is transient: answer 503 + Retry-After so the
+    client (which re-credits on any 5xx) retries, instead of a 500 crash."""
+    import os
+    import sqlite3
+    import sys
+    main = sys.modules["backend.main"]
+    monkeypatch.setattr(main, "DB_BUSY_TIMEOUT_SEC", 0.05)
+    holder = sqlite3.connect(os.environ["APEX_DB_PATH"], isolation_level=None)
+    holder.execute("BEGIN IMMEDIATE")  # another writer holds the lock
+    try:
+        r = signed_up_client.post("/api/compliance/timer/tick", json={"lesson_id": "1.1", "seconds": 30})
+    finally:
+        holder.execute("ROLLBACK")
+        holder.close()
+    assert r.status_code == 503, r.text
+    assert r.headers.get("retry-after")

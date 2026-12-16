@@ -7,7 +7,10 @@
 
 import { pick } from './lang.js';
 
-const POLL_INTERVAL_MS = 5_000;   // re-fetch server status every 5s
+// The server total only moves when timer.js posts a tick (every 30s), and the
+// local 1s countdown covers the gaps, so polling faster than 15s just burns
+// server capacity (5s polling was ~85% of all lesson traffic in load testing).
+const POLL_INTERVAL_MS = 15_000;  // re-fetch server status every 15s
 const TICK_INTERVAL_MS = 1_000;   // local UI countdown every 1s
 const GATED_BUTTON_SELECTORS = [
   'button[onclick="finishLesson()"]',
@@ -120,17 +123,17 @@ function paint() {
   const msg = _state.bar.querySelector('.lg-msg');
   if (met) {
     msg.textContent = pick('✓ Texas minimum time met — you can continue.', '✓ Tiempo mínimo de Texas cumplido — puedes continuar.');
-    msg.style.color = '#0a5944';
-    _state.bar.style.background = '#ebf7f1';
-    _state.bar.style.borderBottomColor = '#0e7c5d';
+    msg.style.color = 'var(--signal-deep)';
+    _state.bar.style.background = 'var(--signal-bg)';
+    _state.bar.style.borderBottomColor = 'var(--signal-soft)';
   } else {
     msg.textContent = pick(
       `Texas 16 TAC §84.501 minimum: continue in ${formatMMSS(remaining)}.`,
       `Mínimo de Texas 16 TAC §84.501: continúa en ${formatMMSS(remaining)}.`
     );
-    msg.style.color = '#8a6d36';
-    _state.bar.style.background = '#fef3c7';
-    _state.bar.style.borderBottomColor = '#b45309';
+    msg.style.color = 'var(--ink-500)';
+    _state.bar.style.background = 'var(--glass)';
+    _state.bar.style.borderBottomColor = 'var(--hairline)';
   }
   setButtonsEnabled(met);
 }
@@ -163,33 +166,33 @@ function renderBar() {
     top: 0; left: 0; right: 0;
     z-index: 9999;
     padding: 14px 20px;
-    background: #fef3c7;
-    border-bottom: 3px solid #b45309;
-    box-shadow: 0 8px 24px -8px rgba(15,17,22,0.25);
-    font-family: 'Inter', system-ui, sans-serif;
-    color: #15191f;
+    background: var(--glass);
+    border-bottom: 1px solid var(--hairline);
+    box-shadow: var(--shadow);
+    font-family: var(--font-body);
+    color: var(--ink-50);
   `;
   bar.innerHTML = `
     <div style="display: flex; align-items: center; gap: 16px; max-width: 880px; margin: 0 auto;">
-      <div style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; color: #b45309;">
+      <div style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; color: var(--signal-deep);">
         <span style="font-size: 18px;">⏱</span>
         <span>TX §84.501</span>
       </div>
       <div style="flex: 1; min-width: 0;">
-        <div class="lg-msg" style="font-size: 12.5px; font-weight: 600; margin-bottom: 5px; color: #8a6d36;">
+        <div class="lg-msg" style="font-size: 12.5px; font-weight: 600; margin-bottom: 5px; color: var(--ink-500);">
           ${pick('Loading time tracker…', 'Cargando el medidor de tiempo…')}
         </div>
-        <div style="height: 10px; background: rgba(0,0,0,0.10); border-radius: 999px; overflow: hidden; border: 1px solid rgba(0,0,0,0.08);">
+        <div style="height: 10px; background: var(--bg-3); border-radius: 999px; overflow: hidden; border: 1px solid var(--hairline);">
           <div class="lg-fill" style="height: 100%; width: 0%; min-width: 4px;
-            background: linear-gradient(90deg, #0e7c5d, #14a37e, #2dd4a4);
+            background: linear-gradient(90deg, var(--signal), var(--signal-soft));
             transition: width 0.6s cubic-bezier(0.16,1,0.3,1);
-            box-shadow: 0 0 8px rgba(14,124,93,0.4);"></div>
+            box-shadow: none;"></div>
         </div>
       </div>
-      <div style="font-family: 'Inter', system-ui, sans-serif; font-size: 14px;
-                  color: #15191f; font-weight: 700; white-space: nowrap;
-                  background: white; padding: 6px 12px; border-radius: 8px;
-                  border: 1px solid #e6dfcc;">
+      <div style="font-family: var(--font-body); font-size: 14px;
+                  color: var(--ink-50); font-weight: 700; white-space: nowrap;
+                  background: var(--bg-2); padding: 6px 12px; border-radius: 999px;
+                  border: 1px solid var(--hairline);">
         <span class="lg-acc">0:00</span> / <span class="lg-total">0:00</span>
       </div>
     </div>

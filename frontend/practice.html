@@ -7,18 +7,18 @@
 <meta name="description" content="Hold an imaginary wheel and drive with your hands. Goodlane's practice sim watches through your webcam — entirely on your device — and grades your mirror checks, blind-spot checks, and signal timing." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css" />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261216" />
 
 <style>
-  body { padding: 0; margin: 0; overflow: hidden; background: var(--bg-0); color: var(--ink-100); }
+  body { padding: 0; margin: 0; overflow: hidden; background: var(--bg-1); color: var(--ink-100); }
   body::before { display: none; }
 
   #stage { position: fixed; inset: 0; }
   canvas { display: block; outline: none; }
 
   .mono-label {
-    font-family: 'Inter', system-ui, sans-serif;
+    font-family: var(--font-body);
     font-size: 11px; font-weight: 700;
     letter-spacing: 0.12em; text-transform: uppercase;
   }
@@ -78,7 +78,7 @@
   .cam-status .spacer { flex: 1; }
   .cam-size-btn {
     background: transparent; border: 0; cursor: pointer; padding: 2px 6px;
-    color: var(--ink-500); font-family: 'Inter', system-ui, sans-serif;
+    color: var(--ink-500); font-family: var(--font-body);
     font-size: 10px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase;
   }
   .cam-size-btn:hover { color: var(--signal-deep); }
@@ -89,8 +89,8 @@
     position: absolute; left: 8px; bottom: 8px; z-index: 2;
     display: inline-flex; align-items: center; gap: 6px;
     padding: 5px 9px; border-radius: 7px;
-    background: rgba(15,17,22,0.72);
-    font-family: 'Inter', system-ui, sans-serif;
+    background: rgba(14,40,26,0.72);
+    font-family: var(--font-body);
     font-size: 10.5px; font-weight: 700; letter-spacing: 0.06em;
     text-transform: uppercase; color: #fff;
   }
@@ -111,11 +111,11 @@
   .guide .step-dot svg { width: 19px; height: 19px; }
   .guide .body { flex: 1; min-width: 0; }
   .guide .k {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10px; font-weight: 700;
     letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-700);
   }
   .guide .t {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
+    font-family: var(--font-body); font-weight: 700;
     font-size: 17px; color: var(--ink-50); line-height: 1.25; letter-spacing: -0.015em;
   }
   .guide .s { font-size: 12.5px; color: var(--ink-500); margin-top: 2px; line-height: 1.35; }
@@ -135,9 +135,9 @@
 
   .cam-actions { display: flex; gap: 6px; }
   .cam-actions button {
-    flex: 1; padding: 7px 6px; border-radius: 7px; cursor: pointer;
+    flex: 1; padding: 7px 6px; border-radius: 999px; cursor: pointer;
     background: var(--bg-2); border: 1px solid var(--hairline-strong); color: var(--ink-300);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 10.5px; font-weight: 700;
+    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     letter-spacing: 0.06em; text-transform: uppercase;
   }
   .cam-actions button:hover { background: var(--bg-3); color: var(--ink-50); }
@@ -150,7 +150,7 @@
   .objectives.show { opacity: 1; }
   .obj-head { color: var(--ink-700); margin-bottom: 4px; }
   .obj-title {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-family: var(--font-body); font-weight: 800;
     font-size: 16px; color: var(--ink-50); letter-spacing: -0.02em; margin-bottom: 10px;
   }
   .obj-row {
@@ -179,7 +179,7 @@
   .inst { padding: 8px 14px; display: flex; flex-direction: column; align-items: center; min-width: 74px; }
   .inst .k { color: var(--ink-700); font-size: 9.5px; letter-spacing: 0.1em; text-transform: uppercase; }
   .inst .v {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-family: var(--font-body); font-weight: 800;
     font-size: 21px; color: var(--ink-50); line-height: 1.15;
   }
   .inst.over .v { color: var(--danger); }
@@ -228,14 +228,14 @@
   .cue .arrow { color: var(--cyan); display: flex; }
   .cue .arrow svg { width: 26px; height: 26px; }
   .cue .txt {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-family: var(--font-body); font-weight: 800;
     font-size: 17px; color: var(--ink-50); letter-spacing: -0.02em;
   }
 
   /* ---------- Overlays ---------- */
   .overlay {
     position: fixed; inset: 0; z-index: 40;
-    background: rgba(15,17,22,0.55); backdrop-filter: blur(6px);
+    background: rgba(14,40,26,0.55); backdrop-filter: blur(6px);
     display: none; align-items: center; justify-content: center; padding: 24px;
     overflow-y: auto;
   }
@@ -246,7 +246,7 @@
     max-width: 640px; width: 100%; padding: 30px; margin: auto;
   }
   .sheet h2 {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-family: var(--font-body); font-weight: 800;
     font-size: 26px; letter-spacing: -0.03em; color: var(--ink-50); margin: 0 0 10px;
   }
   .sheet p { color: var(--ink-300); font-size: 15px; line-height: 1.55; margin: 0 0 14px; }
@@ -269,7 +269,7 @@
   }
   .how-ico svg { width: 19px; height: 19px; }
   .how-title {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700;
+    font-family: var(--font-body); font-weight: 700;
     font-size: 14.5px; color: var(--ink-50); margin-bottom: 5px; letter-spacing: -0.01em;
   }
   .how-body { font-size: 13px; color: var(--ink-300); line-height: 1.5; }
@@ -307,12 +307,12 @@
   .sheet-actions { display: flex; gap: 10px; flex-wrap: wrap; }
   .btn {
     display: inline-flex; align-items: center; justify-content: center; gap: 8px;
-    padding: 12px 22px; border-radius: 10px; border: 0; cursor: pointer;
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 700; font-size: 15px;
+    padding: 12px 22px; border-radius: 999px; border: 0; cursor: pointer;
+    font-family: var(--font-body); font-weight: 700; font-size: 15px;
     transition: background 0.15s, transform 0.12s;
   }
   .btn-primary { background: var(--signal); color: var(--bg-1); box-shadow: var(--shadow-primary); }
-  .btn-primary:hover { background: var(--signal-deep); transform: translateY(-1px); }
+  .btn-primary:hover { background: var(--signal-soft-hover); transform: translateY(-1px); }
   .btn-ghost { background: var(--bg-2); color: var(--ink-50); border: 1px solid var(--hairline-strong); }
   .btn-ghost:hover { background: var(--bg-3); }
   .btn-block { width: 100%; }
@@ -330,7 +330,7 @@
   .cal-copy { flex: 1; min-width: 0; }
   .cal-step-num { color: var(--ink-700); margin-bottom: 6px; }
   .cal-title {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800; font-size: 22px;
+    font-family: var(--font-body); font-weight: 800; font-size: 22px;
     letter-spacing: -0.025em; color: var(--ink-50); margin-bottom: 6px; line-height: 1.2;
   }
   .cal-body { font-size: 14.5px; color: var(--ink-300); line-height: 1.55; }
@@ -339,7 +339,7 @@
     display: inline-flex; align-items: center; gap: 7px; margin-top: 12px;
     padding: 6px 11px; border-radius: 999px;
     background: var(--bg-3); border: 1px solid var(--hairline);
-    font-family: 'Inter', system-ui, sans-serif; font-size: 11px; font-weight: 700;
+    font-family: var(--font-body); font-size: 11px; font-weight: 700;
     letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500);
   }
   .cal-see .d { width: 7px; height: 7px; border-radius: 50%; background: var(--danger); }
@@ -351,7 +351,7 @@
   /* ---------- Report card ---------- */
   .score-head { display: flex; align-items: baseline; gap: 14px; margin-bottom: 6px; }
   .score-big {
-    font-family: 'Inter', system-ui, sans-serif; font-weight: 800;
+    font-family: var(--font-body); font-weight: 800;
     font-size: 46px; letter-spacing: -0.04em; color: var(--ink-50); line-height: 1;
   }
   .score-sub { color: var(--ink-500); font-size: 14px; }
@@ -388,7 +388,7 @@
   }
   .timeline .mark.late .pin { background: var(--danger); }
   .timeline .mark .cap {
-    font-family: 'Inter', system-ui, sans-serif; font-size: 9px; font-weight: 700;
+    font-family: var(--font-body); font-size: 9px; font-weight: 700;
     letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500); margin-top: 3px; white-space: nowrap;
   }
   .timeline .missing {
@@ -633,7 +633,7 @@
       <button class="btn btn-ghost" id="btnNoCam" data-en="Use the keyboard instead" data-es="Usar el teclado">Use the keyboard instead</button>
     </div>
     <p class="fine" data-en="Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything."
-       data-es="Tu navegador pedir&aacute; permiso a continuaci&oacute;n &mdash; ese aviso viene del navegador, no de nosotros. Los ejercicios de pr&aacute;ctica son adicionales: no cuentan para tus 32 horas TDLR requeridas, y nunca son obligatorios para terminar tu curso ni para aprobar nada.">
+       data-es="Tu navegador pedir&aacute; permiso a continuaci&oacute;n &mdash; ese aviso viene del navegador, no de nosotros. Los ejercicios de pr&aacute;ctica son adicionales: no cuentan para las horas requeridas de tu curso, y nunca son obligatorios para terminar tu curso ni para aprobar nada.">
       Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything.
     </p>
   </div>
@@ -1283,7 +1283,7 @@ function drawOverlay(canvas, raw, cal) {
 
   if (cal) {
     // The wheel box, so the student can see where to hold their hands.
-    ctx.strokeStyle = 'rgba(29,78,216,0.85)';
+    ctx.strokeStyle = 'rgba(46,125,91,0.85)';
     ctx.lineWidth = 2;
     ctx.setLineDash([6, 5]);
     ctx.strokeRect(
@@ -1309,7 +1309,7 @@ function drawOverlay(canvas, raw, cal) {
     ctx.lineTo(pb.x * w, pb.y * h);
     ctx.stroke();
   }
-  ctx.fillStyle = 'rgba(29,78,216,0.95)';
+  ctx.fillStyle = 'rgba(46,125,91,0.95)';
   for (const i of [LM.LEFT_WRIST, LM.RIGHT_WRIST, LM.NOSE]) {
     const p = pt(i);
     if (!p) continue;
