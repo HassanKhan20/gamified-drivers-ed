@@ -6,23 +6,28 @@ window.APEX_CURRICULUM_ES = {
   "1.1": {
     "title": "Bienvenida — cómo funciona este curso",
     "body": [
-      "Bienvenido al curso de educación vial para adolescentes de Texas de Goodlane. Este curso se ofrece a través del programa de Educación Vial Impartida por los Padres (PTDE, por sus siglas en inglés): completas la parte de aula en línea, y un padre, madre o tutor elegible enseña la parte dentro del carro. Este primer capítulo explica cómo está organizado el curso, qué exige el estado, de qué es responsable cada quien, y cómo funciona el sistema de transporte vial al que te vas a integrar.",
-      "El curso se divide en 12 módulos y 54 capítulos. Cada capítulo es de uno de tres tipos. Las lecturas explican un tema y terminan con un examen corto. Los escenarios te ponen en una situación de tránsito específica, te piden elegir una respuesta, y explican el resultado y la regla detrás de él. Los exámenes de repaso al final de cada módulo revisan el material de ese módulo. El Módulo Uno cubre las primeras seis horas de instrucción en aula, que debes terminar antes de poder solicitar un permiso de aprendizaje.",
-      "Texas fija una cantidad mínima de instrucción en aula para la educación vial de adolescentes. Según las reglas del Departamento de Licencias y Regulación de Texas (TDLR), ese mínimo es actualmente de 24 horas. Este curso es más largo que el mínimo estatal, así que terminar todos los capítulos lo cumple de sobra. Cada capítulo también tiene un tiempo mínimo, y necesitas aprobar su examen antes de avanzar.",
-      "Como este curso se toma en línea, el estado exige ciertas verificaciones. El reloj del curso solo corre mientras estás trabajando activamente y se pausa cuando estás inactivo. Durante el curso se te harán preguntas de validación personal para confirmar que eres tú quien lo está tomando. Estas verificaciones protegen el valor de tu certificado; no están ahí para hacerte ir más lento.",
-      "Cuando completas el Módulo Uno, el proveedor del curso emite la primera parte del certificado de educación vial de Texas (formulario DE-964), que necesitas para solicitar el permiso de aprendizaje. Cuando completas el curso entero, el proveedor emite la segunda parte, que necesitas para tu licencia provisional. El certificado lo emite el proveedor del curso, no el TDLR ni el DPS.",
-      "El trabajo en aula es solo una parte del proceso. En el programa impartido por los padres, el estudiante también debe completar 44 horas de trabajo dentro del carro: 7 horas de instrucción al volante, 7 horas de observación dentro del carro, y 30 horas de práctica de manejo supervisada, al menos 10 de ellas de noche. Cualquier adulto que supervise la práctica debe tener al menos 21 años y haber tenido licencia por al menos un año. Antes del examen de manejo también debes completar Impact Texas Teen Drivers (ITTD), un programa gratuito del DPS de unas dos horas, dentro de los 90 días anteriores al examen.",
-      "Los papeles están bien divididos. El estudiante completa las lecciones, los exámenes y los repasos, y toma en serio la práctica dentro del carro. El padre o la madre instructor enseña las lecciones dentro del carro, mantiene exacta la bitácora de manejo, y decide cuándo el estudiante está listo para condiciones más difíciles, como manejar de noche, con lluvia o en autopista. Los padres deben seguir la guía para padres de cada módulo para que las lecciones en el carro se basen en el material de aula.",
-      "Manejar ocurre dentro del sistema de transporte vial, que tiene tres partes: personas, vehículos y vías. Las personas incluyen conductores, pasajeros, peatones, ciclistas, y los funcionarios que hacen y aplican las leyes de tránsito. Los vehículos van desde bicicletas y motocicletas hasta carros, autobuses y tráileres, cada uno con distinto tamaño, peso y distancia de frenado. Las vías incluyen calles de la ciudad, caminos rurales y autopistas, junto con las señales, semáforos y marcas que las controlan. En Texas, la Legislatura escribe las leyes de tránsito, el DPS otorga las licencias y aplica los exámenes, el TDLR regula los cursos de educación vial, y los oficiales locales y estatales hacen cumplir la ley.",
-      "La mayoría de los choques ocurren cuando una parte del sistema falla — un conductor distraído, una llanta gastada, una curva escondida — y las otras partes no pueden compensarlo. Los choques de vehículos son una de las principales causas de muerte entre los adolescentes de Estados Unidos, y el riesgo es más alto en los primeros meses de manejar solo, cuando la experiencia es menor. Este curso te da el conocimiento; la práctica supervisada lo convierte en habilidad. Cuando un escenario te pida tomar una decisión, elige lo que de verdad harías en la calle, y toma una pregunta fallada como una señal para repasar ese material."
+      "Bienvenido al curso de educación vial para adolescentes de Texas de Goodlane. Este curso se ofrece a través del programa de Educación Vial Impartida por los Padres (PTDE, por sus siglas en inglés): completas la parte de aula en línea, y un padre, madre, tutor o adulto designado elegible enseña la parte dentro del carro. Antes de que empiece cualquier lección dentro del carro, ese adulto debe estar aprobado por el Departamento de Licencias y Regulación de Texas (TDLR) como tu instructor del programa impartido por los padres. Este primer capítulo explica cómo está organizado el curso, qué exige el estado, de qué es responsable cada quien, y cómo encajan las partes del sistema de transporte vial al que te vas a integrar.",
+      "El curso se divide en 12 módulos, y cada módulo es un conjunto de capítulos. Las lecturas explican un tema. Los escenarios te ponen en una situación de tránsito específica, te piden elegir una respuesta, y explican el resultado y la regla detrás de él. Los repasos revisan lo que has cubierto. El Módulo Uno, llamado Leyes de Tránsito en el Programa de Instrucción Organizada del TDLR, dura al menos seis horas. Cubre el manejo como privilegio, tu licencia, el derecho de paso, las señales, los semáforos y las marcas en el pavimento, el control del flujo del tránsito, el alcohol y otras drogas, y la cooperación con los demás usuarios de la vía. Debes terminar y aprobar el Módulo Uno antes de poder solicitar un permiso de aprendizaje.",
+      "Texas fija una cantidad mínima de instrucción en aula para la educación vial de adolescentes: según las reglas del TDLR, actualmente es de 24 horas. Este curso cumple con ese mínimo. Cada capítulo también tiene su propio tiempo mínimo, que se basa en cuánta instrucción contiene, y el capítulo no está completo hasta que hayas dedicado ese tiempo y aprobado su prueba de conocimientos.",
+      "En este curso hay dos tipos de preguntas, y funcionan de manera distinta. Las pruebas de conocimientos son las preguntas dentro de cada capítulo. Sirven para aprender: ves si acertaste, lees una explicación, y necesitas al menos 70 por ciento para terminar el capítulo. Las pruebas de módulo sí se califican. Al final de cada módulo, el servidor te da una prueba segura tomada de un banco de preguntas, y nunca te muestra las respuestas correctas. La prueba del Módulo Uno tiene 20 preguntas, y apruebas con 70 por ciento o más. Si repruebas, debes repasar el módulo, es decir, volver a abrir sus capítulos y aprobar otra vez sus pruebas de conocimientos, antes de volver a presentar la prueba, y cada nueva prueba usa preguntas que no has visto. Tres intentos reprobados de la misma prueba terminan el curso, así que toma en serio cada prueba de módulo. El examen final, al terminar el curso, funciona de la misma manera.",
+      "Como este curso se toma en línea, el estado exige ciertas verificaciones. El reloj del curso solo corre mientras estás trabajando activamente y se pausa cuando estás inactivo. Durante el curso se te harán preguntas de validación personal para confirmar que eres tú quien lo está tomando. El TDLR también limita la instrucción a seis horas por día, y no más de dos de esas horas pueden ser de instrucción al volante, así que planea repartir el curso en varios días. Los descansos cortos son parte de aprender bien; tómalos entre capítulos.",
+      "Cuando apruebas el Módulo Uno, Goodlane emite la primera parte de tu Certificado de Finalización de Educación para el Conductor de Texas. Se emite electrónicamente en el formulario DEE-964 del TDLR, la versión electrónica del DE-964. Esa parte, la del permiso de aprendizaje, la llevas al DPS cuando solicitas tu permiso de aprendizaje. Cuando terminas el curso completo y apruebas el examen final, Goodlane emite la segunda parte, que lleva el mismo número de certificado y que necesitas para tu licencia provisional. El certificado lo emite el proveedor del curso, no el TDLR ni el DPS, y el nombre que aparece en él debe coincidir con tu nombre legal en tus documentos de identificación.",
+      "Tu referencia obligatoria para este curso es el manual oficial del conductor de Texas (Texas Driver Handbook), que el Departamento de Seguridad Pública de Texas (DPS) publica gratis. La edición en inglés es el formulario DL-7, en dps.texas.gov/Internetforms/Forms/DL-7.pdf, y la edición en español, el Manual del Conductor de Texas (DL-7S), está en dps.texas.gov/Internetforms/Forms/DL-7S.pdf. Descárgalo ahora y tenlo abierto mientras estudias, porque muchos capítulos te remiten a él. El examen de conocimientos del DPS se basa en este manual. El propio manual dice que es una guía, no el texto oficial de la ley, y la Legislatura cambia las leyes de tránsito cada dos años. Cuando este curso describa un cambio reciente que una edición anterior del manual todavía no muestre, lo que manda es la ley.",
+      "El trabajo en aula es solo una parte del proceso. En el programa impartido por los padres también debes completar 44 horas de trabajo dentro del carro: 7 horas de instrucción al volante y 7 horas de observación dentro del carro con tu padre o madre instructor, más 30 horas de práctica de manejo supervisada, al menos 10 de ellas de noche. Cualquier adulto que supervise la práctica de manejo debe tener al menos 21 años y haber tenido licencia por al menos un año. No puedes manejar en absoluto hasta que tengas un permiso de aprendizaje. Antes del examen de manejo también debes completar Impact Texas Teen Drivers (ITTD), un programa gratuito del DPS de unas dos horas, dentro de los 90 días anteriores al examen.",
+      "Los papeles están bien divididos. Tú completas las lecciones, las pruebas de conocimientos y las pruebas de módulo, y tomas en serio la práctica dentro del carro. Tu padre o madre instructor enseña las lecciones dentro del carro, mantiene exacta la bitácora de manejo, y decide cuándo estás listo para condiciones más difíciles, como manejar de noche, con lluvia o en autopista. Los padres deben seguir la guía para padres correspondiente a cada módulo para que las lecciones en el carro se basen en el material de aula.",
+      "Manejar ocurre dentro del sistema de transporte vial (HTS, por sus siglas en inglés), que tiene tres partes: personas, vehículos y vías. Las personas incluyen conductores, pasajeros, peatones, ciclistas, y los funcionarios que hacen y aplican las leyes de tránsito. Los vehículos van desde bicicletas y motocicletas hasta carros, autobuses y tráileres de 18 ruedas, cada uno con distinto tamaño, peso y distancia de frenado. Las vías incluyen calles de la ciudad, caminos rurales y autopistas, junto con las señales, semáforos y marcas que las controlan. En Texas, la Legislatura escribe las leyes de tránsito, el DPS otorga las licencias a los conductores y aplica los exámenes, el Departamento de Vehículos Motorizados de Texas (TxDMV) se encarga de los títulos de propiedad y el registro de los vehículos, el TDLR regula la educación vial, y los oficiales locales y estatales hacen cumplir la ley.",
+      "La mayoría de los choques ocurren cuando una parte del sistema falla — un conductor distraído, una llanta gastada, una curva escondida — y las otras partes no pueden compensarlo. La diferencia entre un conductor nuevo y uno con experiencia no es la valentía ni los reflejos; es el reconocimiento de patrones. Un conductor con experiencia ha visto miles de intersecciones y sabe de dónde suelen venir los problemas, así que los detecta a tiempo. Un conductor nuevo todavía no ha formado esa biblioteca. Por eso, según el manual del DPS, los conductores jóvenes representan alrededor del 6.5 por ciento de los conductores pero participan en alrededor del 13 por ciento de los choques mortales, y por eso el riesgo es más alto en los primeros meses de manejar solo.",
+      "Manejar en las vías públicas es un privilegio, no un derecho. El estado lo otorga con la condición de que conozcas y sigas las leyes de tránsito, y puede suspender o quitarte ese privilegio cuando no se cumplen esas condiciones. Conocer la ley te da la base para tomar decisiones informadas y legales con rapidez, antes de que una situación te obligue a tomar una. Este curso te da el conocimiento; la práctica supervisada lo convierte en habilidad. Cuando un escenario te pida tomar una decisión, elige lo que de verdad harías en la calle, y toma una pregunta fallada como una señal para repasar."
     ],
     "keyPoints": [
-      "Texas fija un mínimo de 24 horas de instrucción en aula para adolescentes; este curso es más largo que el mínimo",
-      "El Módulo Uno cubre las primeras 6 horas y es requisito para solicitar el permiso de aprendizaje",
-      "El reloj cuenta solo el trabajo activo, y hay verificaciones de identidad durante todo el curso",
-      "El proveedor del curso emite el certificado de finalización DE-964 en dos partes",
-      "Trabajo en el carro (programa de padres): 7 h de instrucción + 7 h de observación + 30 h de práctica (10 de noche) = 44 horas",
-      "Completa Impact Texas Teen Drivers (ITTD) dentro de los 90 días antes del examen de manejo",
+      "El Módulo Uno (Leyes de Tránsito) dura al menos 6 horas y debes aprobarlo antes de solicitar un permiso de aprendizaje",
+      "Texas exige al menos 24 horas de instrucción en aula para adolescentes; cada capítulo tiene un tiempo mínimo según su contenido",
+      "Las pruebas de conocimientos son práctica con retroalimentación (70% para terminar un capítulo); las pruebas de módulo son pruebas seguras y calificadas (70% para aprobar)",
+      "Si repruebas una prueba de módulo, repasas el módulo y vuelves a presentarla con preguntas nuevas; 3 intentos reprobados de la misma prueba terminan el curso",
+      "La instrucción se limita a 6 horas al día, con no más de 2 horas al volante; el reloj cuenta solo el trabajo activo",
+      "Goodlane emite electrónicamente el certificado DEE-964: la parte del permiso de aprendizaje después del Módulo Uno y la parte de la licencia después del curso completo",
+      "Tu referencia obligatoria es el manual del conductor de Texas del DPS: DL-7 (inglés) o DL-7S (español)",
+      "Trabajo en el carro (programa impartido por los padres): 7 h de instrucción + 7 h de observación + 30 h de práctica (10 de noche) = 44 horas",
       "El sistema de transporte vial tiene tres partes: personas, vehículos y vías"
     ],
     "quiz": [
@@ -35,21 +40,21 @@ window.APEX_CURRICULUM_ES = {
           "40"
         ],
         "correct": 1,
-        "why": "Las reglas del TDLR fijan un mínimo de 24 horas de aula para los cursos de adolescentes. Este curso es más largo que el mínimo, lo cual las reglas permiten."
+        "why": "Las reglas del TDLR fijan un mínimo de 24 horas de aula para los cursos de adolescentes."
       },
       {
         "q": "En el programa impartido por los padres, ¿quién enseña las lecciones dentro del carro?",
         "options": [
           "Un examinador del DPS",
           "Un instructor de escuela de manejo",
-          "Un padre, madre o tutor elegible",
+          "Un padre, madre o tutor elegible aprobado por el TDLR",
           "Cualquier amigo con licencia de 18 años o más"
         ],
         "correct": 2,
-        "why": "En el PTDE, un padre, madre o tutor elegible sirve como instructor de la parte del curso dentro del carro."
+        "why": "En el PTDE, un padre, madre, tutor o adulto designado elegible que haya sido aprobado por el TDLR sirve como instructor de la parte dentro del carro."
       },
       {
-        "q": "Las horas de práctica al volante con un adulto licenciado son…",
+        "q": "Las horas de práctica al volante con un adulto con licencia son…",
         "options": [
           "Opcionales",
           "Requeridas solo si tu papá o mamá insiste",
@@ -90,37 +95,114 @@ window.APEX_CURRICULUM_ES = {
           "Cuántas diapositivas le picaste"
         ],
         "correct": 2,
-        "why": "Aprobar los exámenes es un requisito, pero la habilidad real de manejar con seguridad es lo que te protege en la calle."
+        "why": "Aprobar los exámenes es un requisito, pero la habilidad para manejar con seguridad es lo que te protege en la calle."
       },
       {
         "q": "Los choques son una de las principales causas de muerte entre los adolescentes estadounidenses. El período más peligroso para un conductor nuevo es:",
         "options": [
-          "El día del examen práctico",
+          "El día del examen de manejo",
           "Los primeros 6–12 meses manejando solo",
           "Después de 5 años de experiencia",
           "Solo cuando manejas de noche"
         ],
         "correct": 1,
-        "why": "Los primeros meses solo son de mayor riesgo porque todavía no se ha formado el reconocimiento de patrones — que es justo lo que el curso y las horas en el carro empiezan a desarrollar."
+        "why": "Los primeros meses manejando solo son los de mayor riesgo porque todavía no se ha formado el reconocimiento de patrones — que es justo lo que el curso y las horas en el carro empiezan a desarrollar."
       },
       {
-        "q": "El certificado de finalización del curso (DE-964) es:",
+        "q": "El Certificado de Finalización de Educación para el Conductor de Texas (DEE-964):",
         "options": [
-          "Algo que puedes descargar antes de empezar el curso",
-          "Emitido por el proveedor del curso después de que completas la instrucción requerida",
-          "Opcional para el examen práctico",
-          "Válido en cualquier estado automáticamente"
+          "Se puede descargar antes de empezar el curso",
+          "Lo emite electrónicamente el proveedor del curso en dos partes: después del Módulo Uno y después del curso completo",
+          "Lo emite el DPS cuando apruebas el examen de la vista",
+          "Es válido en cualquier estado automáticamente"
         ],
         "correct": 1,
-        "why": "El proveedor del curso emite el DE-964 en dos partes: una después del Módulo Uno para el permiso de aprendizaje, y otra al terminar el curso para la licencia provisional."
+        "why": "El proveedor del curso emite el certificado electrónicamente. La parte del permiso de aprendizaje llega después de que apruebas el Módulo Uno, y la parte de la licencia de conducir, con el mismo número de certificado, llega después de que terminas el curso completo."
+      },
+      {
+        "q": "¿Qué calificación necesitas para aprobar una prueba de módulo?",
+        "options": [
+          "50 por ciento",
+          "60 por ciento",
+          "70 por ciento",
+          "100 por ciento"
+        ],
+        "correct": 2,
+        "why": "El estándar de dominio del TDLR es 70 por ciento o más, tanto para las pruebas de módulo como para el examen final."
+      },
+      {
+        "q": "Repruebas la prueba del Módulo Uno. ¿Qué pasa después?",
+        "options": [
+          "Puedes volver a presentar exactamente la misma prueba de inmediato",
+          "Repasas el módulo, vuelves a aprobar sus pruebas de conocimientos, y luego vuelves a presentar la prueba con preguntas que no has visto",
+          "El curso se termina",
+          "Tu papá o mamá puede marcar la prueba como aprobada"
+        ],
+        "correct": 1,
+        "why": "Una prueba de módulo reprobada te manda de regreso a repasar el módulo. Cada nueva prueba usa preguntas nuevas. Solo un tercer intento reprobado de la misma prueba termina el curso."
+      },
+      {
+        "q": "¿Cuántos intentos reprobados de la misma prueba de módulo terminan el curso?",
+        "options": [
+          "Uno",
+          "Dos",
+          "Tres",
+          "No hay límite"
+        ],
+        "correct": 2,
+        "why": "Según las reglas del estado para los cursos en línea, tres intentos reprobados de la misma prueba significan que el curso se reprobó."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre una prueba de conocimientos y una prueba de módulo?",
+        "options": [
+          "No hay ninguna diferencia",
+          "Las pruebas de conocimientos son práctica con retroalimentación; las pruebas de módulo son seguras, se califican y nunca muestran las respuestas",
+          "Las pruebas de conocimientos se califican; las pruebas de módulo son opcionales",
+          "Las pruebas de módulo se presentan en el DPS"
+        ],
+        "correct": 1,
+        "why": "Las pruebas de conocimientos dentro de cada capítulo te ayudan a aprender y muestran explicaciones. Las pruebas de módulo salen del banco de preguntas del servidor y son la medida calificada de tu dominio del material."
+      },
+      {
+        "q": "¿Qué documento es la referencia obligatoria de este curso?",
+        "options": [
+          "El manual del conductor de Texas del DPS (DL-7, o DL-7S en español)",
+          "El manual del propietario de tu vehículo",
+          "Un manual de licencia de conducir comercial",
+          "Cualquier sitio web de manejo"
+        ],
+        "correct": 0,
+        "why": "El manual del conductor de Texas del DPS es gratis, es la base del examen de conocimientos del DPS, y viene en inglés (DL-7) y en español (DL-7S)."
+      },
+      {
+        "q": "¿A cuántas horas por día limita el TDLR la instrucción de educación vial?",
+        "options": [
+          "2 horas",
+          "4 horas",
+          "6 horas",
+          "No hay límite"
+        ],
+        "correct": 2,
+        "why": "El TDLR limita la instrucción a seis horas por día, incluyendo no más de dos horas de instrucción al volante."
+      },
+      {
+        "q": "¿Cuáles son las tres partes del sistema de transporte vial?",
+        "options": [
+          "Carros, camiones y autobuses",
+          "Personas, vehículos y vías",
+          "Policía, tribunales y DPS",
+          "Señales, semáforos y marcas"
+        ],
+        "correct": 1,
+        "why": "El sistema de transporte vial está formado por personas, vehículos y vías. Un choque suele ocurrir cuando una parte falla y las demás no pueden compensarlo."
       }
     ],
     "worked": {
-      "setup": "María tiene 15 años y apenas empezó el curso. Quiere saber la ruta legal más rápida para poder llevar a su hermano menor a la escuela. Lleva 6 horas del curso y cree que ya casi llega. Repasemos lo que Texas de verdad exige antes de que pueda hacer eso.",
-      "walkthrough": "Primero, las 6 horas que ya hizo (el Módulo Uno) solo la califican para solicitar un permiso de aprendizaje una vez que apruebe el examen de conocimientos. Un permiso de aprendizaje no la deja manejar sola: un adulto de al menos 21 años que haya tenido licencia por al menos un año debe ir en el asiento delantero. Para manejar sola necesita una licencia provisional, y eso requiere terminar el curso de aula completo, completar las 44 horas de trabajo dentro del carro (incluyendo 30 horas de práctica, 10 de noche), tener el permiso por al menos 6 meses, tener al menos 16 años, completar Impact Texas Teen Drivers dentro de los 90 días antes del examen de manejo, y aprobar ese examen. Ya con licencia, puede llevar a su hermano, porque los familiares no cuentan para el límite de pasajeros. Pero durante los primeros 12 meses no puede manejar entre la medianoche y las 5 a.m. (con excepciones limitadas), y hasta que cumpla 18 no puede usar el teléfono al manejar. En resumen: con 6 horas está al inicio del proceso. La línea de tiempo realista es casi todo un año, y la mayor parte es el manejo supervisado, no el curso."
+      "setup": "María tiene 15 años y apenas empezó el curso. Quiere saber la ruta legal más rápida para poder llevar a su hermano menor a la escuela. Ya terminó el Módulo Uno y cree que ya casi llega. Repasemos lo que Texas de verdad exige antes de que pueda hacer eso.",
+      "walkthrough": "Primero, aprobar el Módulo Uno solo la califica para solicitar un permiso de aprendizaje, y todavía tiene que aprobar el examen de la vista y, si no se lo dieron en el curso, el examen de conocimientos en el DPS. Un permiso de aprendizaje no la deja manejar sola: un adulto de al menos 21 años que haya tenido licencia por al menos un año debe ir sentado a su lado. Para manejar sola necesita una licencia provisional, y eso requiere terminar el curso de aula completo, completar las 44 horas de trabajo dentro del carro (incluyendo 30 horas de práctica, 10 de noche), tener el permiso de aprendizaje por al menos 6 meses, tener al menos 16 años, completar Impact Texas Teen Drivers dentro de los 90 días antes del examen de manejo, y aprobar ese examen. Ya con licencia, puede llevar a su hermano, porque los familiares no cuentan para el límite de pasajeros. Pero hasta que cumpla 18 no puede manejar entre la medianoche y las 5 a.m. (salvo por trabajo, una actividad escolar o una emergencia médica), y no puede usar el teléfono mientras maneja, ni siquiera con manos libres. En resumen: el Módulo Uno es el inicio del proceso. La línea de tiempo realista es casi todo un año, y la mayor parte de ese tiempo es manejo supervisado, no el curso."
     },
     "miniScenario": {
-      "prompt": "Vas rápido por la lectura porque ya 'más o menos sabes esto'. Una pregunta del examen pregunta cuánto tiempo debes tener el permiso de aprendizaje antes del examen de manejo. Adivinas 3 meses y la fallas. ¿Cuál es la respuesta inteligente?",
+      "prompt": "Vas rápido por la lectura porque ya 'más o menos sabes esto'. Una pregunta de la prueba de conocimientos pregunta cuánto tiempo debes tener el permiso de aprendizaje antes del examen de manejo. Adivinas 3 meses y la fallas. ¿Cuál es la respuesta inteligente?",
       "options": [
         "Ignóralo — es un dato que puedes buscar después.",
         "Anota que la respuesta es 6 meses, y baja un poco el ritmo, ya que acabas de aprender que no sabes esto tan bien como creías.",
@@ -130,11 +212,11 @@ window.APEX_CURRICULUM_ES = {
       "feedback": {
         "0": {
           "good": false,
-          "body": "El número es fácil de buscar, pero la señal más grande — que estabas seguro y te equivocaste — es lo que hay que tomar en cuenta. El exceso de confianza es un rasgo costoso en un conductor nuevo."
+          "body": "El número es fácil de buscar, pero la señal más grande — que estabas seguro y te equivocaste — es lo que hay que tomar en cuenta. El exceso de confianza es un rasgo costoso en un conductor nuevo, y la prueba de módulo no te va a mostrar la respuesta."
         },
         "1": {
           "good": true,
-          "body": "Exacto. El dato en sí es fácil de corregir; la lección es que 'más o menos sé esto' ya estuvo mal una vez, así que podría estar mal otra vez. Bajar el ritmo donde te sientes muy seguro es cómo encuentras las lagunas antes de que lo haga la calle."
+          "body": "Exacto. El dato en sí es fácil de corregir; la lección es que 'más o menos sé esto' ya estuvo mal una vez, así que podría estar mal otra vez. Bajar el ritmo donde te sientes muy seguro es cómo encuentras las lagunas antes de la prueba de módulo, y antes de que las encuentre la calle."
         },
         "2": {
           "good": false,
@@ -146,23 +228,26 @@ window.APEX_CURRICULUM_ES = {
   "1.2": {
     "title": "El camino de licencia en Texas",
     "body": [
-      "Texas no le da un brinco de 'sin licencia' a 'licencia completa'. Usa un sistema de licencia gradual — GDL, por sus siglas en inglés — que te lleva por tres fases, cada una aflojando un poco la correa conforme demuestras que puedes con más. La lógica es simple y está respaldada por datos de choques de cada estado que lo ha intentado: deja que la inexperiencia se enfrente primero a las situaciones de bajo riesgo, y no expongas a un conductor nuevecito al manejo nocturno, las autopistas y un carro lleno de amigos todo el primer día. Cada restricción que estás por leer existe porque, estadísticamente, quitarla antes de tiempo lastima a los adolescentes.",
-      "La fase uno es el permiso de aprendizaje (licencia de aprendiz). Puedes solicitarlo a los 15, pero no con las manos vacías — debes haber completado las primeras 6 horas de educación vial en aula (el Módulo Uno de este curso) y aprobado el examen de conocimientos. El permiso es una licencia para aprender, no una licencia de libertad. La regla dura: cuando manejes, un adulto licenciado de al menos 21 años, que haya tenido licencia por al menos un año, tiene que ir en el asiento delantero del pasajero, despierto y listo para tomar el control. Nada de viajes solo, ni amigos en el carro en lugar de un adulto supervisor. El único trabajo del permiso es darte repeticiones supervisadas.",
-      "Mientras tienes el permiso, el reloj corre en dos requisitos a la vez. Debes tener el permiso por un mínimo de 6 meses antes de poder presentar el examen de manejo — no hay forma de salir de ese período de espera antes con un examen. Y durante esos meses completas el trabajo dentro del carro que exige el programa impartido por los padres: 7 horas de instrucción al volante, 7 horas de observación dentro del carro, y 30 horas de práctica de manejo supervisada, al menos 10 de ellas de noche — 44 horas en total. Un montón de adolescentes terminan rápido el trabajo de aula y luego se atoran porque no empezaron a tiempo el reloj de los 6 meses del permiso ni la bitácora de manejo. Empieza los dos el día que recibas el permiso.",
-      "La fase dos es la licencia provisional, y esta es la que la mayoría quiere decir cuando dice que un adolescente 'sacó su licencia'. Para obtenerla debes tener al menos 16 años, haber tenido el permiso por al menos 6 meses, y haber terminado el curso de aula completo más las 44 horas de trabajo dentro del carro. También debes completar Impact Texas Teen Drivers (ITTD), un programa gratuito del DPS de unas dos horas, no más de 90 días antes de tu examen de manejo. Luego pasas el examen de manejo. La palabra 'provisional' importa: ya puedes manejar solo, pero el estado todavía le pone restricciones a tu licencia — el toque de queda y el límite de pasajeros durante tus primeros 12 meses, y la prohibición del teléfono hasta que cumplas 18.",
-      "La primera restricción provisional es el toque de queda nocturno. Durante tus primeros 12 meses con la licencia, no puedes manejar entre las 12:00 a.m. y las 5:00 a.m. — con excepciones específicas para ir o regresar del trabajo, una actividad escolar, o una emergencia médica. Esto no es que tus papás sean precavidos; es ley de Texas, y las horas de la madrugada son estadísticamente las más mortales para los conductores adolescentes por la fatiga, la menor visibilidad, y el tipo de viajes que pasan después de la medianoche.",
-      "La segunda restricción provisional, también durante tus primeros 12 meses, es el límite de pasajeros: no más de un pasajero menor de 21 que no sea miembro de tu familia inmediata. La razón es uno de los hallazgos más consistentes en la investigación de seguridad vial — el riesgo de choque de un conductor adolescente sube con cada pasajero adolescente adicional en el carro. El carro lleno de amigos se siente como el punto entero de sacar la licencia, y es justo la configuración que la ley está tratando de retrasar.",
-      "La tercera restricción es una prohibición total de usar un dispositivo inalámbrico al manejar — nada de textear, nada de scrollear, nada de llamadas con manos libres. Según el Código de Transporte §545.424, los conductores menores de 18 no pueden usar un dispositivo de comunicación inalámbrica mientras manejan, salvo en una emergencia, y esto también aplica a quienes tienen permiso de aprendizaje. (En todo el estado, textear y manejar está prohibido para todos bajo el §545.4251, pero la regla para menores de 18 es más estricta y cubre más). El teléfono se va a la guantera antes de que el carro se mueva. Esta regla dura hasta que cumplas 18, no solo los primeros 12 meses.",
-      "La fase tres es la licencia sin restricciones. El toque de queda y el límite de pasajeros terminan después de tus primeros 12 meses con la licencia provisional, y la prohibición del teléfono para menores de 18 termina cuando cumples 18. Fíjate en lo que no cambia: la prohibición de textear sigue aplicando, porque esa es para todos. Llegar a los 18 no te hace un conductor veterano — solo significa que el estado decidió que ya tuviste suficiente experiencia supervisada para manejar sin los límites adicionales.",
-      "Una advertencia práctica que agarra desprevenidos a los adolescentes: estas restricciones se hacen cumplir. Las multas por toque de queda, pasajeros o teléfono van a tu historial de manejo y pueden subir el seguro que paga tu familia. El sistema GDL no es una sugerencia — es el marco legal dentro del cual manejas como conductor nuevo. Trata las restricciones como el precio del privilegio, porque eso es exactamente lo que son."
+      "Texas no pasa de golpe de 'sin licencia' a 'licencia completa'. Para todos los menores de 18 años usa un programa de licencia gradual para conducir (GDL, por sus siglas en inglés), que va otorgando los privilegios de manejo por etapas y mantiene a los conductores recién iniciados lejos de las situaciones de mayor riesgo hasta que tengan más experiencia. El manual del DPS explica por qué: los adolescentes y los adultos jóvenes tienen los índices de choques más altos de todos los conductores, y el programa GDL ha contribuido a reducir los choques mortales. Cada restricción que estás por leer existe porque quitarla antes de tiempo hace que los adolescentes salgan lastimados.",
+      "La Fase Uno es la licencia de aprendiz, también conocida como permiso de aprendizaje. Puedes solicitarla a los 15 años una vez que hayas terminado la parte de aula que el estado exige para ella, que en este curso es el Módulo Uno, y tengas la parte del permiso de aprendizaje de tu certificado de educación vial. En la oficina de licencias para conducir del DPS apruebas un examen de la vista y el examen de conocimientos de clase C, a menos que el examen de conocimientos se haya dado como parte de tu curso. Necesitas 70 por ciento para aprobar un examen de conocimientos. El permiso de aprendizaje cuesta $16, dice 'Licencia de aprendiz' en el frente, y expira el día que cumples 18 años.",
+      "Solicitarlo requiere papeleo, así que reúnelo con tiempo. Necesitarás una solicitud de licencia para conducir llena; comprobantes de identidad, número de Seguro Social, residencia en Texas, y ciudadanía estadounidense o presencia legal; comprobante de que los vehículos de tu familia están registrados y asegurados (o una declaración de que no tienes vehículo); tu certificado de educación vial; y un formulario de verificación de inscripción y asistencia (VOE) firmado por tu escuela, o un diploma o GED. El VOE solo es válido por 30 días durante el año escolar, o por 90 días en el verano. En el programa impartido por los padres, lleva el recibo de la designación de tu padre o madre como instructor, y tu padre o madre instructor debe ir contigo. Como tienes menos de 18 años, tu padre, madre o tutor firma tu solicitud bajo juramento.",
+      "El permiso de aprendizaje es una licencia para aprender, no una licencia de libertad. Siempre que manejes, un conductor con licencia que tenga al menos 21 años y al menos un año de experiencia manejando debe ir sentado en el asiento de al lado. Esa persona no puede estar intoxicada, dormida, ni haciendo algo que le impida observar tu manejo y reaccionar. Nada de viajes solo, ni amigos en el carro en lugar de un adulto supervisor. El único trabajo del permiso de aprendizaje es darte práctica supervisada.",
+      "Mientras tienes el permiso de aprendizaje, corren dos relojes a la vez. Debes tenerlo por al menos seis meses antes de poder obtener una licencia provisional, y si te suspenden la licencia durante ese tiempo, los seis meses se extienden por la duración de la suspensión. Durante esos meses también completas el trabajo dentro del carro: 7 horas de instrucción al volante, 7 horas de observación dentro del carro, y 30 horas de práctica de manejo supervisada, al menos 10 de ellas de noche, lo que suma 44 horas en total. Muchos adolescentes terminan rápido el trabajo de aula y luego tienen que esperar porque empezaron demasiado tarde el reloj de los seis meses o la bitácora de manejo. Empieza los dos el día que recibas el permiso de aprendizaje.",
+      "La Fase Dos es la licencia provisional, la que la mayoría quiere decir cuando dice que un adolescente 'sacó su licencia'. Para obtenerla debes tener al menos 16 años, haber tenido un permiso de aprendizaje (o una licencia condicional) por al menos seis meses, haber terminado el curso completo de educación vial, tanto de aula como dentro del carro, y haber completado Impact Texas Teen Drivers (ITTD), un programa gratuito del DPS de unas dos horas, dentro de los 90 días anteriores a tu examen de manejo. Luego apruebas el examen de manejo, en una oficina del DPS o en una escuela autorizada por el estado para aplicar el examen. La licencia está marcada como 'PROVISIONAL' y expira el día que cumples 18 años. Si repruebas el examen de conocimientos o el de manejo, tu solicitud queda abierta por 90 días; después de 90 días o de tres exámenes reprobados, debes volver a hacer la solicitud y pagar de nuevo.",
+      "Una licencia provisional te deja manejar solo, pero el Código de Transporte de Texas §545.424 mantiene tres restricciones hasta que cumplas 18 años. Primera, no puedes manejar entre la medianoche y las 5:00 a.m., a menos que necesites manejar para trabajar, para asistir o participar en una actividad relacionada con la escuela, o por una emergencia médica. Las altas horas de la noche son las más mortales para los conductores adolescentes por el cansancio, la oscuridad, y el tipo de viajes que pasan después de la medianoche. Segunda, no puedes llevar a más de un pasajero menor de 21 años que no sea miembro de tu familia. El riesgo de choque de un conductor adolescente sube con cada pasajero adolescente adicional, así que el carro lleno de amigos es justo la situación que la ley retrasa. Las reglas del toque de queda y de pasajeros no aplican mientras un adulto con licencia de 21 años o más vaya sentado a tu lado, igual que cuando se supervisa a un aprendiz.",
+      "La tercera restricción es una prohibición total de usar un dispositivo de comunicación inalámbrica mientras manejas, lo que significa nada de textear, nada de scrollear y nada de llamadas, ni siquiera con manos libres, salvo en una emergencia. Aplica a todo conductor menor de 18 años, incluidos quienes tienen permiso de aprendizaje, y la licencia misma lleva un código de restricción que lo indica. En todo el estado, leer, escribir o enviar mensajes electrónicos mientras se maneja está prohibido para todo conductor de cualquier edad bajo el §545.4251. El teléfono se guarda antes de que el carro se mueva.",
+      "Cuando cumples 18, tu licencia provisional expira y puedes renovarla por una licencia regular de clase C. Terminan el toque de queda, el límite de pasajeros y la regla del teléfono para menores de 18; la prohibición de textear nunca termina. Hasta que cumplas 21, tu licencia se imprime en formato vertical y lleva la marca 'UNDER 21' (menor de 21), lo cual importa porque Texas tiene cero tolerancia con el alcohol para cualquier persona menor de 21 años. Cumplir 18 no te hace un conductor veterano. Solo significa que el estado ya no te agrega los límites adicionales.",
+      "Estas reglas se hacen cumplir. Un policía no puede detenerte solo para revisar si estás violando las restricciones para menores de 18, pero si te detienen por cualquier otra cosa, se te puede agregar una infracción por toque de queda, pasajeros o teléfono. A un menor con dos o más condenas de tránsito en un período de 12 meses se le puede suspender la licencia después de una audiencia. Las multas también van a tu historial de manejo y suben el seguro que paga tu familia. Trata las restricciones como el precio del privilegio, porque eso es exactamente lo que son."
     ],
     "keyPoints": [
-      "Permiso de aprendizaje a los 15, después del Módulo Uno (6 horas de aula) y el examen de conocimientos; un adulto de 21+ con licencia de al menos 1 año debe ir en el asiento delantero",
-      "Ten el permiso 6+ meses y completa 44 horas en el carro: 7 de instrucción, 7 de observación, 30 de práctica (10 de noche)",
+      "Permiso de aprendizaje a los 15, después del Módulo Uno, el examen de la vista y el examen de conocimientos (70% para aprobar); expira el día que cumples 18",
+      "Un conductor con licencia de 21+ y con al menos 1 año de experiencia debe ir sentado al lado de un aprendiz",
+      "Lleva el VOE (válido 30 días, o 90 en verano), tus documentos de identidad, tu certificado y, en el PTDE, el recibo de la designación de tu padre o madre; tu padre o madre instructor va contigo",
+      "Ten el permiso de aprendizaje 6+ meses y completa 44 horas en el carro: 7 de instrucción, 7 de observación, 30 de práctica (10 de noche)",
       "Licencia provisional a los 16+; completa Impact Texas Teen Drivers (ITTD) dentro de los 90 días antes del examen de manejo",
-      "Primeros 12 meses: nada de manejar de 12 a.m. a 5 a.m. (excepciones de trabajo, actividad escolar o emergencia médica) y ≤1 pasajero no familiar menor de 21",
-      "Menores de 18: nada de usar dispositivos inalámbricos al manejar, manos libres incluido (§545.424)",
-      "La prohibición de textear (§545.4251) aplica a todos los conductores de cualquier edad"
+      "Hasta los 18: nada de manejar de medianoche a 5 a.m. (excepciones de trabajo, actividad escolar o emergencia médica) y no más de 1 pasajero no familiar menor de 21",
+      "Menores de 18: nada de usar dispositivos inalámbricos al manejar, manos libres incluido (§545.424); la prohibición de textear (§545.4251) aplica a todos",
+      "Dos o más condenas de tránsito en 12 meses pueden costarle la licencia a un menor"
     ],
     "quiz": [
       {
@@ -174,21 +259,21 @@ window.APEX_CURRICULUM_ES = {
           "17"
         ],
         "correct": 1,
-        "why": "Texas permite la solicitud de permiso de aprendizaje a los 15 años, después de completar al menos 6 horas de instrucción de aula."
+        "why": "Texas permite solicitar el permiso de aprendizaje a los 15 años, después de la parte de aula de educación vial que se exige (el Módulo Uno en este curso)."
       },
       {
         "q": "Mientras tienes un permiso de aprendizaje en Texas, debes:",
         "options": [
           "Manejar solo los fines de semana",
-          "Tener un adulto licenciado de 21+ en el asiento delantero del pasajero",
+          "Tener un adulto con licencia de 21+ en el asiento de al lado",
           "Mantenerte abajo de 30 mph",
           "No llevar pasajeros en absoluto"
         ],
         "correct": 1,
-        "why": "El permiso requiere un adulto licenciado de 21 años o más en el asiento delantero en todo momento — su propósito es la práctica supervisada."
+        "why": "Un aprendiz debe ir acompañado de un conductor con licencia de al menos 21 años y con al menos un año de experiencia, sentado al lado del conductor."
       },
       {
-        "q": "Antes de pasar de un permiso a una licencia provisional, debes tener el permiso por al menos:",
+        "q": "Antes de pasar de un permiso de aprendizaje a una licencia provisional, debes tener el permiso por al menos:",
         "options": [
           "1 mes",
           "3 meses",
@@ -196,10 +281,10 @@ window.APEX_CURRICULUM_ES = {
           "12 meses"
         ],
         "correct": 2,
-        "why": "Texas exige un período mínimo de 6 meses con el permiso; no puedes salir de él antes con un examen."
+        "why": "Texas exige al menos seis meses en la Fase Uno. Una suspensión durante ese tiempo extiende los seis meses."
       },
       {
-        "q": "Durante la fase de licencia provisional, NO puedes manejar entre:",
+        "q": "Con licencia provisional y sin un adulto en el carro, NO puedes manejar entre:",
         "options": [
           "10 p.m.–6 a.m.",
           "11 p.m.–5 a.m.",
@@ -207,7 +292,7 @@ window.APEX_CURRICULUM_ES = {
           "Lo que digan tus padres"
         ],
         "correct": 2,
-        "why": "El toque de queda provisional de TX es de medianoche a 5 a.m., con excepciones para escuela, trabajo y emergencia médica."
+        "why": "Los conductores menores de 18 no pueden manejar de medianoche a 5 a.m., a menos que sea necesario por trabajo, una actividad relacionada con la escuela o una emergencia médica."
       },
       {
         "q": "Un adolescente con licencia provisional puede llevar cuántos pasajeros no familiares menores de 21:",
@@ -218,44 +303,121 @@ window.APEX_CURRICULUM_ES = {
           "Sin límite"
         ],
         "correct": 1,
-        "why": "Máximo un pasajero no familiar menor de 21 durante los primeros 12 meses. El riesgo de choque sube con cada pasajero adolescente adicional."
+        "why": "Hasta los 18 años, un conductor no puede llevar a más de un pasajero menor de 21 que no sea miembro de su familia. El riesgo de choque sube con cada pasajero adolescente adicional."
       },
       {
         "q": "Para un conductor de Texas menor de 18, usar un dispositivo inalámbrico al manejar está:",
         "options": [
           "Permitido con manos libres",
           "Permitido solo para navegación",
-          "Completamente prohibido, hasta con manos libres",
+          "Completamente prohibido, hasta con manos libres, salvo en una emergencia",
           "Permitido en los altos en rojo"
         ],
         "correct": 2,
-        "why": "Los conductores menores de 18 tienen prohibido TODO uso de dispositivo inalámbrico al manejar — incluyendo manos libres. El teléfono se guarda antes de que el carro se mueva."
+        "why": "Según el §545.424, los conductores menores de 18 no pueden usar un dispositivo de comunicación inalámbrica mientras manejan, ni siquiera con manos libres, salvo en una emergencia."
+      },
+      {
+        "q": "Un permiso de aprendizaje de Texas expira:",
+        "options": [
+          "Después de un año",
+          "Después de seis meses",
+          "El día que cumples 18 años",
+          "Cuando apruebas el examen de manejo, sin importar tu edad"
+        ],
+        "correct": 2,
+        "why": "Los permisos de aprendizaje y las licencias provisionales de los conductores menores de 18 expiran el día que el titular cumple 18 años."
+      },
+      {
+        "q": "¿Cuánto tiempo están vigentes las restricciones provisionales de toque de queda y de pasajeros?",
+        "options": [
+          "Los primeros 30 días",
+          "Los primeros 6 meses",
+          "Hasta que cumples 18",
+          "Hasta que cumples 21"
+        ],
+        "correct": 2,
+        "why": "Según el §545.424, estos límites aplican a los conductores menores de 18. Terminan cuando cumples 18; la prohibición estatal de textear nunca termina."
+      },
+      {
+        "q": "¿Por cuánto tiempo es válido el formulario de verificación de inscripción y asistencia (VOE) durante el año escolar?",
+        "options": [
+          "7 días",
+          "30 días",
+          "6 meses",
+          "Hasta que te gradúes"
+        ],
+        "correct": 1,
+        "why": "El VOE no puede tener una fecha de más de 30 días antes de tu solicitud durante el año escolar, o de más de 90 días durante el verano."
+      },
+      {
+        "q": "¿Cuándo debes completar Impact Texas Teen Drivers (ITTD)?",
+        "options": [
+          "Antes de empezar la educación vial",
+          "Dentro de los 90 días antes de tu examen de manejo",
+          "Después de obtener tu licencia provisional",
+          "Solo si repruebas el examen de manejo"
+        ],
+        "correct": 1,
+        "why": "El DPS exige el ITTD, un programa gratuito de dos horas, dentro de los 90 días antes del examen de manejo."
+      },
+      {
+        "q": "¿Qué calificación necesitas para aprobar un examen de conocimientos del DPS?",
+        "options": [
+          "50%",
+          "60%",
+          "70%",
+          "90%"
+        ],
+        "correct": 2,
+        "why": "El DPS exige una calificación de 70 por ciento o más en cualquier examen de conocimientos."
+      },
+      {
+        "q": "Un conductor menor de 18 con dos o más condenas de tránsito en un período de 12 meses:",
+        "options": [
+          "Solo recibe una carta de advertencia automática",
+          "Puede recibir una suspensión de licencia del DPS después de una audiencia",
+          "Está exento porque es menor de edad",
+          "Debe volver a tomar la educación vial desde el principio"
+        ],
+        "correct": 1,
+        "why": "El DPS puede suspender la licencia de un conductor menor de 18 que tenga dos o más condenas de tránsito separadas dentro de 12 meses, después de una audiencia."
+      },
+      {
+        "q": "En el programa impartido por los padres, ¿quién debe ir contigo cuando solicitas tu permiso de aprendizaje?",
+        "options": [
+          "Tu examinador del examen de manejo",
+          "Tu padre o madre registrado como instructor",
+          "Un amigo que ya tiene licencia",
+          "Nadie"
+        ],
+        "correct": 1,
+        "why": "Las instrucciones del TDLR dicen que el padre o la madre registrado como instructor debe acompañar al estudiante a la oficina de licencias para conducir, con el recibo de la designación como instructor."
       }
     ],
     "worked": {
       "setup": "Jordan cumplió 16 la semana pasada, tiene licencia provisional, y quiere llevar a dos compañeros de equipo más su hermana de 14 años a un partido de fútbol americano el viernes en Dallas, saliendo de la casa a las 7 p.m. y regresando como a las 11:30 p.m. Aclaremos qué partes de este plan son legales.",
-      "walkthrough": "Empecemos con los pasajeros. Los conductores provisionales solo pueden llevar a un pasajero no familiar menor de 21. La hermana de Jordan es familia inmediata, así que no cuenta contra el límite — pero dos compañeros de equipo son dos menores no familiares, que es uno de más. Para quedar legal puede llevar a su hermana más un compañero, no a los dos. Luego, el horario: el toque de queda es de medianoche a 5 a.m., así que salir a las 7 p.m. y regresar a las 11:30 p.m. están ambos libres de él — salir con margen importa, porque un accidente o tiempo extra que lo empuje pasada la medianoche lo pondría en violación sin la defensa de 'salimos a tiempo'. Por último, el teléfono: se queda en la guantera todo el viaje, incluyendo la navegación con manos libres que podría tentarlo a manipular, ya que los conductores menores de 18 no pueden usar un dispositivo inalámbrico en absoluto. Versión legal: hermana más un compañero, en casa bastante antes de medianoche, teléfono guardado."
+      "walkthrough": "Empecemos con los pasajeros. Hasta que cumpla 18, Jordan solo puede llevar a un pasajero menor de 21 que no sea de su familia. Su hermana es familia, así que no cuenta contra el límite, pero dos compañeros de equipo son dos menores no familiares, que es uno de más. Para quedar legal puede llevar a su hermana más un compañero. Luego, el horario: el toque de queda es de medianoche a 5 a.m., así que salir a las 7 p.m. y regresar a las 11:30 p.m. quedan ambos fuera de él. Salir con margen importa, porque un tiempo extra o un embotellamiento que lo empuje pasada la medianoche lo pondría en violación, y un partido de fútbol americano no es una de las excepciones a menos que sea una actividad de su propia escuela. Por último, el teléfono se queda guardado todo el viaje, incluida la navegación que podría tentarlo a ajustar, porque los conductores menores de 18 no pueden usar un dispositivo inalámbrico en absoluto mientras manejan. Versión legal: hermana más un compañero, en casa bastante antes de medianoche, teléfono guardado."
     },
     "miniScenario": {
       "prompt": "Llevas dos meses con tu licencia provisional. Un amigo te pide recoger a tres personas para llevarlas a casa a la 1 a.m. desde una fiesta porque su otro aventón les falló. ¿Qué haces?",
       "options": [
         "Hazlo — es un favor de seguridad y nadie va a revisar a la 1 a.m.",
-        "Niega el aventón y ayuda a encontrar un transporte legal (un papá, un Uber, un adulto), porque rompe tanto el toque de queda como la regla de pasajeros.",
+        "Niégate a manejar y ayuda a encontrar un transporte legal (un papá o mamá, un servicio de transporte por app, un adulto), porque rompe tanto el toque de queda como la regla de pasajeros.",
         "Maneja pero lleva solo a una persona para cumplir la regla de pasajeros."
       ],
       "correct": 1,
       "feedback": {
         "0": {
           "good": false,
-          "body": "Dos leyes rotas a la vez: es pasada la medianoche (toque de queda) y son tres menores no familiares (límite de pasajeros). 'Nadie va a revisar' es una apuesta a la suerte, y un solo choque o paro convierte un favor en multas, una fase provisional más larga, y un accidente que no tenías suficiente experiencia para evitar a la hora más mortal para conductores adolescentes."
+          "body": "Dos leyes rotas a la vez: es pasada la medianoche (toque de queda) y son tres pasajeros no familiares menores de 21 (límite de pasajeros). 'Nadie va a revisar' es una apuesta a la suerte, y un solo choque o una sola parada de tránsito convierte un favor en multas, una posible suspensión, y un choque que no tenías suficiente experiencia para evitar a la hora más mortal para los conductores adolescentes."
         },
         "1": {
           "good": true,
-          "body": "Correcto. La jugada de veras útil es encontrar un transporte legal — un adulto, un Uber, un papá. Puedes ser buen amigo sin romper el toque de queda, rebasar el tope de pasajeros y manejar a la multitud de mayor riesgo a la hora de mayor riesgo apenas con dos meses de manejar solo."
+          "body": "Correcto. La jugada de veras útil es encontrar un transporte legal — un adulto, un servicio de transporte por app, un papá o mamá. Puedes ser buen amigo sin romper el toque de queda, sin rebasar el límite de pasajeros y sin manejar con el grupo de mayor riesgo a la hora de mayor riesgo cuando apenas llevas dos meses manejando solo."
         },
         "2": {
           "good": false,
-          "body": "Reducirlo a un pasajero arregla la regla de pasajeros pero sigue siendo pasada la medianoche, así que la violación del toque de queda sigue de pie. Y la 1 a.m. es la ventana más mortal para conductores adolescentes sin importar cuánta gente lleves. Esta es una situación de 'busca otro aventón', no de 'recorta el plan'."
+          "body": "Reducirlo a un pasajero arregla la regla de pasajeros, pero sigue siendo pasada la medianoche, así que la violación del toque de queda sigue en pie. Y la 1 a.m. es la franja más mortal para los conductores adolescentes sin importar cuánta gente lleves. Esta es una situación de 'busca otro aventón', no de 'recorta el plan'."
         }
       }
     }
@@ -265,7 +427,9 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "Este escenario trata de una trampa específica y mortal: la línea de vista bloqueada. Una camioneta estacionada, un seto, una SUV grande parada en el carril de junto — cualquier cosa que te esconda parte de la escena. El instinto de un conductor nuevo es tratar 'no veo nada ahí' como 'no hay nada ahí'. No son la misma frase. La primera es sobre tus ojos; la segunda es una adivinanza sobre la realidad, y es la adivinanza la que lastima a la gente.",
       "El hábito profesional es lo contrario: cuando algo bloquea tu vista, actúas como si hubiera algo detrás hasta que puedas probar lo contrario. Eso no significa frenar de pánico en cada carro estacionado. Significa comprarte margen por adelantado — soltar el acelerador, cubrir el freno (el pie flotando encima, no presionándolo), y escanear activamente los bordes donde aparecería un peligro: el hueco entre vehículos, la línea de la banqueta, el espacio del que un niño saldría. Un semáforo en verde no cambia nada de esto. El derecho de paso es una idea legal, y un peatón que ya está en el cruce lo tiene sobre ti sin importar tu señal — pero la física no lee la ley, y un alto que no puedes hacer a tiempo es solo un choque con papeleo.",
-      "Por qué importa cubrir el freno se reduce a números. El tiempo normal de reacción de 'veo el peligro' a 'pie en el freno' es como de 1.5 segundos; con tu pie ya flotando, reduces el tiempo de viaje a una fracción de eso. A 35 mph te mueves como 51 pies cada segundo, así que recortar aunque sea un segundo de tu reacción son como 50 pies de espacio para frenar que antes no tenías — frecuentemente la diferencia entre un alto fuerte y el hospital. Todo el escenario de abajo gira en torno a si te compraste ese margen antes de que apareciera el peatón, no después."
+      "Por qué importa cubrir el freno se reduce a números. El tiempo normal de reacción de 'veo el peligro' a 'pie en el freno' es como de 1.5 segundos; con tu pie ya flotando, reduces el tiempo de viaje a una fracción de eso. A 35 mph te mueves como 51 pies cada segundo, así que recortar aunque sea un segundo de tu reacción son como 50 pies de espacio para frenar que antes no tenías — frecuentemente la diferencia entre un alto fuerte y el hospital. Todo el escenario de abajo gira en torno a si te compraste ese margen antes de que apareciera el peatón, no después.",
+      "La ley respalda el hábito. Según el Código de Transporte de Texas y el manual del conductor del Departamento de Seguridad Pública (DPS), debes ceder el paso a un peatón que está en un cruce peatonal en una intersección sin semáforo, a un peatón que cruza con la señal de caminar (WALK) y, donde no hay señal peatonal, a un peatón que cruza con tu luz verde. Si el semáforo cambia después de que un peatón empezó a cruzar, de todos modos lo dejas terminar. Un peatón que cruza fuera de un cruce peatonal debe ceder el paso a los vehículos, pero tú sigues teniendo el deber de actuar con el debido cuidado para no atropellar a nadie, así que 'estaba cruzando por donde no debía' nunca es excusa para no mirar.",
+      "Algunos peatones necesitan espacio extra. Una persona que lleva un bastón blanco o a quien guía un animal de asistencia puede ser ciega o tener ceguera parcial, y la ley de Texas te exige tomar las precauciones necesarias, incluso hacer un alto total, para no lastimarla. Pon atención a los niños cerca de escuelas, parques y camiones de helados, y a la gente que sale de entre carros estacionados, que se baja de autobuses y que cruza a media cuadra. De noche, los peatones con ropa oscura son difíciles de ver hasta que estás cerca, así que baja la velocidad donde es probable que haya gente caminando. En una calle de varios carriles, si el carro del carril de al lado se detiene sin una razón clara, asume que un peatón está cruzando enfrente de él y detente tú también."
     ],
     "sceneDescription": "Te acercas a un semáforo en verde. Una camioneta de reparto está estacionada a la derecha y tu vista de la banqueta más allá está bloqueada. ¿Qué haces?",
     "sceneTag": "ESCENARIO 01",
@@ -377,15 +541,83 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "Una línea de vista bloqueada esconde el riesgo; no puedes confirmar que está vacía, así que reduces la velocidad y cubres el freno antes de que aparezca el peligro en vez de después."
+      },
+      {
+        "q": "Un peatón empieza a cruzar por el cruce peatonal con la señal de caminar (WALK), y tu semáforo cambia a verde antes de que llegue al otro lado. Debes:",
+        "options": [
+          "Avanzar, porque tu semáforo está en verde",
+          "Tocar el claxon para que se apure",
+          "Dejar que el peatón termine de cruzar antes de avanzar",
+          "Rodearlo por el lado que ya cruzó"
+        ],
+        "correct": 2,
+        "why": "Si el semáforo cambia después de que un peatón entró al cruce peatonal, de todos modos le das el derecho de paso hasta que termine de cruzar."
+      },
+      {
+        "q": "En una intersección sin semáforo, un peatón está cruzando por el cruce peatonal. Debes:",
+        "options": [
+          "Cederle el paso al peatón",
+          "Avanzar si llegaste primero",
+          "Ceder el paso solo si el peatón es un niño",
+          "Echar las luces y seguir"
+        ],
+        "correct": 0,
+        "why": "En una intersección sin control de tránsito, los conductores deben darles el derecho de paso a los peatones que están en el cruce peatonal."
+      },
+      {
+        "q": "Una persona con bastón blanco está a punto de cruzar frente a ti. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Nada especial",
+          "Tomar las precauciones necesarias, incluso hacer un alto total si hace falta, para no lastimarla",
+          "Tocar el claxon dos veces para avisarle que estás ahí",
+          "Rodearla rápido"
+        ],
+        "correct": 1,
+        "why": "Un bastón blanco o un animal de asistencia indica que la persona puede ser ciega o tener ceguera parcial. Los conductores deben tomar las precauciones necesarias y hacer un alto total si eso es lo que hace falta."
+      },
+      {
+        "q": "En una calle de cuatro carriles, el carro del carril de al lado de repente se detiene en un cruce peatonal sin ninguna razón que tú puedas ver. ¿Qué debes suponer?",
+        "options": [
+          "El otro conductor está perdido",
+          "Puede que un peatón esté cruzando enfrente de él, así que tú también debes detenerte",
+          "Es seguro rebasarlo rápido",
+          "El otro conductor quiere que tú pases primero"
+        ],
+        "correct": 1,
+        "why": "Un carro detenido puede esconder a un peatón. Rebasarlo en un cruce peatonal es una forma clásica de atropellar a alguien que nunca viste."
+      },
+      {
+        "q": "Un peatón que cruza a media cuadra, fuera de cualquier cruce peatonal:",
+        "options": [
+          "Tiene el derecho de paso sobre todos los vehículos",
+          "Debe ceder el paso a los vehículos, pero los conductores aun así deben actuar con el debido cuidado para no atropellarlo",
+          "Puede ser ignorado por los conductores",
+          "Debe ser reportado a la policía"
+        ],
+        "correct": 1,
+        "why": "Los peatones fuera de un cruce peatonal deben ceder el paso, pero todo conductor sigue teniendo el deber de no atropellar a una persona. El derecho de paso nunca autoriza un choque."
+      },
+      {
+        "q": "¿Dónde es más probable que aparezcan peatones de repente?",
+        "options": [
+          "En autopistas vacías",
+          "Entre carros estacionados, cerca de autobuses y alrededor de escuelas y parques",
+          "Solo en cruces peatonales marcados",
+          "Solo durante el día"
+        ],
+        "correct": 1,
+        "why": "Los carros estacionados, los autobuses detenidos y los lugares donde se juntan niños son los bordes de donde los peatones salen sin aviso."
       }
     ]
   },
   "1.4": {
     "title": "El amarillo tardío",
     "body": [
-      "La luz amarilla es una de las señales peor interpretadas en la calle, y la mala lectura es casi siempre la misma: los conductores tratan el amarillo como 'apúrate' cuando la ley lo trata como 'para, si lo puedes hacer con seguridad'. Bajo el Código de Transporte de Texas §544.007, un amarillo fijo es una advertencia de que el verde está terminando y viene un rojo — es la señal para prepararte a parar, no para pisarle. La única vez que sigues de frente es cuando parar sería en sí inseguro, como cuando un carro está pegado a tu defensa y un alto fuerte causaría un choque por atrás.",
-      "La trampa es la apuesta del 'puedo lograrlo', y es peor apuesta de lo que se siente. Un amarillo de Texas dura típicamente solo unos 3 segundos. El instinto de acelerar para cruzar está construido sobre una adivinanza confiada de tu velocidad, el ancho de la intersección y exactamente cuándo cambiará la luz a rojo — tres estimaciones que un conductor adolescente no ha hecho suficientes veces para que le salgan bien. Cuando la adivinanza está mal no solo te pasas un rojo; llegas a la intersección justo en el momento en que el tráfico cruzado recibe su verde, que es como ocurren los choques en T — el tipo de choque común más mortal.",
-      "La defensa es tomar la decisión antes de que la luz te obligue, y eso significa conocer tu distancia de frenado como un número, no como un sentimiento. A 40 mph en pavimento seco, tu distancia total para detenerte es como de 165 pies: unos 88 pies recorridos mientras reaccionas (como 1.5 segundos) más unos 77 pies de frenado real. Así que la pregunta honesta en un amarillo recién prendido no es '¿puedo lograrlo?' — es '¿ya estoy tan cerca que parar dejó de ser seguro?'. Si tienes espacio para parar, paras. Si ya estás tan cerca que frenar sería violento o te dejaría que te peguen por atrás, te comprometes a cruzar la intersección. Lo que nunca haces es la tercera cosa: ir indeciso y dejar que la luz decida por ti."
+      "La luz amarilla es una de las señales peor interpretadas en la calle, y la mala lectura es casi siempre la misma: los conductores tratan el amarillo como 'apúrate' cuando el Manual del Conductor de Texas (DL-7S) dice 'para, si lo puedes hacer con seguridad'. Bajo el Código de Transporte de Texas §544.007, un amarillo fijo es una advertencia de que el verde está terminando y viene un rojo — es la señal para prepararte a parar, no para pisarle. La única vez que sigues de frente es cuando parar sería en sí inseguro, como cuando un carro está pegado a tu defensa y un alto fuerte causaría un choque por atrás.",
+      "La trampa es la apuesta del 'puedo lograrlo', y es peor apuesta de lo que se siente. Una luz amarilla suele durar entre 3 y 6 segundos: menos en las calles más lentas de la ciudad y más en los caminos más rápidos. El instinto de acelerar para cruzar está construido sobre una adivinanza confiada de tu velocidad, el ancho de la intersección y exactamente cuándo cambiará la luz a rojo — tres estimaciones que un conductor adolescente no ha hecho suficientes veces para que le salgan bien. Cuando la adivinanza está mal no solo te pasas un rojo; llegas a la intersección justo en el momento en que el tráfico cruzado recibe su verde, que es como ocurren los choques en T — el tipo de choque común más mortal.",
+      "La defensa es tomar la decisión antes de que la luz te obligue, y eso significa conocer tu distancia de frenado como un número, no como un sentimiento. A 40 mph en pavimento seco, tu distancia total para detenerte es como de 165 pies: unos 88 pies recorridos mientras reaccionas (como 1.5 segundos) más unos 77 pies de frenado real. Así que la pregunta honesta en un amarillo recién prendido no es '¿puedo lograrlo?' — es '¿ya estoy tan cerca que parar dejó de ser seguro?'. Si tienes espacio para parar, paras. Si ya estás tan cerca que frenar sería violento o te dejaría que te peguen por atrás, te comprometes a cruzar la intersección. Lo que nunca haces es la tercera cosa: ir indeciso y dejar que la luz decida por ti.",
+      "Algunas otras reglas de los semáforos se conectan con esta. Una luz roja fija significa que debes parar antes del cruce peatonal o de la línea de alto; después de parar, puedes dar vuelta a la derecha, o dar vuelta a la izquierda de una calle de un solo sentido a otra calle de un solo sentido, a menos que un letrero lo prohíba, y debes cederles el paso a los peatones y al resto del tráfico. Una luz roja intermitente significa que debes hacer un alto total y luego avanzar cuando sea seguro, igual que en un letrero de alto. Una luz amarilla intermitente significa que bajes la velocidad y sigas con precaución. Una flecha amarilla intermitente te permite dar vuelta a la izquierda solo después de cederles el paso al tráfico que viene de frente y a los peatones. Y si un semáforo está completamente apagado por una falla eléctrica, trata la intersección como un alto en todas las direcciones.",
+      "Los conductores profesionales manejan las luces amarillas con un 'punto de no retorno'. Cuando te acercas a un semáforo que lleva rato en verde (un 'verde viejo'), escoge un punto un poco antes de la intersección. Si la luz cambia a amarillo antes de que llegues a ese punto, paras. Si ya lo pasaste, sigues de frente a la misma velocidad. Decidir por adelantado convierte un pánico de una fracción de segundo en una regla sencilla, y cubrir el freno al acercarte a un verde viejo acorta todavía más tu tiempo de reacción."
     ],
     "sceneDescription": "Estás a unos 200 pies de la línea de alto. El semáforo cambia a amarillo. Vas a 40 mph. ¿Te paras o sigues?",
     "sceneTag": "ESCENARIO 02",
@@ -411,7 +643,7 @@ window.APEX_CURRICULUM_ES = {
       "A": {
         "good": false,
         "title": "El semáforo cambia a rojo cuando entras a la intersección.",
-        "body": "Un carro arrancando de la calle cruzada te impacta el cuarto delantero derecho. Los amarillos en TX duran 3–5 segundos. La apuesta \"puedo lograrlo\" no tiene que perder seguido para ser mala apuesta — y cuando pierde, la pérdida es enorme."
+        "body": "Un carro arrancando de la calle cruzada te impacta el cuarto delantero derecho. Las luces amarillas duran solo unos 3 a 6 segundos. La apuesta \"puedo lograrlo\" no tiene que perder seguido para ser mala apuesta — y cuando pierde, la pérdida es enorme."
       },
       "B": {
         "good": true,
@@ -425,17 +657,17 @@ window.APEX_CURRICULUM_ES = {
       }
     },
     "rule": {
-      "tag": "CÓDIGO DE TRÁNSITO TX §544.007",
+      "tag": "CÓDIGO DE TRÁNSITO TX §544.007 · DPS DL-7S",
       "title": "Amarillo significa para, si es seguro.",
-      "body": "Una luz amarilla es advertencia de que el verde está terminando. Debes parar antes de la intersección a menos que parar sea inseguro (por ejemplo, un carro pegado a tu defensa). El instinto de \"puedo lograrlo\" se equivoca con frecuencia, y pasarse el rojo es una causa importante de choques laterales mortales en las intersecciones.",
+      "body": "Según el §544.007, una luz amarilla fija advierte que el verde está terminando y que está por aparecer el rojo. El Manual del Conductor de Texas (DL-7S) te dice que pares antes de la intersección si lo puedes hacer con seguridad, y que sigas solo cuando parar sería inseguro (por ejemplo, un carro pegado a tu defensa). El instinto de \"puedo lograrlo\" se equivoca con frecuencia, y pasarse el rojo es una causa importante de choques laterales mortales en las intersecciones.",
       "stat": {
-        "num": "~3 SEG",
-        "body": "es la duración típica de un amarillo en TX. A 40 mph eso son 176 pies de recorrido — apenas suficiente para cruzar la mayoría de las intersecciones desde el punto de cambio."
+        "num": "3–6 SEG",
+        "body": "es la duración usual de una luz amarilla, según la velocidad de aproximación. A 40 mph recorres unos 59 pies cada segundo, así que un amarillo de 3 segundos se acaba en unos 176 pies."
       }
     },
     "quiz": [
       {
-        "q": "Una luz amarilla legalmente significa:",
+        "q": "Una luz amarilla fija significa:",
         "options": [
           "Acelera para cruzar la intersección.",
           "Para si lo puedes hacer con seguridad.",
@@ -443,7 +675,7 @@ window.APEX_CURRICULUM_ES = {
           "Es solo informativa y no tiene significado legal."
         ],
         "correct": 1,
-        "why": "TX §544.007: amarillo = para a menos que parar sea inseguro. NO es una señal de 've más rápido'."
+        "why": "El Código de Transporte de Texas §544.007 dice que un amarillo fijo advierte que viene el rojo. El Manual del Conductor de Texas (DL-7S) te dice que pares si lo puedes hacer con seguridad. NO es una señal de 've más rápido'."
       },
       {
         "q": "A 40 mph en pavimento seco, tu distancia total de parada (reacción + frenado) es aproximadamente:",
@@ -468,15 +700,15 @@ window.APEX_CURRICULUM_ES = {
         "why": "Si una parada segura no es posible (por ejemplo, un carro pegado a tu defensa), la ley y la física coinciden: mantén la velocidad y cruza la intersección."
       },
       {
-        "q": "Una luz amarilla típica en Texas dura aproximadamente:",
+        "q": "¿Cuánto dura normalmente una luz amarilla?",
         "options": [
-          "1 segundo",
-          "3 segundos",
-          "8 segundos",
-          "Varía con tu velocidad"
+          "Como 1 segundo",
+          "Como 3 a 6 segundos, más en los caminos más rápidos",
+          "Como 10 segundos",
+          "Se queda en amarillo hasta que la intersección esté libre"
         ],
         "correct": 1,
-        "why": "Los amarillos en TX son típicamente de unos 3 segundos — apenas suficiente para cruzar la mayoría de las intersecciones desde el momento en que se prenden."
+        "why": "Los intervalos de amarillo suelen ser de 3 a 6 segundos, según la velocidad de aproximación. No es mucho tiempo, por eso decides temprano si vas a parar."
       },
       {
         "q": "La peor respuesta posible a una luz amarilla es:",
@@ -499,11 +731,77 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "Entrar en rojo significa llegar cuando el tráfico cruzado recibe su verde, causando un impacto lateral en T — una de las configuraciones de choque más letales."
+      },
+      {
+        "q": "Una luz roja intermitente significa:",
+        "options": [
+          "Baja la velocidad y sigue con precaución",
+          "Haz un alto total y luego avanza cuando sea seguro, como en un letrero de alto",
+          "El semáforo está descompuesto, así que ignóralo",
+          "Acelera para cruzar la intersección"
+        ],
+        "correct": 1,
+        "why": "Una luz roja intermitente se trata exactamente como un letrero de alto: alto total y luego avanzas cuando sea seguro."
+      },
+      {
+        "q": "Después de parar en una luz roja fija, ¿cuándo puedes dar vuelta a la derecha en Texas?",
+        "options": [
+          "Nunca",
+          "Cuando sea seguro y ningún letrero lo prohíba, después de cederles el paso a los peatones y al tráfico",
+          "Solo si un policía te hace señas para que pases",
+          "Solo entre las 6 a.m. y las 9 p.m."
+        ],
+        "correct": 1,
+        "why": "Texas permite dar vuelta a la derecha en rojo después de un alto total, a menos que un letrero lo prohíba. Primero debes cederles el paso a los peatones y al resto del tráfico."
+      },
+      {
+        "q": "Una flecha amarilla intermitente para dar vuelta a la izquierda significa:",
+        "options": [
+          "Tienes una vuelta protegida; el tráfico que viene de frente está detenido",
+          "Puedes dar vuelta a la izquierda después de cederles el paso al tráfico que viene de frente y a los peatones",
+          "Las vueltas a la izquierda están prohibidas",
+          "Detente y espera una flecha verde"
+        ],
+        "correct": 1,
+        "why": "Una flecha amarilla intermitente permite dar vuelta a la izquierda, pero el tráfico que viene de frente puede tener luz verde, así que debes ceder el paso."
+      },
+      {
+        "q": "Llegas a una intersección donde el semáforo está completamente apagado por un apagón. Debes:",
+        "options": [
+          "Cruzar a velocidad normal",
+          "Tratarla como un alto en todas las direcciones",
+          "Tocar el claxon y avanzar",
+          "Esperar hasta que regrese la luz"
+        ],
+        "correct": 1,
+        "why": "Un semáforo apagado se trata como un alto en todas las direcciones: paras y luego avanzas por turnos cuando sea seguro."
+      },
+      {
+        "q": "¿Qué es un 'verde viejo'?",
+        "options": [
+          "Una luz que lleva rato en verde y pronto podría cambiar a amarillo",
+          "Una luz verde descompuesta",
+          "Una flecha verde para autobuses",
+          "Una luz que se pone en verde dos veces"
+        ],
+        "correct": 0,
+        "why": "Si la luz ya estaba en verde cuando la viste por primera vez, puede cambiar pronto. Cubre el freno y escoge tu 'punto de no retorno' con anticipación."
+      },
+      {
+        "q": "Usar un 'punto de no retorno' ante una luz amarilla significa:",
+        "options": [
+          "Nunca parar una vez que ves una luz verde",
+          "Escoger un punto antes de la intersección: paras si la luz cambia antes de llegar a él, y sigues si ya lo pasaste",
+          "Siempre frenar fuerte cuando una luz cambia a amarillo",
+          "Acelerar al acercarte a cada semáforo"
+        ],
+        "correct": 1,
+        "why": "Decidir por adelantado reemplaza una adivinanza de una fracción de segundo con una regla sencilla, así que nunca te agarra indeciso."
       }
     ]
   },
   "1.5": {
-    "title": "Examen del Módulo 1",
+    "title": "Repaso del Módulo 1 — parte 1",
     "exam": [
       {
         "q": "¿Cuántas horas de aula exige Texas como mínimo para adolescentes?",
@@ -536,7 +834,7 @@ window.APEX_CURRICULUM_ES = {
         "correct": 1
       },
       {
-        "q": "Un peatón en un cruce tiene el derecho de paso sobre un conductor con luz verde:",
+        "q": "Un peatón que está legalmente en un cruce peatonal tiene el derecho de paso sobre un conductor con luz verde:",
         "options": [
           "Siempre",
           "Solo si la señal de caminar está encendida",
@@ -548,7 +846,7 @@ window.APEX_CURRICULUM_ES = {
         "q": "Una luz amarilla significa:",
         "options": [
           "Acelera",
-          "Para si es seguro",
+          "Detente si es seguro",
           "Reduce a 10 mph"
         ],
         "correct": 1
@@ -578,6 +876,2044 @@ window.APEX_CURRICULUM_ES = {
           "Mantener la velocidad",
           "Cubrir el freno y escanear",
           "Tocar el claxon y seguir"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Quien tiene un permiso de aprendizaje debe ir acompañado de un conductor con licencia que tenga al menos:",
+        "options": [
+          "18 años",
+          "21 años y al menos 1 año de experiencia manejando",
+          "25 años",
+          "Cualquier edad, si tiene licencia"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Los conductores menores de 18 pueden usar el teléfono mientras manejan:",
+        "options": [
+          "Solo con manos libres",
+          "Solo en los altos en rojo",
+          "Solo en una emergencia",
+          "Cuando quieran"
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Una luz roja intermitente en un semáforo significa:",
+        "options": [
+          "Avanza con precaución",
+          "Detente y luego avanza cuando sea seguro",
+          "El semáforo está apagado; ignóralo"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "El manual del conductor de Texas del DPS es el formulario:",
+        "options": [
+          "DL-7 (DL-7S en español)",
+          "DE-964",
+          "VOE",
+          "SR-22"
+        ],
+        "correct": 0
+      }
+    ]
+  },
+  "1.6": {
+    "title": "Tu licencia: clases, restricciones y cómo conservar el privilegio",
+    "body": [
+      "Una licencia de conducir de Texas es más que una tarjeta con tu foto. Es el registro del estado de que demostraste el conocimiento y la habilidad para manejar cierto tipo de vehículo, bajo ciertas condiciones. Siempre que manejes, debes traerla contigo, y debes mostrarla cuando te la pida un agente del orden público, un sheriff, un alguacil (constable), un policía estatal, un juez o un juez de paz, y a cualquier persona involucrada en un choque contigo. Manejar sin licencia puede traer una multa de hasta $200, y mucho más si causas un choque grave.",
+      "Las licencias vienen en clases, según el tamaño del vehículo que puedes manejar. La Clase C, la licencia que obtiene casi todo adolescente, cubre carros comunes, camionetas pickup y SUV: un solo vehículo con una clasificación de peso bruto vehicular (GVWR) menor de 26,001 libras, que remolque un tráiler de no más de 10,000 libras, además de los autociclos de tres ruedas. La Clase M es para motocicletas, y requiere un curso de capacitación para operadores de motocicleta aprobado por el estado. La Clase A y la Clase B cubren vehículos pesados y combinaciones de vehículos, como una casa rodante muy grande, y quienes manejan camiones o autobuses para ganarse la vida necesitan una licencia de conducir comercial (CDL). Una licencia Clase A, B o C no te permite manejar una motocicleta.",
+      "Además del permiso de aprendizaje y la licencia provisional que viste en el capítulo anterior, Texas tiene algunos tipos especiales. Una licencia condicional (en inglés, hardship license) se le puede dar a un adolescente de 15 años o más que demuestre una necesidad real de manejar, como una dificultad económica excepcional para la familia o la enfermedad, discapacidad o muerte de un familiar, y que haya completado la educación vial y aprobado los exámenes. Una licencia ocupacional, también llamada licencia por necesidad fundamental, la puede otorgar un tribunal a alguien cuya licencia fue suspendida, para que pueda manejar con fines esenciales, como ir al trabajo. El Departamento de Seguridad Pública (DPS) también emite tarjetas de identificación para personas que no manejan. Cualquier persona menor de 21 años recibe una tarjeta impresa en formato vertical y marcada 'UNDER 21' (menor de 21).",
+      "Una restricción es una condición impresa en tu licencia como un código. Debes obedecerla cada vez que manejes, porque manejar fuera de una restricción cuenta como manejar en violación de tu licencia. Los códigos comunes incluyen A (debes usar lentes correctivos), B (un conductor con licencia de 21 años o más debe ir en el asiento delantero; es la restricción de aprendiz), G (el Código de Transporte §545.424, los límites para menores de 18, aplica hasta la fecha indicada) y T (solo transmisión automática). Si tu examen de la vista muestra que necesitas anteojos, el código A se pone en tu licencia, y manejar sin ellos es una violación. Las restricciones se pueden agregar o quitar en una oficina de licencias de conducir, a veces después de otro examen.",
+      "Un endoso es lo contrario de una restricción: agrega un privilegio. Los endosos aparecen sobre todo en las licencias comerciales, donde permiten tipos especiales de manejo, como H para materiales peligrosos, N para vehículos tanque, P para vehículos de pasajeros, S para autobuses escolares y T para remolques dobles o triples. Un conductor adolescente nuevo no va a necesitar uno, pero conocer la diferencia evita que los confundas en un examen: una restricción te limita, y un endoso amplía lo que puedes manejar.",
+      "Tu tarjeta también puede llevar información que te protege. Puedes elegir ser donante de órganos, lo que pone un pequeño corazón y la palabra 'donor' (donante) en el frente. Puedes registrar contactos de emergencia con el DPS. Por medio del programa Driving with Disability (Manejar con Discapacidad) de Texas, una persona con una condición de salud que pueda dificultar la comunicación con un policía, como la sordera o el autismo, puede pedirle a un médico que llene el formulario DL-101 del DPS para agregar a la licencia el código 'Communication Impediment with a Peace Officer' (impedimento de comunicación con un agente del orden público). Un formulario equivalente del Departamento de Vehículos Motorizados de Texas (TxDMV), el VTR-216, agrega la misma alerta al registro de un vehículo, para que el agente la vea antes de acercarse al carro durante una parada de tránsito. Ambas opciones son voluntarias.",
+      "Mantener tu licencia al día es tu responsabilidad. Si te mudas, reporta tu nueva dirección al DPS dentro de 30 días, en línea o por correo. Una tarjeta de reemplazo cuesta $11. El permiso de aprendizaje y la licencia provisional vencen el día que cumples 18 años, y la mayoría de las licencias de adulto duran ocho años. Si no recibes un aviso de renovación, sigues siendo responsable de renovar a tiempo.",
+      "Como manejar es un privilegio, el estado te lo puede quitar. Una suspensión retira tu privilegio por un periodo determinado. Una revocación termina tu licencia, y tienes que volver a solicitarla cuando se acabe el periodo de revocación. Una cancelación retira una licencia para la que ya no calificas: por ejemplo, si tu papá o tu mamá retira su consentimiento antes de que cumplas 18, o si nunca se completó tu educación vial. Una denegación significa que el DPS se niega a emitirte una licencia, por ejemplo por manutención infantil sin pagar o multas sin pagar. Después de la mayoría de las suspensiones debes pagar una cuota de restablecimiento, normalmente de $100, o de $125 después de una suspensión administrativa relacionada con el alcohol, y a veces presentar un certificado de seguro SR-22.",
+      "Algunas condenas suspenden tu licencia automáticamente. Entre ellas están manejar en estado de intoxicación, no detenerte a prestar ayuda después de un choque, hacer carreras en una calle pública, evadir el arresto, manejar con la licencia inválida, prestarle tu licencia a alguien, traer más de una licencia y mostrar una licencia falsa o alterada. El DPS también puede suspender una licencia después de una audiencia por violaciones repetidas: cuatro o más condenas de tránsito en 12 meses, o siete o más en 24 meses, para cualquier conductor, y solo dos o más en 12 meses para un conductor menor de 18. Para los conductores menores de 21, los delitos relacionados con el alcohol, como ser menor de edad en posesión de alcohol o usar una identificación falsa para comprar alcohol, traen sus propias suspensiones automáticas.",
+      "Manejar mientras tu licencia está suspendida, revocada, cancelada o denegada (DWLI, por sus siglas en inglés) empeora mucho las cosas. Una primera infracción es un delito menor Clase C con una multa de hasta $500. Se convierte en delito menor Clase B, con hasta $2,000 y 180 días de cárcel, si tienes una condena previa por DWLI, si no tenías seguro o si la suspensión fue por un delito de intoxicación. Si no tenías seguro y causaste un choque que hirió gravemente o mató a alguien, se convierte en delito menor Clase A. Por último, recuerda quién firmó tu solicitud: hasta que cumplas 18, el padre, la madre o el tutor que la firmó puede pedirle al DPS por escrito que cancele tu licencia en cualquier momento."
+    ],
+    "keyPoints": [
+      "Lleva tu licencia siempre que manejes; muéstrasela a los agentes del orden, a los jueces y a cualquier persona en un choque contigo",
+      "La Clase C cubre vehículos comunes de menos de 26,001 libras; la Clase M es para motocicletas; la A, la B y la CDL cubren vehículos pesados y comerciales",
+      "Las restricciones te limitan (A = lentes correctivos, B = adulto con licencia de 21+ en el asiento delantero); los endosos agregan privilegios",
+      "Driving with Disability: el formulario DL-101 agrega a la licencia un código de impedimento de comunicación; el VTR-216 lo agrega al registro del vehículo",
+      "Reporta un cambio de dirección dentro de 30 días; el permiso de aprendizaje y la licencia provisional vencen el día que cumples 18",
+      "Suspensión = periodo determinado; revocación = la licencia termina; cancelación = ya no calificas; denegación = te niegan la licencia",
+      "Si eres menor de 18, dos condenas de tránsito en 12 meses te pueden costar la licencia; los adultos la pierden con 4 en 12 meses o 7 en 24 meses",
+      "Manejar con la licencia inválida empieza como delito menor Clase C (hasta $500) y sube rápido"
+    ],
+    "quiz": [
+      {
+        "q": "¿Qué clase de licencia cubre un carro común, una camioneta pickup o una SUV?",
+        "options": [
+          "Clase A",
+          "Clase B",
+          "Clase C",
+          "Clase M"
+        ],
+        "correct": 2,
+        "why": "La Clase C cubre vehículos individuales con una clasificación de peso bruto vehicular menor de 26,001 libras, que remolquen no más de 10,000 libras. Es la licencia que obtiene la mayoría de los adolescentes."
+      },
+      {
+        "q": "El código de restricción A en una licencia de Texas significa:",
+        "options": [
+          "Solo transmisión automática",
+          "El conductor debe usar lentes correctivos",
+          "Manejar solo de día",
+          "Debe estar presente un adulto con licencia"
+        ],
+        "correct": 1,
+        "why": "El código A significa que debes usar anteojos o lentes de contacto mientras manejas."
+      },
+      {
+        "q": "¿Cuál es la diferencia entre una restricción y un endoso?",
+        "options": [
+          "Significan lo mismo",
+          "Una restricción limita lo que puedes hacer; un endoso agrega un privilegio",
+          "Un endoso es una sanción",
+          "Las restricciones solo aplican a conductores comerciales"
+        ],
+        "correct": 1,
+        "why": "Las restricciones son condiciones que debes cumplir. Los endosos, como el de autobús escolar o el de vehículo tanque en una CDL, permiten tipos adicionales de manejo."
+      },
+      {
+        "q": "¿A quién debes mostrarle tu licencia de conducir cuando te la pida?",
+        "options": [
+          "Solo a un examinador del DPS",
+          "A un agente del orden público, a un juez y a cualquier persona involucrada en un choque contigo",
+          "A cualquier pasajero de tu carro",
+          "Solo a tu compañía de seguros"
+        ],
+        "correct": 1,
+        "why": "El manual del DPS menciona a los agentes del orden público, sheriffs, alguaciles (constables), policías estatales, jueces, jueces de paz y a cualquier persona involucrada en un choque contigo."
+      },
+      {
+        "q": "Te mudas a una nueva dirección. ¿En cuánto tiempo debes reportarlo al DPS?",
+        "options": [
+          "Dentro de 7 días",
+          "Dentro de 30 días",
+          "Dentro de 6 meses",
+          "Solo cuando renueves"
+        ],
+        "correct": 1,
+        "why": "Un cambio de dirección se debe reportar al DPS dentro de 30 días, en línea o por correo."
+      },
+      {
+        "q": "¿Qué le hace una revocación a una licencia de conducir?",
+        "options": [
+          "La pausa por un número determinado de días",
+          "La termina, así que debes volver a solicitarla después del periodo de revocación",
+          "Le agrega un código de restricción",
+          "La cambia a un permiso de aprendizaje"
+        ],
+        "correct": 1,
+        "why": "Una suspensión es temporal. Una revocación termina la licencia, y debes volver a solicitarla cuando se acabe el periodo de revocación."
+      },
+      {
+        "q": "Prestarle tu licencia de conducir a un amigo para que la use es:",
+        "options": [
+          "Legal si es de tu familia",
+          "Un delito que lleva a la suspensión automática de tu licencia",
+          "Permitido por un día",
+          "Solo una advertencia"
+        ],
+        "correct": 1,
+        "why": "Prestar una licencia, tener más de una o usar una licencia alterada o falsa traen una suspensión obligatoria."
+      },
+      {
+        "q": "A un conductor menor de 18 le pueden suspender la licencia después de una audiencia por:",
+        "options": [
+          "Una multa de estacionamiento",
+          "Dos o más condenas de tránsito en 12 meses",
+          "Reprobar una clase en la escuela",
+          "Manejar de noche con uno de sus papás"
+        ],
+        "correct": 1,
+        "why": "El DPS puede suspender la licencia de un menor por dos o más condenas de tránsito separadas en un periodo de 12 meses."
+      },
+      {
+        "q": "En el caso de un conductor adulto, el DPS puede suspender la licencia por:",
+        "options": [
+          "Dos condenas en 5 años",
+          "Cuatro o más condenas de tránsito en 12 meses, o siete o más en 24 meses",
+          "Cualquier multa por exceso de velocidad",
+          "No lavar el carro"
+        ],
+        "correct": 1,
+        "why": "Las violaciones repetidas, es decir, 4 o más condenas en 12 meses o 7 o más en 24 meses, pueden llevar a una suspensión administrativa."
+      },
+      {
+        "q": "Una primera condena por manejar con la licencia suspendida (DWLI) es:",
+        "options": [
+          "Algo que no es delito",
+          "Un delito menor Clase C con una multa de hasta $500",
+          "Siempre un delito grave",
+          "Solo una advertencia"
+        ],
+        "correct": 1,
+        "why": "Un primer DWLI es un delito menor Clase C. Se convierte en delito menor Clase B o Clase A si hay condenas previas, falta de seguro, suspensiones relacionadas con intoxicación o un choque grave."
+      },
+      {
+        "q": "¿Qué le permite hacer a un conductor el programa Driving with Disability de Texas?",
+        "options": [
+          "Saltarse el examen de manejo",
+          "Avisar voluntariamente a los agentes sobre una condición que puede dificultar la comunicación",
+          "Estacionarse en cualquier lugar",
+          "Manejar sin seguro"
+        ],
+        "correct": 1,
+        "why": "El formulario DL-101 agrega a la licencia el código 'Communication Impediment with a Peace Officer' (impedimento de comunicación con un agente del orden público), y el formulario VTR-216 agrega al registro del vehículo una alerta que los agentes ven antes de acercarse."
+      },
+      {
+        "q": "Hasta que cumplas 18, ¿quién puede pedirle al DPS que cancele tu licencia?",
+        "options": [
+          "El director de tu escuela",
+          "El padre, la madre o el tutor que firmó tu solicitud de licencia",
+          "Cualquier policía",
+          "Nadie"
+        ],
+        "correct": 1,
+        "why": "El adulto que firmó la solicitud de un menor puede pedirle al DPS por escrito, bajo juramento ante un funcionario autorizado para tomar juramentos, que cancele la licencia en cualquier momento antes de que el menor cumpla 18."
+      }
+    ],
+    "worked": {
+      "setup": "Sam tiene 17 años y una licencia provisional con el código de restricción A. Cumple 18 el próximo mes. Dejó sus anteojos en casa, son las 4 p.m. y quiere llevar a un amigo al centro comercial. Decide qué es legal y qué no en este viaje.",
+      "walkthrough": "Revisa cada parte de la licencia. Edad y vencimiento: Sam tiene 17, así que su licencia provisional sigue vigente hasta que cumpla 18 el próximo mes. Hora: las 4 p.m. están fuera del toque de queda de medianoche a 5 a.m. Pasajero: un amigo menor de 21 está dentro del límite de un pasajero que no sea de la familia. El problema es la restricción. El código A significa que debe usar lentes correctivos siempre que maneje. Sin sus anteojos está manejando en violación de su licencia, le pueden dar una multa y, más importante todavía, no puede ver tan bien como el estado exigió cuando le dio la licencia. La solución legal es sencilla: regresar a casa por los anteojos o que maneje alguien más. Las restricciones no son letra chiquita; son las condiciones bajo las que el estado aceptó dejarte manejar."
+    },
+    "miniScenario": {
+      "prompt": "Un amigo mayor que tú dice que se parecen y te pide prestada tu licencia de conducir para entrar a un concierto para mayores de 21. Promete devolvértela esta noche. ¿Qué haces?",
+      "options": [
+        "Prestársela. Es solo por una noche y te la va a devolver.",
+        "Negarte. Prestar tu licencia es un delito que trae una suspensión automática, y te puede ligar a lo que sea que haga con ella.",
+        "Prestársela, pero decirle que no maneje con ella."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Prestarle tu licencia a alguien es un delito según la ley de Texas, y una condena suspende tu licencia automáticamente. Estarías arriesgando tu propio privilegio de manejar, justo en los meses en que lo estás construyendo, por la noche de fiesta de otra persona."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Tu licencia se emite solo a tu nombre. Prestarla, aunque sea una vez, es un delito con suspensión obligatoria, y la tarjeta liga tu nombre a cualquier cosa que pase mientras otra persona la trae."
+        },
+        "2": {
+          "good": false,
+          "body": "No importa si maneja con ella o no. El delito es prestar la licencia, y usarla para mentir sobre la edad y entrar a un lugar donde sirven alcohol agrega más problemas. Mantén tu licencia en tu propia cartera."
+        }
+      }
+    }
+  },
+  "1.7": {
+    "title": "Registro, seguro y responsabilidad financiera",
+    "body": [
+      "Hay tres piezas legales que tienen que estar en su lugar cada vez que un carro se mueve en un camino de Texas. El conductor debe tener licencia. El vehículo debe estar registrado. Y alguien debe ser financieramente responsable por el daño que el carro podría causar, lo que para casi todos significa un seguro de responsabilidad civil. Tu licencia te cubre a ti; el registro y el seguro cubren el vehículo y a las personas que podría lastimar. Si falta una pieza, puede significar una multa, que se lleven tu carro con grúa o una licencia suspendida, aunque manejes perfectamente.",
+      "El registro de vehículos lo maneja el Departamento de Vehículos Motorizados de Texas (TxDMV) a través de la oficina del tasador-recaudador de impuestos de tu condado (county tax assessor-collector). Todo vehículo debe estar registrado en el condado de residencia del propietario. Cuando compras un vehículo, se debe registrar dentro de los 30 días posteriores a la compra. Normalmente el concesionario se encarga del papeleo y te da una placa temporal de comprador, que es válida por 60 días. En una venta entre particulares, el comprador lleva el título firmado y la solicitud a la oficina de impuestos del condado para transferir el título y registrar el vehículo. Un residente nuevo de Texas tiene 30 días para registrar un vehículo traído de otro estado.",
+      "Una vez registrado el vehículo, recibes una calcomanía de registro que va en la parte interior del parabrisas, o en la placa trasera en el caso de una motocicleta o un ciclomotor. El registro se debe renovar cada año, en línea, por correo o en persona, y debes mostrar comprobante de seguro para renovarlo. Los vehículos de pasajeros deben llevar una placa tanto adelante como atrás. Manejar con el registro vencido te puede costar una multa, así que revisa el mes en la calcomanía.",
+      "Las reglas de inspección de Texas cambiaron hace poco, y algunos materiales viejos no se han puesto al día. Con la ley House Bill 3297, a partir del 1 de enero de 2025, la mayoría de los vehículos no comerciales ya no necesitan una inspección de seguridad anual antes del registro. En cambio, los propietarios pagan una cuota de reemplazo del programa de inspección de $7.50 al registrar (los vehículos nuevos pagan $16.75 para cubrir sus primeros dos años). Los vehículos registrados en ciertos condados alrededor de Houston, Dallas–Fort Worth, Austin y El Paso todavía necesitan una prueba de emisiones anual, y el condado de Bexar se agregó en 2026. Los vehículos comerciales todavía necesitan una inspección de seguridad. Si una copia del manual del conductor todavía describe la antigua inspección de seguridad anual, la ley de 2025 es la que manda.",
+      "Que no haya inspección no significa que no haya reglas. La ley de Texas todavía exige equipo que funcione, y un agente te puede detener y multar por un defecto. Tu vehículo necesita frenos que funcionen, incluido el freno de mano; dos faros delanteros; dos luces traseras y dos luces de freno (y la tercera luz de freno, montada en alto, si el carro la tiene); direccionales; una luz blanca en la placa trasera; un claxon que se pueda oír a 200 pies; un espejo retrovisor que muestre por lo menos 200 pies detrás de ti; limpiaparabrisas que funcionen; un silenciador y sistema de escape; vidrio de seguridad; y llantas con por lo menos 2/32 de pulgada de dibujo. Revisar todo esto tú mismo es parte de ser un propietario responsable.",
+      "La responsabilidad financiera es la forma en que la ley se asegura de que, si lastimas a alguien, se le pueda pagar. Según la Ley de Responsabilidad para la Seguridad de Vehículos Motorizados de Texas, todo propietario y conductor debe tener por lo menos la cobertura mínima de responsabilidad civil del estado, que a menudo se escribe 30/60/25: $30,000 por lesiones o muerte de una persona, $60,000 por lesiones o muerte de dos o más personas y $25,000 por daños a la propiedad en un solo choque. El seguro de responsabilidad civil paga el daño que les causas a otras personas y a su propiedad. No paga para arreglar tu propio carro.",
+      "Las familias a menudo agregan otras coberturas. La cobertura de colisión paga para reparar tu propio carro después de un choque. La cobertura amplia (comprehensive) paga cosas como robo, granizo o daños por inundación. La cobertura de motorista sin seguro o con seguro insuficiente te protege cuando el conductor que te choca no tiene seguro o no tiene suficiente, y puede cubrir choques en los que el otro conductor se da a la fuga, si se reportan a la policía. La protección contra lesiones personales (PIP) ayuda a pagar gastos médicos sin importar quién causó el choque. Las aseguradoras de Texas deben ofrecer PIP y la cobertura de motorista sin seguro, y solo puedes rechazarlas por escrito. Recuerda que 30/60/25 es un mínimo, y un choque grave puede costar mucho más que eso.",
+      "Debes poder comprobar tu seguro. Guarda la tarjeta del seguro en el vehículo, o muéstrala en tu teléfono, lo cual Texas acepta. Debes mostrar comprobante de responsabilidad financiera a un policía que te lo pida y a cualquier persona involucrada en un choque contigo. También lo necesitas para obtener una licencia de conducir (o una declaración firmada de que no eres dueño de un vehículo), para registrar un vehículo y para presentar el examen de manejo en un carro. Los agentes también pueden verificar la cobertura por medio de TexasSure, la base de datos electrónica de seguros del estado.",
+      "Las sanciones por manejar sin seguro son serias. Una primera condena es una multa de $175 a $350. Una segunda condena o cualquier condena posterior trae una multa de $350 a $1,000, la suspensión de tu licencia de conducir y, si eres dueño del carro, la posible confiscación del vehículo por 180 días. Si no tienes seguro y estás involucrado en un choque que mata o lesiona a alguien o que causa por lo menos $1,000 en daños a la propiedad, tu licencia y tu registro pueden ser suspendidos hasta que pagues los daños. También podrías tener que presentar un SR-22, un comprobante de que estás asegurado, durante dos años.",
+      "Para un adolescente, el seguro normalmente significa que te agregan a la póliza de la familia, y eso afecta los costos de todos. Las multas y los choques en los que tienes la culpa pueden subir las primas durante años. Antes de pedir prestado cualquier carro, incluido el de un amigo, pregunta si está registrado y asegurado y si la póliza te cubre como conductor. Si la respuesta es no, el carro no se mueve. Ser financieramente responsable es parte de aceptar que manejar es un privilegio."
+    ],
+    "keyPoints": [
+      "Cada viaje necesita un conductor con licencia, un vehículo registrado y comprobante de responsabilidad financiera",
+      "Registra un vehículo recién comprado dentro de 30 días; renueva el registro cada año; lleva placas adelante y atrás",
+      "Desde el 1 de enero de 2025, la mayoría de los vehículos no comerciales no necesitan inspección de seguridad; ciertos condados todavía exigen pruebas de emisiones",
+      "Las leyes de equipo siguen vigentes: luces, frenos, claxon, espejo, limpiaparabrisas, escape y llantas con por lo menos 2/32 de pulgada de dibujo",
+      "La responsabilidad civil mínima en Texas es 30/60/25: $30,000 por persona, $60,000 por choque, $25,000 por daños a la propiedad",
+      "La responsabilidad civil paga el daño que les causas a otros, no tu propio carro",
+      "Muestra comprobante de seguro a un agente o a cualquier persona en un choque contigo; se acepta una imagen en el teléfono",
+      "Sin seguro: $175–$350 en la primera condena; las condenas posteriores agregan suspensión de la licencia y posible confiscación del vehículo"
+    ],
+    "quiz": [
+      {
+        "q": "Compras un carro. ¿Dentro de cuántos días se debe registrar?",
+        "options": [
+          "7 días",
+          "30 días",
+          "90 días",
+          "Un año"
+        ],
+        "correct": 1,
+        "why": "Un vehículo recién comprado se debe registrar dentro de los 30 días posteriores a la compra."
+      },
+      {
+        "q": "¿Cuál es la cobertura mínima de seguro de responsabilidad civil en Texas?",
+        "options": [
+          "10/20/10",
+          "25/50/25",
+          "30/60/25",
+          "100/300/100"
+        ],
+        "correct": 2,
+        "why": "Texas exige por lo menos $30,000 por persona lesionada, $60,000 por choque por lesiones y $25,000 por daños a la propiedad."
+      },
+      {
+        "q": "El seguro de responsabilidad civil paga:",
+        "options": [
+          "Las reparaciones de tu propio carro",
+          "Las lesiones y los daños a la propiedad que les causas a otros",
+          "Tus multas por exceso de velocidad",
+          "El robo de tu carro"
+        ],
+        "correct": 1,
+        "why": "La cobertura de responsabilidad civil les paga a otros por el daño que tú causas. Las coberturas de colisión y amplia son las que pagan tu propio carro."
+      },
+      {
+        "q": "Desde el 1 de enero de 2025, la mayoría de los vehículos no comerciales en Texas:",
+        "options": [
+          "Necesitan dos inspecciones de seguridad al año",
+          "Ya no necesitan una inspección de seguridad anual, aunque ciertos condados todavía exigen pruebas de emisiones",
+          "No necesitan registro",
+          "Pueden circular sin seguro"
+        ],
+        "correct": 1,
+        "why": "La ley House Bill 3297 eliminó la inspección de seguridad anual para la mayoría de los vehículos no comerciales y la reemplazó con una cuota que se paga al registrar. Las pruebas de emisiones continúan en ciertos condados."
+      },
+      {
+        "q": "¿Dónde va la calcomanía de registro en un carro?",
+        "options": [
+          "En la defensa trasera",
+          "En la parte interior del parabrisas",
+          "En la puerta del conductor",
+          "En la guantera"
+        ],
+        "correct": 1,
+        "why": "La calcomanía de registro se coloca en el parabrisas; las motocicletas y los ciclomotores la llevan en la placa trasera."
+      },
+      {
+        "q": "¿Cuál es la profundidad mínima legal del dibujo de las llantas?",
+        "options": [
+          "1/32 de pulgada",
+          "2/32 de pulgada",
+          "4/32 de pulgada",
+          "1/2 pulgada"
+        ],
+        "correct": 1,
+        "why": "Las llantas deben estar en condiciones seguras, con por lo menos 2/32 de pulgada de dibujo."
+      },
+      {
+        "q": "¿Cuál de estos se acepta como comprobante de seguro durante una parada de tránsito?",
+        "options": [
+          "Decirle al agente el nombre de tu aseguradora",
+          "Una tarjeta de seguro o una imagen de ella en tu teléfono",
+          "Un recibo de una gasolinera",
+          "Tu calcomanía de registro"
+        ],
+        "correct": 1,
+        "why": "Texas acepta la tarjeta estándar de comprobante de seguro, incluida una imagen que se muestre en un dispositivo inalámbrico."
+      },
+      {
+        "q": "¿Cuál es la multa por una primera condena por manejar sin seguro?",
+        "options": [
+          "$25 a $50",
+          "$175 a $350",
+          "$1,000 a $4,000",
+          "No hay multa"
+        ],
+        "correct": 1,
+        "why": "Una primera condena es una multa de $175 a $350. Una segunda condena agrega la suspensión de la licencia y la posible confiscación de un carro del que seas dueño."
+      },
+      {
+        "q": "¿Qué cobertura te protege si el conductor que te choca no tiene seguro?",
+        "options": [
+          "Responsabilidad civil",
+          "Cobertura de motorista sin seguro/con seguro insuficiente",
+          "Solo la amplia",
+          "No existe ninguna"
+        ],
+        "correct": 1,
+        "why": "La cobertura de motorista sin seguro y con seguro insuficiente paga cuando el conductor culpable no puede. Las aseguradoras de Texas deben ofrecerla, y solo puedes rechazarla por escrito."
+      },
+      {
+        "q": "¿Qué tan fuerte debe sonar el claxon de un carro?",
+        "options": [
+          "Que se oiga desde por lo menos 200 pies",
+          "Que se oiga desde por lo menos 20 pies",
+          "No hay ningún requisito",
+          "Más fuerte que una sirena"
+        ],
+        "correct": 0,
+        "why": "Las reglas de equipo de Texas exigen un claxon que se pueda oír desde por lo menos 200 pies."
+      },
+      {
+        "q": "Un amigo te ofrece manejar su carro, pero no está seguro de que el seguro esté vigente. ¿Qué debes hacer?",
+        "options": [
+          "Manejar con cuidado y esperar lo mejor",
+          "No manejarlo hasta saber que está registrado y asegurado",
+          "Manejarlo solo por calles secundarias",
+          "Manejarlo solo de noche"
+        ],
+        "correct": 1,
+        "why": "Si el carro no tiene seguro, te pueden multar, y un choque podría dejarte personalmente responsable por los daños. Sin seguro, no hay viaje."
+      },
+      {
+        "q": "¿A quién debes mostrarle comprobante de responsabilidad financiera?",
+        "options": [
+          "Solo a tus papás",
+          "A un policía que te lo pida y a cualquier persona involucrada en un choque contigo",
+          "Solo al DMV",
+          "A nadie; es privado"
+        ],
+        "correct": 1,
+        "why": "Todo propietario o conductor debe presentar evidencia de responsabilidad financiera a un agente que la solicite y a otra persona involucrada en un choque."
+      }
+    ],
+    "worked": {
+      "setup": "Tu vecina te vende su sedán viejo por $3,000 el sábado. Te firma el título y te da las llaves. Quieres manejarlo a la escuela el lunes. ¿Qué tiene que pasar primero, y en qué orden?",
+      "walkthrough": "Empieza con el seguro, porque se requiere antes de que el carro se mueva y antes de que puedas registrarlo: llama a la aseguradora de tu familia y pide que agreguen el sedán a la póliza, contigo como conductor. Después, el título y el registro: lleva el título firmado, la solicitud de título y el comprobante de seguro a la oficina del tasador-recaudador de impuestos de tu condado dentro de los 30 días posteriores a la venta para transferir el título a tu nombre y registrar el carro. Vas a pagar la cuota de título, la cuota de registro, el impuesto sobre la venta y la cuota de reemplazo del programa de inspección de $7.50; si vives en un condado con pruebas de emisiones, el carro también va a necesitar una prueba de emisiones. Pon la nueva calcomanía de registro en el parabrisas y asegúrate de que haya placas adelante y atrás. Por último, haz tu propia revisión del equipo: luces, direccionales, luces de freno, claxon, limpiaparabrisas y dibujo de las llantas. Si todo eso está hecho, manejar el lunes es legal. Si el seguro todavía no está activo, el carro se queda estacionado."
+    },
+    "miniScenario": {
+      "prompt": "Durante una parada de tránsito, el agente te pide comprobante de seguro. Sabes que el carro está asegurado, pero no encuentras la tarjeta en la guantera. ¿Qué es lo mejor que puedes hacer?",
+      "options": [
+        "Decirle al agente que lo busque en el sistema y negarte a decir más.",
+        "Decirle al agente que la tarjeta no está en el carro y ofrecerle mostrar la tarjeta del seguro en tu teléfono o en la app de la aseguradora.",
+        "Empezar a buscar debajo de los asientos sin decir nada."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Estás obligado a mostrar comprobante de responsabilidad financiera cuando un agente te lo pide. Los agentes pueden consultar TexasSure, pero negarte a cooperar no te ayuda, y aun así te pueden dar una multa."
+        },
+        "1": {
+          "good": true,
+          "body": "Bien. Texas acepta una imagen de tu tarjeta de seguro en tu teléfono. Dile al agente dónde está tu teléfono antes de tomarlo. Y si de todos modos te dan una multa, el tribunal puede desestimarla cuando demuestres que había una póliza vigente en ese momento."
+        },
+        "2": {
+          "good": false,
+          "body": "Buscar por todo el carro sin explicar nada puede alarmar a un agente. Dile al agente qué estás buscando y dónde, y sigue sus indicaciones. También se acepta una imagen de la tarjeta en tu teléfono."
+        }
+      }
+    }
+  },
+  "1.8": {
+    "title": "Derecho de paso: quién va primero y quién debe ceder el paso",
+    "body": [
+      "El derecho de paso es el conjunto de reglas que decide quién debe ceder el paso cuando dos usuarios del camino quieren el mismo espacio al mismo tiempo. Fíjate en cómo está escrito: la ley les dice a los conductores cuándo deben ceder el paso. Nunca le da a nadie el derecho de chocar. Como dice el manual del DPS (Departamento de Seguridad Pública de Texas), el derecho de paso es algo que se da, no algo que se toma. Si otro conductor no sigue las reglas, déjalo pasar de todos modos. No ceder el paso es una de las principales causas de choques en Texas, y si causa lesiones corporales, la multa es de $500 a $2,000; si causa lesiones corporales graves, de $1,000 a $4,000.",
+      "Una intersección controlada tiene letreros o semáforos que les dicen a los conductores qué hacer, y debes obedecerlos. En un letrero de alto te detienes por completo y luego cedes el paso a los peatones y a cualquier vehículo que esté lo bastante cerca como para ser un peligro. En un letrero de ceda el paso reduces la velocidad y te detienes si es necesario. En un alto en todas las direcciones, el primer vehículo que se detiene es el primero en avanzar; si dos llegan al mismo tiempo, el conductor de la izquierda le cede el paso al conductor de la derecha. Cuando un oficial de policía está dirigiendo el tráfico, sus indicaciones están por encima de los semáforos y los letreros, aunque te indique hacer algo que normalmente iría contra las reglas.",
+      "Una intersección no controlada no tiene letreros ni semáforos. Ahí, cedes el paso a cualquier vehículo que ya haya entrado a la intersección o que se acerque por tu derecha. Si el camino a tu derecha está despejado, o los vehículos que se acercan están lo bastante lejos, puedes avanzar, pero revisa también a la izquierda, porque es posible que el otro conductor no conozca la regla. Reduce la velocidad al acercarte a cualquier intersección no controlada para tener tiempo de ceder el paso.",
+      "Algunos caminos tienen prioridad sobre otros. Si vas por un camino de uno o dos carriles que se cruza con un camino dividido o con un camino de tres o más carriles, cedes el paso al tráfico del camino más grande. Si vas por un camino sin pavimentar que se cruza con uno pavimentado, cedes el paso al tráfico del camino pavimentado. En una intersección en T, el conductor del camino que termina debe detenerse y ceder el paso al tráfico del camino que continúa. La idea detrás de las tres reglas es la misma: el camino principal, más transitado y más rápido, sigue avanzando.",
+      "Las vueltas crean muchos conflictos. Cuando das vuelta a la izquierda, cedes el paso a los vehículos que vienen de frente y siguen derecho o dan vuelta a la derecha, y a los peatones en el cruce peatonal que vas a atravesar. Cuando das vuelta a la derecha, fíjate en los peatones y en los ciclistas que van a tu lado. Dar vuelta con luz roja después de detenerte, o con una flecha amarilla intermitente, siempre significa ceder el paso primero a todos los demás. Cuando sales de un camino privado, un callejón, un estacionamiento o una entrada de cochera, debes detenerte antes de la banqueta y ceder el paso a los peatones y a todos los vehículos que se acerquen.",
+      "Las autopistas tienen sus propias reglas. Cuando entras a una autopista, cedes el paso a los vehículos que ya van en ella y usas el carril de aceleración para igualar su velocidad. En la calle lateral (frontage road) de una autopista de acceso controlado, cedes el paso a los vehículos que salen de la autopista hacia la calle lateral y a los vehículos que cruzan la calle lateral para entrar a la autopista. En un camino con tres o más carriles en la misma dirección, un vehículo que se pasa a un carril desde la derecha le cede el paso a un vehículo que se pasa a ese mismo carril desde la izquierda.",
+      "Los trenes siempre tienen el derecho de paso, porque un tren no puede detenerse rápido ni desviarse. Detente a entre 15 y 50 pies del riel más cercano cuando las señales del cruce estén parpadeando, la barrera esté abajo, un abanderado te indique que viene un tren, un tren suene la bocina a unos 1,500 pies o menos del cruce, o haya un tren visible y cerca. Quédate detenido hasta que sea seguro avanzar. Nunca te detengas sobre las vías; puede haber una segunda vía y un segundo tren. Si tu carro se apaga sobre las vías y viene un tren, saca a todos y aléjense rápido, hacia el tren y en diagonal, para que no los golpeen los escombros que salgan volando. El letrero azul del Sistema de Notificación de Emergencias (Emergency Notification System) en el cruce tiene un número de teléfono y el número de identificación del cruce para reportar carros atorados o señales descompuestas. No obedecer las leyes de los cruces de tren tiene una multa de $50 a $200.",
+      "Después vienen los vehículos de emergencia. Cuando una patrulla, un camión de bomberos, una ambulancia u otro vehículo de emergencia se acerca con la sirena o las luces intermitentes encendidas, oríllate al borde derecho del camino y detente, sin quedarte dentro de una intersección, y espera a que pase. No sigas a menos de 500 pies a un camión de bomberos o una ambulancia con las luces encendidas. La ley Move Over or Slow Down de Texas (muévete de carril o reduce la velocidad; Código de Transporte §545.157) también cubre a los vehículos detenidos: cuando te acerques a un vehículo de policía, bomberos o emergencia, una grúa, un vehículo del TxDOT (Departamento de Transporte de Texas) u otro vehículo de mantenimiento o construcción de carreteras, o un vehículo de servicios públicos que esté detenido con las luces encendidas, debes salirte del carril más cercano a él si hay dos o más carriles en tu dirección, o reducir la velocidad a 20 mph por debajo del límite indicado. Si el límite es menor de 25 mph, reduce a 5 mph.",
+      "Los autobuses escolares llevan a los pasajeros más protegidos del camino. Cuando un autobús escolar enciende sus luces rojas que parpadean de forma alternada, debes detenerte, ya sea que vayas detrás de él o que te acerques desde la dirección contraria, y quedarte detenido hasta que el autobús vuelva a avanzar, el conductor te haga señas para seguir o las luces rojas dejen de parpadear. No tienes que detenerte si el autobús está en otro camino, o si vas por una autopista de acceso controlado y el autobús está detenido en una zona de subida y bajada de pasajeros donde los peatones no pueden cruzar. Una primera condena por rebasar un autobús escolar detenido cuesta de $500 a $1,250; las condenas siguientes cuestan hasta $2,000 y pueden suspender tu licencia; y herir gravemente a alguien puede traer cárcel.",
+      "Por último, los peatones. Debes ceder el paso a los peatones que estén en un cruce peatonal en intersecciones sin semáforo, a los peatones que crucen con la señal WALK (camina) y, si no hay señal para peatones, a los peatones que crucen con tu luz verde. Algunos cruces tienen una señal híbrida de advertencia para peatones que se queda apagada hasta que alguien aprieta el botón; cuando sus luces rojas parpadean de forma alternada, detente y luego avanza solo si el cruce peatonal está despejado. Saber quién debe ceder el paso en cada situación te permite predecir lo que harán los demás, y estar listo para ceder el paso de todos modos es lo que evita que un error se convierta en un choque."
+    ],
+    "keyPoints": [
+      "El derecho de paso te dice cuándo debes ceder; se da, no se toma, y nunca es permiso para chocar",
+      "Alto en todas las direcciones: el primero en detenerse avanza primero; si llegan juntos, el conductor de la izquierda le cede el paso al de la derecha",
+      "Intersección no controlada: cede el paso a los vehículos que ya están en ella o que se acercan por tu derecha",
+      "Cede el paso cuando tu camino es menor (1–2 carriles frente a uno dividido o de 3+), sin pavimentar frente a pavimentado, o termina en una T",
+      "En una vuelta a la izquierda cedes al tráfico que viene de frente; al salir de una entrada de cochera o un camino privado, detente antes de la banqueta y cede el paso",
+      "Tren: detente a 15–50 pies del riel más cercano cuando viene un tren; los trenes siempre tienen el derecho de paso",
+      "Move Over or Slow Down: deja el carril junto a un vehículo de emergencia, grúa, del TxDOT o de servicios públicos que esté detenido, o baja a 20 mph por debajo del límite",
+      "Detente ante un autobús escolar con luces rojas intermitentes desde cualquier dirección, salvo en otro camino o en una zona de subida y bajada de una autopista de acceso controlado"
+    ],
+    "quiz": [
+      {
+        "q": "Dos carros llegan al mismo tiempo a un alto en todas las direcciones. ¿Quién avanza primero?",
+        "options": [
+          "El carro más rápido",
+          "El conductor de la izquierda",
+          "El conductor de la derecha",
+          "El que toque el claxon primero"
+        ],
+        "correct": 2,
+        "why": "Cuando los vehículos llegan al mismo tiempo, el conductor de la izquierda le cede el paso al conductor de la derecha."
+      },
+      {
+        "q": "En una intersección sin letreros ni semáforos, debes ceder el paso a:",
+        "options": [
+          "Solo los vehículos que se acercan por tu izquierda",
+          "Los vehículos que ya están en la intersección o que se acercan por tu derecha",
+          "Nadie, si vas derecho",
+          "Solo los camiones"
+        ],
+        "correct": 1,
+        "why": "En una intersección no controlada, cede el paso a los vehículos que ya entraron o que se acercan por tu derecha, y aun así revisa a la izquierda."
+      },
+      {
+        "q": "Vas por un camino de dos carriles que se cruza con una carretera dividida de cuatro carriles sin letreros. ¿Quién cede el paso?",
+        "options": [
+          "El tráfico de la carretera dividida",
+          "Tú, el conductor del camino de dos carriles",
+          "El que vaya más rápido",
+          "Nadie tiene que ceder el paso"
+        ],
+        "correct": 1,
+        "why": "Un conductor en un camino de uno o dos carriles le cede el paso a los vehículos de un camino dividido o de un camino con tres o más carriles."
+      },
+      {
+        "q": "Vas por un camino de grava que se cruza con un camino pavimentado. Debes:",
+        "options": [
+          "Ceder el paso a los vehículos del camino pavimentado",
+          "Esperar que el tráfico del camino pavimentado te ceda el paso",
+          "Tocar el claxon y entrar",
+          "Avanzar si estás a la derecha"
+        ],
+        "correct": 0,
+        "why": "Los conductores en un camino sin pavimentar ceden el paso a los vehículos del camino pavimentado."
+      },
+      {
+        "q": "Al dar vuelta a la izquierda con luz verde sin flecha, debes ceder el paso a:",
+        "options": [
+          "Nadie, porque tu luz está en verde",
+          "El tráfico que viene de frente y sigue derecho, y los peatones en el cruce peatonal",
+          "Solo los autobuses",
+          "El tráfico que va detrás de ti"
+        ],
+        "correct": 1,
+        "why": "Una vuelta a la izquierda atraviesa el tráfico que viene de frente, así que cedes el paso a los vehículos que siguen derecho y a los peatones frente a los que vas a dar vuelta."
+      },
+      {
+        "q": "Al salir de un estacionamiento a una calle, debes:",
+        "options": [
+          "Salir rápido para incorporarte",
+          "Detenerte antes de la banqueta y ceder el paso a los peatones y a los vehículos que se acercan",
+          "Ceder el paso solo a los carros de tu izquierda",
+          "Tocar el claxon y entrar"
+        ],
+        "correct": 1,
+        "why": "Los conductores que entran a un camino desde un camino privado, un callejón, un edificio o una entrada de cochera deben detenerse antes de la banqueta y ceder el paso a todos los que se acerquen."
+      },
+      {
+        "q": "Las luces del cruce de tren están parpadeando. ¿Dónde debes detenerte?",
+        "options": [
+          "Sobre las vías, para ver mejor",
+          "A entre 15 y 50 pies del riel más cercano",
+          "100 pies después de las vías",
+          "No necesitas detenerte si no se ve ningún tren"
+        ],
+        "correct": 1,
+        "why": "La ley de Texas exige detenerse a entre 15 y 50 pies del riel más cercano cuando las señales advierten que viene un tren."
+      },
+      {
+        "q": "Tu carro se apaga sobre las vías y viene un tren. ¿Qué debes hacer?",
+        "options": [
+          "Quedarte en el carro con el cinturón puesto",
+          "Seguir intentando arrancar el motor",
+          "Sacar a todos y alejarse rápido, hacia el tren y en diagonal",
+          "Correr a lo largo de las vías, alejándote del tren"
+        ],
+        "correct": 2,
+        "why": "Sal de inmediato. Moverte hacia el tren en diagonal te mantiene lejos de los escombros que salen disparados hacia adelante cuando el tren golpea el carro."
+      },
+      {
+        "q": "Una grúa está detenida en el acotamiento con las luces intermitentes encendidas, en una carretera de dos carriles por sentido. La ley de Texas te exige:",
+        "options": [
+          "Tocar el claxon al pasar",
+          "Salirte del carril más cercano a ella, o reducir la velocidad a 20 mph por debajo del límite",
+          "Detenerte detrás de ella",
+          "Acelerar para pasar rápido"
+        ],
+        "correct": 1,
+        "why": "La ley Move Over or Slow Down cubre a las grúas, los vehículos de emergencia, los vehículos del TxDOT y de mantenimiento, y los vehículos de servicios públicos detenidos con las luces encendidas."
+      },
+      {
+        "q": "Una ambulancia con la sirena encendida se acerca por detrás. Debes:",
+        "options": [
+          "Acelerar para mantenerte adelante",
+          "Detenerte en medio de tu carril",
+          "Orillarte al borde derecho del camino y detenerte hasta que pase",
+          "Seguirla de cerca para pasar el tráfico"
+        ],
+        "correct": 2,
+        "why": "Cede el paso a los vehículos de emergencia orillándote a la derecha y deteniéndote. Nunca sigas a menos de 500 pies a una ambulancia o un camión de bomberos con las luces encendidas."
+      },
+      {
+        "q": "Un autobús escolar detenido del otro lado de un camino de dos carriles sin división enciende sus luces rojas intermitentes. Debes:",
+        "options": [
+          "Seguir, porque el autobús está del otro lado",
+          "Detenerte y quedarte detenido hasta que el autobús avance, el conductor te haga señas o las luces se apaguen",
+          "Bajar a 20 mph y pasar",
+          "Tocar el claxon para avisar a los niños"
+        ],
+        "correct": 1,
+        "why": "Debes detenerte ante un autobús escolar con luces rojas que parpadean de forma alternada, ya sea que te acerques por detrás o desde la dirección contraria."
+      },
+      {
+        "q": "¿Cuál es la multa por una primera condena por rebasar ilegalmente un autobús escolar detenido?",
+        "options": [
+          "$25 a $50",
+          "$100 a $200",
+          "$500 a $1,250",
+          "No hay multa"
+        ],
+        "correct": 2,
+        "why": "Una primera condena cuesta de $500 a $1,250. Las condenas repetidas cuestan más y pueden traer la suspensión de la licencia."
+      }
+    ],
+    "worked": {
+      "setup": "Te detienes en un alto en todas las direcciones en el mismo instante que una camioneta pickup a tu derecha y un sedán justo enfrente de ti. Quieres dar vuelta a la izquierda; el sedán no tiene puesta la direccional, así que probablemente va a seguir derecho. Un peatón espera en la esquina para cruzar frente a la pickup. Calcula el orden.",
+      "walkthrough": "Como los tres llegaron juntos, el conductor de la derecha avanza antes que el de la izquierda. La pickup está a tu derecha, así que avanza antes que tú. Pero la pickup debe cederle el paso al peatón que ya espera para cruzar frente a ella, así que el peatón cruza primero y luego avanza la pickup. Entre tú y el sedán de enfrente, ninguno está a la derecha del otro, así que decide la regla de las vueltas: tú vas a dar vuelta a la izquierda y el sedán sigue derecho, así que le cedes el paso al sedán. El orden probable es peatón, pickup, sedán y luego tú. En la vida real, el contacto visual y la paciencia importan más que ganar el turno. Si el conductor del sedán te hace señas para que pases, verifica que el peatón y la pickup estén fuera del camino antes de aceptar, y si alguien no está seguro, dejarlo pasar primero te cuesta dos segundos."
+    },
+    "miniScenario": {
+      "prompt": "Estás detenido en un semáforo en rojo, primero en la fila, cuando oyes una sirena y ves las luces de una ambulancia en tu espejo. Hay espacio en el acotamiento derecho, pero la intersección de adelante está muy transitada. ¿Qué haces?",
+      "options": [
+        "Métete a la intersección en rojo para quitarte del camino.",
+        "Quédate donde estás, o acércate al borde derecho si puedes hacerlo de forma segura sin entrar a la intersección, y deja que la ambulancia encuentre por dónde pasar.",
+        "Ignórala, porque ya estás detenido."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Meterte en rojo a una intersección muy transitada puede causar justo el tipo de choque al que va la ambulancia. La ley te pide orillarte a la derecha y detenerte cuando puedas hacerlo de forma segura, no crear un peligro nuevo."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Haz espacio si puedes hacerlo de forma segura, acercándote al borde derecho sin entrar a la intersección, y quédate detenido. Los conductores de emergencia están entrenados para maniobrar alrededor del tráfico detenido; lo que necesitan de ti es que seas predecible."
+        },
+        "2": {
+          "good": false,
+          "body": "No hacer nada puede bloquear el único camino de la ambulancia. Si puedes moverte de forma segura hacia el borde derecho sin entrar a la intersección, hazlo, y luego quédate detenido hasta que pase."
+        }
+      }
+    }
+  },
+  "1.9": {
+    "title": "Letreros de tránsito: primero lee la forma y el color",
+    "body": [
+      "Los letreros de tránsito hacen cuatro trabajos: te advierten de peligros difíciles de ver, te guían hacia tu destino, te informan sobre las reglas locales y regulan la velocidad y el movimiento del tráfico. Los letreros se dividen en tres familias principales. Los letreros de reglamentación te dicen lo que debes o no debes hacer, y tienen fuerza de ley. Los letreros de advertencia te dicen lo que viene adelante para que te prepares. Los letreros de información te dicen dónde estás y cómo llegar a donde vas. Desobedecer un letrero de advertencia o manejar alrededor de una barricada es en sí una infracción, con una multa de $1 a $200, que se duplica en una zona de trabajo cuando hay trabajadores presentes.",
+      "Las formas de los letreros están estandarizadas para que puedas reconocerlos desde lejos, de noche o cuando están cubiertos de tierra o nieve. El octágono (ocho lados) se usa solo para STOP (ALTO). El triángulo que apunta hacia abajo se usa solo para YIELD (CEDA EL PASO). Un rectángulo vertical generalmente indica un letrero de reglamentación, como un límite de velocidad. Un rectángulo horizontal generalmente indica un letrero de información. El diamante se usa solo para advertencias. El banderín, un triángulo acostado del lado izquierdo del camino, marca el inicio de una zona donde está prohibido rebasar. El pentágono, con forma de casa, indica una zona escolar o un cruce escolar. Un letrero amarillo redondo advierte que hay un cruce de tren más adelante, y la cruz de ferrocarril blanca en forma de X (crossbuck) marca el cruce en sí.",
+      "Los colores también tienen significado. El rojo significa alto, ceder el paso o una prohibición, como DO NOT ENTER (NO ENTRES) o WRONG WAY (SENTIDO CONTRARIO). El blanco con letras negras se usa para los letreros de reglamentación. El amarillo es para advertencias generales. El amarillo verdoso fluorescente se usa para advertencias de escuelas, peatones y bicicletas porque resalta. El naranja indica trabajos de construcción y mantenimiento. El verde da dirección e información, el azul señala servicios para conductores como gasolina, comida, hospedaje y hospitales, y el café marca parques, áreas recreativas y sitios panorámicos o culturales.",
+      "Un letrero de alto significa detenerte por completo, no solo frenar sin llegar a parar, siempre y para todo vehículo que llegue a él. Detente en la línea blanca de alto si la hay; si no, detente antes del cruce peatonal; si no hay cruce peatonal, detente donde puedas ver el tráfico que se acerca antes de entrar a la intersección. Una placa pequeña debajo del letrero de alto que dice ALL-WAY o 4-WAY (en todas las direcciones) significa que todas las direcciones deben detenerse. Un letrero de ceda el paso significa reducir la velocidad, estar listo para detenerte y dejar pasar primero al tráfico y a los peatones del otro camino.",
+      "Otros letreros de reglamentación te informan sobre velocidad, carriles y vueltas. Un letrero de límite de velocidad indica la velocidad máxima legal; un letrero de zona escolar indica un límite menor que aplica mientras sus luces amarillas parpadean o durante el horario indicado, y en una zona escolar no puedes usar un dispositivo inalámbrico en la mano. Un letrero de DO NOT ENTER o WRONG WAY de frente a ti significa que estás a punto de manejar en contra del tráfico: detente y da la vuelta de forma segura. Los letreros de uso de carril con flechas muestran qué vueltas puede hacer cada carril. Letreros como NO U-TURN (prohibida la vuelta en U), NO LEFT TURN (prohibida la vuelta a la izquierda) y KEEP RIGHT (mantente a la derecha) son tan obligatorios como cualquier ley. En caminos con más de un carril en tu dirección, un letrero de LEFT LANE FOR PASSING ONLY (carril izquierdo solo para rebasar) significa que el tráfico más lento debe mantenerse fuera del carril de la extrema izquierda.",
+      "Los letreros amarillos de advertencia describen el camino que viene: una curva cerrada o un camino sinuoso, una incorporación, un carril que termina, una carretera dividida que empieza o termina, un semáforo o un letrero de alto más adelante, una superficie resbalosa cuando está mojada, poca altura libre, un puente angosto, un acotamiento blando o un desnivel en el borde del pavimento, cruce de venados o de ganado, o camiones que entran al camino. Algunos llevan una pequeña placa amarilla de velocidad recomendada, como 25 MPH debajo de un letrero de curva. Ese número es la velocidad segura para la curva en buenas condiciones. Cuando veas un letrero de advertencia, reduce la velocidad, busca el peligro y prepárate para actuar.",
+      "Los letreros naranjas significan que estás entrando a una zona de trabajo de construcción o mantenimiento, donde los carriles pueden desviarse, angostarse o cerrarse, y los trabajadores pueden estar a solo unos pies del tráfico. Las zonas de trabajo también usan conos, tambores, barricadas y paneles de flechas intermitentes para guiarte. En una barricada, las rayas diagonales bajan hacia el lado por el que debes pasar. Un abanderado con chaleco naranja o amarillo verdoso que usa una paleta STOP/SLOW (ALTO/DESPACIO) o una bandera roja tiene autoridad para dirigir el tráfico, y debes obedecerlo: cuando te indique que te detengas, detente en tu carril y no avances hasta que el abanderado te lo indique. Las multas de tránsito se duplican en una zona de trabajo cuando hay trabajadores presentes.",
+      "Los letreros de información te ayudan a orientarte. Los marcadores de ruta identifican el camino: un escudo rojo, blanco y azul para las autopistas interestatales, un escudo blanco para las carreteras federales (U.S. highways), y otros marcadores para las carreteras estatales de Texas, los caminos Farm-to-Market (FM, de la granja al mercado) y Ranch-to-Market (RM, del rancho al mercado), y los loops y spurs (circuitos y ramales). Los letreros verdes muestran salidas y distancias a ciudades; los números de salida en las autopistas normalmente coinciden con el poste de milla más cercano, y los postes de milla te ayudan a decirle al 911 exactamente dónde estás. Los letreros azules muestran servicios, y los cafés muestran áreas recreativas. Un letrero que anuncia un contenedor de basura más adelante es un recordatorio de que un contenedor o bote de basura es el único lugar legal para tirar basura a lo largo de una carretera.",
+      "Los cruces de tren tienen sus propios letreros. El letrero amarillo redondo de advertencia anticipada, con una X y dos R, significa que hay un cruce a unos cientos de pies: reduce la velocidad, mira, escucha y prepárate para detenerte. La cruz de ferrocarril marca el cruce en sí, y una placa debajo de ella indica el número de vías si hay más de una. Muchos cruces también tienen luces rojas intermitentes y barreras. Un pequeño letrero azul del Sistema de Notificación de Emergencias (Emergency Notification System) da el teléfono de emergencia del ferrocarril y el número de identificación del cruce, que puedes usar para reportar un vehículo atorado o una señal descompuesta.",
+      "Un último símbolo que verás en las zonas rurales de Texas es el emblema de vehículo de movimiento lento, un triángulo naranja con borde rojo, en la parte trasera de tractores, maquinaria agrícola, equipo de caminos y vehículos jalados por animales. Significa que el vehículo está diseñado para viajar a 25 mph o menos. Cuando lo veas, reduce la velocidad con anticipación, porque vas a cerrar la distancia mucho más rápido de lo que esperas, y rebasa solo donde sea legal y puedas ver lo suficientemente lejos hacia adelante."
+    ],
+    "keyPoints": [
+      "Los letreros de reglamentación son ley; los de advertencia te preparan; los de información te muestran el camino",
+      "Octágono = solo STOP (ALTO); triángulo = solo YIELD (CEDA EL PASO); diamante = advertencia; banderín = zona de no rebasar; pentágono = escuela; redondo = tren más adelante",
+      "Rojo = alto o prohibido; amarillo = advertencia; amarillo verdoso fluorescente = escuela, peatones, bicicletas; naranja = zona de trabajo",
+      "Verde = información, azul = servicios, café = recreación",
+      "Detente en la línea de alto; si no hay, antes del cruce peatonal; si tampoco hay, donde puedas ver el tráfico que cruza",
+      "Una placa de velocidad recomendada indica la velocidad segura para una curva en buenas condiciones",
+      "Obedece a los abanderados; las multas en zonas de trabajo se duplican cuando hay trabajadores presentes",
+      "Emblema de vehículo de movimiento lento: triángulo naranja con borde rojo; vehículo diseñado para 25 mph o menos"
+    ],
+    "quiz": [
+      {
+        "q": "¿Qué forma se usa solo para los letreros de alto?",
+        "options": [
+          "Triángulo",
+          "Octágono",
+          "Diamante",
+          "Pentágono"
+        ],
+        "correct": 1,
+        "why": "El octágono de ocho lados está reservado para STOP (ALTO), así que puedes reconocerlo incluso por detrás o cuando está cubierto."
+      },
+      {
+        "q": "Un letrero en forma de diamante significa:",
+        "options": [
+          "Una regla que debes obedecer",
+          "Una advertencia de un posible peligro más adelante",
+          "Una guía a servicios",
+          "Una zona escolar"
+        ],
+        "correct": 1,
+        "why": "Los diamantes se usan solo para letreros de advertencia."
+      },
+      {
+        "q": "Un letrero en forma de banderín del lado izquierdo del camino marca:",
+        "options": [
+          "Un cruce escolar",
+          "El inicio de una zona donde está prohibido rebasar",
+          "Un cruce de tren",
+          "Un área de descanso"
+        ],
+        "correct": 1,
+        "why": "El banderín advierte que empieza una zona donde está prohibido rebasar."
+      },
+      {
+        "q": "Un letrero de cinco lados con forma de casa advierte de:",
+        "options": [
+          "Una zona escolar o un cruce escolar",
+          "Un hospital",
+          "Una curva",
+          "Un camino de cuota"
+        ],
+        "correct": 0,
+        "why": "El pentágono se usa para los letreros de proximidad de escuela y de cruce escolar."
+      },
+      {
+        "q": "¿Qué significa un letrero naranja?",
+        "options": [
+          "Servicios para conductores",
+          "Área recreativa",
+          "Trabajos de construcción o mantenimiento más adelante",
+          "Cruce de tren"
+        ],
+        "correct": 2,
+        "why": "El naranja es el color de las zonas de trabajo de construcción y mantenimiento."
+      },
+      {
+        "q": "Los letreros azules de información señalan:",
+        "options": [
+          "Parques y áreas panorámicas",
+          "Servicios para conductores como gasolina, comida, hospedaje y hospitales",
+          "Límites de velocidad",
+          "Zonas escolares"
+        ],
+        "correct": 1,
+        "why": "El azul es para servicios para conductores; el café es para recreación y sitios culturales."
+      },
+      {
+        "q": "En un letrero de alto no hay línea de alto ni cruce peatonal. ¿Dónde te detienes?",
+        "options": [
+          "En medio de la intersección",
+          "Donde puedas ver el tráfico que se acerca, antes de entrar a la intersección",
+          "Donde quieras, siempre que reduzcas la velocidad",
+          "No necesitas detenerte si no viene nadie"
+        ],
+        "correct": 1,
+        "why": "Detente en la línea de alto; si no hay, antes del cruce peatonal; si no hay ninguno de los dos, en el punto donde puedas ver el tráfico que cruza antes de entrar."
+      },
+      {
+        "q": "Ves un letrero de WRONG WAY (SENTIDO CONTRARIO) de frente a ti. ¿Qué significa?",
+        "options": [
+          "El camino de adelante está cerrado por reparaciones",
+          "Estás a punto de manejar en contra del flujo del tráfico",
+          "Debes acelerar",
+          "El carril termina más adelante"
+        ],
+        "correct": 1,
+        "why": "Un letrero de WRONG WAY o DO NOT ENTER (NO ENTRES) de frente a ti significa que estás entrando a un camino en sentido contrario. Detente y da la vuelta de forma segura."
+      },
+      {
+        "q": "Una placa amarilla que dice 25 MPH debajo de un letrero de curva es:",
+        "options": [
+          "La velocidad mínima",
+          "Una velocidad recomendada: la velocidad segura para la curva en buenas condiciones",
+          "Solo para camiones",
+          "El límite de velocidad para la siguiente milla"
+        ],
+        "correct": 1,
+        "why": "Las placas de velocidad recomendada te dicen la velocidad segura para la curva. Con lluvia o de noche puede que necesites ir más despacio."
+      },
+      {
+        "q": "Un abanderado en una zona de trabajo levanta una paleta de STOP (ALTO). Debes:",
+        "options": [
+          "Reducir la velocidad y pasar con cuidado",
+          "Detenerte en tu carril y esperar hasta que el abanderado te indique que avances",
+          "Rodear por el acotamiento",
+          "Tocar el claxon para llamar la atención del abanderado"
+        ],
+        "correct": 1,
+        "why": "Las instrucciones de un abanderado deben obedecerse. Detente en tu carril sin desviarte, y avanza solo cuando te lo indiquen."
+      },
+      {
+        "q": "El triángulo naranja con borde rojo en la parte trasera de un tractor significa:",
+        "options": [
+          "Materiales peligrosos",
+          "Un vehículo de movimiento lento diseñado para viajar a 25 mph o menos",
+          "Una carga ancha con escolta",
+          "Un puesto de productos del campo más adelante"
+        ],
+        "correct": 1,
+        "why": "El emblema de vehículo de movimiento lento advierte que vas a cerrar la distancia rápidamente, así que reduce la velocidad con anticipación."
+      },
+      {
+        "q": "En una zona de trabajo con trabajadores presentes, las multas de tránsito:",
+        "options": [
+          "Siguen igual",
+          "Se reducen a la mitad",
+          "Se duplican",
+          "Se perdonan"
+        ],
+        "correct": 2,
+        "why": "Texas duplica las multas de tránsito en las zonas de trabajo de construcción y mantenimiento cuando hay trabajadores presentes."
+      }
+    ],
+    "worked": {
+      "setup": "En un camino FM rural al atardecer ves, en este orden: un diamante amarillo con una flecha curva y una placa de 35 MPH, un letrero amarillo verdoso fluorescente con una persona caminando, un letrero naranja que dice ROAD WORK AHEAD (obras más adelante) y un letrero amarillo redondo con una X. Tu límite de velocidad es 60. Planea tu velocidad y tu atención para la siguiente milla.",
+      "walkthrough": "Lee cada letrero por su forma y su color antes de leer las palabras. El diamante amarillo con la flecha curva y la placa de 35 MPH advierte de una curva cuya velocidad segura es 35, así que frena antes de la curva, no dentro de ella, y al atardecer quizá quieras ir todavía más despacio. El letrero amarillo verdoso fluorescente es una advertencia de peatones, así que revisa los acotamientos y las entradas de las casas buscando personas caminando, que son difíciles de ver al atardecer. El letrero naranja ROAD WORK AHEAD significa que viene una zona de trabajo: espera desvíos de carril, un abanderado o equipo lento, mantén una distancia de seguimiento mayor y recuerda que las multas se duplican si hay trabajadores presentes. El letrero amarillo redondo de advertencia de tren significa que hay un cruce a unos cientos de pies, así que baja el volumen del radio, mira hacia ambos lados y prepárate para detenerte a entre 15 y 50 pies de las vías. Cuatro letreros, un solo plan: reduce la velocidad, revisa las orillas y espera tener que detenerte."
+    },
+    "miniScenario": {
+      "prompt": "Vas manejando de noche en una ciudad que no conoces y das vuelta en una calle. A media cuadra notas la parte de atrás de un letrero en la esquina que acabas de pasar, y los reflectores del pavimento de adelante se ven rojos. ¿Qué está pasando y qué haces?",
+      "options": [
+        "Nada; las luces solo se ven un poco raras.",
+        "Puede que vayas en sentido contrario en una calle de un solo sentido: reduce la velocidad, oríllate de forma segura y da la vuelta.",
+        "Acelera para llegar a la siguiente intersección antes de que venga alguien."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Ver la parte de atrás de los letreros y reflectores rojos son pistas clásicas de que vas en contra del tráfico. Ignorarlas es justo como suceden los choques por manejar en sentido contrario."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Los letreros están de frente al tráfico que controlan, y los reflectores rojos en el pavimento muchas veces se colocan para advertir a los conductores que van en sentido contrario. Reduce la velocidad, sal del carril de circulación de forma segura y da la vuelta cuando esté despejado."
+        },
+        "2": {
+          "good": false,
+          "body": "Acelerar cuando puede que estés manejando en contra del tráfico hace que un choque de frente sea más probable y más grave. Reduce la velocidad y corrige el error de forma segura."
+        }
+      }
+    }
+  },
+  "1.10": {
+    "title": "Semáforos y marcas en el pavimento",
+    "body": [
+      "Los semáforos hacen que las intersecciones avancen por turnos. Debes obedecerlos, con una excepción: cuando un oficial de policía está dirigiendo el tráfico, sus señales están por encima de las luces. Una luz roja fija significa detenerte antes de la línea de alto, el cruce peatonal o la intersección, y quedarte detenido. Después de detenerte por completo, Texas te permite dar vuelta a la derecha en rojo, o dar vuelta a la izquierda de una calle de un solo sentido a otra calle de un solo sentido, a menos que un letrero lo prohíba, y solo después de ceder el paso a los peatones y al resto del tráfico. Una luz verde fija significa que puedes avanzar si el camino está despejado; no significa que la intersección esté vacía, así que fíjate en los que se pasan el rojo y en los peatones y vehículos que todavía están cruzando.",
+      "Una luz amarilla fija advierte que el semáforo está por cambiar a rojo. Detente antes del cruce peatonal si puedes hacerlo de forma segura; si estás demasiado cerca para detenerte de forma segura, sigue con cuidado. Las luces intermitentes significan algo diferente. Una luz roja intermitente significa detenerte por completo y avanzar cuando sea seguro, exactamente como un letrero de alto. Una luz amarilla intermitente significa reducir la velocidad y avanzar con precaución. Si el semáforo está completamente apagado por una falla de electricidad, trata la intersección como un alto en todas las direcciones.",
+      "Las flechas controlan las vueltas. Una flecha verde significa una vuelta protegida: puedes avanzar en la dirección de la flecha, porque el tráfico que se cruzaría contigo tiene rojo, pero aun así cedes el paso a cualquier peatón o vehículo que ya esté en la intersección. Una flecha verde que aparece al mismo tiempo que una luz roja significa que puedes moverte solo en la dirección de la flecha. Una flecha amarilla fija significa que la vuelta protegida está terminando. Una flecha amarilla intermitente significa que puedes dar vuelta, pero solo después de ceder el paso al tráfico que viene de frente y a los peatones, porque ellos pueden tener luz verde. Una flecha roja fija significa alto; ese movimiento no está permitido hasta que la flecha cambie.",
+      "Las señales para peatones les indican a las personas que caminan cuándo cruzar, y los conductores también deben leerlas. Una persona caminando o la palabra WALK (camina) significa que los peatones pueden empezar a cruzar; una mano intermitente o una cuenta regresiva significa que no deben empezar a cruzar pero pueden terminar; una mano fija significa no cruzar. La cuenta regresiva también te dice cuándo está por cambiar tu propia luz. Una señal híbrida de advertencia para peatones, que se instala solo en cruces peatonales marcados, se queda apagada hasta que un peatón aprieta el botón. Luego parpadea en amarillo (reduce la velocidad), cambia a amarillo fijo (prepárate para detenerte), luego a rojo fijo (alto) y, por último, a rojo intermitente alternado (detente y luego avanza solo si el cruce peatonal está despejado). Algunos cruces peatonales tienen luces en el pavimento que parpadean cuando alguien está cruzando.",
+      "Las autopistas y las calles muy transitadas usan algunas señales especiales. Las señales de control de uso del carril cuelgan sobre cada carril: una X roja fija significa no manejar en ese carril, una X amarilla fija significa prepararte para salir de ese carril de forma segura porque su uso está cambiando, y una flecha verde que apunta hacia abajo significa que puedes manejar en ese carril. Los semáforos de rampa en algunas entradas de autopista cambian entre rojo y verde para espaciar a los carros que se incorporan; espera la luz verde, y normalmente solo pasa un vehículo con cada verde, a menos que un letrero diga otra cosa.",
+      "Las marcas en el pavimento funcionan junto con los letreros y los semáforos, y sus colores siguen una regla básica: las líneas amarillas separan el tráfico que va en direcciones opuestas, y las líneas blancas separan carriles que van en la misma dirección o marcan el borde derecho del camino. Una línea discontinua (punteada) significa que puedes cruzarla cuando sea seguro, por ejemplo para rebasar o cambiar de carril. Una línea continua significa que cruzarla no se recomienda o está prohibido. En una carretera dividida, una línea amarilla continua marca el borde izquierdo del camino, y no puedes manejar a la izquierda de ella.",
+      "Las líneas centrales te dicen cuándo se permite rebasar. Una línea amarilla discontinua significa que se permite rebasar en ambas direcciones cuando sea seguro. Una línea amarilla continua de tu lado, con una línea amarilla discontinua del otro lado, significa que tú no puedes rebasar, pero los conductores del lado discontinuo sí pueden. Una doble línea amarilla continua significa que no se puede rebasar en ninguna dirección. Una doble línea blanca continua entre carriles que van en la misma dirección significa que no puedes cruzarla. Recuerda que una línea discontinua solo permite rebasar; nunca hace que rebasar sea seguro.",
+      "Muchas calles de Texas tienen un carril central de vuelta a la izquierda en ambos sentidos, marcado a cada lado con una línea amarilla continua por fuera y una línea amarilla discontinua por dentro. Los conductores de ambas direcciones lo comparten para dar vuelta a la izquierda. Entra a él solo poco antes de tu vuelta, donde tengas espacio para reducir la velocidad o detenerte. Nunca lo uses para rebasar, para circular de largo ni como carril de aceleración por distancias largas, y fíjate en los conductores que vienen de frente hacia ti en el mismo carril.",
+      "Otras marcas importan igual. Una línea blanca de alto muestra dónde detenerte en un letrero o un semáforo. Las líneas blancas de un cruce peatonal muestran por dónde cruzan los peatones; si no hay línea de alto, detente antes del cruce peatonal. Una fila de triángulos blancos, llamada líneas de ceda el paso o 'dientes de tiburón', muestra dónde ceder el paso, muchas veces antes de un cruce peatonal a media cuadra. Las palabras y flechas pintadas en un carril, como ONLY (SOLO) con una flecha de vuelta, muestran qué carriles deben dar vuelta. Un diamante marca un carril para vehículos de alta ocupación (HOV, por sus siglas en inglés). Un símbolo de bicicleta con dos flechas en forma de V, una marca de carril compartido, muestra por dónde es probable que vayan los ciclistas en un carril que compartes con ellos. Las rayas diagonales o en forma de V marcan áreas por donde no debes manejar, como la zona en forma de cuña (gore) entre una autopista y una rampa de salida.",
+      "Por último, algunas marcas te hablan a través de tus llantas y tus faros. Las bandas sonoras (rumble strips) en el acotamiento o en la línea central hacen una vibración fuerte si te desvías, y esa es tu advertencia para corregir con suavidad y volver a concentrarte. Los marcadores elevados en el pavimento reflejan la luz de tus faros de noche; en algunos caminos y rampas, hay reflectores rojos de frente a los conductores que van en sentido contrario, así que si los marcadores de adelante brillan en rojo, detente y verifica que vas en la dirección correcta. Cuando los letreros, los semáforos y las marcas coinciden, el mensaje es claro. Cuando parecen contradecirse, sigue el más restrictivo, y siempre sigue las indicaciones de un oficial."
+    ],
+    "keyPoints": [
+      "Un oficial de policía que dirige el tráfico está por encima de los semáforos y los letreros",
+      "Rojo fijo: alto; vuelta a la derecha en rojo (o a la izquierda de un solo sentido a un solo sentido) después de detenerte por completo, a menos que un letrero lo prohíba",
+      "Rojo intermitente = letrero de alto; amarillo intermitente = precaución; semáforo apagado = alto en todas las direcciones",
+      "Flecha verde = vuelta protegida; flecha amarilla intermitente = da vuelta solo después de ceder el paso",
+      "Señales de carril: X roja = no uses el carril; X amarilla = sal del carril; flecha verde = carril abierto",
+      "Las líneas amarillas separan direcciones opuestas; las blancas, la misma dirección; discontinua = puedes cruzarla si es seguro, continua = no la cruces",
+      "Doble línea amarilla continua: no se rebasa en ninguna dirección; el carril central de vuelta a la izquierda en ambos sentidos es solo para dar vuelta a la izquierda",
+      "Detente en la línea de alto; si no hay, antes del cruce peatonal; los dientes de tiburón significan ceder el paso aquí"
+    ],
+    "quiz": [
+      {
+        "q": "Un oficial de policía en una intersección te hace señas para que pases mientras la luz está en rojo. Debes:",
+        "options": [
+          "Esperar la luz verde",
+          "Seguir las indicaciones del oficial",
+          "Tocar el claxon para cuestionar al oficial",
+          "Mejor dar vuelta a la derecha"
+        ],
+        "correct": 1,
+        "why": "Un oficial que dirige el tráfico está por encima del semáforo. Sigue las indicaciones del oficial."
+      },
+      {
+        "q": "En Texas, después de detenerte por completo en una luz roja, puedes dar vuelta a la izquierda en rojo:",
+        "options": [
+          "Nunca",
+          "De una calle de un solo sentido a otra calle de un solo sentido, a menos que un letrero lo prohíba",
+          "Siempre que el camino esté despejado",
+          "Solo con flecha verde"
+        ],
+        "correct": 1,
+        "why": "Texas permite dar vuelta a la izquierda en rojo solo de una calle de un solo sentido a otra de un solo sentido, después de detenerte y ceder el paso, a menos que un letrero lo prohíba."
+      },
+      {
+        "q": "Una luz amarilla intermitente significa:",
+        "options": [
+          "Detente y espera",
+          "Reduce la velocidad y avanza con precaución",
+          "La luz está por cambiar a verde",
+          "Acelera"
+        ],
+        "correct": 1,
+        "why": "Una luz amarilla intermitente te advierte que reduzcas la velocidad y avances con cuidado."
+      },
+      {
+        "q": "Una flecha verde fija que apunta a la izquierda significa:",
+        "options": [
+          "Puedes dar vuelta a la izquierda, y el tráfico que se cruzaría contigo debe estar detenido",
+          "Debes ceder el paso al tráfico que viene de frente antes de dar vuelta",
+          "Las vueltas a la izquierda están prohibidas",
+          "Solo los autobuses pueden dar vuelta"
+        ],
+        "correct": 0,
+        "why": "Una flecha verde es una vuelta protegida, pero aun así cedes el paso a cualquiera que ya esté en la intersección."
+      },
+      {
+        "q": "Sobre tu carril de la autopista ves una X roja fija. ¿Qué debes hacer?",
+        "options": [
+          "Seguir manejando en ese carril",
+          "No manejar en ese carril; pasarte a un carril abierto de forma segura",
+          "Acelerar",
+          "Detenerte en el carril"
+        ],
+        "correct": 1,
+        "why": "Una X roja significa que el carril está cerrado para ti. Una X amarilla significa que te prepares para salir del carril; una flecha verde significa que está abierto."
+      },
+      {
+        "q": "Las líneas centrales amarillas separan:",
+        "options": [
+          "El tráfico que va en la misma dirección",
+          "El tráfico que va en direcciones opuestas",
+          "Los carriles de bicicleta de los carriles de carros",
+          "Los lugares de estacionamiento"
+        ],
+        "correct": 1,
+        "why": "Las líneas amarillas separan las direcciones opuestas del tráfico; las líneas blancas separan carriles que van en la misma dirección."
+      },
+      {
+        "q": "Hay una línea amarilla continua de tu lado del centro y una línea amarilla discontinua del otro lado. Puedes:",
+        "options": [
+          "Rebasar siempre que sea seguro",
+          "No rebasar; los conductores del lado de la línea discontinua sí pueden rebasar",
+          "Rebasar solo en las subidas",
+          "Rebasar solo de noche"
+        ],
+        "correct": 1,
+        "why": "La línea más cercana a ti es la que te controla. Una línea continua de tu lado significa que tú no puedes rebasar."
+      },
+      {
+        "q": "Una doble línea central amarilla continua significa:",
+        "options": [
+          "Se permite rebasar en ambas direcciones",
+          "No se puede rebasar en ninguna dirección",
+          "Solo las motocicletas pueden rebasar",
+          "Hay un carril de vuelta más adelante"
+        ],
+        "correct": 1,
+        "why": "Las dobles líneas amarillas continuas prohíben rebasar en ambas direcciones."
+      },
+      {
+        "q": "El carril central de vuelta a la izquierda en ambos sentidos se puede usar para:",
+        "options": [
+          "Rebasar al tráfico lento",
+          "Circular por varias cuadras",
+          "Reducir la velocidad y esperar para dar vuelta a la izquierda",
+          "Estacionarte un rato"
+        ],
+        "correct": 2,
+        "why": "El carril central es solo para vehículos que van a dar vuelta a la izquierda. Entra a él poco antes de tu vuelta, nunca para rebasar ni para circular de largo."
+      },
+      {
+        "q": "Una fila de triángulos blancos pintados a lo ancho de tu carril antes de un cruce peatonal significa:",
+        "options": [
+          "Tope más adelante",
+          "Cede el paso aquí",
+          "Prohibido estacionarse",
+          "Empieza un carril HOV"
+        ],
+        "correct": 1,
+        "why": "Las líneas de ceda el paso, o 'dientes de tiburón', muestran dónde ceder el paso, muchas veces a peatones en un cruce peatonal a media cuadra."
+      },
+      {
+        "q": "Una señal híbrida de advertencia para peatones está en rojo intermitente alternado, y el cruce peatonal ya está despejado. Debes:",
+        "options": [
+          "Esperar hasta que la señal se apague",
+          "Detenerte y luego avanzar porque el cruce peatonal está despejado",
+          "Pasar sin detenerte",
+          "Echarte en reversa"
+        ],
+        "correct": 1,
+        "why": "El rojo intermitente alternado significa detenerte y luego avanzar solo si el cruce peatonal está despejado."
+      },
+      {
+        "q": "El semáforo de una intersección está completamente apagado durante un apagón. Debes:",
+        "options": [
+          "Tratarlo como un alto en todas las direcciones",
+          "Pasar derecho al límite de velocidad",
+          "Tratarlo como un letrero de ceda el paso",
+          "Esperar a que regrese la luz"
+        ],
+        "correct": 0,
+        "why": "Un semáforo que no funciona se trata como un alto en todas las direcciones: detente y luego avancen por turnos."
+      }
+    ],
+    "worked": {
+      "setup": "Vas manejando por una calle de la ciudad de cuatro carriles con un carril central de vuelta, y quieres dar vuelta a la izquierda para entrar a una tienda por su entrada, dos cuadras adelante. Entre tú y la tienda hay una intersección con semáforo que tiene una flecha amarilla intermitente para dar vuelta a la izquierda, y el carril de la orilla está marcado con una flecha y la palabra ONLY (SOLO). Planea el trayecto carril por carril.",
+      "walkthrough": "Empieza en el carril izquierdo de circulación, no en el carril de la orilla, porque la marca ONLY del carril de la orilla significa que ese carril debe dar vuelta, y tú vas a seguir derecho en la siguiente intersección. En el semáforo, la flecha amarilla intermitente es para los conductores que dan vuelta a la izquierda ahí; tú sigues derecho, así que obedeces la luz circular de tu carril. Después de cruzar la intersección, revisa tu espejo y tu punto ciego, pon la direccional a la izquierda y pásate al carril central de vuelta a la izquierda en ambos sentidos solo cuando estés cerca de la entrada, con suficiente espacio para reducir la velocidad y detenerte dentro de él. Fíjate en algún conductor que venga en sentido contrario y que pueda estar usando el mismo carril central para dar vuelta. Detente en el carril de vuelta, cede el paso al tráfico que viene de frente y a los peatones en la banqueta que vas a cruzar, y da vuelta cuando haya un hueco. Usaste las marcas para escoger cada carril antes de necesitarlo."
+    },
+    "miniScenario": {
+      "prompt": "Estás esperando con una flecha amarilla intermitente para dar vuelta a la izquierda. El tráfico que viene de frente está pesado, y el conductor de atrás te toca el claxon. Se abre un hueco que tal vez sea apenas suficiente. ¿Qué haces?",
+      "options": [
+        "Arranca ya, porque el conductor que toca el claxon quiere que lo hagas.",
+        "Espera un hueco del que estés seguro, o a que cambie la luz; la flecha amarilla intermitente significa que debes ceder el paso.",
+        "Métete a la intersección y detente ahí para bloquear el tráfico que viene de frente."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "El conductor de atrás no es responsable del choque si calculas mal el hueco; tú sí. Una flecha amarilla intermitente es un permiso para dar vuelta solo después de ceder el paso, y las vueltas a la izquierda frente al tráfico que viene de frente son una de las principales causas de choques graves en las intersecciones."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Una flecha amarilla intermitente significa que el tráfico que viene de frente puede tener luz verde. Da vuelta solo cuando el hueco sea claramente suficiente. Un claxonazo no te cuesta nada; una vuelta a la izquierda mal calculada puede costar una vida."
+        },
+        "2": {
+          "good": false,
+          "body": "Detenerte en la intersección para obligar a los carros que vienen de frente a frenar te pone directamente en su camino. Cede el paso desde la línea de alto, y da vuelta solo cuando sea claramente seguro."
+        }
+      }
+    }
+  },
+  "1.11": {
+    "title": "Control del flujo de tráfico: señales, espacio, rebasar, vueltas y estacionamiento",
+    "body": [
+      "El flujo de tráfico es el movimiento de los vehículos por un camino como una corriente. Lo manejan los dispositivos de control de tráfico, los oficiales de policía y otras personas con autoridad, como los abanderados y los guardias de cruce escolar, pero sobre todo depende de que los conductores sean predecibles. Cuando cada conductor pone sus señales, mantiene un espacio seguro y avanza al ritmo del tráfico, la corriente fluye. Cuando un conductor hace un movimiento sorpresa, todos los que vienen detrás tienen que reaccionar, y ahí es cuando pasan los choques.",
+      "Las señales son la forma de decirles a los demás lo que vas a hacer. Pon tu direccional cada vez que des vuelta, cambies de carril, te separes de la banqueta o de un espacio de estacionamiento, entres o salgas de una carretera, o te orilles. La ley de Texas te exige señalar de forma continua por lo menos 100 pies antes de dar vuelta, y debes apagar la direccional cuando termines; una direccional olvidada les sigue diciendo a otros conductores que estás por dar vuelta. Si tus direccionales fallan, usa señales con la mano y el brazo por la ventana del conductor: brazo izquierdo extendido hacia afuera para vuelta a la izquierda, brazo izquierdo doblado hacia arriba para vuelta a la derecha, y brazo izquierdo doblado hacia abajo para detenerte o bajar la velocidad. Para avisar a los conductores de atrás que te vas a detener, toca el freno varias veces para que parpadeen las luces de freno.",
+      "Todo vehículo tiene puntos ciegos, áreas a su alrededor que los espejos no muestran. Antes de cambiar de carril o incorporarte, revisa tus espejos y luego voltea la cabeza para mirar por encima del hombro hacia el punto ciego. Tampoco manejes en el punto ciego de otro conductor; rebásalo o quédate atrás para que te pueda ver. Los camiones grandes tienen puntos ciegos enormes, llamados no-zones (zonas sin visibilidad), a los lados, justo detrás y justo enfrente de la cabina. Una buena regla del manual del Departamento de Seguridad Pública de Texas (DPS): si no puedes ver al conductor del camión en el espejo lateral del camión, ese conductor no te puede ver a ti.",
+      "El espacio enfrente de ti es tu tiempo para reaccionar. El manual del DPS recomienda un intervalo de seguimiento de por lo menos 2 segundos a 30 mph o menos y de 4 segundos a más de 30 mph en buenas condiciones, y dice que 4 segundos es la mejor práctica para un conductor principiante. Agrega más tiempo en caminos mojados, de noche, con tráfico pesado, cuando vas detrás de una motocicleta (4 a 6 segundos), o cuando un camión grande te tapa la vista. Para medirlo, fíjate cuando el vehículo de adelante pase un objeto fijo, como un letrero, y luego cuenta 'mil uno, mil dos' hasta que tu defensa delantera llegue al mismo punto. Si llegas antes de terminar de contar, quédate más atrás.",
+      "Rebasar es una de las cosas más riesgosas que vas a hacer, porque un error en un camino de dos carriles puede significar un choque de frente. Rebasa por la izquierda, y solo donde sea legal y puedas ver que el carril está libre durante toda la maniobra. La ley de Texas prohíbe manejar por el lado izquierdo del camino en una zona de no rebasar, en una colina o curva donde no puedes ver lo suficientemente lejos hacia adelante, a menos de 100 pies de una intersección o de un cruce de ferrocarril, y a menos de 100 pies de un puente, viaducto o túnel. Revisa los espejos y tu punto ciego, pon la direccional, rebasa sin quedarte a la par, y regresa a tu carril solo cuando puedas ver el carro que rebasaste en tu espejo retrovisor.",
+      "Puedes rebasar por la derecha solo cuando el camino tiene espacio para dos o más carriles en tu dirección, cuando estás en un camino de un solo sentido, o por un acotamiento pavimentado cuando el vehículo de adelante está detenido, descompuesto o dando vuelta a la izquierda. Nunca puedes rebasar por la derecha saliéndote del pavimento. Y cuando alguien te está rebasando, no aceleres. Quédate en tu carril, suelta un poco el acelerador si eso le ayuda a regresar a su carril con seguridad, y hazte lo más a la derecha que puedas con seguridad en caminos sin líneas de carril.",
+      "Las vueltas son donde ocurren muchos conflictos. Decide con tiempo, revisa atrás y a los dos lados, y métete al carril correcto mucho antes de la vuelta; si no puedes llegar al carril correcto dentro de media cuadra, sigue derecho y da vuelta en otro lugar. Pon la direccional por lo menos 100 pies antes de la vuelta y baja a una velocidad segura antes de empezar a girar. Para una vuelta a la derecha, mantente cerca de la orilla derecha y da vuelta hacia el carril más cercano. Para una vuelta a la izquierda, acércate desde el carril que esté más a la izquierda en tu dirección, cede el paso al tráfico que viene de frente, mantén las llantas derechas mientras esperas, y termina en el carril donde estorbes menos al resto del tráfico. Termina cada vuelta en el carril correcto antes de cambiarte de carril.",
+      "Echarse en reversa es lento pero riesgoso porque no puedes ver mucho. Échate en reversa solo cuando sea seguro y no vayas a estorbar a otro tráfico, voltea la cabeza para mirar por el vidrio trasero, y usa tus espejos y la cámara de reversa como ayuda, no como reemplazo. Nunca te eches en reversa en los carriles principales ni en el acotamiento de una carretera de acceso controlado, aunque te hayas pasado tu salida; sigue hasta la siguiente. Y nunca bajes una pendiente en neutral, lo cual es ilegal porque te quita el freno de motor y parte de tu control.",
+      "La ley de Texas también dice dónde no puedes detenerte, pararte ni estacionarte. No puedes detenerte en una acera, en un cruce peatonal, dentro de una intersección, en un puente o en un túnel, sobre las vías del tren, ni del lado del camino de un carro que ya está estacionado junto a la banqueta (estacionarte en doble fila). No puedes estacionarte enfrente de una entrada de cochera, a menos de 15 pies de un hidrante, a menos de 20 pies de un cruce peatonal en una intersección, a menos de 30 pies de un letrero de alto, un letrero de ceda el paso o un semáforo al lado del camino, a menos de 20 pies de la entrada de una estación de bomberos (75 pies del lado opuesto), ni a menos de 50 pies del riel más cercano de un cruce de ferrocarril. Cuando te estaciones en paralelo, tus llantas deben quedar a no más de 18 pulgadas de la banqueta. Estacionarte en un espacio para personas con discapacidad sin una placa o permiso de discapacidad cuesta de $500 a $750 por la primera infracción. Antes de dejar un carro estacionado, apaga el motor, pon el freno de mano, saca la llave y, en una pendiente, gira las llantas hacia la banqueta (o hacia la orilla del camino si no hay banqueta) cuando estés de bajada, y en sentido contrario a la banqueta cuando estés de subida.",
+      "Algunos vehículos simplemente son demasiado grandes para las reglas normales de tráfico. Los vehículos de sobredimensión y sobrepeso, como los camiones que llevan aspas de turbinas de viento, casas prefabricadas o maquinaria pesada, son más grandes o más pesados que los límites legales y viajan con permisos especiales del Departamento de Vehículos Motorizados de Texas (TxDMV). Pueden avanzar despacio, ocupar más de un carril, abrirse mucho en las vueltas y viajar con vehículos escolta que llevan letreros amarillos de 'OVERSIZE LOAD' (carga sobredimensionada) y banderas. Dales mucho espacio, nunca te metas entre un escolta y la carga, sigue cualquier indicación de los conductores escolta o de los abanderados, y rebasa solo donde puedas ver un tramo largo y despejado del camino. Su tamaño hace que parezcan más lentos de lo que son, así que calcula los espacios con cuidado."
+    ],
+    "keyPoints": [
+      "Pon la direccional por lo menos 100 pies antes de dar vuelta; señales con la mano: brazo extendido = izquierda, brazo hacia arriba = derecha, brazo hacia abajo = alto o bajar la velocidad",
+      "Revisa los espejos y mira por encima del hombro para los puntos ciegos; mantente fuera de las no-zones de los camiones",
+      "Intervalo de seguimiento: por lo menos 4 segundos a más de 30 mph para un conductor nuevo, más en malas condiciones o detrás de motocicletas",
+      "No rebases en zonas de no rebasar, en colinas o curvas sin visibilidad clara, ni a menos de 100 pies de intersecciones, cruces de ferrocarril, puentes o túneles",
+      "Cuando te estén rebasando, no aceleres; nunca rebases por la derecha saliéndote del pavimento",
+      "Nunca te eches en reversa en una carretera de acceso controlado; bajar una pendiente en neutral es ilegal",
+      "No te estaciones a menos de 15 pies de un hidrante, 20 pies de un cruce peatonal, 30 pies de un letrero de alto o semáforo, ni 50 pies de un cruce de ferrocarril",
+      "Dales espacio extra a las cargas sobredimensionadas y a sus escoltas; nunca te metas entre un escolta y la carga"
+    ],
+    "quiz": [
+      {
+        "q": "¿Con cuánta distancia antes de una vuelta te exige la ley de Texas poner la direccional?",
+        "options": [
+          "Por lo menos 25 pies",
+          "Por lo menos 100 pies",
+          "Por lo menos 500 pies",
+          "Solo cuando hay otros carros"
+        ],
+        "correct": 1,
+        "why": "Debes señalar de forma continua por lo menos 100 pies antes de dar vuelta, veas o no otro tráfico."
+      },
+      {
+        "q": "La señal con la mano para una vuelta a la derecha es:",
+        "options": [
+          "Brazo izquierdo extendido hacia afuera",
+          "Brazo izquierdo doblado hacia arriba",
+          "Brazo izquierdo doblado hacia abajo",
+          "Agitar la mano"
+        ],
+        "correct": 1,
+        "why": "El brazo izquierdo extendido significa vuelta a la izquierda, doblado hacia arriba significa vuelta a la derecha, y doblado hacia abajo significa alto o bajar la velocidad."
+      },
+      {
+        "q": "¿Qué intervalo de seguimiento considera el manual del DPS la mejor práctica para un conductor principiante a más de 30 mph?",
+        "options": [
+          "1 segundo",
+          "2 segundos",
+          "4 segundos",
+          "10 segundos"
+        ],
+        "correct": 2,
+        "why": "El manual recomienda un espacio de 4 segundos a más de 30 mph en buenas condiciones, y más cuando las condiciones son malas."
+      },
+      {
+        "q": "¿Cómo revisas un punto ciego antes de cambiar de carril?",
+        "options": [
+          "Usando solo el espejo retrovisor",
+          "Revisando tus espejos y luego volteando la cabeza para mirar por encima del hombro",
+          "Tocando el claxon y moviéndote",
+          "Mirando el carro de adelante"
+        ],
+        "correct": 1,
+        "why": "Los espejos dejan puntos ciegos. Una mirada rápida por encima del hombro muestra lo que los espejos no ven."
+      },
+      {
+        "q": "NO puedes manejar por el lado izquierdo del camino para rebasar:",
+        "options": [
+          "En un camino recto con una línea amarilla discontinua",
+          "A menos de 100 pies de una intersección o de un cruce de ferrocarril",
+          "Cuando el camino de adelante está despejado",
+          "En una calle de un solo sentido"
+        ],
+        "correct": 1,
+        "why": "Rebasar por la izquierda está prohibido a menos de 100 pies de una intersección, cruce de ferrocarril, puente, viaducto o túnel, y en colinas o curvas donde tu visibilidad es limitada."
+      },
+      {
+        "q": "Después de rebasar a un carro en un camino de dos carriles, ¿cuándo es seguro regresar a tu carril?",
+        "options": [
+          "En cuanto tu defensa delantera quede adelante",
+          "Cuando puedas ver el carro que rebasaste en tu espejo retrovisor",
+          "Después de contar hasta uno",
+          "Cuando el otro conductor te eche las luces"
+        ],
+        "correct": 1,
+        "why": "Ver el carro que rebasaste en tu espejo retrovisor significa que hay espacio para regresar sin cerrarle el paso."
+      },
+      {
+        "q": "Otro conductor te está rebasando. Debes:",
+        "options": [
+          "Acelerar para que no se te meta",
+          "Mantener o bajar un poco la velocidad y dejar que termine de rebasar",
+          "Moverte a la izquierda para bloquearlo",
+          "Echarle las luces altas"
+        ],
+        "correct": 1,
+        "why": "La ley de Texas te exige no acelerar mientras te están rebasando. Haz que la rebasada sea fácil y segura."
+      },
+      {
+        "q": "Puedes rebasar por la derecha por un acotamiento pavimentado cuando:",
+        "options": [
+          "Tienes prisa",
+          "El vehículo de adelante está dando vuelta a la izquierda, detenido o descompuesto",
+          "El tráfico avanza lento en todos los carriles",
+          "Nunca"
+        ],
+        "correct": 1,
+        "why": "Rebasar por un acotamiento pavimentado solo está permitido cuando el vehículo de adelante está frenando o detenido, descompuesto, o preparándose para dar vuelta a la izquierda. Nunca rebases saliéndote del pavimento."
+      },
+      {
+        "q": "Te pasas tu salida en una autopista. Debes:",
+        "options": [
+          "Echarte en reversa por el acotamiento",
+          "Detenerte y esperar un espacio",
+          "Seguir hasta la siguiente salida",
+          "Dar una vuelta en U por el camellón"
+        ],
+        "correct": 2,
+        "why": "Echarse en reversa en cualquier parte de una carretera de acceso controlado es ilegal y extremadamente peligroso. Toma la siguiente salida."
+      },
+      {
+        "q": "¿Qué tan cerca de un hidrante te puedes estacionar?",
+        "options": [
+          "5 pies",
+          "10 pies",
+          "No más cerca de 15 pies",
+          "Donde sea, si te quedas en el carro"
+        ],
+        "correct": 2,
+        "why": "No te puedes estacionar a menos de 15 pies de un hidrante, estés dentro del carro o no."
+      },
+      {
+        "q": "Al estacionarte en paralelo, ¿a qué distancia máxima de la banqueta deben quedar tus llantas?",
+        "options": [
+          "6 pulgadas",
+          "18 pulgadas",
+          "3 pies",
+          "A cualquier distancia"
+        ],
+        "correct": 1,
+        "why": "Texas exige que los vehículos estacionados en paralelo queden a no más de 18 pulgadas de la banqueta."
+      },
+      {
+        "q": "Un camión escoltado con un letrero de OVERSIZE LOAD va delante de ti en un camino de dos carriles. ¿Qué es lo más seguro?",
+        "options": [
+          "Rebasarlo de inmediato para salir de eso",
+          "Meterte entre el carro escolta y el camión",
+          "Darle mucho espacio y rebasar solo donde puedas ver un tramo largo y despejado, siguiendo cualquier indicación del escolta",
+          "Pegarte atrás para que el conductor sepa que quieres rebasar"
+        ],
+        "correct": 2,
+        "why": "Las cargas sobredimensionadas son anchas y largas y pueden ocupar más de un carril. La paciencia, el espacio y seguir las indicaciones de los conductores escolta mantienen seguros a todos."
+      }
+    ],
+    "worked": {
+      "setup": "Vas a 45 mph en un camino rural de dos carriles detrás de una pickup que va a 35. La línea central es amarilla discontinua. A lo lejos ves la cima de una colina y, más allá, un letrero que avisa de una intersección. Decide si rebasar, dónde y cómo.",
+      "walkthrough": "Primero, revisa si aquí es legal rebasar. La línea amarilla discontinua de tu lado permite rebasar, pero la ley prohíbe rebasar en una colina donde no puedes ver hacia adelante y a menos de 100 pies de una intersección, y la cima de una colina seguida de una intersección es exactamente ese tipo de lugar. Para rebasar a un vehículo que va a 35 mph yendo a unas 45 mph, necesitas un tramo largo y despejado: la rebasada toma varios segundos, y un carro que viene de frente acercándose a 50 o 60 mph se come ese espacio rápido. Así que no rebases antes de la colina. Quédate más atrás, a un intervalo de seguimiento de 4 segundos, para poder ver alrededor de la pickup, espera hasta pasar la colina y la intersección, y busca una sección larga y recta con línea discontinua. Luego revisa tus espejos y tu punto ciego, pon la direccional izquierda, rebasa sin quedarte a la par, y regresa al carril derecho solo cuando puedas ver la pickup en tu espejo retrovisor. Si el camino nunca se abre, el costo de no rebasar son unos minutos. El costo de una mala rebasada puede ser un choque de frente."
+    },
+    "miniScenario": {
+      "prompt": "Estás en una calle con mucho tráfico buscando dónde estacionarte cerca de un restaurante. El único lugar libre junto a la banqueta está justo enfrente de un hidrante, y solo estarías adentro cinco minutos. ¿Qué haces?",
+      "options": [
+        "Me estaciono ahí. Cinco minutos no pasa nada.",
+        "Sigo buscando un lugar legal a por lo menos 15 pies del hidrante, aunque tenga que caminar más.",
+        "Me estaciono ahí pero dejo puestas las luces intermitentes."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Estacionarte a menos de 15 pies de un hidrante es ilegal por cualquier cantidad de tiempo, porque los bomberos lo pueden necesitar en cualquier momento. Una multa o la grúa es lo de menos; un hidrante bloqueado puede costar un edificio o una vida."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Las distancias donde no te puedes estacionar existen para que los equipos de emergencia puedan hacer su trabajo: 15 pies de un hidrante, 20 pies de un cruce peatonal, 30 pies de un letrero de alto. Caminar un poco es el precio de un lugar legal."
+        },
+        "2": {
+          "good": false,
+          "body": "Las luces intermitentes no hacen legal un lugar ilegal. Tampoco ayudan a los bomberos a conectar una manguera. Busca un lugar legal."
+        }
+      }
+    }
+  },
+  "1.12": {
+    "title": "Control del flujo de tráfico: velocidad, luces, autopistas, fatiga y emergencias",
+    "body": [
+      "La ley básica de velocidad de Texas dice que no puedes manejar más rápido de lo que es razonable y prudente para las condiciones, sin importar lo que diga el letrero. Un límite señalado es lo máximo a lo que puedes manejar en condiciones ideales, no una meta. Con lluvia, neblina, tráfico pesado, construcción u oscuridad, la velocidad segura y legal puede estar muy por debajo del límite. Tampoco debes manejar tan despacio que bloquees el flujo normal del tráfico, y algunas autopistas señalan una velocidad mínima. Si no puedes o no quieres manejar por lo menos así de rápido, usa otro camino.",
+      "La velocidad y la distancia para detenerte van de la mano. El manual del Departamento de Seguridad Pública de Texas (DPS) dice que a una persona promedio le toma como 1.5 segundos ver un peligro, reaccionar y poner el pie en el freno, y el carro sigue avanzando todo ese tiempo. En pavimento seco y plano, con buenos frenos y llantas, la distancia total para detenerte es de unos 109 pies a 30 mph, 164 pies a 40, 229 pies a 50, 303 pies a 60 y 387 pies a 70. Fíjate que pasar de 30 a 60 mph casi triplica la distancia. La distancia de frenado crece con el cuadrado de tu velocidad, así que un poco más de velocidad cuesta mucho más camino. En pavimento mojado o con hielo, esas distancias crecen todavía más.",
+      "A menos que haya otro límite señalado, la ley de Texas fija estos máximos: 30 mph en un distrito urbano, 15 mph en un callejón, 15 mph en una playa (y en caminos del condado junto a una playa pública cuando la corte de comisionados del condado así lo declare), 70 mph en una carretera estatal o federal (U.S.) numerada fuera de un distrito urbano, incluidos los caminos Farm-to-Market y Ranch-to-Market (caminos rurales estatales), y 60 mph en otros caminos fuera de un distrito urbano. Las autoridades estatales y locales pueden subir o bajar los límites después de hacer estudios de tráfico, y algunas carreteras de Texas tienen límites de 75, 80 o hasta 85 mph. Las zonas escolares señalan límites más bajos mientras sus luces parpadean. La velocidad también reduce tu visión: estacionado puedes ver 180 grados o más, pero a 20 mph tu campo de visión útil se reduce a como dos tercios de eso, a 40 mph a como dos quintos, y a 60 mph a como un quinto.",
+      "Los buenos conductores se ajustan antes de que las condiciones los obliguen. Piensa en seis cosas: el tráfico, el clima, la visibilidad, el camino, tu vehículo y tú. El tráfico pesado, una tormenta, un parabrisas sucio, un camino de grava, llantas gastadas, o estar cansado o alterado pueden significar, cada uno, bajar la velocidad, dejar más espacio, escoger otra ruta o no manejar. Planear tu ruta con anticipación, revisar el clima y salir temprano son parte de controlar la velocidad, porque te quitan las razones para tener prisa.",
+      "Las luces te ayudan a ver y ayudan a que otros te vean. La ley de Texas exige los faros encendidos desde 30 minutos después de la puesta del sol hasta 30 minutos antes de la salida del sol, y en cualquier momento en que no puedas ver con claridad a personas o vehículos a 1,000 pies adelante. Cambia a luces bajas a menos de 500 pies de un vehículo que viene de frente y a menos de 300 pies cuando vas detrás de otro vehículo, y usa luces bajas con neblina, lluvia fuerte, aguanieve, nieve o polvo, porque las luces altas se reflejan de regreso a tus ojos. No manejes más rápido de lo que alumbran tus faros: de noche debes poder detenerte dentro de la distancia que muestran tus luces. Si te deslumbran los faros de un carro que viene de frente, mira hacia abajo y hacia la orilla derecha de tu carril hasta que pase.",
+      "Las autopistas son los caminos más seguros por milla, pero solo si las usas correctamente. Planea tu entrada, tu dirección y tu salida antes de arrancar. Para entrar, usa el carril de aceleración para alcanzar la velocidad del tráfico, pon la direccional, busca un espacio e incorpórate; debes ceder el paso a los vehículos que ya están en la autopista. Una vez adentro, mantente en el centro de tu carril, lleva una velocidad constante, deja por lo menos un espacio de 4 segundos, usa el carril derecho si vas más lento que el tráfico y los carriles izquierdos para rebasar, y ajusta tu velocidad para dejar que otros se incorporen. Para salir, pásate al carril de salida con tiempo (los letreros de salida normalmente aparecen por lo menos 1,000 yardas antes de la salida) y baja la velocidad en la rampa, no en la autopista. Muchas autopistas de Texas también tienen caminos laterales (frontage roads) con sus propias reglas de derecho de paso.",
+      "La fatiga es un peligro escondido, sobre todo en carreteras largas y rectas. El zumbido constante del motor, el viento y las llantas te puede adormecer hasta la hipnosis de autopista, un estado de somnolencia y poca conciencia en el que estás mirando el camino pero en realidad no lo estás viendo. Las señales de alerta incluyen bostezar, sentir los párpados pesados, salirte de tu carril y no acordarte de las últimas millas. El manual aconseja detenerte por lo menos cada dos horas o cada 100 millas, no manejar más de ocho horas en un día, mantener los ojos en movimiento entre lo cercano y lo lejano, y mantener aire fresco en el carro. Si tienes sueño, el café y la música fuerte no lo arreglan. Oríllate en un lugar seguro y descansa, o deja que alguien más maneje.",
+      "Si tu vehículo se descompone, sácalo del camino si de alguna manera puedes; un carro con una llanta ponchada se puede manejar despacio hasta el acotamiento. Prende las luces intermitentes y, de noche, también las luces interiores. Levanta el cofre o amarra un trapo blanco a la antena o a la manija de la puerta para mostrar que necesitas ayuda, usa triángulos reflejantes o bengalas si los tienes, y llama para pedir ayuda. Si no puedes sacar el carro del camino, saca a todos y aléjense bien del tráfico. Estar parado al lado o detrás de un carro descompuesto es uno de los lugares más peligrosos donde puedes estar.",
+      "Aprende qué hacer en una emergencia antes de enfrentarla. En un derrape, suelta el acelerador, no frenes de golpe y gira el volante hacia donde quieres que vaya el carro; luego endereza las llantas con suavidad cuando recuperes el control. Si te fallan los frenos, bombéalos (a menos que tengas frenos antibloqueo), cambia a una velocidad más baja y aplica el freno de mano gradualmente para no bloquear las llantas. Si te sales del pavimento, agarra bien el volante, suelta el acelerador, frena con suavidad y regresa al camino solo cuando hayas bajado la velocidad y revisado el tráfico. Si se te revienta una llanta, sostén el volante con firmeza, quita el pie del acelerador, mantén la dirección derecha y frena con suavidad una vez que el carro esté bajo control. En una bajada larga y empinada, cambia a una velocidad más baja para que el motor te ayude a frenar, y nunca bajes en neutral.",
+      "Las condiciones de invierno y de inundación exigen cuidado extra. El hielo se forma primero en los puentes, los pasos elevados y los lugares con sombra, aunque el resto del camino se vea despejado. Sobre hielo o nieve no hay una velocidad 'segura': arranca despacio, prueba tus frenos con suavidad, duplica tu distancia de seguimiento y haz cada movimiento con suavidad. Las inundaciones son más comunes en Texas, y casi la mitad de las muertes por inundaciones repentinas en EE. UU. están relacionadas con vehículos. Seis pulgadas de agua llegan a la parte de abajo de la mayoría de los carros, un pie de agua puede hacer flotar a muchos carros, y dos pies de agua en movimiento pueden arrastrar pickups y SUVs. Turn Around Don't Drown (Da la vuelta, no te ahogues). Rodear una barricada en un camino inundado es un delito menor Clase B.",
+      "Las zonas de trabajo combinan muchos de estos riesgos. Una zona de trabajo de construcción o mantenimiento es un tramo de camino donde hay cuadrillas construyendo, reparando o dando mantenimiento al camino o a servicios cercanos, marcado con letreros naranjas, conos, barriles y abanderados. Los carriles se desvían y se angostan, el tráfico se detiene de repente, y los trabajadores están a solo unos pies de los carros en movimiento. Según el Departamento de Licencias y Regulación de Texas (TDLR), en 2024 hubo unos 27,900 choques y 215 muertes en zonas de trabajo de Texas. La mayoría de las víctimas son conductores y pasajeros, no trabajadores. Baja la velocidad al límite señalado para la zona de trabajo, deja una distancia de seguimiento larga, guarda el teléfono, no cambies de carril dentro de la zona a menos que te lo indiquen, y obedece a los abanderados. Las multas se duplican cuando hay trabajadores presentes, y un choque que lesione o mate a alguien en una zona de trabajo puede traer cargos penales."
+    ],
+    "keyPoints": [
+      "Ley básica de velocidad: nunca más rápido de lo razonable y prudente para las condiciones, aunque vayas debajo del límite",
+      "Distancia para detenerte en pavimento seco: unos 109 pies a 30 mph, 164 a 40, 229 a 50, 303 a 60, 387 a 70",
+      "Límites por defecto: 30 urbano, 15 callejón, 15 playa, 70 en carreteras numeradas fuera de zonas urbanas, 60 en otros caminos rurales",
+      "Faros encendidos desde 30 minutos después de la puesta del sol hasta 30 minutos antes de la salida del sol, o cuando no puedas ver a 1,000 pies",
+      "Baja las luces altas a menos de 500 pies del tráfico que viene de frente y a 300 pies cuando vas detrás de alguien",
+      "Autopistas: cede el paso al entrar, deja 4 segundos, pásate al carril de salida con tiempo, baja la velocidad en la rampa",
+      "Combate la hipnosis de autopista: detente cada 2 horas o 100 millas; no más de 8 horas de manejo al día",
+      "Turn Around Don't Drown (Da la vuelta, no te ahogues); las multas en zonas de trabajo se duplican cuando hay trabajadores presentes"
+    ],
+    "quiz": [
+      {
+        "q": "La ley básica de velocidad de Texas significa que:",
+        "options": [
+          "Siempre puedes manejar al límite señalado",
+          "No puedes manejar más rápido de lo que es razonable y prudente para las condiciones",
+          "Puedes ir 5 mph arriba del límite",
+          "Los límites de velocidad solo aplican de día"
+        ],
+        "correct": 1,
+        "why": "El límite señalado es un máximo para buenas condiciones. La lluvia, la neblina, el tráfico o la oscuridad pueden hacer que la velocidad legal sea una más baja."
+      },
+      {
+        "q": "Según el manual del DPS, ¿como cuántos pies se necesitan para detenerte desde 60 mph en pavimento seco?",
+        "options": [
+          "Como 100 pies",
+          "Como 160 pies",
+          "Como 300 pies",
+          "Como 600 pies"
+        ],
+        "correct": 2,
+        "why": "A 60 mph, la reacción más el frenado toman unos 303 pies, más o menos el largo de un campo de fútbol americano."
+      },
+      {
+        "q": "A menos que haya otro límite señalado, ¿cuál es el límite de velocidad en un distrito urbano de Texas?",
+        "options": [
+          "25 mph",
+          "30 mph",
+          "35 mph",
+          "45 mph"
+        ],
+        "correct": 1,
+        "why": "El límite por defecto en un distrito urbano es de 30 mph, y de 15 mph en un callejón."
+      },
+      {
+        "q": "¿Cuál es el límite de velocidad en una playa pública de Texas a menos que haya otro señalado?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "25 mph",
+          "35 mph"
+        ],
+        "correct": 1,
+        "why": "Texas fija un límite de 15 mph en las playas, y en los caminos del condado junto a una playa pública cuando el condado así lo declara."
+      },
+      {
+        "q": "¿Cómo afecta la velocidad a tu campo de visión?",
+        "options": [
+          "Lo amplía",
+          "Lo reduce, a como un quinto de lo normal a 60 mph",
+          "No tiene ningún efecto",
+          "Solo importa de noche"
+        ],
+        "correct": 1,
+        "why": "Entre más rápido vas, más angosto es tu campo de visión útil, así que es más fácil no ver los peligros en las orillas."
+      },
+      {
+        "q": "¿Cuándo debes prender tus faros en Texas?",
+        "options": [
+          "Solo cuando ya está completamente oscuro",
+          "Desde 30 minutos después de la puesta del sol hasta 30 minutos antes de la salida del sol, y cuando no puedes ver a 1,000 pies adelante",
+          "Solo en carreteras",
+          "Solo cuando llueve"
+        ],
+        "correct": 1,
+        "why": "Los faros son obligatorios en ese horario y siempre que la visibilidad baje tanto que no puedas ver con claridad a personas o vehículos a 1,000 pies."
+      },
+      {
+        "q": "Debes cambiar de luces altas a luces bajas cuando un vehículo que viene de frente está a menos de:",
+        "options": [
+          "100 pies",
+          "300 pies",
+          "500 pies",
+          "1,000 pies"
+        ],
+        "correct": 2,
+        "why": "Baja las luces a menos de 500 pies de un vehículo que viene de frente y a menos de 300 pies cuando vas detrás de uno."
+      },
+      {
+        "q": "Al entrar a una autopista desde una rampa de entrada, debes:",
+        "options": [
+          "Detenerte al final de la rampa y esperar",
+          "Usar el carril de aceleración para igualar la velocidad del tráfico y ceder el paso a los vehículos que ya están en la autopista",
+          "Esperar que el tráfico de la autopista te deje entrar",
+          "Entrar a baja velocidad"
+        ],
+        "correct": 1,
+        "why": "Los vehículos que ya están en la autopista tienen el derecho de paso. Toma velocidad en el carril de aceleración, pon la direccional e incorpórate en un espacio."
+      },
+      {
+        "q": "¿Qué es la hipnosis de autopista?",
+        "options": [
+          "Un truco para mantenerte alerta",
+          "Un estado de somnolencia y poca conciencia causado por manejar mucho tiempo de forma monótona",
+          "Un tipo de letrero de camino",
+          "Una función del control de crucero"
+        ],
+        "correct": 1,
+        "why": "Los sonidos y las vistas constantes de un viaje largo por carretera te pueden dar sueño aunque sigas con los ojos abiertos. Detente por lo menos cada dos horas o 100 millas."
+      },
+      {
+        "q": "Tu carro empieza a derrapar en un camino mojado. Debes:",
+        "options": [
+          "Frenar de golpe",
+          "Soltar el acelerador y girar el volante hacia donde quieres ir",
+          "Acelerar fuerte",
+          "Girar el volante bruscamente hacia el lado contrario"
+        ],
+        "correct": 1,
+        "why": "Frenar fuerte empeora un derrape. Suelta el acelerador, gira hacia donde quieres ir y endereza con suavidad cuando las llantas recuperen el agarre."
+      },
+      {
+        "q": "Se te revienta una llanta a velocidad de carretera. ¿Qué debes hacer primero?",
+        "options": [
+          "Frenar fuerte de inmediato",
+          "Sostener el volante con firmeza, soltar el acelerador y mantener la dirección derecha",
+          "Dar un volantazo hacia el acotamiento",
+          "Cambiar a neutral y dejarte llevar"
+        ],
+        "correct": 1,
+        "why": "Primero mantén el control: agarre firme, pie fuera del acelerador, dirección derecha. Frena con suavidad una vez que el carro esté estable."
+      },
+      {
+        "q": "¿Como cuánta agua en movimiento puede hacer flotar a muchos carros?",
+        "options": [
+          "Una pulgada",
+          "Como 12 pulgadas",
+          "Seis pies",
+          "Los carros no pueden flotar"
+        ],
+        "correct": 1,
+        "why": "Seis pulgadas llegan a la parte de abajo de la mayoría de los carros, como un pie puede hacer flotar a muchos carros, y dos pies de agua en movimiento pueden arrastrar camionetas y SUVs."
+      }
+    ],
+    "worked": {
+      "setup": "Está lloviendo de noche. Vas en una carretera de dos carriles con un límite señalado de 70 mph, y tus faros alumbran como 250 pies adelante con luces bajas. Usa los números de este capítulo para escoger una velocidad segura.",
+      "walkthrough": "Empieza con la regla de que debes poder detenerte dentro de la distancia que alcanzas a ver. En pavimento seco, los números del manual dicen que detenerte toma unos 164 pies a 40 mph y unos 229 pies a 50 mph. A 70 mph toma unos 387 pies, mucho más que los 250 pies que muestran tus luces, así que ir a 70 significaría manejar a ciegas más allá del alcance de tus luces. La lluvia lo empeora, porque el pavimento mojado alarga la distancia de frenado, así que incluso 50 mph, que necesita unos 229 pies en pavimento seco, deja muy poco margen. Algo entre 40 y 45 mph mantiene tu distancia para detenerte dentro de tu distancia de visión, con algo de margen para el camino mojado. El 70 señalado es el máximo para condiciones ideales; la ley básica de velocidad hace que la velocidad más baja sea la opción legal y segura esta noche. Deja un espacio de seguimiento más largo, y baja las luces para el tráfico que viene de frente a menos de 500 pies."
+    },
+    "miniScenario": {
+      "prompt": "Vas en una autopista que no conoces y te das cuenta, justo al pasarla, de que la salida que necesitabas ya quedó atrás. Hay poco tráfico. ¿Qué haces?",
+      "options": [
+        "Me detengo en el acotamiento y me echo en reversa hasta la salida.",
+        "Sigo hasta la siguiente salida y luego me regreso por calles locales o uso el camino lateral (frontage road).",
+        "Cruzo rápido las franjas pintadas de la zona de división (gore) para alcanzar la rampa."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Echarse en reversa en cualquier parte de una carretera de acceso controlado es ilegal, y los conductores detrás de ti no esperan un carro que se mueve hacia ellos a velocidades de autopista. Pasarte una salida es un problema pequeño; esto lo convierte en uno grande."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Una salida perdida cuesta unos minutos. Toma la siguiente salida y regrésate, muchas veces por un camino lateral (frontage road) de Texas. Planear tus salidas antes de empezar el viaje hace que esto pase muy poco."
+        },
+        "2": {
+          "good": false,
+          "body": "El área de división con franjas pintadas (gore) entre la autopista y la rampa es una zona donde no se puede manejar, y cruzarla con un volantazo en el último segundo es una causa común de choques, incluidos los choques contra las barreras en la punta de esa área."
+        }
+      }
+    }
+  },
+  "1.13": {
+    "title": "El alcohol, otras drogas y la ley de Texas",
+    "body": [
+      "Este tema está en el Módulo Uno porque la ley se te aplica desde tu primer día al volante, y porque Texas tiene tolerancia cero con el alcohol para cualquier persona menor de 21 años. El Módulo 7 profundiza en cómo funciona el deterioro. Aquí aprenderás las definiciones legales, los delitos y las sanciones, para que tomes tu decisión sobre el alcohol y las drogas mucho antes de que alguien te ofrezca una bebida o te dé unas llaves.",
+      "Según el Código Penal de Texas, una persona está intoxicada de cualquiera de estas dos formas: por no tener el uso normal de sus facultades mentales o físicas debido al alcohol, una droga, una sustancia controlada o cualquier combinación de estos; o por tener una concentración de alcohol en la sangre (BAC, por sus siglas en inglés) de 0.08 o más. La primera definición importa tanto como la segunda. Te pueden arrestar por conducir en estado de intoxicación con un BAC menor de 0.08, o sin nada de alcohol, si una droga te quitó el control normal. Y como eres menor de 21, cualquier cantidad detectable de alcohol mientras manejas ya es un delito.",
+      "El alcohol es un depresor. Uno de sus primeros efectos es sobre el juicio, y por eso alguien que ha estado tomando muchas veces se siente bien para manejar. Después hace más lento el tiempo de reacción, nubla y reduce la visión, debilita la coordinación y hace difícil calcular la velocidad y la distancia de otros vehículos. Otras drogas también hacen daño. La marihuana afecta la concentración, el juicio y la percepción. Los estimulantes, como la cocaína y las anfetaminas, pueden causar lapsos de atención y un manejo arriesgado y nervioso. Los sedantes y los tranquilizantes les dan sueño a los conductores, y muchos medicamentos de venta libre, como los antihistamínicos y los remedios para el resfriado, también causan somnolencia; lee las etiquetas. Mezclar drogas, sobre todo con alcohol, multiplica los efectos.",
+      "Una bebida estándar, es decir, una cerveza de 12 onzas, una copa de vino de 5 onzas o una bebida preparada con 1.5 onzas de licor, contiene más o menos la misma cantidad de alcohol. El cuerpo elimina aproximadamente una bebida por hora, y nada acelera eso: ni el café, ni una ducha fría, ni el ejercicio. Solo el tiempo hace que una persona recupere la sobriedad. La tabla del manual del DPS (Departamento de Seguridad Pública de Texas) muestra qué tan rápido sube el BAC: una persona de 120 libras que toma dos bebidas puede llegar a cerca de 0.06, y tres bebidas pueden subirla a cerca de 0.09, por encima del límite legal para adultos. El peso corporal, la comida, los medicamentos y la salud cambian los números, y por eso nadie puede adivinar con seguridad su propio BAC.",
+      "Para cualquier persona menor de 21, la ley dice que no. Un menor de edad no puede comprar ni intentar comprar alcohol, poseerlo, consumirlo ni mentir diciendo que tiene 21 años, incluido mostrar una identificación falsa o prestada. Una primera condena es un delito menor de Clase C con una multa de hasta $500, de 8 a 12 horas de servicio comunitario, un curso obligatorio de concientización sobre el alcohol y una suspensión de la licencia de 30 días (o un retraso de 30 días para obtener la licencia si todavía no la tienes). Un segundo delito trae una suspensión de 60 días y de 20 a 40 horas de servicio comunitario. Un tercer delito a los 17 años o más se convierte en un delito menor de Clase B con una multa de $250 a $2,000, posible cárcel y una suspensión de 180 días. Los adultos que le den alcohol a un menor se exponen a una multa de hasta $4,000 y a un año de cárcel.",
+      "Conducir bajo la influencia por parte de un menor (DUI, por sus siglas en inglés) significa que una persona menor de 21 maneja en un lugar público con cualquier cantidad detectable de alcohol en su organismo, aunque no esté intoxicada. Un primer delito es un delito menor de Clase C con una multa de hasta $500, de 20 a 40 horas de servicio comunitario y un curso de concientización sobre el alcohol, al que es posible que también tenga que asistir tu papá o tu mamá. Un tercer delito a los 17 años o más se convierte en un delito menor de Clase B con hasta 180 días de cárcel y una suspensión de la licencia de un año. La misma regla de tolerancia cero aplica al manejar un bote u otra embarcación.",
+      "Conducir en estado de intoxicación (DWI, por sus siglas en inglés; también llamado manejar en estado de ebriedad) aplica a cualquier edad. Un primer DWI es un delito menor de Clase B con una multa de hasta $2,000, de 72 horas a 180 días de cárcel y la pérdida de tu licencia por hasta un año. Tener un contenedor abierto de alcohol en el carro sube la cárcel mínima a seis días. Un segundo DWI es un delito menor de Clase A con hasta $4,000 y de 30 días a un año de cárcel, y un tercero es un delito grave con 2 a 10 años de prisión. El DWI con un pasajero menor de 15 años es un delito grave de cárcel estatal. Si un conductor intoxicado causa lesiones corporales graves, el cargo es agresión por intoxicación, un delito grave de tercer grado con 2 a 10 años de prisión. Si alguien muere, es homicidio por intoxicación, un delito grave de segundo grado con 2 a 20 años.",
+      "La ley de contenedores abiertos de Texas hace ilegal tener un contenedor abierto de alcohol en el área de pasajeros de un vehículo motorizado en una carretera pública, ya sea que el vehículo esté en movimiento, detenido o estacionado. La multa es de hasta $500. Si al conductor también se le acusa de DWI, el contenedor abierto alarga la cárcel mínima. La intoxicación pública, es decir, estar intoxicado en un lugar público al punto de ponerte en peligro a ti mismo o a otros, es un delito aparte, y para cualquier persona menor de 21 también trae las sanciones para menores y una suspensión de la licencia.",
+      "Texas tiene una ley de consentimiento implícito: al manejar en los caminos de Texas, ya aceptaste dar una muestra de aliento o de sangre si te arrestan por DWI o, si eres menor de 21, si un oficial cree que tienes cualquier cantidad detectable de alcohol en tu organismo. Negarte tiene su propia sanción por medio de la Revocación Administrativa de la Licencia (ALR, por sus siglas en inglés), un proceso del DPS separado de cualquier caso penal. Negarte a la prueba suspende tu licencia por 180 días, o por dos años si ya te habías negado antes. Un adulto cuya prueba muestra 0.08 o más pierde la licencia por 90 días en un primer delito. Un menor cuya prueba muestra cualquier cantidad detectable de alcohol la pierde por 60 días la primera vez, 120 días la segunda y 180 días a partir de entonces. Puedes pedir una audiencia para impugnar la suspensión, pero el plazo es corto, así que lee el aviso de inmediato. Recuperar la licencia después de una suspensión ALR cuesta una cuota de reinstalación de $125.",
+      "El uso indebido de una licencia de conducir se relaciona con todo esto. Prestar tu licencia, usar la de otra persona, traer más de una o mostrar una licencia falsa o alterada trae una suspensión automática, y usar una identificación falsa para comprar alcohol agrega encima las sanciones por alcohol para menores. La forma más confiable de evitar todas las sanciones de este capítulo es un plan hecho por adelantado: decide desde ahora que no vas a tomar ni a usar drogas y luego manejar, y que no te vas a subir al carro con nadie que lo haya hecho. Acuerda con tu papá o tu mamá que puedes llamarles para que pasen por ti a cualquier hora, sin preguntas esa noche. La tolerancia cero no es solo una ley; es la decisión que protege tu licencia y tu vida."
+    ],
+    "keyPoints": [
+      "Intoxicado = pérdida de las facultades mentales o físicas normales por alcohol o drogas, O un BAC de 0.08 o más",
+      "Menores de 21: tolerancia cero; cualquier cantidad detectable de alcohol al manejar es DUI por parte de un menor",
+      "Posesión, compra o consumo por un menor, o identificación falsa, 1.er delito: hasta $500, 8–12 h de servicio comunitario, curso sobre el alcohol, suspensión de 30 días",
+      "DWI, 1.er delito: hasta $2,000, de 72 horas a 180 días de cárcel, pérdida de la licencia; un contenedor abierto sube el mínimo a 6 días",
+      "La agresión por intoxicación (lesión grave) es un delito grave de 3.er grado; el homicidio por intoxicación (muerte) es un delito grave de 2.º grado",
+      "Contenedor abierto en el área de pasajeros de un vehículo en una carretera pública: multa de hasta $500",
+      "Consentimiento implícito: negarte a una prueba de aliento o de sangre significa una suspensión ALR de 180 días (2 años si ya te habías negado antes)",
+      "Solo el tiempo te quita el efecto del alcohol: más o menos una bebida estándar por hora"
+    ],
+    "quiz": [
+      {
+        "q": "En Texas, una persona está legalmente intoxicada cuando:",
+        "options": [
+          "Su BAC es de 0.08 o más, o perdió el uso normal de sus facultades mentales o físicas por alcohol o drogas",
+          "Su BAC es exactamente 0.10",
+          "Ha tomado más de tres bebidas",
+          "Se siente borracha"
+        ],
+        "correct": 0,
+        "why": "Texas usa ambas definiciones. Puedes estar intoxicado por debajo de 0.08 si el alcohol o las drogas te quitaron el control normal."
+      },
+      {
+        "q": "Para un conductor menor de 21, ¿cuánto alcohol en el organismo es legal mientras maneja?",
+        "options": [
+          "Hasta 0.08",
+          "Hasta 0.04",
+          "Hasta 0.02",
+          "Cualquier cantidad detectable es un delito"
+        ],
+        "correct": 3,
+        "why": "La tolerancia cero de Texas hace que manejar con cualquier cantidad detectable de alcohol sea un delito para cualquier persona menor de 21."
+      },
+      {
+        "q": "¿Cuál de estas cosas le quita el efecto del alcohol a una persona que ha estado tomando?",
+        "options": [
+          "Café negro",
+          "Una ducha fría",
+          "Hacer ejercicio",
+          "Solo el tiempo"
+        ],
+        "correct": 3,
+        "why": "El cuerpo elimina más o menos una bebida por hora, y nada acelera eso."
+      },
+      {
+        "q": "Una cerveza de 12 onzas, una copa de vino de 5 onzas y una bebida con 1.5 onzas de licor:",
+        "options": [
+          "Contienen más o menos la misma cantidad de alcohol",
+          "Contienen cantidades muy diferentes",
+          "Son legales para menores en cantidades pequeñas",
+          "No afectan el manejo"
+        ],
+        "correct": 0,
+        "why": "Cada una es una bebida estándar con aproximadamente el mismo contenido de alcohol."
+      },
+      {
+        "q": "¿Cuál es la sanción por una primera condena de posesión de alcohol por parte de un menor?",
+        "options": [
+          "Solo una advertencia",
+          "Hasta $500, de 8 a 12 horas de servicio comunitario, un curso de concientización sobre el alcohol y una suspensión de la licencia de 30 días",
+          "Cinco años de prisión",
+          "Una multa de $25"
+        ],
+        "correct": 1,
+        "why": "Es un delito menor de Clase C con esas sanciones, y la suspensión aplica aunque todavía no tengas licencia."
+      },
+      {
+        "q": "Un primer DWI en Texas se castiga con:",
+        "options": [
+          "Una multa de $50",
+          "Hasta $2,000, de 72 horas a 180 días de cárcel y suspensión de la licencia",
+          "Solo servicio comunitario",
+          "Una carta de advertencia"
+        ],
+        "correct": 1,
+        "why": "Un primer DWI es un delito menor de Clase B. Un contenedor abierto sube la cárcel mínima a seis días."
+      },
+      {
+        "q": "Un conductor intoxicado causa un choque en el que muere una persona. El cargo es:",
+        "options": [
+          "Intoxicación pública",
+          "Agresión por intoxicación",
+          "Homicidio por intoxicación, un delito grave de segundo grado",
+          "Contenedor abierto"
+        ],
+        "correct": 2,
+        "why": "El homicidio por intoxicación es un delito grave de segundo grado con 2 a 20 años de prisión. La agresión por intoxicación es el cargo cuando hay lesiones corporales graves."
+      },
+      {
+        "q": "La ley de contenedores abiertos de Texas aplica:",
+        "options": [
+          "Solo mientras el carro está en movimiento",
+          "En el área de pasajeros de un vehículo en una carretera pública, ya sea en movimiento, detenido o estacionado",
+          "Solo al conductor",
+          "Solo de noche"
+        ],
+        "correct": 1,
+        "why": "Un contenedor abierto en el área de pasajeros es ilegal ya sea que el vehículo esté en movimiento, detenido o estacionado en una carretera pública."
+      },
+      {
+        "q": "¿Qué significa la ley de consentimiento implícito de Texas?",
+        "options": [
+          "Que aceptas que revisen tu vehículo en cualquier momento",
+          "Que, al manejar, aceptaste dar una muestra de aliento o de sangre si te arrestan legalmente por DWI",
+          "Que tus papás aceptan tus multas",
+          "Que puedes negarte a cualquier prueba sin ninguna sanción"
+        ],
+        "correct": 1,
+        "why": "Manejar en los caminos de Texas conlleva el consentimiento implícito a una prueba de aliento o de sangre. Negarte lleva a una suspensión automática de la licencia."
+      },
+      {
+        "q": "¿Qué pasa si te niegas por primera vez a una prueba de aliento o de sangre?",
+        "options": [
+          "Nada",
+          "Una suspensión de 30 días",
+          "Una suspensión de la licencia de 180 días",
+          "Una prohibición de por vida"
+        ],
+        "correct": 2,
+        "why": "Una primera negativa trae una suspensión ALR de 180 días, o de dos años si ya te habías negado antes."
+      },
+      {
+        "q": "La prueba de aliento de un menor muestra una cantidad pequeña pero detectable de alcohol, por debajo de 0.08. En un primer delito, ¿cuál es la suspensión ALR?",
+        "options": [
+          "Ninguna suspensión",
+          "60 días",
+          "2 años",
+          "Permanente"
+        ],
+        "correct": 1,
+        "why": "Para un menor, una cantidad detectable significa una suspensión de 60 días la primera vez, 120 días la segunda y 180 días a partir de entonces."
+      },
+      {
+        "q": "¿Qué medicamento común puede hacer que manejar sea peligroso?",
+        "options": [
+          "Solo las drogas ilegales",
+          "Los antihistamínicos y los remedios para el resfriado que causan somnolencia",
+          "Las vitaminas",
+          "Ninguno; los medicamentos siempre son seguros"
+        ],
+        "correct": 1,
+        "why": "Muchos medicamentos de venta libre causan somnolencia. Lee las etiquetas y pregúntale a un farmacéutico antes de manejar."
+      }
+    ],
+    "worked": {
+      "setup": "Alex, de 17 años, se tomó una cerveza en casa de un amigo hace dos horas, se siente completamente normal y quiere manejar de regreso a casa. Alex pesa unas 140 libras. Analiza la situación legal de Alex si un oficial lo detiene de camino a casa.",
+      "walkthrough": "Empieza con la ley para menores: como Alex es menor de 21, la pregunta no es si Alex está borracho; es si tiene alcohol detectable. Según la tabla del DPS, una cerveza en una persona de 140 libras puede producir un BAC de alrededor de 0.03, y el cuerpo elimina solo más o menos una bebida por hora, así que dos horas después todavía puede haber algo de alcohol detectable. Si un oficial detiene a Alex por cualquier motivo, huele alcohol y le pide una prueba de aliento, aplica el consentimiento implícito. Negarse significa una suspensión de 180 días. Si la prueba muestra cualquier cantidad detectable, eso significa una suspensión ALR de 60 días, más un cargo de DUI por parte de un menor: hasta $500, de 20 a 40 horas de servicio comunitario y un curso de concientización sobre el alcohol. Y \"sentirse normal\" es justamente lo primero que el alcohol le hace al juicio. La decisión que evita todo esto es la que se toma antes de la primera bebida: no tomes, o no manejes. Esta noche, Alex debería llamar a su papá o a su mamá para que pasen por él."
+    },
+    "miniScenario": {
+      "prompt": "Estás en una fiesta y quien te iba a llevar, un amigo de 19 años, ha estado tomando. Dice que solo se tomó \"un par\" y que está bien. Son las 11 p.m. ¿Qué haces?",
+      "options": [
+        "Súbete con él; parece estar bien y se sabe el camino.",
+        "No te subas con él. Llama a tu papá, a tu mamá o a otro adulto sobrio para que pase por ti, y trata de evitar que tu amigo maneje.",
+        "Maneja tú su carro aunque solo tengas permiso de aprendizaje."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "A los 19 años, cualquier cantidad detectable de alcohol hace que su manejo sea ilegal, y \"un par\" de bebidas afecta primero el juicio, que es justamente por lo que se siente bien. Subirte al carro con un conductor afectado por el alcohol es una de las formas más comunes en que mueren adolescentes en choques."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Un plan hecho con anticipación, como tu papá o tu mamá dispuestos a pasar por ti sin preguntas esa noche, es lo que hace que esto sea fácil. Ayudar a tu amigo a encontrar otra forma de llegar a casa también podría salvarle la vida."
+        },
+        "2": {
+          "good": false,
+          "body": "Un permiso de aprendizaje exige que a tu lado vaya un adulto con licencia de 21 años o más, y alguien de 19 años que ha estado tomando no cumple con eso. Estarías manejando ilegalmente de noche con un pasajero afectado por el alcohol. Mejor llama para que pasen por ti."
+        }
+      }
+    }
+  },
+  "1.14": {
+    "title": "Compartir el camino con todo tipo de usuarios de la vía",
+    "body": [
+      "El sistema de transporte vial no son solo carros. Lo compartes con peatones, ciclistas, motociclistas, camiones grandes y autobuses, trenes ligeros, maquinaria agrícola, personas a caballo, carretas tiradas por caballos, motonetas, vehículos eléctricos de vecindario, trabajadores viales y personal de emergencia. Algunos de ellos son usuarios vulnerables de la vía: personas que no tienen una carrocería de metal a su alrededor, como peatones, ciclistas, motociclistas, quienes andan en motoneta, jinetes y trabajadores viales. En un choque con un carro casi siempre pierden, así que la ley y el sentido común le ponen la carga del cuidado al conductor del vehículo más grande.",
+      "Según la ley de Texas, una bicicleta es un vehículo, y un ciclista tiene los mismos derechos y deberes que cualquier conductor, incluido obedecer los semáforos y las señales. Los ciclistas que van más lento que el tráfico deben circular lo más a la derecha que sea posible, pero pueden tomar el carril completo cuando rebasan, cuando se preparan para dar vuelta a la izquierda, cuando evitan peligros como escombros, carros estacionados o baches, o cuando el carril es demasiado angosto (menos de 14 pies) para que un carro y una bicicleta lo compartan lado a lado. Dales mucho espacio a los ciclistas cuando los rebases, y rebasa solo cuando puedas hacerlo con seguridad; varias ciudades de Texas exigen una distancia específica para rebasar. Los choques con bicicletas causados por conductores más comunes son dar vuelta a la izquierda frente a un ciclista que viene en sentido contrario, dar vuelta a la derecha atravesándose en el camino de un ciclista y arrancar desde una señal de alto sin ceder el paso. Antes de abrir tu puerta en la calle, revisa tu espejo para ver si vienen ciclistas, para no golpear a uno con la puerta (lo que en inglés se llama \"dooring\").",
+      "Los motociclistas también tienen todos los derechos de los demás conductores, y el manual del DPS (Departamento de Seguridad Pública de Texas) dice que tienen unas 35 veces más probabilidades que los ocupantes de un carro de morir en un choque. Los conductores muchas veces buscan carros y no ven las motocicletas, que son más pequeñas y cuya velocidad y distancia son más difíciles de calcular. El choque más común entre un carro y una motocicleta es un carro que da vuelta a la izquierda frente a una motocicleta que viene en sentido contrario. Siempre vuelve a mirar si vienen motocicletas antes de dar vuelta o cambiar de carril, dale a una motocicleta el ancho completo de un carril, nunca compartas un carril con una y deja de 4 a 6 segundos de distancia de seguimiento. Muchas veces las direccionales de las motocicletas no se apagan solas, así que espera hasta que el motociclista de verdad empiece a dar vuelta. En Texas, los motociclistas menores de 21 años deben usar casco.",
+      "Los camiones grandes y los autobuses no pueden frenar, dar vuelta ni ver como lo hacen los carros. Un carro a 55 mph puede detenerse en unos 240 pies, mientras que un tráiler (tractocamión) totalmente cargado puede necesitar más de 400 pies. Mantente fuera de sus No-Zonas a los lados y detrás de ellos, rebásalos rápido por la izquierda y vuelve a meterte a su carril solo cuando puedas ver todo el frente del camión en tu espejo retrovisor. Nunca te le metas enfrente a un camión, sobre todo antes de una salida o de un cierre de carril. Los camiones dan vueltas amplias a la derecha y pueden abrirse primero hacia la izquierda, dejando un hueco a la derecha; nunca intentes meterte en él. Baja tus luces altas cuando vayas detrás de un camión de noche, y deja más espacio cuando estés detenido detrás de uno en una pendiente.",
+      "En varias ciudades de Texas circulan trenes ligeros en la calle o junto a ella, y son mucho más silenciosos de lo que esperarías. No pueden frenar rápido ni desviarse. Nunca manejes, te detengas ni te estaciones sobre las vías, cruza solo en los cruces designados, obedece las barreras y las señales de los cruces, y nunca des vuelta frente a un tren que se acerca. Nunca le des la vuelta a las barreras bajadas, y recuerda que los trenes circulan en ambas direcciones.",
+      "Varios vehículos pequeños tienen sus propias reglas. Un vehículo eléctrico de vecindario (NEV, por sus siglas en inglés), que tiene una velocidad máxima de unas 35 mph, solo puede manejarse en calles con un límite señalizado de 45 mph o menos. Una motoneta motorizada (scooter con motor) solo puede usarse en calles con un límite señalizado de 35 mph o menos, y en caminos destinados a bicicletas. Los dispositivos eléctricos de movilidad personal asistida, como los Segway, pueden usarse en banquetas, ciclovías y, en casos limitados, en calles con límites de 30 mph o menos. Espera que todos estos vayan más lento que tú, y dales espacio.",
+      "Los caminos rurales de Texas suman animales y maquinaria. Una persona que monta a caballo o que conduce un vehículo de tracción animal en un camino tiene los mismos derechos y deberes que el conductor de un vehículo. Cuando te encuentres con uno, baja la velocidad con anticipación, rebasa despacio y con mucho espacio, y no toques el claxon ni aceleres el motor, porque eso puede asustar al animal. Los tractores agrícolas, las cosechadoras y la maquinaria vial pueden llevar el emblema naranja y rojo de vehículo de movimiento lento, circular a 25 mph o menos y ser más anchos que el carril. Ten paciencia, y rebasa solo donde el camino esté despejado y sea legal hacerlo.",
+      "Los peatones son los usuarios más vulnerables de todos. Los peatones deben usar las banquetas cuando las haya, caminar de frente al tráfico por el lado izquierdo del camino cuando no haya banqueta y ceder el paso a los vehículos cuando crucen fuera de un cruce peatonal. Pero tu deber de no atropellar a un peatón nunca desaparece. Fíjate en los niños, los adultos mayores, las personas en silla de ruedas y las personas con bastón blanco o animal de asistencia. Nunca rebases a un vehículo que se detuvo en un cruce peatonal, y ten mucho cuidado en los estacionamientos, cerca de escuelas y parques, y de noche.",
+      "La cooperación va en ambos sentidos. Deja claras tus intenciones con señales anticipadas y una posición constante en el carril, haz contacto visual con peatones y ciclistas cuando puedas, y no supongas que te ven. Cuando alguien más comete un error, como un ciclista que no hace alto total en una señal de alto o un peatón que se baja de la banqueta, tu trabajo es evitar el choque, no demostrar quién tenía la razón. La ley exige que todo conductor tenga el debido cuidado para proteger a los demás usuarios de la vía, aunque ellos estén equivocados."
+    ],
+    "keyPoints": [
+      "Los usuarios vulnerables de la vía (peatones, ciclistas, motociclistas, quienes andan en motoneta o a caballo, trabajadores) no tienen una carrocería que los proteja; los conductores cargan con el deber de cuidado",
+      "Las bicicletas son vehículos; los ciclistas pueden tomar el carril completo para rebasar, dar vuelta a la izquierda, evitar peligros, o cuando el carril mide menos de 14 pies de ancho",
+      "Revisa si vienen ciclistas antes de abrir una puerta; nunca des vuelta atravesándote en el camino de un ciclista",
+      "Mira dos veces por motocicletas, dales un carril completo y 4–6 segundos; los motociclistas menores de 21 deben usar casco",
+      "Los camiones cargados necesitan más de 400 pies para detenerse desde 55 mph; mantente fuera de las No-Zonas y nunca te les metas enfrente",
+      "El tren ligero es silencioso y no puede desviarse; nunca te detengas sobre las vías ni le des la vuelta a las barreras",
+      "Los NEV, solo en calles con límite señalizado de 45 mph o menos; las motonetas motorizadas, solo en calles con límite señalizado de 35 mph o menos",
+      "Los jinetes y los vehículos de tracción animal tienen los derechos y deberes de un conductor; rebásalos despacio y sin hacer ruido"
+    ],
+    "quiz": [
+      {
+        "q": "Según la ley de Texas, una bicicleta es:",
+        "options": [
+          "Un juguete que debe quedarse en la banqueta",
+          "Un vehículo cuyo ciclista tiene los mismos derechos y deberes que los demás conductores",
+          "Permitida solo en ciclovías",
+          "Exenta de obedecer los semáforos"
+        ],
+        "correct": 1,
+        "why": "Un ciclista tiene los derechos y las responsabilidades del conductor de un vehículo, incluido obedecer las señales y los semáforos."
+      },
+      {
+        "q": "¿Cuándo puede un ciclista circular por el centro del carril?",
+        "options": [
+          "Nunca",
+          "Cuando rebasa, se prepara para dar vuelta a la izquierda, evita peligros o cuando el carril es demasiado angosto para compartirlo",
+          "Solo los fines de semana",
+          "Solo con escolta policial"
+        ],
+        "correct": 1,
+        "why": "Los ciclistas más lentos se mantienen a la derecha solo cuando el carril se puede compartir con seguridad lado a lado. Si no, pueden tomar el carril completo."
+      },
+      {
+        "q": "¿Cuál es el choque más común entre un carro y una motocicleta?",
+        "options": [
+          "Una motocicleta que choca por detrás a un carro",
+          "Un carro que da vuelta a la izquierda frente a una motocicleta que viene en sentido contrario",
+          "Dos motocicletas que chocan entre sí",
+          "Una motocicleta que le pega a un carro estacionado"
+        ],
+        "correct": 1,
+        "why": "Los conductores calculan mal la velocidad y la distancia de una motocicleta, o ni siquiera la ven. Mira dos veces antes de cada vuelta a la izquierda."
+      },
+      {
+        "q": "¿Cuánta distancia de seguimiento debes dejar detrás de una motocicleta?",
+        "options": [
+          "1 segundo",
+          "2 segundos",
+          "De 4 a 6 segundos",
+          "Ninguna; las motocicletas son lentas"
+        ],
+        "correct": 2,
+        "why": "Una motocicleta puede frenar rápido, y el motociclista puede necesitar espacio para reaccionar al camino. Deja por lo menos de 4 a 6 segundos."
+      },
+      {
+        "q": "¿Puede un carro compartir un carril lado a lado con una motocicleta?",
+        "options": [
+          "Sí, si el carril es ancho",
+          "No; una motocicleta tiene derecho al ancho completo del carril",
+          "Solo en autopistas",
+          "Solo con tráfico pesado"
+        ],
+        "correct": 1,
+        "why": "Los motociclistas necesitan todo el carril para maniobrar con seguridad. Nunca te metas junto a uno."
+      },
+      {
+        "q": "Un tráiler pone la direccional a la derecha y se abre hacia la izquierda, dejando un hueco a su derecha. Debes:",
+        "options": [
+          "Meterte en el hueco de la derecha",
+          "Esperar detrás de él; está dando una vuelta amplia a la derecha",
+          "Tocar el claxon y rebasarlo por la derecha",
+          "Rebasarlo rápido por la izquierda"
+        ],
+        "correct": 1,
+        "why": "Los camiones necesitan espacio extra para dar vuelta a la derecha. Un carro en ese hueco puede quedar aplastado cuando el camión termina la vuelta."
+      },
+      {
+        "q": "¿Cuánta distancia puede necesitar un tráiler totalmente cargado a 55 mph para detenerse?",
+        "options": [
+          "Unos 100 pies",
+          "Unos 200 pies",
+          "Más de 400 pies",
+          "La misma que un carro"
+        ],
+        "correct": 2,
+        "why": "El manual dice que un carro a 55 mph se detiene en unos 240 pies, pero un camión cargado puede necesitar más de 400 pies. Nunca te le metas enfrente a uno."
+      },
+      {
+        "q": "Un vehículo eléctrico de vecindario (NEV) puede manejarse en calles con un límite de velocidad señalizado de:",
+        "options": [
+          "Cualquier velocidad",
+          "45 mph o menos",
+          "55 mph o menos",
+          "70 mph o menos"
+        ],
+        "correct": 1,
+        "why": "Los NEV, con una velocidad máxima de unas 35 mph, están limitados a calles con un límite señalizado de 45 mph o menos."
+      },
+      {
+        "q": "Una motoneta motorizada puede usarse en calles con un límite señalizado de:",
+        "options": [
+          "35 mph o menos",
+          "45 mph o menos",
+          "55 mph o menos",
+          "Cualquier velocidad"
+        ],
+        "correct": 0,
+        "why": "Las motonetas motorizadas están limitadas a calles con un límite señalizado de 35 mph o menos, además de los caminos destinados a bicicletas."
+      },
+      {
+        "q": "Vas detrás de una persona que monta a caballo en un camino rural. Debes:",
+        "options": [
+          "Tocar el claxon para que el jinete sepa que estás ahí",
+          "Bajar la velocidad, rebasar despacio con mucho espacio y evitar tocar el claxon o acelerar el motor",
+          "Rebasar rápido para pasar pronto",
+          "Seguirlo de cerca hasta que el jinete se salga del camino"
+        ],
+        "correct": 1,
+        "why": "En el camino, los jinetes tienen los derechos y deberes de un conductor, y un caballo asustado es un peligro para todos."
+      },
+      {
+        "q": "Antes de abrir la puerta de tu carro en una calle de la ciudad, debes:",
+        "options": [
+          "Abrirla rápido",
+          "Revisar tu espejo y voltear hacia atrás para ver si vienen ciclistas o tráfico",
+          "Tocar el claxon primero",
+          "Prender las luces intermitentes"
+        ],
+        "correct": 1,
+        "why": "Una puerta que se abre en el camino de un ciclista, lo que en inglés se llama \"dooring\", puede lanzar al ciclista hacia el tráfico."
+      },
+      {
+        "q": "En Texas, los motociclistas deben usar casco si:",
+        "options": [
+          "Son menores de 21 años",
+          "Son mayores de 65 años",
+          "Circulan de noche",
+          "Llevan un pasajero"
+        ],
+        "correct": 0,
+        "why": "Texas exige casco a los motociclistas y pasajeros de motocicleta menores de 21 años."
+      }
+    ],
+    "worked": {
+      "setup": "Vas manejando por una calle de dos carriles en la ciudad con un límite señalizado de 35 mph. Adelante, un ciclista va cerca de la orilla derecha, hay un camión de reparto estacionado justo delante del ciclista y se acerca un carro en sentido contrario. Quieres dar vuelta a la derecha en la siguiente esquina, unos 150 pies después del camión. Planea los próximos segundos.",
+      "walkthrough": "Primero predice el siguiente movimiento del ciclista. El camión estacionado es un peligro en su camino, así que lo más probable es que se mueva a la izquierda, hacia el carril, para rodearlo, y la ley se lo permite. Con un carro en sentido contrario, no puedes darle suficiente espacio al ciclista moviéndote a la izquierda, así que suelta un poco el acelerador y quédate detrás del ciclista en lugar de intentar meterte para rebasarlo. Cuando el camión y el carro en sentido contrario ya hayan quedado atrás, revisa tu espejo y rebasa solo si puedes darle mucho espacio al ciclista y terminar mucho antes de tu vuelta. Si no, quédate detrás. Para tu vuelta a la derecha, pon la direccional por lo menos 100 pies antes de la esquina, revisa tu espejo y tu punto ciego derecho para ubicar al ciclista, y acércate a la banqueta detrás de él en lugar de dar vuelta atravesándote en su camino. El costo de esperar son unos segundos. El costo de cerrarle el paso al dar vuelta a la derecha (lo que en inglés se llama \"right hook\") es un ciclista debajo de tu carro."
+    },
+    "miniScenario": {
+      "prompt": "Estás esperando para dar vuelta a la izquierda con la luz verde. El carril en sentido contrario se ve vacío, excepto por un solo faro a lo lejos que parece moverse despacio. Tu amigo te dice: \"Ándale, te da tiempo\". ¿Qué haces?",
+      "options": [
+        "Arranca de inmediato; es solo un faro.",
+        "Vuelve a mirar. Un solo faro podría ser una motocicleta que va más rápido de lo que parece, así que espera hasta estar seguro de su velocidad y su distancia.",
+        "Hazle cambio de luces para indicarle al vehículo que se detenga."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Un solo faro muchas veces es una motocicleta, y los conductores suelen subestimar la velocidad de una motocicleta porque es muy pequeña. Dar vuelta a la izquierda frente a una motocicleta es el choque más común entre un carro y una motocicleta."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Mira dos veces, sobre todo antes de dar vuelta a la izquierda. Esperar unos segundos hasta estar seguro es la forma de evitar el tipo de choque que mata a más motociclistas."
+        },
+        "2": {
+          "good": false,
+          "body": "Hacer cambio de luces no te da el derecho de paso, y el motociclista podría interpretarlo como una señal de que estás a punto de dar vuelta. Cede el paso al tráfico en sentido contrario hasta que sea claramente seguro."
+        }
+      }
+    }
+  },
+  "1.15": {
+    "title": "Cooperar en el camino: cinturones, carga, choques y paradas de tránsito",
+    "body": [
+      "Un conductor defensivo se protege a sí mismo y a los demás de situaciones peligrosas e inesperadas. El manual del DPS (Departamento de Seguridad Pública de Texas) describe cuatro hábitos: mantente alerta y mueve los ojos constantemente, busca los puntos problemáticos que se estén formando a tu alrededor, ten un plan de acción y recuerda que la ley exige que los conductores se protejan unos a otros de sus propios errores. El DPS también enumera las claves para manejar con seguridad: buena visión, obedecer las leyes de tránsito, el cuidado adecuado de tu vehículo, la cortesía (la seguridad va antes que el derecho de paso), señalizar correctamente y estar en condiciones de manejar, es decir, dejar que otra persona maneje si no estás alerta física o mentalmente.",
+      "El cinturón de seguridad es la forma más eficaz de sobrevivir a un choque. La ley de Texas exige que el conductor y todos los pasajeros, de cualquier edad y en cualquier asiento, vayan abrochados si el asiento tiene cinturón, ya sea en carros, camionetas pickup o SUV. Los niños menores de 8 años deben viajar en un asiento de seguridad infantil o un asiento elevador aprobado por el gobierno federal, a menos que midan por lo menos 4 pies 9 pulgadas. Tus probabilidades de morir son unas cinco veces mayores si sales expulsado del vehículo. A un conductor se le puede multar con $25 a $50 por no usar el cinturón, con $100 a $200 por cada pasajero menor de 17 años sin cinturón y con $25 a $250 por un niño menor de 8 años que no vaya bien asegurado. Como conductor, te toca asegurarte de que todos estén abrochados antes de arrancar.",
+      "La caja de una pickup no es un asiento. Es una infracción manejar una pickup o un camión de plataforma, o remolcar un tráiler de plataforma abierta, con un menor de 18 años viajando en la caja, y la multa es de $25 a $200. Hay defensas muy limitadas, como un desfile, una emergencia, trasladar a trabajadores agrícolas entre campos por caminos farm-to-market o caminos del condado, un paseo en carreta de heno (hayride) con permiso, o cuando el camión es el único vehículo de la familia. Tampoco puedes remolcar un bote o una moto acuática con alguien menor de 18 años a bordo.",
+      "Todo lo que lleves debe quedarse dentro o encima de tu vehículo. Una carga de material suelto como tierra, arena, grava, mantillo o desechos de jardín debe ir encerrada por los lados y la compuerta trasera de la caja y cubierta con una lona bien sujeta, para que nada pueda volarse ni caerse al camino. Cuando remolques un tráiler con un carro o una camioneta ligera, unas cadenas de seguridad deben conectar el tráiler con el vehículo que lo remolca para que no se pueda soltar. Si un vehículo remolca a otro con una cadena, cuerda o cable, la conexión no puede medir más de 15 pies y debe llevar una bandera blanca de por lo menos 12 pulgadas por lado. La carga suelta dentro del carro también es peligrosa: en un frenón, una bolsa o una botella de agua suelta se convierte en un proyectil, y una botella puede rodar debajo del pedal del freno.",
+      "El monóxido de carbono (CO) es un gas incoloro, inodoro y mortal que está presente en el escape de todo motor de gasolina. Nunca dejes el motor encendido en una cochera cerrada, nunca te quedes sentado en un carro estacionado con el motor encendido y las ventanas cerradas dentro de un espacio cerrado, y manda arreglar de inmediato un mofle o un sistema de escape dañado. Si la nieve o el lodo tapan tu tubo de escape, destápalo antes de encender el motor. Los síntomas de intoxicación por monóxido de carbono incluyen dolor de cabeza, mareo, náuseas, debilidad y somnolencia. Si alguien los presenta, llévalo al aire libre y llama al 911.",
+      "La conducción agresiva ocurre cuando un conductor se enoja y deja de seguir las reglas: se pega demasiado al carro de adelante, se mete de golpe, acelera para bloquear a alguien, frena de golpe a propósito frente a otro o hace gestos obscenos. En su peor forma, la furia al volante (road rage), los conductores intentan a propósito provocar o lastimar a otros. Para evitarla, date tiempo extra para tu viaje, recuerda que los embotellamientos son temporales, toca el claxon brevemente en lugar de dejarlo presionado, pon la direccional y cambia de carril solo cuando sea seguro, y nunca bajes ni subas la velocidad para impedir que alguien te rebase o se incorpore. Si otro conductor se pone agresivo contigo, no hagas contacto visual ni le respondas, dale espacio y, si te sientes amenazado, maneja a un lugar concurrido y bien iluminado o a una estación de policía y llama al 911.",
+      "Si te ves involucrado en un choque, la ley de Texas establece tus deberes. Detente de inmediato en el lugar o lo más cerca posible, sin bloquear el tráfico más de lo necesario. Si alguien resulta herido o muerto, debes quedarte, dar tu nombre, tu dirección, el número de registro del vehículo y tu compañía de seguros, mostrar tu licencia si te la piden y dar ayuda razonable a cualquier persona herida, lo que incluye organizar su traslado con un médico o a un hospital si es evidente que necesita atención o si la persona herida lo pide. Abandonar la escena de un choque en el que alguien resulta herido o muerto es un delito serio, castigado con años de prisión. Si nadie está herido y los carros se pueden manejar, muévelos fuera de los carriles principales a un lugar seguro cercano antes de intercambiar información. Llama a la policía cuando alguien esté herido o muerto, cuando los carros no se puedan mover, cuando un conductor abandone la escena o cuando sospeches que un conductor está intoxicado. Si le pegas a un vehículo sin nadie adentro, busca al dueño o deja una nota con tu nombre, tu dirección y una explicación.",
+      "Texas tiene una ley del Buen Samaritano (Código de Prácticas y Remedios Civiles §74.151): una persona que da atención de emergencia de buena fe en el lugar de una emergencia por lo general no es responsable por daños civiles, a menos que actúe con negligencia intencional o temeraria. Eso protege a los testigos que ayudan. La ayuda básica significa llamar al 911 con una ubicación clara, no mover a una persona herida a menos que esté en peligro inmediato, como un incendio, detener un sangrado grave con presión firme usando un trapo limpio y mantener a la persona calmada y cómoda hasta que llegue la ayuda. No supongas que alguien no está herido solo porque lo dice.",
+      "Si un oficial de policía te detiene, el manual del DPS recomienda estos pasos: baja la velocidad y oríllate a la derecha con seguridad, lo más lejos del tráfico que puedas; pon el carro en estacionar (park), pon el freno de mano, apaga el motor y prende las luces intermitentes; de noche, prende la luz interior; baja tu ventanilla, mantén ambas manos sobre el volante y quédate en el carro a menos que el oficial te pida que te bajes; dile al oficial si hay un arma en el carro; y dile al oficial dónde están tu licencia y tu seguro antes de buscarlos. Los pasajeros también deben quedarse en el carro. Si no estás seguro de que el vehículo sea una patrulla de verdad, prende las luces intermitentes, maneja despacio a un lugar público bien iluminado, y puedes llamar al 911 para confirmarlo.",
+      "Debes mostrar tu licencia de conducir cuando un oficial te la pida. No tienes que contestar otras preguntas, aunque explicar una emergencia puede ayudarte. Si te arrestan legalmente, debes dar tu nombre, tu dirección y tu fecha de nacimiento. Darle un nombre falso o ficticio a un oficial que te arrestó o detuvo legalmente es el delito de no identificarse (failure to identify), también llamado delito por identificación falsa. Huir de un oficial es evadir el arresto, un delito serio que además trae una suspensión de la licencia. Puedes decir que no cuando te pidan permiso para revisar tu carro, pero un oficial con causa probable puede revisarlo de todos modos, y nunca debes resistirte físicamente. No discutas una multa a la orilla del camino: firmar una citación no es admitir culpabilidad, solo es una promesa de responder ante el tribunal, donde puedes impugnarla. Si crees que un oficial actuó de manera indebida, anota su nombre y su número de placa y después presenta una queja ante su agencia."
+    ],
+    "keyPoints": [
+      "Manejo defensivo: mantente alerta, busca puntos problemáticos, ten un plan y protege a los demás de sus errores",
+      "Claves del DPS para manejar con seguridad: buena visión, obedecer las leyes, cuidar el vehículo, cortesía, señalizar correctamente, estar en condiciones de manejar",
+      "Todos abrochados en todos los asientos; los niños menores de 8 años, en asiento de seguridad infantil, a menos que midan por lo menos 4 pies 9 pulgadas",
+      "Nadie menor de 18 años en la caja abierta de una pickup, salvo excepciones muy limitadas",
+      "Cubre las cargas sueltas, usa cadenas de seguridad en los tráileres y mantén las conexiones de remolque de no más de 15 pies",
+      "El monóxido de carbono es inodoro y mortal: nunca dejes el motor encendido en un espacio cerrado",
+      "Después de un choque: detente, da tu información y ayuda a los heridos; la ley del Buen Samaritano protege a quien ayuda de buena fe",
+      "Parada de tránsito: oríllate a la derecha, apaga el motor, manos en el volante, luz interior de noche; nunca des un nombre falso ni huyas"
+    ],
+    "quiz": [
+      {
+        "q": "¿Cuál de estos es uno de los cuatro hábitos de un conductor defensivo según el manual del DPS?",
+        "options": [
+          "Manejar siempre en el carril izquierdo",
+          "Tener un plan de acción",
+          "Seguir de cerca al de adelante para que el tráfico avance",
+          "Usar las luces altas todo el tiempo"
+        ],
+        "correct": 1,
+        "why": "Un conductor defensivo se mantiene alerta, busca puntos problemáticos, tiene un plan de acción y protege a los demás de sus errores."
+      },
+      {
+        "q": "En Texas, ¿quién debe usar cinturón de seguridad?",
+        "options": [
+          "Solo el conductor",
+          "Solo quienes van en los asientos delanteros",
+          "El conductor y todos los pasajeros que vayan en un asiento con cinturón",
+          "Solo las personas menores de 18 años"
+        ],
+        "correct": 2,
+        "why": "La ley de Texas exige que el conductor y todos los pasajeros, en cada asiento que tenga cinturón, se lo abrochen."
+      },
+      {
+        "q": "Un niño debe viajar en un asiento de seguridad infantil si:",
+        "options": [
+          "Es menor de 8 años, a menos que mida por lo menos 4 pies 9 pulgadas",
+          "Es menor de 12 años",
+          "Solo si es menor de 5 años",
+          "Pesa menos de 100 libras, sin importar su edad"
+        ],
+        "correct": 0,
+        "why": "Los niños menores de 8 años deben ir en un asiento de seguridad infantil aprobado por el gobierno federal, a menos que midan 4 pies 9 pulgadas o más."
+      },
+      {
+        "q": "Como conductor, llevas a un pasajero de 15 años que se niega a abrocharse el cinturón. ¿A quién le pueden poner una multa?",
+        "options": [
+          "Solo al pasajero",
+          "A ti, el conductor: de $100 a $200",
+          "A nadie",
+          "Solo a los papás del pasajero"
+        ],
+        "correct": 1,
+        "why": "Al conductor se le multa con $100 a $200 por cada pasajero menor de 17 años sin cinturón."
+      },
+      {
+        "q": "¿Pueden tus amigos de 16 años ir en la caja abierta de tu pickup a una fiesta?",
+        "options": [
+          "Sí, si manejas despacio",
+          "No; es una infracción manejar con alguien menor de 18 años en una caja abierta, salvo excepciones muy limitadas",
+          "Sí, en calles secundarias",
+          "Sí, si se agarran bien"
+        ],
+        "correct": 1,
+        "why": "Llevar a un menor de 18 años en la caja abierta de una pickup es una infracción, a menos que aplique una defensa muy limitada, como un desfile o una emergencia."
+      },
+      {
+        "q": "Cuando remolcas un tráiler con un carro o una camioneta ligera en Texas, debes:",
+        "options": [
+          "Usar cadenas de seguridad entre el tráiler y el vehículo que lo remolca",
+          "Manejar solo de noche",
+          "Usar una cuerda de no más de 30 pies",
+          "Llevar a un pasajero en el tráiler"
+        ],
+        "correct": 0,
+        "why": "Las cadenas de seguridad mantienen el tráiler sujeto si falla el enganche."
+      },
+      {
+        "q": "¿Qué es cierto sobre el monóxido de carbono?",
+        "options": [
+          "Huele a gasolina",
+          "Es incoloro e inodoro, así que no puedes detectarlo por ti mismo",
+          "No hace daño ni al aire libre ni en espacios cerrados",
+          "Solo lo producen los motores diésel"
+        ],
+        "correct": 1,
+        "why": "El CO no se puede ver ni oler. Nunca dejes un motor encendido en un espacio cerrado, y arregla de inmediato las fugas del sistema de escape."
+      },
+      {
+        "q": "Otro conductor se te pega demasiado y te hace gestos de enojo. La mejor respuesta es:",
+        "options": [
+          "Frenarle de golpe a propósito",
+          "Hacerle gestos también",
+          "Evitar el contacto visual, dejar que te rebase y, si te sientes amenazado, manejar a un lugar público y llamar al 911",
+          "Acelerar para alejarte"
+        ],
+        "correct": 2,
+        "why": "No te enganches con un conductor agresivo. Dale espacio y pide ayuda si te sientes amenazado."
+      },
+      {
+        "q": "Tienes un choque y alguien está herido. ¿Qué es obligatorio?",
+        "options": [
+          "Irte y llamar a tu aseguradora más tarde",
+          "Detenerte, dar tu información y dar ayuda razonable a los heridos",
+          "Subir de inmediato a la persona herida a tu carro",
+          "Esperar a que llegue un abogado antes de hablar con nadie"
+        ],
+        "correct": 1,
+        "why": "Los conductores involucrados en un choque con heridos deben detenerse, compartir su información y dar ayuda razonable. Abandonar la escena puede significar años de prisión."
+      },
+      {
+        "q": "¿Qué hace la ley del Buen Samaritano de Texas?",
+        "options": [
+          "Obliga a todos los testigos a dar primeros auxilios",
+          "Protege de responsabilidad civil a las personas que dan atención de emergencia de buena fe, a menos que actúen con negligencia intencional o temeraria",
+          "Permite que los testigos dirijan el tráfico",
+          "Les paga a las personas que ayudan en los choques"
+        ],
+        "correct": 1,
+        "why": "El Código de Prácticas y Remedios Civiles §74.151 protege a quienes ayudan de buena fe, para que la gente no tenga miedo de ayudar."
+      },
+      {
+        "q": "Cuando la policía te detiene de noche, ¿qué paso recomienda el DPS?",
+        "options": [
+          "Bajarte y caminar hacia la patrulla",
+          "Prender la luz interior y mantener las manos sobre el volante",
+          "Buscar en la guantera antes de que llegue el oficial",
+          "Dejar el motor encendido"
+        ],
+        "correct": 1,
+        "why": "Luz interior prendida, motor apagado, manos visibles sobre el volante, y avísale al oficial antes de buscar tus documentos."
+      },
+      {
+        "q": "Darle un nombre falso a un oficial que te arrestó o detuvo legalmente es:",
+        "options": [
+          "Legal si eres menor de 18 años",
+          "El delito de no identificarse (el delito por identificación falsa)",
+          "Permitido si no traes tu licencia",
+          "Solo motivo de una advertencia"
+        ],
+        "correct": 1,
+        "why": "Darle un nombre falso o ficticio a un oficial que te arrestó o detuvo legalmente es un delito."
+      }
+    ],
+    "worked": {
+      "setup": "Al atardecer, en un camino de dos carriles, el carro que va delante de ti golpea a un ciclista y sigue de largo. El ciclista está tirado en el acotamiento, se mueve y le sangra el brazo. Tienes licencia provisional y llevas a un amigo en el carro. Explica paso a paso lo que haces.",
+      "walkthrough": "Primero, protege la escena y protégete a ti: oríllate en el acotamiento bastante más adelante del ciclista, prende las luces intermitentes y revisa el tráfico antes de bajarte. Tú no estuviste involucrado en el choque, así que los deberes que la ley le impone al conductor involucrado (los que incumplió quien se dio a la fuga) no recaen en ti, pero puedes ayudar. Llama al 911 y da la ubicación exacta, usando un marcador de milla, una calle transversal o el mapa de tu teléfono, y describe el carro que se fue, incluidos el color, el modelo, la dirección en que iba y la placa si tu amigo la vio. No muevas al ciclista a menos que esté en peligro inmediato por el tráfico; mantenlo quieto y calmado. Detén el sangrado presionando con firmeza el brazo con el trapo más limpio que tengas. La ley del Buen Samaritano te protege mientras ayudas de buena fe. Quédate hasta que lleguen la policía y los servicios médicos de emergencia (EMS), y luego da tu declaración. El trabajo de tu amigo es vigilar el tráfico y hacerles señas a los que vienen a ayudar. Ser un buen miembro del sistema de transporte vial significa saber qué hacer cuando alguien más le falla."
+    },
+    "miniScenario": {
+      "prompt": "Un oficial te detiene por una calavera (luz trasera) rota. Tu licencia está en tu mochila, en el asiento de atrás. ¿Qué haces?",
+      "options": [
+        "Estírate hacia el asiento de atrás para agarrar la mochila mientras el oficial se acerca.",
+        "Quédate quieto con las manos en el volante, dile al oficial que la licencia está en la mochila en el asiento de atrás y espera sus indicaciones antes de alcanzarla.",
+        "Bájate del carro con la mochila para ir al encuentro del oficial."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Estirarte hacia el asiento de atrás mientras un oficial se acerca se ve exactamente como si fueras a sacar un arma. Primero díselo al oficial y luego sigue sus indicaciones."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Mantén las manos visibles, explica dónde está la licencia y muévete solo cuando el oficial te lo diga. Así los dos están seguros y la parada dura menos."
+        },
+        "2": {
+          "good": false,
+          "body": "Bajarte del carro sin que te lo pidan puede verse como algo agresivo y te pone junto al tráfico en movimiento. Quédate en el carro a menos que el oficial te pida que te bajes."
+        }
+      }
+    }
+  },
+  "1.16": {
+    "title": "Repaso del Módulo 1 — parte 2",
+    "exam": [
+      {
+        "q": "El código de restricción B en un permiso de aprendizaje significa:",
+        "options": [
+          "Se requieren anteojos correctivos",
+          "Un conductor con licencia de 21 años o más debe ir en el asiento delantero",
+          "Solo puede manejar de día",
+          "Solo transmisión automática"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "El seguro mínimo de responsabilidad civil en Texas es:",
+        "options": [
+          "30/60/25",
+          "15/30/5",
+          "50/100/50",
+          "No se requiere seguro"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "En una intersección no controlada, cede el paso a los vehículos:",
+        "options": [
+          "Que están a tu izquierda",
+          "Que ya están en la intersección o que se acercan por tu derecha",
+          "Que van más rápido que tú",
+          "Que van a dar vuelta a la izquierda"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "En un cruce de ferrocarril con luces intermitentes, detente:",
+        "options": [
+          "Sobre las vías",
+          "Entre 15 y 50 pies del riel más cercano",
+          "A 5 pies del riel más cercano",
+          "Solo si ves el tren"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Una señal en forma de pentágono significa:",
+        "options": [
+          "Cruce de ferrocarril más adelante",
+          "Zona escolar o cruce escolar",
+          "Prohibido rebasar",
+          "Ceda el paso"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Una doble línea central amarilla continua significa:",
+        "options": [
+          "Se permite rebasar en ambos sentidos",
+          "Prohibido rebasar en ambos sentidos",
+          "Carril para dar vuelta más adelante"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "¿Con cuánta anticipación como mínimo exige la ley de Texas que pongas la direccional antes de dar vuelta?",
+        "options": [
+          "50 pies",
+          "100 pies",
+          "300 pies"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "A menos que se indique otra cosa, el límite de velocidad en un distrito urbano de Texas es:",
+        "options": [
+          "25 mph",
+          "30 mph",
+          "35 mph",
+          "40 mph"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Baja las luces altas cuando un vehículo que viene de frente esté a menos de:",
+        "options": [
+          "200 pies",
+          "500 pies",
+          "1,000 pies"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Para un conductor menor de 21 años, la cantidad legal de alcohol al manejar es:",
+        "options": [
+          "Hasta 0.08",
+          "Hasta 0.02",
+          "Ninguna; cualquier cantidad detectable es un delito"
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Negarte a una prueba de aliento o de sangre después de un arresto por DWI (primera negativa) suspende tu licencia por:",
+        "options": [
+          "30 días",
+          "90 días",
+          "180 días",
+          "No hay suspensión"
+        ],
+        "correct": 2
+      },
+      {
+        "q": "Antes de dar vuelta a la izquierda, vuelve a mirar especialmente por:",
+        "options": [
+          "Motocicletas, que son difíciles de ver y cuya velocidad es difícil de calcular",
+          "Carros estacionados",
+          "Anuncios espectaculares"
+        ],
+        "correct": 0
+      },
+      {
+        "q": "Durante una parada de tránsito de noche debes:",
+        "options": [
+          "Bajarte y acercarte al oficial",
+          "Prender la luz interior y mantener las manos en el volante",
+          "Buscar tu licencia antes de que llegue el oficial"
+        ],
+        "correct": 1
+      },
+      {
+        "q": "Un niño menor de 8 años que mide menos de 4 pies 9 pulgadas debe ir:",
+        "options": [
+          "En el asiento delantero",
+          "En un asiento de seguridad infantil",
+          "En la caja de la camioneta",
+          "Solo con el cinturón de regazo"
         ],
         "correct": 1
       }
@@ -961,6 +3297,147 @@ window.APEX_CURRICULUM_ES = {
       }
     ]
   },
+  "2.5": {
+    "title": "Protección de los ocupantes — cinturones, bolsas de aire, asientos infantiles y carros calientes",
+    "body": [
+      "Antes de que el carro se mueva, el conductor es responsable de cada persona que va adentro. Esa responsabilidad empieza con los sistemas de retención. En un choque a 30 mph, una persona sin cinturón sigue moviéndose a 30 mph después de que el carro se detiene, hasta que algo — el tablero, el parabrisas, otro pasajero o el pavimento — la detiene. El cinturón de seguridad reparte esa fuerza en las partes más fuertes del cuerpo, la cadera y el pecho, y te mantiene en el asiento para que las bolsas de aire y las zonas de deformación hagan su trabajo. Salir expulsado del vehículo es de lo más mortal que puede pasar en un choque, y el cinturón lo evita casi por completo.",
+      "La ley de cinturones de Texas es sencilla. Según el Código de Transporte §545.413, toda persona de 15 años o más debe ir abrochada en cualquier asiento que tenga cinturón — adelante y atrás — o puede recibir una multa de $25 a $50. El conductor también es responsable de cada niño menor de 17 años que no vaya en un asiento infantil; dejar que uno de ellos vaya sin cinturón tiene una multa de $100 a $200. Con licencia provisional, eres tú quien recibe esa multa por tus hermanitos y amigos. Según el §545.414, nadie menor de 18 años puede viajar en la caja descubierta de una camioneta pickup o en un remolque de plataforma, salvo en unos pocos casos específicos como desfiles, trabajo agrícola o cuando es el único vehículo de la familia.",
+      "El cinturón solo funciona si queda bien puesto. La parte de la cadera va baja y ajustada sobre la cadera y la parte alta de los muslos, nunca sobre el estómago. La parte del hombro cruza a la mitad del pecho y la clavícula, lejos del cuello. Nunca pongas la parte del hombro detrás de la espalda o debajo del brazo, y nunca reclines mucho el asiento mientras el carro está en movimiento — en un choque puedes resbalarte por debajo del cinturón. Una persona por cinturón, siempre.",
+      "Las bolsas de aire son complementarias: están diseñadas para funcionar junto con el cinturón, no en lugar de él. Una bolsa de aire delantera se infla en una fracción de segundo a hasta unas 200 mph, y por eso importa tu posición. Siéntate con unas 10 pulgadas entre tu esternón y el centro del volante, mantén las manos en las 9 y las 3 (o en las 8 y las 4) para que la bolsa no te lance los brazos a la cara, y que los pasajeros no pongan los pies en el tablero. Los niños de 12 años o menos van más seguros en el asiento trasero, lejos de las bolsas de aire delanteras, y un asiento infantil orientado hacia atrás nunca debe ir frente a una bolsa de aire activa.",
+      "Los asientos de seguridad para niños los exige la ley y también la física. Según el Código de Transporte §545.412, un niño menor de 8 años debe viajar en un sistema de asiento de seguridad infantil usado según las instrucciones del fabricante, a menos que mida más de 4 pies 9 pulgadas. La multa es de $25 a $250. Un asiento elevador (booster) cuenta como sistema de asiento de seguridad infantil; levanta al niño para que el cinturón de adulto le quede bien. No usar asiento, usar el asiento equivocado o usar uno flojo que no se instaló según las instrucciones pone en riesgo al niño aunque sea un viaje corto a la tienda.",
+      "Los expertos en seguridad recomiendan cuatro etapas. Los bebés y niños pequeños viajan orientados hacia atrás el mayor tiempo posible, hasta llegar al límite máximo de estatura o peso de su asiento. Luego, un asiento orientado hacia adelante con arnés. Después, un asiento elevador que posiciona el cinturón hasta que el cinturón de adulto quede bien, lo cual suele pasar alrededor de los 4 pies 9 pulgadas y entre los 8 y 12 años. Por último, solo el cinturón de adulto, en el asiento trasero hasta los 13 años. La mayoría de los asientos infantiles están mal instalados de alguna forma, así que vale la pena pedir ayuda gratis: el programa Safe Riders del Departamento Estatal de Servicios de Salud de Texas y muchos departamentos de bomberos y hospitales ofrecen revisiones gratuitas con técnicos certificados.",
+      "La última parte de la protección de los ocupantes pasa después de estacionarte. Los niños que se quedan dentro de un vehículo pueden morir de golpe de calor aun en un día templado, y Texas ha tenido más de estas muertes que cualquier otro estado desde que empezó el registro nacional en 1998. Un carro cerrado se calienta rápido — la mayor parte del aumento de temperatura pasa en los primeros 10 minutos — y el cuerpo de un niño se calienta de tres a cinco veces más rápido que el de un adulto. Dejar la ventana un poco abierta no ayuda. Más de la mitad de estas muertes pasan porque a quien cuidaba al niño simplemente se le olvidó que iba en el carro, casi siempre después de un cambio de rutina; muchas otras pasan cuando un niño se mete a jugar en un carro sin seguro.",
+      "La ley de Texas respalda esto. Según el Código Penal §22.10, es delito dejar a sabiendas a un niño menor de 7 años en un vehículo por más de cinco minutos sin una persona de 14 años o más con él, y si el niño sufre daño pueden aplicarse cargos mucho más graves. Los hábitos previenen tragedias: revisa el asiento trasero cada vez que cierres el carro, pon tu teléfono o tu mochila en el asiento de atrás junto al niño para que tengas que abrir esa puerta, pide a la guardería que te llame si un niño no llega, y siempre cierra tu carro con seguro y guarda las llaves lejos de los niños. Si ves a un niño solo en un carro caliente, llama al 911 de inmediato. La ley de Texas (Código de Práctica y Recursos Civiles §92A.002) protege a la persona que rompe un vidrio para rescatar de un daño inminente a un niño menor de 7 años u otra persona vulnerable, siempre que primero llame al 911, no use más fuerza de la necesaria y se quede con la persona hasta que llegue ayuda.",
+      "Las mascotas y los objetos sueltos también son parte del panorama. En un frenón, un teléfono, una botella de agua o una mochila suelta se convierte en proyectil, y un perro sin sujetar puede lastimarse y lastimar a quienes van adelante. Antes de cada viaje, la lista de revisión previa de este módulo termina con una pregunta más: ¿todos van bien abrochados, cada niño va en el asiento correcto y hay algo suelto que pueda salir volando hacia adelante? Solo entonces se mueve el carro. Cuando te estacionas, la lista se hace al revés: todos fuera, asiento trasero revisado, carro cerrado con seguro."
+    ],
+    "keyPoints": [
+      "Toda persona de 15+ debe ir abrochada en cualquier asiento (§545.413): $25–$50; el conductor paga $100–$200 por un menor de 17 sin cinturón",
+      "Nadie menor de 18 viaja en la caja descubierta de una pickup (§545.414), salvo excepciones específicas",
+      "Cinturón de cadera bajo sobre la cadera, el del hombro sobre el pecho y la clavícula — nunca detrás de la espalda",
+      "Siéntate a unas 10 pulgadas del volante; los niños de 12 o menos van en el asiento trasero",
+      "Un niño menor de 8 debe usar asiento de seguridad infantil a menos que mida más de 4'9\" (§545.412): multa de hasta $250",
+      "Etapas: orientado hacia atrás → hacia adelante con arnés → elevador → cinturón de adulto (asiento trasero hasta los 13)",
+      "Texas es el estado con más muertes de niños en carros calientes — revisa antes de cerrar, siempre",
+      "Dejar a un niño menor de 7 solo en un carro por más de 5 minutos es delito (Código Penal §22.10)"
+    ],
+    "quiz": [
+      {
+        "q": "Tienes 16 años y llevas a tu hermano de 12, que no quiere abrocharse el cinturón en el asiento trasero. Según el Código de Transporte §545.413, ¿a quién pueden multar?",
+        "options": [
+          "A nadie — el cinturón en el asiento trasero es opcional en Texas",
+          "Solo a tu hermano, porque él es quien no lo trae puesto",
+          "A ti, el conductor, porque permitiste que un menor de 17 viajara sin cinturón",
+          "Solo a tus papás, porque son los dueños del carro"
+        ],
+        "correct": 2,
+        "why": "El conductor debe asegurarse de que cada menor de 17 años que no vaya en un asiento infantil lleve el cinturón. Esa infracción tiene una multa de $100 a $200."
+      },
+      {
+        "q": "Según la ley de Texas, un niño debe viajar en un sistema de asiento de seguridad infantil (incluido un elevador) hasta:",
+        "options": [
+          "Los 4 años",
+          "Los 8 años, a menos que mida más de 4 pies 9 pulgadas",
+          "Los 13 años",
+          "Que pese 40 libras"
+        ],
+        "correct": 1,
+        "why": "El §545.412 exige un sistema de asiento de seguridad infantil para niños menores de 8 años a menos que midan más de 4'9\", la estatura a la que el cinturón de adulto suele quedar bien."
+      },
+      {
+        "q": "¿Dónde debe ir la parte de la cadera del cinturón de seguridad?",
+        "options": [
+          "Sobre el estómago, arriba del ombligo",
+          "Baja y ajustada sobre la cadera y la parte alta de los muslos",
+          "Floja, para poder moverte libremente",
+          "Detrás de la espalda, con solo la parte de la cadera puesta"
+        ],
+        "correct": 1,
+        "why": "Los huesos de la cadera aguantan las fuerzas de un choque; el estómago no. Un cinturón sobre el estómago puede causar lesiones internas graves."
+      },
+      {
+        "q": "¿Por qué debes sentarte a unas 10 pulgadas del centro del volante?",
+        "options": [
+          "Para alcanzar el radio más fácilmente",
+          "Para que la bolsa de aire delantera tenga espacio de inflarse sin golpearte con toda su fuerza",
+          "Porque la ley de Texas fija un mínimo de 10 pulgadas",
+          "Para poder ver el velocímetro"
+        ],
+        "correct": 1,
+        "why": "Las bolsas de aire se inflan rapidísimo. Si te sientas demasiado cerca, quedas en la zona donde la bolsa todavía se está expandiendo y es más probable que te lastime."
+      },
+      {
+        "q": "¿Cuál de estas formas de usar un asiento infantil NUNCA es segura?",
+        "options": [
+          "Un asiento con arnés orientado hacia adelante en el asiento trasero",
+          "Un asiento elevador con el cinturón de cadera y hombro de adulto",
+          "Un asiento para bebé orientado hacia atrás en el asiento delantero frente a una bolsa de aire activa",
+          "Un asiento convertible orientado hacia atrás en el asiento trasero"
+        ],
+        "correct": 2,
+        "why": "Al inflarse, la bolsa de aire golpea la parte de atrás del asiento orientado hacia atrás justo donde está la cabeza del bebé. Esos asientos van en el asiento trasero."
+      },
+      {
+        "q": "Hace 82°F afuera. Piensas entrar a una tienda \"solo dos minutos\" y dejar a tu primo de 3 años en el carro con las ventanas un poco abiertas. ¿Qué es cierto?",
+        "options": [
+          "Es seguro porque no hace tanto calor y las ventanas están abiertas",
+          "Un carro cerrado se calienta rápido aun en días templados, abrir un poco las ventanas no ayuda, y un niño pequeño se sobrecalienta mucho más rápido que un adulto",
+          "Solo es peligroso arriba de 100°F",
+          "Es legal y seguro mientras el motor esté prendido"
+        ],
+        "correct": 1,
+        "why": "La mayor parte del aumento de temperatura de un carro pasa en los primeros 10 minutos, y los niños se calientan de tres a cinco veces más rápido que los adultos. Llévate al niño contigo."
+      },
+      {
+        "q": "¿Qué hábito ayuda más a no olvidar a un niño en el asiento trasero?",
+        "options": [
+          "Poner la música fuerte para mantenerte alerta",
+          "Poner tu teléfono o tu bolsa en el asiento trasero para que abras esa puerta cada vez que te estaciones",
+          "Estacionarte en la sombra",
+          "Dejar el aire acondicionado prendido"
+        ],
+        "correct": 1,
+        "why": "La mayoría de estas muertes pasan por un olvido. Un hábito que te obliga a abrir la puerta de atrás — revisa antes de cerrar — rompe el \"piloto automático\" que lo causa."
+      },
+      {
+        "q": "Ves a un niño pequeño solo en un carro cerrado en un estacionamiento caluroso y parece estar en peligro. Según la ley de Texas, ¿qué debes hacer primero?",
+        "options": [
+          "Esperar 30 minutos a que regrese el dueño",
+          "Llamar al 911; si el niño está en peligro inminente, puedes romper un vidrio para rescatarlo después de asegurarte de que se llamó al 911, y quedarte con él hasta que llegue ayuda",
+          "Dejar una nota en el parabrisas",
+          "Romper el vidrio de inmediato y llevar tú mismo al niño al hospital"
+        ],
+        "correct": 1,
+        "why": "El Código de Práctica y Recursos Civiles §92A.002 protege a quien rescata si primero se asegura de que se llamó al 911, usa solo la fuerza necesaria y se queda con el niño hasta que lleguen los socorristas."
+      }
+    ],
+    "worked": {
+      "setup": "Vas a llevar a tu vecinita de 6 años y a tu hermana de 14 a un partido de fútbol. Tu carro trae un asiento elevador en la cajuela. La vecina dice: \"Ya estoy grande, no uso elevador\", y se sube al asiento delantero. Mide unos 3 pies 10 pulgadas.",
+      "walkthrough": "Forma equivocada: la dejas ir adelante con el cinturón de adulto porque el partido empieza en diez minutos. A su estatura, el cinturón del hombro le cruza el cuello y el de la cadera le queda sobre el estómago, y va sentada justo frente a una bolsa de aire hecha para un adulto. Según el §545.412 te pueden multar, pero el costo real es la lesión que causa un cinturón mal ajustado aun en un choque moderado. Forma correcta: pon el elevador en el asiento trasero, abróchala ahí para que el cinturón del hombro le cruce el pecho y el de la cadera quede sobre la cadera, y revisa que tu hermana también lleve el cinturón — tiene menos de 17, así que su cinturón también es tu responsabilidad. Toma unos dos minutos."
+    },
+    "miniScenario": {
+      "prompt": "Llegas a casa después de dejar a tu mamá en el trabajo. Tu hermanito bebé se quedó dormido en su asiento atrás, y tú estás cansado. ¿Cuál es tu rutina antes de entrar a la casa?",
+      "options": [
+        "Agarrar tu teléfono del portavasos y meterte — él se va a despertar pronto.",
+        "Revisar el asiento trasero cada vez que te estaciones, meter a tu hermano contigo, y luego cerrar el carro con seguro.",
+        "Dejar el carro prendido con el aire acondicionado para que termine su siesta."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Así es exactamente como pasan la mayoría de las muertes en carros calientes: alguien cansado, un niño dormido, un cambio de rutina. Nunca dejes a un niño solo en un vehículo, ni por un minuto."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Revisa antes de cerrar, siempre, y mantén el carro con seguro para que los niños no se puedan meter solos después."
+        },
+        "2": {
+          "good": false,
+          "body": "Un carro prendido se puede apagar, el aire puede fallar y un niño puede mover la palanca de cambios. Según el Código Penal §22.10, dejar solo a un niño menor de 7 por más de cinco minutos es delito aunque el motor esté prendido."
+        }
+      }
+    }
+  },
   "2.4": {
     "title": "Examen del Módulo 2",
     "exam": [
@@ -1187,8 +3664,9 @@ window.APEX_CURRICULUM_ES = {
       "Ponle números reales. En pavimento seco, parar desde 30 mph toma como 110 pies en total. Desde 60 mph no son 220 pies — son como 300 pies, porque la porción de frenado más o menos se cuadruplicó mientras la velocidad solo se duplicó. Esta es la trampa detrás de 'tenía espacio de sobra'. El hueco que se sentía seguro a 35 mph en un vecindario de Houston no se le acerca a ser suficiente en un tramo de 65 mph de la I-45.",
       "Ahora ponlo mojado, porque en Texas pasa de seco a inundado en como diez minutos. El agua corta la fricción entre la llanta y la calle a más o menos la mitad. Tu distancia de reacción no cambia — esos 140 pies a 65 mph son los mismos mojado o seco, porque pasan antes del frenado. Pero la distancia de frenado más o menos se duplica. Así que tu distancia total de frenado a 65 mph salta de como 340 pies en seco a como 540 pies en mojado — más o menos campo y medio de fútbol americano.",
       "Los primeros diez o quince minutos de lluvia son los más peligrosos de todos. El aceite, la goma y el polvo han estado acumulándose en la calle desde la última lluvia, y una llovizna ligera flota todo eso en una película grasosa en vez de lavarlo. Los conductores de Texas se dejan agarrar por esto constantemente en los caminos de acceso y los pasos a desnivel alrededor de Dallas y Austin. La calle se ve apenas mojada y se comporta como si la hubieran enmantequillado.",
-      "De aquí viene la regla práctica: deja una distancia de seguimiento de al menos 3 segundos en pavimento seco, y estírala a 5 o más en lluvia. La mides escogiendo un punto fijo — la sombra de un paso a desnivel, un letrero — y contando cuánto tiempo después de que el carro de adelante lo pasa hasta que tú lo pasas. Fíjate que esto es un hueco de tiempo, no una distancia fija, que es justo lo correcto, porque un hueco de tiempo automáticamente crece en pies conforme vas más rápido.",
-      "Una pieza más de equipo que se malentiende: los frenos antibloqueo, o ABS. La gente asume que el ABS te detiene en menos distancia. Normalmente no — en algunas superficies sueltas hasta te detiene un poco más lejos. Lo que el ABS de verdad hace es evitar que tus llantas se traben y derrapen, lo que significa que todavía puedes dirigir mientras frenas fuerte. Así que el ABS no encoge las matemáticas que estás por trabajar. Te deja frenar al máximo y esquivar la cosa al mismo tiempo, en vez de arar directo hacia ella con las llantas trabadas."
+      "De aquí viene la regla práctica. El Manual del Conductor de Texas (DL-7) recomienda un intervalo de seguimiento de al menos 2 segundos a 30 mph o menos y de al menos 4 segundos arriba de 30 mph en buenas condiciones, y dice que 4 segundos es la mejor práctica para un conductor principiante. Estíralo más — 5 o 6 segundos o más — con lluvia, de noche o detrás de un camión grande. La mides escogiendo un punto fijo — la sombra de un paso a desnivel, un letrero — y contando cuánto tiempo después de que el carro de adelante lo pasa hasta que tú lo pasas. Fíjate que esto es un hueco de tiempo, no una distancia fija, que es justo lo correcto, porque un hueco de tiempo automáticamente crece en pies conforme vas más rápido.",
+      "Una pieza más de equipo que se malentiende: los frenos antibloqueo, o ABS. La gente asume que el ABS te detiene en menos distancia. Normalmente no — en algunas superficies sueltas hasta te detiene un poco más lejos. Lo que el ABS de verdad hace es evitar que tus llantas se traben y derrapen, lo que significa que todavía puedes dirigir mientras frenas fuerte. Así que el ABS no encoge las matemáticas que estás por trabajar. Te deja frenar al máximo y esquivar la cosa al mismo tiempo, en vez de arar directo hacia ella con las llantas trabadas.",
+      "Las zonas de trabajo son donde más importa la distancia para detenerse, y por eso Texas ahora exige que todo curso de educación vial enseñe seguridad en zonas de trabajo (Proyecto de Ley del Senado 1366, Código de Educación §1001.1102). El choque más común en una zona de trabajo es el choque por alcance: el tráfico de adelante se detiene de repente por un cambio de carril o un abanderado, y el conductor de atrás viene demasiado cerca y demasiado rápido. Las zonas de trabajo de Texas tienen decenas de miles de choques al año, y la mayoría de los muertos son conductores y pasajeros, no trabajadores. Aplica las matemáticas de este capítulo: baja al límite indicado para la zona antes del primer cono, porque reducir la velocidad encoge tu distancia de frenado al cuadrado; súmale segundos a tu intervalo de seguimiento; y guarda el teléfono para que tu distancia de reacción siga siendo corta. Las multas por infracciones de manejo se duplican cuando hay trabajadores presentes y letreros puestos (Código de Transporte §542.404)."
     ],
     "sceneDescription": "Vas en el carril derecho en una autopista mojada, a 65 mph. El carro de adelante frena fuerte. ¿Cuánto espacio de verdad necesitas para parar?",
     "sceneTag": "ESCENARIO 05",
@@ -1302,6 +3780,28 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "El ABS evita el bloqueo de la rueda para que conserves la dirección durante el frenado fuerte. No acorta significativamente la distancia de frenado y puede alargarla en superficies sueltas."
+      },
+      {
+        "q": "¿Cuál es el tipo de choque más común en una zona de trabajo en carretera?",
+        "options": [
+          "Choques de frente",
+          "Choques por alcance cuando el tráfico de adelante baja la velocidad o se detiene de repente",
+          "Volcaduras en curvas",
+          "Choques con carros estacionados"
+        ],
+        "correct": 1,
+        "why": "Los cambios de carril, los abanderados y las incorporaciones hacen que el tráfico se detenga de repente. Los conductores que van demasiado cerca o demasiado rápido no alcanzan a detenerse, y por eso importa tanto bajar la velocidad desde antes y aumentar la distancia de seguimiento."
+      },
+      {
+        "q": "Ves \"ROAD WORK AHEAD\" en una carretera de 70 mph. Según la física de la distancia para detenerse, lo mejor es:",
+        "options": [
+          "Seguir a 70 hasta ver trabajadores y luego frenar fuerte.",
+          "Bajar al límite indicado para la zona antes del primer cono y alargar tu intervalo de seguimiento.",
+          "Acelerar para cruzar la zona rápido.",
+          "Cambiarte de carril en el último cono."
+        ],
+        "correct": 1,
+        "why": "La distancia de frenado crece con el cuadrado de la velocidad, así que bajar la velocidad desde antes te da mucho más espacio para detenerte que frenar tarde. La distancia extra absorbe los frenones, y las multas se duplican cuando hay trabajadores presentes (§542.404)."
       }
     ]
   },
@@ -1913,7 +4413,8 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "El carril de aceleración en la rampa de entrada de una autopista de Texas no es un carril de \"métete despacio y reza\" — es una pista de despegue. Tu trabajo entre la rampa y la autopista es igualar la velocidad del tráfico en el carril derecho, lo que en la mayoría de las autopistas de TX significa llegar a 65–75 mph antes de que termine la línea punteada. Los conductores que se incorporan a 45 obligan a todos los de atrás a frenar en un camino de 70 mph, que es como empiezan los choques en cadena por detrás. Usa todo el largo del carril de aceleración: pon la direccional, escanea el hueco que quieres, acelera y deslízate. El patrón es direccional-luego-mirar-luego-irte, no mirar-luego-direccional-luego-rezar.",
       "Elegir el hueco importa más que los nervios. Quieres un hueco de como cuatro largos de carro a velocidad de autopista; más chico que eso y estás cerrándole el paso a alguien, más grande que eso y probablemente estás esperando demasiado y te estás quedando sin rampa. Ya en la autopista, el carril derecho es el más lento por convención de Texas y por el Código de Transporte §545.351, que fija los límites prima facie pero también te exige manejar a una velocidad \"razonable y prudente según las circunstancias\". Ir en el carril izquierdo por debajo del flujo del tráfico es grosero y, en la mayoría de las autopistas de TX, ilegal bajo el §545.051(b) (la regla de mantenerse a la derecha salvo para rebasar). Usa el carril izquierdo para rebasar, y luego regrésate.",
-      "Las salidas son donde los conductores adolescentes chocan más. El arreglo es simple: elige tu carril de salida con media milla de anticipación, no a 200 pies. Si te encuentras a dos carriles de la salida con el vértice (gore point) acercándose, mejor toma la siguiente salida — zigzaguear cruzando tres carriles a 65 mph para alcanzar una rampa de salida es como pasan las volcaduras de un solo vehículo. En cierres de carril (el embudo de conos naranjas), usa la incorporación en cremallera: quédate en tu carril hasta el punto de incorporación, luego alterna uno a uno con el carril de al lado. Incorporarte una milla antes no ayuda a nadie; solo acorta el carril abierto. Los texanos tratan la incorporación en cremallera como algo grosero, lo cual es un error — el TxDOT la respalda explícitamente."
+      "Las salidas son donde los conductores adolescentes chocan más. El arreglo es simple: elige tu carril de salida con media milla de anticipación, no a 200 pies. Si te encuentras a dos carriles de la salida con el vértice (gore point) acercándose, mejor toma la siguiente salida — zigzaguear cruzando tres carriles a 65 mph para alcanzar una rampa de salida es como pasan las volcaduras de un solo vehículo. En cierres de carril (el embudo de conos naranjas), usa la incorporación en cremallera: quédate en tu carril hasta el punto de incorporación, luego alterna uno a uno con el carril de al lado. Incorporarte una milla antes no ayuda a nadie; solo acorta el carril abierto. Los texanos tratan la incorporación en cremallera como algo grosero, lo cual es un error — el TxDOT la respalda explícitamente.",
+      "Salir de la autopista tiene sus propias reglas. Pon la direccional, pásate al carril de desaceleración y haz ahí la mayor parte de tu frenado — no en los carriles principales, donde el conductor de atrás espera que mantengas la velocidad. Luego revisa el velocímetro: después de millas a 70, 45 se siente como ir a vuelta de rueda, y los conductores entran seguido demasiado rápido a rampas de salida cerradas. Fíjate en la velocidad recomendada de la rampa. Si te pasas tu salida, sigue a la siguiente; nunca te detengas, te eches en reversa ni cruces el área de separación (el triángulo rayado entre la rampa y los carriles principales). Muchas autopistas de Texas tienen carreteras de servicio de un solo sentido, así que lee las flechas y los letreros antes de dar vuelta, y usa los carriles de vuelta en U de los entronques en vez de improvisar una vuelta cruzando el tráfico."
     ],
     "keyPoints": [
       "Carril de aceleración = iguala la velocidad de la autopista antes de que termine la línea punteada",
@@ -1955,6 +4456,39 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "El TxDOT respalda explícitamente la incorporación en cremallera: usa ambos carriles hasta el punto de incorporación, luego alterna. Acorta la fila y aprovecha toda la capacidad del camino. Incorporarte una milla antes solo acorta el carril abierto para todos."
+      },
+      {
+        "q": "Te das cuenta de que acabas de pasarte tu salida en una autopista de Texas. ¿Qué debes hacer?",
+        "options": [
+          "Detenerte en el acotamiento y echarte en reversa hasta la rampa.",
+          "Cruzar el área de separación rayada mientras todavía puedes.",
+          "Seguir hasta la siguiente salida y usar la carretera de servicio o un carril de vuelta en U para regresar.",
+          "Bajar a 30 mph en el carril derecho mientras decides."
+        ],
+        "correct": 2,
+        "why": "Echarte en reversa o cruzar el área de separación en una autopista invita a un choque a alta velocidad. Pasarte una salida te cuesta unos minutos; toma la siguiente y regresa."
+      },
+      {
+        "q": "¿Dónde debes hacer la mayor parte de tu frenado al salir de una autopista?",
+        "options": [
+          "En el carril principal, antes de que empiece la salida",
+          "En el carril de desaceleración o la rampa de salida",
+          "Solo después de llegar a la carretera de servicio",
+          "En cualquier lado — no importa"
+        ],
+        "correct": 1,
+        "why": "El tráfico de atrás espera que mantengas la velocidad en los carriles principales. Pásate primero al carril de desaceleración y luego frena, fijándote en la velocidad recomendada de la rampa."
+      },
+      {
+        "q": "Vas más despacio que el resto del tráfico en una autopista de varios carriles. Según el Código de Transporte §545.051(b), ¿qué carril debes usar?",
+        "options": [
+          "El carril izquierdo, para que los carros más rápidos rebasen por la derecha",
+          "El que quieras",
+          "El carril derecho disponible para el tráfico",
+          "El acotamiento"
+        ],
+        "correct": 2,
+        "why": "El §545.051(b) exige que el conductor que va más despacio que la velocidad normal del tráfico use el carril derecho disponible para el tráfico (o se mantenga lo más cerca posible de la orilla derecha). El carril izquierdo es para rebasar."
       }
     ]
   },
@@ -2165,11 +4699,13 @@ window.APEX_CURRICULUM_ES = {
       "Ahora la física que hace todo esto innegociable: la distancia de frenado. Un tráiler de 18 ruedas cargado que va a 60 mph necesita como 525 pies para parar en pavimento seco — casi el largo de dos campos de fútbol americano de punta a punta, y casi el doble de lo que tu carro necesita desde la misma velocidad. Esa distancia viene de la pura masa que los frenos tienen que pelear, más un retraso real en el sistema de frenos de aire entre el momento en que el conductor pisa el pedal y el momento en que los frenos de veras agarran. Con lluvia se estira aún más. El tráiler físicamente no puede parar como tú, sin importar qué tan hábil sea el conductor.",
       "Que es exactamente por qué meterte enfrente de un tráiler y frenar es una de las maniobras más mortales que hace un conductor nuevo. Cuando te clavas en el hueco que un tráiler dejó abierto enfrente de él y luego tocas tus frenos — por una salida, por una bajada de velocidad, por lo que sea — le has entregado al tráiler un problema que no puede resolver en el espacio disponible. Ese hueco no era camino desperdiciado ni el conductor del tráiler siendo lento. El conductor lo construyó a propósito como colchón de frenado, igual que tú deberías estar construyendo uno. Róbaselo y has quitado lo único que se interponía entre un viaje normal y tu carro debajo de un remolque.",
       "También hay viento y rocío que respetar, y agarran a la gente desprevenida la primera vez. Un tráiler que rebasa empuja una onda de presión por delante y, a velocidad, arrastra una estela de aire turbulento detrás que puede jalar a un carro chico hacia un lado — cuando rebasas o te rebasa un tráiler, agarra el volante un poco más firme y espera el empujón para que no te asuste y hagas un sobreviraje. Con lluvia fuerte, la pared de rocío que avientan las llantas de un tráiler puede cegarte por completo por un segundo o dos. Planea cualquier rebase para pasar el menor tiempo posible en esa agua, y nunca empieces un rebase que no estés seguro de poder terminar.",
-      "Une todo con la distancia de seguimiento, porque la distancia es lo que te compra tiempo para usar todo lo de arriba. Detrás de un tráiler, la regla estándar de los tres segundos no alcanza — date al menos cuatro segundos, tanto para mantenerte fuera de esa No-Zona trasera de 200 pies como para poder ver más allá del remolque y leer el tráfico de adelante. No puedes ver a través de un tráiler, así que la única forma de saber qué viene — luces de freno, escombros, un carril detenido — es dejar suficiente espacio para ver alrededor de sus orillas y reaccionar a tiempo.",
-      "La mentalidad que te mantiene seguro alrededor de los tráileres es la misma que mantiene seguros a los traileros alrededor de ti: asume que el otro vehículo no puede verte y no puede parar rápido, y dale espacio. Un trailero cargando 40 toneladas, más que casi nadie en el camino, está esperando que entiendas sus puntos ciegos y su distancia de frenado — su sustento y su conciencia dependen de no lastimar a nadie. Sal a su encuentro con espacio, paciencia y rebases limpios y decididos, y el vehículo más intimidante de la carretera se convierte en una de las cosas más predecibles que hay."
+      "Une todo con la distancia de seguimiento, porque la distancia es lo que te compra tiempo para usar todo lo de arriba. Detrás de un tráiler, nunca bajes del intervalo de 4 segundos del manual — date al menos cuatro segundos, y más a velocidad de carretera, tanto para mantenerte fuera de esa No-Zona trasera de 200 pies como para poder ver más allá del remolque y leer el tráfico de adelante. No puedes ver a través de un tráiler, así que la única forma de saber qué viene — luces de freno, escombros, un carril detenido — es dejar suficiente espacio para ver alrededor de sus orillas y reaccionar a tiempo.",
+      "La mentalidad que te mantiene seguro alrededor de los tráileres es la misma que mantiene seguros a los traileros alrededor de ti: asume que el otro vehículo no puede verte y no puede parar rápido, y dale espacio. Un trailero cargando 40 toneladas, más que casi nadie en el camino, está esperando que entiendas sus puntos ciegos y su distancia de frenado — su sustento y su conciencia dependen de no lastimar a nadie. Sal a su encuentro con espacio, paciencia y rebases limpios y decididos, y el vehículo más intimidante de la carretera se convierte en una de las cosas más predecibles que hay.",
+      "Las cargas de sobredimensión y sobrepeso merecen espacio extra, y el Código de Educación de Texas §1001.1092 exige que la educación vial las cubra. Son cargas con permiso que son más anchas, largas, altas o pesadas que los límites normales — aspas de turbinas eólicas, casas prefabricadas, equipo petrolero, maquinaria de construcción. Fíjate en las mantas de \"OVERSIZE LOAD\", banderas rojas o anaranjadas en las esquinas, luces ámbar intermitentes y vehículos escolta (piloto) que van adelante y atrás. Dales una distancia de seguimiento larga, porque frenan y dan vuelta todavía más despacio que un camión normal y pueden soltar escombros o correas. Rebasa solo donde puedas ver lejos hacia adelante y tengas espacio para pasar por completo — una carga de 100 pies puede tardar muchos segundos en rebasarse — y nunca te regreses al carril hasta que veas toda la carga en tu espejo retrovisor. Sigue las indicaciones de los conductores escolta, espera que la carga ocupe más de un carril en caminos angostos, puentes y vueltas, y oríllate a la derecha y baja la velocidad si una carga ancha que viene de frente necesita el espacio."
     ],
     "keyPoints": [
       "Un tráiler cargado pesa hasta 80,000 lbs — 20-30x tu carro",
+      "Cargas de sobredimensión/sobrepeso (§1001.1092): distancia de seguimiento extra, rebasa solo con una vista larga y despejada, sigue las indicaciones de los vehículos escolta",
       "Cuatro No-Zonas: ~20 pies al frente, hasta 200 pies atrás, ~2 carriles a la derecha, menos a la izquierda",
       "Si no puedes ver al conductor en su espejo lateral, él no puede verte",
       "Rebasa por la izquierda y rebasa con decisión — nunca te quedes junto a un remolque",
@@ -2256,6 +4792,28 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 2,
         "why": "Al menos cuatro segundos — suficiente para mantenerte fuera de la No-Zona trasera y para ver alrededor del remolque y leer el tráfico de adelante."
+      },
+      {
+        "q": "Adelante de ti en una carretera de dos carriles va un camión con una manta de \"OVERSIZE LOAD\" que lleva un aspa de turbina eólica, con un carro escolta detrás. ¿Cuál es la forma más segura de manejarlo?",
+        "options": [
+          "Rebasar en la primera línea amarilla discontinua, aunque la recta sea corta.",
+          "Mantener una distancia de seguimiento larga y rebasar solo donde puedas ver lejos y pasar la carga por completo.",
+          "Pegarte al carro escolta para rebasar a los dos de una vez.",
+          "Echarle las luces hasta que la carga se orille."
+        ],
+        "correct": 1,
+        "why": "Las cargas de sobredimensión son largas y lentas para frenar o dar vuelta. La educación vial debe cubrirlas según el Código de Educación §1001.1092: dales espacio extra y rebasa solo con una vista larga y despejada hacia adelante."
+      },
+      {
+        "q": "Un vehículo escolta que viene de frente, con luces ámbar intermitentes y un letrero de \"WIDE LOAD\", te indica que te hagas a un lado en un camino angosto. Debes:",
+        "options": [
+          "Ignorarlo — los escoltas no tienen autoridad sobre otros conductores.",
+          "Bajar la velocidad y orillarte a la derecha lo más que puedas con seguridad, deteniéndote si es necesario, hasta que pase la carga.",
+          "Acelerar para pasar la carga antes de que se angoste el camino.",
+          "Detenerte en medio de tu carril."
+        ],
+        "correct": 1,
+        "why": "Una carga ancha puede necesitar parte de tu carril. Bajar la velocidad, orillarte a la derecha y detenerte si es necesario le da el espacio que necesita y te mantiene fuera de su camino."
       }
     ],
     "worked": {
@@ -2291,7 +4849,7 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "Imagina a la persona en ese acotamiento. Un policía asomándose a la ventana de un carro detenido. Un operador de grúa enganchando un choque. Un trabajador del TxDOT poniendo conos. Están parados a unos pies de un carril donde el tráfico va a 65, 70, a veces 80 millas por hora, y un carro a esa velocidad recorre como 100 pies cada segundo. Si tu espejo los roza, se acabó. Esa es toda la razón por la que existe la ley Move Over, y Texas la escribió después de enterrar a docenas de sus propios policías muertos en paradas de carretera.",
       "La regla vive en el Código de Transporte de Texas §545.157, y es más simple de lo que la gente cree. Cuando te acercas a un vehículo detenido con sus luces intermitentes en el acotamiento — policía, bomberos, ambulancia, una grúa, O un vehículo del TxDOT — le debes UNA de dos cosas. O te cambias de carril alejándote de él (el move-over), o, si de veras no puedes cambiarte de carril con seguridad, bajas la velocidad a 20 mph por debajo del límite publicado. En una zona de 65 eso significa bajar a 45. No te toca elegir 'mantener velocidad porque no están en mi carril' — estar en el acotamiento es exactamente la situación que cubre la ley.",
-      "El costo de equivocarte corre por dos lados. Legalmente, una primera infracción es una multa de hasta $500, y si causas lesiones corporales sube a un delito menor Clase A o B con multas de hasta $2,000 y posible cárcel. Pero el costo real es el trabajador, porque a velocidad de carretera no hay segunda oportunidad — un espejo a 65 mph pega como un bate de béisbol. El escenario de abajo te pone en el carril derecho acercándote exactamente a esta situación, y tu trabajo es elegir la maniobra que tanto la ley como el humano en el acotamiento necesitan de ti."
+      "El costo de equivocarte corre por dos lados. Legalmente, una primera infracción es una multa de $500 a $1,250, una reincidencia dentro de cinco años es de $1,000 a $2,000, y si causas lesiones corporales se vuelve un delito menor Clase A con hasta un año de cárcel y una multa de $4,000. Pero el costo real es el trabajador, porque a velocidad de carretera no hay segunda oportunidad — un espejo a 65 mph pega como un bate de béisbol. El escenario de abajo te pone en el carril derecho acercándote exactamente a esta situación, y tu trabajo es elegir la maniobra que tanto la ley como el humano en el acotamiento necesitan de ti."
     ],
     "sceneDescription": "Vas en el carril derecho de una carretera de Texas. Adelante, en el acotamiento: una camioneta de TxDOT con luces amarillas intermitentes. Límite de velocidad 65. ¿Qué dice la ley?",
     "sceneTag": "ESCENARIO 09",
@@ -2318,7 +4876,7 @@ window.APEX_CURRICULUM_ES = {
       "A": {
         "good": false,
         "title": "Violación de Move Over de TX.",
-        "body": "Código de Transporte de TX §545.157: cuando CUALQUIER vehículo con luces intermitentes está en el acotamiento — policía, bomberos, ambulancia, grúa o TxDOT — debes cambiarte de carril O bajar a 20 mph por debajo del límite publicado. Multa de $500 por primera infracción."
+        "body": "Código de Transporte de TX §545.157: cuando un vehículo cubierto con luces intermitentes está detenido en el acotamiento — policía, bomberos, ambulancia, grúa, TxDOT y otros — debes cambiarte de carril O bajar a 20 mph por debajo del límite publicado. Multa por primera infracción: de $500 a $1,250."
       },
       "B": {
         "good": true,
@@ -2334,10 +4892,10 @@ window.APEX_CURRICULUM_ES = {
     "rule": {
       "tag": "CÓDIGO DE TRANSP. TX §545.157",
       "title": "Cámbiate o baja al límite menos 20.",
-      "body": "Aplica a policía, bomberos, ambulancia, grúas y vehículos del TxDOT con luces intermitentes activadas — aun si están completamente en el acotamiento. Hasta $500 de multa. Hasta $2000 + cárcel si causas una lesión.",
+      "body": "Aplica a policía, bomberos, ambulancia, grúas, vehículos de TxDOT y de obras de carretera, de servicios públicos, de basura y de autopistas de peaje, y (desde el 1 de sept. de 2025) vehículos de control de animales y de control de estacionamiento con luces intermitentes — aun si están completamente en el acotamiento. Multa de $500 a $1,250; de $1,000 a $2,000 por reincidencia dentro de 5 años; delito menor Clase A (hasta 1 año de cárcel) si lesionas a alguien.",
       "stat": {
-        "num": "~$500",
-        "body": "multa por primera infracción. Mayor si lesionas a alguien. La ley se escribió después de que docenas de policías de TX murieran en paradas de carretera."
+        "num": "$500+",
+        "body": "multa mínima por primera infracción. Mucho mayor si lesionas a alguien. La ley se escribió después de que docenas de policías de TX murieran en paradas de carretera."
       }
     },
     "quiz": [
@@ -2366,10 +4924,10 @@ window.APEX_CURRICULUM_ES = {
         "options": [
           "$50",
           "$200",
-          "Hasta $500"
+          "De $500 a $1,250"
         ],
         "correct": 2,
-        "why": "Hasta $500 por una primera infracción, con penas más fuertes si resulta una lesión."
+        "why": "El §545.157(c) fija una multa de $500 a $1,250 por una primera infracción, con penas más fuertes por reincidencia y si resulta una lesión."
       },
       {
         "q": "En una carretera con límite publicado de 65 mph, si no puedes cambiarte de carril con seguridad, debes bajar a:",
@@ -2395,11 +4953,11 @@ window.APEX_CURRICULUM_ES = {
         "q": "Si causas una lesión corporal mientras violas Move Over, la pena:",
         "options": [
           "Sigue siendo una multa de $500",
-          "Sube a un delito menor con multas de hasta $2,000 y posible cárcel",
+          "Sube a un delito menor Clase A — hasta un año de cárcel y una multa de $4,000",
           "Es solo una advertencia"
         ],
         "correct": 1,
-        "why": "Causar una lesión la sube a un delito menor Clase A/B — hasta $2,000 y posible tiempo en la cárcel."
+        "why": "Causar una lesión corporal la vuelve un delito menor Clase A (hasta un año de cárcel y una multa de $4,000); una reincidencia con lesiones es un delito grave de cárcel estatal."
       }
     ]
   },
@@ -2531,6 +5089,148 @@ window.APEX_CURRICULUM_ES = {
         "2": {
           "good": false,
           "body": "Al revés — el uso de manos libres SÍ está permitido en una zona escolar; es el teléfono de mano el que es ilegal. Y leer un mensaje con la mano es exactamente la maniobra prohibida (y peligrosa)."
+        }
+      }
+    }
+  },
+  "5.6": {
+    "title": "Cruces de ferrocarril — el tren siempre gana",
+    "body": [
+      "De todo lo que compartes en el camino, el tren es lo único que nunca vas a poder frenar, esquivar ni convencer. Un tren de carga lleno puede pesar 6,000 toneladas o más; tu carro pesa unas dos. Cuando se encuentran, la proporción es más o menos la misma que la de tu carro pasando por encima de una lata de refresco, y la lata eres tú. Texas tiene más cruces de ferrocarril públicos que cualquier otro estado, y en 2024 también tuvo más choques en cruces que cualquier otro estado — unos 280, según el análisis de Operation Lifesaver de los datos federales de ferrocarriles. Casi todos fueron errores de conductores en cruces que sí estaban señalados.",
+      "Conoce las señales antes de necesitarlas. Un letrero amarillo redondo con una X negra y dos letras R es el aviso anticipado: hay un cruce adelante, así que baja la velocidad, baja el volumen del radio y empieza a mirar. Muchos cruces también tienen una X blanca grande con RR pintada en el pavimento y una línea de alto. En el cruce mismo está la cruz de San Andrés, un letrero blanco en forma de X que dice RAILROAD CROSSING; significa lo mismo que un letrero de ceda el paso, y el tren siempre tiene el derecho de paso. Un letrero pequeño debajo de la cruz con un número (por ejemplo, 2 TRACKS) avisa que puede venir un segundo tren por la otra vía. Los cruces activos agregan luces rojas intermitentes, campanas y barreras. Un letrero que dice DO NOT STOP ON TRACKS significa que el tráfico se suele detener ahí.",
+      "La ley de Texas dice claramente cuándo debes hacer alto. Según el Código de Transporte §545.251, debes detenerte a no menos de 15 pies y no más de 50 pies del riel más cercano cuando una señal del cruce advierte que viene un tren, cuando la barrera está abajo o un abanderado te hace señas, cuando un tren que se acerca suena la bocina a unos 1,500 pies y es un peligro inmediato, o cuando un tren se ve claramente y está cerca del cruce. Te quedas detenido hasta que sea seguro avanzar. Manejar alrededor, por debajo o a través de una barrera que está cerrada, cerrándose o abriéndose es una infracción aparte. Donde el TxDOT haya puesto un letrero de alto en un cruce (§545.252), te detienes en la misma zona de 15 a 50 pies cada vez y avanzas solo con el debido cuidado.",
+      "En un cruce que solo tiene la cruz de San Andrés, sin luces ni barreras, la ley (§545.251(c)) de todos modos te exige ceder el paso a cualquier tren lo bastante cerca como para ser un peligro y bajar a una velocidad razonable para las condiciones. Baja la velocidad con anticipación, mira a ambos lados de la vía y escucha con las ventanas un poco abiertas. Los trenes de carga no tienen horarios fijos, así que una vía que está tranquila todas las tardes puede tener un tren hoy a las 4:10. Nunca supongas que una vía está abandonada a menos que tenga un letrero oficial de TRACKS OUT OF SERVICE o EXEMPT.",
+      "Algunos vehículos deben hacer alto en todos los cruces, haya señales o no. Los autobuses escolares (§545.2535), los autobuses que llevan pasajeros que pagan (§545.253) y los camiones que transportan explosivos o líquidos inflamables (§545.254) se detienen a entre 15 y 50 pies de la vía, miran y escuchan a ambos lados, y cruzan sin cambiar de velocidad. Si vas detrás de uno de estos vehículos y ves que prende las intermitentes cerca de las vías, espera que se detenga aunque no se vea ningún tren, y deja bastante espacio. El equipo pesado y lento con poca altura sobre el piso debe avisar al ferrocarril antes de cruzar (§545.255).",
+      "¿Por qué es tan peligroso un tren? Primero, no puede detenerse. Un tren de carga a 55 mph necesita una milla o más para parar, aun con los frenos de emergencia — para cuando el maquinista ve tu carro, el choque ya está decidido. Segundo, está más cerca y va más rápido de lo que parece. Como el tren es tan grande, tu cerebro calcula mal su velocidad y su distancia; parece que va despacio cuando en realidad va a velocidad de autopista. Tercero, el tren es más ancho que los rieles: los vagones sobresalen de la vía por lo menos tres pies de cada lado, así que detenerte justo en el riel no es seguro. Por eso la ley fija un mínimo de 15 pies.",
+      "Los errores mortales más comunes son predecibles. Hay conductores que le echan carreras al tren para ganarle a las barreras. Hay conductores que rodean las barreras bajadas porque el tren \"se ve lejos\" o porque acaba de pasar uno — y un segundo tren los golpea en la otra vía. Y hay conductores que avanzan poco a poco en el tráfico lento y terminan detenidos sobre las vías sin a dónde ir. La regla que evita este último error: nunca entres a un cruce a menos que haya espacio para todo tu vehículo del otro lado, por lo menos 15 pies más allá del riel lejano. Si el tráfico está detenido, espera antes de la línea de alto hasta que se libere el espacio.",
+      "El tren ligero también es parte del panorama en Dallas, Houston y Austin, donde los trenes comparten o cruzan calles de la ciudad. Los trenes ligeros hacen menos ruido que los de carga y pasan más seguido. Obedece las mismas señales y barreras, nunca des vuelta atravesando las vías del tren ligero contra una señal, y nunca te detengas sobre la vía. Los peatones y ciclistas siguen las mismas reglas: crucen solo por cruces señalados y nunca caminen a lo largo de las vías, lo cual es peligroso y además es entrar sin permiso a propiedad privada.",
+      "Si tu vehículo se apaga o se atora sobre las vías, no trates de volver a arrancarlo ni de empujarlo. Saca a todos de inmediato, aunque no se vea ningún tren, y aléjense de las vías. Si viene un tren, caminen o corran hacia el tren y lejos de las vías en un ángulo de unos 45 grados; cuando un tren golpea un carro, los restos salen volando hacia adelante a lo largo de la vía en la dirección en que va el tren, así que moverte hacia el tren te mantiene fuera de ese camino. Ya que todos estén a salvo, busca el letrero azul y blanco del Sistema de Notificación de Emergencias (ENS) que está en el cruce. Llama al número de teléfono que aparece y da el número DOT del cruce impreso en el letrero, para que el ferrocarril sepa exactamente qué cruce está bloqueado y pueda detener o frenar los trenes. Si no hay letrero, llama al 911.",
+      "El letrero ENS también sirve para reportar un problema en el cruce que todavía no es emergencia: barreras atoradas abajo sin tren, luces que parpadean sin razón, un carro detenido sobre las vías o una señal dañada. Operation Lifesaver, una organización nacional sin fines de lucro con un programa en Texas, enseña la versión sencilla de todo este capítulo: si ves vías, piensa en un tren. Mira, escucha y espera un tren en cualquier vía a cualquier hora, y trata cada cruce como el único lugar del camino donde no hay segunda oportunidad."
+    ],
+    "keyPoints": [
+      "Aviso anticipado: letrero amarillo redondo con RR; cruz de San Andrés = ceder el paso a los trenes; letrero con número = más de una vía",
+      "Detente a entre 15 y 50 pies del riel más cercano si las luces parpadean, la barrera está abajo, un abanderado te hace señas o hay un tren cerca (§545.251)",
+      "Manejar alrededor, por debajo o a través de una barrera cerrada o en movimiento es una infracción aparte",
+      "Un tren de carga a 55 mph necesita una milla o más para detenerse y sobresale de los rieles por lo menos 3 pies",
+      "Nunca te detengas sobre las vías — entra solo si hay espacio para todo tu vehículo del otro lado",
+      "Los autobuses escolares, los de pasajeros y los camiones con materiales peligrosos deben hacer alto en los cruces — espéralo y deja espacio",
+      "Atorado en las vías: saca a todos y muévanse hacia el tren en un ángulo de 45° lejos de las vías",
+      "Llama al número del letrero azul ENS y da el número DOT del cruce; si no hay letrero → llama al 911"
+    ],
+    "quiz": [
+      {
+        "q": "Según el Código de Transporte de Texas §545.251, cuando las luces del cruce están parpadeando debes detenerte:",
+        "options": [
+          "Justo en el primer riel para poder ver a lo largo de la vía",
+          "A no menos de 15 pies y no más de 50 pies del riel más cercano",
+          "Por lo menos a 100 pies de las vías",
+          "Solo si de verdad puedes ver un tren"
+        ],
+        "correct": 1,
+        "why": "La ley fija una zona de alto de 15 a 50 pies. Más cerca de 15 pies quedas dentro de lo que sobresale el tren; más lejos de 50 pies se te tapa la vista y otros pueden intentar rebasarte."
+      },
+      {
+        "q": "Las barreras están abajo y las luces parpadean, pero un tren acaba de pasar y la vía se ve libre. ¿Qué debes hacer?",
+        "options": [
+          "Rodear las barreras con cuidado, ya que el tren se fue",
+          "Esperar a que las barreras suban por completo y las luces se apaguen, y luego mirar a ambos lados antes de cruzar",
+          "Tocar el claxon para que el ferrocarril levante las barreras",
+          "Cruzar de inmediato si no hay otros carros esperando"
+        ],
+        "correct": 1,
+        "why": "Muchas veces las barreras siguen abajo porque viene un segundo tren por otra vía. Rodear una barrera cerrada o en movimiento es ilegal según el §545.251(d) y es la causa de muchas muertes en cruces."
+      },
+      {
+        "q": "Una cruz de San Andrés (X blanca que dice RAILROAD CROSSING) sin luces ni barreras significa:",
+        "options": [
+          "Que el cruce está abandonado",
+          "Trátalo como un ceda el paso: baja la velocidad, mira y escucha, y cede el paso a cualquier tren que se acerque",
+          "Que solo tienes que hacer alto si manejas un autobús",
+          "Que los trenes deben detenerse para los carros en este cruce"
+        ],
+        "correct": 1,
+        "why": "En un cruce pasivo, el §545.251(c) te exige ceder el paso a cualquier tren lo bastante cerca como para ser un peligro y bajar a una velocidad razonable, deteniéndote si hace falta por seguridad."
+      },
+      {
+        "q": "El tráfico avanza y se detiene, y el carro de enfrente acaba de pasar las vías. No hay espacio suficiente para tu carro después del riel lejano. Debes:",
+        "options": [
+          "Meterte a las vías — el tráfico se moverá pronto",
+          "Detenerte antes de la línea de alto y esperar hasta que haya espacio para todo tu vehículo del otro lado",
+          "Quedarte encima del riel cercano para estar listo",
+          "Cambiarte al acotamiento después del cruce"
+        ],
+        "correct": 1,
+        "why": "Nunca entres a un cruce a menos que puedas librarlo por completo. Un carro detenido sobre las vías no puede quitarse del camino de un tren que necesita una milla para parar."
+      },
+      {
+        "q": "Tu carro se apaga sobre las vías y oyes la bocina de un tren. ¿Cuál es la primera acción correcta?",
+        "options": [
+          "Seguir tratando de arrancar el motor",
+          "Sacar a todos de inmediato y alejarse de las vías hacia el tren en un ángulo de unos 45°",
+          "Correr en dirección contraria al tren a lo largo de las vías",
+          "Quedarse en el carro con el cinturón puesto"
+        ],
+        "correct": 1,
+        "why": "La gente sobrevive saliendo del carro. Moverte hacia el tren y lejos de las vías en ángulo te mantiene fuera del camino de los restos, que siguen la dirección en que va el tren."
+      },
+      {
+        "q": "Ya que todos están lejos de un carro atorado en las vías, la mejor forma de avisar al ferrocarril es:",
+        "options": [
+          "Publicar una advertencia en redes sociales",
+          "Llamar al número del letrero azul y blanco ENS y dar el número DOT del cruce",
+          "Hacerle señas con una linterna al próximo tren",
+          "Esperar a que llegue un policía"
+        ],
+        "correct": 1,
+        "why": "El letrero del Sistema de Notificación de Emergencias da el número de emergencia del ferrocarril y la identificación del cruce para que los despachadores detengan los trenes. Si no hay letrero, llama al 911."
+      },
+      {
+        "q": "¿Por qué un tren parece ir más despacio y estar más lejos de lo que realmente está?",
+        "options": [
+          "Los trenes tienen que bajar a 20 mph cerca de los cruces",
+          "Su gran tamaño crea una ilusión óptica, así que es fácil calcular mal su velocidad y distancia",
+          "La bocina del tren hace que suene más lejos a propósito",
+          "No es así — los trenes van exactamente tan rápido como parece"
+        ],
+        "correct": 1,
+        "why": "Los objetos grandes parecen moverse más despacio de lo que se mueven. Esa ilusión hace que los conductores crean que pueden ganarle al tren."
+      },
+      {
+        "q": "Vas detrás de un autobús escolar que prende las intermitentes al acercarse a un cruce de ferrocarril sin ningún tren a la vista. Debes esperar que:",
+        "options": [
+          "Acelere para pasar las vías rápido",
+          "Se detenga a entre 15 y 50 pies de la vía, mire y escuche, y luego cruce sin cambiar de velocidad",
+          "Se orille al acotamiento para dejarte pasar",
+          "Se detenga solo si las luces del cruce están parpadeando"
+        ],
+        "correct": 1,
+        "why": "La ley de Texas (§545.2535) obliga a los autobuses escolares a hacer alto en los cruces aunque no se vea ningún tren. Deja espacio de más para que no te tome por sorpresa."
+      }
+    ],
+    "worked": {
+      "setup": "Son las 7:40 a.m. en un camino de dos carriles en las afueras de Temple. Vas tarde a la escuela. Adelante, las luces del cruce empiezan a parpadear y las barreras empiezan a bajar. Estás a unos 200 pies y vas a 45 mph. Todavía no ves ningún tren.",
+      "walkthrough": "Forma equivocada: aceleras para pasar por debajo de la barrera antes de que cierre — \"no se ve ningún tren\". Pero las luces se encienden por lo menos 20 segundos antes de que llegue el tren, un tren a 50 mph recorre más de 1,400 pies en esos 20 segundos, y los árboles te lo tapan. Si la barrera te cae en el techo, ahora estás detenido sobre las vías. Forma correcta: frenas con suavidad y te detienes en la línea de alto, que está a entre 15 y 50 pies del riel más cercano. Esperas a que pase el tren, y sigues esperando hasta que las barreras estén completamente arriba y las luces se apaguen, porque puede venir un segundo tren por la otra vía. Luego miras a ambos lados y cruzas. Hacerlo bien te costó unos dos minutos."
+    },
+    "miniScenario": {
+      "prompt": "Vas cruzando unas vías en el tráfico cuando el motor se apaga y no vuelve a arrancar. Las barreras están arriba y no ves ningún tren. ¿Qué haces?",
+      "options": [
+        "Seguir dándole marcha al motor — seguro arranca.",
+        "Sacar a todos y alejarse de las vías, y luego llamar al número del letrero azul ENS y dar el número del cruce.",
+        "Poner el carro en neutral y tratar de empujarlo fuera de las vías con tu pasajero."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "Un tren puede llegar con menos aviso del que crees y necesita una milla o más para detenerse. Cada segundo que pasas en el carro es un segundo en el que podrías morir ahí. Primero sal."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Primero las personas, luego la llamada. El número ENS llega directo al ferrocarril, y el número DOT del cruce le dice al despachador exactamente dónde estás para que puedan detener los trenes."
+        },
+        "2": {
+          "good": false,
+          "body": "Empujar los deja a ti y a tu pasajero sobre las vías. Un carro se puede reemplazar; tú no. Aléjense de las vías y llama al número ENS."
         }
       }
     }
@@ -2689,12 +5389,12 @@ window.APEX_CURRICULUM_ES = {
       {
         "q": "Con lluvia, tu distancia de seguimiento debe ser:",
         "options": [
-          "3 segundos (igual que en seco)",
-          "Al menos 4 o 5 segundos",
+          "2 segundos (el mínimo en la ciudad)",
+          "Más que tus 4 segundos normales — 5 o 6 o más",
           "La que se sienta segura"
         ],
         "correct": 1,
-        "why": "Suma 1+ segundo por cada condición mala. Solo lluvia = 4 segundos, lluvia de noche = 5+."
+        "why": "La base del manual del DPS es 4 segundos arriba de 30 mph en buenas condiciones. Suma tiempo por cada condición mala: con lluvia, 5–6 segundos o más, y de noche con lluvia, todavía más."
       },
       {
         "q": "¿Por qué los primeros minutos de una tormenta en Texas son los más resbalosos?",
@@ -2977,7 +5677,7 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "La distracción no es un problema de fuerza de voluntad - es un problema de cableado. Tu cerebro físicamente no puede ponerle atención completa al manejo y al teléfono al mismo tiempo; nomás brinca de uno al otro, dejando huecos donde ninguna de las dos tareas está recibiendo tu atención real. Peor todavía, una notificación dispara un pequeño golpe de dopamina, la misma recompensa química que hace tan pegajosas las máquinas tragamonedas y las redes sociales. Ese sonidito literalmente le jala a tu sistema de recompensa cerebral, que es por lo que \"nomás le echo un ojo\" se siente casi imposible de resistir aun cuando sabes que no deberías.",
       "El costo aparece de dos maneras, y la gente solo piensa en una. La obvia es el tiempo con los ojos fuera del camino - los segundos en que literalmente no estás viendo. La escondida es la distracción cognitiva: aun con los ojos arriba y una llamada de manos libres en curso, parte de tu mente está en la conversación, tu tiempo de reacción se estira, y desarrollas \"ceguera por desatención\" donde ves directo a un peligro y nunca lo registras. El manos libres es legal en muchas situaciones, pero legal no es lo mismo que seguro.",
-      "Texas respalda esto con ley de verdad, y es más estricta para ti que para los adultos. El Código de Transporte Sec. 545.4251 prohíbe leer, escribir o mandar un mensaje electrónico mientras manejas en todo el estado. En cualquier zona escolar activa, TODO uso del teléfono - incluido el manos libres - está prohibido. Y si tienes una licencia provisional o un permiso de aprendizaje (lo que significa básicamente todo adolescente), Texas te prohíbe usar un dispositivo inalámbrico para nada mientras manejas, ni siquiera manos libres, hasta que cumplas 18. La respuesta legal y segura más simple para un adolescente es la misma: el teléfono guardado, siempre."
+      "Texas respalda esto con ley de verdad, y es más estricta para ti que para los adultos. El Código de Transporte Sec. 545.4251 prohíbe leer, escribir o mandar un mensaje electrónico mientras manejas en todo el estado. En una zona de cruce escolar activa, la Sec. 545.425 prohíbe a todo conductor usar el teléfono en la mano a menos que el carro esté detenido. Y si eres menor de 18 — tengas la licencia que tengas — la Sec. 545.424 te prohíbe usar un dispositivo inalámbrico para nada mientras manejas, ni siquiera manos libres, salvo en una emergencia. La respuesta legal y segura más simple para un adolescente es la misma: el teléfono guardado, siempre."
     ],
     "sceneDescription": "Llega un mensaje. Lees rápido — puedes echar un ojo de 2 segundos. ¿Qué pasa a 45 mph durante esos 2 segundos?",
     "sceneTag": "ESCENARIO 11",
@@ -3019,7 +5719,7 @@ window.APEX_CURRICULUM_ES = {
     "rule": {
       "tag": "TX §545.4251",
       "title": "Nada de textear mientras manejas — en ningún lado.",
-      "body": "Prohibición en todo el estado. $25–$99 la primera infracción, $100–$200 las repetidas. En una zona escolar, TODO uso del teléfono incluido el manos libres está prohibido. Los que tienen licencia provisional no pueden usar el teléfono para nada mientras manejan — ni siquiera manos libres.",
+      "body": "Prohibición en todo el estado (§545.4251). $25–$99 la primera infracción, $100–$200 las repetidas. En una zona de cruce escolar activa, el uso de mano está prohibido para todos salvo estando detenido; el manos libres está permitido para adultos (§545.425). Todo conductor menor de 18 — con permiso de aprendizaje o licencia provisional — no puede usar ningún dispositivo inalámbrico mientras maneja, ni siquiera manos libres (§545.424).",
       "stat": {
         "num": "~23x",
         "body": "el multiplicador del riesgo de choque por un vistazo de 5 segundos a un texto a 45 mph (Virginia Tech Transportation Institute)."
@@ -3037,14 +5737,14 @@ window.APEX_CURRICULUM_ES = {
         "why": "45 mph = 66 pies/seg. 2 segundos = 132 pies."
       },
       {
-        "q": "Los que tienen licencia provisional en TX pueden usar el teléfono:",
+        "q": "Un conductor menor de 18 en TX puede usar el teléfono mientras maneja:",
         "options": [
           "Solo manos libres",
-          "Nunca mientras manejan",
+          "Nunca mientras maneja, salvo para pedir ayuda en una emergencia",
           "Solo para navegación"
         ],
         "correct": 1,
-        "why": "Nada de uso del teléfono para los que tienen licencia provisional, ni siquiera manos libres, hasta los 18 años."
+        "why": "El §545.424 prohíbe a todo conductor menor de 18 — con permiso de aprendizaje o licencia provisional — usar un dispositivo inalámbrico mientras maneja, ni siquiera manos libres, salvo en una emergencia."
       },
       {
         "q": "Un vistazo de 5 segundos a un texto multiplica el riesgo de choque por aproximadamente:",
@@ -3077,16 +5777,157 @@ window.APEX_CURRICULUM_ES = {
         "why": "El sonidito le pica a la química de recompensa de tu cerebro, que es justo por lo que \"nomás le echo un ojo\" le gana a tu buen juicio."
       },
       {
-        "q": "En una zona escolar activa de Texas, el uso del teléfono está:",
+        "q": "Para alguien de 16 años que maneja por una zona escolar activa de Texas, el uso del teléfono está:",
         "options": [
           "Permitido manos libres",
-          "Completamente prohibido, incluido el manos libres (Sec. 545.4251)",
+          "Completamente prohibido, incluido el manos libres (Sec. 545.424, menores de 18)",
           "Permitido solo a menos de 20 mph"
         ],
         "correct": 1,
-        "why": "La Sec. 545.4251 prohíbe TODO uso del teléfono, manos libres incluido, mientras manejas a través de una zona escolar activa."
+        "why": "Para los adultos, la Sec. 545.425 prohíbe el uso de mano en una zona de cruce escolar activa pero permite el manos libres. Un conductor menor de 18 no puede usar ningún dispositivo inalámbrico al manejar, manos libres incluido (Sec. 545.424)."
       }
     ]
+  },
+  "6.6": {
+    "title": "Zonas de trabajo — letreros, abanderados y el precio de un error",
+    "body": [
+      "Una zona de trabajo es un entorno peligroso que cambia de un día a otro. Los carriles por donde manejaste la semana pasada pueden estar desviados, más angostos o cerrados hoy; hay barreras de concreto a unas pulgadas de tu espejo; camiones y maquinaria entran y salen del tráfico; y hay gente trabajando a pie a unos pies de carros que van a velocidad de autopista. En Texas hay muchas. En 2025, el TxDOT contó más de 28,000 choques en zonas de trabajo de Texas, y murieron 203 personas — siete de ellas trabajadores en el camino. La mayoría de las personas que mueren en choques en zonas de trabajo son conductores y sus pasajeros, y el choque más común es por alcance: alguien que iba demasiado pegado, viendo el teléfono o demasiado rápido para frenar cuando el tráfico se hizo lento.",
+      "La ley de Texas define una zona de trabajo de construcción o mantenimiento (Código de Transporte §472.022) como la parte de una carretera o calle donde se hacen obras de construcción o mantenimiento y que está marcada con letreros que indican que es una zona de trabajo, dónde empieza y dónde termina, y que dicen FINES DOUBLE WHEN WORKERS PRESENT (las multas se duplican cuando hay trabajadores). Aprende a reconocer la zona antes de estar en ella. Los letreros de advertencia de obras son rombos anaranjados con letras o símbolos negros: ROAD WORK AHEAD (obras adelante), RIGHT LANE CLOSED AHEAD (carril derecho cerrado adelante), LANE ENDS MERGE LEFT (el carril termina, incorpórate a la izquierda), el símbolo de un trabajador con pala, BE PREPARED TO STOP (prepárate para detenerte) y FLAGGER AHEAD (abanderado adelante). El letrero END ROAD WORK te dice que la zona terminó.",
+      "Dentro de la zona, otros dispositivos te guían. Los conos anaranjados, los tambos, las barricadas y los paneles verticales altos marcan la orilla del carril abierto — no son sugerencias, y rodear una barricada es una infracción según el §472.022. Un tablero grande de flecha intermitente en un remolque o camión te indica hacia dónde incorporarte; una barra horizontal o esquinas intermitentes sin flecha significan precaución. Los letreros electrónicos portátiles avisan de retrasos, cierres y nuevos patrones de tráfico. Un letrero blanco rectangular con un límite de velocidad es un letrero reglamentario: un límite reducido en la zona de trabajo es la ley, no una recomendación, veas o no a alguien trabajando.",
+      "Los abanderados son trabajadores que dirigen el tráfico a mano, casi siempre donde un solo carril lleva ambos sentidos por turnos. Un abanderado usa un chaleco de alta visibilidad anaranjado, amarillo o verde lima, muchas veces con casco, y sostiene una paleta de STOP/SLOW o una bandera roja. Cuando el lado de STOP de la paleta está hacia ti, detente en el punto de alto del abanderado y quédate detenido hasta que la paleta cambie a SLOW. SLOW significa avanzar despacio y estar atento a trabajadores y maquinaria. Si el abanderado usa bandera, una bandera extendida horizontalmente sobre tu carril significa alto, y una bandera que se mueve despacio hacia abajo significa baja la velocidad y avanza. En algunas zonas hay un carro guía con un letrero FOLLOW ME (sígame); quédate detrás de él y no lo rebases. Según la ley de Texas, el abanderado cuenta como dispositivo de advertencia, así que desobedecerlo es infracción igual que ignorar un letrero.",
+      "Manejar con seguridad por una zona de trabajo se reduce a unos cuantos hábitos. Baja a la velocidad indicada para la zona antes de llegar a los primeros conos. Guarda el teléfono por completo; una zona de trabajo es el peor lugar para bajar la vista. Aumenta tu distancia de seguimiento — por lo menos cuatro segundos — porque el tráfico en una zona de trabajo puede detenerse de golpe, y el carro de enfrente puede frenar por un desvío de carril que tú no ves. Quédate en tu carril, no cambies de carril dentro de la zona a menos que los letreros te lo indiquen, e incorpórate en cuanto los letreros te avisen que un carril se cierra, o túrnate en el punto de incorporación cuando los letreros digan que uses ambos carriles. Fíjate en los trabajadores, los abanderados y la maquinaria que entra al camino, y espera lo inesperado: grava suelta, pavimento disparejo y desniveles en la orilla del carril.",
+      "Planea con anticipación para no ir con prisa. Antes de salir, revisa DriveTexas.org o una aplicación de navegación para ver cierres, sal unos minutos antes o escoge otra ruta. Las zonas de trabajo de noche requieren cuidado extra: la iluminación es dispareja, el reflejo de las luces de la obra te puede deslumbrar por un momento, y el cansancio hace más fácil no ver un desvío de carril. Si te dan ganas de acelerar cuando el tráfico se libera dentro de la zona, recuerda que el límite de velocidad y las multas dobles aplican hasta el letrero END ROAD WORK.",
+      "Texas pone castigos reales a las infracciones en zonas de trabajo. Según el Código de Transporte §542.404, cuando se comete una infracción de tránsito en una zona de trabajo de construcción o mantenimiento mientras hay trabajadores presentes, la multa mínima y la máxima se duplican, siempre que la citación diga que había trabajadores presentes. En el caso del exceso de velocidad, la multa doble aplica cuando la zona tiene un letrero con el límite de velocidad. Una multa por ir demasiado pegado, por un cambio de carril inseguro o por ignorar a un abanderado cuesta el doble. Desobedecer un letrero de advertencia o a un abanderado, o rodear una barricada, es una infracción aparte (§472.022) con multa de hasta $200, o de hasta $400 cuando hay trabajadores presentes; rodear una barricada puesta porque hay agua sobre el camino es un delito menor Clase B.",
+      "La ley Move Over / Slow Down (§545.157) también aplica dentro y alrededor de las zonas de trabajo. Cuando te acercas a un vehículo del TxDOT o a un vehículo de construcción o mantenimiento de carreteras con sus luces de advertencia prendidas y sin conos ni barrera entre él y tu carril, debes salirte del carril de junto, o bajar a 20 mph menos del límite indicado (5 mph cuando el límite es menor de 25). Una primera infracción tiene una multa de $500 a $1,250, y causar lesiones corporales la convierte en delito menor Clase A.",
+      "El precio más alto no es la multa. Ir con exceso de velocidad, distraído o bajo los efectos de algo en una zona de trabajo puede traer cargos penales, una demanda civil, seguros más caros por años y, sobre todo, lesiones y muertes que no tienen remedio — incluidas las tuyas y las de tus pasajeros. Las lesiones, muertes y daños a la propiedad que causan los choques en zonas de trabajo son exactamente la razón por la que Texas ahora exige que todo curso de educación vial enseñe este tema. Anaranjado significa baja la velocidad, guarda el teléfono, deja espacio y obedece cada letrero y a cada abanderado hasta pasar el letrero END ROAD WORK."
+    ],
+    "keyPoints": [
+      "2025: más de 28,000 choques en zonas de trabajo y 203 muertes en Texas — la mayoría de los muertos eran conductores y pasajeros",
+      "Los rombos anaranjados advierten (ROAD WORK AHEAD, FLAGGER AHEAD); un letrero blanco de velocidad en la zona es la ley",
+      "Abanderado: paleta STOP = alto; SLOW = avanza despacio; bandera extendida = alto; bandera moviéndose hacia abajo = despacio",
+      "Hábitos: baja la velocidad desde antes, teléfono guardado, por lo menos 4 segundos de distancia, sin cambios de carril, atento a los trabajadores",
+      "Las multas de tránsito se duplican en una zona de trabajo cuando hay trabajadores presentes (§542.404)",
+      "Ignorar un letrero o a un abanderado, o rodear una barricada, es infracción (§472.022): hasta $400 con trabajadores presentes",
+      "Move Over aplica a vehículos del TxDOT y de construcción con luces prendidas: $500–$1,250 la primera vez",
+      "La zona y sus reglas duran hasta el letrero END ROAD WORK"
+    ],
+    "quiz": [
+      {
+        "q": "Según el Código de Transporte §542.404, ¿cuándo se duplican las multas de tránsito en una zona de trabajo de construcción o mantenimiento?",
+        "options": [
+          "Siempre que haya conos en el camino",
+          "Cuando hay trabajadores presentes y la citación dice que había trabajadores presentes",
+          "Solo de noche",
+          "Solo si causas un choque"
+        ],
+        "correct": 1,
+        "why": "La multa mínima y máxima dobles aplican cuando hay trabajadores presentes y la citación lo dice. Para el exceso de velocidad, la zona también debe tener un letrero de límite de velocidad."
+      },
+      {
+        "q": "Un abanderado sostiene una paleta con el lado de STOP hacia ti. ¿Qué haces?",
+        "options": [
+          "Bajar la velocidad y seguir con cuidado",
+          "Detenerte en el punto de alto y esperar hasta que la paleta cambie a SLOW",
+          "Rodear al abanderado por el acotamiento",
+          "Tocar el claxon para que sepa que estás esperando"
+        ],
+        "correct": 1,
+        "why": "STOP significa alto y quedarse detenido. Según la ley de Texas, el abanderado cuenta como dispositivo de advertencia, así que desobedecerlo es infracción."
+      },
+      {
+        "q": "Un abanderado sostiene una bandera roja extendida horizontalmente sobre tu carril. Esto significa:",
+        "options": [
+          "Acelera y sal de la zona",
+          "Alto",
+          "Cámbiate al carril izquierdo",
+          "Avanza a velocidad normal"
+        ],
+        "correct": 1,
+        "why": "Una bandera extendida sobre el carril significa alto. Una bandera que se mueve despacio hacia abajo significa baja la velocidad y avanza."
+      },
+      {
+        "q": "¿Cuál es el tipo de choque más común en las zonas de trabajo de Texas?",
+        "options": [
+          "Choques de frente",
+          "Choques por alcance",
+          "Volcaduras",
+          "Choques con trenes"
+        ],
+        "correct": 1,
+        "why": "El TxDOT reporta que los choques por alcance son los más comunes. Más distancia de seguimiento y atención total los evitan."
+      },
+      {
+        "q": "Ves un letrero blanco rectangular que dice SPEED LIMIT 55 dentro de una zona de trabajo donde el límite normal es 70. En este momento no se ven trabajadores. ¿Qué aplica?",
+        "options": [
+          "70 mph, porque nadie está trabajando",
+          "55 mph — un límite reglamentario en la zona de trabajo es la ley veas o no a los trabajadores",
+          "Cualquier velocidad segura que tú escojas",
+          "60 mph, un punto intermedio"
+        ],
+        "correct": 1,
+        "why": "Un letrero reglamentario blanco fija el límite legal. La multa doble depende de que haya trabajadores, pero el límite más bajo aplica de todos modos."
+      },
+      {
+        "q": "¿Qué hábito ayuda más a evitar un choque en una zona de trabajo?",
+        "options": [
+          "Cambiarte de carril seguido para encontrar el más rápido",
+          "Ir pegado para que otros conductores no se te metan",
+          "Bajar la velocidad desde antes, guardar el teléfono y dejar por lo menos cuatro segundos de distancia",
+          "Usar el control de crucero para mantener una velocidad constante"
+        ],
+        "correct": 2,
+        "why": "En una zona de trabajo el tráfico se detiene de golpe y los carriles se desvían. Menos velocidad, atención total y espacio te dan tiempo para reaccionar."
+      },
+      {
+        "q": "Rodear una barricada en una zona de trabajo cuando hay trabajadores presentes puede costar una multa de hasta:",
+        "options": [
+          "$50",
+          "$100",
+          "$400",
+          "Nada — las barricadas son solo una recomendación"
+        ],
+        "correct": 2,
+        "why": "Según el §472.022, desobedecer un letrero de advertencia o a un abanderado, o rodear una barricada, es una infracción con multa de hasta $200, o de hasta $400 cuando hay trabajadores presentes."
+      },
+      {
+        "q": "En una carretera de 70 mph te acercas a un camión del TxDOT con luces intermitentes estacionado en el acotamiento, sin conos entre él y tu carril. No puedes cambiarte de carril con seguridad. Debes bajar a no más de:",
+        "options": [
+          "65 mph",
+          "60 mph",
+          "50 mph",
+          "25 mph"
+        ],
+        "correct": 2,
+        "why": "Según el §545.157 debes salirte del carril de junto al vehículo o bajar a 20 mph menos del límite indicado: 70 − 20 = 50 mph."
+      }
+    ],
+    "worked": {
+      "setup": "Vas por la I-35 cerca de Waco a 70 mph. Pasas un letrero de ROAD WORK AHEAD, luego uno que dice RIGHT LANE CLOSED 1 MILE y un letrero blanco de SPEED LIMIT 60 con FINES DOUBLE WHEN WORKERS PRESENT. El tráfico avanza, y adelante ves una cuadrilla y un camión de volteo detrás de los conos.",
+      "walkthrough": "Forma equivocada: sigues a 70 en el carril derecho para rebasar a unos carros, y luego te metes al carril izquierdo en el último cono mientras revisas un mensaje. El carro de enfrente frena por el desvío de carril y le pegas por detrás — el choque más común en zonas de trabajo. Además te ganas una multa por exceso de velocidad con el monto doble, porque hay trabajadores presentes y la zona está señalada. Forma correcta: bajas a 60 en cuanto ves el letrero del límite, pones el teléfono boca abajo, pones la direccional y te incorporas a la izquierda cuando es seguro o cuando los letreros te lo indican, y abres un espacio de por lo menos cuatro segundos. Estás atento al camión de volteo que entra al carril y a los trabajadores cerca de los conos. Después del letrero END ROAD WORK, vuelves al límite normal. Perdiste tal vez 30 segundos."
+    },
+    "miniScenario": {
+      "prompt": "En una zona de trabajo de un solo carril en una carretera rural, un abanderado cambia la paleta de STOP a SLOW. Un carro guía con un letrero FOLLOW ME se pone al frente de la fila. El carro guía va a 20 mph. ¿Qué haces?",
+      "options": [
+        "Rebasar al carro guía cuando tengas buena visibilidad adelante.",
+        "Seguir al carro guía a una distancia segura, a su velocidad, hasta que te saque de la zona.",
+        "Esperar a que el carro guía se adelante mucho y luego acelerar para alcanzarlo."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "El carro guía lleva el tráfico por un solo carril abierto, muchas veces junto a trabajadores y maquinaria en sentido contrario que tú no ves. Rebasarlo rompe todo el sistema y viola el control de tráfico de la zona."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. El carro guía marca el camino y la velocidad seguros por la zona. Síguelo, mantén una distancia segura y fíjate en los trabajadores hasta salir de la zona."
+        },
+        "2": {
+          "good": false,
+          "body": "Quedarte muy atrás y luego acelerar rompe la fila y puede causar un choque con trabajadores o maquinaria. Mantente con el carro guía a su ritmo."
+        }
+      }
+    }
   },
   "6.5": {
     "title": "Examen del Módulo 6",
@@ -3432,7 +6273,7 @@ window.APEX_CURRICULUM_ES = {
   "7.3": {
     "title": "Consentimiento implícito de TX + consecuencias de la negativa ALR",
     "body": [
-      "Antes de que decidas qué hacer en esta parada, necesitas entender un trato que ya aceptaste. En el momento en que aceptaste una licencia de conducir de Texas, te inscribiste a algo llamado consentimiento implícito bajo el Código de Transporte §724.011: al manejar en los caminos de Texas, ya consentiste a dar una muestra de aliento o sangre si un oficial de paz te arresta por DWI. No firmaste un formulario aparte para eso — la licencia misma es el acuerdo.",
+      "Antes de que decidas qué hacer en esta parada, necesitas entender un trato que ya aceptaste. Se llama consentimiento implícito, bajo el Código de Transporte §724.011: al manejar un vehículo de motor en un lugar público en Texas, ya consentiste a dar una muestra de aliento o sangre si un oficial de paz te arresta por DWI. No depende de tu licencia — aplica a todo conductor, incluidos los conductores sin licencia y los visitantes de otros estados. No firmaste un formulario aparte para eso; ponerte al volante es el acuerdo.",
       "Esta es la parte que confunde a casi todos, y es por la que importa este escenario. La gente supone que negarse a la prueba es una jugada astuta — sin prueba, sin evidencia, sin caso. Pero Texas construyó un castigo aparte específicamente para negarse, llamado Revocación Administrativa de la Licencia (ALR, por sus siglas en inglés) bajo el §724.035. La negativa dispara una suspensión civil automática de la licencia que corre por su propia vía, completamente separada del caso penal de DWI, y entra en vigor te condenen de algo o no.",
       "Así que una negativa no hace que el problema desaparezca — agrega un segundo. El caso penal de DWI aún puede proceder con todo lo demás: las observaciones del oficial, tu manejo, las pruebas de sobriedad de campo, y los testigos. Encima de eso, ahora también te comes la suspensión ALR automática por negarte. Puedes perder tu licencia por negarte Y que te condenen de todos modos. Ten presentes esas matemáticas mientras lees la parada de abajo.",
       "Te paran. El oficial sospecha DWI y te pide una prueba de aliento. Te niegas, pensando que eso te protege. ¿Qué pasa?"
@@ -3466,18 +6307,18 @@ window.APEX_CURRICULUM_ES = {
       "B": {
         "good": true,
         "title": "Entiendes el consentimiento implícito.",
-        "body": "Código de Transporte de TX §724: obtener una licencia de conducir = consentir a la prueba de BAC si un oficial de paz te arresta por DWI. Niégate y tu licencia se suspende automáticamente por 180 días (Revocación Administrativa de la Licencia), sin importar el resultado del caso penal."
+        "body": "Código de Transporte de TX §724.011: manejar un vehículo de motor en un lugar público en Texas = consentir a la prueba de aliento o sangre si un oficial de paz te arresta por DWI. Niégate y tu licencia se suspende automáticamente por 180 días (Revocación Administrativa de la Licencia), sin importar el resultado del caso penal."
       },
       "C": {
         "good": false,
         "title": "Es severo.",
-        "body": "180 días de suspensión automática es más que los 60 a 90 días que recibe la mayoría de las condenas de primera infracción. Negarte lo empeora en promedio."
+        "body": "Una primera negativa trae una suspensión automática de 180 días — el doble de la suspensión de 90 días por no pasar la prueba — y el caso de DWI aún puede seguir adelante. Negarte lo empeora, no lo mejora."
       }
     },
     "rule": {
       "tag": "TX §724",
-      "title": "Licencia = consentimiento.",
-      "body": "Tener una licencia de conducir de Texas significa que ya consentiste a la prueba química si te arrestan por DWI. La negativa dispara la Revocación Administrativa de la Licencia (ALR): 180 días de suspensión por una primera negativa, 2 años por una segunda. El caso penal procede con otra evidencia.",
+      "title": "Manejar = consentimiento.",
+      "body": "Cualquiera que maneje en Texas — con licencia o sin ella, tejano o visitante — ya consintió a la prueba química si lo arrestan por DWI (§724.011). La negativa dispara la Revocación Administrativa de la Licencia (ALR): 180 días de suspensión por una primera negativa, 2 años por una segunda. El caso penal procede con otra evidencia.",
       "stat": {
         "num": "180 DÍAS",
         "body": "suspensión automática por primera negativa. Segunda negativa: 2 años."
@@ -3488,11 +6329,11 @@ window.APEX_CURRICULUM_ES = {
         "q": "La ley de consentimiento implícito de Texas (§724.011) significa:",
         "options": [
           "Siempre puedes negarte legalmente a una prueba",
-          "Tener una licencia de TX = consentimiento a la prueba de BAC si te arrestan por DWI",
+          "Manejar en Texas = consentimiento a la prueba de aliento o sangre si te arrestan por DWI",
           "Solo aplica a conductores comerciales"
         ],
         "correct": 1,
-        "why": "§724.011: obtener una licencia de Texas es consentimiento a la prueba química al ser arrestado por DWI."
+        "why": "§724.011: una persona arrestada por DWI después de manejar un vehículo de motor en un lugar público se considera que consintió a la prueba de aliento o sangre. Aplica a todo conductor, con licencia o sin ella."
       },
       {
         "q": "La suspensión de licencia por primera negativa bajo el ALR es de:",
@@ -3528,21 +6369,21 @@ window.APEX_CURRICULUM_ES = {
         "q": "¿Por qué negarte suele ser PEOR que el castigo típico de una condena de primera infracción?",
         "options": [
           "No lo es — negarse siempre es más leve",
-          "180 días son más que los 60-90 días que reciben muchas primeras condenas, y aun así te pueden condenar",
+          "180 días son el doble de la suspensión de 90 días por no pasar la prueba, y aun así te pueden condenar",
           "La negativa borra el caso penal"
         ],
         "correct": 1,
-        "why": "La suspensión ALR de 180 días puede superar la suspensión de una primera condena, y el caso penal procede de todos modos."
+        "why": "Según el §724.035, una primera negativa trae una suspensión ALR de 180 días, contra 90 días por no pasar la prueba, y el caso penal procede de todos modos."
       },
       {
         "q": "El consentimiento implícito se disparó en el momento en que:",
         "options": [
           "Te pararon",
-          "Aceptaste una licencia de conducir de Texas",
+          "Manejaste un vehículo de motor en un lugar público en Texas",
           "Te negaste a la prueba"
         ],
         "correct": 1,
-        "why": "El consentimiento está integrado en tener la licencia en sí — no en la parada de tránsito individual."
+        "why": "El consentimiento viene de manejar en Texas, no de la tarjeta de licencia ni de la parada de tránsito. También aplica a conductores sin licencia y de otros estados."
       }
     ]
   },
@@ -3598,7 +6439,7 @@ window.APEX_CURRICULUM_ES = {
         "q": "Consentimiento implícito de TX =",
         "options": [
           "Derecho a negarse siempre",
-          "Licencia = consentimiento previo a la prueba de BAC",
+          "Manejar en TX = consentimiento previo a la prueba de BAC",
           "Solo para reincidentes"
         ],
         "correct": 1
@@ -3758,15 +6599,22 @@ window.APEX_CURRICULUM_ES = {
   "8.2": {
     "title": "Registro, inspección, transferencia de título",
     "body": [
-      "Registro del vehículo: requerido cada año. Calcomanía de ventana. El costo varía por condado y peso, típicamente $50–$80. Compra o renueva en la oficina de impuestos del condado o en línea por el TxDMV.",
-      "Inspección del vehículo: TX eliminó por etapas la inspección de seguridad en 2025 para la mayoría de los vehículos. Las inspecciones de emisiones siguen siendo requeridas en 17 condados (DFW, Houston, Austin, El Paso). Se hacen en cualquier estación de inspección con licencia del estado.",
-      "Transferencia de título: cuando compras/vendes un carro, el título debe transferirse en la oficina de impuestos del condado dentro de los 30 días de la venta. Ambas partes firman. El comprador paga el impuesto sobre la venta (6.25% del precio de compra, con un mínimo presuntivo para que no puedas comprar el carro de $5 mil de tu amigo por \"$1\"). Penalidad por transferencia tardía: $25/mes, con tope de $250."
+      "Todo carro en un camino de Texas lleva tres papeles: un título, que prueba quién es el dueño; un registro, que le permite usar legalmente los caminos públicos; y prueba de seguro de responsabilidad civil. Como conductor nuevo quizás todavía no manejes los tres tú mismo, pero el día que compres tu primer carro lo harás — y los errores que la gente comete aquí cuestan dinero de verdad.",
+      "Registro: todo vehículo debe estar registrado con el Departamento de Vehículos Motorizados de Texas (TxDMV) y renovarse cada año. Renuevas en línea en TxDMV.gov, por correo, o en persona en la oficina del asesor-recaudador de impuestos de tu condado, y recibes una calcomanía de registro para el interior del parabrisas. La cuota base para un carro de pasajeros o una camioneta ligera es de $50.75, más cuotas del condado que varían, así que la mayoría paga entre unos $70 y $90. Necesitas prueba de seguro de responsabilidad civil vigente para registrar, y el recibo del registro debe quedarse en el carro.",
+      "Las inspecciones cambiaron en 2025. Con la Ley de la Cámara (HB) 3297, Texas eliminó la inspección anual de seguridad para la mayoría de los vehículos no comerciales el 1 de enero de 2025. En su lugar, los dueños pagan una cuota de reemplazo del programa de inspección de $7.50 con cada registro (los vehículos nuevos pagan $16.75 con su primer registro de dos años). Los vehículos comerciales todavía necesitan una inspección de seguridad.",
+      "Las pruebas de emisiones no terminaron. En 18 condados — Bexar (agregado el 1 de noviembre de 2026), Brazoria, Collin, Dallas, Denton, El Paso, Ellis, Fort Bend, Galveston, Harris, Johnson, Kaufman, Montgomery, Parker, Rockwall, Tarrant, Travis y Williamson — los vehículos de gasolina de 2 a 24 años de antigüedad deben pasar una prueba de emisiones en una estación de inspección con licencia antes de poder registrarse. Con el sistema de Texas \"Dos Pasos, Una Calcomanía\", primero pasas la inspección y luego renuevas tu registro; la calcomanía de registro es la única en tu parabrisas.",
+      "Transferencia de título cuando compras un carro: el comprador tiene 30 días desde la fecha de venta para poner el título a su nombre en la oficina de impuestos del condado. Lleva el título firmado por el vendedor, el Formulario 130-U (Solicitud de Título y/o Registro de Texas) firmado por comprador y vendedor, prueba de seguro y una identificación. Las transferencias tardías tienen una multa que empieza en $25 y sube $25 por cada 30 días adicionales, hasta $250.",
+      "El impuesto sobre la venta es 6.25% del precio. Para un carro usado comprado a un vendedor particular, Texas cobra el impuesto sobre lo que sea mayor: el precio que de verdad pagaste, o el 80% del \"valor presuntivo estándar\" del vehículo (un valor de referencia que publica el TxDMV). Por eso no puedes evitar el impuesto escribiendo \"$1\" en los papeles del carro de $5,000 de tu amigo. Si de verdad pagaste menos que el valor presuntivo, puedes conseguir un avalúo certificado.",
+      "Si vendes un carro: en Texas las placas normalmente se quedan con el vehículo. Antes de entregar las llaves, presenta una Notificación de Transferencia de Vehículo ante el TxDMV (en línea o con el Formulario VTR-346) dentro de 30 días. Ese registro muestra que ya no eres dueño del carro, así que los peajes, multas de estacionamiento o delitos que involucren el carro después de la venta no te los atribuyen a ti. Llévate tu recibo de registro y tu etiqueta de peaje, y nunca firmes la entrega de un título sin que te paguen completo.",
+      "Una lista para el comprador antes de que cambie de manos el dinero: compara el número de identificación del vehículo (VIN) del título con el del tablero y el marco de la puerta; asegúrate de que el nombre del vendedor coincida con el título; revisa que no haya un gravamen listado, o que el prestamista lo haya liberado; y busca el historial del carro y cualquier llamado a revisión de seguridad pendiente. Un carro dañado por inundación, de salvamento o robado puede verse perfecto en un estacionamiento."
     ],
     "keyPoints": [
-      "Registra cada año — oficina de impuestos del condado o TxDMV en línea",
-      "La inspección de seguridad se eliminó en 2025; las emisiones siguen siendo requeridas en 17 condados",
-      "El título debe transferirse dentro de los 30 días de la venta",
-      "6.25% de impuesto sobre la venta en la compra, con mínimo presuntivo"
+      "Registra cada año — TxDMV.gov, por correo o la oficina de impuestos del condado; seguro requerido; cuota base de $50.75 más cuotas del condado",
+      "Las inspecciones anuales de seguridad terminaron el 1 de enero de 2025 (HB 3297); se paga una cuota de reemplazo de $7.50 con el registro",
+      "Pruebas de emisiones todavía requeridas en 18 condados (Bexar se unió el 1 de nov. de 2026) — primero pasa, luego registra (\"Dos Pasos, Una Calcomanía\")",
+      "El comprador debe titular el carro dentro de 30 días: título firmado + Formulario 130-U + seguro; multa por retraso de $25 que sube hasta $250",
+      "6.25% de impuesto sobre lo mayor entre el precio pagado o el 80% del valor presuntivo estándar",
+      "Vendedor: las placas normalmente se quedan con el carro; presenta una Notificación de Transferencia de Vehículo dentro de 30 días"
     ],
     "quiz": [
       {
@@ -3777,7 +6625,7 @@ window.APEX_CURRICULUM_ES = {
           "Cada 2 años"
         ],
         "correct": 1,
-        "why": "Cada año."
+        "why": "El registro en Texas se renueva cada año, en línea, por correo o en la oficina de impuestos del condado, y necesitas prueba de seguro para hacerlo."
       },
       {
         "q": "Después de comprar un carro usado, debes transferir el título dentro de:",
@@ -3787,7 +6635,7 @@ window.APEX_CURRICULUM_ES = {
           "90 días"
         ],
         "correct": 1,
-        "why": "30 días; penalidad de $25/mes con tope de $250."
+        "why": "El comprador tiene 30 días. Después, la multa empieza en $25 y sube $25 por cada 30 días adicionales, hasta $250."
       },
       {
         "q": "Tasa de impuesto sobre la venta en TX para la compra de un vehículo:",
@@ -3797,7 +6645,40 @@ window.APEX_CURRICULUM_ES = {
           "8.25%"
         ],
         "correct": 1,
-        "why": "6.25% con un mínimo presuntivo para evitar ventas con precio falso bajo."
+        "why": "6.25%. En un carro usado de un vendedor particular, se cobra sobre lo mayor entre el precio pagado o el 80% del valor presuntivo estándar, lo que bloquea las ventas con precio falso bajo."
+      },
+      {
+        "q": "Vives en el condado de Lubbock. ¿Qué pasó en 2025 con la inspección anual de tu carro?",
+        "options": [
+          "Nada — todo carro todavía necesita una inspección de seguridad anual",
+          "La inspección de seguridad terminó; pagas una cuota de reemplazo de $7.50 al registrar",
+          "Ahora necesitas una prueba de emisiones en su lugar",
+          "Las inspecciones pasaron a ser cada dos años"
+        ],
+        "correct": 1,
+        "why": "La HB 3297 eliminó la inspección anual de seguridad para la mayoría de los vehículos no comerciales el 1 de enero de 2025, y la reemplazó con una cuota de $7.50 al registrar. Lubbock no es uno de los 18 condados de emisiones, así que no se necesita prueba."
+      },
+      {
+        "q": "Vives en el condado de Harris y se vence tu registro. ¿Cuál es el orden correcto?",
+        "options": [
+          "Renueva el registro y luego hazte la prueba de emisiones dentro de un año",
+          "Pasa primero la inspección de emisiones y luego renueva tu registro",
+          "Sáltate la prueba — las inspecciones terminaron en 2025",
+          "Hazte solo una inspección de seguridad"
+        ],
+        "correct": 1,
+        "why": "Harris es uno de los 18 condados de emisiones. Con \"Dos Pasos, Una Calcomanía\", el carro debe pasar su prueba de emisiones antes de poder renovar el registro."
+      },
+      {
+        "q": "Le vendes tu carro viejo a un desconocido. ¿Qué te protege si el comprador acumula cobros de peaje antes de titularlo?",
+        "options": [
+          "Quitarle las placas y quedártelas",
+          "Presentar una Notificación de Transferencia de Vehículo ante el TxDMV dentro de 30 días",
+          "Guardar una copia de los mensajes de texto del comprador",
+          "Nada — eres responsable hasta que el comprador lo titule"
+        ],
+        "correct": 1,
+        "why": "La Notificación de Transferencia de Vehículo (en línea o con el Formulario VTR-346) registra la fecha de venta, así que los peajes, multas o delitos posteriores no se te cobran a ti. En Texas, las placas normalmente se quedan con el carro."
       }
     ]
   },
@@ -3936,9 +6817,10 @@ window.APEX_CURRICULUM_ES = {
   "8.4": {
     "title": "Comprar un carro usado — título, ley del limón, y las trampas",
     "body": [
-      "El Código de Transporte de Texas §501.145 te da 30 días desde la fecha de venta para transferir el título a tu nombre. Pierde esa ventana y empiezas a acumular una penalidad de $25 más otros $25 cada mes, con tope de $250. Más importante aún, el vendedor puede seguir legalmente juntando multas, peajes, e incluso responsabilidad por choques contra el título viejo hasta que lo transfieras. Siempre haz la transferencia en la oficina de impuestos del condado — no de \"luego lo mando por correo\". Lleva el título firmado, una factura de venta, comprobante de seguro a tu nombre, y la declaración del odómetro (requerida a nivel federal para cualquier carro de menos de 20 años). La declaración del odómetro no es un trámite de adorno: alterar un odómetro hacia atrás es un delito grave federal bajo 49 USC §32703, y el remedio del comprador incluye daños triples.",
-      "Antes de firmar nada, haz tres revisiones. Primero, corre el VIN — el número de 17 caracteres en el tablero y el marco de la puerta — por el Sistema Nacional de Información de Títulos de Vehículos Motorizados (vehiclehistory.gov) o CarFax/AutoCheck. Estás buscando títulos de salvamento, títulos por inundación, banderas de odómetro alterado, y choques no declarados. Segundo, consigue un mecánico independiente que inspeccione el carro antes de la compra — $100–$150 en cualquier taller, y se paga solo la primera vez que agarra un problema de transmisión de $4,000. Tercero, revisa al vendedor. Un vendedor particular tiene que entregarte un título firmado a su nombre. Si el título está a nombre de alguien más (\"mi primo es el dueño pero yo lo vendo por él\"), lárgate — eso se llama venta de banqueta (curbstone), es ilegal en TX, y lo más probable es que termines con un carro que no puedes registrar.",
-      "La Ley del Limón de TX (Código de Ocupaciones de Texas Capítulo 2301) cubre vehículos NUEVOS, no usados, y solo por defectos que perjudican sustancialmente el uso, el valor o la seguridad. Los umbrales: cuatro intentos de reparación por el mismo defecto en los primeros 24 meses/24,000 millas, O dos intentos por un defecto de seguridad serio, O 30 días fuera de servicio por reparación. Para carros usados, tienes una protección más débil — Texas no impone una garantía implícita de comerciabilidad en la mayoría de las ventas particulares de carros usados, y los concesionarios pueden vender \"tal como está\" (as-is) si pegan la calcomanía federal de la Guía del Comprador en la ventana. Los lotes de \"compra aquí, paga aquí\" (buy here, pay here) son donde aplastan a los adolescentes: tasas de interés de 20–29% de APR, interruptores de apagado por GPS que deshabilitan el carro si te atrasas un día, y cláusulas de arbitraje que te quitan el derecho a demandar. Lee el contrato. Si trae las palabras \"dispositivo de apagado por GPS\", eso es un \"no\". Si no puedes conseguir financiamiento por una cooperativa de crédito o un banco, el carro no es el carro correcto para ti todavía — no porque los concesionarios digan que no, sino porque las matemáticas dicen que no."
+      "El Código de Transporte de Texas §501.145 te da 30 días desde la fecha de venta para transferir el título a tu nombre. Pierde esa ventana y empiezas a acumular una penalidad de $25 más otros $25 cada mes, con tope de $250. Más importante aún, hasta que lo transfieras, los registros del estado siguen mostrando al vendedor como dueño, no puedes registrar el carro a tu nombre, y los peajes y multas pueden terminar en una disputa entre ustedes. Siempre haz la transferencia en la oficina de impuestos del condado — no de \"luego lo mando por correo\". Lleva el título firmado, el Formulario 130-U (Solicitud de Título y/o Registro de Texas) firmado por ti y por el vendedor, una factura de venta, comprobante de seguro a tu nombre, y la declaración del odómetro (requerida a nivel federal para cualquier carro de menos de 20 años). La declaración del odómetro no es un trámite de adorno: alterar un odómetro hacia atrás es un delito grave federal bajo 49 USC §32703, y el remedio del comprador incluye daños triples.",
+      "Antes de firmar nada, haz tres revisiones. Primero, corre el VIN — el número de 17 caracteres en el tablero y el marco de la puerta — por el Sistema Nacional de Información de Títulos de Vehículos Motorizados (vehiclehistory.gov) o CarFax/AutoCheck. Estás buscando títulos de salvamento, títulos por inundación, banderas de odómetro alterado, y choques no declarados. Segundo, consigue un mecánico independiente que inspeccione el carro antes de la compra — $100–$150 en cualquier taller, y se paga solo la primera vez que agarra un problema de transmisión de $4,000. Tercero, revisa al vendedor. Un vendedor particular tiene que entregarte un título firmado a su nombre. Si el título está a nombre de alguien más (\"mi primo es el dueño pero yo lo vendo por él\"), lárgate — pasar un título que nunca se puso a nombre del vendedor se llama \"saltarse el título\" (title jumping), es una señal clásica de un \"curbstoner\" (un comerciante sin licencia que se hace pasar por vendedor particular), y lo más probable es que termines con un carro que no puedes registrar.",
+      "La Ley del Limón de TX (Código de Ocupaciones de Texas Capítulo 2301) cubre vehículos NUEVOS, no usados, y solo por defectos que perjudican sustancialmente el uso, el valor o la seguridad. Los umbrales: cuatro intentos de reparación por el mismo defecto en los primeros 24 meses/24,000 millas, O dos intentos por un defecto de seguridad serio, O 30 días fuera de servicio por reparación. Para carros usados, tienes una protección más débil — Texas no impone una garantía implícita de comerciabilidad en la mayoría de las ventas particulares de carros usados, y los concesionarios pueden vender \"tal como está\" (as-is) si pegan la calcomanía federal de la Guía del Comprador en la ventana. Los lotes de \"compra aquí, paga aquí\" (buy here, pay here) son donde aplastan a los adolescentes: tasas de interés de 20–29% de APR, interruptores de apagado por GPS que deshabilitan el carro si te atrasas un día, y cláusulas de arbitraje que te quitan el derecho a demandar. Lee el contrato. Si trae las palabras \"dispositivo de apagado por GPS\", eso es un \"no\". Si no puedes conseguir financiamiento por una cooperativa de crédito o un banco, el carro no es el carro correcto para ti todavía — no porque los concesionarios digan que no, sino porque las matemáticas dicen que no.",
+      "Estas son esas matemáticas. Pide prestados $12,000 a 60 meses con un 7% de APR en una cooperativa de crédito y tu pago es de unos $238 al mes; pagas unos $14,257 en total, así que el préstamo cuesta unos $2,257. Pide los mismos $12,000 a 60 meses con un 24% de APR en un lote de \"compra aquí, paga aquí\" y el pago sube a unos $345 al mes, y pagas unos $20,713 — cerca de $8,700 de intereses, más de dos tercios del precio del carro. Antes de firmar, fíjate en el total de pagos del contrato, no solo en la cantidad mensual, y recuerda que el seguro, el registro, la gasolina y el mantenimiento van aparte."
     ],
     "keyPoints": [
       "Transfiere el título dentro de los 30 días de la compra (Código de Transp. de TX §501.145) — las multas y la responsabilidad se acumulan si lo pierdes",
@@ -3979,7 +6861,40 @@ window.APEX_CURRICULUM_ES = {
           "El carro tiene rines de mercado de accesorios."
         ],
         "correct": 2,
-        "why": "Un título a un nombre diferente es la firma de una venta de banqueta (curbstone) — ilegal en TX, y lo más probable es que no puedas registrar el carro. Los otros puntos pueden ser normales en una venta particular; un título que no coincide no."
+        "why": "Un título a nombre de otra persona apunta a que se saltaron el título o a un curbstoner, y lo más probable es que no puedas registrar el carro. Los otros puntos pueden ser normales en una venta particular; un título que no coincide no."
+      },
+      {
+        "q": "Pides prestados $12,000 a 60 meses. ¿Más o menos cuánto más pagas en total con un 24% de APR que con un 7%?",
+        "options": [
+          "Unos $500",
+          "Unos $1,500",
+          "Unos $6,500",
+          "Ninguna diferencia — lo que importa es el pago mensual"
+        ],
+        "correct": 2,
+        "why": "Al 7% pagas unos $14,257; al 24%, unos $20,713 — cerca de $6,500 más por el mismo carro. Siempre compara el total de pagos, no solo la cantidad mensual."
+      },
+      {
+        "q": "¿Qué formulario firman el comprador y el vendedor para solicitar un título de Texas a nombre del comprador?",
+        "options": [
+          "Formulario 130-U, Solicitud de Título y/o Registro de Texas",
+          "Formulario DL-14A",
+          "Formulario VTR-216",
+          "Formulario DE-964"
+        ],
+        "correct": 0,
+        "why": "El Formulario 130-U es la solicitud de título. Lo llevas, junto con el título firmado y el comprobante de seguro, a la oficina de impuestos del condado dentro de 30 días de la venta."
+      },
+      {
+        "q": "Antes de comprar un carro usado, la mejor forma de revisar si tiene título de salvamento, daño por inundación o el odómetro alterado es:",
+        "options": [
+          "Confiar en la descripción del vendedor",
+          "Revisar el VIN en un servicio de historial de vehículos y que un mecánico independiente inspeccione el carro",
+          "Revisar que la pintura brille",
+          "Pedir la etiqueta original de la ventana del carro"
+        ],
+        "correct": 1,
+        "why": "Una revisión del VIN (por ejemplo, en el Sistema Nacional de Información de Títulos de Vehículos Motorizados) revela títulos marcados y problemas del odómetro, y una inspección independiente detecta fallas mecánicas que el vendedor quizás no mencione."
       }
     ]
   },
@@ -4064,23 +6979,23 @@ window.APEX_CURRICULUM_ES = {
     "title": "Puntos clave del código de tránsito de TX que te van a preguntar",
     "body": [
       "Casi toda la ley de tránsito es una sola idea disfrazada de mil maneras: sé predecible. Cada regla de abajo existe para que los desconocidos a tu alrededor puedan adivinar lo que estás a punto de hacer. Cuando señalas, cuando prendes los faros, cuando mantienes la velocidad que todos esperan en ese camino, les estás mandando a los demás conductores un mensaje sobre el que pueden actuar. Rompe el patrón y la gente adivina mal, y adivinar mal a 60 mph es como ocurren los choques.",
-      "Empieza con la velocidad. Texas tiene límites \"prima facie\" por defecto que aplican aun cuando no hay letrero puesto: 30 mph en una calle residencial, 70 mph en la mayoría de las carreteras, y 75 (a veces hasta 85 en unos pocos peajes rurales designados) en las interestatales rurales. Un letrero puesto siempre le gana al límite por defecto — si el letrero dice 45, el límite es 45 sin importar cómo se vea el camino. Y un letrero faltante nunca significa \"sin límite\"; significa que entra el valor por defecto de la ley.",
+      "Empieza con la velocidad. Texas tiene límites \"prima facie\" por defecto que aplican aun cuando no hay letrero puesto: 30 mph en un distrito urbano (incluidas las calles residenciales), y 70 mph en carreteras numeradas fuera de distritos urbanos — incluidas las interestatales rurales y los caminos farm-to-market (§545.352). Muchas interestatales rurales tienen límites más altos después de un estudio del estado, y el límite más alto puesto en cualquier parte de Texas es 85 mph. Un letrero puesto siempre le gana al límite por defecto — si el letrero dice 45, el límite es 45 sin importar cómo se vea el camino. Y un letrero faltante nunca significa \"sin límite\"; significa que entra el valor por defecto de la ley.",
       "Aquí está la parte que los conductores nuevos subestiman: la velocidad no se trata solo de la multa. Ir más o menos 10+ por encima del límite puesto es donde muchos fiscales de Texas empiezan a tratarlo como imprudencia en vez de una simple infracción, sobre todo en una zona escolar o de construcción. Pero el costo real es la física — tu distancia de frenado crece con el cuadrado de tu velocidad, así que ir de 30 a 40 no le suma un tercio más a la distancia de frenado, casi la duplica. El número del letrero es un techo de seguridad, no una meta.",
       "Los faros son una regla de visibilidad, y la ley es específica. En Texas debes traer los faros prendidos desde 30 minutos después del atardecer hasta 30 minutos antes del amanecer. Ese margen del crepúsculo importa — la media hora después de que se mete el sol es cuando tus ojos se están ajustando y eres más difícil de ver. Así que \"todavía no está oscuro\" no es defensa; el reloj, no el brillo, decide.",
       "La regla de los faros tiene un segundo gatillo que no tiene nada que ver con la hora del día: cada vez que la visibilidad baja de 1,000 pies, las luces son obligatorias. Eso cubre lluvia fuerte, neblina, tormentas de polvo y humo. La lluvia por sí sola no exige automáticamente los faros, pero la lluvia lo suficientemente fuerte para cortar tu línea de vista sí — y prenderlos también te hace VISIBLE a ti, que es el punto más grande. Las luces diurnas de circulación no son lo mismo que los faros, y no prenden tus luces traseras.",
       "Las direccionales son el dispositivo de seguridad más barato del carro, y Texas las requiere para cada vuelta y cada cambio de carril — sin excepciones por \"solo me muevo un carril\". La señal debe prenderse al menos 100 pies antes de la maniobra en una calle residencial, y necesitas más tiempo de anticipación a velocidad de carretera porque los carros cubren terreno más rápido. Señalar mientras ya estás dando la vuelta es casi inútil; el punto entero es avisarle a la gente ANTES de moverte.",
       "Los cinturones de seguridad en Texas no son una regla de \"los adultos escogen, los niños se abrochan\" — son obligatorios para cada ocupante, en cada asiento, adelante y atrás. Si alguien menor de 17 en tu carro va sin cinturón, TÚ el conductor recibes la multa, aunque vaya en el asiento de atrás. Los pasajeros de 17 y más son legalmente responsables de sí mismos, pero tú eres quien tiene que insistir, porque en un choque un pasajero de atrás sin cinturón se vuelve un proyectil que puede matar a los de adelante.",
       "Las reglas de derecho de paso en realidad son solo desempates de quién va primero para que dos carros no traten de ocupar el mismo espacio. En un alto de cuatro vías, el primero en llegar va primero; si llegan juntos, el carro de la derecha lo tiene. Cedes al entrar a un camino, al dar vuelta a la izquierda cruzando el tráfico, y a cualquier vehículo que ya esté en la intersección. \"Yo tenía el derecho de paso\" nunca es algo que puedas decir después de un choque — el derecho de paso es algo que das, no algo que tomas.",
-      "La distancia de seguimiento amarra todo esto. Texas no pone un número mágico, pero el estándar que se enseña y se examina es la regla de los tres segundos: escoge un punto fijo adelante, y cuando el carro de enfrente lo pase, deberías poder contar \"mil uno, mil dos, mil tres\" antes de que tú llegues al mismo punto. Duplícalo a seis segundos en lluvia, más en hielo. Pegarte erosiona todos los demás márgenes que has construido; es el único hábito que convierte un pequeño error adelante de ti en tu choque.",
+      "La distancia de seguimiento amarra todo esto. El Manual del Conductor de Texas (DL-7) recomienda al menos 2 segundos a 30 mph o menos y al menos 4 segundos arriba de 30 mph en buenas condiciones — y 4 segundos es la mejor práctica para un conductor nuevo. Escoge un punto fijo adelante, y cuando el carro de enfrente lo pase, deberías poder contar \"mil uno, mil dos, mil tres, mil cuatro\" antes de que tú llegues al mismo punto. Agrega más tiempo con lluvia, y mucho más en hielo. Pegarte erosiona todos los demás márgenes que has construido; es el único hábito que convierte un pequeño error adelante de ti en tu choque.",
       "Júntalo todo y el hilo conductor es obvio: el código no es una lista de \"trampitas\" arbitrarias, es un guion compartido. Mantén la velocidad esperada, préndete cuando se supone que debes, anuncia cada movimiento 100 pies antes, mantén a todos abrochados, da el derecho de paso en vez de arrebatarlo, y deja tres segundos de aire. Haz esas seis cosas y eres predecible — y los conductores predecibles casi nunca sorprenden a nadie hasta provocar un choque."
     ],
     "keyPoints": [
-      "Velocidades por defecto: 30 residencial, 70 la mayoría de carreteras, 75–85 algunas interestatales rurales; el letrero puesto siempre gana",
+      "Velocidades por defecto: 30 urbano/residencial, 70 carreteras rurales numeradas incl. interestatales y caminos FM; los letreros puestos (hasta 85) siempre ganan",
       "Faros: 30 min después del atardecer a 30 min antes del amanecer, O visibilidad menor a 1,000 pies",
       "Señala cada vuelta Y cambio de carril, al menos 100 pies antes (más en carreteras)",
       "Cinturones: TODOS los ocupantes, todos los asientos — el conductor recibe la multa por cualquier pasajero sin cinturón menor de 17",
       "El derecho de paso se da, no se toma; alto de cuatro vías = el primero en llegar va, los empates van a la derecha",
-      "Distancia de seguimiento: 3 segundos en seco, duplícala en lluvia"
+      "Distancia de seguimiento (DL-7): al menos 2 segundos a 30 mph o menos, 4 segundos arriba de 30 mph; más con lluvia"
     ],
     "quiz": [
       {
@@ -4139,15 +7054,15 @@ window.APEX_CURRICULUM_ES = {
         "why": "El primero en llegar va primero; en una llegada simultánea, el vehículo de la derecha tiene el derecho de paso. El derecho de paso se da, no se arrebata."
       },
       {
-        "q": "La regla de distancia de seguimiento de tres segundos en condiciones secas debe ajustarse a aproximadamente cuánto en lluvia fuerte?",
+        "q": "En la carretera, ¿a cuánto debe ajustarse aproximadamente el intervalo de seguimiento de 4 segundos del manual con lluvia fuerte?",
         "options": [
-          "Quédate en tres segundos",
-          "Bájala a un segundo",
-          "Como seis segundos (duplícala)",
+          "Quédate en cuatro segundos",
+          "Bájalo a dos segundos",
+          "Auméntalo — unos seis segundos o más",
           "Pégate para ver mejor"
         ],
         "correct": 2,
-        "why": "El pavimento mojado más o menos reduce la tracción, así que duplica el espacio a unos seis segundos — y más en hielo. La distancia de seguimiento es el margen que absorbe un error adelante de ti."
+        "why": "El pavimento mojado reduce la tracción y alarga la distancia para frenar, así que súmale tiempo a la base de 4 segundos — unos seis segundos o más, y todavía más en hielo. La distancia de seguimiento es el margen que absorbe un error adelante de ti."
       },
       {
         "q": "Ir más o menos 10+ mph por encima del límite puesto en Texas es significativo principalmente porque:",
@@ -4204,11 +7119,11 @@ window.APEX_CURRICULUM_ES = {
     "title": "Anti-textos, Quítate del Camino, Ley Lisa Torry Smith",
     "body": [
       "Tres leyes de Texas existen porque alguien murió o quedó lisiado, y la legislatura decidió que las reglas viejas no eran suficientes. Anti-textos, Quítate del Camino, y la Ley Lisa Torry Smith no son burocracia al azar — cada una es una cerca construida al borde de un precipicio específico del que la gente seguía cayéndose manejando. Apréndelas como historias, no como números de estatuto, y se te van a quedar.",
-      "La ley anti-textos, Código de Transporte §545.4251, entró en vigor en todo el estado en 2017 y prohíbe escribir, enviar o leer un mensaje electrónico mientras manejas. La primera ofensa va de $25 a $99; una reincidencia es de $100 a $200. El mito es que \"solo lo estaba leyendo, no escribiendo\" te salva — no es cierto, porque leer está nombrado en el estatuto, y aunque no lo estuviera, sostener el teléfono le da al oficial una multa aparte por manejo distraído. Si eres menor de 18 con licencia provisional, la regla es aún más dura: NINGÚN dispositivo inalámbrico, incluyendo manos libres.",
+      "La ley anti-textos, Código de Transporte §545.4251, entró en vigor en todo el estado en 2017 y prohíbe escribir, enviar o leer un mensaje electrónico mientras manejas. La primera ofensa va de $25 a $99; una reincidencia es de $100 a $200. El mito es que \"solo lo estaba leyendo, no escribiendo\" te salva — no es cierto, porque leer está nombrado en el estatuto. Si textear causa un choque que mata o lesiona gravemente a alguien, se vuelve un delito menor Clase A con hasta un año de cárcel y una multa de $4,000. Sé preciso en un detalle: la prohibición estatal aplica mientras operas el vehículo \"a menos que el vehículo esté detenido\" (§545.4251(b)), y tiene defensas para el uso de manos libres, la navegación, la música y las emergencias. Esa excepción por estar detenido NO ayuda a un conductor menor de 18: el Código de Transporte §545.424 prohíbe todo uso de dispositivos inalámbricos a los conductores menores de 18, manos libres incluido, sin excepción por estar detenido en el tráfico. Algunas ciudades de Texas también tienen ordenanzas de manos libres más estrictas.",
       "Por qué la ley es tan tajante al respecto: enviar o leer un texto te quita los ojos del camino por unos cinco segundos. A 55 mph, cinco segundos es el largo de un campo de fútbol americano recorrido esencialmente a ciegas. No estás \"haciendo varias cosas a la vez\" — tu cerebro está repartiéndose en rebanadas de tiempo, y las rebanadas que le da al teléfono son rebanadas en las que eres un misil sin guía. La ley solo trata de recuperar esos cinco segundos.",
-      "La ley de Quítate del Camino / Baja la Velocidad, §545.157, protege a la gente parada en el acotamiento que no se puede proteger sola. Cuando CUALQUIER vehículo con luces intermitentes activadas está parado en el acotamiento — policía, bomberos, EMS, una grúa, una cuadrilla de TxDOT, hasta un automovilista varado con intermitentes en algunas aplicaciones — tienes dos opciones legales: muévete un carril completo lejos de ellos, o, si no puedes moverte con seguridad, baja a 20 mph por debajo del límite puesto (o a 5 mph si el límite es 25 o menos).",
-      "Las penas de Quítate del Camino suben rápido porque el daño es muy predecible. Una primera ofensa sin daño es una multa de hasta $200; ofensas posteriores o agravadas van hasta $500; y si causas lesiones corporales, salta a un delito menor Clase B con hasta $2,000 y posible cárcel. Trabajadores de carretera y patrulleros mueren cada año por conductores que \"no vieron\" una pared de luces intermitentes — la ley asume que los puedes ver y te castiga por no actuar al respecto.",
-      "La Ley Lisa Torry Smith, §552.0085, entró en vigor en 2021 y lleva el nombre de una madre que murió en un cruce peatonal mientras llevaba a su hijo a la escuela. Antes de esta ley, un conductor que atropellaba a un peatón y \"solo\" no cedía el paso a menudo enfrentaba poco más que una multa de tránsito. La ley cambió eso: no ceder el paso a un peatón y causarle lesiones ahora puede ser un delito menor criminal o, cuando la lesión es lesión corporal grave, un delito grave de cárcel estatal que conlleva hasta dos años.",
+      "La ley de Quítate del Camino / Baja la Velocidad, §545.157, protege a la gente parada en el acotamiento que no se puede proteger sola. Cubre vehículos de emergencia detenidos con luces encendidas (policía, bomberos, EMS), grúas, vehículos de TxDOT y de mantenimiento o construcción de carreteras, vehículos de servicio de empresas de servicios públicos, camiones de basura y reciclaje, vehículos de autopistas de peaje y — desde el 1 de septiembre de 2025 — vehículos de control de animales que retiran un animal del camino y vehículos locales de control de estacionamiento, todos con luces intermitentes. Al acercarte a uno, tienes dos opciones legales: sal del carril más cercano si hay dos o más carriles en tu dirección, o baja a 20 mph por debajo del límite puesto (o a 5 mph si el límite es menor de 25). Un carro varado solo con las intermitentes no está cubierto por el estatuto, pero moverte por él sigue siendo lo más seguro.",
+      "Las penas de Quítate del Camino suben rápido porque el daño es muy predecible. Una primera ofensa es una multa de $500 a $1,250. Una segunda ofensa dentro de cinco años es de $1,000 a $2,000, y el tribunal puede suspender tu licencia hasta seis meses. Si causas lesiones corporales, se vuelve un delito menor Clase A — hasta un año de cárcel y una multa de $4,000 — y una reincidencia con lesiones es un delito grave de cárcel estatal (§545.157(c)). Trabajadores de carretera y patrulleros mueren cada año por conductores que \"no vieron\" una pared de luces intermitentes — la ley asume que los puedes ver y te castiga por no actuar al respecto.",
+      "La Ley Lisa Torry Smith (SB 1055, en vigor desde el 1 de septiembre de 2021, hoy Código de Transporte §545.428) lleva el nombre de una madre que murió en un cruce peatonal mientras llevaba a su hijo a la escuela. Antes de esta ley, un conductor que atropellaba a un peatón y \"solo\" no cedía el paso a menudo enfrentaba poco más que una multa de tránsito. La ley cambió eso: un conductor que, con negligencia criminal, opera un vehículo en un cruce peatonal y lesiona a un peatón o a una persona en bicicleta o scooter comete un delito menor Clase A, y si la lesión es lesión corporal grave, un delito grave de cárcel estatal que conlleva hasta dos años.",
       "El detalle que hace tropezar a los conductores: el deber de parar aplica también a los cruces peatonales NO MARCADOS, no solo a los pintados con letrero. En básicamente cualquier intersección, un cruce peatonal invisible se extiende a lo ancho del camino siguiendo la línea de las banquetas, y un peatón en él tiene el derecho de paso. No puedes alegar \"no había líneas blancas\" — el cruce peatonal legal está ahí, lo haya pintado alguien o no.",
       "Así es como de verdad se manejan estas tres leyes en vez de solo memorizarlas. Teléfono: vive en un portavasos o en tu bolsillo, no en tu mano, todo el tiempo que el carro esté en marcha — configura la navegación antes de arrancar. Luces intermitentes adelante en el acotamiento: suelta el acelerador, señala, muévete un carril; si de verdad no puedes, baja 20 por debajo y pasa despacio. Intersecciones: trata cada esquina como si hubiera un cruce peatonal pintado ahí, porque legalmente lo hay, y escanea las banquetas antes de dar vuelta.",
       "Nota el hilo común — las tres leyes se tratan de gente que es más frágil que tú en tu caja de acero de dos toneladas. El que textea pone en peligro a todos porque su atención se fue. El que viola Quítate del Camino pone en peligro a un trabajador parado expuesto sobre el asfalto. El que viola el cruce peatonal pone en peligro a un peatón con nada más que piel entre él y tu defensa. Texas escribió penas más grandes precisamente donde el desbalance de poder es mayor.",
@@ -4217,9 +7132,9 @@ window.APEX_CURRICULUM_ES = {
     "keyPoints": [
       "Anti-textos (§545.4251): nada de escribir, enviar, O leer; $25–$99 primera ofensa; provisional menor de 18 = ningún dispositivo",
       "Textear te quita los ojos del camino ~5 seg — un campo de fútbol a ciegas a velocidad de carretera",
-      "Quítate del Camino (§545.157): vehículo en acotamiento con luces intermitentes = muévete un carril O baja a 20 por debajo del límite",
-      "Penas de Quítate del Camino: hasta $200 la primera, hasta $500 reincidencia, Clase B + hasta $2,000 si causas lesiones",
-      "Ley Lisa Torry Smith (§552.0085): debes ceder a peatones en cruces NO MARCADOS en intersecciones también",
+      "Quítate del Camino (§545.157): vehículo cubierto con luces intermitentes = sal del carril más cercano O baja a 20 por debajo del límite (5 mph si el límite es menor de 25)",
+      "Penas de Quítate del Camino: $500–$1,250 la primera; $1,000–$2,000 reincidencia dentro de 5 años; delito menor Clase A si alguien resulta lesionado",
+      "Ley Lisa Torry Smith (SB 1055, §545.428): lesionar a un peatón en un cruce peatonal es un delito — incluidos los cruces NO MARCADOS en intersecciones",
       "Ley Lisa Torry Smith: causar lesiones puede ser delito menor o delito grave de cárcel estatal (hasta 2 años)"
     ],
     "quiz": [
@@ -4238,15 +7153,15 @@ window.APEX_CURRICULUM_ES = {
         "q": "Bajo el §545.4251, la afirmación \"solo estaba leyendo el texto, no escribiendo\" es:",
         "options": [
           "Una defensa válida — leer es legal",
-          "No es defensa — leer está nombrado en el estatuto y sostener el teléfono invita a una multa aparte",
+          "No es defensa — leer un mensaje está nombrado en el estatuto",
           "Solo es defensa para conductores mayores de 18",
           "Solo es defensa en zonas escolares"
         ],
         "correct": 1,
-        "why": "Leer un mensaje electrónico está expresamente cubierto, y el simple hecho de sostener el teléfono respalda una multa aparte por manejo distraído."
+        "why": "El §545.4251(b) prohíbe usar un dispositivo de mano para leer, escribir o enviar un mensaje electrónico mientras operas un vehículo, así que leer está expresamente cubierto."
       },
       {
-        "q": "La Ley Lisa Torry Smith (§552.0085) requiere que los conductores cedan el paso a los peatones en:",
+        "q": "La Ley Lisa Torry Smith (SB 1055, 2021) protege a los peatones en:",
         "options": [
           "Solo cruces peatonales marcados",
           "Cualquier cruce peatonal, incluyendo los NO MARCADOS en intersecciones",
@@ -4259,13 +7174,13 @@ window.APEX_CURRICULUM_ES = {
       {
         "q": "Multa de primera ofensa de la ley Quítate del Camino de TX (§545.157) sin lesiones:",
         "options": [
+          "De $500 a $1,250",
           "Hasta $200",
-          "Hasta $1,000",
-          "Hasta $2,000",
+          "Hasta $50",
           "Sin multa, solo una advertencia"
         ],
         "correct": 0,
-        "why": "Hasta $200 por una primera ofensa básica; las reincidencias van más alto, y causar lesiones escala a un delito menor Clase B con hasta $2,000 y posible cárcel."
+        "why": "§545.157(c): de $500 a $1,250 por una primera ofensa; de $1,000 a $2,000 por una reincidencia dentro de cinco años; y un delito menor Clase A si alguien resulta lesionado."
       },
       {
         "q": "Bajo la ley Quítate del Camino, si no puedes cambiar de carril con seguridad lejos de un vehículo con luces intermitentes en el acotamiento, debes:",
@@ -4276,7 +7191,7 @@ window.APEX_CURRICULUM_ES = {
           "Acelerar para librar la zona más rápido"
         ],
         "correct": 1,
-        "why": "Las dos opciones legales son moverte un carril O bajar a 20 mph por debajo del límite puesto (5 mph si el límite es 25 o menos)."
+        "why": "Las dos opciones legales son moverte un carril O bajar a 20 mph por debajo del límite puesto (5 mph si el límite es menor de 25)."
       },
       {
         "q": "No ceder el paso a un peatón y causarle lesiones corporales graves bajo la Ley Lisa Torry Smith puede ser:",
@@ -4287,7 +7202,7 @@ window.APEX_CURRICULUM_ES = {
           "Nada, si el cruce peatonal no estaba marcado"
         ],
         "correct": 1,
-        "why": "La ley elevó la pena: causar lesiones puede ser delito menor, y una lesión corporal grave puede ser un delito grave de cárcel estatal de hasta dos años."
+        "why": "Según el §545.428 (agregado por la SB 1055), causar lesiones corporales en un cruce peatonal es un delito menor Clase A, y una lesión corporal grave lo vuelve un delito grave de cárcel estatal de hasta dos años."
       },
       {
         "q": "¿Más o menos qué distancia recorre un carro a 55 mph durante los ~5 segundos que toma leer o enviar un texto?",
@@ -4314,28 +7229,28 @@ window.APEX_CURRICULUM_ES = {
     ],
     "worked": {
       "setup": "Vas manejando a 60 mph en una carretera de Texas cuando ves luces ámbar intermitentes en el acotamiento derecho como a un cuarto de milla adelante — una grúa está enganchando un carro descompuesto, y una persona con chaleco está parada junto a él. Hay un carro en el carril a tu izquierda, pero va un par de segundos atrás.",
-      "walkthrough": "La ley Quítate del Camino, §545.157, te da exactamente dos jugadas legales y debes escoger una antes de llegar a esa grúa. Mejor opción: señala a la izquierda, revisa el espejo y el punto ciego, y muévete un carril completo para que haya un carril vacío de margen entre tú y el trabajador del chaleco — el carro a tu izquierda va lo suficientemente atrás para dejarte entrar. Si un carril más rápido a tu izquierda hiciera inseguro el cambio, tu respaldo es quedarte y bajar a 20 mph por debajo del límite, así que hasta 40, y pasar despacio. Lo que NO puedes hacer es mantener 60 en el carril derecho a unos pies de una persona parada en el asfalto. Haz eso y la rozas, y no estás viendo una multa — estás viendo un delito menor Clase B, hasta $2,000, y posible cárcel. La ley entera es una decisión tomada un cuarto de milla antes."
+      "walkthrough": "La ley Quítate del Camino, §545.157, te da exactamente dos jugadas legales y debes escoger una antes de llegar a esa grúa. Mejor opción: señala a la izquierda, revisa el espejo y el punto ciego, y muévete un carril completo para que haya un carril vacío de margen entre tú y el trabajador del chaleco — el carro a tu izquierda va lo suficientemente atrás para dejarte entrar. Si un carril más rápido a tu izquierda hiciera inseguro el cambio, tu respaldo es quedarte y bajar a 20 mph por debajo del límite, así que hasta 40, y pasar despacio. Lo que NO puedes hacer es mantener 60 en el carril derecho a unos pies de una persona parada en el asfalto. Aun sin que nadie salga herido, es una multa de $500 a $1,250. Si la rozas, estás viendo un delito menor Clase A — hasta un año de cárcel y una multa de $4,000. La ley entera es una decisión tomada un cuarto de milla antes."
     },
     "miniScenario": {
-      "prompt": "Estás parado en un semáforo en rojo y un texto de tu chat grupal ilumina tu teléfono en el portavasos. El semáforo sigue en rojo. ¿Qué haces?",
+      "prompt": "Tienes 17 años, estás parado en un semáforo en rojo y un texto de tu chat grupal ilumina tu teléfono en el portavasos. El semáforo sigue en rojo. ¿Qué haces?",
       "options": [
-        "Lee y responde ahora — estás parado, así que la ley no aplica.",
-        "Déjalo; ocúpate de eso solo después de estacionarte, porque sigues \"manejando\" y te pueden multar.",
+        "Lee y responde ahora — la ley de textos exceptúa al vehículo detenido, así que no aplica.",
+        "Déjalo hasta que te estaciones: la prohibición para menores de 18 no tiene excepción por estar detenido.",
         "Échale un vistazo rápido mientras el semáforo está en rojo, luego déjalo antes del verde."
       ],
       "correct": 1,
       "feedback": {
         "0": {
           "good": false,
-          "body": "Estar parado en un semáforo no te hace \"estacionado\". Estás operando un vehículo en un carril de circulación, el semáforo puede ponerse verde a media escritura, y un oficial todavía puede multarte. El hábito de cinco segundos con los ojos fuera que construyes en el semáforo es el mismo hábito que mata a velocidad."
+          "body": "Medio cierto, y esa es la trampa. La prohibición de textear para adultos (§545.4251) sí exceptúa al vehículo detenido, pero a los 17 te cubre el §545.424, que prohíbe todo uso de dispositivos inalámbricos a los conductores menores de 18 sin excepción por estar detenido en el tráfico. Y el semáforo puede ponerse verde a media escritura."
         },
         "1": {
           "good": true,
-          "body": "Correcto. Lo seguro y legal por defecto es que el teléfono se queda sin tocar hasta que el carro esté de verdad estacionado. Un semáforo en rojo no es una pausa en el manejo — es una pausa, y el mensaje puede esperar dos minutos."
+          "body": "Correcto. Siendo menor de 18, el teléfono se queda sin tocar hasta que el carro esté de verdad estacionado. Incluso cuando cumplas 18 y te aplique la excepción por estar detenido, un semáforo en rojo es una pausa, no un descanso — el mensaje puede esperar dos minutos."
         },
         "2": {
           "good": false,
-          "body": "\"Solo un vistazo rápido\" es exactamente el comportamiento que el §545.4251 ataca — leer está nombrado en el estatuto. Y el vistazo entrena el reflejo de alcanzar el teléfono mientras estás en el asiento del conductor, que es la parte peligrosa."
+          "body": "Un \"vistazo rápido\" sigue siendo usar un dispositivo inalámbrico, lo cual el §545.424 prohíbe a todo conductor menor de 18. Y el vistazo entrena el reflejo de alcanzar el teléfono mientras estás en el asiento del conductor, que es la parte peligrosa."
         }
       }
     }
@@ -4346,19 +7261,19 @@ window.APEX_CURRICULUM_ES = {
       "Texas no le entrega a un joven de 16 años la misma licencia que a uno de 40, y la razón es simple: el riesgo de choque para los conductores nuevos es más alto en los primeros meses y baja fuertemente con la experiencia. El sistema de Licencia de Conducir Gradual (GDL), incorporado al Código de Transporte §521.204 y secciones relacionadas, es una rampa — te deja construir habilidad en condiciones de bajo riesgo antes de desbloquear las más riesgosas. Piénsalo como la diferencia entre las rueditas de entrenamiento y una bici de carreras: la misma máquina, ajustes muy distintos.",
       "La Fase 1 es el permiso de aprendizaje, disponible a partir de los 15 años después de completar las primeras seis horas de instrucción en aula (el Módulo Uno) y aprobar el examen de conocimientos. Un permiso es manejo supervisado ÚNICAMENTE: un conductor con licencia que tenga al menos 21 años y haya tenido licencia por al menos un año debe ir en el asiento del pasajero delantero cada vez que el carro se mueve. No atrás, no siguiéndote en otro carro, no \"disponible por teléfono\" — en el asiento delantero, despierto, sobrio, y capaz de agarrar el volante. Debes tener el permiso por al menos seis meses y tener al menos 16 años antes de presentar el examen de manejo.",
       "Ese mínimo de seis meses no es una formalidad de la que puedas comprar tu salida — es un piso deliberado diseñado para hacerte pasar por distintas condiciones de manejo: día y noche, seco y mojado, tráfico ligero y pesado. En el programa impartido por los padres también completas 44 horas de trabajo dentro del carro durante esta fase: 7 horas de instrucción al volante, 7 horas de observación dentro del carro, y 30 horas de práctica supervisada, al menos 10 de ellas de noche. Y dentro de los 90 días antes de tu examen de manejo debes completar Impact Texas Teen Drivers (ITTD), un programa gratuito del DPS de unas dos horas. El reloj y las horas ambos tienen que cumplirse; no puedes atajar ninguno.",
-      "La Fase 2 es la licencia provisional, disponible a los 16 después de que has tenido el permiso seis meses y pasado el examen de manejo. Ahora puedes manejar sin supervisión — pero todavía aplican restricciones. Durante los primeros 12 meses hay un toque de queda y un límite de pasajeros. Hasta que cumplas 18, hay una prohibición de dispositivos inalámbricos. Estas reglas son el corazón del sistema y la parte con más probabilidad de salir en el examen, así que conócelas bien.",
-      "Restricción provisional uno: un toque de queda nocturno. Durante los primeros 12 meses, no puedes manejar entre la medianoche y las 5 a.m. a menos que sea por trabajo, una actividad escolar, o una emergencia médica. Esta ventana existe porque manejar de madrugada combina la fatiga, menor visibilidad, y una mayor proporción de conductores intoxicados en el camino — las horas más mortales para un conductor nuevo.",
-      "Restricción dos: ningún dispositivo inalámbrico. Ni de mano, ni manos libres, ni \"solo navegación\" — nada, salvo para pedir ayuda en una emergencia. Según el Código de Transporte §545.424, esto aplica a todo conductor menor de 18, incluyendo a quienes tienen permiso de aprendizaje, porque un conductor nuevo no tiene atención de sobra para una pantalla. Restricción tres, también durante los primeros 12 meses: no más de un pasajero menor de 21 que no sea miembro de tu familia inmediata. Un carro lleno de amigos adolescentes es una de las situaciones más peligrosas para un conductor nuevo, así que la ley lo limita a uno.",
+      "La Fase 2 es la licencia provisional, disponible a los 16 después de que has tenido el permiso seis meses y pasado el examen de manejo. Ahora puedes manejar sin supervisión — pero todavía aplican restricciones. Hasta que cumplas 18, hay un toque de queda, un límite de pasajeros y una prohibición de dispositivos inalámbricos (Código de Transporte §545.424). Desde que entró en vigor la HB 3483 en 2013, el toque de queda y el límite de pasajeros ya no terminan después de tus primeros 12 meses; duran mientras seas menor de 18. Estas reglas son el corazón del sistema y la parte con más probabilidad de salir en el examen, así que conócelas bien.",
+      "Restricción provisional uno: un toque de queda nocturno. Hasta que cumplas 18, no puedes manejar entre la medianoche y las 5 a.m. a menos que sea por trabajo, una actividad escolar, o una emergencia médica. Esta ventana existe porque manejar de madrugada combina la fatiga, menor visibilidad, y una mayor proporción de conductores intoxicados en el camino — las horas más mortales para un conductor nuevo.",
+      "Restricción dos: ningún dispositivo inalámbrico. Ni de mano, ni manos libres, ni \"solo navegación\" — nada, salvo para pedir ayuda en una emergencia. Según el Código de Transporte §545.424, esto aplica a todo conductor menor de 18, incluyendo a quienes tienen permiso de aprendizaje, porque un conductor nuevo no tiene atención de sobra para una pantalla. Restricción tres, también hasta que cumplas 18: no más de un pasajero menor de 21 que no sea miembro de tu familia inmediata. Un carro lleno de amigos adolescentes es una de las situaciones más peligrosas para un conductor nuevo, así que la ley lo limita a uno.",
       "Las reglas de la GDL se suman a todas las demás leyes de tránsito, que siguen aplicando por completo — cinturones de seguridad, límites de velocidad y la prohibición estatal de textear incluidos. Violar una restricción provisional es una infracción de tránsito: puede traer una multa, queda en tu historial de manejo, y puede subir lo que tu familia paga de seguro.",
-      "La Fase 3 es la licencia sin restricciones. Fíjate cómo funcionan los tiempos: si sacas tu licencia provisional a los 16, el toque de queda y el límite de pasajeros terminan después de 12 meses, pero la prohibición del teléfono sigue hasta que cumplas 18. Si sacas la licencia a los 17 y medio, todas las restricciones terminan cuando cumples 18, porque solo aplican a conductores menores de 18.",
+      "La Fase 3 es la licencia sin restricciones. Fíjate cómo funcionan los tiempos: ya sea que saques tu licencia provisional a los 16 o a los 17 y medio, el toque de queda, el límite de pasajeros y la prohibición del teléfono siguen vigentes hasta que cumplas 18, porque aplican a todo conductor menor de 18. Algunas guías viejas todavía dicen que el toque de queda y el límite de pasajeros terminan a los 12 meses — esa era la ley antes de 2013, y ya no lo es. La prohibición estatal de textear nunca termina.",
       "Una forma práctica de ver la GDL: cada restricción ataca una causa conocida de choques entre conductores nuevos — manejar de noche, la distracción, y los pasajeros amigos. Seguir las reglas también coincide con lo que recomienda la investigación de seguridad. Los conductores que tratan las restricciones como un estándar mínimo para sus propios hábitos, no como reglas que esquivar, son los que llegan a los 18 con un historial limpio y experiencia real al volante.",
       "El beneficio práctico es concreto: las violaciones cuestan más que una multa. Aparecen en tu historial y pueden subir el seguro de tu familia. La ruta más barata a una licencia completa es la sencilla — no manejes en las horas que tienes prohibidas, deja el teléfono en paz, y mantén el número de pasajeros dentro del límite."
     ],
     "keyPoints": [
       "Fase 1 Permiso (15+): después del Módulo Uno + examen de conocimientos; adulto de 21+ con licencia de 1+ año en el asiento DELANTERO; tenerlo 6 meses mínimo",
       "Trabajo en el carro (programa de padres): 7 h instrucción + 7 h observación + 30 h práctica (10 de noche); ITTD dentro de los 90 días antes del examen de manejo",
-      "Provisional (16+), primeros 12 meses: nada de manejar de medianoche a 5 a.m. (excepciones de trabajo, actividad escolar o emergencia médica)",
-      "Primeros 12 meses: no más de 1 pasajero menor de 21 que no sea de la familia inmediata",
+      "Provisional (16+), hasta los 18: nada de manejar de medianoche a 5 a.m. (excepciones de trabajo, actividad escolar o emergencia médica) (§545.424)",
+      "Hasta los 18: no más de 1 pasajero menor de 21 que no sea de la familia inmediata — no solo los primeros 12 meses (HB 3483, 2013)",
       "Menores de 18 (permiso o provisional): NINGÚN dispositivo inalámbrico al manejar, manos libres incluido (§545.424)",
       "Las violaciones traen multas, quedan en tu historial, y pueden subir el costo del seguro"
     ],
@@ -4394,7 +7309,7 @@ window.APEX_CURRICULUM_ES = {
           "1 a.m. y 6 a.m."
         ],
         "correct": 2,
-        "why": "De medianoche a 5 a.m. durante los primeros 12 meses, con excepciones para trabajo, actividades escolares, y emergencias médicas — las horas más mortales para conductores nuevos."
+        "why": "De medianoche a 5 a.m. para todo conductor menor de 18, con excepciones para trabajo, actividades escolares, y emergencias médicas — las horas más mortales para conductores nuevos."
       },
       {
         "q": "El uso del teléfono con una licencia provisional de TX es:",
@@ -4416,44 +7331,44 @@ window.APEX_CURRICULUM_ES = {
           "Hasta tres amigos"
         ],
         "correct": 1,
-        "why": "Como máximo un pasajero no familiar menor de 21 durante los primeros 12 meses — los pasajeros amigos son uno de los mayores multiplicadores de riesgo de choque para conductores nuevos."
+        "why": "Como máximo un pasajero no familiar menor de 21 hasta que cumplas 18 — los pasajeros amigos son uno de los mayores multiplicadores de riesgo de choque para conductores nuevos."
       },
       {
         "q": "Las restricciones de toque de queda y de pasajeros de la licencia provisional de TX aplican:",
         "options": [
           "Solo durante los primeros 30 días",
-          "Durante los primeros 12 meses después de que se emite la licencia (mientras seas menor de 18)",
+          "Hasta que cumplas 18, sin importar cuánto tiempo hayas tenido la licencia",
           "Hasta que cumplas 21",
           "Solo en noches de escuela"
         ],
         "correct": 1,
-        "why": "Ambos límites aplican durante los primeros 12 meses después de que un conductor menor de 18 obtiene la licencia. La prohibición de dispositivos inalámbricos es aparte y dura hasta los 18."
+        "why": "El Código de Transporte §545.424(a-1) aplica el toque de queda y el límite de pasajeros a todo conductor menor de 18. La HB 3483 eliminó el antiguo límite de 12 meses en 2013. La prohibición de dispositivos inalámbricos también dura hasta los 18."
       }
     ],
     "worked": {
       "setup": "María sacó su licencia provisional el día que cumplió 16. Ahora son cuatro meses después, un viernes en la noche. Su turno en el cine termina a las 11:40 p.m., y dos compañeros de trabajo — ambos de 17, ninguno de la familia — le piden un aventón a casa. El manejo la pondría en el camino hasta como las 12:15 a.m.",
-      "walkthrough": "Repasa las restricciones una por una. Toque de queda: estaría manejando pasada la medianoche, pero el viaje es un regreso a casa del trabajo, y el trabajo es una excepción listada — manejar a casa directamente desde un empleo generalmente está cubierto, así que el toque de queda por sí solo no es el problema aquí. Pasajeros: está en sus primeros 12 meses, y DOS pasajeros no familiares menores de 21 es uno de más — el límite es exactamente uno. Eso es una violación clara. Teléfono: si siquiera toca la navegación, eso es un tercer problema, porque es menor de 18. Así que el solo aventón a casa rompe la regla de pasajeros. La consecuencia es una multa, una marca en su historial de manejo, y posiblemente un seguro más caro para su familia. La solución es sencilla y gratis: lleva a un compañero a casa, o se reparten en dos carros."
+      "walkthrough": "Repasa las restricciones una por una. Toque de queda: estaría manejando pasada la medianoche, pero el viaje es un regreso a casa del trabajo, y el trabajo es una excepción listada — manejar a casa directamente desde un empleo generalmente está cubierto, así que el toque de queda por sí solo no es el problema aquí. Pasajeros: es menor de 18, y DOS pasajeros no familiares menores de 21 es uno de más — el límite es exactamente uno. Eso es una violación clara. Teléfono: si siquiera toca la navegación, eso es un tercer problema, porque es menor de 18. Así que el solo aventón a casa rompe la regla de pasajeros. La consecuencia es una multa, una marca en su historial de manejo, y posiblemente un seguro más caro para su familia. La solución es sencilla y gratis: lleva a un compañero a casa, o se reparten en dos carros."
     },
     "miniScenario": {
-      "prompt": "Tienes 16 años y has tenido tu licencia provisional por 11 meses con un historial limpio — el toque de queda y el límite de pasajeros terminan el próximo mes. Un amigo te pide que uses mensajes de voz por manos libres \"ya que no es de mano\". ¿Qué haces?",
+      "prompt": "Tienes 17 años y has tenido tu licencia provisional por un año con un historial limpio. Un amigo dice que las reglas para menores de 18 \"vencen después del primer año\" y te pide que uses mensajes de voz por manos libres \"ya que no es de mano\". ¿Qué haces?",
       "options": [
-        "Úsalo — manos libres no es uso \"real\" del teléfono y de todos modos las restricciones ya casi terminan.",
-        "Niégate — los conductores menores de 18 no pueden usar ningún dispositivo inalámbrico al manejar, manos libres incluido, y esa regla no termina a los 12 meses.",
+        "Úsalo — manos libres no es uso \"real\" del teléfono y de todos modos las restricciones terminaron después del primer año.",
+        "Niégate — los conductores menores de 18 no pueden usar ningún dispositivo inalámbrico al manejar, manos libres incluido, y ninguna de las restricciones para menores de 18 termina a los 12 meses.",
         "Úsalo solo si estás parado en un semáforo."
       ],
       "correct": 1,
       "feedback": {
         "0": {
           "good": false,
-          "body": "El manos libres está incluido en la prohibición para menores de 18 — no hay una laguna de \"no es de mano\". Y el momento no ayuda: la prohibición del teléfono no es una de las restricciones de 12 meses. Dura hasta que cumplas 18."
+          "body": "El manos libres está incluido en la prohibición para menores de 18 — no hay una laguna de \"no es de mano\". Y tu amigo está equivocado sobre los tiempos: desde 2013, el toque de queda, el límite de pasajeros y la prohibición del teléfono duran hasta que cumplas 18."
         },
         "1": {
           "good": true,
-          "body": "Exacto. La prohibición para menores de 18 cubre todo dispositivo, manos libres incluido, y sigue después de que terminan el toque de queda y el límite de pasajeros. Mantén el teléfono guardado hasta los 18 — e idealmente después también."
+          "body": "Exacto. La prohibición para menores de 18 cubre todo dispositivo, manos libres incluido, y al igual que el toque de queda y el límite de pasajeros, dura hasta que cumplas 18. Mantén el teléfono guardado hasta los 18 — e idealmente después también."
         },
         "2": {
           "good": false,
-          "body": "Parado en un semáforo sigues operando el vehículo, y los conductores menores de 18 no pueden usar un dispositivo inalámbrico al manejar. Una multa no vale la pena, y la distracción tampoco."
+          "body": "A diferencia de la prohibición general de textear (§545.4251), que exceptúa al vehículo detenido, la prohibición para menores de 18 del §545.424 no tiene excepción por estar detenido. Esperando en un semáforo en medio del tráfico, sigues operando el carro. Si necesitas el teléfono, estaciónate en un lugar seguro."
         }
       }
     }
@@ -4461,28 +7376,34 @@ window.APEX_CURRICULUM_ES = {
   "9.4": {
     "title": "Ley de velocidad de TX — límites, niveles, y \"razonable y prudente\"",
     "body": [
-      "Los límites de velocidad de Texas no son un solo número — son un sistema escalonado en el Código de Transporte §§545.351–545.356. Los límites prima facie por defecto, cuando no hay letrero puesto, son: 75 mph en interestatales rurales (existen tramos de 90 mph en unos pocos peajes rurales designados, pero esos son excepciones), 70 mph en la mayoría de las carreteras numeradas de EE.UU./estatales, 60 mph en caminos farm-to-market fuera de zonas urbanas, 30 mph en un \"distrito urbano\" (propiedad desarrollada continua a ambos lados del camino), y 15 mph en callejones. Las zonas escolares son 20 mph (o lo que se ponga) durante las horas puestas. Estos límites existen esté o no puesto un letrero — si el letrero falta, aplica el valor por defecto de la ley.",
-      "Texas trata los límites de velocidad como \"prima facie\" en vez de absolutos, lo cual suena a laguna pero no lo es. El §545.351(a) dice que el límite prima facie es el máximo que presuntivamente es seguro — es decir, el estado asume que ese es el número seguro. Pero el §545.351(b) exige a cada conductor operar a una velocidad que sea \"razonable y prudente bajo las circunstancias entonces existentes\". Esta es la parte que la mayoría de los conductores no sabe: te pueden multar por ir al límite puesto si las condiciones pedían menos. Una zona de 70 mph en una tormenta de polvo, neblina, o lluvia torrencial es funcionalmente una zona de 45 mph, y el DPS te va a multar por la diferencia. Al revés, \"prima facie\" significa que puedes impugnar una multa por exceso de velocidad probando que tu velocidad de verdad era segura — pero esa es una pelea cuesta arriba, porque el número puesto es el máximo seguro presunto.",
-      "Unas cuantas zonas especiales que debes conocer. Las zonas escolares durante las horas puestas son 20 mph (o lo que se ponga) y las multas ahí se aplican agresivamente — el uso del teléfono en una zona escolar es una ofensa aparte bajo el §545.4251 con su propia multa. Las zonas de construcción ya duplican las multas cuando hay trabajadores presentes (SB 1366, cubierta en otra parte de este curso). Las calles residenciales tienen por defecto 30 mph. Los callejones llegan máximo a 15. Y la cláusula de \"razonable y prudente\" significa que el límite de velocidad legal cuando un oficial te detiene es lo que sea que pueda convencer a un juez de que era razonable para el camino ese día — no lo que sea que dijera el letrero."
+      "Los límites de velocidad de Texas no son un solo número — son un sistema escalonado en el Código de Transporte §§545.351–545.356. Los límites prima facie por defecto del §545.352(b), que aplican cuando no hay otro límite puesto, son: 30 mph en un \"distrito urbano\" (propiedad desarrollada continua a lo largo del camino), 15 mph en un callejón, 70 mph en una carretera numerada por Texas o por Estados Unidos fuera de un distrito urbano — y eso incluye las interestatales y los caminos farm-to-market (FM) y ranch-to-market (RM) — 60 mph en una carretera rural que no está numerada, y 15 mph en una playa. Estos límites existen esté o no puesto un letrero — si el letrero falta, aplica el valor por defecto de la ley.",
+      "Los límites puestos pueden ser más altos o más bajos que los valores por defecto. Después de un estudio de ingeniería y tráfico, la Comisión de Transporte de Texas puede subir los límites en partes del sistema estatal de carreteras (§545.353) — muchas interestatales rurales tienen 75 u 80, y el límite más alto puesto en cualquier parte de Texas es 85 mph, en un tramo de la autopista de peaje SH 130. Ningún camino de Texas tiene un límite de 90 mph. Las ciudades y los condados pueden bajar los límites en sus caminos después de un estudio, y deben poner letreros cuando lo hacen. Lo que diga el letrero es el límite de ese camino; cuando no hay letrero, usa el valor por defecto para ese tipo de camino.",
+      "Texas trata los límites de velocidad como \"prima facie\" en vez de absolutos, lo cual suena a laguna pero no lo es. Según el §545.352(a), manejar más rápido que el límite es evidencia prima facie de que tu velocidad no era razonable y era ilegal — el estado presume que el número puesto es el máximo seguro. Pero el §545.351(b) exige a cada conductor operar a una velocidad que sea \"razonable y prudente bajo las circunstancias entonces existentes\". Esta es la parte que la mayoría de los conductores no sabe: te pueden multar por ir al límite puesto si las condiciones pedían menos. Una zona de 70 mph en una tormenta de polvo, neblina, o lluvia torrencial es funcionalmente una zona de 45 mph, y el DPS te va a multar por la diferencia. Al revés, \"prima facie\" significa que puedes impugnar una multa por exceso de velocidad probando que tu velocidad de verdad era segura — pero esa es una pelea cuesta arriba, porque el número puesto es el máximo seguro presunto.",
+      "Unas cuantas zonas especiales que debes conocer. Los límites de las zonas escolares los fija la autoridad local y se muestran en letreros — normalmente 20 mph — y aplican durante las horas puestas o mientras las luces parpadean. Aparte, el Código de Transporte §545.425 prohíbe usar un dispositivo inalámbrico en una zona de cruce escolar a menos que el vehículo esté detenido o el dispositivo sea de manos libres (los conductores menores de 18 no pueden usar ninguno). En una zona de trabajo, las multas por infracciones de manejo se duplican cuando hay trabajadores presentes y letreros puestos (§542.404). Los callejones llegan máximo a 15. Y la cláusula de \"razonable y prudente\" significa que la velocidad legal cuando un oficial te detiene es la que era razonable para el camino ese día — no solo lo que dijera el letrero.",
+      "Las playas también son caminos. En muchas playas de Texas, como partes de Galveston, Padre y Mustang Island, se permite manejar sobre la arena, y el límite estatal en la playa es 15 mph (§545.352(b)(5)); un condado también puede fijar 15 mph en un camino del condado junto a una playa pública. Hay gente tomando el sol, niños corriendo entre los carros, y la arena suelta cambia cómo gira y frena un carro. Maneja solo en los carriles marcados para manejar, no te subas a las dunas ni a la vegetación, fíjate en los peatones en todas direcciones, y nunca te estaciones donde bloquees el paso al agua.",
+      "Manejar demasiado lento también puede ser ilegal. Según el §545.363, no puedes manejar tan lento que bloquees el flujo normal y razonable del tráfico, a menos que una velocidad más baja sea necesaria por seguridad o para cumplir la ley. En una carretera con más de un carril en tu dirección, mantente a la derecha excepto para rebasar. Si las condiciones te obligan a ir muy por debajo de la velocidad del tráfico — lluvia fuerte, neblina, un problema con el carro — pásate al carril derecho para que el tráfico más rápido te pueda rebasar."
     ],
     "keyPoints": [
-      "Límites prima facie (§§545.351–545.356): 75 interestatal rural, 70 la mayoría de carreteras, 60 caminos FM, 30 urbano, 15 callejones",
-      "Zona escolar: 20 mph o lo que se ponga, más una prohibición aparte del uso del teléfono (§545.4251)",
+      "Límites por defecto (§545.352): 30 urbano, 15 callejón, 70 carreteras numeradas fuera de distritos urbanos (incluidas interestatales y caminos FM/RM), 60 caminos rurales no numerados, 15 playas",
+      "La Comisión de Transporte puede poner límites más altos (§545.353); el más alto en Texas es 85 mph — no hay caminos de 90 mph",
+      "Zona escolar: velocidad fijada por letreros locales (normalmente 20 mph); dispositivos inalámbricos prohibidos en zonas de cruce escolar salvo detenido o con manos libres (§545.425)",
+      "Las multas en zonas de trabajo se duplican cuando hay trabajadores presentes y letreros puestos (§542.404)",
+      "Manejar tan lento que bloquees el tráfico normal también es una infracción (§545.363)",
       "Regla de \"razonable y prudente\": el límite puesto puede ser demasiado rápido para las condiciones (§545.351(b))",
       "Te pueden multar al límite puesto si el clima/tráfico ameritaban ir más lento",
       "Letrero faltante = aplica el valor por defecto de la ley, no \"todo se vale\""
     ],
     "quiz": [
       {
-        "q": "En un camino farm-to-market (FM) sin división en el Texas rural sin letrero de límite puesto, el límite de velocidad prima facie diurno es:",
+        "q": "En un camino farm-to-market (FM) en el Texas rural sin letrero de límite puesto, el límite de velocidad prima facie es:",
         "options": [
           "45 mph",
           "55 mph",
           "60 mph",
           "70 mph"
         ],
-        "correct": 2,
-        "why": "El §§545.352 fija el límite prima facie para caminos FM fuera de un distrito urbano en 60 mph durante el día. Los letreros faltantes no significan \"sin límite\" — significan que aplica el valor por defecto de la ley."
+        "correct": 3,
+        "why": "El §545.352(b)(2) fija 70 mph para una carretera numerada por Texas o por Estados Unidos fuera de un distrito urbano, y nombra expresamente a los caminos farm-to-market y ranch-to-market. El valor de 60 mph es para caminos rurales no numerados. Un letrero faltante no significa \"sin límite\" — aplica el valor por defecto de la ley."
       },
       {
         "q": "Vas manejando a las 70 mph puestas en la I-10 en una tormenta eléctrica fuerte con visibilidad menor a 300 pies. Un patrullero del DPS te detiene por \"velocidad insegura\". ¿Pueden multarte cuando no ibas por encima del límite?",
@@ -4504,7 +7425,40 @@ window.APEX_CURRICULUM_ES = {
           "Solo el primer y último día del año escolar."
         ],
         "correct": 1,
-        "why": "Los límites de zona escolar aplican durante las horas puestas en el letrero — típicamente 30 minutos antes de clases, periodos de comida, y 30 minutos después de la salida. El uso del teléfono está prohibido aparte en zonas escolares en cualquier momento que el límite reducido esté en efecto (§545.4251)."
+        "why": "Los límites de zona escolar aplican durante las horas puestas en el letrero o mientras sus luces parpadean — típicamente antes de clases, a la hora de comer y después de la salida. Aparte, el §545.425 prohíbe usar un dispositivo inalámbrico en una zona de cruce escolar a menos que estés detenido o uses manos libres."
+      },
+      {
+        "q": "¿Cuál es el límite de velocidad en una playa de Texas donde se permite manejar?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "25 mph",
+          "30 mph"
+        ],
+        "correct": 1,
+        "why": "El Código de Transporte §545.352(b)(5) fija 15 mph en una playa. La gente tomando el sol, los niños y la arena suelta hacen de la playa uno de los lugares más lentos donde vas a manejar legalmente."
+      },
+      {
+        "q": "¿Cuál es el límite de velocidad más alto puesto en cualquier parte de Texas?",
+        "options": [
+          "75 mph",
+          "80 mph",
+          "85 mph",
+          "90 mph"
+        ],
+        "correct": 2,
+        "why": "Según el §545.353, la Comisión de Transporte de Texas puede fijar hasta 85 mph en partes específicas del sistema estatal de carreteras después de un estudio; un tramo de la autopista de peaje SH 130 tiene 85. No hay caminos de 90 mph en Texas."
+      },
+      {
+        "q": "Vas en una carretera dividida de 4 carriles en Texas, a 50 mph en una zona de 70 con buen clima, en el carril izquierdo, con una fila de carros detrás de ti. ¿Qué regla estás rompiendo?",
+        "options": [
+          "Ninguna — vas por debajo del límite, así que siempre es legal.",
+          "Manejar tan lento que bloqueas el tráfico normal (§545.363), y no mantenerte a la derecha excepto para rebasar.",
+          "El límite rural por defecto de 60 mph.",
+          "La ley de zonas escolares."
+        ],
+        "correct": 1,
+        "why": "El §545.363 hace una infracción manejar tan lento que bloquees el flujo normal y razonable del tráfico, a menos que una velocidad más baja sea necesaria por seguridad. En carreteras de varios carriles, mantente a la derecha excepto para rebasar."
       }
     ]
   },
@@ -4560,8 +7514,8 @@ window.APEX_CURRICULUM_ES = {
         "q": "Multa de primera ofensa de Quítate del Camino:",
         "options": [
           "Hasta $200",
-          "Hasta $500",
-          "Hasta $2000"
+          "De $500 a $1,250",
+          "Hasta $50"
         ],
         "correct": 1
       },
@@ -4708,8 +7662,9 @@ window.APEX_CURRICULUM_ES = {
       "Deber uno: PÁRATE. Lo peor que puedes hacer después de cualquier choque es irte manejando, y es peor precisamente cuando alguien está herido. Pararte no es opcional y no es negociable — te paras en la escena o tan cerca de ella como puedas llegar con seguridad, y te quedas hasta que tus otros deberes estén hechos. Todo lo demás en el Capítulo 550 asume que hiciste esto primero.",
       "Deber dos: presta ayuda razonable. Bajo el §550.023 debes dar asistencia razonable a cualquier herido — lo que en la práctica significa llamar al 911 y pedir ayuda médica, y arreglar transporte si EMS te lo pide. \"Razonable\" es la palabra clave: no se espera que hagas cirugía, y NO debes mover a una persona herida a menos que dejarla arriesgue un daño mayor, como un incendio o un carro hundiéndose. Llamar por ayuda y no empeorar las cosas es el listón.",
       "Deber tres: intercambia información. Debes dar tu nombre, dirección, registro del vehículo (placa), y, si te lo piden, mostrar tu licencia de conducir a las demás personas involucradas — y conseguir las suyas. Agrega la aseguradora y los datos de la póliza, porque todos los van a necesitar. Si golpeas un carro estacionado desatendido, debes dejar una nota con tu nombre e información de contacto en un lugar visible; irte calladito de una defensa abollada en un estacionamiento sigue siendo un choque y fuga.",
-      "Ahora la parte que de verdad debería asustarte para que cumplas: irte de la escena escala según el daño. Irse de un choque que causó lesiones es un delito grave de tercer grado — dos a diez años en prisión estatal. Irse de un choque que causó una muerte es un delito grave de segundo grado — dos a veinte años. Léelo de nuevo: el castigo por huir es más severo que el castigo por el choque mismo. Un conductor que causa una lesión accidental y se queda puede enfrentar un resultado manejable; el mismo conductor que entra en pánico y huye fabricó un delito grave a partir de un accidente.",
-      "Aun cuando nadie esté herido, los deberes de papeleo quedan. Un reporte policial (reporte de choque del oficial) se requiere cuando el choque involucra lesión, muerte, o aparente daño a la propiedad de como $1,000 o más — que es casi cualquier golpe moderno, dados los costos de reparación. Si la policía NO llega a la escena de un choque reportable, el deber se traslada a ti: presenta un reporte de choque del conductor (históricamente el formulario azul CR-2) ante la autoridad correspondiente dentro del plazo requerido, generalmente tratado como 10 días. No asumas \"sin policías, sin papeleo\".",
+      "Ahora la parte que de verdad debería asustarte para que cumplas: irte de la escena escala según el daño (§550.021). Irse de un choque que causó cualquier lesión puede traer hasta cinco años de prisión o un año en la cárcel del condado y una multa de hasta $5,000. Si el choque causó una lesión corporal grave, irse es un delito grave de tercer grado — dos a diez años en prisión estatal. Si causó una muerte, es un delito grave de segundo grado — dos a veinte años. Hasta irse de un choque con solo daños, o pegarle a un carro estacionado sin dejar una nota (§550.024), es un delito menor. Léelo de nuevo: el castigo por huir es más severo que el castigo por el choque mismo. Un conductor que causa una lesión accidental y se queda puede enfrentar un resultado manejable; el mismo conductor que entra en pánico y huye fabricó un delito grave a partir de un accidente.",
+      "Así funciona el reporte. Si un choque lesiona o mata a alguien, o daña un vehículo al grado de que no se puede manejar de forma normal y segura, debes avisar de inmediato a la policía por el medio más rápido — la policía de la ciudad dentro de los límites de la ciudad; si no, al sheriff o al DPS (§550.026). En la práctica, llama al 911. Un oficial que investiga un choque con lesiones, muerte o daño aparente a la propiedad de $1,000 o más presenta el Reporte de Choque del Oficial de Paz de Texas (CR-3) ante TxDOT dentro de 10 días (§550.062), y después puedes comprar una copia en el sistema de compra de reportes de choque en línea de TxDOT. Ya no existe un reporte del conductor que haya que presentar al estado: desde la SB 312 (2017), TxDOT no acepta ni guarda el antiguo \"formulario azul\" CR-2. Si no llega ningún oficial, anota todo tú mismo, intercambia información y reporta el choque a tu compañía de seguros pronto.",
+      "En una autopista de un área metropolitana, si nadie está herido y todos los carros se pueden manejar de forma normal y segura, la ley de Texas espera que saques los carros de los carriles de circulación — al acotamiento, la carretera de servicio o la calle transversal más cercana — antes de intercambiar información (§550.022(b)). Quedarse parado en un carril activo de autopista para discutir por un golpecito es como un choque menor se vuelve mortal.",
       "Hay una regla de comportamiento que no está en el estatuto pero importa igual de mucho: en la escena, apégate a los hechos y NO admitas culpa. \"Lo siento muchísimo, de plano no te vi\" se siente humano, pero es una admisión que aseguradoras y abogados van a usar, y de verdad puede que no sepas quién tiene la culpa en el caos del momento. Intercambia información, describe lo que pasó factualmente a la policía, fotografía todo, y deja que la investigación y las aseguradoras asignen la culpa.",
       "La documentación es tu amiga, así que construye el hábito antes de necesitarlo. Fotografía todos los vehículos, las posiciones antes de que se mueva nada si es seguro, el daño, las placas, el camino y los letreros, y cualquier lesión visible. Consigue nombres y números de testigos. Anota la hora, el lugar, y el clima. El conductor con veinte fotos con fecha y un contacto de testigo está en una posición mucho más fuerte que el que confía en la memoria de un borrón de adrenalina de treinta segundos.",
       "Una nota sobre la intoxicación y los choques, porque los dos se cruzan feo: si un choque involucra cualquier sospecha de drogas o alcohol, irte de la escena para \"despejarte\" o evitar una prueba agrava los cargos enormemente. La jugada inteligente y legal — siempre — es pararte, reportarlo, cooperar con el intercambio básico de información, y no huir. No hay ninguna versión de huir que mejore tu posición legal; solo hay versiones que la empeoran catastróficamente.",
@@ -4719,13 +7674,13 @@ window.APEX_CURRICULUM_ES = {
       "Deberes del Capítulo 550: PÁRATE, presta ayuda razonable, intercambia información — en ese orden",
       "Presta ayuda (§550.023): llama al 911; no muevas al herido a menos que esté en mayor peligro",
       "Intercambia nombre, dirección, placa, licencia, y seguro; deja una nota para un carro desatendido/estacionado",
-      "Choque y fuga con lesión = delito grave de tercer grado (2–10 años); con muerte = delito grave de segundo grado (2–20 años)",
-      "Reporte policial requerido por lesión, muerte, o daño de ~$1,000+; presenta el reporte del conductor (CR-2) dentro de ~10 días si ningún oficial responde",
+      "Irse de la escena (§550.021): lesión corporal grave = delito grave de tercer grado (2–10 años); muerte = segundo grado (2–20 años); otra lesión = hasta 5 años de prisión o 1 año de cárcel y $5,000",
+      "Lesión, muerte o un carro que no se puede manejar con seguridad: llama a la policía de inmediato (§550.026); el oficial presenta el CR-3 — los conductores ya no presentan el CR-2 (SB 312, 2017)",
       "Apégate a los hechos — nunca admitas culpa en la escena; fotografía y documenta todo"
     ],
     "quiz": [
       {
-        "q": "El choque y fuga de un accidente que causó lesiones en Texas es:",
+        "q": "En Texas, irse de la escena de un choque que causó una lesión corporal grave es:",
         "options": [
           "Un delito menor Clase C",
           "Un delito grave de tercer grado, 2–10 años",
@@ -4733,21 +7688,21 @@ window.APEX_CURRICULUM_ES = {
           "Solo un asunto civil"
         ],
         "correct": 1,
-        "why": "Irse de la escena de un choque que involucra lesiones es un delito grave de tercer grado — 2 a 10 años — más severo que la pena por el choque mismo."
+        "why": "§550.021(c): irse después de un choque que causa una lesión corporal grave es un delito grave de tercer grado (2 a 10 años); si alguien muere, es de segundo grado. Irse después de cualquier otra lesión todavía puede traer hasta cinco años de prisión."
       },
       {
-        "q": "Después de un choque reportable donde ningún oficial responde, el conductor debe presentar un reporte de choque del conductor (CR-2) dentro de aproximadamente:",
+        "q": "Un choque deja herido al otro conductor y tu carro no se puede manejar con seguridad. ¿Qué te exige la ley de Texas sobre el reporte?",
         "options": [
-          "24 horas",
-          "10 días",
-          "30 días",
-          "Nunca se requiere"
+          "Enviar por correo un reporte del conductor CR-2 a TxDOT dentro de 10 días",
+          "Avisar de inmediato a la policía por el medio más rápido, como llamar al 911",
+          "Nada, a menos que el daño pase de $5,000",
+          "Reportarlo al DPS solo cuando renueves tu licencia"
         ],
         "correct": 1,
-        "why": "Cuando la policía no responde a un choque reportable, el deber se traslada al conductor, generalmente tratado como una ventana de 10 días para presentarlo."
+        "why": "El §550.026 exige avisar de inmediato a la policía cuando un choque causa lesiones o muerte o deja un vehículo sin poder manejarse de forma normal y segura. TxDOT dejó de aceptar los reportes CR-2 de conductores después de la SB 312 (2017); el oficial que investiga presenta el CR-3."
       },
       {
-        "q": "Un reporte de choque policial/del oficial se requiere cuando:",
+        "q": "Un oficial que investiga debe presentar un reporte de choque (CR-3) cuando:",
         "options": [
           "Siempre, por cada raspón menor",
           "Hay lesión, muerte, o aparente daño a la propiedad de como $1,000 o más",
@@ -4755,7 +7710,7 @@ window.APEX_CURRICULUM_ES = {
           "Solo en carreteras"
         ],
         "correct": 1,
-        "why": "Obligatorio por lesión, muerte, o más o menos $1,000+ en aparente daño a la propiedad — que cubre casi cualquier golpe moderno."
+        "why": "El §550.062 exige que el oficial que investiga reporte todo choque con lesiones, muerte o $1,000+ de daño aparente a la propiedad de una persona — que cubre casi cualquier golpe moderno — y que lo presente dentro de 10 días."
       },
       {
         "q": "Bajo el §550.023, \"prestar ayuda razonable\" principalmente significa:",
@@ -4793,7 +7748,7 @@ window.APEX_CURRICULUM_ES = {
     ],
     "worked": {
       "setup": "Le pegas por detrás a otro carro en un semáforo en rojo en una calle de Dallas yendo como a 15 mph. Nadie parece herido, pero ambas defensas están claramente dañadas — fácilmente más de $1,000 en reparaciones. El otro conductor se baja viéndose enojado. Tu primer instinto es disculparte y ofrecer pagar en efectivo para que no quede en el seguro.",
-      "walkthrough": "Corre la lista del Capítulo 550 en vez de tu instinto. PÁRATE: ya hecho, bien. Ayuda: pregunta si están heridos y llama al 911 — hasta un golpe a baja velocidad puede causar latigazo cervical que aparece horas después, y un reporte policial se requiere porque el daño pasa de $1,000. Intercambia: cambien nombres, direcciones, placas, licencias, y datos del seguro; fotografía ambas defensas, las placas, la intersección, y la posición de los carros. Lo que NO debes hacer es soltar \"lo siento muchísimo, fue toda mi culpa\" — eso es una admisión, y la idea del pago en efectivo te explota en la cara en el momento en que sale una lesión oculta o una cuenta de reparación mayor y no hay un reclamo de seguro en registro. Apégate a los hechos con el oficial que responda, deja que las aseguradoras resuelvan la culpa, y te vas con un registro documentado y legal en vez de un trato privado que puede estallarte encima."
+      "walkthrough": "Corre la lista del Capítulo 550 en vez de tu instinto. PÁRATE: ya hecho, bien. Ayuda: pregunta si están heridos y llama al 911 — hasta un golpe a baja velocidad puede causar latigazo cervical que aparece horas después. Si alguien está herido, debes avisar de inmediato a la policía (§550.026), y con daños de más de $1,000, un oficial que investigue debe presentar un reporte de choque CR-3. Intercambia: cambien nombres, direcciones, placas, licencias, y datos del seguro; fotografía ambas defensas, las placas, la intersección, y la posición de los carros. Lo que NO debes hacer es soltar \"lo siento muchísimo, fue toda mi culpa\" — eso es una admisión, y la idea del pago en efectivo te explota en la cara en el momento en que sale una lesión oculta o una cuenta de reparación mayor y no hay un reclamo de seguro en registro. Apégate a los hechos con el oficial que responda, deja que las aseguradoras resuelvan la culpa, y te vas con un registro documentado y legal en vez de un trato privado que puede estallarte encima."
     },
     "miniScenario": {
       "prompt": "Te echas en reversa contra un carro estacionado y desocupado en un estacionamiento de supermercado y dejas un rayón y una abolladura visibles. No hay nadie alrededor y no ves cámaras. ¿Cuál es la jugada legal?",
@@ -4822,9 +7777,11 @@ window.APEX_CURRICULUM_ES = {
   "10.3": {
     "title": "Primeros auxilios en la escena de un choque — ganando minutos para los paramédicos",
     "body": [
-      "El Código de Transporte de TX §550.023 requiere que cada conductor involucrado en un choque preste ayuda razonable — es decir, llamar al 911, pedir ayuda médica, y dar la asistencia que de verdad seas capaz de dar. Estás protegido cuando haces esto. El estatuto del Buen Samaritano de Texas (Código de Prácticas Civiles y Recursos §§74.151–74.152) te protege de responsabilidad civil por actos ordinarios de cuidado de emergencia dados de buena fe, siempre y cuando no te hayan pagado, no hayas causado la emergencia, y no hayas actuado con negligencia intencional o temeraria. No te pueden demandar por tratar de ayudar. SÍ te pueden acusar penalmente por irte manejando.",
+      "El Código de Transporte de TX §550.023 requiere que cada conductor involucrado en un choque preste ayuda razonable — es decir, llamar al 911, pedir ayuda médica, y dar la asistencia que de verdad seas capaz de dar. Estás protegido cuando haces esto. El estatuto del Buen Samaritano de Texas (Código de Prácticas Civiles y Recursos §§74.151–74.152) te protege de responsabilidad civil por actos ordinarios de cuidado de emergencia dados de buena fe, siempre y cuando no te hayan pagado, no hayas causado la emergencia, y no hayas actuado con negligencia intencional o temeraria. En otras palabras, un intento honesto de ayudar no te va a costar daños y perjuicios. La protección también cubre expresamente el uso de un desfibrilador externo automático (DEA). Irte manejando, en cambio, puede ser un delito.",
       "El modelo mental que los paramédicos enseñan para los primeros 90 segundos es PRVRC. Peligro — ¿la escena es segura? ¿Estás a punto de que te atropellen del tráfico que viene, está el carro en llamas, hay combustible acumulándose? Si sí, arregla el peligro primero (luces intermitentes, bengalas, sácate del carril). Respuesta — tócale el hombro, pregúntale fuerte si está bien. Si responde, está respirando y tiene pulso; puedes pasar al control de sangrado. Vías respiratorias — si no responde, revisa que la vía respiratoria no esté bloqueada (no le inclines la cabeza hacia atrás si sospechas lesión de columna, que es la mayoría de los pacientes de choque — haz un empuje de mandíbula en su lugar). Respiración — mira el pecho. Circulación — revisa si hay sangrado severo. Esta secuencia toma 30 segundos y te dice qué problema matará a la persona primero.",
-      "Los dos mayores \"no\": no muevas a una víctima de choque que pueda tener lesión de columna a menos que esté en mayor peligro donde está (incendio activo, carro hundiéndose, tráfico que viene en una autopista). Mover a alguien con una fractura de columna cervical puede convertir una lesión sobrevivible en parálisis permanente. Los dos mayores \"sí\": detén el sangrado severo y previene el shock. Para el sangrado — presión directa con la base de tu mano o una camisa doblada por al menos 10 minutos sin levantarla para revisar. Si la presión sola no detiene el sangrado arterial de una extremidad, un torniquete (cinturón, correa, torniquete comercial) alto y apretado en la extremidad por encima de la herida, apretado hasta que el sangrado se detenga. Anota la hora. Los torniquetes salvan vidas — el currículo \"Stop the Bleed\" revirtió décadas de vacilación médica sobre ellos. Para el shock — mantén a la persona caliente, calmada, y acostada plana; el shock mata a personas que tenían lesiones sobrevivibles porque su presión arterial colapsa antes de que llegue la ayuda. Tu trabajo no es jugar a ser doctor. Tu trabajo es ganar los 8 a 12 minutos que toma que el EMS llegue a la escena."
+      "Los dos mayores \"no\": no muevas a una víctima de choque que pueda tener lesión de columna a menos que esté en mayor peligro donde está (incendio activo, carro hundiéndose, tráfico que viene en una autopista). Mover a alguien con una fractura de columna cervical puede convertir una lesión sobrevivible en parálisis permanente. Los dos mayores \"sí\": detén el sangrado severo y previene el shock. Para el sangrado — presión directa con la base de tu mano o una camisa doblada por al menos 10 minutos sin levantarla para revisar. Si la presión sola no detiene el sangrado arterial de una extremidad, un torniquete (cinturón, correa, torniquete comercial) alto y apretado en la extremidad por encima de la herida, apretado hasta que el sangrado se detenga. Anota la hora. Los torniquetes salvan vidas — el currículo \"Stop the Bleed\" revirtió décadas de vacilación médica sobre ellos. Para el shock — mantén a la persona caliente, calmada, y acostada plana; el shock mata a personas que tenían lesiones sobrevivibles porque su presión arterial colapsa antes de que llegue la ayuda. Tu trabajo no es jugar a ser doctor. Tu trabajo es ganar los 8 a 12 minutos que toma que el EMS llegue a la escena.",
+      "Si alguien no responde y no respira normalmente — no respira, o solo boquea — llama al 911 (o pide que alguien más llame) y empieza la RCP solo con las manos. Pon la base de una mano en el centro del pecho con la otra mano encima, bloquea los codos y empuja fuerte y rápido: al menos 2 pulgadas de profundidad, de 100 a 120 veces por minuto (el ritmo de \"Stayin' Alive\"), dejando que el pecho regrese por completo entre cada compresión. No pares hasta que el EMS tome el control, llegue un DEA, o la persona empiece a respirar. Si hay un DEA disponible, enciéndelo y sigue sus instrucciones de voz; solo dará una descarga si se necesita. Si tienes que mover a una persona para darle RCP, mantén la cabeza, el cuello y el cuerpo alineados lo más que puedas — alguien que no respira no puede esperar.",
+      "Dos hábitos más en la escena ayudan a todos. Dile al operador del 911 exactamente dónde estás — la carretera, la dirección en la que ibas, la salida o el marcador de milla más cercano — y cuántas personas están heridas, y quédate en la línea; los operadores pueden guiarte para dar RCP y controlar sangrados. Y protégete: prende las intermitentes, estaciónate bien fuera del camino, no te metas en los carriles de circulación, y usa guantes o una barrera como una bolsa de plástico si tienes que tocar sangre."
     ],
     "keyPoints": [
       "Deber de prestar ayuda (§550.023); inmunidad de Buen Samaritano (Código de Prácticas Civiles y Recursos §§74.151–74.152)",
@@ -4866,6 +7823,39 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "La investigación moderna de medicina de combate revirtió décadas de miedo sobre los torniquetes — salvan vidas en el sangrado arterial de extremidades. Colócalo alto y apretado por encima de la herida, aprieta hasta que el sangrado se detenga, anota la hora para que el EMS sepa cuánto tiempo lleva puesto. El mito de que los torniquetes cuestan automáticamente la extremidad es falso; el sangrado descontrolado cuesta vidas."
+      },
+      {
+        "q": "Una víctima de un choque no responde y solo boquea. Después de llamar al 911, ¿qué debes hacer?",
+        "options": [
+          "Esperar al EMS — la RCP es solo para profesionales entrenados.",
+          "Empezar la RCP solo con las manos: empuja fuerte y rápido en el centro del pecho, al menos 2 pulgadas de profundidad, 100–120 veces por minuto.",
+          "Darle agua para ayudarla a respirar.",
+          "Sacudirla hasta que responda."
+        ],
+        "correct": 1,
+        "why": "Boquear no es respirar normalmente. La RCP solo con las manos mantiene la sangre llegando al cerebro hasta que llegue el EMS o un DEA, y la ley del Buen Samaritano protege a quien ayuda de buena fe."
+      },
+      {
+        "q": "Alguien trae un DEA a la escena. ¿Cuál es la forma correcta de usarlo?",
+        "options": [
+          "No lo toques a menos que seas enfermero.",
+          "Enciéndelo y sigue sus instrucciones de voz; solo da una descarga si se necesita.",
+          "Dale una descarga a la persona y luego deja la RCP para siempre.",
+          "Úsalo solo si la persona está despierta."
+        ],
+        "correct": 1,
+        "why": "Los DEA están hechos para personas sin entrenamiento: te guían en cada paso y analizan el ritmo del corazón antes de permitir una descarga. El estatuto del Buen Samaritano de Texas (§74.151) cubre expresamente a quien usa uno de buena fe."
+      },
+      {
+        "q": "Cuando llamas al 911 desde un choque en la carretera, ¿qué es lo más útil decirle primero al operador?",
+        "options": [
+          "De quién fue la culpa del choque.",
+          "Tu ubicación exacta — carretera, dirección, salida o marcador de milla más cercano — y cuántas personas están heridas.",
+          "La marca y el modelo de cada carro.",
+          "El nombre de tu compañía de seguros."
+        ],
+        "correct": 1,
+        "why": "La ayuda no puede llegar hasta que sepa a dónde ir. La ubicación y el número de heridos van primero; luego quédate en la línea, porque los operadores pueden guiarte para dar RCP y controlar sangrados."
       }
     ]
   },
@@ -4981,7 +7971,7 @@ window.APEX_CURRICULUM_ES = {
         "correct": 1
       },
       {
-        "q": "Choque y fuga con lesión =",
+        "q": "Irse de la escena de un choque con lesión corporal grave =",
         "options": [
           "Delito menor",
           "Delito grave de tercer grado",
@@ -5021,12 +8011,19 @@ window.APEX_CURRICULUM_ES = {
   "11.1": {
     "title": "Trata de personas — lo que los conductores realmente ven",
     "body": [
-      "La ley SB 9 de Texas (y la regla del TDLR que la implementa bajo el Código Educativo de Texas §1001.107) exige que todo curso de educación vial cubra el tema de la trata de personas. La razón no es el papeleo — es que los tratantes mueven a personas por las carreteras, y quienes tienen más probabilidad de notar que algo anda mal son los conductores que paran en las mismas gasolineras, paradas de camiones y áreas de descanso. La trata significa usar fuerza, fraude o coacción para obligar a alguien a realizar trabajo o sexo comercial. Los menores involucrados en sexo comercial son víctimas de trata por definición bajo la ley federal — el consentimiento no es una defensa.",
+      "El Código Educativo de Texas §1001.1021 y las reglas del TDLR para los cursos (16 TAC §84.500) exigen que todo curso de educación vial cubra la prevención de la trata de personas. La razón no es el papeleo — es que los tratantes mueven a personas por las carreteras, y quienes tienen más probabilidad de notar que algo anda mal son los conductores que paran en las mismas gasolineras, paradas de camiones y áreas de descanso. La trata significa usar fuerza, fraude o coacción para obligar a alguien a realizar trabajo o sexo comercial. Los menores involucrados en sexo comercial son víctimas de trata por definición bajo la ley federal — el consentimiento no es una defensa.",
       "Los indicadores rara vez son de película. Estás buscando inconsistencias. Un pasajero que no hace contacto visual o que deja que un tercero responda las preguntas por él. Un carro o la cabina de un camión con alguien que parece menor de edad y un conductor que no concuerda. Varias personas que parecen aleccionadas, temerosas o incapaces de decir a dónde van. Tatuajes de marcaje (un nombre, un código de barras, un signo de dólar). En las paradas de camiones específicamente: personas que se mueven entre tráileres a altas horas de la noche, tocando puertas de cabinas, o escoltadas por alguien que controla todo el dinero.",
-      "Lo que NO debes hacer es intervenir. Eres una persona de 18 años con licencia de manejar, no un agente federal. No confrontes al presunto tratante, no trates de \"rescatar\" a la víctima, no tomes fotos que te pongan frente a una cámara. Llamas. La Línea Nacional contra la Trata de Personas es 1-888-373-7888 (envía un mensaje de texto con la palabra \"HELP\" al 233733). Si alguien está en peligro inmediato, marca 911. Anota la placa del vehículo, la marca/modelo y la dirección en que va. Esa es la ayuda que de verdad funciona."
+      "Lo que NO debes hacer es intervenir. Eres un conductor adolescente, no un agente de la ley. No confrontes al presunto tratante, no trates de \"rescatar\" a la víctima, no tomes fotos que te pongan frente a una cámara. Llamas. La Línea Nacional contra la Trata de Personas es 1-888-373-7888 (envía un mensaje de texto con la palabra \"HELP\" al 233733). Si alguien está en peligro inmediato, marca 911. Anota la placa del vehículo, la marca/modelo y la dirección en que va. Esa es la ayuda que de verdad funciona.",
+      "La trata tiene dos formas principales, y las dos pasan en Texas. La trata sexual obliga o engaña a las personas para tener sexo comercial, muchas veces anunciado en línea o manejado a través de falsos negocios de masajes, servicios de acompañantes, u hoteles y moteles a lo largo de las carreteras. La trata laboral obliga a las personas a trabajar por poco o nada de pago — en granjas y ranchos, en la construcción, en restaurantes, salones de uñas, fábricas, en casas particulares como trabajadoras del hogar, o en cuadrillas de ventas que viajan de ciudad en ciudad en camionetas. Las tácticas de control comunes incluyen quitarle a la persona su identificación o pasaporte, mantenerla con una deuda que nunca puede terminar de pagar, amenazarla a ella o a su familia, y aislarla de cualquiera que pudiera ayudarla.",
+      "Cualquiera puede ser víctima, pero los tratantes buscan a personas vulnerables: jóvenes que se escaparon de casa o no tienen hogar, jóvenes en hogares de crianza, personas con adicciones, personas endeudadas, e inmigrantes que no hablan inglés o les tienen miedo a las autoridades. A los adolescentes muchas veces los reclutan en línea. Un tratante puede hacerse pasar por novio o novia que llena a alguien de regalos y atención, por un cazatalentos o agente de modelos, o por un patrón que ofrece un trabajo muy bien pagado con viaje gratis. Señales de alerta para ti y tus amigos: alguien que conociste en línea te presiona para mantener la relación en secreto, te pide fotos, te ofrece un trabajo que suena demasiado bueno para ser cierto, o quiere que viajes para conocerlo. Díselo de inmediato a tu papá, tu mamá u otro adulto de confianza.",
+      "Las señales de que una persona puede ser víctima incluyen a alguien que se ve temeroso, ansioso o sumiso; que no tiene su propia identificación ni su dinero; a quien no se le permite hablar por sí mismo ni ir solo a ningún lado; que muestra señales de maltrato físico, desnutrición o agotamiento; cuya historia no cuadra; o que es menor de edad en una situación de sexo comercial. Una señal por sí sola no prueba nada. Un patrón de varias es razón para reportar.",
+      "Cómo ayudar, paso a paso. Si alguien está en peligro inmediato, llama al 911. Si no, llama a la Línea Nacional contra la Trata de Personas al 1-888-373-7888 o envía un mensaje de texto al 233733; es gratis, confidencial, funciona las 24 horas y tiene intérpretes en muchos idiomas, incluido el español. En Texas también puedes reportar actividad sospechosa al Departamento de Seguridad Pública (DPS) a través de iWatchTexas, por la aplicación o en línea. Comparte lo que observaste: la fecha, la hora y el lugar; la descripción de las personas; y la placa, marca, modelo y color del vehículo, y la dirección en que iba. No necesitas estar seguro de que es trata — eso lo deciden investigadores capacitados. Y recuerda que las víctimas no son delincuentes; el objetivo del reporte es que reciban ayuda y estén a salvo."
     ],
     "keyPoints": [
-      "Requerido por la SB 9 de TX / Código Educativo §1001.107",
+      "Requerido por el Código Educativo de Texas §1001.1021 y la regla del TDLR (16 TAC §84.500)",
+      "La trata sexual y la trata laboral pasan en Texas — granjas, construcción, restaurantes, casas, cuadrillas de ventas",
+      "Los tratantes buscan a personas vulnerables y reclutan a adolescentes en línea con falsas relaciones y ofertas de trabajo",
+      "En peligro inmediato: 911. Si no: 1-888-373-7888, texto al 233733 o iWatchTexas",
       "Trata = fuerza, fraude o coacción (menores en sexo comercial = automático)",
       "Fíjate en inconsistencias, no en clichés de cine",
       "NO intervengas — llama al 1-888-373-7888 o al 911",
@@ -5042,7 +8039,7 @@ window.APEX_CURRICULUM_ES = {
           "No meterte — en realidad no sabes nada."
         ],
         "correct": 1,
-        "why": "Según el plan de estudios exigido por el TDLR bajo el Código Educativo §1001.107, los conductores reportan los indicadores — no intervienen. La línea directa (1-888-373-7888) y los investigadores capacitados se encargan de confirmar. La confrontación pone en peligro a la víctima y a ti."
+        "why": "Según el plan de estudios exigido por el TDLR bajo el Código Educativo §1001.1021, los conductores reportan los indicadores — no intervienen. La línea directa (1-888-373-7888) y los investigadores capacitados se encargan de confirmar. La confrontación pone en peligro a la víctima y a ti."
       },
       {
         "q": "Bajo la ley federal de trata de personas, una persona de 16 años involucrada en sexo comercial es:",
@@ -5053,7 +8050,7 @@ window.APEX_CURRICULUM_ES = {
           "Una víctima de trata solo si fue transportada a través de líneas estatales."
         ],
         "correct": 1,
-        "why": "La ley federal (y el plan de estudios de TX requerido por el §1001.107) trata a cualquier menor en sexo comercial como víctima de trata sin importar el consentimiento, la fuerza o el transporte interestatal. La defensa de \"ella dijo que quería\" no existe."
+        "why": "La ley federal (y el plan de estudios de TX requerido por el §1001.1021) trata a cualquier menor en sexo comercial como víctima de trata sin importar el consentimiento, la fuerza o el transporte interestatal. La defensa de \"ella dijo que quería\" no existe."
       },
       {
         "q": "¿Cuál de estos es el indicador de trata MÁS DÉBIL por sí solo?",
@@ -5065,6 +8062,39 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 2,
         "why": "Un niño que se ve cansado en el asiento trasero es solo un niño cansado el 99.9% de las veces. Los otros tres implican patrones de control o coacción. La detección de trata se trata de conjuntos de inconsistencias, no de una sola observación inofensiva."
+      },
+      {
+        "q": "¿Cuál de estas situaciones es un ejemplo de trata laboral?",
+        "options": [
+          "Un adolescente que trabaja medio tiempo en un restaurante y recibe su cheque cada dos semanas",
+          "Trabajadores cuyo patrón les guarda la identificación, les dice que tienen una deuda que nunca podrán pagar y no los deja salir del lugar de trabajo",
+          "Un estudiante universitario que hace unas prácticas de verano sin pago a las que él mismo aplicó",
+          "Un familiar que ayuda un fin de semana en el negocio de un pariente"
+        ],
+        "correct": 1,
+        "why": "Quitar identificaciones, deudas sin fin y restringir el movimiento son tácticas clásicas de control en la trata laboral — fuerza, fraude o coacción para obligar a alguien a trabajar."
+      },
+      {
+        "q": "Alguien que conociste en línea hace dos semanas dice que te ama, te manda regalos, te ofrece un trabajo de modelo muy bien pagado y te pide que lo mantengas en secreto y lo veas en otra ciudad. ¿Cuál es la respuesta más segura?",
+        "options": [
+          "Ir, pero con un amigo",
+          "Reconocer que son señales de alerta comunes de reclutamiento, no ir, y contárselo a tu papá, tu mamá u otro adulto de confianza",
+          "Pedirle pruebas de que el trabajo es real y luego decidir",
+          "Mantenerlo en secreto como te pidió"
+        ],
+        "correct": 1,
+        "why": "El cariño muy rápido, los regalos, un trabajo demasiado bueno para ser cierto, el secreto y la presión para viajar son tácticas de reclutamiento de trata dirigidas a adolescentes."
+      },
+      {
+        "q": "Notas un patrón de señales de trata, pero nadie parece estar en peligro inmediato. ¿Cuál es una forma correcta de reportarlo?",
+        "options": [
+          "Confrontar tú mismo al presunto tratante",
+          "Llamar al 1-888-373-7888 o enviar un texto al 233733 a la Línea Nacional contra la Trata de Personas, o reportarlo por iWatchTexas",
+          "Publicar fotos en línea para que otros los identifiquen",
+          "No hacer nada a menos que estés seguro"
+        ],
+        "correct": 1,
+        "why": "La línea es gratuita, confidencial y funciona 24/7, e iWatchTexas envía los reportes al DPS de Texas. No necesitas estar seguro — los investigadores deciden. Llama al 911 si alguien está en peligro inmediato."
       }
     ]
   },
@@ -5072,15 +8102,19 @@ window.APEX_CURRICULUM_ES = {
     "title": "Carreras callejeras — lo que te cuestan en Texas",
     "body": [
       "Según el Código de Transporte de TX §545.420, \"correr carreras en una carretera\" no significa solo dos carros alineados en un semáforo acelerando el motor. El estatuto cubre cualquier intento de dejar atrás a otro vehículo, probar la resistencia física o la velocidad de un vehículo, o establecer un récord de velocidad — en cualquier vía pública, con o sin un acuerdo previo. Dos carros acelerando fuerte desde un semáforo en verde para \"ver quién llega primero\" es una carrera. Una reunión de drift que se desborda hacia una calle pública es una carrera. Una corrida en solitario a máxima velocidad en una vía de servicio es una carrera.",
-      "La primera infracción es un delito menor Clase B: hasta 180 días en la cárcel y una multa de $2,000. Si tienes un antecedente o estás intoxicado, escala a un Clase A (hasta un año en la cárcel, $4,000). Si alguien resulta gravemente herido, es un delito grave de tercer grado — de 2 a 10 años en prisión estatal. Si alguien muere, es un delito grave de segundo grado — de 2 a 20 años. Texas también confisca el vehículo: bajo el §545.420(h), un tribunal puede quitarte permanentemente el carro usado en la carrera, aunque sea de tus papás.",
-      "Las consecuencias para la licencia son aparte de las penas penales. Una condena por carreras puede llevar a la suspensión de tu licencia de manejo, y la policía puede incautar el vehículo involucrado. Espera que el costo de tu seguro suba mucho durante años, y algunas aseguradoras pueden negarse a renovar tu póliza. El carro con el que corriste probablemente vale menos que unos cuantos años de ese aumento del seguro."
+      "La primera infracción es un delito menor Clase B: hasta 180 días en la cárcel y una multa de $2,000. Se vuelve delito menor Clase A (hasta un año de cárcel y una multa de $4,000) si tienes una condena previa por carreras, o si estabas intoxicado o tenías un envase abierto de alcohol en ese momento. Dos condenas previas la convierten en delito grave de cárcel estatal. Si alguien sufre lesiones corporales, es un delito grave de tercer grado — de 2 a 10 años de prisión. Si alguien sufre lesiones corporales graves o muere, es un delito grave de segundo grado — de 2 a 20 años. El Código Educativo de Texas §1001.1022 exige que todo curso de educación vial enseñe estos peligros y consecuencias.",
+      "El carro y la licencia también pagan. Según el §545.420(i), un oficial debe mandar remolcar el vehículo usado en una carrera a un depósito (o retenerlo como evidencia), y el dueño debe pagar todos los cargos de grúa y almacenaje antes de recuperarlo — aunque el dueño sea tu papá o tu mamá y no supiera nada. Según el Código de Transporte §521.350, tu licencia de manejar se suspende automáticamente por un año cuando te condenan por correr carreras. El tribunal también debe ordenar por lo menos 10 horas de servicio comunitario. Si tienes menos de 18 años, cualquier licencia ocupacional que obtengas durante la suspensión solo se puede usar para manejar entre tu casa y la escuela.",
+      "Después vienen los costos que nadie menciona en el lugar. Espera que el costo de tu seguro suba mucho durante años, y algunas aseguradoras pueden negarse a renovar tu póliza — en una póliza familiar, eso también les pega a tus papás. Un antecedente penal te puede seguir en solicitudes de universidad y de trabajo. El carro con el que corriste probablemente vale menos que unos cuantos años de ese aumento del seguro.",
+      "¿Por qué las carreras son tan mortales? Todos los factores que convierten un error en un choque fatal se llevan al límite al mismo tiempo: una velocidad altísima, que multiplica la distancia de frenado y la fuerza del choque; la atención fija en el otro carro en lugar del camino; y casi siempre una calle llena de intersecciones, entradas de cochera, carros estacionados y peatones que no tienen idea de que viene una carrera. Las personas que mueren en choques de carreras callejeras muchas veces no son los que corren sino los espectadores, los pasajeros y otros conductores. En las \"tomas\" de calles, donde las multitudes bloquean una intersección para que los conductores hagan trompos y derrapes, los espectadores quedan a unos pies de un carro que se desliza sin control.",
+      "Las carreras también tienen que ver con la presión, y a los conductores nuevos los presionan. Un carro se pone a tu lado y acelera el motor, o un amigo en el asiento del pasajero dice: \"Dale, dale — gánale\". La habilidad que importa es decir que no. Suelta el acelerador, deja ir al otro carro, cámbiate de carril o da vuelta, y si un conductor sigue acosándote, llama al 911 cuando estés detenido en un lugar seguro. Si tus amigos están planeando una toma o una carrera, no vayas y no te subas — los pasajeros y espectadores pueden ser acusados como participantes, porque la ley cubre a cualquiera que participe \"de cualquier manera\". Si quieres manejar rápido, Texas tiene opciones legales: pistas de carreras y días de pista supervisados donde la velocidad pasa en un lugar controlado con equipos de seguridad."
     ],
     "keyPoints": [
       "Código de Transporte de TX §545.420 — correr carreras incluye cualquier intento de dejar atrás o probar la velocidad",
-      "Primera infracción: delito menor Clase B (hasta 180 días en la cárcel, multa de $2,000)",
-      "Lesión grave → delito grave de tercer grado; muerte → delito grave de segundo grado (hasta 20 años)",
-      "Confiscación del vehículo disponible — aunque el carro sea de tus papás",
-      "Posible suspensión de la licencia, más años de seguro más caro"
+      "Primera infracción: delito menor Clase B (hasta 180 días en la cárcel, multa de $2,000); antecedente, intoxicación o envase abierto → Clase A",
+      "Lesión corporal → delito grave de tercer grado; lesión grave o muerte → delito grave de segundo grado (hasta 20 años)",
+      "El vehículo se remolca y se guarda, y el dueño paga los cargos — aunque sea el carro de tus papás",
+      "Condena = suspensión automática de la licencia por un año más al menos 10 horas de servicio comunitario (§521.350)",
+      "Participar \"de cualquier manera\" es delito — no corras, no te subas, no vayas a una toma"
     ],
     "quiz": [
       {
@@ -5095,26 +8129,59 @@ window.APEX_CURRICULUM_ES = {
         "why": "El §545.420 cubre los intentos de dejar atrás a otro vehículo, probar la velocidad/resistencia o establecer un récord de velocidad — en solitario o no. Andar 5 por encima con el tráfico es exceso de velocidad, no una carrera. Los otros tres encajan en la definición legal."
       },
       {
-        "q": "Tu amigo va manejando el carro de sus papás cuando lo condenan por correr carreras bajo el §545.420. Los papás no tenían ni idea. ¿Qué puede hacerle un tribunal de TX al carro?",
+        "q": "Tu amigo va manejando el carro de sus papás cuando la policía lo detiene por correr carreras según el §545.420. Los papás no tenían ni idea. ¿Qué pasa con el carro?",
         "options": [
           "Nada — los papás son los dueños registrados.",
-          "Ordenar que se confisque por 30 días y luego devolverlo.",
-          "Confiscar permanentemente el vehículo bajo el §545.420(h), aunque los papás sean los dueños.",
-          "Confiscarlo solo si también había drogas involucradas."
+          "El oficial se lo entrega a tu amigo ahí mismo.",
+          "El oficial debe mandarlo remolcar a un depósito, y el dueño debe pagar todos los cargos de grúa y almacenaje para recuperarlo.",
+          "Solo se retiene si también había drogas involucradas."
         ],
         "correct": 2,
-        "why": "El §545.420(h) permite la confiscación permanente del vehículo usado en la carrera sin importar quién tenga el título. La ignorancia de los padres no es una defensa contra la confiscación. Esta es una de las razones por las que las aseguradoras tratan las condenas por carreras como catastróficas."
+        "why": "El §545.420(i) obliga al oficial a mandar remolcar y guardar el vehículo (a menos que se retenga como evidencia), y el dueño es responsable de todos los cargos de grúa y almacenaje, lo supiera o no."
       },
       {
-        "q": "Una carrera callejera en Texas termina con un transeúnte gravemente herido. La exposición penal mínima para el conductor es:",
+        "q": "Una carrera callejera en Texas termina con un transeúnte gravemente herido. El delito es:",
         "options": [
           "Delito menor Clase B (hasta 180 días).",
           "Delito menor Clase A (hasta 1 año).",
-          "Delito grave de tercer grado (de 2 a 10 años en prisión estatal).",
-          "Delito grave de segundo grado (de 2 a 20 años)."
+          "Delito grave de tercer grado (de 2 a 10 años de prisión).",
+          "Delito grave de segundo grado (de 2 a 20 años de prisión)."
+        ],
+        "correct": 3,
+        "why": "Según el §545.420(h), una carrera que causa lesiones corporales graves o la muerte es un delito grave de segundo grado. Una carrera que causa lesiones que no son graves es delito grave de tercer grado según el §545.420(g). \"No quise atropellar a nadie\" no importa una vez que elegiste correr."
+      },
+      {
+        "q": "Te condenan por correr carreras en una carretera. ¿Qué pasa con tu licencia de manejar según el Código de Transporte §521.350?",
+        "options": [
+          "Nada — las sanciones a la licencia solo aplican al DWI",
+          "Se suspende automáticamente por un año, y debes hacer por lo menos 10 horas de servicio comunitario",
+          "Te ponen 2 puntos pero sigues manejando",
+          "Se suspende por 30 días"
+        ],
+        "correct": 1,
+        "why": "Una condena por carreras suspende automáticamente la licencia por un año. Si tienes menos de 18, una licencia ocupacional durante ese tiempo solo sirve para manejar entre tu casa y la escuela."
+      },
+      {
+        "q": "Tu amiga va manejando y dice que le va a echar carreras al carro de al lado en el semáforo. Tú vas de pasajero. ¿Qué es lo mejor que puedes hacer?",
+        "options": [
+          "Echarle porras — los pasajeros no se meten en problemas",
+          "Grabarlo para las redes sociales",
+          "Decirle claramente que no corra, y si no te hace caso, pedirle que te deje bajar en un lugar seguro y no volver a subirte con ella",
+          "Quedarte callado para no avergonzarla"
         ],
         "correct": 2,
-        "why": "Según el §545.420(d), una carrera que causa lesiones corporales graves es un delito grave de tercer grado — de 2 a 10 años. Si la lesión se convierte en muerte, escala a un delito grave de segundo grado (de 2 a 20). En cualquier caso, \"no quise atropellar a nadie\" es irrelevante una vez que elegiste correr."
+        "why": "El §545.420 hace que sea delito participar \"de cualquier manera\", y los pasajeros mueren en choques de carreras. Hablar, o bajarte, es la decisión segura y legal."
+      },
+      {
+        "q": "¿Cuál afirmación sobre las carreras callejeras es VERDADERA?",
+        "options": [
+          "Son legales en un camino vacío de noche",
+          "Un intento en solitario de marcar un récord de velocidad en un camino público puede contar como carrera",
+          "Solo son ilegales si se apuesta dinero",
+          "Solo pueden acusar al que gana"
+        ],
+        "correct": 1,
+        "why": "La ley cubre los intentos de marcar un récord de velocidad y las pruebas de velocidad, no solo las carreras entre dos carros, en cualquier camino público y a cualquier hora."
       }
     ]
   },
@@ -5123,13 +8190,18 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "La ley de Texas toma en serio las zonas de trabajo. Las multas de tránsito por infracciones cometidas en una zona de construcción o mantenimiento señalizada se duplican cuando hay trabajadores presentes — exceso de velocidad, seguir demasiado cerca, cambios de carril inseguros. Causar un choque que lesione o mate a un trabajador puede llevar a cargos penales, incluyendo delitos graves, además de una responsabilidad civil que puede ser muy grande.",
       "Las zonas de trabajo son peligrosas de maneras que la mayoría de los conductores adolescentes subestiman, y muchas de las personas lesionadas en choques en zonas de trabajo son conductores y pasajeros, no solo trabajadores. Los peligros se acumulan: cambios bruscos de carril, carriles más angostos, barreras de concreto a centímetros de tu espejo, equipo entrando y saliendo del tráfico, y el conductor de adelante frenando por conos que no vio sino hasta el último segundo. Los vistazos al teléfono con los que \"te sales con la tuya\" en una carretera vacía se convierten en choques por alcance en una zona de trabajo casi de inmediato.",
-      "La ley de Cambiarse de Carril / Bajar la Velocidad de TX (Código de Transporte §545.157) se cruza con las zonas de trabajo constantemente. Cada vez que un vehículo detenido en el acotamiento o en un carril cerrado tenga luces intermitentes activadas — camiones del TxDOT, policía, grúa, servicios públicos — debes ya sea cambiarte al carril que se aleje de él O bajar a 20 mph por debajo del límite establecido (o a 5 mph si el límite establecido es de 25 o menos). En una zona de trabajo, violar esto es el tipo de error que convierte una multa en un caso penal si alguien sale herido. Trata los conos naranjas como tratarías una zona escolar con niños a la vista — baja la velocidad, guarda el teléfono, manos a las 9 y 3."
+      "La ley de Cambiarse de Carril / Bajar la Velocidad de TX (Código de Transporte §545.157) se cruza con las zonas de trabajo constantemente. Cada vez que un vehículo detenido en el acotamiento o en un carril cerrado tenga luces intermitentes activadas — camiones del TxDOT, policía, grúa, servicios públicos — debes ya sea cambiarte al carril que se aleje de él O bajar a 20 mph por debajo del límite establecido (o a 5 mph si el límite establecido es menor de 25). En una zona de trabajo, violar esto es el tipo de error que convierte una multa en un caso penal si alguien sale herido. Trata los conos naranjas como tratarías una zona escolar con niños a la vista — baja la velocidad, guarda el teléfono, manos a las 9 y 3.",
+      "La ley Move Over cubre más vehículos de los que la mayoría de los conductores cree. Según el §545.157 aplica a vehículos detenidos de policía, bomberos y ambulancias con luces de emergencia; grúas detenidas; vehículos del TxDOT y de construcción o mantenimiento de carreteras con luces de advertencia cuando no hay conos ni barrera entre ellos y el tráfico; vehículos de servicios públicos; camiones de basura y reciclaje detenidos trabajando a la orilla del camino; y vehículos de carreteras de cuota. El TxDOT informa que desde el 1 de septiembre de 2025 la ley también cubre ciertos vehículos de control de animales y de control de estacionamiento. Si ves luces intermitentes en un vehículo a la orilla del camino, supón que la ley aplica.",
+      "Las sanciones subieron porque los conductores seguían atropellando gente en el acotamiento. Una primera infracción de Move Over tiene una multa de $500 a $1,250. Una segunda infracción dentro de cinco años es de $1,000 a $2,000, y el tribunal puede suspender tu licencia hasta por seis meses. Si la infracción causa lesiones corporales a alguien, se vuelve delito menor Clase A — hasta un año de cárcel y una multa de $4,000 — y una infracción repetida con lesiones es delito grave de cárcel estatal. En una zona de trabajo con trabajadores presentes, las demás multas de tránsito además se duplican.",
+      "El Módulo 6 cubre a detalle los letreros, los abanderados y los hábitos de manejo seguro en las zonas de trabajo. La parte cívica es sencilla: las personas con chaleco anaranjado y los policías, operadores de grúa y paramédicos en el acotamiento están haciendo su trabajo a unos pies del tráfico para que los demás podamos manejar seguros. Dejarles un carril, o bajar mucho la velocidad, te cuesta unos segundos. No hacerlo le puede costar la vida a alguien."
     ],
     "keyPoints": [
       "Texas duplica las multas de tránsito en zonas de trabajo cuando hay trabajadores presentes",
       "Lesionar o matar a un trabajador puede traer cargos por delito grave",
       "Los choques en zonas de trabajo lesionan y matan a conductores y pasajeros, no solo a trabajadores",
-      "Cambiarse de Carril de TX §545.157: cámbiate de carril O baja al límite menos 20 (o 5 mph si el límite ≤ 25)",
+      "Cambiarse de Carril de TX §545.157: cámbiate de carril O baja al límite menos 20 (o 5 mph si el límite es menor de 25)",
+      "Move Over cubre policía, bomberos, ambulancias, grúas, TxDOT, construcción, servicios públicos, basura y vehículos de cuota con luces prendidas",
+      "Multas de Move Over: $500–$1,250 la primera vez; $1,000–$2,000 si se repite; delito menor Clase A si alguien se lesiona",
       "Teléfono guardado, velocidad baja, sin excepciones"
     ],
     "quiz": [
@@ -5156,27 +8228,70 @@ window.APEX_CURRICULUM_ES = {
         "why": "El §545.157 te exige ya sea cambiarte de carril O bajar a 20 por debajo del límite establecido cuando cualquier vehículo con luces intermitentes activadas está en el acotamiento. Si no puedes cambiar de carril con seguridad, bajar a 45 cumple con la ley. Mantener 65 junto a una cuadrilla del TxDOT detenida es exactamente lo que el estatuto se aprobó para prevenir."
       },
       {
-        "q": "Un conductor en una zona de trabajo de TX se distrae con su teléfono, se desvía hacia un carril cerrado y mata a un abanderado. El cargo penal más probable contra el conductor es:",
+        "q": "¿Cuál es el rango de la multa por una primera infracción de la ley Move Over / Slow Down de Texas cuando nadie sale herido?",
         "options": [
-          "Una multa de tránsito Clase C.",
-          "Un delito menor Clase B.",
-          "Un delito grave de cárcel estatal (de 180 días a 2 años).",
-          "Un delito grave de segundo grado (de 2 a 20 años)."
+          "Hasta $200",
+          "De $500 a $1,250",
+          "De $25 a $99",
+          "No hay multa la primera vez"
         ],
-        "correct": 3,
-        "why": "Una muerte causada por un conductor distraído en una zona de trabajo puede procesarse como delito grave, y los cargos más serios conllevan de 2 a 20 años de prisión. \"Solo estaba viendo una notificación\" no es una defensa."
+        "correct": 1,
+        "why": "Según el §545.157(c), una primera infracción tiene una multa de $500 a $1,250. Si se repite dentro de cinco años es de $1,000 a $2,000, y causar lesiones corporales la convierte en delito menor Clase A."
+      },
+      {
+        "q": "Un camión de basura de la ciudad está detenido junto a la banqueta en una calle de 30 mph con sus luces de advertencia prendidas, y solo hay un carril en tu sentido. ¿Qué exige Move Over?",
+        "options": [
+          "Nada — Move Over es solo para policía y ambulancias",
+          "Bajar a 10 mph (20 menos que el límite de 30 mph) al pasar",
+          "Tocar el claxon y pasar al límite de velocidad",
+          "Detenerte hasta que se vaya el camión"
+        ],
+        "correct": 1,
+        "why": "Los camiones de basura y reciclaje detenidos trabajando a la orilla del camino están cubiertos. Si no puedes cambiarte de carril, baja a 20 mph menos del límite indicado — aquí, 10 mph."
+      },
+      {
+        "q": "Un conductor que viola la ley Move Over y lesiona a un operador de grúa enfrenta:",
+        "options": [
+          "Una advertencia",
+          "Solo la multa normal de $500–$1,250",
+          "Un delito menor Clase A, con hasta un año de cárcel y una multa de $4,000",
+          "Escuela de manejo"
+        ],
+        "correct": 2,
+        "why": "Cuando una infracción de Move Over causa lesiones corporales, el §545.157(c)(2) la convierte en delito menor Clase A. Una infracción repetida con lesiones es delito grave de cárcel estatal."
       }
     ]
   },
   "11.4": {
     "title": "Paradas de tránsito — tus derechos, los deberes del oficial (CSEA)",
+    "media": [
+      {
+        "kind": "video",
+        "title": "Flashing Lights — video de la Ley de Educación de Seguridad Comunitaria (en inglés)",
+        "provider": "Departamento de Licencias y Regulación de Texas (TDLR)",
+        "url": "https://youtu.be/wn9NegqFqlk",
+        "embedUrl": "https://www.youtube.com/embed/wn9NegqFqlk",
+        "durationSec": 965,
+        "required": true,
+        "requirement": "Código Educativo §1001.109 — demostración de las acciones correctas durante una parada de tránsito",
+        "sourcePage": "https://www.tdlr.texas.gov/driver/curriculum-resources.htm"
+      }
+    ],
     "body": [
-      "La Ley de Educación de Seguridad Comunitaria (Community Safety Education Act, TX HB 2305, 2017) exige que todo curso de educación vial de Texas enseñe las interacciones en paradas de tránsito — tus derechos, tus responsabilidades y los deberes del oficial. La base legal es el Código Educativo de Texas §1001.110. Existe porque la mayoría de la gente solo aprende cómo funciona una parada de tránsito estando en medio de una, que es el peor momento posible. El propósito es hacer que los próximos cinco minutos sean predecibles para ambas partes.",
+      "La Ley de Educación de Seguridad Comunitaria (Community Safety Education Act, Proyecto de Ley del Senado 30, 2017) exige que todo curso de educación vial de Texas enseñe las interacciones en paradas de tránsito — tus derechos, tus responsabilidades y los deberes del oficial. La base legal es el Código Educativo de Texas §1001.109. Existe porque la mayoría de la gente solo aprende cómo funciona una parada de tránsito estando en medio de una, que es el peor momento posible. El propósito es hacer que los próximos cinco minutos sean predecibles para ambas partes.",
       "Cuando veas las luces: pon la direccional, baja la velocidad y oríllate al acotamiento de la derecha en cuanto sea seguro. Si vas en una autopista, el acotamiento bien iluminado o la salida más cercana está bien — no tienes que detenerte en un lugar peligroso. Pon en estacionar (park), apaga el motor, prende la luz interior si está oscuro, baja la ventanilla del conductor y pon ambas manos visibles sobre el volante. No alcances tu cartera, el registro ni el teléfono hasta que el oficial te lo pida. Dile al oficial si tienes una Licencia para Portar (License to Carry) y dónde está el arma de fuego. Debes proporcionar tu licencia, el registro y la prueba de seguro cuando te los pidan. No tienes que responder preguntas como \"¿sabes por qué te detuve?\" — un cortés \"prefiero no adivinar, oficial\" es legal y está bien.",
-      "El oficial también tiene deberes. Bajo el §1001.110 y el plan de estudios modelo, se espera que los oficiales se identifiquen, indiquen la razón de la parada y se comporten de manera profesional. Tienes derecho a preguntar por qué te detuvieron, a grabar la interacción (Texas es un estado de consentimiento de una sola parte para el audio) y a recibir una citación o advertencia por escrito en lugar de una verbal. Si crees que el oficial actuó indebidamente, el momento de pelear eso es después — mediante una queja ante la agencia o una impugnación de la citación en el tribunal. Discutir en el acotamiento de la I-35 nunca le ha ayudado a nadie con su caso, y ha lastimado a personas."
+      "El oficial también tiene deberes. Los agentes de la ley hacen cumplir las leyes de tránsito y penales para mantener seguros los caminos, y están entrenados para acercarse con precaución en cada parada porque no pueden saber quién va en el carro. Según el plan de estudios de la CSEA, se espera que los oficiales se identifiquen, expliquen la razón de la parada y se comporten de manera profesional. Puedes preguntar con cortesía por qué te detuvieron y pedir el nombre y número de placa del oficial, y puedes grabar la interacción siempre que no interfieras. Si crees que el oficial actuó indebidamente, el momento de pelear eso es después — mediante una queja ante la agencia o una impugnación de la citación en el tribunal. Discutir en el acotamiento de la I-35 nunca le ha ayudado a nadie con su caso, y ha lastimado a personas.",
+      "Actividad obligatoria: mira \"Flashing Lights\", el video oficial de la Ley de Educación de Seguridad Comunitaria producido para el TDLR junto con el DPS, la Comisión de Policía de Texas (TCOLE) y la Agencia de Educación de Texas (unos 16 minutos, en inglés). Está publicado en el canal de YouTube del TDLR en youtu.be/wn9NegqFqlk. El video muestra dos versiones de la misma parada de tránsito — una llena de errores comunes de ambas partes y otra hecha de la forma correcta — y repasa las acciones correctas para conductores, pasajeros y oficiales. Míralo con tu padre o madre instructor y platiquen qué cambió entre las dos paradas.",
+      "Conoce la ley de identificación. El Código de Transporte de Texas §521.025 te obliga a traer tu licencia mientras manejas y a mostrarla cuando un agente de la ley te la pida. Según el Código Penal §38.02, es delito dar un nombre, domicilio o fecha de nacimiento falsos a un oficial que te detuvo legalmente o te arrestó, y un conductor detenido legalmente que no muestra su licencia debe dar su nombre, número de licencia, domicilio y fecha de nacimiento cuando se lo pidan. Por lo general, los pasajeros no tienen que identificarse a menos que los arresten legalmente, pero nunca deben dar información falsa, y todos deben mantener las manos a la vista y seguir las instrucciones legales, como quedarse en el carro o bajarse.",
+      "Conoce las reglas sobre preguntas y revisiones. Tienes derecho a no decir a dónde vas ni qué has estado haciendo, y puedes decirlo con cortesía. Si un oficial te pide revisar tu carro, puedes decir: \"No doy mi consentimiento para una revisión\". Un oficial aun así puede revisar si tiene causa probable u otra base legal; si eso pasa, no te resistas físicamente ni discutas — di que no das tu consentimiento y deja que un tribunal lo resuelva después. Si te dan una citación, firmarla es una promesa de presentarte en el tribunal o de pagar, no una admisión de culpa, y negarte a firmar puede llevar a un arresto. Ambas partes tienen consecuencias si no cumplen la ley: un conductor que huye, se resiste o miente puede enfrentar cargos penales, y un oficial que viola los derechos de alguien puede enfrentar sanciones disciplinarias y demandas.",
+      "Cómo y dónde presentar una queja o un reconocimiento. La ley de Texas exige que toda agencia policial tenga un proceso para recibir quejas y reconocimientos sobre sus oficiales y que le informe al público cómo usarlo. Anota el nombre del oficial, su número de placa, su agencia (policía de la ciudad, alguacil del condado, condestable o el DPS de Texas), y la fecha, la hora y el lugar — la citación misma trae mucho de esto. Luego comunícate con esa agencia: la mayoría tiene un formulario en línea, un correo electrónico o una oficina de asuntos internos o de normas profesionales, y también puedes presentarla en persona o por correo. Los reconocimientos van por los mismos canales y sí importan; las agencias los usan en las evaluaciones de los oficiales. Si crees que una citación estuvo mal, impúgnala en el tribunal que aparece en la multa."
     ],
     "keyPoints": [
-      "Requerido por la TX HB 2305 / Código Educativo §1001.110",
+      "Requerido por la Ley de Educación de Seguridad Comunitaria (SB 30, 2017) / Código Educativo §1001.109",
+      "Mira el video de la CSEA del TDLR \"Flashing Lights\" (unos 16 min) — youtu.be/wn9NegqFqlk",
+      "Los conductores deben mostrar la licencia cuando se la pidan (§521.025); nunca des información de identificación falsa a un oficial (Código Penal §38.02)",
+      "Puedes negar tu consentimiento a una revisión — pero nunca te resistas físicamente; firmar una citación no es admitir culpa",
+      "Presenta quejas o reconocimientos ante la agencia del oficial: nombre, número de placa, fecha, hora, lugar",
       "Oríllate con seguridad, estaciona, apaga el motor, luz interior prendida, ventanilla abajo, manos en el volante",
       "Revela la Licencia para Portar y la ubicación del arma de fuego si aplica",
       "Debes mostrar licencia/registro/seguro; no tienes que adivinar las infracciones",
@@ -5184,7 +8299,7 @@ window.APEX_CURRICULUM_ES = {
     ],
     "quiz": [
       {
-        "q": "Según el plan de estudios de la Ley de Educación de Seguridad Comunitaria (Código Educativo §1001.110), ¿cuál de estos estás legalmente obligado a proporcionar durante una parada de tránsito en TX?",
+        "q": "Según el plan de estudios de la Ley de Educación de Seguridad Comunitaria (Código Educativo §1001.109), ¿cuál de estos estás legalmente obligado a proporcionar durante una parada de tránsito en TX?",
         "options": [
           "Tu licencia de manejar, el registro del vehículo y la prueba de seguro.",
           "Una explicación verbal de a dónde ibas y por qué.",
@@ -5192,7 +8307,7 @@ window.APEX_CURRICULUM_ES = {
           "Tus contraseñas de redes sociales si te las solicitan."
         ],
         "correct": 0,
-        "why": "El plan de estudios modelo del §1001.110 enumera la licencia, el registro y la prueba de seguro como los documentos que debes presentar cuando te los pidan. No estás obligado a explicar tu destino, consentir un registro ni entregar contraseñas. Declinar cortésmente responder preguntas no obligatorias es legal."
+        "why": "El plan de estudios sobre paradas de tránsito del §1001.109 enumera la licencia, el registro y la prueba de seguro como los documentos que debes presentar cuando te los pidan. No estás obligado a explicar tu destino, consentir un registro ni entregar contraseñas. Declinar cortésmente responder preguntas no obligatorias es legal."
       },
       {
         "q": "Tienes una Licencia para Portar de TX y una pistola en la guantera. Un oficial te detiene. ¿Qué recomienda el plan de estudios de la CSEA?",
@@ -5214,9 +8329,304 @@ window.APEX_CURRICULUM_ES = {
           "Arrancar a toda velocidad — la parada fue ilegítima de todos modos."
         ],
         "correct": 2,
-        "why": "El plan de estudios de la CSEA y el §1001.110 enfatizan que la orilla del camino no es el lugar para argumentos legales. Cumple, documenta (incluyendo grabar — TX es consentimiento de una sola parte) y usa el proceso de queja de la agencia o el tribunal para cualquier remedio. Negarte a firmar en TX puede ser en sí mismo un delito que amerita arresto."
+        "why": "El plan de estudios de la CSEA que exige el §1001.109 enfatiza que la orilla del camino no es el lugar para argumentos legales. Cumple, documenta (incluyendo grabar — TX es consentimiento de una sola parte) y usa el proceso de queja de la agencia o el tribunal para cualquier remedio. Negarte a firmar en TX puede ser en sí mismo un delito que amerita arresto."
+      },
+      {
+        "q": "Eres el conductor en una parada de tránsito legal y dejaste tu licencia en casa. El oficial te pide tu nombre, número de licencia, domicilio y fecha de nacimiento. Según el Código Penal §38.02, debes:",
+        "options": [
+          "Negarte — solo tienes que hablar con un abogado",
+          "Dar la información con la verdad; negarte o dar información falsa es delito",
+          "Dar el nombre de un amigo para que no te multen",
+          "Dar solo tu primer nombre"
+        ],
+        "correct": 1,
+        "why": "Un conductor detenido legalmente que no muestra su licencia debe dar su nombre, número de licencia, domicilio y fecha de nacimiento cuando se lo pidan, y dar información falsa a un oficial que te detuvo es un delito aparte."
+      },
+      {
+        "q": "Un oficial te pregunta si puede revisar tu carro. Tú no quieres. ¿Cuál es la respuesta legal y segura?",
+        "options": [
+          "Bloquear la puerta con tu cuerpo",
+          "Decir con calma: \"No doy mi consentimiento para una revisión\", y si el oficial revisa de todos modos, no resistirte — impugnarlo después",
+          "Arrancar y irte",
+          "Discutir a gritos hasta que el oficial se rinda"
+        ],
+        "correct": 1,
+        "why": "Puedes negar tu consentimiento. Un oficial con causa probable puede revisar de todos modos, y resistirte pone en riesgo a todos. La legalidad de una revisión se decide después, en el tribunal."
+      },
+      {
+        "q": "Un oficial te ayudó de forma segura después de un choque y quieres agradecerle oficialmente. ¿Cómo envías un reconocimiento?",
+        "options": [
+          "No se puede — las agencias solo reciben quejas",
+          "Contactando a la agencia del oficial (formulario en línea, correo, teléfono o en persona) con el nombre o número de placa del oficial, la fecha, la hora y el lugar",
+          "Publicándolo en las redes sociales personales del oficial",
+          "Enviándolo por correo al TDLR"
+        ],
+        "correct": 1,
+        "why": "Las agencias policiales de Texas deben tener un proceso para quejas y reconocimientos y deben informar al público cómo usarlo. Los reconocimientos se envían a la agencia del oficial, igual que las quejas."
       }
     ]
+  },
+  "11.6": {
+    "title": "Seguridad en el agua — leyes de navegación y el video de TPWD",
+    "media": [
+      {
+        "kind": "video",
+        "title": "Never Happens: historias reales de navegantes y nadadores de Texas (en inglés)",
+        "provider": "Departamento de Parques y Vida Silvestre de Texas (TPWD)",
+        "url": "https://youtu.be/-qZJXEPh6PA",
+        "embedUrl": "https://www.youtube.com/embed/-qZJXEPh6PA",
+        "durationSec": 636,
+        "required": true,
+        "requirement": "POI-DE 11.1.5(A) — video de seguridad en el agua de Parques y Vida Silvestre de Texas",
+        "sourcePage": "https://www.tdlr.texas.gov/driver/curriculum-resources.htm"
+      }
+    ],
+    "body": [
+      "¿Por qué un curso de educación vial habla de lanchas y de nadar? Porque la Legislatura de Texas decidió que las decisiones que te mantienen vivo en el camino — no tomar, abrocharte, poner atención y respetar las condiciones — son las mismas que te mantienen vivo en el agua, y que los adolescentes en educación vial son el público indicado para escucharlo. Texas tiene miles de millas de ríos, más de cien lagos y presas grandes, y cientos de millas de costa en el Golfo, y cada verano hay gente que se ahoga en ellos. Ahogarse es la causa de muerte en unas tres de cada cuatro muertes en embarcaciones recreativas en Estados Unidos, y casi nueve de cada diez de los que se ahogaron no traían chaleco salvavidas.",
+      "Actividad obligatoria: mira el video del Departamento de Parques y Vida Silvestre de Texas (TPWD) \"Never Happens: True Stories from Texas Boaters and Swimmers\" (10 minutos 36 segundos, en inglés). Es el video de seguridad en el agua que el TDLR exige en todo curso de educación vial de Texas, y TPWD lo publica en youtu.be/-qZJXEPh6PA. Jóvenes de Texas cuentan, con sus propias palabras, lo que pasó en días que empezaron como una fiesta en el lago o un paseo en llanta por el río. Mira el video completo, de preferencia con tu padre o madre instructor, y después contesta las preguntas de este capítulo. Un video que lo acompaña, \"Beautiful But Gone\", cuenta el mismo tipo de historias desde el punto de vista de los padres.",
+      "El chaleco salvavidas es el equipo de seguridad en el agua más eficaz, y la ley de Texas fija reglas claras. En cualquier embarcación recreativa de menos de 26 pies de largo, los niños menores de 13 años deben usar un chaleco salvavidas aprobado por la Guardia Costera de EE. UU. siempre que la embarcación esté en marcha — y eso incluye ir a la deriva, no solo con el motor prendido. Todos los demás a bordo deben tener un chaleco aprobado por la Guardia Costera, de su talla y fácil de alcanzar, no enterrado en un compartimento. Cualquier persona en una moto acuática (PWC, como un Jet Ski o WaveRunner) debe traer uno puesto, y los chalecos inflables no están aprobados para quienes van en moto acuática ni para quienes van remolcados en esquís, llantas o tablas. Un chaleco solo funciona si lo traes puesto antes de caer al agua; los accidentes pasan demasiado rápido para ponértelo.",
+      "Texas también exige educación para navegantes. Si naciste el 1 de septiembre de 1993 o después, debes aprobar un curso de educación para navegantes aprobado por TPWD (o un examen de equivalencia) antes de manejar una moto acuática, una lancha de motor de más de 15 caballos de fuerza o un velero de más de 14 pies, a menos que vaya a bordo un adulto calificado. Debes tener por lo menos 13 años para manejar una de estas solo, y debes llevar tu tarjeta de educación para navegantes y una identificación con foto. Los menores de 13 años no pueden manejar una moto acuática a menos que vaya a bordo un adulto de 18 años o más. Hay cursos en salón y en línea.",
+      "Las motos acuáticas tienen reglas extra porque son rápidas, difíciles de dirigir con poco acelerador y muchas veces las manejan principiantes. En Texas es ilegal manejar una moto acuática entre la puesta y la salida del sol. A menos de 50 pies de otra embarcación, una moto acuática, una persona en el agua, un muelle, un objeto o la orilla, solo puedes ir a velocidad mínima de gobierno — apenas lo suficiente para dirigir, sin hacer oleaje. Si una embarcación o moto acuática tiene interruptor de apagado de emergencia, quien la maneja debe sujetar el cordón a su cuerpo o ropa (o llevar el control inalámbrico) para que el motor se apague si se cae. Y al igual que en el camino, quien va en los controles es responsable de fijarse a dónde va y de la seguridad de todos a su alrededor.",
+      "El alcohol es el principal factor conocido en los accidentes mortales de embarcaciones, y en el agua sus efectos empeoran. El sol, el viento, el reflejo, el ruido y el movimiento de la lancha causan un cansancio que hace que una bebida pegue más fuerte. La ley de Texas trata el manejo de embarcaciones en estado de ebriedad (BWI, Código Penal §49.06) de forma muy parecida al manejo en estado de ebriedad (DWI): \"en estado de ebriedad\" significa una concentración de alcohol en la sangre de 0.08 o más, o no tener el uso normal de tus facultades mentales o físicas, y una primera infracción es un delito menor que puede traer cárcel y multa. Los guardas de caza patrullan los lagos de Texas y pueden detener e inspeccionar cualquier embarcación. Si te arrestan por BWI en una embarcación de 50 caballos de fuerza o más y te niegas a una prueba de aliento o de sangre, te pueden suspender la licencia de manejar — 180 días la primera vez. Y por supuesto, nadie menor de 21 años puede tomar alcohol legalmente.",
+      "Navegar con seguridad sigue unas reglas básicas. Revisa el clima antes de salir y regresa a la primera señal de rayos o vientos fuertes. No sobrecargues la lancha; la placa de capacidad indica el número máximo de personas y de peso. Mantente muy atento y quédate a la derecha cuando te encuentres de frente con otra embarcación. Mantén a la gente lejos de la parte de atrás de la lancha mientras el motor está prendido, donde la hélice y el monóxido de carbono del escape pueden matar. Si tienes un accidente de embarcación, la ley de Texas te exige detenerte, prestar ayuda e intercambiar información, y reportar el accidente a un guarda de caza o a la policía local si alguien muere o desaparece, se lesiona más allá de primeros auxilios, o hay más de $2,000 de daños.",
+      "Muchos ahogamientos no tienen nada que ver con lanchas. Aprende a nadar bien, y nunca nades solo. Cuando haya niños en el agua o cerca de ella, asigna a un \"vigilante del agua\" — un adulto cuyo único trabajo sea cuidarlos, sin teléfono. Los lagos y ríos esconden desniveles, corrientes, agua fría y obstáculos bajo el agua, así que entra con los pies primero y nunca te avientes de clavado a un agua que no has revisado. Los ríos pueden crecer rápido por lluvia río arriba, aunque donde tú estés haga sol. En la costa del Golfo, una corriente de resaca puede jalar mar adentro hasta a un buen nadador; no luches contra ella — nada paralelo a la playa hasta salir de ella y luego nada hacia la orilla, o flota y haz señas para pedir ayuda.",
+      "La seguridad en el agua también es parte del camino. Texas tiene más muertes por inundaciones que cualquier otro estado, y muchas pasan cuando alguien maneja hacia un camino inundado o un cruce bajo. Solo seis pulgadas de agua en movimiento pueden hacer que un carro pierda el control o se apague, alrededor de un pie de agua puede hacer flotar a muchos vehículos, y dos pies de agua corriendo pueden arrastrar a la mayoría de los vehículos, incluidas camionetas y pickups. No puedes saber qué tan profunda está el agua ni si el camino debajo se deslavó. La regla es Turn Around, Don't Drown (date la vuelta, no te ahogues): busca otra ruta o espera. En Texas, rodear una barricada o un letrero de advertencia puesto porque hay agua sobre el camino es un delito menor Clase B (Código de Transporte §472.022).",
+      "Si lo juntas todo, la seguridad en el agua se parece mucho al resto de este curso. Usa el equipo de seguridad siempre. Aprende las reglas antes de manejar cualquier cosa con motor. Mantén el alcohol lejos de quien va en los controles. Fíjate en las condiciones y respétalas. Y cuando seas responsable de otras personas, sobre todo de niños, dales toda tu atención. El título del video es la excusa que casi todos los que salen en él alguna vez creyeron: eso nunca pasa — hasta el día en que pasa."
+    ],
+    "keyPoints": [
+      "Obligatorio: mira el video de seguridad en el agua \"Never Happens\" de TPWD (10:36) — youtu.be/-qZJXEPh6PA",
+      "Los menores de 13 deben usar chaleco en una embarcación de menos de 26 pies en marcha; todos necesitan uno a la mano",
+      "Quien va en moto acuática debe usar chaleco; los inflables no están aprobados para motos acuáticas ni deportes de remolque",
+      "Nacidos el 1 de sept. de 1993 o después: educación para navegantes obligatoria para motos acuáticas, lanchas de más de 15 hp y veleros de más de 14 pies",
+      "Nada de moto acuática entre la puesta y la salida del sol; velocidad mínima a menos de 50 pies de embarcaciones, personas, muelles y la orilla",
+      "BWI (Código Penal §49.06) usa la misma prueba de 0.08 / facultades normales que el DWI; negarte a la prueba puede suspender tu licencia",
+      "Reporta los accidentes de embarcación con muerte, lesiones más allá de primeros auxilios o más de $2,000 de daños",
+      "Turn Around, Don't Drown — 2 pies de agua en movimiento pueden arrastrar a la mayoría de los vehículos"
+    ],
+    "quiz": [
+      {
+        "q": "En una lancha de esquí de 20 pies que va a la deriva en medio de un lago de Texas con el motor apagado, ¿quién debe traer puesto el chaleco salvavidas?",
+        "options": [
+          "Nadie, porque la lancha no se mueve con el motor",
+          "Todo niño menor de 13 años, porque ir a la deriva cuenta como estar en marcha",
+          "Solo quien maneja",
+          "Solo quienes no saben nadar"
+        ],
+        "correct": 1,
+        "why": "En embarcaciones de menos de 26 pies, los menores de 13 años deben usar un chaleco aprobado por la Guardia Costera mientras la embarcación está en marcha, y la deriva cuenta. Todos los demás deben tener uno a la mano."
+      },
+      {
+        "q": "Naciste en 2010 y quieres manejar tú solo la lancha de 90 caballos de fuerza de tu familia. ¿Qué exige Texas?",
+        "options": [
+          "Nada — la licencia de manejar cubre las lanchas",
+          "Debes tener por lo menos 13 años, aprobar un curso de educación para navegantes aprobado por TPWD y llevar tu tarjeta y una identificación con foto",
+          "Debes tener 18 años",
+          "Solo un permiso por escrito de tus papás"
+        ],
+        "correct": 1,
+        "why": "Cualquier persona nacida el 1 de septiembre de 1993 o después necesita educación para navegantes para manejar una lancha de más de 15 hp. Debes tener 13 años para manejar solo."
+      },
+      {
+        "q": "¿Qué chaleco salvavidas NO está aprobado para andar en moto acuática?",
+        "options": [
+          "Un chaleco de espuma aprobado por la Guardia Costera",
+          "Un chaleco salvavidas inflable",
+          "Un chaleco Tipo III de tu talla",
+          "Un chaleco aprobado por la Guardia Costera con clasificación para PWC"
+        ],
+        "correct": 1,
+        "why": "Los chalecos inflables no están aprobados para quienes van en moto acuática ni para quienes van remolcados en esquís, llantas o tablas."
+      },
+      {
+        "q": "Son las 9:30 p.m. y un amigo quiere sacar la moto acuática para dar una vuelta rápida bajo la luna. Según la ley de Texas:",
+        "options": [
+          "Es legal si la moto acuática tiene luces",
+          "Es ilegal — las motos acuáticas no se pueden manejar entre la puesta y la salida del sol",
+          "Es legal a velocidad mínima",
+          "Es legal si todos traen chaleco"
+        ],
+        "correct": 1,
+        "why": "Texas prohíbe manejar una moto acuática entre la puesta y la salida del sol."
+      },
+      {
+        "q": "¿Qué límite legal define \"en estado de ebriedad\" para el manejo de embarcaciones en estado de ebriedad (BWI) en Texas?",
+        "options": [
+          "0.15 de alcohol en la sangre, porque las lanchas son más lentas que los carros",
+          "0.08 o más, o no tener el uso normal de las facultades mentales o físicas — la misma prueba que el DWI",
+          "En el agua no hay límite",
+          "En el agua solo cuentan las drogas"
+        ],
+        "correct": 1,
+        "why": "Texas usa la misma definición de ebriedad para el BWI que para el DWI. Negarte a la prueba después de un arresto por BWI también puede suspender tu licencia de manejar."
+      },
+      {
+        "q": "Tu moto acuática tiene un cordón de interruptor de apagado de emergencia. ¿Qué debes hacer con él?",
+        "options": [
+          "Dejarlo en el compartimento",
+          "Sujetarlo a tu cuerpo, ropa o chaleco para que el motor se apague si te caes",
+          "Usarlo solo de noche",
+          "Dárselo a un pasajero para que lo sostenga"
+        ],
+        "correct": 1,
+        "why": "Si una moto acuática o lancha tiene interruptor de apagado, quien la maneja debe usarlo. Así, quien se cae no termina atropellado — ni abandonado — por una moto sin control."
+      },
+      {
+        "q": "Después de una lluvia fuerte, el camino baja a un cruce bajo cubierto por agua en movimiento de como pie y medio de profundidad. ¿Qué debes hacer?",
+        "options": [
+          "Pasar despacio si tu vehículo es alto",
+          "Seguir al carro de enfrente que acaba de pasar",
+          "Darte la vuelta y buscar otra ruta o esperar",
+          "Pasar rápido para que no se apague el motor"
+        ],
+        "correct": 2,
+        "why": "Un pie de agua puede hacer flotar a muchos vehículos, y dos pies de agua en movimiento pueden arrastrar a la mayoría de las camionetas y pickups. El camino debajo del agua puede ya no estar. Turn Around, Don't Drown."
+      },
+      {
+        "q": "Estás cuidando a tus primos más chicos mientras nadan en un lago. ¿Qué es lo más importante que puedes hacer?",
+        "options": [
+          "Revisar tu teléfono entre vuelta y vuelta",
+          "Ser el vigilante del agua — no quitarles la vista de encima en ningún momento, sin distracciones",
+          "Dejarlos nadar solos en lo bajito",
+          "Dejar que se avienten de clavado desde el muelle a un agua que no han revisado"
+        ],
+        "correct": 1,
+        "why": "Ahogarse pasa rápido y muchas veces en silencio. Un vigilante dedicado y sin distracciones es de las formas más eficaces de evitarlo."
+      }
+    ],
+    "worked": {
+      "setup": "Es 4 de julio en el lago Travis. El hermano mayor de tu amigo, de 22 años, ha estado tomando desde el mediodía y quiere manejar de regreso a la marina la lancha de 200 caballos de fuerza de su familia. Los chalecos están en un compartimento debajo de los asientos, y tu primo de 10 años va a bordo.",
+      "walkthrough": "Forma equivocada: te subes porque \"es solo una lancha\" y la marina está cerca. Lo más probable es que él tenga más de 0.08, lo cual es BWI según el Código Penal §49.06; el sol y las olas hacen que el alcohol pegue más; y si alguien cae al agua, los chalecos en el compartimento no van a servir. Además, tu primo, menor de 13, debe traer puesto el chaleco mientras la lancha está en marcha. Forma correcta: ponle un chaleco a tu primo ahora y toma uno para ti. Di claramente que él no debe manejar. Si hay un adulto sobrio que tomó el curso de educación para navegantes, que tome los controles; si no, llama a la marina o a un amigo sobrio para que vengan por ustedes, o esperen anclados hasta que alguien sobrio pueda manejar. El video que acabas de ver está hecho de días que terminaron distinto porque nadie dijo nada."
+    },
+    "miniScenario": {
+      "prompt": "Vas en llanta por el río Guadalupe con tus amigos. Hace sol, pero toda la tarde se han ido juntando nubes río arriba, y el agua empieza a verse lodosa y a correr más rápido. ¿Qué haces?",
+      "options": [
+        "Seguir flotando — aquí hace sol, así que la tormenta no importa.",
+        "Salirte del río en el siguiente punto seguro y subir a terreno más alto.",
+        "Amarrar las llantas entre sí para que nadie se separe y seguir."
+      ],
+      "correct": 1,
+      "feedback": {
+        "0": {
+          "good": false,
+          "body": "La lluvia río arriba puede hacer crecer el río rápidamente donde tú estás, aunque el cielo esté despejado. El agua lodosa y más rápida es una señal de alerta."
+        },
+        "1": {
+          "good": true,
+          "body": "Correcto. Agua que sube, lodosa y más rápida significa que el río está cambiando. Sal temprano y sube a terreno más alto antes de que se vuelva peligroso."
+        },
+        "2": {
+          "good": false,
+          "body": "Las llantas amarradas se pueden atorar en árboles o piedras con la corriente fuerte y atrapar a la gente. Salirte del agua es la decisión segura."
+        }
+      }
+    }
+  },
+  "11.7": {
+    "title": "Prevención de la basura y aire limpio — Don't Mess with Texas",
+    "body": [
+      "La basura tirada es cualquier desecho que termina en un lugar que no es un sitio autorizado — una lata aventada por la ventana, una bolsa de comida rápida dejada en un área de descanso, una colilla de cigarro arrojada al acotamiento o un colchón tirado en un camino del condado. La ley de Texas (Código de Salud y Seguridad §365.012) hace que sea delito desechar basura en cualquier lugar que no sea un sitio autorizado de residuos sólidos, incluido sobre una carretera pública o a menos de 300 pies de ella, en un derecho de vía, en propiedad pública o privada, o en los lagos, ríos y aguas costeras del estado. Todo curso de educación vial de Texas debe cubrir la prevención de la basura según el Código Educativo §1001.107.",
+      "Las sanciones dependen de cuánto tires. Cinco libras o menos (o cinco galones o menos) — más o menos una bolsa de basura de comida rápida — es un delito menor Clase C, con una multa de hasta $500. Más de cinco libras pero menos de 500 libras es un delito menor Clase B, castigado con hasta 180 días de cárcel y una multa de $2,000. Cantidades mayores son delito menor Clase A, y 1,000 libras o más es un delito grave de cárcel estatal. Tirar un cigarro, cerillo o puro encendido a la orilla del camino o a un terreno abierto y provocar un incendio es un delito aparte con su propia multa y posible cárcel; en una sequía en Texas, un solo cigarro puede provocar un incendio de pasto que queme casas.",
+      "La basura no solo viene de gente que avienta cosas. Mucha sale volando de cajas de pickup y remolques. La ley de Texas (Código de Transporte, capítulo 725) exige que un vehículo que lleva carga suelta evite que se vuele o se tire — con lados, la compuerta cerrada y una cubierta bien sujeta cuando la carga se pueda volar — y las infracciones tienen una multa de $25 a $500. Si llevas basura, ramas o muebles, amárralos y tápalos. Los objetos en el camino no solo se ven mal: los conductores que se desvían para esquivarlos causan choques, y un objeto suelto puede atravesar un parabrisas.",
+      "La respuesta del TxDOT es Don't Mess with Texas, una campaña de prevención de basura que empezó en 1986 y se volvió uno de los lemas más conocidos del estado. El TxDOT y sus aliados gastan decenas de millones de dólares cada año en recoger basura a lo largo de las carreteras estatales — dinero que podría haber pavimentado caminos o mejorado la seguridad. A través de Don't Mess with Texas puedes reportar en línea a quien tira basura dando la placa, el lugar y lo que viste; el dueño registrado del vehículo recibe una carta y una bolsa para basura. Los grupos y familias también pueden adoptar un tramo de carretera por medio del programa Adopt-a-Highway y ayudar a limpiarlo unas cuantas veces al año.",
+      "El daño va más allá de cómo se ve. La basura tapa los drenajes pluviales y empeora las inundaciones, se va a los lagos, los ríos y el Golfo, y daña a peces, aves, ganado y animales silvestres que se la comen o se enredan en ella. El plástico se rompe en pedacitos que se quedan en el ambiente por décadas. Las comunidades con mucha basura atraen más basura y más tiraderos ilegales, y pierden valor de propiedad, turismo y negocios. Limpiarla les cuesta a los contribuyentes — a ti y a tu familia — cada año.",
+      "Prevenir la basura es fácil una vez que se vuelve costumbre. Lleva una bolsa de basura en tu carro y vacíala cuando cargues gasolina. Nunca tires nada por la ventana, ni siquiera restos de comida como corazones de manzana, que atraen animales a la orilla del camino donde los atropellan. Amarra y tapa cualquier carga. Usa un cenicero, nunca la orilla del camino, para los cigarros. Recicla latas, botellas y papel. Y si ves basura en un área de descanso o en un parque, recógela — lo que tú pones como norma, tus amigos tienden a seguirlo.",
+      "Los carros también afectan el ambiente por lo que sale del escape. Quemar gasolina y diésel libera dióxido de carbono, junto con óxidos de nitrógeno y otros contaminantes que ayudan a formar ozono a nivel del suelo (esmog), el cual daña los pulmones, sobre todo de los niños y de las personas con asma. Varias zonas metropolitanas de Texas han tenido problemas para cumplir las normas federales de calidad del aire para el ozono, y por eso los vehículos registrados en las zonas de Houston, Dallas–Fort Worth, Austin y El Paso todavía deben pasar una prueba de emisiones. Un carro con la luz de check engine prendida o con humo en el escape muchas veces contamina mucho más de lo que debería — arreglarlo protege el aire y por lo general ahorra gasolina.",
+      "Tu forma de manejar cambia cuánta gasolina quemas. Los arranques bruscos, los frenones y el exceso de velocidad pueden bajar el rendimiento de gasolina más o menos de un 15 a un 30 por ciento a velocidad de autopista, y el rendimiento baja rápido arriba de unas 50 mph. Acelera con suavidad, mantén una velocidad constante, mira hacia adelante para poder soltar el acelerador en vez de frenar, mantén las llantas bien infladas, saca el peso extra de la cajuela, no dejes el motor prendido sin moverte por mucho tiempo y junta tus mandados en un solo viaje. Caminar, andar en bicicleta, compartir el carro y usar el transporte público reducen aún más la contaminación. Estos hábitos son el mismo manejo suave y planeado que te mantiene seguro — y te ahorran dinero cada vez que llenas el tanque.",
+      "Cuidar los caminos y el aire de Texas es parte de ser un conductor responsable, junto con obedecer las leyes de tránsito y respetar a los demás usuarios del camino. Los beneficios personales se suman: ahorras en gasolina y evitas multas, tu comunidad se mantiene más limpia y segura, y el aire que respira tu familia es más sano. Don't Mess with Texas es más que un lema; es una ley y un hábito."
+    ],
+    "keyPoints": [
+      "Basura tirada = desechos en cualquier lugar que no sea un sitio autorizado, incluido a menos de 300 pies de una carretera (Código de Salud y Seguridad §365.012)",
+      "5 lbs o menos: Clase C (hasta $500); de más de 5 a menos de 500 lbs: Clase B (hasta 180 días + $2,000); 1,000+ lbs: delito grave de cárcel estatal",
+      "Un cigarro encendido que provoca un incendio es un delito aparte",
+      "La carga debe ir contenida y tapada para que no se vuele ni se tire (Cód. de Transporte cap. 725): $25–$500",
+      "Don't Mess with Texas (TxDOT, desde 1986): reporta a quien tira basura por la placa; Adopt-a-Highway",
+      "La basura les cuesta a los contribuyentes, daña la fauna y el agua, y crea peligros en el camino",
+      "El escape de los vehículos contribuye al ozono; la prueba de emisiones sigue siendo obligatoria en las grandes zonas metropolitanas de Texas",
+      "Manejar con suavidad, a velocidad constante, con las llantas bien infladas y juntando viajes ahorra gasolina y reduce la contaminación"
+    ],
+    "quiz": [
+      {
+        "q": "Según la ley de Texas, aventar una bolsa de comida rápida (de menos de cinco libras) por la ventana de tu carro en la carretera es:",
+        "options": [
+          "Legal si ningún oficial lo ve",
+          "Un delito menor Clase C con multa de hasta $500",
+          "Solo una advertencia la primera vez",
+          "Un delito grave"
+        ],
+        "correct": 1,
+        "why": "El Código de Salud y Seguridad §365.012 hace que desechar cinco libras o menos de basura sea un delito menor Clase C, con multa de hasta $500."
+      },
+      {
+        "q": "Llevas bolsas de ramas y pasto en la caja descubierta de una pickup por la autopista. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Nada, mientras manejes debajo del límite de velocidad",
+          "La carga debe ir contenida y tapada para que no se vuele ni se tire",
+          "Solo los camiones comerciales deben tapar su carga",
+          "Necesitas un permiso especial"
+        ],
+        "correct": 1,
+        "why": "El capítulo 725 del Código de Transporte exige que la carga suelta vaya contenida y tapada cuando se pueda volar o tirar. La infracción es una multa de $25 a $500, y la carga que se cae causa choques."
+      },
+      {
+        "q": "¿Qué es \"Don't Mess with Texas\"?",
+        "options": [
+          "Un lema de reclutamiento de los Rangers de Texas",
+          "La campaña del TxDOT para prevenir la basura, que también te permite reportar por la placa a quien tira basura",
+          "Un programa contra el exceso de velocidad",
+          "Un anuncio turístico de los parques estatales"
+        ],
+        "correct": 1,
+        "why": "El TxDOT lanzó la campaña en 1986. Puedes reportar a quien tira basura con el número de placa y el lugar, y el dueño recibe una carta y una bolsa para basura."
+      },
+      {
+        "q": "¿Por qué es especialmente peligroso tirar un cigarro encendido por la ventana en Texas?",
+        "options": [
+          "No lo es — los cigarros se apagan en el pavimento",
+          "Puede provocar un incendio de pasto en las orillas secas del camino, y causar un incendio así es un delito aparte",
+          "Solo importa en los parques estatales",
+          "Daña la pintura del carro de atrás"
+        ],
+        "correct": 1,
+        "why": "El pasto seco a la orilla de los caminos de Texas prende fácilmente en sequía. Desechar basura encendida que provoca un incendio es un delito específico según el §365.012(a-1)."
+      },
+      {
+        "q": "¿Qué hábito al manejar ahorra más gasolina y reduce la contaminación?",
+        "options": [
+          "Arrancar rápido para alcanzar la velocidad pronto",
+          "Acelerar con suavidad, mantener una velocidad constante y mirar hacia adelante para soltar el acelerador en vez de frenar fuerte",
+          "Dejar el carro prendido para mantener frío el aire mientras esperas",
+          "Manejar a 80 mph para pasar menos tiempo en el camino"
+        ],
+        "correct": 1,
+        "why": "Manejar de forma agresiva puede bajar el rendimiento en autopista más o menos un 15–30%, y el rendimiento cae rápido a velocidades altas. Manejar con suavidad también es manejar con seguridad."
+      },
+      {
+        "q": "¿Por qué los vehículos de las zonas de Houston, Dallas–Fort Worth, Austin y El Paso todavía necesitan prueba de emisiones?",
+        "options": [
+          "Para revisar el dibujo de las llantas",
+          "Porque el escape de los vehículos contribuye al ozono a nivel del suelo (esmog), y esas zonas deben cumplir las normas federales de calidad del aire",
+          "Para verificar el seguro",
+          "Las pruebas de emisiones se eliminaron en todo el estado"
+        ],
+        "correct": 1,
+        "why": "Los contaminantes del escape ayudan a formar ozono, que daña los pulmones. La prueba de emisiones sigue en los condados con problemas de calidad del aire aunque la mayoría de las inspecciones de seguridad terminaron en 2025."
+      },
+      {
+        "q": "¿Cuál de estos NO es un costo real de la basura en los caminos?",
+        "options": [
+          "El dinero de los contribuyentes que se gasta en limpiar",
+          "Drenajes tapados y agua contaminada",
+          "Choques causados por objetos en el camino",
+          "Cuotas de registro vehicular más bajas"
+        ],
+        "correct": 3,
+        "why": "La basura cuesta dinero, daña el agua y la fauna, y crea peligros en el camino. No baja las cuotas de nadie."
+      }
+    ],
+    "worked": {
+      "setup": "Tú y tres amigos compran comida después de un partido y comen en el carro de regreso por la FM 1960. Cuando terminan, un amigo baja la ventana para aventar la bolsa y los vasos. Otro amigo está a punto de tirar un cigarro por la ventana.",
+      "walkthrough": "Forma equivocada: lo dejas pasar — \"todos lo hacen\". La bolsa y los vasos son basura tirada a menos de 300 pies de una carretera, un delito menor Clase C con multa de hasta $500, y el cigarro podría provocar un incendio de pasto en un acotamiento seco, lo cual es un delito aparte. Un conductor detrás de ti puede reportar tu placa a Don't Mess with Texas, y la carta les llega a tus papás, que son los dueños del carro. Forma correcta: lleva una bolsa de basura en el carro, pásala para atrás y tírala en la siguiente gasolinera. Pídele a tu amigo que apague el cigarro en un vaso con un poco de agua. Toma diez segundos y no cuesta nada."
+    }
   },
   "11.5": {
     "title": "Examen del Módulo 11",
@@ -5276,7 +8686,7 @@ window.APEX_CURRICULUM_ES = {
         "options": [
           "El límite menos 5",
           "El límite menos 10",
-          "El límite menos 20 (o 5 mph si el límite ≤ 25)",
+          "El límite menos 20 (o 5 mph si el límite es menor de 25)",
           "Un alto total"
         ],
         "correct": 2
@@ -5307,15 +8717,21 @@ window.APEX_CURRICULUM_ES = {
     "title": "Donaciones anatómicas — la pregunta del donante en el DPS",
     "body": [
       "Cuando solicitas o renuevas una licencia de manejar de Texas, te hacen una pregunta que la legislatura consideró lo suficientemente importante como para escribirla en el Código de Transporte §521.401: ¿quieres registrarte como donante de órganos, ojos y tejidos? Decir que sí te agrega al registro de Donate Life Texas y pone un pequeño símbolo de corazón en tu licencia. Decir que no, o saltarte la pregunta, te deja fuera del registro — a tu familia se le preguntaría al momento del fallecimiento, que es una conversación difícil de tener en la sala de espera de una unidad de cuidados intensivos.",
-      "Un solo donante puede salvar hasta 8 vidas a través de la donación de órganos (corazón, pulmones, hígado, riñones, páncreas, intestinos) y mejorar hasta 75 más a través de la donación de tejidos y córneas. Alrededor de 10,000 tejanos están en la lista de espera de trasplantes en un momento dado, y aproximadamente 1,000 de ellos mueren cada año antes de que llegue una compatibilidad. La donación no le cuesta nada a la familia del donante — la recuperación la maneja la organización de procuración de órganos, no el patrimonio ni el seguro de la familia — y no retrasa ni altera los arreglos funerarios; los servicios de ataúd abierto siguen siendo posibles después de la mayoría de las donaciones.",
-      "Vale la pena desmentir unos cuantos mitos porque de verdad cambian las respuestas de la gente. Los doctores no \"se rinden antes\" con los donantes registrados — el equipo de trasplantes está legalmente separado del equipo de trauma y ni siquiera se le contacta hasta que neurólogos que no tienen nada que ver con el registro confirman la muerte cerebral. Tu religión casi con seguridad permite la donación; toda tradición de fe importante en EE. UU. la trata como compatible con sus enseñanzas, y muchas la fomentan activamente. Y no eres \"demasiado joven\" ni \"demasiado enfermo\" — la elegibilidad se determina al momento del fallecimiento con base en la condición de órganos específicos, no en una casilla marcada en algún lugar. La respuesta a la pregunta del DMV es solo tuya, pero asegúrate de responderla con base en hechos."
+      "Un solo donante puede salvar hasta 8 vidas a través de la donación de órganos (corazón, pulmones, hígado, riñones, páncreas, intestinos) y mejorar 75 o más a través de la donación de tejidos y córneas. Según Donate Life Texas, cerca de 13 personas en Estados Unidos mueren cada día esperando el órgano que necesitan, y el 44% de los tejanos todavía no se ha registrado. Todos los costos de la donación de órganos, ojos y tejidos los cubre la organización de recuperación una vez que se declara la muerte y se autoriza la donación — la familia solo paga el funeral, como lo haría de todos modos. La donación no interfiere con los planes funerarios; un funeral o velorio con ataúd abierto sigue siendo posible.",
+      "Vale la pena desmentir unos cuantos mitos porque de verdad cambian las respuestas de la gente. Los doctores no \"se rinden antes\" con los donantes registrados — salvar tu vida siempre es la prioridad número uno para doctores, enfermeras, paramédicos y personal de emergencia, y tu estatus de donante no tiene ningún papel en tu atención. La donación solo se vuelve una opción después de agotar todos los esfuerzos para salvarte y de que se declare la muerte. Todas las religiones principales apoyan la donación como un acto de caridad o la consideran una decisión personal. Y no estás \"demasiado enfermo\" para registrarte — la idoneidad médica se decide al momento de la donación, no cuando marcas la casilla. Los órganos se asignan por necesidad médica y las reglas de la United Network for Organ Sharing (UNOS), nunca por dinero o fama.",
+      "Por qué esto está en tu curso de educación vial: el Código de Educación de Texas §1001.108 exige que todo curso de educación vial incluya información sobre donaciones anatómicas — qué es el registro, cómo inscribirse y qué significa — para que puedas tomar una decisión informada antes de enfrentar la pregunta en el mostrador de licencias.",
+      "Los adolescentes pueden registrarse. Los tejanos de 15 a 17 años pueden registrarse como donantes a partir de que solicitan su permiso de aprendizaje o su primera licencia de manejar, y no necesitan permiso de sus padres para registrarse. Pero hasta que cumplas 18, un padre o tutor tiene que afirmar la decisión si la donación llega a ser posible. Una vez que tienes 18 años o más, tu registro es autorización legal para la donación y ninguna otra persona puede anularlo. Por eso vale la pena hablarlo con tu familia ahora — decidas lo que decidas, deben saber lo que quieres.",
+      "No tienes que decidir en el mostrador. Puedes registrarte (o actualizar tu decisión) en cualquier momento en línea en DonateLifeTexas.org, no solo cuando solicitas o renuevas tu licencia. Donate Life Texas, que mantiene el registro, se financia con contribuciones caritativas, incluidas las donaciones opcionales que los tejanos pueden agregar al solicitar o renovar su licencia o identificación. Decir que no, o saltarte la pregunta, nunca afecta si recibes tu licencia."
     ],
     "keyPoints": [
-      "Código de Transporte de TX §521.401 — la pregunta del donante se hace en cada emisión/renovación de licencia",
+      "Código de Transporte de TX §521.401 — la pregunta del donante se hace al solicitar o renovar una licencia o identificación",
+      "El Código de Educación §1001.108 exige que la educación vial cubra las donaciones anatómicas",
       "Decir que sí te registra con Donate Life Texas; aparece un corazón en tu licencia",
-      "1 donante: hasta 8 vidas salvadas (órganos) + 75 mejoradas (tejido/córnea)",
-      "~10,000 tejanos en espera; ~1,000 mueren cada año antes de una compatibilidad",
-      "Sin costo para la familia, sin retraso en los arreglos funerarios, sin interferencia con la atención médica"
+      "1 donante: hasta 8 vidas salvadas (órganos) + 75 o más mejoradas (tejido/córnea)",
+      "Cerca de 13 personas en EE. UU. mueren cada día esperando un órgano",
+      "De 15 a 17 años puedes registrarte sin permiso de tus padres, pero un padre/tutor debe afirmar la donación hasta que cumplas 18",
+      "A los 18 o más, tu registro es autorización legal que nadie más puede anular",
+      "Sin costo de donación para la familia, el funeral con ataúd abierto sigue siendo posible, sin efecto en tu atención médica"
     ],
     "quiz": [
       {
@@ -5333,12 +8749,12 @@ window.APEX_CURRICULUM_ES = {
         "q": "Un amigo te dice que no se va a registrar como donante porque \"los doctores no se esfuerzan tanto por salvarte si lo saben\". La respuesta correcta es:",
         "options": [
           "Tiene razón — mejor dejar la pregunta en blanco.",
-          "El equipo de trasplantes está legalmente separado del equipo de trauma y no se involucra hasta que la muerte cerebral se confirma de forma independiente.",
+          "Salvar tu vida siempre es la prioridad; tu estatus de donante no tiene ningún papel en tu atención, y la donación solo se considera después de agotar los esfuerzos para salvarte.",
           "Solo es cierto en los hospitales pequeños.",
           "Cierto, pero las vidas que se salvan lo hacen valer la pena."
         ],
         "correct": 1,
-        "why": "Este es el mito más común y es falso. Los equipos médicos que te atienden no tienen ningún papel en la procuración de órganos, ningún acceso a tu estatus de donante durante el tratamiento, y un deber legal de intentar salvar tu vida sin importar nada. La organización de procuración es una entidad separada a la que se contacta solo después de que médicos neutrales han declarado la muerte."
+        "why": "Este es el mito más común y es falso. Donate Life Texas lo dice claramente: se hace todo lo posible por salvar tu vida y no se toma en cuenta tu estatus de registro. La donación solo se vuelve una opción después de agotar los esfuerzos para salvarte y de que se declare la muerte."
       },
       {
         "q": "Un solo donante de órganos registrado puede potencialmente salvar o mejorar aproximadamente cuántas vidas?",
@@ -5349,57 +8765,129 @@ window.APEX_CURRICULUM_ES = {
           "Alrededor de 1,000 — las donaciones se juntan."
         ],
         "correct": 2,
-        "why": "Hasta 8 vidas salvadas mediante la donación de órganos sólidos (corazón, pulmones, hígado, dos riñones, páncreas, intestinos) y hasta ~75 más mejoradas mediante la donación de tejido y córnea. La razón por la que TX se molesta en hacer la pregunta en cada renovación es este multiplicador — y los ~1,000 tejanos que mueren esperando cada año."
+        "why": "Hasta 8 vidas salvadas mediante la donación de órganos sólidos (corazón, pulmones, hígado, dos riñones, páncreas, intestinos) y 75 o más mejoradas mediante la donación de tejido y córnea. La razón por la que TX hace la pregunta en cada solicitud y renovación es este multiplicador — y las cerca de 13 personas en EE. UU. que mueren cada día esperando."
+      },
+      {
+        "q": "Maya tiene 16 años y se registra como donante cuando saca su licencia provisional. ¿Qué afirmación es correcta según la práctica en Texas?",
+        "options": [
+          "No puede registrarse hasta los 18.",
+          "Necesitaba la firma de un padre para registrarse.",
+          "Puede registrarse sin permiso de sus padres, pero hasta los 18 un padre o tutor debe afirmar la donación si llega a ser posible.",
+          "Su registro es totalmente obligatorio y sus padres no tienen ningún papel."
+        ],
+        "correct": 2,
+        "why": "Los tejanos de 15 a 17 años pueden registrarse a partir de su permiso de aprendizaje o primera licencia, sin permiso de sus padres. Hasta los 18, un padre o tutor afirma la decisión. A los 18 o más, el registro es autorización legal que nadie más puede anular."
+      },
+      {
+        "q": "¿Qué ley de Texas exige que los cursos de educación vial enseñen sobre donaciones anatómicas?",
+        "options": [
+          "Código Penal §49.04",
+          "Código de Educación §1001.108",
+          "Código de Transporte §545.351",
+          "Código de Salud y Seguridad §481.115"
+        ],
+        "correct": 1,
+        "why": "El Código de Educación §1001.108 exige que los cursos de educación vial incluyan información sobre donaciones anatómicas. El Código de Transporte §521.401 es la regla aparte que pone la pregunta del donante en la solicitud de licencia."
+      },
+      {
+        "q": "A tu familia le preocupa que la donación les cueste dinero o impida un funeral con ataúd abierto. ¿Qué es lo correcto?",
+        "options": [
+          "La familia paga la cirugía de recuperación de órganos.",
+          "La donación no le cuesta nada a la familia, y un funeral con ataúd abierto sigue siendo posible.",
+          "Los funerales con ataúd abierto nunca son posibles después de una donación.",
+          "El seguro tiene que aprobar la donación primero."
+        ],
+        "correct": 1,
+        "why": "La organización de recuperación cubre todos los costos de la donación una vez que se declara la muerte y se autoriza la donación; la familia solo paga el funeral, como lo haría de todos modos. El cuerpo del donante se prepara con cuidado, así que un funeral o velorio con ataúd abierto sigue siendo posible."
       }
     ]
   },
   "12.2": {
-    "title": "Manejar con Discapacidades — el registro voluntario de TX",
+    "title": "Manejar con Discapacidades — el Programa Texas Driving with Disability",
     "body": [
-      "La ley HB 1554 de Texas (2021), codificada en el Código de Transporte §521.142(g), creó el Programa de Manejar con Discapacidades de Texas (Texas Driving with Disabilities Program). Es un registro voluntario que le permite a un conductor — o a cualquier integrante del hogar que rutinariamente viaje con él — anotar una condición que afecta la comunicación y que un oficial debería conocer antes de acercarse al carro. Las condiciones elegibles incluyen el trastorno del espectro autista, la sordera o dificultad auditiva, el síndrome de Down, el trastorno de estrés postraumático (TEPT), la lesión cerebral traumática, las condiciones que afectan la movilidad y otras que pueden hacer que una interacción estándar en una parada de tránsito se interprete como evasiva o no cooperativa cuando no lo es.",
-      "El mecanismo es sencillo. Tú (o un padre/tutor) presentas un formulario de una página al DPS junto con una breve verificación de un médico con licencia o un profesional relevante. La marca de discapacidad se adjunta al registro de matrícula del vehículo en la misma base de datos que un oficial consulta cuando corre tu placa — así que la nota aparece en su computadora del carro patrulla antes de que el oficial siquiera se baje. La información no se imprime en la licencia ni en el registro mismo, no afecta el seguro, y el registrante puede quitarla en cualquier momento. Aplica al vehículo, no a la persona, así que se pueden enlistar varios integrantes del hogar.",
-      "El propósito es prevenir escalamientos que empezaron con una mala interpretación. Un conductor sordo que no responde a una orden verbal, un adolescente autista que evita el contacto visual, un veterano con TEPT que se sobresalta cuando la luz de una linterna le pega a la ventanilla — todo esto le puede parecer al oficial como resistencia o como que está bajo los efectos de algo. El registro le da al oficial el contexto por adelantado, para que pueda ajustar cómo aborda la parada (anotando las cosas, quitando la linterna, llamando a un intérprete). Inscribirse es gratis, toma unos minutos, y es una de las herramientas de derechos civiles más efectivas que TX ha aprobado en la última década. El formulario está en el sitio web del DPS bajo \"Texas Driving with Disabilities\"."
+      "El Programa Texas Driving with Disability (Manejar con Discapacidad en Texas) existe para que las paradas de tránsito sean más seguras para los conductores y pasajeros que se comunican de forma diferente, y para los oficiales que los detienen. Un conductor sordo que no responde a una orden hablada, un adolescente autista que evita el contacto visual o repite una pregunta, o una persona con TEPT que se sobresalta cuando una linterna le pega a la ventanilla pueden parecerle a un oficial alguien que se resiste o que está bajo los efectos de algo. Cuando el oficial conoce la condición antes o al inicio de la parada, puede ir más despacio, escribir las cosas, explicar cada paso y evitar un malentendido que podría escalar. El Código Educativo de Texas §1001.10161 exige que todo curso de educación vial enseñe este programa.",
+      "Cómo participar: el programa es completamente voluntario, y hay dos formas separadas de participar. Puedes pedir que se agregue un indicador a tu licencia de manejar o tarjeta de identificación de Texas por medio del Departamento de Seguridad Pública de Texas (DPS). Y puedes pedir que la información se agregue al registro de tu vehículo por medio del Departamento de Vehículos Motorizados de Texas (TxDMV), para que aparezca cuando un oficial corre la placa. Puedes hacer una o las dos. Un padre, madre o tutor puede ayudar a un adolescente a solicitarlo, y nadie está obligado nunca a revelar una condición.",
+      "¿Qué diagnósticos pueden contar como impedimento de comunicación? El programa reconoce dos grupos. El primer grupo son condiciones que pueden hacer más lento qué tan rápido una persona procesa y responde a las instrucciones: autismo, lesión cerebral, parálisis cerebral, síndrome de Down, discapacidad intelectual leve, enfermedad de Parkinson, trastorno de estrés postraumático (TEPT), y trastornos del habla y del lenguaje como mutismo, tartamudez, retraso del habla, afasia y disfonía espasmódica. El segundo grupo son las personas sordas o con dificultad auditiva, que se comunican de otra forma pero no tienen ningún problema para entender. Tu médico decide si tu condición califica.",
+      "El indicador en la licencia o identificación: pídele a tu médico que llene el formulario DL-101 del DPS, la Declaración del Médico (Physician's Statement), y llévalo a una oficina de licencias cuando solicites, renueves o reemplaces tu licencia o identificación. El DPS imprime entonces el indicador — \"Communication Impediment\" (impedimento de comunicación) o \"Deaf/Hard of Hearing\" (sordo/con dificultad auditiva) — en el frente de la tarjeta. Ahí es donde lo verá un oficial cuando le entregues tu licencia durante una parada.",
+      "El registro del vehículo: llena el formulario del TxDMV que corresponda a tu situación y preséntalo cuando registres o renueves el vehículo. El formulario VTR-216 (Communication Impediment) se usa para vehículos sin placa especial; lo debe llenar un médico con licencia si es una condición física, o un médico, psicólogo con licencia o profesional de salud mental no médico si es una condición de salud mental. El formulario VTR-215 (Deaf Driver Awareness) se usa con una placa especial. Una vez archivada, la información queda ligada al registro del vehículo en el Sistema de Telecomunicaciones de las Fuerzas del Orden de Texas (TLETS), así que un oficial que corre la placa la ve en su computadora antes de acercarse al carro.",
+      "Los oficiales están capacitados para esto. Los agentes de la ley de Texas toman capacitación de la Comisión de Policía de Texas (TCOLE) sobre cómo comunicarse con personas con discapacidades y con personas sordas o con dificultad auditiva. Cuando un oficial ve el indicador en una licencia o una alerta en el registro, se espera que se ajuste: hablar despacio y claro, usar escritura o señas, evitar movimientos bruscos y dar más tiempo para responder.",
+      "Si tienes un impedimento de comunicación, unos pasos extra ayudan en cualquier parada. Oríllate con seguridad, prende la luz interior de noche y mantén las manos visibles en el volante. Si puedes, avísale al oficial de inmediato — dilo, señala tu oído o muéstrale una tarjeta escrita en tu visera que explique tu condición (díselo al oficial antes de alcanzarla). Entrega tu licencia con el indicador hacia arriba. Si eres pasajero con una discapacidad, aplican los mismos pasos. Y si eres conductor y tu amigo o hermano tiene una de estas condiciones, puedes ayudar avisándole al oficial con calma."
     ],
     "keyPoints": [
-      "TX HB 1554 (2021) / Código de Transporte §521.142(g) — registro voluntario de discapacidades",
-      "Cubre autismo, sordera/dificultad auditiva, síndrome de Down, TEPT, lesión cerebral traumática, movilidad y similares",
-      "La marca aparece en la pantalla del oficial cuando corre la placa — antes de acercarse",
-      "No se imprime en la licencia/registro, no afecta el seguro, se puede quitar en cualquier momento",
-      "Gratis, formulario del DPS de una página + verificación profesional; se inscribe el vehículo, no la persona"
+      "Obligatorio en todo curso de educación vial de Texas (Código Educativo §1001.10161); participar es voluntario",
+      "Dos formas de participar: indicador en la licencia/identificación del DPS y registro del vehículo del TxDMV",
+      "Califican: autismo, lesión cerebral, parálisis cerebral, síndrome de Down, discapacidad intelectual leve, Parkinson, TEPT, trastornos del habla y del lenguaje, y sordera/dificultad auditiva",
+      "Formulario DL-101 del DPS (Declaración del Médico) → llévalo a una oficina de licencias",
+      "El indicador (\"Communication Impediment\" o \"Deaf/Hard of Hearing\") aparece en el FRENTE de la licencia o identificación",
+      "El formulario VTR-216 (sin placa especial) o VTR-215 (placa especial) del TxDMV pone la información en TLETS con el registro del vehículo",
+      "Un oficial que corre la placa ve la alerta antes de acercarse al carro"
     ],
     "quiz": [
       {
-        "q": "Bajo el Programa de Manejar con Discapacidades de TX (Código de Transporte §521.142(g)), ¿dónde aparece en realidad la marca de discapacidad registrada?",
+        "q": "Según el Programa Texas Driving with Disability, ¿dónde aparece el indicador de impedimento de comunicación en una licencia de manejar o identificación de Texas?",
         "options": [
-          "Impresa en el frente de la licencia de manejar.",
-          "Visible en una calcomanía de ventanilla que el conductor debe mostrar.",
-          "En la base de datos del DPS ligada a la placa del vehículo, visible para un oficial que corre la placa.",
-          "En una pulsera que el conductor usa mientras maneja el vehículo."
+          "En la parte de atrás, solo en la banda magnética.",
+          "En una tarjeta aparte que se debe llevar con la licencia.",
+          "En el frente de la licencia o identificación.",
+          "Nunca aparece en la tarjeta."
         ],
         "correct": 2,
-        "why": "El §521.142(g) liga la marca al registro de matrícula del vehículo, no a la licencia ni a ningún marcador visible. Un oficial ve la nota cuando corre la placa desde su patrulla — antes de acercarse — sin que el conductor tenga que anunciar la condición públicamente."
+        "why": "El DPS imprime \"Communication Impediment\" o \"Deaf/Hard of Hearing\" en el frente de la tarjeta, donde un oficial lo ve cuando le entregas tu licencia."
       },
       {
-        "q": "Un adolescente con autismo y su hermana mayor sorda viven en el mismo hogar y comparten un carro. Según las reglas del programa, ¿quién puede enlistarse en el registro de discapacidades para ese vehículo?",
+        "q": "¿Qué formulario llena tu médico para que el DPS agregue el indicador a tu licencia de manejar?",
         "options": [
-          "Solo el dueño registrado del carro.",
-          "Solo el adolescente, porque él es el conductor.",
-          "Ambos — el registro aplica al vehículo y puede enlistar a varios integrantes del hogar.",
-          "Ninguno, porque el autismo y la sordera no son condiciones elegibles."
+          "El formulario DL-14A, la solicitud de licencia",
+          "El formulario DL-101, la Declaración del Médico",
+          "El formulario VTR-216, la declaración para el registro del vehículo",
+          "El formulario DE-964, el certificado de educación vial"
         ],
-        "correct": 2,
-        "why": "El registro se adjunta al vehículo, así que cualquier integrante del hogar que rutinariamente viaje en él puede enlistarse. Tanto el autismo como la sordera/dificultad auditiva son condiciones elegibles explícitamente enumeradas en el programa de la HB 1554. La meta es que el oficial sepa con qué se puede encontrar sin importar cuál integrante de la familia va en cuál asiento."
+        "correct": 1,
+        "why": "El médico llena el DL-101, y tú lo llevas a una oficina de licencias cuando solicitas, renuevas o reemplazas tu licencia o identificación."
       },
       {
-        "q": "Un amigo con TEPT está preocupado de que inscribirse en el registro de discapacidades le perjudique las tarifas de su seguro de auto o termine en su licencia. ¿Qué es lo correcto?",
+        "q": "¿Qué formulario del TxDMV pone un impedimento de comunicación en el registro de un vehículo en TLETS cuando el vehículo NO tiene placa especial?",
         "options": [
-          "Tiene razón en preocuparse — las aseguradoras reciben los datos del registro.",
-          "La marca aparecerá en su licencia, pero el seguro no la verá.",
-          "La marca es interna del DPS, no se imprime en la licencia, y no tiene ningún efecto sobre el seguro; además la puede quitar en cualquier momento.",
-          "Los datos del registro se comparten con los empleadores bajo la ley de TX."
+          "VTR-216, Communication Impediment",
+          "VTR-215, Deaf Driver Awareness",
+          "DL-101, Declaración del Médico",
+          "130-U, Solicitud de Título de Texas"
         ],
-        "correct": 2,
-        "why": "Según la HB 1554 / §521.142(g), el registro es interno del DPS, no es visible en la licencia ni en el registro, no se comparte con aseguradoras ni empleadores, y es revocable a petición del registrante. Todo el diseño asume que la gente solo se inscribirá si el costo de inscribirse es cero — y lo es."
+        "correct": 0,
+        "why": "El VTR-216 se usa sin placa especial; el VTR-215 (Deaf Driver Awareness) se usa con placa especial. Cualquiera de los dos liga la información al registro para que aparezca en TLETS cuando un oficial corre la placa."
+      },
+      {
+        "q": "¿Cuál de estas condiciones puede calificar como impedimento de comunicación según el programa?",
+        "options": [
+          "Alergias de temporada",
+          "Autismo, enfermedad de Parkinson o un trastorno del habla como la tartamudez",
+          "Miopía corregida con lentes",
+          "Un brazo quebrado"
+        ],
+        "correct": 1,
+        "why": "Las condiciones que califican incluyen autismo, lesión cerebral, parálisis cerebral, síndrome de Down, discapacidad intelectual leve, Parkinson, TEPT y trastornos del habla y del lenguaje, además de sordera y dificultad auditiva."
+      },
+      {
+        "q": "¿Una persona de Texas con una condición que califica está obligada a inscribirse en el Programa Driving with Disability?",
+        "options": [
+          "Sí, es un requisito para la licencia",
+          "No, es voluntario",
+          "Solo los conductores menores de 18",
+          "Solo si es dueña de un vehículo"
+        ],
+        "correct": 1,
+        "why": "Tanto el indicador en la licencia como la información en el registro del vehículo son opcionales. El programa existe para ayudar, no para restringir el manejo de nadie."
+      },
+      {
+        "q": "Tu pasajero es sordo y te detiene la policía. ¿Qué es lo más útil que puedes hacer?",
+        "options": [
+          "Decirle a tu pasajero que no diga nada pase lo que pase",
+          "Mantener las manos visibles y decirle con calma al oficial que tu pasajero es sordo, para que el oficial se comunique por escrito o con señas",
+          "Bajarte del carro para explicar",
+          "No decir nada; el oficial lo va a descubrir solo"
+        ],
+        "correct": 1,
+        "why": "Avisarle al oficial desde el principio evita que un malentendido, como que un pasajero no responda a una orden hablada, parezca una negativa."
       }
     ]
   },
@@ -5437,52 +8925,52 @@ window.APEX_CURRICULUM_ES = {
         "correct": 1
       },
       {
-        "q": "La marca del Programa de Manejar con Discapacidades de TX (HB 1554 / §521.142(g)) es:",
+        "q": "Bajo el Programa de Manejar con Discapacidad de Texas, el indicador de impedimento de comunicación del DPS aparece:",
         "options": [
-          "Impresa en la licencia",
-          "Una calcomanía de ventanilla obligatoria",
-          "Una marca en la base de datos del DPS ligada a la placa del vehículo",
-          "Un brazalete médico"
+          "Solo en la banda magnética de atrás",
+          "Como una calcomanía de ventanilla obligatoria",
+          "En el frente de la licencia de manejar o tarjeta de identificación",
+          "En un brazalete médico"
         ],
         "correct": 2
       },
       {
-        "q": "Las discapacidades elegibles para el registro incluyen:",
+        "q": "¿Qué condiciones pueden calificar como impedimento de comunicación bajo el programa?",
         "options": [
           "Solo autismo",
           "Solo sordera",
-          "Autismo, sordera/dificultad auditiva, síndrome de Down, TEPT, lesión cerebral traumática, movilidad",
+          "Autismo, lesión cerebral, parálisis cerebral, síndrome de Down, TEPT, trastornos del habla, sordera/dificultad auditiva, entre otras",
           "Solo discapacidades físicas"
         ],
         "correct": 2
       },
       {
-        "q": "Efecto sobre el seguro por unirse al registro de discapacidades:",
+        "q": "Para agregar el indicador a tu licencia, tu médico llena el formulario del DPS:",
         "options": [
-          "Las tarifas se duplican",
-          "Las tarifas suben 25%",
-          "Ninguno — el registro es interno del DPS",
-          "El seguro se cancela"
+          "DL-14A",
+          "DL-101 (Declaración del Médico)",
+          "130-U",
+          "DE-964"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
-        "q": "Puedes quitarte del registro de discapacidades:",
+        "q": "El formulario VTR-216 presentado ante el TxDMV pone una declaración de impedimento de comunicación:",
         "options": [
-          "Nunca",
-          "Solo por orden judicial",
-          "En cualquier momento, sin costo",
-          "Solo después de 5 años"
+          "En tu póliza de seguro",
+          "En TLETS junto con el registro del vehículo, para que el oficial que corre la placa la vea",
+          "En tu expediente escolar",
+          "En una calcomanía de defensa"
         ],
-        "correct": 2
+        "correct": 1
       },
       {
-        "q": "Costo de inscribirse en el registro de discapacidades de TX:",
+        "q": "Participar en el Programa de Manejar con Discapacidad de Texas es:",
         "options": [
-          "$25",
-          "$50 + cuota médica",
-          "Gratis",
-          "$100/año"
+          "Obligatorio para cualquiera con un diagnóstico",
+          "Requisito antes del examen de manejo",
+          "Voluntario",
+          "Solo disponible para conductores mayores de 21"
         ],
         "correct": 2
       }

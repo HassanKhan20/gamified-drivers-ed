@@ -1,0 +1,84 @@
+/* Parent-taught family pages (enroll, checkout, contract, join, parent).
+   Tokens only (DESIGN.md §3). Cards: hairline + shadow-sm, no top stripe. */
+.fam-wrap { max-width: 860px; margin: 0 auto; padding: 32px 22px 80px; }
+.fam-wrap.narrow { max-width: 560px; }
+.fam-eyebrow { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700;
+  color: var(--signal-deep); margin: 0 0 10px; }
+.fam-h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.035em; line-height: 1.05;
+  font-size: 32px; color: var(--ink-50); margin: 0 0 10px; }
+.fam-lead { color: var(--ink-500); line-height: 1.6; margin: 0 0 24px; }
+.fam-card { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: var(--radius-card, 20px);
+  box-shadow: var(--shadow-sm); padding: 24px; margin-bottom: 20px; }
+.fam-card h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: 20px;
+  color: var(--ink-50); margin: 0 0 6px; }
+.fam-card h3 { font-weight: 700; font-size: 16px; color: var(--ink-50); margin: 16px 0 6px; }
+.fam-sub { color: var(--ink-500); font-size: 14px; line-height: 1.55; margin: 0 0 14px; }
+.fam-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px 14px; }
+.fam-grid .full { grid-column: 1 / -1; }
+@media (max-width: 600px) { .fam-grid { grid-template-columns: 1fr; } }
+.fam-field label, .fam-label { display: block; font-size: 11px; letter-spacing: .12em; text-transform: uppercase;
+  font-weight: 700; color: var(--ink-500); margin-bottom: 6px; }
+.fam-field input, .fam-field select, .fam-field textarea { width: 100%; }
+.fam-check { display: flex; gap: 10px; align-items: flex-start; padding: 10px 0; border-bottom: 1px solid var(--hairline);
+  font-size: 14px; line-height: 1.5; color: var(--ink-100); }
+.fam-check:last-child { border-bottom: 0; }
+.fam-check input { margin-top: 3px; width: 18px; height: 18px; flex-shrink: 0; accent-color: var(--signal); }
+.fam-check small { display: block; color: var(--ink-500); font-size: 12px; }
+.fam-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin-top: 18px; }
+.fam-err { color: var(--danger); min-height: 1.2em; margin: 10px 0 0; font-size: 14px; }
+.fam-ok { color: var(--signal-deep); margin: 10px 0 0; font-size: 14px; }
+.fam-note { background: var(--signal-bg); color: var(--signal-deep); border-radius: 14px; padding: 14px 16px;
+  font-size: 14px; line-height: 1.55; margin: 0 0 18px; }
+.fam-warn { background: var(--bg-3); color: var(--warn); border: 1px solid var(--hairline); border-radius: 14px;
+  padding: 14px 16px; font-size: 14px; line-height: 1.55; margin: 0 0 18px; }
+.fam-steps { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 22px; padding: 0; list-style: none; }
+.fam-steps li { padding: 6px 12px; border-radius: 999px; border: 1px solid var(--hairline); font-size: 13px;
+  color: var(--ink-500); background: var(--bg-2); }
+.fam-steps li[aria-current="step"] { background: var(--signal-bg); color: var(--signal-deep); border-color: var(--signal-bg); font-weight: 700; }
+.fam-steps li.done { color: var(--signal); }
+.contract-text { white-space: pre-wrap; font-family: var(--font-body); font-size: 13.5px; line-height: 1.6;
+  color: var(--ink-100); background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 14px;
+  padding: 18px 20px; max-height: 520px; overflow: auto; }
+.contract-text.print-full { max-height: none; background: var(--bg-2); }
+.fam-chip { display: inline-block; padding: 4px 10px; border-radius: 999px; font-size: 12px; font-weight: 700;
+  background: var(--bg-3); color: var(--ink-300); border: 1px solid var(--hairline); }
+.fam-chip.ok { background: var(--signal-bg); color: var(--signal-deep); border-color: var(--signal-bg); }
+.fam-chip.bad { color: var(--danger); }
+.fam-kv { display: grid; grid-template-columns: 180px 1fr; gap: 6px 14px; font-size: 14px; margin: 0; }
+.fam-kv dt { color: var(--ink-500); }
+.fam-kv dd { margin: 0; color: var(--ink-100); }
+@media (max-width: 600px) { .fam-kv { grid-template-columns: 1fr; } .fam-kv dd { margin-bottom: 8px; } }
+.fam-code { font-size: 28px; font-weight: 800; letter-spacing: .12em; color: var(--ink-50); margin: 8px 0; }
+.fam-kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 20px; }
+@media (max-width: 760px) { .fam-kpis { grid-template-columns: 1fr 1fr; } }
+.fam-kpi { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 18px;
+  box-shadow: var(--shadow-sm); }
+.fam-kpi .lbl { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--ink-500); }
+.fam-kpi .val { font-weight: 800; font-size: 26px; letter-spacing: -.02em; color: var(--ink-50); margin-top: 6px; line-height: 1; }
+.fam-kpi .val small { font-size: 14px; color: var(--ink-500); font-weight: 600; }
+.fam-bar { margin-top: 10px; height: 6px; background: var(--bg-3); border-radius: 999px; overflow: hidden; }
+.fam-bar > div { height: 100%; background: var(--signal); border-radius: 999px; }
+.fam-table { width: 100%; border-collapse: collapse; font-size: 13.5px; }
+.fam-table th { text-align: left; font-size: 11px; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-500);
+  font-weight: 700; padding: 8px 8px; border-bottom: 1px solid var(--hairline); }
+.fam-table td { padding: 10px 8px; border-bottom: 1px solid var(--hairline); vertical-align: top; color: var(--ink-100); }
+.fam-table tr.voided td { color: var(--ink-700); text-decoration: line-through; }
+.fam-table tr.voided td.keep { text-decoration: none; }
+.fam-table-wrap { overflow-x: auto; }
+.fam-skills { display: grid; grid-template-columns: 1fr 1fr; gap: 0 14px; }
+@media (max-width: 600px) { .fam-skills { grid-template-columns: 1fr; } }
+.fam-skills label { display: flex; gap: 8px; align-items: center; font-size: 13.5px; padding: 4px 0; color: var(--ink-100);
+  text-transform: none; letter-spacing: 0; font-weight: 500; }
+.fam-skills input { width: 16px; height: 16px; accent-color: var(--signal); }
+.btn-small { padding: 6px 12px; font-size: 12.5px; }
+dialog.fam-dialog { border: 1px solid var(--hairline); border-radius: 22px; box-shadow: var(--shadow-lg);
+  padding: 24px; max-width: 520px; width: calc(100% - 32px); background: var(--bg-2); color: var(--ink-100); }
+dialog.fam-dialog::backdrop { background: rgba(14,40,26,0.6); }
+@media print {
+  html body .app-nav, html body .no-print, html body .fam-actions, html body .fam-steps { display: none; }
+  .fam-wrap { padding: 0; max-width: none; }
+  .fam-card { box-shadow: none; border: 0; padding: 0; }
+  .contract-text { max-height: none; overflow: visible; background: none; border: 0; padding: 0; }
+  html body .print-only { display: block; }
+}
+.print-only { display: none; }

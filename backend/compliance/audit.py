@@ -20,7 +20,8 @@ from typing import Any, Optional
 from fastapi import APIRouter, Depends, HTTPException
 from pydantic import BaseModel
 
-RETENTION_DAYS = 365 * 3
+# 3 years + 1 day from creation (16 TAC §84.81(b); build contract ground rule 4).
+RETENTION_DAYS = 3 * 365 + 1
 GENESIS_HASH = "0" * 64  # the hash that precedes the very first row
 
 
@@ -49,6 +50,30 @@ def init_audit_schema(db: sqlite3.Connection) -> None:
             db.execute(f"ALTER TABLE audit_events ADD COLUMN {col} TEXT")
         except sqlite3.OperationalError:
             pass  # column already exists
+    # A fork is two rows chained to the same predecessor. log_event() takes the
+    # write lock so that cannot happen; this index makes the database itself
+    # refuse a fork if some future writer forgets. (Legacy pre-chain rows have
+    # NULL prev_hash, which a UNIQUE index tolerates.) If an old database
+    # already contains a fork the index can't be built: verify_chain() will
+    # report it, and we leave the data alone rather than "repair" evidence.
+    try:
+        db.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_audit_prev_hash_unique "
+                   "ON audit_events(prev_hash)")
+    except sqlite3.IntegrityError:
+        pass
+    # Append-only at the database level: no UPDATE, no DELETE, ever. Retention
+    # purges (backend/retention.py) deliberately leave audit_events alone,
+    # because removing rows breaks the hash chain for every later student.
+    db.executescript(
+        """
+        CREATE TRIGGER IF NOT EXISTS trg_audit_events_no_update
+        BEFORE UPDATE ON audit_events
+        BEGIN SELECT RAISE(ABORT, 'audit_events is append-only'); END;
+        CREATE TRIGGER IF NOT EXISTS trg_audit_events_no_delete
+        BEFORE DELETE ON audit_events
+        BEGIN SELECT RAISE(ABORT, 'audit_events is append-only'); END;
+        """
+    )
 
 
 def _hash_row(
@@ -82,25 +107,48 @@ def log_event(
     lesson_id: Optional[str] = None,
     payload: Optional[dict[str, Any]] = None,
 ) -> int:
-    """Append one row to audit_events with a hash chain. Returns the new row id."""
-    now = datetime.utcnow().isoformat()
-    retain_until = (datetime.utcnow() + timedelta(days=RETENTION_DAYS)).isoformat()
+    """Append one row to audit_events with a hash chain. Returns the new row id.
+
+    Concurrency: reading the chain head and inserting the next row must be one
+    atomic step, or two writers can both chain from the same head and fork the
+    chain. So:
+      * caller NOT in a transaction (autocommit, the app's default) -> we take
+        SQLite's write lock with BEGIN IMMEDIATE, read the head, insert, and
+        COMMIT. Other writers wait on busy_timeout instead of racing.
+      * caller already in a transaction -> we run inside it. If that
+        transaction already holds the write lock, nobody else can append. If
+        it has only read so far, SQLite (WAL) refuses the upgrade to a write
+        with SQLITE_BUSY when another writer committed since our snapshot:
+        the caller gets an error, never a fork.
+    The UNIQUE index on prev_hash (init_audit_schema) is the backstop.
+    """
     payload_json = json.dumps(payload, sort_keys=True) if payload is not None else None
-
-    # Pull the most recent row's hash to chain from. NULL → use GENESIS_HASH.
-    row = db.execute(
-        "SELECT row_hash FROM audit_events ORDER BY id DESC LIMIT 1"
-    ).fetchone()
-    prev_hash = (row["row_hash"] if row and row["row_hash"] else None) or GENESIS_HASH
-    row_hash = _hash_row(prev_hash, user_id, event_type, lesson_id, payload_json, now)
-
-    cur = db.execute(
-        "INSERT INTO audit_events "
-        "(user_id, event_type, lesson_id, payload_json, occurred_at, retain_until, prev_hash, row_hash) "
-        "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
-        (user_id, event_type, lesson_id, payload_json, now, retain_until, prev_hash, row_hash),
-    )
-    return cur.lastrowid
+    own_txn = not db.in_transaction
+    if own_txn:
+        db.execute("BEGIN IMMEDIATE")
+    try:
+        now = datetime.utcnow().isoformat()
+        retain_until = (datetime.utcnow() + timedelta(days=RETENTION_DAYS)).isoformat()
+        # Pull the most recent row's hash to chain from. NULL -> GENESIS_HASH.
+        row = db.execute(
+            "SELECT row_hash FROM audit_events ORDER BY id DESC LIMIT 1"
+        ).fetchone()
+        prev_hash = (row[0] if row and row[0] else None) or GENESIS_HASH
+        row_hash = _hash_row(prev_hash, user_id, event_type, lesson_id, payload_json, now)
+        cur = db.execute(
+            "INSERT INTO audit_events "
+            "(user_id, event_type, lesson_id, payload_json, occurred_at, retain_until, prev_hash, row_hash) "
+            "VALUES (?, ?, ?, ?, ?, ?, ?, ?)",
+            (user_id, event_type, lesson_id, payload_json, now, retain_until, prev_hash, row_hash),
+        )
+        new_id = cur.lastrowid
+        if own_txn:
+            db.execute("COMMIT")
+        return new_id
+    except BaseException:
+        if own_txn and db.in_transaction:
+            db.execute("ROLLBACK")
+        raise
 
 
 def verify_chain(db: sqlite3.Connection, limit: Optional[int] = None) -> dict[str, Any]:

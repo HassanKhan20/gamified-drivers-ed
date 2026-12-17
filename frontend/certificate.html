@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Certificate · Goodlane" data-es="Certificado · Goodlane">Certificate · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<script src="scripts/icons.js"></script>
+<style>
+  /* The DEE-964 itself is an official TDLR form: no logo, no colour
+     (TDLR certificate FAQ). It is plain black on white on purpose, in light
+     and dark mode, so these are CSS keywords rather than brand tokens. */
+  .cert-paper { background: white; color: black; border: 1px solid var(--hairline-strong); border-radius: 12px; padding: 8px; overflow-x: auto; }
+  .dee964 { max-width: 780px; margin: 12px auto; padding: 24px; border: 1px solid black; font-size: 12px; line-height: 1.4; color: black; background: white; }
+  .dee-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; font-weight: 700; }
+  .dee-control { font-size: 16px; white-space: nowrap; }
+  .dee-half-title { text-align: center; font-weight: 700; font-size: 14px; margin: 12px 0; letter-spacing: 0.08em; }
+  .dee-void { text-align: center; font-weight: 700; font-size: 18px; border: 2px solid black; margin: 8px 0; padding: 4px; }
+  .dee-boxes { display: flex; flex-wrap: wrap; gap: 20px; margin: 8px 0; }
+  .dee-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px 12px; margin: 8px 0; }
+  .dee-field { display: flex; flex-direction: column; border-bottom: 1px solid black; padding-bottom: 2px; }
+  .dee-wide { grid-column: span 2; }
+  .dee-label { font-size: 10px; text-transform: uppercase; }
+  .dee-value { font-size: 13px; min-height: 16px; }
+  .dee-statement, .dee-legal, .dee-complaint { margin: 8px 0; }
+  .dee-complaint { font-weight: 700; }
+  .half-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; padding: 14px 0; border-top: 1px solid var(--hairline); }
+  .half-row:first-of-type { border-top: 0; }
+  .half-row h3 { margin: 0 0 4px; }
+  .missing { margin: 6px 0 0; padding-left: 18px; color: var(--ink-500); font-size: 13.5px; }
+  .sign-form { margin-top: 12px; padding: 16px; background: var(--bg-3); border-radius: 16px; }
+  .consent { font-size: 13px; color: var(--ink-100); }
+  .sign-slot { flex-basis: 100%; }
+  @media print {
+    .app-nav, .no-print { display: none; }
+    .cert-paper { border: 0; padding: 0; }
+    .dee964 { border: 0; margin: 0; }
+  }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="dashboard.html" class="teen-only" hidden data-en="My course" data-es="Mi curso">My course</a>
+      <a href="parent.html" class="parent-only" hidden data-en="Family" data-es="Familia">Family</a>
+      <a href="certificate.html" aria-current="page" data-en="Certificate" data-es="Certificado">Certificate</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow no-print" data-en="Texas DEE-964" data-es="DEE-964 de Texas">Texas DEE-964</p>
+  <h1 class="fam-h1 no-print" data-en="Driver education certificate" data-es="Certificado de educación vial">Driver education certificate</h1>
+
+  <!-- One certificate (certificate.html?id=N) -->
+  <section id="oneView" hidden>
+    <div class="fam-actions no-print">
+      <a class="btn btn-secondary" href="certificate.html" data-en="All certificates" data-es="Todos los certificados">All certificates</a>
+      <button class="btn btn-primary" type="button" id="printBtn" data-en="Print" data-es="Imprimir">Print</button>
+      <a class="btn btn-secondary" id="docLink" target="_blank" rel="noopener" data-en="Open printable PDF-ready copy" data-es="Abrir copia lista para PDF">Open printable copy</a>
+      <button class="btn btn-secondary" type="button" id="emailBtn" hidden data-en="Email it to me" data-es="Enviármelo por correo">Email it to me</button>
+    </div>
+    <p class="fam-sub no-print" data-en="Print in black and white on plain paper, or choose “Save as PDF” in the print dialog. Do not add marks or colour: TDLR requires the template unaltered."
+       data-es="Imprímelo en blanco y negro en papel normal, o elige “Guardar como PDF” en el cuadro de impresión. No agregues marcas ni color: TDLR exige la plantilla sin cambios."></p>
+    <p class="fam-ok no-print" id="emailOk" hidden data-en="Sent." data-es="Enviado."></p>
+    <p class="fam-err no-print" id="oneErr" role="alert"></p>
+    <div class="cert-paper" id="paper"></div>
+  </section>
+
+  <!-- Status list -->
+  <section id="listView" hidden>
+    <p class="fam-lead" id="lead"></p>
+    <div id="teens"></div>
+    <p class="fam-err" id="listErr" role="alert"></p>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var G = window.GLF, T = G.T, esc = G.esc;
+  function $(id) { return document.getElementById(id); }
+
+  var MISSING = {
+    active_enrollment: ['An active, paid enrollment', 'Una inscripción activa y pagada'],
+    instructor_dl_number: ['The parent-instructor’s driver licence number', 'El número de licencia de conducir del padre o la madre instructor'],
+    student_legal_name: ['The student’s legal name on the enrollment', 'El nombre legal del estudiante en la inscripción'],
+    student_dob: ['The student’s date of birth on the enrollment', 'La fecha de nacimiento del estudiante en la inscripción'],
+    student_sex: ['The student’s sex (M or F) on the enrollment, required by TDLR', 'El sexo del estudiante (M o F) en la inscripción, que exige TDLR'],
+    module_1_chapters_complete: ['Finish every Module 1 chapter', 'Terminar todos los capítulos del Módulo 1'],
+    module_1_minutes: ['At least 6 hours (360 minutes) of credited time in Module 1', 'Al menos 6 horas (360 minutos) de tiempo acreditado en el Módulo 1'],
+    module_1_test_passed: ['Pass the Module 1 test', 'Aprobar el examen del Módulo 1'],
+    all_chapters_complete: ['Finish every chapter of the course', 'Terminar todos los capítulos del curso'],
+    course_minutes: ['At least 24 hours (1,440 minutes) of credited classroom time', 'Al menos 24 horas (1,440 minutos) de clase acreditada'],
+    module_tests_passed: ['Pass all 12 module tests', 'Aprobar los 12 exámenes de módulo'],
+    final_exam_passed: ['Pass the final exam', 'Aprobar el examen final'],
+    course_not_failed: ['The course must not be in a failed state', 'El curso no debe estar reprobado'],
+    driving_log: ['The in-car driving log', 'La bitácora de manejo'],
+    incar_instruction_7h: ['7 hours of behind-the-wheel instruction with the parent', '7 horas de instrucción al volante con el padre o la madre'],
+    incar_observation_7h: ['7 hours of in-car observation', '7 horas de observación en el auto'],
+    practice_30h: ['30 hours of supervised practice', '30 horas de práctica supervisada'],
+    practice_night_10h: ['10 of the 30 practice hours at night', '10 de las 30 horas de práctica de noche'],
+    incar_completion_date: ['The date the in-car instruction was finished', 'La fecha en que terminó la instrucción en el auto'],
+    driving_log_certified: ['Certify every driving-log entry (Family page)', 'Certificar cada entrada de la bitácora (página Familia)'],
+  };
+  function missingText(k) { var v = MISSING[k] || [k, k]; return T(v[0], v[1]); }
+  var HALF = {
+    learner: [['Learner license half (Module One)', 'Mitad para permiso de aprendiz (Módulo Uno)'],
+              ['Lets your teen apply for a learner license after Module One.', 'Permite solicitar el permiso de aprendiz después del Módulo Uno.']],
+    license: [['Driver license half (course completion)', 'Mitad para licencia de conducir (curso completo)'],
+              ['Issued when the whole course and the in-car hours are done.', 'Se emite cuando se terminan el curso y las horas en el auto.']],
+  };
+  var ERR = {
+    not_eligible: ['Not every requirement is met yet.', 'Aún no se cumplen todos los requisitos.'],
+    typed_name_mismatch: ['Type your full legal name exactly as in your instructor details.', 'Escribe tu nombre legal completo tal como aparece en tus datos de instructor.'],
+    consent_required: ['Tick the box to certify and sign.', 'Marca la casilla para certificar y firmar.'],
+    withheld_unpaid_obligation: ['The certificate is on hold until the balance owed is paid.', 'El certificado está retenido hasta que se pague el saldo pendiente.'],
+    already_issued: ['This half is already issued.', 'Esta mitad ya fue emitida.'],
+    not_the_instructor: ['Only the parent-instructor on the enrollment can sign.', 'Solo el padre o la madre instructor de la inscripción puede firmar.'],
+    duplicate_reason_required: ['Say what needs correcting.', 'Indica qué hay que corregir.'],
+  };
+  function err(e) { var v = e && e.code && ERR[e.code]; return v ? T(v[0], v[1]) : G.errMsg(e); }
+
+  var me = null, consent = null;
+
+  function halfBlock(st, half) {
+    var h = st.halves[half], t = HALF[half];
+    var out = '<div class="half-row"><div><h3>' + esc(T(t[0][0], t[0][1])) + '</h3><p class="fam-sub">' + esc(T(t[1][0], t[1][1])) + '</p>';
+    if (h.certificate) {
+      out += '<span class="fam-chip ok">' + esc(T('Issued', 'Emitido')) + ' · No. ' + esc(h.certificate.control_number) +
+             ' · ' + esc(G.mdy(h.certificate.issue_date)) + '</span>';
+    } else if (h.pending_signature_id) {
+      out += '<span class="fam-chip">' + esc(T('Signed · being numbered', 'Firmado · en numeración')) + '</span>';
+    } else if (h.eligible) {
+      out += '<span class="fam-chip ok">' + esc(T('Ready for the parent’s signature', 'Listo para la firma del padre o la madre')) + '</span>';
+    } else {
+      out += '<span class="fam-chip">' + esc(T('Not yet', 'Todavía no')) + '</span><ul class="missing">' +
+             h.missing.map(function (k) { return '<li>' + esc(missingText(k)) + '</li>'; }).join('') + '</ul>';
+    }
+    out += '</div><div class="fam-actions">';
+    if (h.certificate) out += '<a class="btn btn-secondary btn-small" href="certificate.html?id=' + encodeURIComponent(h.certificate.id) + '">' + esc(T('View and print', 'Ver e imprimir')) + '</a>';
+    if (me.role === 'parent' && !st.withheld) {
+      if (!h.certificate && h.eligible && !h.pending_signature_id) out += signButton(st.teen_user_id, half, 'original', T('Sign and issue', 'Firmar y emitir'), 'btn-primary');
+      if (h.certificate) out += signButton(st.teen_user_id, half, 'duplicate', T('Request a corrected copy (free)', 'Pedir una copia corregida (gratis)'), 'btn-secondary');
+      if (half === 'license' && !h.certificate && st.completions.module_one && !h.eligible)
+        out += signButton(st.teen_user_id, half, 'transfer', T('Transfer certificate (Module One)', 'Certificado de transferencia (Módulo Uno)'), 'btn-secondary');
+    }
+    out += '</div><div class="sign-slot"></div></div>';
+    return out;
+  }
+
+  function signButton(teen, half, kind, label, cls) {
+    return '<button type="button" class="btn ' + cls + ' btn-small" data-sign="1" data-teen="' + esc(teen) + '" data-half="' + half +
+           '" data-kind="' + kind + '">' + esc(label) + '</button>';
+  }
+
+  function teenCard(st) {
+    var html = '<section class="fam-card">';
+    if (st.control_number) html += '<p class="fam-sub">' + esc(T('Control number', 'Número de control')) + ': <strong>' + esc(st.control_number) + '</strong></p>';
+    if (st.withheld) html += '<p class="fam-warn">' + esc(T('On hold: a balance is owed on this enrollment. The certificate is issued once it is paid.', 'Retenido: hay un saldo pendiente en esta inscripción. El certificado se emite cuando se pague.')) + '</p>';
+    html += halfBlock(st, 'learner') + halfBlock(st, 'license');
+    if (me.role !== 'parent') html += '<p class="fam-note">' + esc(T('Your parent-instructor signs each half from their own account. Then it appears here to print.', 'Tu padre o madre instructor firma cada mitad desde su cuenta. Después aparece aquí para imprimir.')) + '</p>';
+    return html + '</section>';
+  }
+
+  function openSign(btn) {
+    var slot = btn.closest('.half-row').querySelector('.sign-slot');
+    var kind = btn.dataset.kind;
+    var text = consent ? (G.lang() === 'es' ? consent.es : consent.en) : '';
+    slot.innerHTML = '<form class="sign-form">' +
+      (kind === 'duplicate' ? '<div class="fam-field"><label>' + esc(T('What needs correcting?', '¿Qué hay que corregir?')) + '</label><input name="reason" maxlength="300" required /></div>' : '') +
+      '<div class="fam-field"><label>' + esc(T('Type your full legal name', 'Escribe tu nombre legal completo')) + '</label><input name="name" maxlength="120" autocomplete="name" required /></div>' +
+      '<label class="fam-check"><input type="checkbox" name="ok" /><span class="consent">' + esc(text) + '</span></label>' +
+      '<div class="fam-actions"><button class="btn btn-primary" type="submit">' + esc(T('Sign', 'Firmar')) + '</button></div>' +
+      '<p class="fam-err" role="alert"></p></form>';
+    var form = slot.querySelector('form');
+    form.addEventListener('submit', async function (ev) {
+      ev.preventDefault();
+      var errEl = form.querySelector('.fam-err');
+      errEl.textContent = '';
+      if (!form.ok.checked) { errEl.textContent = err({ code: 'consent_required' }); return; }
+      try {
+        var res = await G.api('POST', '/api/certificates/sign', {
+          teen_user_id: Number(btn.dataset.teen), half: btn.dataset.half, kind: kind,
+          typed_name: form.name.value, consent: true, lang: G.lang(),
+          reason: form.reason ? form.reason.value : null,
+        });
+        if (res.certificate) { location.href = 'certificate.html?id=' + encodeURIComponent(res.certificate.id); return; }
+        loadList();
+      } catch (e) {
+        errEl.textContent = err(e);
+        if (e.detail && e.detail.missing) errEl.textContent += ' ' + e.detail.missing.map(missingText).join(' · ');
+      }
+    });
+  }
+
+  async function loadList() {
+    $('listView').hidden = false;
+    try {
+      var data = await G.api('GET', '/api/certificates/status');
+      consent = data.consent_text;
+      var list = data.teens || [data];
+      $('lead').textContent = me.role === 'parent'
+        ? T('As the parent-instructor, you sign each half once your teen has earned it. Goodlane reports it to TDLR.', 'Como instructor, firmas cada mitad cuando tu adolescente la haya ganado. Goodlane la reporta a TDLR.')
+        : T('Your certificate has two halves with one control number. Each half appears here when it is issued.', 'Tu certificado tiene dos mitades con un solo número de control. Cada mitad aparece aquí cuando se emite.');
+      $('teens').innerHTML = list.length ? list.map(teenCard).join('')
+        : '<p class="fam-note">' + esc(T('No linked student yet.', 'Todavía no hay un estudiante vinculado.')) + '</p>';
+      $('teens').querySelectorAll('[data-sign]').forEach(function (b) { b.addEventListener('click', function () { openSign(b); }); });
+    } catch (e) { $('listErr').textContent = err(e); }
+  }
+
+  async function loadOne(id) {
+    $('oneView').hidden = false;
+    try {
+      var cert = await G.api('GET', '/api/certificates/' + encodeURIComponent(id));
+      $('paper').innerHTML = cert.html;   // server-rendered; every field is HTML-escaped there
+      $('docLink').href = '/api/certificates/' + encodeURIComponent(id) + '/document';
+      var st = await G.api('GET', '/api/certificates/status' + (me.role === 'parent' ? '?teen_user_id=' + encodeURIComponent(cert.teen_user_id) : ''));
+      $('emailBtn').hidden = !(st.email_enabled && me.role === 'parent');
+      $('emailBtn').onclick = async function () {
+        try { await G.api('POST', '/api/certificates/' + encodeURIComponent(id) + '/email'); $('emailOk').hidden = false; }
+        catch (e) { $('oneErr').textContent = err(e); }
+      };
+    } catch (e) { $('oneErr').textContent = err(e); }
+  }
+
+  $('printBtn').addEventListener('click', function () { window.print(); });
+
+  (async function init() {
+    G.applyLang();
+    try { me = (await G.api('GET', '/api/me')).user; } catch (e) { location.href = 'login.html'; return; }
+    document.querySelectorAll('.parent-only').forEach(function (el) { el.hidden = me.role !== 'parent'; });
+    document.querySelectorAll('.teen-only').forEach(function (el) { el.hidden = me.role === 'parent'; });
+    var id = new URLSearchParams(location.search).get('id');
+    if (id) loadOne(id); else loadList();
+  })();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Goodlane — Assessment</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261217" />
+<style>
+  /* Graded assessment (16 TAC §84.501(d)). Deliberately plain: no XP,
+     rewards, animation or other distraction in this view (§84.501(b)). */
+  body { background: var(--bg-1); min-height: 100vh; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 100px; }
+  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
+  .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  .crumb { font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-top: 18px; }
+  h1 { font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; color: var(--ink-50); margin: 6px 0 22px; }
+  h2 { font-family: var(--font-display); font-size: 22px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink-50); margin: 0 0 10px; }
+  .card { margin-bottom: 18px; }
+  .card p { color: var(--ink-100); line-height: 1.6; margin: 8px 0; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 6px; padding: 0; list-style: none; }
+  @media (max-width: 640px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  .facts li { background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 14px; padding: 12px 14px; }
+  .facts .num { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); line-height: 1; }
+  .facts .lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-500); margin-top: 6px; }
+  .rules { margin: 12px 0 0; padding-left: 20px; color: var(--ink-100); line-height: 1.6; }
+  .rules li { margin: 6px 0; }
+  .rule-strong { border: 1px solid var(--warn); background: var(--ember-50); color: var(--ink-50); border-radius: 14px; padding: 14px 16px; margin-top: 14px; line-height: 1.55; }
+  .rule-strong strong { color: var(--warn); }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; margin-top: 18px; }
+  .msg { min-height: 1.4em; color: var(--ink-500); font-size: 13.5px; margin-top: 10px; }
+  .msg.err { color: var(--danger); }
+
+  .qbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; flex-wrap: wrap; }
+  .qcount { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-500); }
+  .clock { font-weight: 800; font-size: 15px; color: var(--ink-50); background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 999px; padding: 6px 14px; }
+  .clock.low { color: var(--danger); border-color: var(--danger); }
+  fieldset { border: 0; padding: 0; margin: 0; }
+  legend { font-family: var(--font-display); font-size: 20px; font-weight: 700; letter-spacing: -0.02em; line-height: 1.35; color: var(--ink-50); margin: 0 0 16px; padding: 0; }
+  legend:focus { outline: none; }
+  .opt { display: flex; align-items: flex-start; gap: 12px; padding: 14px 16px; margin: 10px 0; border: 1px solid var(--hairline); border-radius: 14px; background: var(--bg-2); cursor: pointer; color: var(--ink-50); line-height: 1.5; }
+  .opt:hover { border-color: var(--hairline-strong); background: var(--bg-3); }
+  .opt input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--signal); flex-shrink: 0; }
+  .opt:has(input:checked) { border-color: var(--signal); background: var(--signal-bg); }
+  .opt:has(input:focus-visible) { box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(64px, 1fr)); gap: 8px; margin: 14px 0; padding: 0; list-style: none; }
+  .grid button { width: 100%; border-radius: 14px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-50); padding: 10px 4px; font: inherit; font-weight: 700; cursor: pointer; line-height: 1.2; }
+  .grid button .st { display: block; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-500); margin-top: 3px; }
+  .grid button.done { background: var(--signal-bg); border-color: var(--signal); }
+  .grid button.done .st { color: var(--signal-deep); }
+  .grid button:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+
+  .score { font-size: 56px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: var(--ink-50); margin: 6px 0 8px; }
+  .verdict { display: inline-block; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--hairline); }
+  .verdict.pass { background: var(--signal-bg); color: var(--signal-deep); }
+  .verdict.fail { background: var(--ember-50); color: var(--danger); }
+  .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 0; padding: 0; list-style: none; }
+  .chips a { display: inline-flex; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline-strong); color: var(--ink-50); font-weight: 600; font-size: 13.5px; }
+  .chips a:hover { background: var(--bg-3); }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="dashboard.html" data-en="My course" data-es="Mi curso" aria-current="page">My course</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <a class="back" href="dashboard.html" id="backLink">
+    <span data-icon="arrow-left" aria-hidden="true"></span>
+    <span data-en="Back to my course" data-es="Volver a mi curso">Back to my course</span>
+  </a>
+  <div class="crumb" data-en="Graded assessment" data-es="Evaluación calificada">Graded assessment</div>
+  <h1 id="title" tabindex="-1">…</h1>
+
+  <div id="view" aria-live="off"></div>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+</main>
+
+<script src="scripts/icons.js"></script>
+<script src="scripts/api.js"></script>
+<script src="scripts/app.js"></script>
+<script>
+(function () {
+  'use strict';
+  const params = new URLSearchParams(location.search);
+  const KIND = params.get('kind') === 'final' ? 'final' : 'module';
+  const MODULE = KIND === 'module' ? Math.max(1, Math.min(12, parseInt(params.get('module') || '1', 10) || 1)) : null;
+  function getLang() { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {} return 'en'; }
+  const LANG = getLang();
+  const T = (en, es) => (LANG === 'es' ? es : en);
+  document.documentElement.lang = LANG;
+  document.querySelectorAll('[data-en]').forEach(el => { el.textContent = LANG === 'es' ? (el.getAttribute('data-es') || el.getAttribute('data-en')) : el.getAttribute('data-en'); });
+
+  const view = document.getElementById('view');
+  const msg = document.getElementById('msg');
+  const titleEl = document.getElementById('title');
+  const testName = KIND === 'final' ? T('Final exam', 'Examen final') : T('Module ' + MODULE + ' assessment', 'Evaluación del módulo ' + MODULE);
+  titleEl.textContent = testName;
+  document.title = 'Goodlane — ' + testName;
+
+  function esc(s) { return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c])); }
+  function say(text, isErr) { msg.textContent = text || ''; msg.classList.toggle('err', !!isErr); }
+  function chapterLink(id) { return '<a href="lesson.html?id=' + encodeURIComponent(id) + '">' + esc(T('Chapter ', 'Capítulo ') + id) + '</a>'; }
+  function fmt(sec) { sec = Math.max(0, Math.floor(sec)); const m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+  function minutes(sec) { return Math.round(sec / 60); }
+
+  async function api(path, opts) {
+    const r = await fetch(path, Object.assign({ credentials: 'include', headers: { 'Content-Type': 'application/json' } }, opts || {}));
+    let body = null;
+    try { body = await r.json(); } catch (e) {}
+    return { ok: r.ok, status: r.status, body };
+  }
+
+  const BLOCKED = {
+    course_failed: () => T('The course was failed after 3 failed attempts of the same test. Course content and tests are closed. Your parent can contact us about the refund rules.',
+                           'El curso se reprobó después de 3 intentos fallidos de la misma prueba. El contenido y las pruebas están cerrados. Tu padre o madre puede contactarnos sobre las reglas de reembolso.'),
+    already_passed: () => T('You already passed this test.', 'Ya aprobaste esta prueba.'),
+    previous_module_not_passed: () => T('Pass the previous module\'s assessment first.', 'Primero aprueba la evaluación del módulo anterior.'),
+    chapters_incomplete: () => T('Finish every chapter of this module first:', 'Primero termina todos los capítulos de este módulo:'),
+    review_required: () => T('Before you retest, review the module: pass the knowledge check of each chapter below again. No extra time is required.',
+                             'Antes de volver a presentar la prueba, repasa el módulo: vuelve a aprobar la comprobación de conocimientos de cada capítulo de abajo. No se requiere tiempo adicional.'),
+    modules_not_passed: () => T('The final exam opens after you pass all 12 module assessments.', 'El examen final se abre cuando apruebes las 12 evaluaciones de módulo.'),
+    bank_unavailable: () => T('This test is not available yet. Please try again later.', 'Esta prueba aún no está disponible. Inténtalo más tarde.'),
+    other_attempt_open: () => T('Another test is in progress. Finish it first.', 'Hay otra prueba en curso. Termínala primero.'),
+  };
+
+  // ---------------- intro ----------------
+  function renderIntro(st) {
+    const resume = !!st.open_attempt;
+    const rem = st.attempts_remaining;
+    let blocked = '';
+    if (!st.can_start && st.blocked_reason) {
+      const text = (BLOCKED[st.blocked_reason] || (() => T('This test is not open yet.', 'Esta prueba aún no está abierta.')))();
+      const list = st.blocked_reason === 'review_required' ? st.review_required
+                 : st.blocked_reason === 'chapters_incomplete' ? (st.missing_chapters || []).slice(0, 12) : [];
+      blocked = '<div class="card" role="note"><h2>' + esc(T('Not open yet', 'Aún no está abierta')) + '</h2><p>' + esc(text) + '</p>' +
+        (list.length ? '<ul class="chips">' + list.map(id => '<li>' + chapterLink(id) + '</li>').join('') + '</ul>' : '') + '</div>';
+    }
+    if (st.passed) {
+      view.innerHTML = '<section class="card"><h2>' + esc(T('Passed', 'Aprobada')) + '</h2><p>' +
+        esc(T('You passed this test with ' + st.score_pct + '%.', 'Aprobaste esta prueba con ' + st.score_pct + '%.')) + '</p>' +
+        '<div class="actions"><a class="btn btn-primary" href="dashboard.html">' + esc(T('Back to my course', 'Volver a mi curso')) + '</a></div></section>';
+      return;
+    }
+    view.innerHTML = blocked +
+      '<section class="card" aria-labelledby="aboutH">' +
+        '<h2 id="aboutH">' + esc(T('Before you start', 'Antes de empezar')) + '</h2>' +
+        '<ul class="facts">' +
+          '<li><div class="num">' + st.question_count + '</div><div class="lbl">' + esc(T('Questions', 'Preguntas')) + '</div></li>' +
+          '<li><div class="num">' + minutes(st.time_limit_seconds) + '</div><div class="lbl">' + esc(T('Minutes', 'Minutos')) + '</div></li>' +
+          '<li><div class="num">' + st.pass_pct + '%</div><div class="lbl">' + esc(T('To pass', 'Para aprobar')) + '</div></li>' +
+          '<li><div class="num">' + rem + ' / ' + st.max_failed_attempts + '</div><div class="lbl">' + esc(T('Attempts left', 'Intentos restantes')) + '</div></li>' +
+        '</ul>' +
+        '<ul class="rules">' +
+          '<li>' + esc(T('One question at a time. You can go back, change answers and see which questions are still unanswered before you submit.',
+                         'Una pregunta a la vez. Puedes regresar, cambiar respuestas y ver qué preguntas faltan antes de enviar.')) + '</li>' +
+          '<li>' + esc(T('The clock keeps running if you leave. When time runs out, the test is submitted and unanswered questions count as wrong.',
+                         'El reloj sigue corriendo si sales. Cuando se acaba el tiempo, la prueba se envía y las preguntas sin responder cuentan como incorrectas.')) + '</li>' +
+          '<li>' + esc(T('You will see your score and whether you passed. You will not see which answers were right or wrong.',
+                         'Verás tu calificación y si aprobaste. No verás qué respuestas fueron correctas o incorrectas.')) + '</li>' +
+          '<li>' + esc(T('Course chapters are closed while the test is open.', 'Los capítulos del curso están cerrados mientras la prueba está abierta.')) + '</li>' +
+          (KIND === 'module'
+            ? '<li>' + esc(T('If you don\'t pass, you must review this module (pass each chapter\'s knowledge check again) before you retest. A retest uses different questions.',
+                             'Si no apruebas, debes repasar este módulo (volver a aprobar la comprobación de conocimientos de cada capítulo) antes de volver a presentar. La nueva prueba usa preguntas diferentes.')) + '</li>'
+            : '<li>' + esc(T('If you don\'t pass, you can retest with different questions.', 'Si no apruebas, puedes volver a presentar con preguntas diferentes.')) + '</li>') +
+        '</ul>' +
+        '<p class="rule-strong"><strong>' + esc(T('3-attempt rule.', 'Regla de 3 intentos.')) + '</strong> ' +
+          esc(T('Texas rules (16 TAC §84.501(d)): if you fail this test 3 times, the whole course is failed and your enrolment ends. You have ' + rem + ' of ' + st.max_failed_attempts + ' attempts left.',
+                'Reglas de Texas (16 TAC §84.501(d)): si repruebas esta prueba 3 veces, se reprueba todo el curso y tu inscripción termina. Te quedan ' + rem + ' de ' + st.max_failed_attempts + ' intentos.')) +
+        '</p>' +
+        '<div class="actions">' +
+          '<a class="btn btn-secondary" href="dashboard.html">' + esc(T('Not now', 'Ahora no')) + '</a>' +
+          (st.can_start ? '<button type="button" class="btn btn-primary btn-lg" id="startBtn">' +
+            esc(resume ? T('Resume the test', 'Continuar la prueba') : T('Start the test', 'Empezar la prueba')) + '</button>' : '') +
+        '</div>' +
+      '</section>';
+    const b = document.getElementById('startBtn');
+    if (b) b.addEventListener('click', start);
+  }
+
+  // ---------------- attempt ----------------
+  let att = null, idx = 0, clockIv = null, deadline = 0, saving = Promise.resolve();
+
+  async function start() {
+    say(T('Starting…', 'Iniciando…'));
+    const r = await api('/api/assessments/start', { method: 'POST', body: JSON.stringify({ kind: KIND, module: MODULE }) });
+    if (!r.ok) {
+      const d = r.body && r.body.detail;
+      const err = d && d.error;
+      say((BLOCKED[err] && BLOCKED[err]()) || T('Could not start the test. Please try again.', 'No se pudo iniciar la prueba. Inténtalo de nuevo.'), true);
+      if (d && d.status) renderIntro(d.status);
+      return;
+    }
+    say('');
+    openAttempt(r.body);
+  }
+
+  function openAttempt(a) {
+    att = a;
+    idx = Math.max(0, att.questions.findIndex(q => q.answer === null || q.answer === undefined));
+    if (idx < 0) idx = 0;
+    deadline = Date.now() + att.seconds_remaining * 1000;
+    if (clockIv) clearInterval(clockIv);
+    clockIv = setInterval(tickClock, 1000);
+    renderQuestion(true);
+  }
+
+  function answeredCount() { return att.questions.filter(q => q.answer !== null && q.answer !== undefined).length; }
+
+  function tickClock() {
+    const left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+    const el = document.getElementById('clock');
+    if (el) {
+      el.textContent = fmt(left);
+      el.classList.toggle('low', left <= 120);
+      // Spoken only at a few milestones, not every second.
+      if (left === 300 || left === 60) say(T(minutes(left) + ' minute(s) left.', 'Queda(n) ' + minutes(left) + ' minuto(s).'));
+    }
+    if (left <= 0) { clearInterval(clockIv); clockIv = null; finishExpired(); }
+  }
+
+  function clockHtml() {
+    const left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+    return '<span class="clock" id="clock" role="timer" aria-label="' + esc(T('Time left', 'Tiempo restante')) + '">' + fmt(left) + '</span>';
+  }
+
+  function renderQuestion(focus) {
+    const q = att.questions[idx];
+    const content = q[LANG] || q.en;
+    const n = att.questions.length;
+    view.innerHTML =
+      '<section class="card" aria-labelledby="qLegend">' +
+        '<div class="qbar"><span class="qcount">' + esc(T('Question ' + (idx + 1) + ' of ' + n, 'Pregunta ' + (idx + 1) + ' de ' + n)) +
+          ' · ' + esc(T(answeredCount() + ' answered', answeredCount() + ' respondidas')) + '</span>' + clockHtml() + '</div>' +
+        '<form id="qForm" onsubmit="return false">' +
+          '<fieldset><legend id="qLegend" tabindex="-1">' + esc(content.q) + '</legend>' +
+          content.options.map((o, i) =>
+            '<label class="opt"><input type="radio" name="opt" value="' + i + '"' + (q.answer === i ? ' checked' : '') + ' /> <span>' + esc(o) + '</span></label>'
+          ).join('') +
+          '</fieldset>' +
+        '</form>' +
+        '<div class="actions">' +
+          '<button type="button" class="btn btn-secondary" id="prevBtn"' + (idx === 0 ? ' disabled' : '') + '>' + esc(T('← Previous', '← Anterior')) + '</button>' +
+          '<button type="button" class="btn btn-secondary" id="ovBtn">' + esc(T('Review answers', 'Revisar respuestas')) + '</button>' +
+          (idx < n - 1
+            ? '<button type="button" class="btn btn-primary" id="nextBtn">' + esc(T('Next →', 'Siguiente →')) + '</button>'
+            : '<button type="button" class="btn btn-primary" id="nextBtn">' + esc(T('Review and submit →', 'Revisar y enviar →')) + '</button>') +
+        '</div>' +
+      '</section>';
+    view.querySelectorAll('input[name="opt"]').forEach(inp => inp.addEventListener('change', () => saveAnswer(parseInt(inp.value, 10))));
+    document.getElementById('prevBtn').addEventListener('click', () => { if (idx > 0) { idx--; renderQuestion(true); } });
+    document.getElementById('nextBtn').addEventListener('click', () => { if (idx < n - 1) { idx++; renderQuestion(true); } else renderOverview(); });
+    document.getElementById('ovBtn').addEventListener('click', renderOverview);
+    if (focus) document.getElementById('qLegend').focus();
+  }
+
+  function saveAnswer(choice) {
+    const q = att.questions[idx];
+    const prev = q.answer;
+    q.answer = choice;
+    const pos = q.position;
+    saving = saving.then(async () => {
+      const r = await api('/api/assessments/attempts/' + att.attempt_id + '/answer', { method: 'POST', body: JSON.stringify({ position: pos, choice }) });
+      if (r.ok) { say(T('Answer saved.', 'Respuesta guardada.')); return; }
+      const d = r.body && r.body.detail;
+      if (r.status === 409 && d && d.result) { showResult(d.result); return; }
+      q.answer = prev;
+      say(T('Your answer was not saved. Check your connection and choose again.', 'Tu respuesta no se guardó. Revisa tu conexión y elige de nuevo.'), true);
+    });
+  }
+
+  function renderOverview() {
+    const n = att.questions.length;
+    const done = answeredCount();
+    const missing = n - done;
+    view.innerHTML =
+      '<section class="card" aria-labelledby="ovH">' +
+        '<div class="qbar"><h2 id="ovH" tabindex="-1">' + esc(T('Your answers', 'Tus respuestas')) + '</h2>' + clockHtml() + '</div>' +
+        '<p>' + esc(T(done + ' of ' + n + ' answered.', done + ' de ' + n + ' respondidas.')) + ' ' +
+          (missing ? esc(T(missing + ' unanswered: they will count as wrong if you submit now.', missing + ' sin responder: contarán como incorrectas si envías ahora.')) : '') + '</p>' +
+        '<ul class="grid">' + att.questions.map((q, i) => {
+          const isDone = q.answer !== null && q.answer !== undefined;
+          return '<li><button type="button" data-i="' + i + '" class="' + (isDone ? 'done' : '') + '" aria-label="' +
+            esc(T('Question ' + (i + 1) + ', ' + (isDone ? 'answered' : 'unanswered'), 'Pregunta ' + (i + 1) + ', ' + (isDone ? 'respondida' : 'sin responder'))) + '">' +
+            (i + 1) + '<span class="st" aria-hidden="true">' + esc(isDone ? T('done', 'lista') : T('open', 'falta')) + '</span></button></li>';
+        }).join('') + '</ul>' +
+        '<div id="confirmBox"></div>' +
+        '<div class="actions">' +
+          '<button type="button" class="btn btn-secondary" id="backQ">' + esc(T('Back to questions', 'Volver a las preguntas')) + '</button>' +
+          '<button type="button" class="btn btn-primary btn-lg" id="submitBtn">' + esc(T('Submit the test', 'Enviar la prueba')) + '</button>' +
+        '</div>' +
+      '</section>';
+    view.querySelectorAll('.grid button').forEach(b => b.addEventListener('click', () => { idx = parseInt(b.dataset.i, 10); renderQuestion(true); }));
+    document.getElementById('backQ').addEventListener('click', () => renderQuestion(true));
+    document.getElementById('submitBtn').addEventListener('click', () => confirmSubmit(missing));
+    document.getElementById('ovH').focus();
+  }
+
+  function confirmSubmit(missing) {
+    const box = document.getElementById('confirmBox');
+    box.innerHTML = '<div class="rule-strong" role="alertdialog" aria-labelledby="cfT" aria-describedby="cfD">' +
+      '<strong id="cfT">' + esc(T('Submit now?', '¿Enviar ahora?')) + '</strong> ' +
+      '<span id="cfD">' + esc(missing
+        ? T('You have ' + missing + ' unanswered question(s). After you submit you cannot change any answer.', 'Tienes ' + missing + ' pregunta(s) sin responder. Después de enviar no puedes cambiar ninguna respuesta.')
+        : T('After you submit you cannot change any answer.', 'Después de enviar no puedes cambiar ninguna respuesta.')) + '</span>' +
+      '<div class="actions"><button type="button" class="btn btn-secondary" id="cfNo">' + esc(T('Keep working', 'Seguir trabajando')) + '</button>' +
+      '<button type="button" class="btn btn-primary" id="cfYes">' + esc(T('Yes, submit', 'Sí, enviar')) + '</button></div></div>';
+    document.getElementById('cfNo').addEventListener('click', () => { box.innerHTML = ''; document.getElementById('submitBtn').focus(); });
+    document.getElementById('cfYes').addEventListener('click', submit);
+    document.getElementById('cfYes').focus();
+  }
+
+  async function submit() {
+    const yes = document.getElementById('cfYes');
+    if (yes) yes.disabled = true;
+    say(T('Submitting…', 'Enviando…'));
+    await saving;
+    const r = await api('/api/assessments/attempts/' + att.attempt_id + '/submit', { method: 'POST' });
+    if (!r.ok) {
+      if (yes) yes.disabled = false;
+      say(T('Could not submit. Check your connection and try again.', 'No se pudo enviar. Revisa tu conexión e inténtalo de nuevo.'), true);
+      return;
+    }
+    showResult(r.body);
+  }
+
+  async function finishExpired() {
+    await saving;
+    say(T('Time is up. Your test was submitted.', 'Se acabó el tiempo. Tu prueba fue enviada.'));
+    const r = await api('/api/assessments/attempts/' + att.attempt_id);
+    if (r.ok && r.body && r.body.status === 'submitted') showResult(r.body);
+    else setTimeout(finishExpired, 3000);
+  }
+
+  // ---------------- result ----------------
+  function nextStepHtml(res) {
+    const ns = res.next_step || {};
+    if (ns.action === 'next_module') {
+      return '<p>' + esc(T('Module ' + ns.module + ' is now open.', 'El módulo ' + ns.module + ' ya está abierto.')) + '</p>' +
+        '<div class="actions"><a class="btn btn-primary btn-lg" href="lesson.html?id=' + encodeURIComponent(ns.chapter || (ns.module + '.1')) + '">' +
+        esc(T('Start module ' + ns.module + ' →', 'Empezar el módulo ' + ns.module + ' →')) + '</a></div>';
+    }
+    if (ns.action === 'final_exam') {
+      return '<p>' + esc(T('All module tests are passed. The final exam is open.', 'Aprobaste todas las pruebas de módulo. El examen final está abierto.')) + '</p>' +
+        '<div class="actions"><a class="btn btn-primary btn-lg" href="assessment.html?kind=final">' + esc(T('Go to the final exam →', 'Ir al examen final →')) + '</a></div>';
+    }
+    if (ns.action === 'complete_chapters') {
+      return '<p>' + esc(T('Finish these chapters to open the final exam:', 'Termina estos capítulos para abrir el examen final:')) + '</p>' +
+        '<ul class="chips">' + (ns.chapters || []).slice(0, 12).map(id => '<li>' + chapterLink(id) + '</li>').join('') + '</ul>';
+    }
+    if (ns.action === 'course_complete') {
+      return '<p>' + esc(T('You finished the classroom part of the course.', 'Terminaste la parte de aula del curso.')) + '</p>' +
+        '<div class="actions"><a class="btn btn-primary btn-lg" href="dashboard.html">' + esc(T('Back to my course', 'Volver a mi curso')) + '</a></div>';
+    }
+    if (ns.action === 'review') {
+      return '<p>' + esc(T('Next step: review this module. Open each chapter below and pass its knowledge check again. Then you can retest with different questions.',
+                            'Siguiente paso: repasa este módulo. Abre cada capítulo de abajo y vuelve a aprobar su comprobación de conocimientos. Después puedes volver a presentar con preguntas diferentes.')) + '</p>' +
+        '<ul class="chips">' + (ns.chapters || []).map(id => '<li>' + chapterLink(id) + '</li>').join('') + '</ul>';
+    }
+    if (ns.action === 'retake') {
+      return '<p>' + esc(T('You can retest with different questions when you are ready.', 'Puedes volver a presentar con preguntas diferentes cuando estés listo.')) + '</p>' +
+        '<div class="actions"><a class="btn btn-primary" href="assessment.html?kind=final">' + esc(T('Back to the exam page', 'Volver a la página del examen')) + '</a></div>';
+    }
+    if (ns.action === 'course_failed') {
+      return '<p>' + esc(BLOCKED.course_failed()) + '</p>';
+    }
+    return '';
+  }
+
+  function showResult(res) {
+    if (clockIv) { clearInterval(clockIv); clockIv = null; }
+    att = null;
+    say('');
+    view.innerHTML =
+      '<section class="card" aria-labelledby="resH">' +
+        '<h2 id="resH" tabindex="-1">' + esc(T('Your result', 'Tu resultado')) + '</h2>' +
+        (res.submit_reason === 'expired' ? '<p>' + esc(T('Time ran out, so the test was submitted with the answers you had saved.', 'Se acabó el tiempo, así que la prueba se envió con las respuestas que habías guardado.')) + '</p>' : '') +
+        '<div class="score">' + esc(res.score_pct) + '%</div>' +
+        '<span class="verdict ' + (res.passed ? 'pass' : 'fail') + '">' +
+          esc(res.passed ? T('Passed', 'Aprobada') : T('Not passed', 'No aprobada')) + '</span>' +
+        '<p>' + esc(T(res.correct_count + ' of ' + res.question_count + ' correct. ' + res.pass_pct + '% is needed to pass.',
+                      res.correct_count + ' de ' + res.question_count + ' correctas. Se necesita ' + res.pass_pct + '% para aprobar.')) + '</p>' +
+        (!res.passed && !res.course_failed
+          ? '<p class="rule-strong"><strong>' + esc(T('Attempts left: ' + res.attempts_remaining + '.', 'Intentos restantes: ' + res.attempts_remaining + '.')) + '</strong> ' +
+              esc(T('A 3rd failed attempt of this test fails the course.', 'Un 3.er intento fallido de esta prueba reprueba el curso.')) + '</p>'
+          : '') +
+        nextStepHtml(res) +
+      '</section>';
+    document.getElementById('resH').focus();
+  }
+
+  // ---------------- boot ----------------
+  async function boot() {
+    const r = await api('/api/assessments/status');
+    if (r.status === 401) { location.href = 'login.html'; return; }
+    if (!r.ok) { say(T('Could not load the test. Please try again.', 'No se pudo cargar la prueba. Inténtalo de nuevo.'), true); return; }
+    const all = r.body;
+    const st = KIND === 'final' ? all.final : all.modules[MODULE - 1];
+    if (all.course_failed && !st.passed) {
+      view.innerHTML = '<section class="card"><h2>' + esc(T('Course failed', 'Curso reprobado')) + '</h2><p>' + esc(BLOCKED.course_failed()) + '</p></section>';
+      return;
+    }
+    if (st.open_attempt) {
+      const a = await api('/api/assessments/attempts/' + st.open_attempt.attempt_id);
+      if (a.ok && a.body.status === 'open') { openAttempt(a.body); return; }
+      if (a.ok && a.body.status === 'submitted') { showResult(a.body); return; }
+    }
+    renderIntro(st);
+  }
+  boot();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script>if (window.APEX && APEX.requireTrack) APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { padding: 0; margin: 0; overflow: hidden; }
 
@@ -207,13 +207,14 @@
   .end-progress .num{ font-family: var(--font-display); font-size: 22px; font-weight: 800; color: var(--signal); }
   .end-progress .lbl { font-size: 11px; color: rgba(255,255,255,0.6); text-transform: uppercase; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 
 <div class="beta-strip"
-     data-en="🧪 <b>Beta</b> — optional practice, does not count toward the 32 TDLR hours."
-     data-es="🧪 <b>Beta</b> — práctica opcional, no cuenta para las horas del curso.">
-  🧪 <b>Beta</b> — optional practice, does not count toward the 32 TDLR hours.
+     data-en="<b>Beta</b> — optional practice, does not count toward your course hours."
+     data-es="<b>Beta</b> — práctica opcional, no cuenta para las horas del curso.">
+  <b>Beta</b> — optional practice, does not count toward your course hours.
 </div>
 
 <div class="feed" id="feed"></div>
@@ -502,9 +503,9 @@
       heartFilled: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 1 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"/></svg>',
       bookmark: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
       bookmarkFilled: '<svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor"><path d="M19 21l-7-5-7 5V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2z"/></svg>',
-      target: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg>',
-      x: '<svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.6"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>',
-      arrow: '<svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 5l7 7-7 7"/></svg>',
+      target: '<span data-icon="bullseye" style="font-size:20px" aria-hidden="true"></span>',
+      x: '<span data-icon="x" style="font-size:20px" aria-hidden="true"></span>',
+      arrow: '<span data-icon="arrow-right" style="font-size:14px" aria-hidden="true"></span>',
     };
     return ICONS[name] || '';
   }
@@ -573,7 +574,7 @@
       ? (allDone ? "Back to topic" : "Return to topic")
       : "Continue";
     endEl.innerHTML = `
-      ${allDone ? `<div class="end-check"><svg width="42" height="42" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg></div>` : ''}
+      ${allDone ? `<div class="end-check"><span data-icon="check" style="font-size:42px;color:white" aria-hidden="true"></span></div>` : ''}
       <h2>${headline}</h2>
       <div class="end-progress">
         <span class="num">${doneInPlaylist}<span style="color:rgba(255,255,255,0.4); font-size:14px;"> / ${total}</span></span>
@@ -754,5 +755,6 @@
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

@@ -1,0 +1,767 @@
+{
+ "module": 7,
+ "title_en": "Fixture module 7",
+ "title_es": "Módulo de prueba 7",
+ "questions": [
+  {
+   "id": "FX07-001",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 1?",
+    "options": [
+     "M7 Q1 option A",
+     "M7 Q1 option B",
+     "M7 Q1 option C",
+     "M7 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 7?",
+    "options": [
+     "M7 P1 opción A",
+     "M7 P1 opción B",
+     "M7 P1 opción C",
+     "M7 P1 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-1.",
+   "explanation_es": "Explicación de prueba 7-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-002",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 2?",
+    "options": [
+     "M7 Q2 option A",
+     "M7 Q2 option B",
+     "M7 Q2 option C",
+     "M7 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 7?",
+    "options": [
+     "M7 P2 opción A",
+     "M7 P2 opción B",
+     "M7 P2 opción C",
+     "M7 P2 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-2.",
+   "explanation_es": "Explicación de prueba 7-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-003",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 3?",
+    "options": [
+     "M7 Q3 option A",
+     "M7 Q3 option B",
+     "M7 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 7?",
+    "options": [
+     "M7 P3 opción A",
+     "M7 P3 opción B",
+     "M7 P3 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-3.",
+   "explanation_es": "Explicación de prueba 7-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-004",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 4?",
+    "options": [
+     "M7 Q4 option A",
+     "M7 Q4 option B",
+     "M7 Q4 option C",
+     "M7 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 7?",
+    "options": [
+     "M7 P4 opción A",
+     "M7 P4 opción B",
+     "M7 P4 opción C",
+     "M7 P4 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 7-4.",
+   "explanation_es": "Explicación de prueba 7-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-005",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 5?",
+    "options": [
+     "M7 Q5 option A",
+     "M7 Q5 option B",
+     "M7 Q5 option C",
+     "M7 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 7?",
+    "options": [
+     "M7 P5 opción A",
+     "M7 P5 opción B",
+     "M7 P5 opción C",
+     "M7 P5 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-5.",
+   "explanation_es": "Explicación de prueba 7-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-006",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 6?",
+    "options": [
+     "M7 Q6 option A",
+     "M7 Q6 option B",
+     "M7 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 7?",
+    "options": [
+     "M7 P6 opción A",
+     "M7 P6 opción B",
+     "M7 P6 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-6.",
+   "explanation_es": "Explicación de prueba 7-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-007",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 7?",
+    "options": [
+     "M7 Q7 option A",
+     "M7 Q7 option B",
+     "M7 Q7 option C",
+     "M7 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 7?",
+    "options": [
+     "M7 P7 opción A",
+     "M7 P7 opción B",
+     "M7 P7 opción C",
+     "M7 P7 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 7-7.",
+   "explanation_es": "Explicación de prueba 7-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-008",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 8?",
+    "options": [
+     "M7 Q8 option A",
+     "M7 Q8 option B",
+     "M7 Q8 option C",
+     "M7 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 7?",
+    "options": [
+     "M7 P8 opción A",
+     "M7 P8 opción B",
+     "M7 P8 opción C",
+     "M7 P8 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 7-8.",
+   "explanation_es": "Explicación de prueba 7-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-009",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 9?",
+    "options": [
+     "M7 Q9 option A",
+     "M7 Q9 option B",
+     "M7 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 7?",
+    "options": [
+     "M7 P9 opción A",
+     "M7 P9 opción B",
+     "M7 P9 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-9.",
+   "explanation_es": "Explicación de prueba 7-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-010",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 10?",
+    "options": [
+     "M7 Q10 option A",
+     "M7 Q10 option B",
+     "M7 Q10 option C",
+     "M7 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 7?",
+    "options": [
+     "M7 P10 opción A",
+     "M7 P10 opción B",
+     "M7 P10 opción C",
+     "M7 P10 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-10.",
+   "explanation_es": "Explicación de prueba 7-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-011",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 11?",
+    "options": [
+     "M7 Q11 option A",
+     "M7 Q11 option B",
+     "M7 Q11 option C",
+     "M7 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 7?",
+    "options": [
+     "M7 P11 opción A",
+     "M7 P11 opción B",
+     "M7 P11 opción C",
+     "M7 P11 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 7-11.",
+   "explanation_es": "Explicación de prueba 7-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-012",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 12?",
+    "options": [
+     "M7 Q12 option A",
+     "M7 Q12 option B",
+     "M7 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 7?",
+    "options": [
+     "M7 P12 opción A",
+     "M7 P12 opción B",
+     "M7 P12 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-12.",
+   "explanation_es": "Explicación de prueba 7-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-013",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 13?",
+    "options": [
+     "M7 Q13 option A",
+     "M7 Q13 option B",
+     "M7 Q13 option C",
+     "M7 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 7?",
+    "options": [
+     "M7 P13 opción A",
+     "M7 P13 opción B",
+     "M7 P13 opción C",
+     "M7 P13 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-13.",
+   "explanation_es": "Explicación de prueba 7-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-014",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 14?",
+    "options": [
+     "M7 Q14 option A",
+     "M7 Q14 option B",
+     "M7 Q14 option C",
+     "M7 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 7?",
+    "options": [
+     "M7 P14 opción A",
+     "M7 P14 opción B",
+     "M7 P14 opción C",
+     "M7 P14 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-14.",
+   "explanation_es": "Explicación de prueba 7-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-015",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 15?",
+    "options": [
+     "M7 Q15 option A",
+     "M7 Q15 option B",
+     "M7 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 7?",
+    "options": [
+     "M7 P15 opción A",
+     "M7 P15 opción B",
+     "M7 P15 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-15.",
+   "explanation_es": "Explicación de prueba 7-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-016",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 16?",
+    "options": [
+     "M7 Q16 option A",
+     "M7 Q16 option B",
+     "M7 Q16 option C",
+     "M7 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 7?",
+    "options": [
+     "M7 P16 opción A",
+     "M7 P16 opción B",
+     "M7 P16 opción C",
+     "M7 P16 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 7-16.",
+   "explanation_es": "Explicación de prueba 7-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-017",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 17?",
+    "options": [
+     "M7 Q17 option A",
+     "M7 Q17 option B",
+     "M7 Q17 option C",
+     "M7 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 7?",
+    "options": [
+     "M7 P17 opción A",
+     "M7 P17 opción B",
+     "M7 P17 opción C",
+     "M7 P17 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-17.",
+   "explanation_es": "Explicación de prueba 7-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-018",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 18?",
+    "options": [
+     "M7 Q18 option A",
+     "M7 Q18 option B",
+     "M7 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 7?",
+    "options": [
+     "M7 P18 opción A",
+     "M7 P18 opción B",
+     "M7 P18 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-18.",
+   "explanation_es": "Explicación de prueba 7-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-019",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 19?",
+    "options": [
+     "M7 Q19 option A",
+     "M7 Q19 option B",
+     "M7 Q19 option C",
+     "M7 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 7?",
+    "options": [
+     "M7 P19 opción A",
+     "M7 P19 opción B",
+     "M7 P19 opción C",
+     "M7 P19 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 7-19.",
+   "explanation_es": "Explicación de prueba 7-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-020",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 20?",
+    "options": [
+     "M7 Q20 option A",
+     "M7 Q20 option B",
+     "M7 Q20 option C",
+     "M7 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 7?",
+    "options": [
+     "M7 P20 opción A",
+     "M7 P20 opción B",
+     "M7 P20 opción C",
+     "M7 P20 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 7-20.",
+   "explanation_es": "Explicación de prueba 7-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-021",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 21?",
+    "options": [
+     "M7 Q21 option A",
+     "M7 Q21 option B",
+     "M7 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 7?",
+    "options": [
+     "M7 P21 opción A",
+     "M7 P21 opción B",
+     "M7 P21 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-21.",
+   "explanation_es": "Explicación de prueba 7-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-022",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 22?",
+    "options": [
+     "M7 Q22 option A",
+     "M7 Q22 option B",
+     "M7 Q22 option C",
+     "M7 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 7?",
+    "options": [
+     "M7 P22 opción A",
+     "M7 P22 opción B",
+     "M7 P22 opción C",
+     "M7 P22 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-22.",
+   "explanation_es": "Explicación de prueba 7-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-023",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 23?",
+    "options": [
+     "M7 Q23 option A",
+     "M7 Q23 option B",
+     "M7 Q23 option C",
+     "M7 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 7?",
+    "options": [
+     "M7 P23 opción A",
+     "M7 P23 opción B",
+     "M7 P23 opción C",
+     "M7 P23 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 7-23.",
+   "explanation_es": "Explicación de prueba 7-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-024",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 24?",
+    "options": [
+     "M7 Q24 option A",
+     "M7 Q24 option B",
+     "M7 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 7?",
+    "options": [
+     "M7 P24 opción A",
+     "M7 P24 opción B",
+     "M7 P24 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-24.",
+   "explanation_es": "Explicación de prueba 7-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-025",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 25?",
+    "options": [
+     "M7 Q25 option A",
+     "M7 Q25 option B",
+     "M7 Q25 option C",
+     "M7 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 7?",
+    "options": [
+     "M7 P25 opción A",
+     "M7 P25 opción B",
+     "M7 P25 opción C",
+     "M7 P25 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-25.",
+   "explanation_es": "Explicación de prueba 7-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-026",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 26?",
+    "options": [
+     "M7 Q26 option A",
+     "M7 Q26 option B",
+     "M7 Q26 option C",
+     "M7 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 7?",
+    "options": [
+     "M7 P26 opción A",
+     "M7 P26 opción B",
+     "M7 P26 opción C",
+     "M7 P26 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-26.",
+   "explanation_es": "Explicación de prueba 7-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-027",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 27?",
+    "options": [
+     "M7 Q27 option A",
+     "M7 Q27 option B",
+     "M7 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 7?",
+    "options": [
+     "M7 P27 opción A",
+     "M7 P27 opción B",
+     "M7 P27 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-27.",
+   "explanation_es": "Explicación de prueba 7-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-028",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 28?",
+    "options": [
+     "M7 Q28 option A",
+     "M7 Q28 option B",
+     "M7 Q28 option C",
+     "M7 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 7?",
+    "options": [
+     "M7 P28 opción A",
+     "M7 P28 opción B",
+     "M7 P28 opción C",
+     "M7 P28 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 7-28.",
+   "explanation_es": "Explicación de prueba 7-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-029",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 29?",
+    "options": [
+     "M7 Q29 option A",
+     "M7 Q29 option B",
+     "M7 Q29 option C",
+     "M7 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 7?",
+    "options": [
+     "M7 P29 opción A",
+     "M7 P29 opción B",
+     "M7 P29 opción C",
+     "M7 P29 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 7-29.",
+   "explanation_es": "Explicación de prueba 7-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX07-030",
+   "chapter": "7.1",
+   "en": {
+    "q": "Fixture module 7 question 30?",
+    "options": [
+     "M7 Q30 option A",
+     "M7 Q30 option B",
+     "M7 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 7?",
+    "options": [
+     "M7 P30 opción A",
+     "M7 P30 opción B",
+     "M7 P30 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 7-30.",
+   "explanation_es": "Explicación de prueba 7-30.",
+   "source": "test fixture"
+  }
+ ]
+}

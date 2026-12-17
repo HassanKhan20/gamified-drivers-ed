@@ -3,201 +3,106 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — About · TDLR-track Texas</title>
+<title data-en="Goodlane — About" data-es="Goodlane — Nosotros">Goodlane — About</title>
+<meta name="description" content="About Goodlane, an online classroom course for the Texas parent-taught driver education program." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { padding: 0; }
-  .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
-  .container.wide { max-width: 1180px; }
-
-  .top-strip { background: var(--ink-50); border-bottom: 1px solid var(--ink-50); color: #f5f1e8; font-family: var(--font-body); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 9px 0; text-align: center; position: relative; z-index: 60; }
-  .top-strip a { color: var(--signal-soft); }
-  .top-strip .pulse { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--signal-soft); margin-right: 8px; vertical-align: middle; animation: tspulse 1.6s ease-in-out infinite; }
-  @keyframes tspulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
-
-  .nav-wrap { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-2) 85%, transparent); backdrop-filter: blur(20px); border-bottom: 1px solid var(--hairline); }
-  .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; }
-  .nav-logo { display: flex; align-items: center; gap: 10px; }
-  .nav-logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--signal); color: var(--on-signal); display: flex; align-items: center; justify-content: center; font-family: var(--font-body); font-weight: 800; font-size: 17px; box-shadow: var(--shadow-primary); }
-  .nav-logo-text { font-family: var(--font-body); font-weight: 700; font-size: 17px; }
-  .nav-links { display: none; gap: 28px; font-size: 13.5px; color: var(--ink-500); }
-  @media (min-width: 768px) { .nav-links { display: flex; } }
-  .nav-links a { color: var(--ink-500); }
-  .nav-links a:hover { color: var(--ink-50); }
-  .nav-links a.active { color: var(--signal); }
-  .nav-cta { background: var(--signal-soft); color: var(--signal-ink); font-family: var(--font-body); font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-primary); }
-
-  .hero { padding: 80px 0 40px; }
-  h1{ font-family: var(--font-display); font-weight: 700; font-size: clamp(36px, 5.5vw, 60px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 18px; }
-  h2{ font-family: var(--font-display); font-weight: 700; font-size: 26px; letter-spacing: -0.02em; color: var(--ink-50); margin: 36px 0 12px; }
-  p.lead { color: var(--ink-300); font-size: 17.5px; line-height: 1.6; max-width: 660px; }
-  p { color: var(--ink-500); line-height: 1.65; font-size: 15px; }
-  p strong { color: var(--ink-100); }
-  .eyebrow { font-family: var(--font-body); font-size: 11px; letter-spacing: 0.20em; text-transform: uppercase; color: var(--signal); margin-bottom: 18px; }
-
-  .credentials { padding: 50px 0; border-top: 1px solid var(--hairline); margin-top: 40px; }
-  .cred-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
-  .cred { padding: 22px; border-radius: 20px; background: var(--bg-2); border: 1px solid var(--hairline); box-shadow: var(--shadow-sm); }
-  .cred .lbl { font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-700); margin-bottom: 8px; }
-  .cred .val{ font-family: var(--font-display); font-weight: 700; font-size: 18px; color: var(--ink-50); letter-spacing: -0.01em; }
-  .cred .val.signal { color: var(--signal); }
-  .cred .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 6px; line-height: 1.5; }
-
-  .principles { padding: 50px 0; }
-  .principle { display: grid; grid-template-columns: 80px 1fr; gap: 24px; padding: 22px 0; border-bottom: 1px solid var(--hairline); }
-  .principle:last-child { border-bottom: 0; }
-  .principle .num { font-family: var(--font-body); font-size: 11px; color: var(--signal); letter-spacing: 0.20em; padding-top: 4px; }
-  .principle h3{ font-family: var(--font-display); font-weight: 700; font-size: 20px; letter-spacing: -0.015em; color: var(--ink-50); margin-bottom: 10px; }
-  .principle p { color: var(--ink-300); font-size: 14.5px; line-height: 1.6; }
-
-  footer { padding: 40px 0 60px; border-top: 1px solid var(--hairline); margin-top: 60px; }
-</style>
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 </head>
 <body>
 
-<div class="top-strip">
-  <span class="pulse"></span>
-  <span>About Goodlane · TDLR-track · Texas</span>
-</div>
-
-<div class="nav-wrap">
-  <div class="container wide nav">
-    <a href="index.html" class="nav-logo">
-      <div class="nav-logo-mark">A</div>
-      <span class="nav-logo-text">Goodlane</span>
-    </a>
-    <nav class="nav-links">
-      <a href="index.html#how">How it works</a>
-      <a href="plans.html">Plans</a>
-      <a href="about.html" class="active">About</a>
-      <a href="compliance.html">Compliance</a>
-      <a href="contact.html">Contact</a>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="about.html" aria-current="page" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang-pill" id="langBtn" type="button">Español</button>
     </nav>
-    <a href="login.html" style="font-size:13.5px;font-weight:600;color:var(--ink-500);padding:8px 12px;text-decoration:none;">Sign in</a>
-      <a href="plans.html" class="nav-cta">Get started</a>
   </div>
-</div>
+</header>
 
-<section class="hero">
-  <div class="container">
-    <div class="eyebrow">/ About</div>
-    <h1>Drivers ed without the<br/>dark patterns.</h1>
-    <p class="lead">Goodlane is a Texas TDLR-track drivers-ed school built on one rule: the product can't trick you. No forced timers. No auto-renewals. No "free roadside trial" that bills $5/mo for the next four years. The course is the product. We charge once. You finish, you get your completion certificate.</p>
+<main class="pub wide">
+  <p class="pub-eyebrow" data-en="About" data-es="Nosotros">About</p>
+  <h1 data-en="About Goodlane" data-es="Sobre Goodlane">About Goodlane</h1>
+  <p class="pub-lead" data-en="Goodlane is an online classroom course for the Texas parent-taught driver education program. The teen does the classroom part online, in English or Spanish, and the parent teaches the in-car part and records it in our driving log. It costs $29, paid once." data-es="Goodlane es un curso de clase en línea para el programa de educación vial de Texas enseñado por los padres. El adolescente hace la parte de clase en línea, en inglés o en español, y el padre o la madre enseña la parte en el carro y la registra en nuestra bitácora de manejo. Cuesta $29, en un solo pago.">Goodlane is an online classroom course for the Texas parent-taught driver education program. The teen does the classroom part online, in English or Spanish, and the parent teaches the in-car part and records it in our driving log. It costs $29, paid once.</p>
+
+  <div class="pub-callout">
+    <span data-provider-if-not="tdlr_license_number"><strong data-en="TDLR approval pending; enrollment opens after approval." data-es="Aprobación de TDLR pendiente; la inscripción abre después de la aprobación.">TDLR approval pending; enrollment opens after approval.</strong></span>
+    <span data-provider-if="tdlr_license_number" style="display:none"><span data-en="Licensed by the Texas Department of Licensing and Regulation, license no." data-es="Con licencia del Departamento de Licencias y Regulación de Texas, n.º">Licensed by the Texas Department of Licensing and Regulation, license no.</span> <strong data-provider="tdlr_license_number"></strong></span>
   </div>
-</section>
 
-<!-- CREDENTIALS -->
-<section class="credentials">
-  <div class="container">
-    <div class="eyebrow">/ Credentials &amp; identity</div>
-    <h2>The exact things every TX driving school must publish.</h2>
-    <p style="margin-top: 10px; max-width: 620px;">A Auto Driving School publishes their TDLR license number (#C3630) and Irving address. We will publish ours the moment TDLR issues it — not before. Anything below marked "pending" is in active filing.</p>
-
-    <div class="cred-grid" style="margin-top: 28px;">
-      <div class="cred">
-        <div class="lbl">Regulator</div>
-        <div class="val">TX TDLR</div>
-        <div class="sub">Texas Department of Licensing &amp; Regulation, Driver Education &amp; Safety program (16 TAC Ch. 84).</div>
-      </div>
-      <div class="cred">
-        <div class="lbl">License #</div>
-        <div class="val signal">Pending issuance</div>
-        <div class="sub">Filed Q1. Will be displayed on every page once issued — and on each certificate we print.</div>
-      </div>
-      <div class="cred">
-        <div class="lbl">Surety bond</div>
-        <div class="val">$10,000 face</div>
-        <div class="sub">Required by TX Education Code §1001.205. Protects students if a school fails to deliver.</div>
-      </div>
-      <div class="cred">
-        <div class="lbl">Course types filed</div>
-        <div class="val">4</div>
-        <div class="sub">Teen Instructor-Taught · Parent-Taught (PTDE) · Adult 18+ · Defensive Driving / Traffic Safety.</div>
-      </div>
-      <div class="cred">
-        <div class="lbl">Certificates</div>
-        <div class="val">DE-964 / ADE-1317 / Driving Safety</div>
-        <div class="sub">Certificates are issued by Goodlane as the course provider, on TDLR-controlled certificate numbers, once approval is final.</div>
-      </div>
-      <div class="cred">
-        <div class="lbl">Refund window</div>
-        <div class="val">14 days</div>
-        <div class="sub">Full refund inside 14 days, no questions. No restocking fee. No clawback if a chargeback hits.</div>
-      </div>
+  <h2 data-en="Who we are" data-es="Quiénes somos">Who we are</h2>
+  <div class="pub-grid">
+    <div class="card">
+      <h3 data-en="Provider" data-es="Proveedor">Provider</h3>
+      <p data-provider="licensed_name"></p>
+    </div>
+    <div class="card">
+      <h3 data-en="Regulator" data-es="Regulador">Regulator</h3>
+      <p data-en="Texas Department of Licensing and Regulation (TDLR), driver education rules in 16 TAC chapter 84." data-es="Departamento de Licencias y Regulación de Texas (TDLR), reglas de educación vial en 16 TAC capítulo 84.">Texas Department of Licensing and Regulation (TDLR), driver education rules in 16 TAC chapter 84.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="Course" data-es="Curso">Course</h3>
+      <p data-en="Parent-taught teen driver education. The classroom part is longer than the state’s 24-hour minimum." data-es="Educación vial para adolescentes enseñada por los padres. La parte de clase dura más que el mínimo estatal de 24 horas.">Parent-taught teen driver education. The classroom part is longer than the state’s 24-hour minimum.</p>
+    </div>
+    <div class="card">
+      <h3 data-en="Certificate" data-es="Certificado">Certificate</h3>
+      <p data-en="Once licensed, we issue the TDLR driver education certificate (DEE-964) electronically when the requirements are met." data-es="Una vez con licencia, emitimos electrónicamente el certificado de educación vial de TDLR (DEE-964) cuando se cumplen los requisitos.">Once licensed, we issue the TDLR driver education certificate (DEE-964) electronically when the requirements are met.</p>
     </div>
   </div>
-</section>
 
-<!-- PRINCIPLES -->
-<section class="principles">
-  <div class="container">
-    <div class="eyebrow">/ Principles</div>
-    <h2>What we will and won't do.</h2>
+  <h2 data-en="How we run the course" data-es="Cómo funciona el curso">How we run the course</h2>
+  <h3 data-en="One charge" data-es="Un solo cobro">One charge</h3>
+  <p data-en="$29, paid once. No subscription and no add-ons. The <a href='refunds.html'>refund policy</a> is published in full." data-es="$29, en un solo pago. Sin suscripción ni extras. La <a href='refunds.html'>política de reembolso</a> está publicada completa.">$29, paid once. No subscription and no add-ons. The <a href="refunds.html">refund policy</a> is published in full.</p>
+  <h3 data-en="Time counts only when the student is active" data-es="El tiempo cuenta solo cuando el estudiante está activo">Time counts only when the student is active</h3>
+  <p data-en="Each chapter has a minimum time, recorded on our server. The timer pauses when the course isn’t the active tab or after a minute with no input, and short knowledge checks close each chapter." data-es="Cada capítulo tiene un tiempo mínimo, registrado en nuestro servidor. El contador se pausa cuando el curso no es la pestaña activa o después de un minuto sin actividad, y un repaso corto cierra cada capítulo.">Each chapter has a minimum time, recorded on our server. The timer pauses when the course isn’t the active tab or after a minute with no input, and short knowledge checks close each chapter.</p>
+  <h3 data-en="English and Spanish" data-es="Inglés y español">English and Spanish</h3>
+  <p data-en="Every chapter is available in English and Spanish, and families can switch at any time." data-es="Cada capítulo está disponible en inglés y en español, y las familias pueden cambiar cuando quieran.">Every chapter is available in English and Spanish, and families can switch at any time.</p>
+  <h3 data-en="The parent is the instructor" data-es="El padre o la madre es el instructor">The parent is the instructor</h3>
+  <p data-en="In the parent-taught program, the parent teaches the 44 in-car hours: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation and 30 hours of practice, including 10 at night. The parent records and certifies each session in the driving log." data-es="En el programa enseñado por los padres, el padre enseña las 44 horas en el carro: 7 horas de instrucción al volante, 7 horas de observación dentro del carro y 30 horas de práctica, incluidas 10 de noche. El padre registra y certifica cada sesión en la bitácora de manejo.">In the parent-taught program, the parent teaches the 44 in-car hours: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation and 30 hours of practice, including 10 at night. The parent records and certifies each session in the driving log.</p>
+  <h3 data-en="Nothing before approval" data-es="Nada antes de la aprobación">Nothing before approval</h3>
+  <p data-en="We don’t take enrollments or payments, and we don’t describe the course as approved, until TDLR licenses it." data-es="No aceptamos inscripciones ni pagos, ni decimos que el curso está aprobado, hasta que TDLR otorgue la licencia.">We don’t take enrollments or payments, and we don’t describe the course as approved, until TDLR licenses it.</p>
+</main>
 
-    <div class="principle">
-      <div class="num">01</div>
-      <div>
-        <h3>One charge. Forever.</h3>
-        <p>You pay once for your course — $29 for Parent-Taught. That's it. No subscription. No "complimentary" roadside-assistance trial that auto-converts. No re-bill if you take longer than 30 days.</p>
-      </div>
-    </div>
-    <div class="principle">
-      <div class="num">02</div>
-      <div>
-        <h3>State minutes from real engagement.</h3>
-        <p>Texas sets a 24-hour classroom minimum for the teen course. Other schools enforce that with per-slide timers (60–90 seconds locked) and call it compliance. We track active engagement: scenarios, decisions, mastery quizzes. Idle = paused. Our course runs longer than the state minimum, and you don't sit watching a countdown.</p>
-      </div>
-    </div>
-    <div class="principle">
-      <div class="num">03</div>
-      <div>
-        <h3>Public anything that's auditable.</h3>
-        <p>The full course tree, time-credit map, refund policy, regulator filings, and pass-rate (once we have one) live on the public site. If a regulator audits us, the same information they ask for is what students already see.</p>
-      </div>
-    </div>
-    <div class="principle">
-      <div class="num">04</div>
-      <div>
-        <h3>Bilingual is not a translation layer.</h3>
-        <p>A Auto, NHSA, Aceable all sell "Spanish drivers ed" — usually a Google-translated text dump. Goodlane's Spanish lessons are written in Texas-Mexican Spanish, with cultural framing ("imagínate que estás en una glorieta en Houston"), not a dictionary swap.</p>
-      </div>
-    </div>
-    <div class="principle">
-      <div class="num">05</div>
-      <div>
-        <h3>Parents are copilots, not invigilators.</h3>
-        <p>Most "parent dashboards" are a glorified gradebook. Goodlane gives parents a behind-the-wheel logbook, daily scenario prompts to coach during real drives, and a clean weekly progress digest. The product turns drives into teaching moments, not just minutes-completed audits.</p>
-      </div>
-    </div>
-    <div class="principle">
-      <div class="num">06</div>
-      <div>
-        <h3>If it can't pass TDLR, we don't ship it.</h3>
-        <p>Every course is built to TDLR's curriculum requirements and goes through TDLR review. We do not market a course as state-approved before it actually is — full stop.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<footer>
-  <div class="container wide" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--ink-700); font-size: 13px;">
-    <div style="display: flex; align-items: center; gap: 10px;">
-      <div style="width: 24px; height: 24px; border-radius: 6px; background: linear-gradient(135deg, var(--signal), var(--cyan)); display: flex; align-items: center; justify-content: center; color: var(--bg-0); font-family: var(--font-body); font-weight: 800; font-size: 13px;">A</div>
-      <span class="font-display" style="font-weight: 700; color: var(--ink-100);">Goodlane</span>
-      <span>© 2026</span>
-    </div>
-    <div style="display: flex; gap: 24px;">
-      <a href="plans.html" style="color: var(--ink-500);">Plans</a>
-      <a href="compliance.html" style="color: var(--ink-500);">Compliance</a>
-      <a href="contact.html" style="color: var(--ink-500);">Contact / Refund</a>
-    </div>
+<footer class="pub-footer">
+  <div class="pub-footer-inner">
+    <span>© 2026 Goodlane</span>
+    <nav aria-label="Legal">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
+      <a href="compliance.html" data-en="Compliance" data-es="Cumplimiento">Compliance</a>
+    </nav>
   </div>
 </footer>
 
-<script src="scripts/i18n.js"></script>
-<script src="scripts/lang-toggle.js"></script>
+<script>
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  var btn = document.getElementById('langBtn');
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-' + lang); if (v != null) el.innerHTML = v;
+    });
+    btn.textContent = lang === 'es' ? 'English' : 'Español';
+    btn.lang = lang === 'es' ? 'en' : 'es';
+  }
+  btn.addEventListener('click', function () {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+})();
+</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

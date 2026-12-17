@@ -1,0 +1,787 @@
+{
+  "module": 12,
+  "title_en": "Personal Responsibilities",
+  "title_es": "Responsabilidades personales",
+  "questions": [
+    {
+      "id": "M12-001",
+      "chapter": "12.1",
+      "en": {
+        "q": "You skipped the donor question at DPS but later decide you want to be a donor. What can you do?",
+        "options": [
+          "Register online with the Donate Life Texas registry at any time.",
+          "Wait until your next license renewal; there is no other way.",
+          "Mail a letter to your county tax office.",
+          "Nothing; the choice can only be made once."
+        ]
+      },
+      "es": {
+        "q": "No contestaste la pregunta del donante en el DPS, pero después decides que sí quieres ser donante. ¿Qué puedes hacer?",
+        "options": [
+          "Registrarte en línea en el registro de Donate Life Texas en cualquier momento.",
+          "Esperar a tu próxima renovación de licencia; no hay otra forma.",
+          "Mandar una carta a la oficina de impuestos de tu condado.",
+          "Nada; la decisión solo se puede tomar una vez."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The DPS question is one way to join the registry. Texans can also register, update or remove their decision online at any time.",
+      "explanation_es": "La pregunta del DPS es una forma de entrar al registro. Los tejanos también pueden registrarse, actualizar o quitar su decisión en línea en cualquier momento.",
+      "source": "Donate Life Texas registration FAQ; Tex. Transp. Code §521.401"
+    },
+    {
+      "id": "M12-002",
+      "chapter": "12.1",
+      "en": {
+        "q": "A 16-year-old registers as a donor when getting a learner license. If the teen died before turning 18, what would happen?",
+        "options": [
+          "The registration would be ignored entirely.",
+          "A parent or guardian would be asked to consent to or affirm the donation.",
+          "Donation would happen with no family involvement.",
+          "The state would decide without the family."
+        ]
+      },
+      "es": {
+        "q": "Un joven de 16 años se registra como donante al sacar su permiso de aprendizaje. Si muriera antes de cumplir 18, ¿qué pasaría?",
+        "options": [
+          "Se ignoraría por completo el registro.",
+          "Se le pediría a su papá, mamá o tutor que diera su consentimiento o confirmara la donación.",
+          "La donación se haría sin que participe la familia.",
+          "El estado decidiría sin la familia."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Teens can register, but for a donor under 18, Texas law requires a parent or guardian to consent at the time of donation.",
+      "explanation_es": "Los adolescentes se pueden registrar, pero para un donante menor de 18, la ley de Texas exige que el papá, la mamá o el tutor den su consentimiento al momento de la donación.",
+      "source": "Tex. Health & Safety Code ch. 692A; Donate Life Texas FAQ"
+    },
+    {
+      "id": "M12-003",
+      "chapter": "12.1",
+      "en": {
+        "q": "Who pays for the recovery of organs and tissues from a registered donor?",
+        "options": [
+          "The donor's family, through the funeral home.",
+          "The donor's car insurance.",
+          "The donor's estate, before the funeral.",
+          "The organ procurement organization, not the donor's family."
+        ]
+      },
+      "es": {
+        "q": "¿Quién paga la recuperación de órganos y tejidos de un donante registrado?",
+        "options": [
+          "La familia del donante, a través de la funeraria.",
+          "El seguro de auto del donante.",
+          "Los bienes del donante, antes del funeral.",
+          "La organización de obtención de órganos, no la familia del donante."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Donation costs the donor's family nothing. Recovery costs are covered by the procurement organization.",
+      "explanation_es": "La donación no le cuesta nada a la familia del donante. Los costos de recuperación los cubre la organización de obtención.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-004",
+      "chapter": "12.1",
+      "en": {
+        "q": "A friend worries that donating organs would rule out an open-casket funeral. What is accurate?",
+        "options": [
+          "Donation always rules out an open casket.",
+          "Donation delays the funeral by several weeks.",
+          "Donors must be cremated.",
+          "Open-casket services are usually still possible after donation."
+        ]
+      },
+      "es": {
+        "q": "A un amigo le preocupa que donar órganos impida un funeral con el ataúd abierto. ¿Qué es correcto?",
+        "options": [
+          "La donación siempre impide el ataúd abierto.",
+          "La donación retrasa el funeral varias semanas.",
+          "A los donantes los tienen que cremar.",
+          "Normalmente todavía se puede hacer el funeral con el ataúd abierto después de la donación."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Donation is done with care and does not delay or prevent normal funeral arrangements, including open-casket services in most cases.",
+      "explanation_es": "La donación se hace con cuidado y no retrasa ni impide los arreglos funerarios normales, incluyendo el ataúd abierto en la mayoría de los casos.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-005",
+      "chapter": "12.1",
+      "en": {
+        "q": "Your grandfather, 72, has diabetes and thinks he is too old and sick to register as a donor. What is accurate?",
+        "options": [
+          "He can still register; medical suitability is decided at the time of death, organ by organ.",
+          "He cannot register after age 65.",
+          "Anyone with a chronic illness is barred from registering.",
+          "He must pass a medical exam before registering."
+        ]
+      },
+      "es": {
+        "q": "Tu abuelo, de 72 años, tiene diabetes y cree que está muy viejo y enfermo para registrarse como donante. ¿Qué es correcto?",
+        "options": [
+          "Todavía se puede registrar; si sus órganos sirven se decide al momento de la muerte, órgano por órgano.",
+          "No se puede registrar después de los 65 años.",
+          "Nadie con una enfermedad crónica se puede registrar.",
+          "Tiene que pasar un examen médico antes de registrarse."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "There is no age cutoff to register. Doctors evaluate which organs and tissues can be used at the time of death.",
+      "explanation_es": "No hay límite de edad para registrarse. Los doctores evalúan qué órganos y tejidos se pueden usar al momento de la muerte.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-006",
+      "chapter": "12.1",
+      "en": {
+        "q": "If you never register as a donor, what typically happens at the time of your death?",
+        "options": [
+          "You are automatically a donor in Texas.",
+          "Your family may be asked to decide about donation for you.",
+          "Donation is never possible.",
+          "A judge decides."
+        ]
+      },
+      "es": {
+        "q": "Si nunca te registras como donante, ¿qué pasa normalmente al momento de tu muerte?",
+        "options": [
+          "En Texas eres donante automáticamente.",
+          "Le pueden pedir a tu familia que decida por ti sobre la donación.",
+          "Nunca es posible la donación.",
+          "Lo decide un juez."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas does not presume consent. Without a registration, the family is asked, often at a very hard moment.",
+      "explanation_es": "Texas no presume el consentimiento. Sin un registro, se le pregunta a la familia, muchas veces en un momento muy difícil.",
+      "source": "Curriculum 12.1; Tex. Health & Safety Code ch. 692A"
+    },
+    {
+      "id": "M12-007",
+      "chapter": "12.1",
+      "en": {
+        "q": "You registered as a donor at 16 and later change your mind. What can you do?",
+        "options": [
+          "Nothing; registration is permanent.",
+          "Only a court can remove you.",
+          "Update or remove your registration through Donate Life Texas.",
+          "You must surrender your driver license."
+        ]
+      },
+      "es": {
+        "q": "Te registraste como donante a los 16 y después cambias de opinión. ¿Qué puedes hacer?",
+        "options": [
+          "Nada; el registro es permanente.",
+          "Solo un tribunal te puede quitar.",
+          "Actualizar o quitar tu registro con Donate Life Texas.",
+          "Tienes que entregar tu licencia de manejar."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Registration is your decision, and you can change it. The registry lets you update or remove your record.",
+      "explanation_es": "El registro es tu decisión, y la puedes cambiar. El registro te deja actualizar o quitar tu información.",
+      "source": "Donate Life Texas registration FAQ"
+    },
+    {
+      "id": "M12-008",
+      "chapter": "12.1",
+      "en": {
+        "q": "Before organ donation is considered, who declares that a patient has died?",
+        "options": [
+          "The transplant surgeons who will recover the organs.",
+          "The organ procurement organization.",
+          "A family member.",
+          "Physicians who are not part of the transplant team."
+        ]
+      },
+      "es": {
+        "q": "Antes de considerar la donación de órganos, ¿quién declara que el paciente murió?",
+        "options": [
+          "Los cirujanos de trasplantes que van a recuperar los órganos.",
+          "La organización de obtención de órganos.",
+          "Un familiar.",
+          "Médicos que no forman parte del equipo de trasplantes."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The care team and the transplant team are separate. Death is declared independently before the procurement organization is involved.",
+      "explanation_es": "El equipo que atiende al paciente y el equipo de trasplantes son distintos. La muerte se declara de forma independiente antes de que intervenga la organización de obtención.",
+      "source": "Curriculum 12.1; Tex. Health & Safety Code ch. 692A"
+    },
+    {
+      "id": "M12-009",
+      "chapter": "12.1",
+      "en": {
+        "q": "About how many Texans are on the organ transplant waiting list at any given time?",
+        "options": [
+          "About 100",
+          "About 1,000",
+          "About 10,000",
+          "About 1,000,000"
+        ]
+      },
+      "es": {
+        "q": "¿Más o menos cuántos tejanos están en la lista de espera para un trasplante de órganos en cualquier momento?",
+        "options": [
+          "Unos 100",
+          "Unos 1,000",
+          "Unos 10,000",
+          "Como 1,000,000"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Roughly 10,000 Texans are waiting at any time, and many die each year before a match is found.",
+      "explanation_es": "Alrededor de 10,000 tejanos están esperando en cualquier momento, y muchos mueren cada año antes de encontrar un donante compatible.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-010",
+      "chapter": "12.1",
+      "en": {
+        "q": "Which set lists organs that a deceased donor can give?",
+        "options": [
+          "Heart, lungs, liver, kidneys, pancreas and intestines.",
+          "Only the kidneys.",
+          "Only the eyes and skin.",
+          "Only the heart."
+        ]
+      },
+      "es": {
+        "q": "¿Qué conjunto menciona órganos que puede dar un donante fallecido?",
+        "options": [
+          "Corazón, pulmones, hígado, riñones, páncreas e intestinos.",
+          "Solo los riñones.",
+          "Solo los ojos y la piel.",
+          "Solo el corazón."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "These solid organs are why one donor can save up to eight lives. Tissues such as corneas and skin help many more.",
+      "explanation_es": "Estos órganos son la razón por la que un donante puede salvar hasta ocho vidas. Los tejidos como las córneas y la piel ayudan a muchas personas más.",
+      "source": "Curriculum 12.1"
+    },
+    {
+      "id": "M12-011",
+      "chapter": "12.1",
+      "en": {
+        "q": "How can tissue donation help a patient with severe burns?",
+        "options": [
+          "Donated kidneys are used to treat burns.",
+          "Donated skin can be used as grafts to help the burns heal.",
+          "Tissue donation cannot help burn patients.",
+          "Only blood donation helps burn patients."
+        ]
+      },
+      "es": {
+        "q": "¿Cómo puede la donación de tejidos ayudar a un paciente con quemaduras graves?",
+        "options": [
+          "Los riñones donados se usan para tratar quemaduras.",
+          "La piel donada se puede usar como injertos para ayudar a sanar las quemaduras.",
+          "La donación de tejidos no puede ayudar a pacientes quemados.",
+          "Solo la donación de sangre ayuda a los pacientes quemados."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Tissue donation includes skin for burn grafts, corneas that restore sight, and bone and tendons for surgery.",
+      "explanation_es": "La donación de tejidos incluye piel para injertos en quemaduras, córneas que devuelven la vista, y hueso y tendones para cirugías.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-012",
+      "chapter": "12.1",
+      "en": {
+        "q": "A classmate thinks her religion forbids organ donation. What is generally true?",
+        "options": [
+          "All religions forbid organ donation.",
+          "Religion has no bearing on anyone's choice.",
+          "Most major faith traditions in the U.S. allow or support donation; she can talk with her faith leader.",
+          "Texas law forbids donation for religious people."
+        ]
+      },
+      "es": {
+        "q": "Una compañera cree que su religión prohíbe la donación de órganos. ¿Qué es cierto en general?",
+        "options": [
+          "Todas las religiones prohíben la donación de órganos.",
+          "La religión no tiene nada que ver con la decisión de nadie.",
+          "La mayoría de las tradiciones religiosas principales en EE. UU. permiten o apoyan la donación; puede hablar con su líder religioso.",
+          "La ley de Texas prohíbe la donación a personas religiosas."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Every major U.S. faith tradition treats donation as compatible with its teachings, and many encourage it. The decision remains personal.",
+      "explanation_es": "Todas las tradiciones religiosas principales en EE. UU. consideran que la donación es compatible con sus enseñanzas, y muchas la fomentan. La decisión sigue siendo personal.",
+      "source": "Curriculum 12.1"
+    },
+    {
+      "id": "M12-013",
+      "chapter": "12.1",
+      "en": {
+        "q": "You registered as a donor. Why is it still a good idea to tell your family?",
+        "options": [
+          "Because registration is invalid without their signature after age 18.",
+          "Because they must pay a registration fee.",
+          "There is no reason to tell them.",
+          "So they know your wishes and are prepared to support them at a very hard time."
+        ]
+      },
+      "es": {
+        "q": "Te registraste como donante. ¿Por qué es buena idea decírselo a tu familia de todos modos?",
+        "options": [
+          "Porque después de los 18 el registro no vale sin su firma.",
+          "Porque ellos tienen que pagar una cuota de registro.",
+          "No hay razón para decírselo.",
+          "Para que conozcan tus deseos y estén preparados para apoyarlos en un momento muy difícil."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Families who already know the donor's wishes find the moment easier and are more likely to support the decision.",
+      "explanation_es": "A las familias que ya conocen los deseos del donante se les hace más fácil ese momento, y es más probable que apoyen la decisión.",
+      "source": "Curriculum 12.1; Donate Life Texas"
+    },
+    {
+      "id": "M12-014",
+      "chapter": "12.1",
+      "en": {
+        "q": "A registered donor is seriously injured in a crash. How does the donor registration affect the emergency care?",
+        "options": [
+          "It does not; the medical team's duty is to save the patient's life.",
+          "Treatment stops sooner for registered donors.",
+          "The transplant team takes over the care.",
+          "The hospital must check the registry before treating."
+        ]
+      },
+      "es": {
+        "q": "Un donante registrado sale gravemente herido en un choque. ¿Cómo afecta su registro como donante la atención de emergencia?",
+        "options": [
+          "No la afecta; el deber del equipo médico es salvarle la vida al paciente.",
+          "El tratamiento se detiene antes para los donantes registrados.",
+          "El equipo de trasplantes se encarga de la atención.",
+          "El hospital tiene que revisar el registro antes de atenderlo."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Donation is considered only after death has been declared. Until then, the care team works only to save the patient.",
+      "explanation_es": "La donación solo se considera después de declarar la muerte. Hasta entonces, el equipo médico trabaja solo para salvar al paciente.",
+      "source": "Curriculum 12.1"
+    },
+    {
+      "id": "M12-015",
+      "chapter": "12.1",
+      "en": {
+        "q": "What does the small heart symbol on a Texas driver license show?",
+        "options": [
+          "That the holder has a heart condition.",
+          "That the holder registered as an organ, eye and tissue donor.",
+          "That the holder completed CPR training.",
+          "That the holder is a licensed EMT."
+        ]
+      },
+      "es": {
+        "q": "¿Qué indica el pequeño símbolo de corazón en una licencia de manejar de Texas?",
+        "options": [
+          "Que la persona tiene una enfermedad del corazón.",
+          "Que la persona se registró como donante de órganos, ojos y tejidos.",
+          "Que la persona tomó un curso de RCP.",
+          "Que la persona es técnico de emergencias médicas con licencia."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Saying yes to the donor question at DPS adds you to the Donate Life Texas registry and puts a heart symbol on your license.",
+      "explanation_es": "Decir que sí a la pregunta del donante en el DPS te agrega al registro de Donate Life Texas y pone un corazón en tu licencia.",
+      "source": "Tex. Transp. Code §521.401; curriculum 12.1"
+    },
+    {
+      "id": "M12-016",
+      "chapter": "12.1",
+      "en": {
+        "q": "When can a Texas teen first sign up as a donor through DPS?",
+        "options": [
+          "Only after turning 18.",
+          "Only after turning 21.",
+          "When applying for a learner license or first driver license, at ages 15 to 17.",
+          "Only after finishing high school."
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo puede un adolescente de Texas inscribirse por primera vez como donante por medio del DPS?",
+        "options": [
+          "Solo después de cumplir 18.",
+          "Solo después de cumplir 21.",
+          "Al solicitar el permiso de aprendizaje o su primera licencia de manejar, entre los 15 y 17 años.",
+          "Solo después de terminar la preparatoria."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Teens 15 to 17 can register when they apply for a learner license or first license. A parent or guardian affirms the decision if donation happens before 18.",
+      "explanation_es": "Los jóvenes de 15 a 17 años se pueden registrar al solicitar el permiso de aprendizaje o su primera licencia. El papá, la mamá o el tutor confirman la decisión si la donación ocurre antes de los 18.",
+      "source": "Donate Life Texas registration FAQ; Tex. Transp. Code §521.401"
+    },
+    {
+      "id": "M12-017",
+      "chapter": "12.2",
+      "en": {
+        "q": "What is the main purpose of the Texas Driving with Disability Program?",
+        "options": [
+          "To give drivers with disabilities lower registration fees.",
+          "To excuse drivers with disabilities from traffic laws.",
+          "To require a special road test for drivers with disabilities.",
+          "To let an officer know ahead of time that a driver or passenger has a condition that may affect communication."
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es el propósito principal del programa Texas Driving with Disability?",
+        "options": [
+          "Darles cuotas de registro más bajas a los conductores con discapacidades.",
+          "Dispensar a los conductores con discapacidades de las leyes de tránsito.",
+          "Exigir un examen de manejo especial para conductores con discapacidades.",
+          "Que un oficial sepa con anticipación que un conductor o pasajero tiene una condición que puede afectar la comunicación."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The program gives officers context so a communication difference is not mistaken for defiance or impairment.",
+      "explanation_es": "El programa le da contexto al oficial para que una diferencia en la comunicación no se confunda con desobediencia o intoxicación.",
+      "source": "Office of the Governor, Texas Driving with Disability; curriculum 12.2"
+    },
+    {
+      "id": "M12-018",
+      "chapter": "12.2",
+      "en": {
+        "q": "A driver with a qualifying condition wants officers to know about it. Can she use both the license indicator and the vehicle-registration indicator?",
+        "options": [
+          "Yes; the two are separate, and she can use either one or both.",
+          "No; she must choose only one.",
+          "Only the vehicle indicator is available to drivers under 18.",
+          "Only if she pays a separate fee for each."
+        ]
+      },
+      "es": {
+        "q": "Una conductora con una condición que califica quiere que los oficiales lo sepan. ¿Puede usar tanto el indicador en la licencia como el del registro del vehículo?",
+        "options": [
+          "Sí; son dos opciones separadas, y puede usar una o las dos.",
+          "No; tiene que escoger solo una.",
+          "Para menores de 18 solo está disponible el indicador del vehículo.",
+          "Solo si paga una cuota aparte por cada uno."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The program has two parts: a DPS indicator on the license or ID card, and a TxDMV indicator on the vehicle registration record. A driver can do one or both.",
+      "explanation_es": "El programa tiene dos partes: un indicador del DPS en la licencia o la identificación, y un indicador del TxDMV en el registro del vehículo. Se puede hacer una o las dos.",
+      "source": "Office of the Governor, Texas Driving with Disability; curriculum 12.2"
+    },
+    {
+      "id": "M12-019",
+      "chapter": "12.2",
+      "en": {
+        "q": "Your license has a \"Communication Impediment\" indicator, and an officer asks for your license. What is a helpful way to hand it over?",
+        "options": [
+          "Keep it in your wallet so the officer does not see the indicator.",
+          "Tell the officer you are reaching for it, then hand it over with the indicator facing up.",
+          "Toss it onto the dashboard for the officer to pick up.",
+          "Get out of the car and hand it over outside."
+        ]
+      },
+      "es": {
+        "q": "Tu licencia tiene el indicador \"Communication Impediment\" (impedimento de comunicación), y un oficial te la pide. ¿Cuál es una forma útil de entregarla?",
+        "options": [
+          "Dejarla en la cartera para que el oficial no vea el indicador.",
+          "Decirle al oficial que vas a sacarla, y entregarla con el indicador hacia arriba.",
+          "Aventarla al tablero para que el oficial la recoja.",
+          "Bajarte del carro y entregarla afuera."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The indicator is printed on the front of the card so the officer sees it at the start of the stop. Announcing your movements keeps the stop calm.",
+      "explanation_es": "El indicador está impreso en el frente de la tarjeta para que el oficial lo vea al principio de la parada. Avisar tus movimientos mantiene la calma.",
+      "source": "TX DPS Driving with Disability license indicators; curriculum 12.2"
+    },
+    {
+      "id": "M12-020",
+      "chapter": "12.2",
+      "en": {
+        "q": "Why does the program treat deafness as a separate group from conditions like autism or brain injury?",
+        "options": [
+          "Because deafness does not qualify for the program.",
+          "Because deaf drivers must take a different road test.",
+          "Deaf and hard-of-hearing people communicate differently but have no impairment in understanding, while the other group may process instructions more slowly.",
+          "Because only deaf drivers may use the vehicle indicator."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué el programa pone la sordera en un grupo aparte de condiciones como el autismo o una lesión cerebral?",
+        "options": [
+          "Porque la sordera no califica para el programa.",
+          "Porque los conductores sordos tienen que presentar otro examen de manejo.",
+          "Las personas sordas o con dificultad auditiva se comunican de otra forma pero no tienen ningún problema para entender, mientras que el otro grupo puede procesar las instrucciones más despacio.",
+          "Porque solo los conductores sordos pueden usar el indicador del vehículo."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The two groups need different adjustments from an officer: written communication or gestures for deaf drivers, and more time and simpler steps for slower processing.",
+      "explanation_es": "Los dos grupos necesitan ajustes distintos de parte del oficial: comunicación por escrito o con señas para conductores sordos, y más tiempo y pasos más sencillos cuando el procesamiento es más lento.",
+      "source": "Office of the Governor, Texas Driving with Disability; curriculum 12.2"
+    },
+    {
+      "id": "M12-021",
+      "chapter": "12.2",
+      "en": {
+        "q": "What training helps Texas officers respond when they see a communication indicator?",
+        "options": [
+          "No training; officers ignore the indicator.",
+          "Training that requires officers to end the stop immediately.",
+          "Training run by insurance companies.",
+          "Texas Commission on Law Enforcement (TCOLE) training on communicating with people who have disabilities or are deaf or hard of hearing."
+        ]
+      },
+      "es": {
+        "q": "¿Qué capacitación ayuda a los oficiales de Texas a responder cuando ven un indicador de comunicación?",
+        "options": [
+          "Ninguna; los oficiales ignoran el indicador.",
+          "Una capacitación que obliga a los oficiales a terminar la parada de inmediato.",
+          "Una capacitación de las aseguradoras.",
+          "La capacitación de la Comisión de Policía de Texas (TCOLE) sobre cómo comunicarse con personas con discapacidades o sordas o con dificultad auditiva."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Officers are trained to slow down, speak clearly, use writing or gestures, avoid sudden movements and allow more time to respond.",
+      "explanation_es": "A los oficiales se les capacita para ir más despacio, hablar claro, usar escritura o señas, evitar movimientos repentinos y dar más tiempo para responder.",
+      "source": "TCOLE training requirements; curriculum 12.2"
+    },
+    {
+      "id": "M12-022",
+      "chapter": "12.2",
+      "en": {
+        "q": "When does an officer typically learn about a communication indicator on a vehicle's record?",
+        "options": [
+          "When the officer runs the license plate, usually before walking up to the car.",
+          "Only after the driver hands over a medical file.",
+          "Only after the citation is written.",
+          "Never; the information is sealed from police."
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo se entera normalmente un oficial de un indicador de comunicación en el registro de un vehículo?",
+        "options": [
+          "Cuando el oficial revisa la placa, normalmente antes de acercarse al carro.",
+          "Solo después de que el conductor le entrega un expediente médico.",
+          "Solo después de escribir la multa.",
+          "Nunca; la información está cerrada para la policía."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The indicator is attached to the vehicle record that law enforcement can query, so the officer can adjust the approach before reaching the window.",
+      "explanation_es": "El indicador está ligado al registro del vehículo que la policía puede consultar, así que el oficial puede ajustar su forma de acercarse antes de llegar a la ventana.",
+      "source": "Office of the Governor, Texas Driving with Disability (TLETS); curriculum 12.2"
+    },
+    {
+      "id": "M12-023",
+      "chapter": "12.2",
+      "en": {
+        "q": "A teen with PTSD wants the communication indicator added to the family car's registration record. Who may complete Form VTR-216 for a mental health condition?",
+        "options": [
+          "The county tax assessor-collector.",
+          "A physician, a licensed psychologist, or a non-physician mental health professional.",
+          "The teen's insurance agent.",
+          "Any adult family member."
+        ]
+      },
+      "es": {
+        "q": "Un adolescente con TEPT quiere que el indicador de comunicación se agregue al registro del carro de la familia. ¿Quién puede llenar el formulario VTR-216 para una condición de salud mental?",
+        "options": [
+          "El asesor-recaudador de impuestos del condado.",
+          "Un médico, un psicólogo con licencia o un profesional de salud mental que no sea médico.",
+          "El agente de seguros del adolescente.",
+          "Cualquier familiar adulto."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "For a mental health condition, VTR-216 may be completed by a physician, licensed psychologist or non-physician mental health professional. A physical condition requires a licensed physician.",
+      "explanation_es": "Para una condición de salud mental, el VTR-216 lo puede llenar un médico, un psicólogo con licencia o un profesional de salud mental que no sea médico. Una condición física requiere un médico con licencia.",
+      "source": "TxDMV Form VTR-216; curriculum 12.2"
+    },
+    {
+      "id": "M12-024",
+      "chapter": "12.2",
+      "en": {
+        "q": "An autistic teen avoids eye contact and answers slowly during a traffic stop. How can a program indicator help?",
+        "options": [
+          "It cancels the traffic stop.",
+          "It lets the teen leave without showing a license.",
+          "It tells the officer the behavior may reflect a communication condition rather than defiance or impairment.",
+          "It has no effect on how the stop goes."
+        ]
+      },
+      "es": {
+        "q": "Un adolescente con autismo evita el contacto visual y contesta despacio durante una parada de tránsito. ¿Cómo puede ayudar un indicador del programa?",
+        "options": [
+          "Cancela la parada de tránsito.",
+          "Permite que el adolescente se vaya sin mostrar su licencia.",
+          "Le indica al oficial que ese comportamiento puede deberse a una condición de comunicación y no a desobediencia o intoxicación.",
+          "No tiene ningún efecto en cómo va la parada."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Context helps the officer adjust, for example by speaking slowly or writing things down, which lowers the chance of a misunderstanding.",
+      "explanation_es": "El contexto ayuda al oficial a ajustarse, por ejemplo hablando despacio o escribiendo las cosas, lo que baja la posibilidad de un malentendido.",
+      "source": "Curriculum 12.2"
+    },
+    {
+      "id": "M12-025",
+      "chapter": "12.2",
+      "en": {
+        "q": "You keep a card in your visor that explains your communication condition. During a stop, when should you reach for it?",
+        "options": [
+          "Immediately, before the officer reaches the window.",
+          "Never; officers will not read it.",
+          "Only after you step out of the car.",
+          "After telling or signaling to the officer what you are about to do, moving slowly."
+        ]
+      },
+      "es": {
+        "q": "Tienes en el visor una tarjeta que explica tu condición de comunicación. Durante una parada, ¿cuándo debes alcanzarla?",
+        "options": [
+          "De inmediato, antes de que el oficial llegue a la ventana.",
+          "Nunca; los oficiales no la van a leer.",
+          "Solo después de bajarte del carro.",
+          "Después de decirle o indicarle al oficial lo que vas a hacer, moviéndote despacio."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Reaching without warning can alarm an officer. Hands stay on the wheel until you have explained the movement.",
+      "explanation_es": "Alcanzar algo sin avisar puede alarmar al oficial. Las manos se quedan en el volante hasta que hayas explicado el movimiento.",
+      "source": "Curriculum 11.4, 12.2"
+    },
+    {
+      "id": "M12-026",
+      "chapter": "12.2",
+      "en": {
+        "q": "Does having a communication indicator mean a driver cannot receive a traffic ticket?",
+        "options": [
+          "No; traffic laws still apply. The indicator only helps the officer communicate.",
+          "Yes; registered drivers are exempt from citations.",
+          "Yes, but only for speeding.",
+          "Yes, for the first year after registering."
+        ]
+      },
+      "es": {
+        "q": "¿Tener un indicador de comunicación significa que el conductor no puede recibir una multa de tránsito?",
+        "options": [
+          "No; las leyes de tránsito siguen aplicando. El indicador solo ayuda al oficial a comunicarse.",
+          "Sí; los conductores registrados están exentos de multas.",
+          "Sí, pero solo por exceso de velocidad.",
+          "Sí, durante el primer año después de registrarse."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The program is about communication, not exemptions. Every driver must follow the same traffic laws.",
+      "explanation_es": "El programa se trata de comunicación, no de excepciones. Todos los conductores deben seguir las mismas leyes de tránsito.",
+      "source": "Office of the Governor, Texas Driving with Disability"
+    },
+    {
+      "id": "M12-027",
+      "chapter": "12.2",
+      "en": {
+        "q": "A veteran with PTSD tends to startle when a flashlight hits the window. How does the program help in that situation?",
+        "options": [
+          "It requires the officer to stay in the patrol car.",
+          "An officer who knows about the condition in advance can change the approach, such as lowering the flashlight and explaining each step.",
+          "It allows the veteran to skip showing a license.",
+          "It requires a second officer to be present."
+        ]
+      },
+      "es": {
+        "q": "Un veterano con TEPT suele sobresaltarse cuando una linterna le da en la ventana. ¿Cómo ayuda el programa en esa situación?",
+        "options": [
+          "Obliga al oficial a quedarse en la patrulla.",
+          "Un oficial que sabe de la condición con anticipación puede cambiar su forma de acercarse, como bajar la linterna y explicar cada paso.",
+          "Permite que el veterano no muestre su licencia.",
+          "Exige que esté presente un segundo oficial."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Advance notice lets officers adjust lights, tone and pace so a startle reaction is not misread as a threat.",
+      "explanation_es": "El aviso por adelantado permite que los oficiales ajusten las luces, el tono y el ritmo, para que un sobresalto no se confunda con una amenaza.",
+      "source": "Curriculum 12.2"
+    },
+    {
+      "id": "M12-028",
+      "chapter": "12.3",
+      "en": {
+        "q": "At a DPS office, which two choices are voluntary and can change what appears on your Texas driver license?",
+        "options": [
+          "Choosing your license number and your expiration date.",
+          "Skipping the vision test and the photo.",
+          "Registering as an organ donor and requesting a communication-related indicator.",
+          "Choosing your own restrictions and endorsements."
+        ]
+      },
+      "es": {
+        "q": "En una oficina del DPS, ¿qué dos decisiones son voluntarias y pueden cambiar lo que aparece en tu licencia de manejar de Texas?",
+        "options": [
+          "Escoger tu número de licencia y tu fecha de vencimiento.",
+          "Saltarte el examen de la vista y la foto.",
+          "Registrarte como donante de órganos y pedir un indicador relacionado con la comunicación.",
+          "Escoger tus propias restricciones y autorizaciones."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A \"yes\" to the donor question adds a heart symbol, and the Driving with Disability Program offers an optional indicator on the card.",
+      "explanation_es": "Un \"sí\" a la pregunta del donante agrega un corazón, y el programa Driving with Disability ofrece un indicador opcional en la tarjeta.",
+      "source": "Tex. Transp. Code §521.401; TX DPS Driving with Disability indicators"
+    },
+    {
+      "id": "M12-029",
+      "chapter": "12.3",
+      "en": {
+        "q": "What do the donor registry and the Driving with Disability Program have in common?",
+        "options": [
+          "Both are required for every new driver.",
+          "Both raise your insurance premium.",
+          "Both are only for drivers over 21.",
+          "Both are voluntary choices a driver makes, and both can be handled through DPS or related state programs."
+        ]
+      },
+      "es": {
+        "q": "¿Qué tienen en común el registro de donantes y el programa Driving with Disability?",
+        "options": [
+          "Los dos son obligatorios para todo conductor nuevo.",
+          "Los dos suben la prima de tu seguro.",
+          "Los dos son solo para conductores mayores de 21.",
+          "Los dos son decisiones voluntarias del conductor, y los dos se pueden tramitar por medio del DPS o de programas estatales relacionados."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Neither is required. Each is a personal decision that Texas makes easy to act on when you get or renew a license.",
+      "explanation_es": "Ninguno es obligatorio. Cada uno es una decisión personal que Texas facilita al sacar o renovar la licencia.",
+      "source": "Curriculum 12.1, 12.2, 12.3"
+    },
+    {
+      "id": "M12-030",
+      "chapter": "12.3",
+      "en": {
+        "q": "Maya is Deaf and is renewing her license. She wants to be an organ donor and wants officers to know she is Deaf. What should she do at DPS?",
+        "options": [
+          "Answer yes to the donor question and bring a Form DL-101 from her doctor to request the Deaf/Hard of Hearing indicator.",
+          "Nothing; both happen automatically based on her medical records.",
+          "Register as a donor at the county tax office and tell the officer at each stop.",
+          "Ask DPS to print \"Deaf\" in her photo."
+        ]
+      },
+      "es": {
+        "q": "Maya es sorda y va a renovar su licencia. Quiere ser donante de órganos y quiere que los oficiales sepan que es sorda. ¿Qué debe hacer en el DPS?",
+        "options": [
+          "Contestar que sí a la pregunta del donante y llevar un formulario DL-101 de su médico para pedir el indicador de \"Deaf/Hard of Hearing\".",
+          "Nada; las dos cosas pasan automáticamente según su expediente médico.",
+          "Registrarse como donante en la oficina de impuestos del condado y avisarle al oficial en cada parada.",
+          "Pedirle al DPS que escriba \"Deaf\" en su foto."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Both choices are voluntary and are made at DPS: the donor question adds the heart symbol, and a DL-101 supports the optional indicator on the card.",
+      "explanation_es": "Las dos decisiones son voluntarias y se hacen en el DPS: la pregunta del donante agrega el corazón, y un DL-101 respalda el indicador opcional en la tarjeta.",
+      "source": "Tex. Transp. Code §521.401; TX DPS Driving with Disability indicators (Form DL-101)"
+    }
+  ]
+}

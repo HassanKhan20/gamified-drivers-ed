@@ -1,0 +1,915 @@
+{
+  "module": 2,
+  "title_en": "Driving Tasks & Procedures",
+  "title_es": "Tareas y procedimientos de manejo",
+  "questions": [
+    {
+      "id": "M02-001",
+      "chapter": "2.1",
+      "en": {
+        "q": "Your tall older brother drove the car last. When you press the brake pedal all the way down, your leg is completely straight and stretched. What should you do before driving?",
+        "options": [
+          "Slide the seat forward until your knee stays slightly bent with the brake pressed",
+          "Recline the seat back so your leg has more room to stretch out while braking",
+          "Leave the seat where it is and press the brake with the tips of your toes",
+          "Raise the steering wheel so your knees clear it when you brake"
+        ]
+      },
+      "es": {
+        "q": "Tu hermano mayor, que es alto, fue el último en manejar el carro. Cuando presionas el freno hasta el fondo, tu pierna queda completamente estirada. ¿Qué debes hacer antes de manejar?",
+        "options": [
+          "Recorrer el asiento hacia adelante hasta que la rodilla quede un poco doblada al frenar",
+          "Reclinar el respaldo para que la pierna tenga más espacio para estirarse al frenar",
+          "Dejar el asiento donde está y pisar el freno con la punta del pie",
+          "Subir el volante para que no te estorbe en las rodillas al frenar"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A locked-straight leg cannot push the brake hard in an emergency. A slight knee bend at full brake gives full pedal force and control.",
+      "explanation_es": "Con la pierna trabada no puedes frenar con fuerza en una emergencia. Una ligera flexión de rodilla con el freno a fondo te da fuerza y control.",
+      "source": "Goodlane ch. 2.1; NHTSA seating guidance"
+    },
+    {
+      "id": "M02-002",
+      "chapter": "2.1",
+      "en": {
+        "q": "To lower the risk of injury from the steering-wheel airbag, about how far should your breastbone be from the center of the wheel?",
+        "options": [
+          "About 2 inches",
+          "At least 10 inches",
+          "About 3 feet"
+        ]
+      },
+      "es": {
+        "q": "Para reducir el riesgo de lesión por la bolsa de aire del volante, ¿a qué distancia aproximada debe quedar tu esternón del centro del volante?",
+        "options": [
+          "Como 2 pulgadas",
+          "Al menos 10 pulgadas",
+          "Como 3 pies"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "NHTSA recommends at least 10 inches between the breastbone and the center of the wheel so the airbag can inflate before it reaches you.",
+      "explanation_es": "La NHTSA recomienda al menos 10 pulgadas entre el esternón y el centro del volante para que la bolsa de aire se infle antes de llegar a ti.",
+      "source": "NHTSA airbag safety guidance"
+    },
+    {
+      "id": "M02-003",
+      "chapter": "2.1",
+      "en": {
+        "q": "You set your left side mirror, sit back up, and most of the mirror shows the side of your own car. What does this tell you?",
+        "options": [
+          "It is set correctly, because the lean method is supposed to show your door",
+          "Your blind spot on that side has now been completely eliminated",
+          "The seat is too far forward and needs to be moved back first",
+          "It is aimed too far in and mostly repeats the rearview mirror's view"
+        ]
+      },
+      "es": {
+        "q": "Ajustas el espejo lateral izquierdo, te vuelves a sentar derecho y casi todo el espejo muestra el costado de tu propio carro. ¿Qué te indica esto?",
+        "options": [
+          "Está bien ajustado, porque el método de inclinarse debe mostrar tu puerta",
+          "Ya eliminaste por completo el punto ciego de ese lado",
+          "El asiento está muy adelante y primero hay que recorrerlo hacia atrás",
+          "Está muy cerrado y casi solo repite lo que muestra el retrovisor"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "With the BGE setting you should barely see your own car. A mirror full of your own door is wasted glass and leaves the lane beside you uncovered.",
+      "explanation_es": "Con el ajuste BGE apenas debes ver tu propio carro. Un espejo lleno de tu puerta es vidrio desperdiciado y deja sin cubrir el carril de al lado.",
+      "source": "Goodlane ch. 2.1 (BGE mirror method)"
+    },
+    {
+      "id": "M02-004",
+      "chapter": "2.1",
+      "en": {
+        "q": "With mirrors set by the BGE method, a car passing you on the left should appear in which order?",
+        "options": [
+          "Left side mirror, then rearview mirror, then your side vision",
+          "Your side vision first, then the rearview mirror, then the left side mirror",
+          "Rearview mirror, then left side mirror, then your side (peripheral) vision",
+          "Only in the left side mirror, the whole time it passes"
+        ]
+      },
+      "es": {
+        "q": "Con los espejos ajustados con el método BGE, ¿en qué orden debe aparecer un carro que te rebasa por la izquierda?",
+        "options": [
+          "Espejo lateral izquierdo, luego retrovisor, luego tu visión periférica",
+          "Primero tu visión periférica, luego el retrovisor, luego el espejo izquierdo",
+          "Espejo retrovisor, luego espejo lateral izquierdo, luego tu visión periférica",
+          "Solo en el espejo lateral izquierdo durante todo el rebase"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Properly set mirrors hand the passing car off from rearview to side mirror to peripheral vision with little gap. You still head-check because a small gap remains.",
+      "explanation_es": "Con los espejos bien ajustados, el carro pasa del retrovisor al espejo lateral y luego a tu visión periférica casi sin hueco. Aun así volteas la cabeza porque queda un pequeño punto ciego.",
+      "source": "Goodlane ch. 2.1 (BGE mirror method)"
+    },
+    {
+      "id": "M02-005",
+      "chapter": "2.1",
+      "en": {
+        "q": "Your friend wears the lap belt up across her stomach. Why is that dangerous in a crash?",
+        "options": [
+          "The belt is designed to unlatch automatically when it sits that high",
+          "It only matters in crashes where the front airbag does not deploy",
+          "The crash force lands on soft organs instead of the hipbones",
+          "It loosens the shoulder belt so much that it no longer works"
+        ]
+      },
+      "es": {
+        "q": "Tu amiga se pone el cinturón del regazo sobre el estómago. ¿Por qué es peligroso en un choque?",
+        "options": [
+          "El cinturón está hecho para desabrocharse solo si va tan arriba",
+          "Solo importa en choques donde no se activa la bolsa de aire delantera",
+          "La fuerza del choque cae sobre órganos blandos en vez de los huesos de la cadera",
+          "Afloja tanto el cinturón del hombro que ya no sirve"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The lap belt belongs low across the hipbones, which can take crash forces. Across the belly it can injure internal organs.",
+      "explanation_es": "El cinturón del regazo va bajo, sobre los huesos de la cadera, que aguantan la fuerza del choque. Sobre la panza puede lastimar órganos internos.",
+      "source": "Goodlane ch. 2.1; NHTSA seat belt guidance"
+    },
+    {
+      "id": "M02-006",
+      "chapter": "2.1",
+      "en": {
+        "q": "A passenger puts the shoulder belt behind his back because it rubs his neck. What is the right fix?",
+        "options": [
+          "Adjust the belt so it crosses his collarbone and the middle of his chest",
+          "Leave it behind his back, since the lap belt alone holds him in place",
+          "Have him tuck it under his arm so it stays off his neck",
+          "Let him unbuckle it until you reach the highway"
+        ]
+      },
+      "es": {
+        "q": "Un pasajero se pasa el cinturón del hombro por detrás de la espalda porque le roza el cuello. ¿Cuál es la solución correcta?",
+        "options": [
+          "Ajustar el cinturón para que cruce su clavícula y el centro del pecho",
+          "Dejarlo detrás de la espalda, porque el del regazo solo lo sostiene",
+          "Que se lo pase por debajo del brazo para que no le toque el cuello",
+          "Dejar que se lo quite hasta que lleguen a la carretera"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The shoulder belt must cross the collarbone and chest. Behind the back or under the arm it cannot hold the upper body in a crash.",
+      "explanation_es": "El cinturón del hombro debe cruzar la clavícula y el pecho. Detrás de la espalda o bajo el brazo no puede sostener el torso en un choque.",
+      "source": "Goodlane ch. 2.1"
+    },
+    {
+      "id": "M02-007",
+      "chapter": "2.1",
+      "en": {
+        "q": "Your head restraint is pushed all the way down to neck level. Why should you raise it?",
+        "options": [
+          "So you have something to rest your head on during long drives",
+          "Because a head restraint set low blocks the side airbags from opening",
+          "So the rear window is easier to see through in the mirror",
+          "So it catches the back of your head in a rear-end crash"
+        ]
+      },
+      "es": {
+        "q": "Tu reposacabezas está bajado hasta la altura del cuello. ¿Por qué debes subirlo?",
+        "options": [
+          "Para tener dónde recargar la cabeza en viajes largos",
+          "Porque un reposacabezas bajo impide que se abran las bolsas de aire laterales",
+          "Para ver mejor por el vidrio trasero en el espejo",
+          "Para que detenga la parte de atrás de tu cabeza en un choque por alcance"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Set the top of the head restraint at least level with the top of your ears and close to your head so it stops your head from snapping back.",
+      "explanation_es": "Pon la parte de arriba del reposacabezas al menos a la altura de la parte de arriba de tus orejas y cerca de la cabeza para que tu cabeza no se vaya hacia atrás de golpe.",
+      "source": "Goodlane ch. 2.1"
+    },
+    {
+      "id": "M02-008",
+      "chapter": "2.1",
+      "en": {
+        "q": "You are 17 and driving when a call comes through your car's Bluetooth. It is not an emergency. What does Texas law require?",
+        "options": [
+          "You may answer, because a hands-free call does not count as using a phone",
+          "You may answer, but only if you keep the call under one minute",
+          "Let it go; drivers under 18 may not use a wireless device, even hands-free",
+          "You may answer as long as you stay under the posted speed limit"
+        ]
+      },
+      "es": {
+        "q": "Tienes 17 años y vas manejando cuando entra una llamada por el Bluetooth del carro. No es una emergencia. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Puedes contestar, porque una llamada con manos libres no cuenta como usar el teléfono",
+          "Puedes contestar, pero solo si la llamada dura menos de un minuto",
+          "Dejarla pasar; los menores de 18 no pueden usar inalámbricos, ni con manos libres",
+          "Puedes contestar mientras vayas abajo del límite de velocidad"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Under §545.424, a person under 18 may not drive while using a wireless communication device, hands-free included, except in an emergency.",
+      "explanation_es": "Según el §545.424, una persona menor de 18 no puede manejar usando un dispositivo inalámbrico, ni siquiera con manos libres, salvo en una emergencia.",
+      "source": "Transp. Code §545.424; Texas Driver Handbook DL-7 ch. 1 (GDL)"
+    },
+    {
+      "id": "M02-009",
+      "chapter": "2.1",
+      "en": {
+        "q": "Why should you adjust the seat, mirrors, and climate controls before the car starts moving instead of on the way?",
+        "options": [
+          "Most cars lock those controls once the car starts moving forward",
+          "Adjusting them while moving takes your eyes and hands off driving",
+          "Setting them before you move is the only way the engine warms up correctly",
+          "Mirrors cannot be adjusted once the engine has been started"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué debes ajustar el asiento, los espejos y el clima antes de que el carro empiece a moverse y no en el camino?",
+        "options": [
+          "La mayoría de los carros bloquean esos controles al empezar a moverse",
+          "Ajustarlos en movimiento te quita la vista y las manos del manejo",
+          "Ajustarlos antes de moverte es la única forma de que el motor se caliente bien",
+          "Los espejos ya no se pueden ajustar después de prender el motor"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Every adjustment made in motion is a distraction. The 30-second setup while parked removes that risk.",
+      "explanation_es": "Cada ajuste en movimiento es una distracción. Los 30 segundos de preparación estacionado eliminan ese riesgo.",
+      "source": "Goodlane ch. 2.1; Texas Driver Handbook DL-7 ch. 14 (distractions)"
+    },
+    {
+      "id": "M02-010",
+      "chapter": "2.2",
+      "en": {
+        "q": "On I-20 you notice brake lights flash three cars ahead of you. The car directly in front has not braked yet. What is the best response?",
+        "options": [
+          "Ease off the gas now and get ready to brake",
+          "Keep your speed until the car directly ahead of you starts braking",
+          "Switch lanes right away so you are not stuck behind the slowdown",
+          "Honk to warn the drivers ahead that traffic is stopping"
+        ]
+      },
+      "es": {
+        "q": "En la I-20 ves que se prenden las luces de freno tres carros adelante. El carro que va justo enfrente de ti todavía no frena. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Soltar el acelerador ya y prepararte para frenar",
+          "Mantener la velocidad hasta que el carro de enfrente empiece a frenar",
+          "Cambiarte de carril de inmediato para no quedar atrapado en el frenón",
+          "Tocar el claxon para avisar a los de adelante que el tráfico se está parando"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Looking far ahead lets you start slowing early and smoothly instead of waiting and making a panic stop.",
+      "explanation_es": "Mirar lejos te permite empezar a bajar la velocidad temprano y con suavidad, en vez de esperar y frenar de pánico.",
+      "source": "Goodlane ch. 2.2 (Smith System: aim high)"
+    },
+    {
+      "id": "M02-011",
+      "chapter": "2.2",
+      "en": {
+        "q": "In city driving, looking about 12 to 15 seconds ahead means watching roughly how far down the street?",
+        "options": [
+          "About one car length",
+          "About one mile",
+          "Only the next driveway",
+          "About one city block"
+        ]
+      },
+      "es": {
+        "q": "Manejando en la ciudad, ¿a qué distancia en la calle equivale más o menos mirar unos 12 a 15 segundos adelante?",
+        "options": [
+          "Como el largo de un carro",
+          "Como una milla",
+          "Solo la siguiente entrada de cochera",
+          "Como una cuadra"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "At city speeds 12–15 seconds is about a block; at highway speeds it is about a quarter mile.",
+      "explanation_es": "A velocidades de ciudad, 12–15 segundos son como una cuadra; en carretera son como un cuarto de milla.",
+      "source": "Goodlane ch. 2.2"
+    },
+    {
+      "id": "M02-012",
+      "chapter": "2.2",
+      "en": {
+        "q": "You need to check your speed on the dashboard. Which technique is safest?",
+        "options": [
+          "One long, careful look so you only have to check it once",
+          "Look at the gauge while you keep the car straight by feel",
+          "A glance of about half a second, then eyes back down the road",
+          "Hold your eyes on the gauge until the needle settles completely"
+        ]
+      },
+      "es": {
+        "q": "Necesitas revisar tu velocidad en el tablero. ¿Qué técnica es la más segura?",
+        "options": [
+          "Una mirada larga y cuidadosa para revisarlo solo una vez",
+          "Mirar el indicador mientras mantienes el carro derecho al tanteo",
+          "Un vistazo de como medio segundo y luego la vista de regreso al camino",
+          "Mantener la vista en el indicador hasta que la aguja se quede quieta"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Short glances keep the time your eyes are off the road small. Long glances (2 seconds or more) sharply raise crash risk.",
+      "explanation_es": "Los vistazos cortos mantienen poco el tiempo con la vista fuera del camino. Las miradas largas (2 segundos o más) aumentan mucho el riesgo de choque.",
+      "source": "Goodlane ch. 2.2 (NHTSA glance research)"
+    },
+    {
+      "id": "M02-013",
+      "chapter": "2.2",
+      "en": {
+        "q": "Two drivers on I-35 hit the same sudden slowdown. Driver A brakes hard at the last second; Driver B eases off early and slows smoothly. What most likely explains the difference?",
+        "options": [
+          "Driver B's car has better brakes, so it can wait longer to slow down",
+          "Driver B was looking 12 to 15 seconds ahead and saw the slowdown early",
+          "Driver A was following the law by watching the car directly ahead",
+          "Driver B's car is smaller, so it naturally stops in a shorter distance"
+        ]
+      },
+      "es": {
+        "q": "Dos conductores en la I-35 se topan con el mismo frenón repentino. El conductor A frena fuerte en el último segundo; el conductor B suelta el acelerador temprano y frena con suavidad. ¿Qué explica más probablemente la diferencia?",
+        "options": [
+          "El carro del conductor B tiene mejores frenos y puede esperar más para frenar",
+          "El conductor B miraba 12 a 15 segundos adelante y vio el frenón a tiempo",
+          "El conductor A cumplía la ley al vigilar el carro de enfrente",
+          "El carro del conductor B es más chico y por eso frena en menos distancia"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Looking far ahead lets you see brake lights and slowdowns several cars up, so you can respond early and smoothly instead of reacting in a panic.",
+      "explanation_es": "Mirar lejos te deja ver luces de freno y frenones varios carros adelante, para responder temprano y con suavidad en vez de reaccionar con pánico.",
+      "source": "Goodlane ch. 2.2"
+    },
+    {
+      "id": "M02-014",
+      "chapter": "2.2",
+      "en": {
+        "q": "Besides looking far down the road, what should a good visual scan include?",
+        "options": [
+          "Quick checks of mirrors and roadsides, then eyes back ahead",
+          "A steady stare at one fixed point far down the road",
+          "Frequent looks at the speedometer to keep your speed exact",
+          "Watching the lane markings right beside the car to stay centered"
+        ]
+      },
+      "es": {
+        "q": "Además de mirar lejos en el camino, ¿qué debe incluir un buen escaneo visual?",
+        "options": [
+          "Vistazos rápidos a espejos y orillas, y luego la vista adelante",
+          "Una mirada fija en un solo punto lejos en el camino",
+          "Mirar seguido el velocímetro para llevar la velocidad exacta",
+          "Ver las líneas del carril junto al carro para ir centrado"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Aiming high is a moving scan, not a stare: far ahead most of the time, with brief checks of mirrors and the sides.",
+      "explanation_es": "Apuntar alto es un escaneo en movimiento, no una mirada fija: lejos la mayor parte del tiempo, con vistazos breves a espejos y lados.",
+      "source": "Goodlane ch. 2.2"
+    },
+    {
+      "id": "M02-015",
+      "chapter": "2.2",
+      "en": {
+        "q": "Far ahead on the highway you spot a stalled car on the right shoulder. Because you saw it early, what should you do?",
+        "options": [
+          "Wait until you are beside it, then decide whether to move over",
+          "Speed up so you spend less time passing next to it",
+          "Stop in your lane until the stalled car is moved",
+          "Check traffic and plan to move over or slow down early"
+        ]
+      },
+      "es": {
+        "q": "Lejos en la carretera ves un carro descompuesto en el acotamiento derecho. Como lo viste a tiempo, ¿qué debes hacer?",
+        "options": [
+          "Esperar a estar a un lado y entonces decidir si te cambias",
+          "Acelerar para pasar menos tiempo a su lado",
+          "Pararte en tu carril hasta que muevan el carro descompuesto",
+          "Revisar el tráfico y planear cambiarte o frenar desde antes"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Early detection gives you time to check traffic and make a calm lane change or slow down instead of a last-second move.",
+      "explanation_es": "Detectarlo temprano te da tiempo de revisar el tráfico y cambiarte de carril o frenar con calma, en vez de hacer un movimiento de último segundo.",
+      "source": "Goodlane ch. 2.2"
+    },
+    {
+      "id": "M02-016",
+      "chapter": "2.2",
+      "en": {
+        "q": "Driving through a neighborhood, you see a ball bounce into the street from between two parked cars. What should you expect?",
+        "options": [
+          "Nothing more, since the ball has already rolled into the street",
+          "The ball's owner will wait on the sidewalk until you pass",
+          "A child may follow it, so slow down and cover the brake",
+          "You should swerve around the ball without changing your speed"
+        ]
+      },
+      "es": {
+        "q": "Manejando por un vecindario, ves que una pelota rebota hacia la calle entre dos carros estacionados. ¿Qué debes esperar?",
+        "options": [
+          "Nada más, porque la pelota ya rodó a la calle",
+          "Que el dueño de la pelota esperará en la banqueta a que pases",
+          "Que un niño la siga, así que baja la velocidad y cubre el freno",
+          "Que debes esquivar la pelota sin cambiar tu velocidad"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A ball is a clue to a hidden hazard. Reading clues early is the point of scanning ahead.",
+      "explanation_es": "Una pelota es una pista de un peligro escondido. Leer las pistas a tiempo es el objetivo de mirar adelante.",
+      "source": "Goodlane ch. 2.2 (Smith System: get the big picture)"
+    },
+    {
+      "id": "M02-017",
+      "chapter": "2.2",
+      "en": {
+        "q": "Well ahead you see a yellow diamond-shaped sign showing a traffic signal symbol. What does it tell you?",
+        "options": [
+          "You must come to a complete stop at the sign itself",
+          "A traffic signal is ahead, so be ready to stop",
+          "A railroad crossing with flashing lights is ahead",
+          "The road you are on ends at the next intersection"
+        ]
+      },
+      "es": {
+        "q": "Mucho más adelante ves una señal amarilla en forma de rombo con el símbolo de un semáforo. ¿Qué te indica?",
+        "options": [
+          "Debes hacer alto total en la misma señal",
+          "Hay un semáforo adelante, así que prepárate para parar",
+          "Hay un cruce de tren con luces intermitentes adelante",
+          "El camino en el que vas termina en la siguiente intersección"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Yellow diamond signs warn of conditions ahead. Seeing them early is part of looking ahead.",
+      "explanation_es": "Las señales amarillas en forma de rombo avisan de condiciones más adelante. Verlas a tiempo es parte de mirar adelante.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (warning signs)"
+    },
+    {
+      "id": "M02-018",
+      "chapter": "2.2",
+      "en": {
+        "q": "On a long, straight highway drive, you notice you have been staring at one spot and feel drowsy and zoned out. What is the best response?",
+        "options": [
+          "Keep your eyes moving, and stop somewhere safe to rest if it continues",
+          "Turn up the radio and open the window so you can keep going",
+          "Speed up a little so you finish the trip before you get more tired",
+          "Turn on cruise control so you can relax your legs and stay awake"
+        ]
+      },
+      "es": {
+        "q": "En un viaje largo y recto por carretera, te das cuenta de que llevas rato mirando un solo punto y te sientes con sueño y como ido. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Mover la vista seguido y, si sigue, parar en un lugar seguro a descansar",
+          "Subirle al radio y abrir la ventana para poder seguir",
+          "Acelerar un poco para terminar el viaje antes de cansarte más",
+          "Poner el control de crucero para relajar las piernas y no dormirte"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "This is highway hypnosis. Keep your eyes moving and stop at least every two hours or 100 miles; rest if you are drowsy.",
+      "explanation_es": "Esto es la hipnosis de carretera. Mantén la vista en movimiento y para al menos cada dos horas o 100 millas; descansa si tienes sueño.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (highway driving)"
+    },
+    {
+      "id": "M02-019",
+      "chapter": "2.3",
+      "en": {
+        "q": "You signal right and check your mirrors, and they look clear. What comes next, before you move over?",
+        "options": [
+          "Start moving over, since the mirrors already show the lane is clear",
+          "Turn the signal off so drivers are not confused",
+          "Tap the brakes to warn the drivers behind you",
+          "Look over your right shoulder at the blind spot"
+        ]
+      },
+      "es": {
+        "q": "Pones la direccional a la derecha y revisas tus espejos, y se ven despejados. ¿Qué sigue antes de cambiarte?",
+        "options": [
+          "Empezar a cambiarte, porque los espejos ya muestran el carril libre",
+          "Apagar la direccional para no confundir a los demás",
+          "Tocar los frenos para avisar a los de atrás",
+          "Voltear por encima del hombro derecho al punto ciego"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Signal, Mirror, Over-the-shoulder, Go. Mirrors leave a blind spot only a head check can see.",
+      "explanation_es": "Direccional, Espejo, Por encima del hombro, Avanza. Los espejos dejan un punto ciego que solo se ve volteando la cabeza.",
+      "source": "Goodlane ch. 2.3 (SMOG)"
+    },
+    {
+      "id": "M02-020",
+      "chapter": "2.3",
+      "en": {
+        "q": "You are about to move right. Your mirror looked clear, but your shoulder check shows the front of a car beside your rear door. What should you do?",
+        "options": [
+          "Speed up so you can merge in front of it before it gets closer",
+          "Move over slowly so the other driver notices your signal and yields",
+          "Stay in your lane, let it go by, then check again",
+          "Brake hard so it passes you faster"
+        ]
+      },
+      "es": {
+        "q": "Estás por cambiarte a la derecha. El espejo se veía libre, pero al voltear ves el frente de un carro junto a tu puerta trasera. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para meterte delante de él antes de que se acerque más",
+          "Cambiarte despacio para que el otro conductor vea tu direccional y te ceda el paso",
+          "Quedarte en tu carril, dejar que pase y revisar otra vez",
+          "Frenar fuerte para que te pase más rápido"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A signal does not give you the lane. Wait until the space is actually clear, then run the check again.",
+      "explanation_es": "La direccional no te da el carril. Espera a que el espacio de verdad esté libre y vuelve a revisar.",
+      "source": "Goodlane ch. 2.3"
+    },
+    {
+      "id": "M02-021",
+      "chapter": "2.3",
+      "en": {
+        "q": "Under Texas law, when must you use your turn signal?",
+        "options": [
+          "Only when turning at an intersection with other traffic present",
+          "To turn, change lanes, or pull away from a parked position",
+          "Only when another vehicle is close behind you",
+          "Only on highways and freeways"
+        ]
+      },
+      "es": {
+        "q": "Según la ley de Texas, ¿cuándo debes usar la direccional?",
+        "options": [
+          "Solo al dar vuelta en una intersección cuando hay más tráfico",
+          "Para dar vuelta, cambiar de carril o arrancar desde estacionado",
+          "Solo cuando otro vehículo viene cerca detrás de ti",
+          "Solo en carreteras y autopistas"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "§545.104 requires a signal to indicate an intention to turn, change lanes, or start from a parked position.",
+      "explanation_es": "El §545.104 exige usar la direccional para indicar que vas a dar vuelta, cambiar de carril o arrancar desde estacionado.",
+      "source": "Transp. Code §545.104; Texas Driver Handbook DL-7 ch. 6"
+    },
+    {
+      "id": "M02-022",
+      "chapter": "2.3",
+      "en": {
+        "q": "On a road with three lanes going your way, you are in the right lane and a car in the left lane starts moving into the center lane at the same moment you do. Who must yield?",
+        "options": [
+          "You, because traffic entering from the right yields to traffic from the left",
+          "The car on the left, because you turned on your signal first",
+          "Whichever of the two cars is traveling more slowly",
+          "Neither; both cars may move into the lane together"
+        ]
+      },
+      "es": {
+        "q": "En un camino con tres carriles en tu dirección, vas en el carril derecho y un carro en el carril izquierdo empieza a pasarse al carril del centro al mismo tiempo que tú. ¿Quién debe ceder el paso?",
+        "options": [
+          "Tú, porque quien entra desde la derecha cede al que entra desde la izquierda",
+          "El carro de la izquierda, porque tú pusiste la direccional primero",
+          "El que de los dos vaya más despacio",
+          "Ninguno; los dos pueden entrar al carril juntos"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas rule: on a road of three or more same-direction lanes, a vehicle entering a lane from the right yields to a vehicle entering the same lane from the left.",
+      "explanation_es": "Regla de Texas: en un camino de tres o más carriles en la misma dirección, el vehículo que entra a un carril desde la derecha cede el paso al que entra al mismo carril desde la izquierda.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (driving on multiple-lane roads)"
+    },
+    {
+      "id": "M02-023",
+      "chapter": "2.3",
+      "en": {
+        "q": "Two lanes going the same direction are separated by a broken (dashed) white line. What does that line mean?",
+        "options": [
+          "Lane changes are not allowed",
+          "The lanes carry traffic in opposite directions",
+          "The lane on the right is about to end",
+          "You may change lanes when it is safe"
+        ]
+      },
+      "es": {
+        "q": "Dos carriles que van en la misma dirección están separados por una línea blanca discontinua (punteada). ¿Qué significa?",
+        "options": [
+          "Que no se permite cambiar de carril",
+          "Que los carriles llevan tráfico en direcciones opuestas",
+          "Que el carril derecho está por terminarse",
+          "Que puedes cambiarte de carril cuando sea seguro"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "White lines separate lanes moving the same way; a broken white line permits lane changes when it is safe.",
+      "explanation_es": "Las líneas blancas separan carriles en la misma dirección; una línea blanca discontinua permite cambiarte cuando es seguro.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (pavement markings)"
+    },
+    {
+      "id": "M02-024",
+      "chapter": "2.3",
+      "en": {
+        "q": "On a multi-lane highway, where should you avoid driving for long periods?",
+        "options": [
+          "Directly behind another car, keeping a four-second gap",
+          "In the right lane, driving at the posted speed limit",
+          "Beside and slightly behind another vehicle, in its blind spot",
+          "In the center lane, with no other vehicles near you"
+        ]
+      },
+      "es": {
+        "q": "En una carretera de varios carriles, ¿dónde debes evitar manejar por mucho tiempo?",
+        "options": [
+          "Justo detrás de otro carro, con cuatro segundos de distancia",
+          "En el carril derecho, al límite de velocidad",
+          "Al lado y un poco detrás de otro vehículo, en su punto ciego",
+          "En el carril del centro, sin otros vehículos cerca"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Staying in another driver's blind spot means they may change lanes into you. Drop back or pass.",
+      "explanation_es": "Quedarte en el punto ciego de otro conductor significa que se te puede cerrar al cambiarse de carril. Quédate atrás o rebásalo.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (highway safety tips)"
+    },
+    {
+      "id": "M02-025",
+      "chapter": "2.3",
+      "en": {
+        "q": "You need to move two lanes to the right to reach an exit. What is the safe way to do it?",
+        "options": [
+          "Both lanes in one smooth diagonal move to limit your time in traffic",
+          "One lane at a time, repeating all your checks for each lane",
+          "Check only the far lane, since that is the lane you are heading to",
+          "Brake first so the cars behind you make room for the move"
+        ]
+      },
+      "es": {
+        "q": "Necesitas cambiarte dos carriles a la derecha para llegar a una salida. ¿Cuál es la forma segura de hacerlo?",
+        "options": [
+          "Los dos carriles en un solo movimiento diagonal para estar menos tiempo en el tráfico",
+          "Un carril a la vez, repitiendo todas tus revisiones en cada uno",
+          "Revisar solo el carril de más lejos, porque a ese vas",
+          "Frenar primero para que los de atrás te hagan espacio"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Each lane is a separate lane change. A car could enter the second lane while you cross the first.",
+      "explanation_es": "Cada carril es un cambio aparte. Un carro puede entrar al segundo carril mientras cruzas el primero.",
+      "source": "Goodlane ch. 2.3"
+    },
+    {
+      "id": "M02-026",
+      "chapter": "2.3",
+      "en": {
+        "q": "Motorcycles are especially easy to miss when you change lanes. Why?",
+        "options": [
+          "A motorcycle can fit entirely in a blind spot and is easy to miss in a mirror",
+          "Motorcycle headlights do not reflect in side mirrors during the day",
+          "Motorcycles are required to ride in the blind spots of cars",
+          "Motorcycles always travel faster than the cars around them"
+        ]
+      },
+      "es": {
+        "q": "Las motocicletas son especialmente fáciles de perder de vista cuando te cambias de carril. ¿Por qué?",
+        "options": [
+          "Una moto cabe completa en un punto ciego y se pierde fácil en el espejo",
+          "Los faros de las motos no se reflejan en los espejos laterales de día",
+          "Las motos están obligadas a ir en los puntos ciegos de los carros",
+          "Las motos siempre van más rápido que los carros a su alrededor"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The handbook warns that motorcyclists are often hidden in blind spots or missed in a quick look because of their size.",
+      "explanation_es": "El manual advierte que los motociclistas a menudo quedan ocultos en los puntos ciegos o se pasan por alto en un vistazo rápido por su tamaño.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (share the road with motorcycles)"
+    },
+    {
+      "id": "M02-027",
+      "chapter": "2.3",
+      "en": {
+        "q": "What is the best way to control your speed during a lane change on a busy road?",
+        "options": [
+          "Slow down noticeably while moving over so you have more time",
+          "Speed up sharply so you clear the lane change quickly",
+          "Brake lightly, then accelerate once you are across the line",
+          "Hold a steady speed that matches the lane you are entering"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es la mejor forma de controlar tu velocidad al cambiar de carril en un camino con mucho tráfico?",
+        "options": [
+          "Bajar bastante la velocidad mientras te cambias para tener más tiempo",
+          "Acelerar de golpe para terminar el cambio rápido",
+          "Frenar un poco y acelerar ya que cruzaste la línea",
+          "Mantener una velocidad constante igual al carril al que entras"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Slowing while you move over invites a rear-end crash; a sudden burst of speed reduces your control. Match the new lane's flow smoothly.",
+      "explanation_es": "Frenar mientras te cambias invita a que te peguen por detrás; acelerar de golpe reduce tu control. Iguala con suavidad el flujo del nuevo carril.",
+      "source": "Goodlane ch. 2.3"
+    },
+    {
+      "id": "M02-028",
+      "chapter": "2.3",
+      "en": {
+        "q": "You have just finished changing lanes. What should you do right away?",
+        "options": [
+          "Leave the signal on for a while so others know you just moved",
+          "Check the blind spot on the opposite side and move back over",
+          "Make sure your signal is off and match the new lane's speed",
+          "Brake to open a bigger gap in front of you right away"
+        ]
+      },
+      "es": {
+        "q": "Acabas de terminar un cambio de carril. ¿Qué debes hacer de inmediato?",
+        "options": [
+          "Dejar la direccional prendida un rato para que sepan que te cambiaste",
+          "Revisar el punto ciego del otro lado y regresarte",
+          "Asegurarte de que la direccional esté apagada e igualar la velocidad del carril",
+          "Frenar para abrir más espacio adelante de inmediato"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A signal left blinking tells other drivers you are about to move again, which can cause them to make wrong decisions.",
+      "explanation_es": "Una direccional que se queda prendida les dice a los demás que te vas a mover otra vez, y eso los puede hacer tomar malas decisiones.",
+      "source": "Goodlane ch. 2.3; Texas Driver Handbook DL-7 ch. 6"
+    },
+    {
+      "id": "M02-029",
+      "chapter": "2.5",
+      "en": {
+        "q": "Under Texas law, who riding in a passenger car must wear a safety belt?",
+        "options": [
+          "Only the driver and the front-seat passenger",
+          "The driver and every passenger, in every seat",
+          "Only passengers under 17",
+          "Only people riding on a highway"
+        ]
+      },
+      "es": {
+        "q": "En Texas, ¿quién tiene que usar cinturón de seguridad al viajar en un carro de pasajeros?",
+        "options": [
+          "Solo el conductor y el pasajero de adelante",
+          "El conductor y todos los pasajeros, en cualquier asiento",
+          "Solo los pasajeros menores de 17 años",
+          "Solo quienes van en carretera"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas requires the driver and all passengers, regardless of age or seat, to be secured by a safety belt (or a child safety seat when required).",
+      "explanation_es": "Texas exige que el conductor y todos los pasajeros, sin importar la edad ni el asiento, usen cinturón de seguridad (o asiento infantil cuando se requiere).",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (safety belts); Transp. Code §545.413"
+    },
+    {
+      "id": "M02-030",
+      "chapter": "2.5",
+      "en": {
+        "q": "Your 16- and 17-year-old friends want to ride in the open bed of your pickup to the lake. What does Texas law say?",
+        "options": [
+          "They may not; riders under 18 are barred from open pickup beds, with narrow exceptions",
+          "It's legal as long as you keep your speed under 35 mph the whole way",
+          "It's legal if they stay seated and hold on to the sides of the bed",
+          "It's legal on county roads, but not on state highways"
+        ]
+      },
+      "es": {
+        "q": "Tus amigos de 16 y 17 años quieren ir en la caja descubierta de tu pickup al lago. ¿Qué dice la ley de Texas?",
+        "options": [
+          "No pueden; los menores de 18 no pueden ir en la caja descubierta, salvo pocas excepciones",
+          "Es legal siempre que vayas a menos de 35 mph todo el camino",
+          "Es legal si van sentados y agarrados de los lados de la caja",
+          "Es legal en caminos del condado, pero no en carreteras estatales"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "§545.414 bars anyone under 18 from riding in the open bed of a pickup or flatbed trailer, with only narrow exceptions. Nothing in the bed protects them in a crash.",
+      "explanation_es": "El §545.414 prohíbe que los menores de 18 viajen en la caja descubierta de una pickup o en una plataforma, con pocas excepciones. Nada los protege ahí en un choque.",
+      "source": "Transp. Code §545.414; Goodlane ch. 2.5"
+    },
+    {
+      "id": "M02-031",
+      "chapter": "2.5",
+      "en": {
+        "q": "Your 7-year-old cousin, who is 4 feet 2 inches tall, says she is too big for a booster. Before you drive, what does Texas law require for her?",
+        "options": [
+          "Only the adult seat belt, because she is older than six",
+          "Nothing extra, as long as she rides in the back seat",
+          "A booster seat, but only when you drive on a highway",
+          "A child safety seat system, such as a booster seat"
+        ]
+      },
+      "es": {
+        "q": "Tu prima de 7 años, que mide 4 pies 2 pulgadas, dice que ya está muy grande para el elevador. Antes de manejar, ¿qué exige la ley de Texas para ella?",
+        "options": [
+          "Solo el cinturón de adulto, porque ya tiene más de seis años",
+          "Nada extra, mientras vaya en el asiento de atrás",
+          "Un elevador, pero solo cuando manejes en carretera",
+          "Un sistema de asiento de seguridad infantil, como un elevador"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A child younger than 8 must ride in a child safety seat system unless taller than 4 feet 9 inches. A booster counts.",
+      "explanation_es": "Un niño menor de 8 años debe ir en un sistema de asiento de seguridad infantil a menos que mida más de 4 pies 9 pulgadas. El elevador cuenta.",
+      "source": "Transp. Code §545.412"
+    },
+    {
+      "id": "M02-032",
+      "chapter": "2.5",
+      "en": {
+        "q": "Under Texas law, leaving a child younger than 7 alone in a vehicle (with no one 14 or older inside) becomes an offense after how long?",
+        "options": [
+          "1 minute",
+          "5 minutes",
+          "15 minutes",
+          "30 minutes"
+        ]
+      },
+      "es": {
+        "q": "Según la ley de Texas, ¿después de cuánto tiempo se vuelve delito dejar a un niño menor de 7 años solo en un vehículo (sin nadie de 14 años o más adentro)?",
+        "options": [
+          "1 minuto",
+          "5 minutos",
+          "15 minutos",
+          "30 minutos"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Penal Code §22.10 makes it an offense to knowingly leave a child under 7 in a vehicle for more than five minutes without someone 14 or older. Safer still: never leave a child at all.",
+      "explanation_es": "El Código Penal §22.10 hace delito dejar a sabiendas a un niño menor de 7 años en un vehículo por más de cinco minutos sin alguien de 14 años o más. Lo más seguro: nunca dejarlo.",
+      "source": "Texas Penal Code §22.10"
+    },
+    {
+      "id": "M02-033",
+      "chapter": "2.5",
+      "en": {
+        "q": "You are giving your 10-year-old neighbor a ride. Where is the safest place for him to sit?",
+        "options": [
+          "In the front seat, so you can keep an eye on him",
+          "In the front seat with the seat pushed all the way back",
+          "In the back seat, buckled in",
+          "Anywhere, as long as the airbags are on"
+        ]
+      },
+      "es": {
+        "q": "Vas a llevar a tu vecino de 10 años. ¿Dónde es más seguro que vaya sentado?",
+        "options": [
+          "En el asiento de adelante, para tenerlo a la vista",
+          "Adelante, con el asiento hasta atrás",
+          "En el asiento trasero, con el cinturón puesto",
+          "En cualquier lugar, mientras las bolsas de aire estén activadas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Children 12 and under are safest in the back seat, away from front airbags designed for adults.",
+      "explanation_es": "Los niños de 12 años o menos van más seguros en el asiento trasero, lejos de las bolsas de aire delanteras diseñadas para adultos.",
+      "source": "Goodlane ch. 2.5; NHTSA"
+    },
+    {
+      "id": "M02-034",
+      "chapter": "2.5",
+      "en": {
+        "q": "Your friend wants to recline the passenger seat almost flat to nap on a road trip. Why is that a bad idea while the car is moving?",
+        "options": [
+          "A reclined seat blocks the rearview mirror, which is illegal while driving",
+          "In a crash she can slide under the belt",
+          "Reclining the seat turns off the passenger airbag automatically",
+          "It is only a problem at night, when drivers are tired"
+        ]
+      },
+      "es": {
+        "q": "Tu amiga quiere reclinar el asiento del pasajero casi acostado para dormir en un viaje. ¿Por qué es mala idea mientras el carro va en movimiento?",
+        "options": [
+          "Un asiento reclinado tapa el espejo retrovisor, y eso es ilegal al manejar",
+          "En un choque se puede deslizar por debajo del cinturón",
+          "Reclinar el asiento apaga automáticamente la bolsa de aire del pasajero",
+          "Solo es problema de noche, cuando los conductores van cansados"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Belts are designed for an upright seat. Reclined far back, a rider can slip under the lap belt in a crash.",
+      "explanation_es": "Los cinturones están diseñados para un asiento derecho. Muy reclinado, el pasajero se puede deslizar bajo el cinturón en un choque.",
+      "source": "Goodlane ch. 2.5"
+    },
+    {
+      "id": "M02-035",
+      "chapter": "2.5",
+      "en": {
+        "q": "Why should you secure a heavy backpack or water bottle before driving instead of leaving it loose on the seat?",
+        "options": [
+          "In a sudden stop, a loose object keeps moving and can hit someone",
+          "Loose objects on a seat can set off the seat-belt warning chime",
+          "Texas law requires all cargo to ride in the trunk",
+          "Loose objects shift the car's weight and make it use more fuel"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué debes asegurar una mochila pesada o una botella de agua antes de manejar, en vez de dejarla suelta en el asiento?",
+        "options": [
+          "En un frenón, un objeto suelto sigue moviéndose y puede golpear a alguien",
+          "Los objetos sueltos en un asiento pueden activar el aviso del cinturón",
+          "La ley de Texas exige que toda la carga vaya en la cajuela",
+          "Los objetos sueltos cambian el peso del carro y gastan más gasolina"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Anything unsecured becomes a projectile in a sudden stop. Stow it before the car moves.",
+      "explanation_es": "Todo lo que va suelto se convierte en proyectil en un frenón. Guárdalo antes de que el carro se mueva.",
+      "source": "Goodlane ch. 2.5"
+    }
+  ]
+}

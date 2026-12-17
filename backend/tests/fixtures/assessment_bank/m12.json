@@ -1,0 +1,767 @@
+{
+ "module": 12,
+ "title_en": "Fixture module 12",
+ "title_es": "Módulo de prueba 12",
+ "questions": [
+  {
+   "id": "FX12-001",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 1?",
+    "options": [
+     "M12 Q1 option A",
+     "M12 Q1 option B",
+     "M12 Q1 option C",
+     "M12 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 12?",
+    "options": [
+     "M12 P1 opción A",
+     "M12 P1 opción B",
+     "M12 P1 opción C",
+     "M12 P1 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-1.",
+   "explanation_es": "Explicación de prueba 12-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-002",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 2?",
+    "options": [
+     "M12 Q2 option A",
+     "M12 Q2 option B",
+     "M12 Q2 option C",
+     "M12 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 12?",
+    "options": [
+     "M12 P2 opción A",
+     "M12 P2 opción B",
+     "M12 P2 opción C",
+     "M12 P2 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 12-2.",
+   "explanation_es": "Explicación de prueba 12-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-003",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 3?",
+    "options": [
+     "M12 Q3 option A",
+     "M12 Q3 option B",
+     "M12 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 12?",
+    "options": [
+     "M12 P3 opción A",
+     "M12 P3 opción B",
+     "M12 P3 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-3.",
+   "explanation_es": "Explicación de prueba 12-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-004",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 4?",
+    "options": [
+     "M12 Q4 option A",
+     "M12 Q4 option B",
+     "M12 Q4 option C",
+     "M12 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 12?",
+    "options": [
+     "M12 P4 opción A",
+     "M12 P4 opción B",
+     "M12 P4 opción C",
+     "M12 P4 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-4.",
+   "explanation_es": "Explicación de prueba 12-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-005",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 5?",
+    "options": [
+     "M12 Q5 option A",
+     "M12 Q5 option B",
+     "M12 Q5 option C",
+     "M12 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 12?",
+    "options": [
+     "M12 P5 opción A",
+     "M12 P5 opción B",
+     "M12 P5 opción C",
+     "M12 P5 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-5.",
+   "explanation_es": "Explicación de prueba 12-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-006",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 6?",
+    "options": [
+     "M12 Q6 option A",
+     "M12 Q6 option B",
+     "M12 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 12?",
+    "options": [
+     "M12 P6 opción A",
+     "M12 P6 opción B",
+     "M12 P6 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-6.",
+   "explanation_es": "Explicación de prueba 12-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-007",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 7?",
+    "options": [
+     "M12 Q7 option A",
+     "M12 Q7 option B",
+     "M12 Q7 option C",
+     "M12 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 12?",
+    "options": [
+     "M12 P7 opción A",
+     "M12 P7 opción B",
+     "M12 P7 opción C",
+     "M12 P7 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 12-7.",
+   "explanation_es": "Explicación de prueba 12-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-008",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 8?",
+    "options": [
+     "M12 Q8 option A",
+     "M12 Q8 option B",
+     "M12 Q8 option C",
+     "M12 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 12?",
+    "options": [
+     "M12 P8 opción A",
+     "M12 P8 opción B",
+     "M12 P8 opción C",
+     "M12 P8 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-8.",
+   "explanation_es": "Explicación de prueba 12-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-009",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 9?",
+    "options": [
+     "M12 Q9 option A",
+     "M12 Q9 option B",
+     "M12 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 12?",
+    "options": [
+     "M12 P9 opción A",
+     "M12 P9 opción B",
+     "M12 P9 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-9.",
+   "explanation_es": "Explicación de prueba 12-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-010",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 10?",
+    "options": [
+     "M12 Q10 option A",
+     "M12 Q10 option B",
+     "M12 Q10 option C",
+     "M12 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 12?",
+    "options": [
+     "M12 P10 opción A",
+     "M12 P10 opción B",
+     "M12 P10 opción C",
+     "M12 P10 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 12-10.",
+   "explanation_es": "Explicación de prueba 12-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-011",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 11?",
+    "options": [
+     "M12 Q11 option A",
+     "M12 Q11 option B",
+     "M12 Q11 option C",
+     "M12 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 12?",
+    "options": [
+     "M12 P11 opción A",
+     "M12 P11 opción B",
+     "M12 P11 opción C",
+     "M12 P11 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 12-11.",
+   "explanation_es": "Explicación de prueba 12-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-012",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 12?",
+    "options": [
+     "M12 Q12 option A",
+     "M12 Q12 option B",
+     "M12 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 12?",
+    "options": [
+     "M12 P12 opción A",
+     "M12 P12 opción B",
+     "M12 P12 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-12.",
+   "explanation_es": "Explicación de prueba 12-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-013",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 13?",
+    "options": [
+     "M12 Q13 option A",
+     "M12 Q13 option B",
+     "M12 Q13 option C",
+     "M12 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 12?",
+    "options": [
+     "M12 P13 opción A",
+     "M12 P13 opción B",
+     "M12 P13 opción C",
+     "M12 P13 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-13.",
+   "explanation_es": "Explicación de prueba 12-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-014",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 14?",
+    "options": [
+     "M12 Q14 option A",
+     "M12 Q14 option B",
+     "M12 Q14 option C",
+     "M12 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 12?",
+    "options": [
+     "M12 P14 opción A",
+     "M12 P14 opción B",
+     "M12 P14 opción C",
+     "M12 P14 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 12-14.",
+   "explanation_es": "Explicación de prueba 12-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-015",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 15?",
+    "options": [
+     "M12 Q15 option A",
+     "M12 Q15 option B",
+     "M12 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 12?",
+    "options": [
+     "M12 P15 opción A",
+     "M12 P15 opción B",
+     "M12 P15 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-15.",
+   "explanation_es": "Explicación de prueba 12-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-016",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 16?",
+    "options": [
+     "M12 Q16 option A",
+     "M12 Q16 option B",
+     "M12 Q16 option C",
+     "M12 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 12?",
+    "options": [
+     "M12 P16 opción A",
+     "M12 P16 opción B",
+     "M12 P16 opción C",
+     "M12 P16 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-16.",
+   "explanation_es": "Explicación de prueba 12-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-017",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 17?",
+    "options": [
+     "M12 Q17 option A",
+     "M12 Q17 option B",
+     "M12 Q17 option C",
+     "M12 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 12?",
+    "options": [
+     "M12 P17 opción A",
+     "M12 P17 opción B",
+     "M12 P17 opción C",
+     "M12 P17 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-17.",
+   "explanation_es": "Explicación de prueba 12-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-018",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 18?",
+    "options": [
+     "M12 Q18 option A",
+     "M12 Q18 option B",
+     "M12 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 12?",
+    "options": [
+     "M12 P18 opción A",
+     "M12 P18 opción B",
+     "M12 P18 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-18.",
+   "explanation_es": "Explicación de prueba 12-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-019",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 19?",
+    "options": [
+     "M12 Q19 option A",
+     "M12 Q19 option B",
+     "M12 Q19 option C",
+     "M12 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 12?",
+    "options": [
+     "M12 P19 opción A",
+     "M12 P19 opción B",
+     "M12 P19 opción C",
+     "M12 P19 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 12-19.",
+   "explanation_es": "Explicación de prueba 12-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-020",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 20?",
+    "options": [
+     "M12 Q20 option A",
+     "M12 Q20 option B",
+     "M12 Q20 option C",
+     "M12 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 12?",
+    "options": [
+     "M12 P20 opción A",
+     "M12 P20 opción B",
+     "M12 P20 opción C",
+     "M12 P20 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-20.",
+   "explanation_es": "Explicación de prueba 12-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-021",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 21?",
+    "options": [
+     "M12 Q21 option A",
+     "M12 Q21 option B",
+     "M12 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 12?",
+    "options": [
+     "M12 P21 opción A",
+     "M12 P21 opción B",
+     "M12 P21 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-21.",
+   "explanation_es": "Explicación de prueba 12-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-022",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 22?",
+    "options": [
+     "M12 Q22 option A",
+     "M12 Q22 option B",
+     "M12 Q22 option C",
+     "M12 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 12?",
+    "options": [
+     "M12 P22 opción A",
+     "M12 P22 opción B",
+     "M12 P22 opción C",
+     "M12 P22 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 12-22.",
+   "explanation_es": "Explicación de prueba 12-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-023",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 23?",
+    "options": [
+     "M12 Q23 option A",
+     "M12 Q23 option B",
+     "M12 Q23 option C",
+     "M12 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 12?",
+    "options": [
+     "M12 P23 opción A",
+     "M12 P23 opción B",
+     "M12 P23 opción C",
+     "M12 P23 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 12-23.",
+   "explanation_es": "Explicación de prueba 12-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-024",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 24?",
+    "options": [
+     "M12 Q24 option A",
+     "M12 Q24 option B",
+     "M12 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 12?",
+    "options": [
+     "M12 P24 opción A",
+     "M12 P24 opción B",
+     "M12 P24 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-24.",
+   "explanation_es": "Explicación de prueba 12-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-025",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 25?",
+    "options": [
+     "M12 Q25 option A",
+     "M12 Q25 option B",
+     "M12 Q25 option C",
+     "M12 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 12?",
+    "options": [
+     "M12 P25 opción A",
+     "M12 P25 opción B",
+     "M12 P25 opción C",
+     "M12 P25 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-25.",
+   "explanation_es": "Explicación de prueba 12-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-026",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 26?",
+    "options": [
+     "M12 Q26 option A",
+     "M12 Q26 option B",
+     "M12 Q26 option C",
+     "M12 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 12?",
+    "options": [
+     "M12 P26 opción A",
+     "M12 P26 opción B",
+     "M12 P26 opción C",
+     "M12 P26 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 12-26.",
+   "explanation_es": "Explicación de prueba 12-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-027",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 27?",
+    "options": [
+     "M12 Q27 option A",
+     "M12 Q27 option B",
+     "M12 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 12?",
+    "options": [
+     "M12 P27 opción A",
+     "M12 P27 opción B",
+     "M12 P27 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-27.",
+   "explanation_es": "Explicación de prueba 12-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-028",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 28?",
+    "options": [
+     "M12 Q28 option A",
+     "M12 Q28 option B",
+     "M12 Q28 option C",
+     "M12 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 12?",
+    "options": [
+     "M12 P28 opción A",
+     "M12 P28 opción B",
+     "M12 P28 opción C",
+     "M12 P28 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-28.",
+   "explanation_es": "Explicación de prueba 12-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-029",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 29?",
+    "options": [
+     "M12 Q29 option A",
+     "M12 Q29 option B",
+     "M12 Q29 option C",
+     "M12 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 12?",
+    "options": [
+     "M12 P29 opción A",
+     "M12 P29 opción B",
+     "M12 P29 opción C",
+     "M12 P29 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 12-29.",
+   "explanation_es": "Explicación de prueba 12-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX12-030",
+   "chapter": "12.1",
+   "en": {
+    "q": "Fixture module 12 question 30?",
+    "options": [
+     "M12 Q30 option A",
+     "M12 Q30 option B",
+     "M12 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 12?",
+    "options": [
+     "M12 P30 opción A",
+     "M12 P30 opción B",
+     "M12 P30 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 12-30.",
+   "explanation_es": "Explicación de prueba 12-30.",
+   "source": "test fixture"
+  }
+ ]
+}

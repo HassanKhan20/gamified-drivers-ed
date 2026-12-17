@@ -1,0 +1,943 @@
+{
+  "module": 6,
+  "title_en": "Hazardous Conditions",
+  "title_es": "Condiciones peligrosas",
+  "questions": [
+    {
+      "id": "M06-001",
+      "chapter": "6.1",
+      "en": {
+        "q": "After a storm, you reach a low-water crossing where water is flowing across the road. It looks only a few inches deep. What should you do?",
+        "options": [
+          "Turn around and find another route",
+          "Drive through slowly in a low gear to keep the engine running",
+          "Speed up so your momentum carries you across quickly",
+          "Follow the pickup ahead of you, since it made it across"
+        ]
+      },
+      "es": {
+        "q": "Después de una tormenta llegas a un vado donde el agua corre sobre el camino. Parece de solo unas pulgadas. ¿Qué debes hacer?",
+        "options": [
+          "Dar la vuelta y buscar otra ruta",
+          "Cruzar despacio en una velocidad baja para que no se apague el motor",
+          "Acelerar para que el impulso te lleve al otro lado rápido",
+          "Seguir a la pickup de adelante, porque ella sí pasó"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Water depth and road damage are hard to judge, and moving water can sweep vehicles away. Turn Around Don't Drown.",
+      "explanation_es": "Es difícil calcular la profundidad del agua y el daño del camino, y el agua en movimiento puede arrastrar vehículos. Da la vuelta, no te ahogues.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (floods); National Weather Service 'Turn Around Don't Drown'"
+    },
+    {
+      "id": "M06-002",
+      "chapter": "6.1",
+      "en": {
+        "q": "According to the Texas Driver Handbook, how much rushing water can carry away pickups, SUVs, and most other vehicles?",
+        "options": [
+          "About 6 inches",
+          "About 1 foot",
+          "About 2 feet",
+          "About 4 feet"
+        ]
+      },
+      "es": {
+        "q": "Según el Manual del Conductor de Texas, ¿cuánta agua corriendo puede arrastrar camionetas, SUV y la mayoría de los vehículos?",
+        "options": [
+          "Como 6 pulgadas",
+          "Como 1 pie",
+          "Como 2 pies",
+          "Como 4 pies"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Six inches reaches the bottom of most cars, twelve inches can float many cars, and two feet of rushing water can carry away most vehicles.",
+      "explanation_es": "Seis pulgadas llegan al piso de la mayoría de los carros, doce pulgadas pueden hacer flotar muchos carros y dos pies de agua corriendo pueden arrastrar a la mayoría de los vehículos.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (floods)"
+    },
+    {
+      "id": "M06-003",
+      "chapter": "6.1",
+      "en": {
+        "q": "Your car stalls in water that is rising around it. What should you do?",
+        "options": [
+          "Stay inside with the windows up until rescuers arrive",
+          "Keep trying to restart the engine so you can drive out",
+          "Push the car forward through the water to shallower ground",
+          "Get out quickly and move to higher ground"
+        ]
+      },
+      "es": {
+        "q": "Tu carro se apaga en agua que va subiendo a su alrededor. ¿Qué debes hacer?",
+        "options": [
+          "Quedarte adentro con las ventanas cerradas hasta que llegue el rescate",
+          "Seguir intentando prender el motor para salir manejando",
+          "Empujar el carro por el agua hasta una parte menos honda",
+          "Salirte rápido y subir a un lugar más alto"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The National Weather Service and Texas emergency officials advise leaving a stalled vehicle in floodwater quickly and moving to higher ground.",
+      "explanation_es": "El Servicio Nacional de Meteorología y las autoridades de emergencia de Texas aconsejan salirse rápido de un vehículo apagado en una inundación y subir a un lugar alto.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (floods)"
+    },
+    {
+      "id": "M06-004",
+      "chapter": "6.1",
+      "en": {
+        "q": "Heavy rain is falling and the highway has standing water. Which choice best lowers your chance of hydroplaning?",
+        "options": [
+          "Keep your normal speed so the tires stay warm and grippy",
+          "Slow down and avoid standing water when you can",
+          "Use cruise control so your speed stays perfectly steady",
+          "Drive on the painted lines, where the surface is smoother"
+        ]
+      },
+      "es": {
+        "q": "Llueve fuerte y hay agua encharcada en la carretera. ¿Qué opción reduce más la probabilidad de hidroplanear?",
+        "options": [
+          "Mantener tu velocidad normal para que las llantas sigan calientes y agarren",
+          "Bajar la velocidad y evitar el agua encharcada cuando se pueda",
+          "Usar el control de crucero para que la velocidad no cambie",
+          "Manejar sobre las líneas pintadas, donde la superficie es más lisa"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Speed is the hydroplaning factor you control. Lower speed gives the tread time to push water away.",
+      "explanation_es": "La velocidad es el factor del hidroplaneo que tú controlas. Ir más despacio le da tiempo al dibujo de la llanta de sacar el agua.",
+      "source": "Goodlane ch. 6.1"
+    },
+    {
+      "id": "M06-005",
+      "chapter": "6.1",
+      "en": {
+        "q": "A heavy afternoon thunderstorm cuts your visibility to a few hundred feet. What should you do with your lights?",
+        "options": [
+          "Use only your daytime running lights",
+          "Turn on your low-beam headlights",
+          "Turn on your high beams",
+          "Leave them off, since it is daytime"
+        ]
+      },
+      "es": {
+        "q": "Una tormenta fuerte por la tarde baja tu visibilidad a unos cuantos cientos de pies. ¿Qué debes hacer con tus luces?",
+        "options": [
+          "Usar solo las luces de manejo diurno",
+          "Prender los faros en luz baja",
+          "Prender las luces altas",
+          "Dejarlas apagadas, porque es de día"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Headlights are required whenever you can't clearly see people or vehicles 1,000 feet ahead, and low beams work best in heavy rain.",
+      "explanation_es": "Los faros son obligatorios cuando no puedes ver con claridad personas o vehículos a 1,000 pies, y las luces bajas funcionan mejor en lluvia fuerte.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (headlights); Transp. Code §547.302"
+    },
+    {
+      "id": "M06-006",
+      "chapter": "6.1",
+      "en": {
+        "q": "Which hydroplaning factor do you set before the trip rather than while driving?",
+        "options": [
+          "Your tire tread depth",
+          "Your speed",
+          "Your following distance",
+          "Your lane position"
+        ]
+      },
+      "es": {
+        "q": "¿Qué factor del hidroplaneo decides antes del viaje y no mientras manejas?",
+        "options": [
+          "La profundidad del dibujo de tus llantas",
+          "Tu velocidad",
+          "Tu distancia de seguimiento",
+          "Tu posición en el carril"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Tread depth is controlled in the garage by replacing worn tires. Speed and spacing are what you adjust on the road.",
+      "explanation_es": "La profundidad del dibujo se controla en el taller cambiando las llantas gastadas. La velocidad y la distancia se ajustan en el camino.",
+      "source": "Goodlane ch. 6.1"
+    },
+    {
+      "id": "M06-007",
+      "chapter": "6.1",
+      "en": {
+        "q": "Your car has just hydroplaned and the tires have grabbed the road again. What should you do next?",
+        "options": [
+          "Return to your previous speed right away to keep up with traffic",
+          "Brake hard once to test whether the tires are gripping",
+          "Change lanes at the same speed to look for a drier lane",
+          "Stay slower than before and keep extra following distance"
+        ]
+      },
+      "es": {
+        "q": "Tu carro acaba de hidroplanear y las llantas ya volvieron a agarrar el camino. ¿Qué debes hacer después?",
+        "options": [
+          "Regresar de inmediato a tu velocidad anterior para seguir el tráfico",
+          "Frenar fuerte una vez para probar si las llantas agarran",
+          "Cambiarte de carril a la misma velocidad buscando uno más seco",
+          "Seguir más despacio que antes y dejar más distancia"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Hydroplaning means your speed was too high for the water on the road. Slow down so it doesn't happen again.",
+      "explanation_es": "Hidroplanear significa que tu velocidad era demasiado alta para el agua en el camino. Baja la velocidad para que no se repita.",
+      "source": "Goodlane ch. 6.1"
+    },
+    {
+      "id": "M06-008",
+      "chapter": "6.2",
+      "en": {
+        "q": "At night on a rural road you are following another car about 250 feet behind it with your high beams on. What does Texas law require?",
+        "options": [
+          "Keep high beams on, since the other car is going your direction",
+          "Turn off your headlights and use only your parking lights",
+          "Switch to low beams",
+          "Switch to low beams only if the driver ahead flashes you"
+        ]
+      },
+      "es": {
+        "q": "De noche, en un camino rural, vas detrás de otro carro a unos 250 pies con las luces altas prendidas. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Dejar las altas, porque el otro carro va en tu misma dirección",
+          "Apagar los faros y usar solo las luces de estacionamiento",
+          "Cambiar a luces bajas",
+          "Cambiar a bajas solo si el de adelante te echa las luces"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Dim your high beams within 500 feet of an oncoming vehicle and within 300 feet when following one.",
+      "explanation_es": "Baja las luces altas a menos de 500 pies de un vehículo que viene de frente y a menos de 300 pies cuando vas detrás de uno.",
+      "source": "Transp. Code §547.333; Texas Driver Handbook DL-7 ch. 9 (headlights)"
+    },
+    {
+      "id": "M06-009",
+      "chapter": "6.2",
+      "en": {
+        "q": "You are on low beams at 70 mph on a dark, unlit rural highway. Why is this risky?",
+        "options": [
+          "Low beams are illegal at speeds above 55 mph",
+          "You need more distance to stop than your lights show",
+          "Low beams drain the battery quickly at highway speed",
+          "Oncoming drivers cannot see a car that is using low beams"
+        ]
+      },
+      "es": {
+        "q": "Vas con luces bajas a 70 mph en una carretera rural oscura y sin alumbrado. ¿Por qué es riesgoso?",
+        "options": [
+          "Las luces bajas son ilegales arriba de 55 mph",
+          "Necesitas más distancia para frenar de la que alumbran tus luces",
+          "Las luces bajas gastan rápido la batería a velocidad de carretera",
+          "Los que vienen de frente no ven un carro con luces bajas"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Low beams light roughly 200 feet. At 70 mph you need far more than that to stop, so slow down or use high beams when legal.",
+      "explanation_es": "Las luces bajas alumbran como 200 pies. A 70 mph necesitas mucho más para frenar, así que baja la velocidad o usa las altas cuando sea legal.",
+      "source": "Goodlane ch. 6.2; Texas Driver Handbook DL-7 ch. 9"
+    },
+    {
+      "id": "M06-010",
+      "chapter": "6.2",
+      "en": {
+        "q": "At night on a two-lane farm-to-market road, a deer suddenly freezes in your lane. A car is coming in the other lane. What is generally the safest action?",
+        "options": [
+          "Brake firmly and stay in your lane",
+          "Swerve into the oncoming lane to go around the deer",
+          "Swerve onto the shoulder without slowing down",
+          "Speed up and flash your lights to scare it off the road"
+        ]
+      },
+      "es": {
+        "q": "De noche, en un camino farm-to-market de dos carriles, un venado se queda paralizado en tu carril. Viene un carro en el otro carril. ¿Qué es en general lo más seguro?",
+        "options": [
+          "Frenar con firmeza y quedarte en tu carril",
+          "Volantear al carril contrario para rodear al venado",
+          "Salirte al acotamiento sin bajar la velocidad",
+          "Acelerar y echar las luces para espantarlo del camino"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Swerving at speed into oncoming traffic or off the road often causes worse crashes than hitting the animal.",
+      "explanation_es": "Volantear a alta velocidad hacia el tráfico contrario o fuera del camino muchas veces causa choques peores que pegarle al animal.",
+      "source": "Goodlane ch. 6.2"
+    },
+    {
+      "id": "M06-011",
+      "chapter": "6.2",
+      "en": {
+        "q": "You must stop on the shoulder of an unlit highway at night. What lights should you leave on?",
+        "options": [
+          "No lights at all, so you don't distract passing drivers",
+          "Your high beams, so other drivers see you from far away",
+          "Only the interior dome light, to save the battery",
+          "Parking lights or low beams, plus your hazard flashers"
+        ]
+      },
+      "es": {
+        "q": "Tienes que pararte en el acotamiento de una carretera sin alumbrado de noche. ¿Qué luces debes dejar prendidas?",
+        "options": [
+          "Ninguna luz, para no distraer a los que pasan",
+          "Las luces altas, para que te vean desde lejos",
+          "Solo la luz interior, para cuidar la batería",
+          "Las luces de estacionamiento o las bajas, además de las intermitentes"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The handbook says to leave your parking lights or low beams on when parked on an unlighted highway at night, and to use warning lights.",
+      "explanation_es": "El manual dice que dejes prendidas las luces de estacionamiento o las bajas al estar parado en una carretera sin alumbrado de noche, y que uses las intermitentes.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (headlights)"
+    },
+    {
+      "id": "M06-012",
+      "chapter": "6.2",
+      "en": {
+        "q": "Why should you never wear sunglasses when driving at night?",
+        "options": [
+          "They are illegal for drivers under 18 after sunset",
+          "They make oncoming headlights look even brighter",
+          "They cut the little light there is, hiding hazards",
+          "They fog up whenever the air conditioner is running"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué nunca debes usar lentes de sol al manejar de noche?",
+        "options": [
+          "Son ilegales para menores de 18 después de que se mete el sol",
+          "Hacen que los faros de los que vienen se vean más brillantes",
+          "Reducen la poca luz que hay y esconden los peligros",
+          "Se empañan cada vez que está prendido el aire acondicionado"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "At night your eyes need every bit of light. Tinted lenses reduce what you can see.",
+      "explanation_es": "De noche tus ojos necesitan toda la luz posible. Los lentes oscuros reducen lo que puedes ver.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (highway safety tips)"
+    },
+    {
+      "id": "M06-013",
+      "chapter": "6.2",
+      "en": {
+        "q": "You are driving west at sunset and the low sun is right at windshield height. What should you do?",
+        "options": [
+          "Speed up so you get through the glare as quickly as possible",
+          "Turn on your headlights, lower the visor, and slow down",
+          "Follow the car ahead more closely so you can see its taillights",
+          "Look directly at the sun for a moment so your eyes adjust"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando hacia el oeste al atardecer y el sol bajo está justo a la altura del parabrisas. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para salir del deslumbramiento lo más rápido posible",
+          "Prender los faros, bajar la visera y bajar la velocidad",
+          "Pegarte más al carro de adelante para ver sus luces traseras",
+          "Mirar un momento directo al sol para que tus ojos se acostumbren"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Dusk glare hides brake lights and pedestrians. Lights on help others see you, the visor blocks glare, and lower speed buys time.",
+      "explanation_es": "El deslumbramiento del atardecer oculta luces de freno y peatones. Prender las luces ayuda a que te vean, la visera bloquea el sol y menos velocidad te da tiempo.",
+      "source": "Goodlane ch. 6.2"
+    },
+    {
+      "id": "M06-014",
+      "chapter": "6.2",
+      "en": {
+        "q": "Oncoming headlights at night look like blinding starbursts. What simple fix often helps most?",
+        "options": [
+          "Clean the windshield inside and out, and the headlight lenses",
+          "Turn up the brightness of your dashboard lights",
+          "Have the windshield tinted darker",
+          "Switch to high beams so your lights overpower theirs"
+        ]
+      },
+      "es": {
+        "q": "De noche, los faros de los que vienen de frente se ven como estrellas que te ciegan. ¿Qué arreglo sencillo ayuda más?",
+        "options": [
+          "Limpiar el parabrisas por dentro y por fuera, y las micas de los faros",
+          "Subir el brillo de las luces del tablero",
+          "Polarizar más oscuro el parabrisas",
+          "Poner las luces altas para que las tuyas ganen"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Haze and grime scatter light into glare. A clean windshield and lenses noticeably improve night vision.",
+      "explanation_es": "La suciedad y el empañamiento dispersan la luz y causan deslumbramiento. Un parabrisas y unas micas limpias mejoran mucho la visión de noche.",
+      "source": "Goodlane ch. 6.2"
+    },
+    {
+      "id": "M06-015",
+      "chapter": "6.2",
+      "en": {
+        "q": "Driving at night on a rural road, you notice two small glowing points near the shoulder ahead. What is the best response?",
+        "options": [
+          "Keep your speed, since it is most likely a road reflector",
+          "Turn off your headlights so the animal does not freeze",
+          "Swerve toward the center line right away to give it room",
+          "Slow down and be ready to brake"
+        ]
+      },
+      "es": {
+        "q": "Manejando de noche en un camino rural, notas dos puntitos brillantes cerca del acotamiento adelante. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Mantener la velocidad, porque seguro es un reflejante del camino",
+          "Apagar los faros para que el animal no se paralice",
+          "Volantear de inmediato hacia la línea central para darle espacio",
+          "Bajar la velocidad y estar listo para frenar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Eyeshine is an early warning of an animal near the road. Slowing early gives you room to stop.",
+      "explanation_es": "El brillo de los ojos es un aviso temprano de un animal cerca del camino. Bajar la velocidad a tiempo te da espacio para frenar.",
+      "source": "Goodlane ch. 6.2"
+    },
+    {
+      "id": "M06-016",
+      "chapter": "6.3",
+      "en": {
+        "q": "You are driving slowly through fog on a two-lane road. What is the best guide for staying in your lane?",
+        "options": [
+          "The taillights of the car far ahead of you",
+          "The center line, so you stay away from the ditch",
+          "The white edge line on the right",
+          "The GPS map on your phone's screen"
+        ]
+      },
+      "es": {
+        "q": "Vas despacio entre la neblina en un camino de dos carriles. ¿Cuál es la mejor guía para mantenerte en tu carril?",
+        "options": [
+          "Las luces traseras del carro que va lejos adelante",
+          "La línea central, para alejarte de la cuneta",
+          "La línea blanca de la orilla derecha",
+          "El mapa del GPS en la pantalla del teléfono"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The right edge line keeps you in your lane without drifting toward oncoming traffic. Following taillights can lead you off the road.",
+      "explanation_es": "La línea de la orilla derecha te mantiene en tu carril sin irte hacia el tráfico contrario. Seguir luces traseras te puede sacar del camino.",
+      "source": "Goodlane ch. 6.3; Texas Driver Handbook DL-7 ch. 9"
+    },
+    {
+      "id": "M06-017",
+      "chapter": "6.3",
+      "en": {
+        "q": "You see a wall of dust rolling toward the highway near Lubbock. What should you do first?",
+        "options": [
+          "Speed up so you can get past it before it reaches the road",
+          "Close windows and vents, slow down, and use low beams",
+          "Turn on your high beams so you can see through the dust",
+          "Stop in your lane right away and wait for it to pass"
+        ]
+      },
+      "es": {
+        "q": "Ves una pared de polvo que viene hacia la carretera cerca de Lubbock. ¿Qué debes hacer primero?",
+        "options": [
+          "Acelerar para pasar antes de que llegue al camino",
+          "Cerrar ventanas y ventilas, bajar la velocidad y usar luces bajas",
+          "Prender las luces altas para ver a través del polvo",
+          "Pararte en tu carril de inmediato y esperar a que pase"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Prepare before the dust hits: keep grit out of the cabin, cut speed, and use low beams so others can see you.",
+      "explanation_es": "Prepárate antes de que llegue el polvo: evita que entre la tierra, baja la velocidad y usa luces bajas para que te vean.",
+      "source": "Goodlane ch. 6.3 (dust storms)"
+    },
+    {
+      "id": "M06-018",
+      "chapter": "6.3",
+      "en": {
+        "q": "You have pulled completely off the road in a dust storm with near-zero visibility. Why should you also take your foot off the brake pedal?",
+        "options": [
+          "Brake lights can draw drivers behind you toward your car",
+          "Holding the brake pedal quickly drains the car's battery",
+          "The brakes can overheat if you hold them while parked",
+          "It lets the car roll a little farther away from the road"
+        ]
+      },
+      "es": {
+        "q": "Te saliste por completo del camino en una tormenta de polvo con casi nada de visibilidad. ¿Por qué también debes quitar el pie del freno?",
+        "options": [
+          "Las luces de freno pueden atraer hacia tu carro a los de atrás",
+          "Pisar el freno descarga rápido la batería del carro",
+          "Los frenos se pueden sobrecalentar si los pisas estacionado",
+          "Así el carro puede rodar un poco más lejos del camino"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "In zero visibility, drivers aim for any lights they can see. With your lights off and foot off the brake, you are not a target.",
+      "explanation_es": "Sin visibilidad, los conductores se guían por cualquier luz que vean. Con las luces apagadas y el pie fuera del freno, no eres un blanco.",
+      "source": "Goodlane ch. 6.3 (Pull Aside, Stay Alive)"
+    },
+    {
+      "id": "M06-019",
+      "chapter": "6.3",
+      "en": {
+        "q": "On a near-freezing morning, you see a yellow diamond sign warning that the bridge ahead may be icy. What should you do?",
+        "options": [
+          "Speed up so you spend less time crossing the bridge",
+          "Brake firmly once you are on the bridge to test for ice",
+          "Change lanes on the bridge to find a spot that looks dry",
+          "Slow down before the bridge; no hard braking or steering on it"
+        ]
+      },
+      "es": {
+        "q": "Una mañana casi bajo cero ves una señal amarilla de rombo que avisa que el puente de adelante puede tener hielo. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para pasar menos tiempo sobre el puente",
+          "Frenar con firmeza ya en el puente para probar si hay hielo",
+          "Cambiarte de carril en el puente buscando una parte que se vea seca",
+          "Bajar la velocidad antes del puente; nada de frenar o girar fuerte en él"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Bridges freeze before the road. Do your slowing on normal pavement, then cross with no sudden inputs.",
+      "explanation_es": "Los puentes se congelan antes que el camino. Baja la velocidad en el pavimento normal y cruza sin movimientos bruscos.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (warning signs); Goodlane ch. 6.3"
+    },
+    {
+      "id": "M06-020",
+      "chapter": "6.3",
+      "en": {
+        "q": "You are pulling out of your driveway on an icy morning. How can you judge how much traction you have?",
+        "options": [
+          "Accelerate quickly and see whether the wheels spin",
+          "Drive at normal speed until you feel the car slide",
+          "Start slowly and test the brakes gently",
+          "Pump the brakes hard while still in the driveway"
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo de tu casa una mañana con hielo. ¿Cómo puedes saber cuánta tracción tienes?",
+        "options": [
+          "Acelerar rápido y ver si patinan las llantas",
+          "Manejar a velocidad normal hasta sentir que se desliza",
+          "Arrancar despacio y probar los frenos con suavidad",
+          "Bombear fuerte los frenos todavía en la entrada"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The handbook advises starting out very slowly and testing your brakes gently once moving to learn how much traction you have.",
+      "explanation_es": "El manual aconseja arrancar muy despacio y probar los frenos con suavidad ya en movimiento para saber cuánta tracción tienes.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (winter driving)"
+    },
+    {
+      "id": "M06-021",
+      "chapter": "6.3",
+      "en": {
+        "q": "After an overnight freeze, the sun has dried most roads. Where is ice still most likely?",
+        "options": [
+          "Roads that are in full sun all morning",
+          "Bridges, overpasses, and shaded stretches",
+          "Only roads that were freshly paved this year",
+          "Busy intersections with heavy traffic"
+        ]
+      },
+      "es": {
+        "q": "Después de una helada en la noche, el sol ya secó la mayoría de los caminos. ¿Dónde es más probable que todavía haya hielo?",
+        "options": [
+          "Caminos que tienen sol toda la mañana",
+          "Puentes, pasos a desnivel y tramos con sombra",
+          "Solo caminos que se pavimentaron este año",
+          "Intersecciones con mucho tráfico"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Bridges lose heat from above and below, and shade keeps ice from melting. Expect ice there after the rest of the road is clear.",
+      "explanation_es": "Los puentes pierden calor por arriba y por abajo, y la sombra no deja que el hielo se derrita. Espera hielo ahí aunque el resto del camino esté seco.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (winter driving)"
+    },
+    {
+      "id": "M06-022",
+      "chapter": "6.3",
+      "en": {
+        "q": "It is 30°F and drizzling. The road ahead looks only wet and shiny. How should you treat it?",
+        "options": [
+          "As possibly icy",
+          "As normal wet pavement, since you can't see any ice",
+          "As dry pavement, because the drizzle is very light",
+          "As icy only on the shoulders, not in the lanes"
+        ]
+      },
+      "es": {
+        "q": "Hace 30°F y está lloviznando. El camino de adelante se ve solo mojado y brillante. ¿Cómo debes tratarlo?",
+        "options": [
+          "Como si tuviera hielo",
+          "Como pavimento mojado normal, porque no ves hielo",
+          "Como pavimento seco, porque la llovizna es muy ligera",
+          "Con hielo solo en los acotamientos, no en los carriles"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Black ice looks like a wet road. Near freezing, assume ice until you know otherwise.",
+      "explanation_es": "El hielo negro se ve como camino mojado. Cerca del punto de congelación, supón que hay hielo hasta que sepas lo contrario.",
+      "source": "Goodlane ch. 6.3"
+    },
+    {
+      "id": "M06-023",
+      "chapter": "6.3",
+      "en": {
+        "q": "A friend says that with new all-season tires you can drive at normal speed on ice. What is the truth?",
+        "options": [
+          "New tires grip ice about as well as they grip dry pavement",
+          "Ice is only a problem for cars that have worn tires",
+          "You only need to slow down on ice when going up or down hills",
+          "No tire or chain makes normal speed safe on ice"
+        ]
+      },
+      "es": {
+        "q": "Un amigo dice que con llantas nuevas para todo clima puedes manejar a velocidad normal sobre hielo. ¿Qué es lo cierto?",
+        "options": [
+          "Las llantas nuevas agarran en hielo casi igual que en seco",
+          "El hielo solo es problema para carros con llantas gastadas",
+          "Solo tienes que bajar la velocidad en hielo en subidas y bajadas",
+          "Ninguna llanta ni cadena hace segura la velocidad normal sobre hielo"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The handbook warns that neither chains nor snow tires let you drive at normal speeds on slick pavement.",
+      "explanation_es": "El manual advierte que ni las cadenas ni las llantas para nieve te permiten manejar a velocidad normal en pavimento resbaloso.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (winter driving)"
+    },
+    {
+      "id": "M06-024",
+      "chapter": "6.4",
+      "en": {
+        "q": "You are 17 and driving. In which situation does Texas law allow you to use your phone?",
+        "options": [
+          "To follow directions on a phone mounted to the dash",
+          "To take a hands-free call from a parent",
+          "To call 911 to report a crash you just saw",
+          "To read a text while stopped at a stop sign"
+        ]
+      },
+      "es": {
+        "q": "Tienes 17 años y vas manejando. ¿En qué situación te permite la ley de Texas usar el teléfono?",
+        "options": [
+          "Para seguir indicaciones en un teléfono montado en el tablero",
+          "Para contestar con manos libres una llamada de tu papá o tu mamá",
+          "Para llamar al 911 y reportar un choque que acabas de ver",
+          "Para leer un mensaje mientras estás parado en un alto"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Drivers under 18 may not use a wireless device while driving, hands-free or mounted included; the only exception is an emergency.",
+      "explanation_es": "Los menores de 18 no pueden usar un dispositivo inalámbrico al manejar, ni con manos libres ni montado; la única excepción es una emergencia.",
+      "source": "Transp. Code §545.424"
+    },
+    {
+      "id": "M06-025",
+      "chapter": "6.4",
+      "en": {
+        "q": "An adult driver is on a legal hands-free call and misses a pedestrian stepping off the curb, even though he was looking ahead. What explains this?",
+        "options": [
+          "His mirrors were adjusted at the wrong angle for city driving",
+          "Cognitive distraction from the conversation",
+          "Hands-free systems block part of the windshield view",
+          "Pedestrians are harder to see in daylight than at night"
+        ]
+      },
+      "es": {
+        "q": "Un conductor adulto va en una llamada legal con manos libres y no ve a un peatón que se baja de la banqueta, aunque iba mirando al frente. ¿Qué lo explica?",
+        "options": [
+          "Sus espejos estaban mal ajustados para manejar en la ciudad",
+          "La distracción cognitiva por la conversación",
+          "Los sistemas de manos libres tapan parte del parabrisas",
+          "Los peatones son más difíciles de ver de día que de noche"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Your brain can look at a hazard and not register it when attention is split. Legal is not the same as safe.",
+      "explanation_es": "Tu cerebro puede ver un peligro y no registrarlo cuando la atención está dividida. Que sea legal no significa que sea seguro.",
+      "source": "Goodlane ch. 6.4"
+    },
+    {
+      "id": "M06-026",
+      "chapter": "6.4",
+      "en": {
+        "q": "Your friends in the car are loud and joking, and you just missed a turn. What is the best response?",
+        "options": [
+          "Ask them to quiet down, and pull over if you need to refocus",
+          "Turn around and talk to them so they will listen to you",
+          "Drive faster so everyone gets there sooner",
+          "Turn up the music loud enough to drown them out"
+        ]
+      },
+      "es": {
+        "q": "Tus amigos en el carro vienen haciendo ruido y bromeando, y acabas de pasarte una vuelta. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Pedirles que bajen la voz, y orillarte si necesitas concentrarte",
+          "Voltear a hablar con ellos para que te hagan caso",
+          "Manejar más rápido para llegar antes",
+          "Subirle a la música lo suficiente para taparlos"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Passengers are a major distraction for teen drivers. You are in charge of the car and can ask for quiet.",
+      "explanation_es": "Los pasajeros son una gran distracción para los conductores adolescentes. Tú estás a cargo del carro y puedes pedir silencio.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (distractions)"
+    },
+    {
+      "id": "M06-027",
+      "chapter": "6.4",
+      "en": {
+        "q": "Which habit best prevents distraction from your car's controls and screens?",
+        "options": [
+          "Adjust them only when you are going under 30 mph",
+          "Adjust them in quick glances while keeping the road in view",
+          "Let the voice assistant handle them while you read texts",
+          "Set navigation, music, and climate before moving"
+        ]
+      },
+      "es": {
+        "q": "¿Qué hábito evita mejor la distracción por los controles y pantallas de tu carro?",
+        "options": [
+          "Ajustarlos solo cuando vas a menos de 30 mph",
+          "Ajustarlos con vistazos rápidos sin perder de vista el camino",
+          "Dejar que el asistente de voz los maneje mientras lees mensajes",
+          "Programar navegación, música y clima antes de moverte"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Doing setup while parked removes a whole category of eyes-off-road and hands-off-wheel time.",
+      "explanation_es": "Hacer los ajustes estacionado elimina toda una categoría de tiempo con la vista fuera del camino y las manos fuera del volante.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (distractions)"
+    },
+    {
+      "id": "M06-028",
+      "chapter": "6.4",
+      "en": {
+        "q": "You are 16 and your phone keeps buzzing while you drive. You think it might be important. What should you do?",
+        "options": [
+          "Check it quickly at the next red light, when the car is stopped",
+          "Hold it up near the windshield so the road stays in view",
+          "Leave it; if it can't wait, park somewhere safe first",
+          "Ask a voice assistant to read it aloud while you keep driving"
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y tu teléfono no deja de vibrar mientras manejas. Crees que puede ser importante. ¿Qué debes hacer?",
+        "options": [
+          "Revisarlo rápido en el siguiente semáforo en rojo, con el carro parado",
+          "Sostenerlo cerca del parabrisas para no perder de vista el camino",
+          "Dejarlo; si no puede esperar, estaciónate en un lugar seguro primero",
+          "Pedir al asistente de voz que lo lea mientras sigues manejando"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Under 18, any wireless use while driving is illegal except in an emergency, including voice and hands-free use. Park first.",
+      "explanation_es": "Siendo menor de 18, cualquier uso de inalámbricos mientras manejas es ilegal salvo en emergencia, incluido el uso por voz o con manos libres. Estaciónate primero.",
+      "source": "Transp. Code §545.424; Goodlane ch. 6.4"
+    },
+    {
+      "id": "M06-029",
+      "chapter": "6.4",
+      "en": {
+        "q": "The car ahead of you keeps drifting within its lane and changing speed for no reason. What should you do?",
+        "options": [
+          "Pull up beside it to see what the driver is doing",
+          "Suspect a distracted or impaired driver and give it space",
+          "Follow closely so you can pass at the first chance",
+          "Honk several times until the driver pays attention"
+        ]
+      },
+      "es": {
+        "q": "El carro de adelante se va moviendo dentro de su carril y cambia de velocidad sin razón. ¿Qué debes hacer?",
+        "options": [
+          "Ponerte a su lado para ver qué hace el conductor",
+          "Sospechar que va distraído o en malas condiciones y darle espacio",
+          "Pegarte para rebasarlo a la primera oportunidad",
+          "Tocar el claxon varias veces hasta que ponga atención"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Drifting and inconsistent speed are warning signs of distraction or impairment. Distance is your protection.",
+      "explanation_es": "Moverse dentro del carril y cambiar de velocidad son señales de distracción o de alguien en malas condiciones. La distancia es tu protección.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (distractions)"
+    },
+    {
+      "id": "M06-030",
+      "chapter": "6.4",
+      "en": {
+        "q": "Texas's statewide texting law applies to which drivers?",
+        "options": [
+          "All drivers of every age",
+          "Only drivers under 18",
+          "Only drivers in school zones",
+          "Only commercial drivers"
+        ]
+      },
+      "es": {
+        "q": "¿A qué conductores aplica la ley estatal de Texas contra textear?",
+        "options": [
+          "A todos los conductores de cualquier edad",
+          "Solo a menores de 18",
+          "Solo a quienes van en zonas escolares",
+          "Solo a conductores comerciales"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "§545.4251 bans reading, writing, or sending electronic messages while driving for everyone. Drivers under 18 face the stricter all-device ban as well.",
+      "explanation_es": "El §545.4251 prohíbe a todos leer, escribir o mandar mensajes electrónicos mientras manejan. Los menores de 18 además tienen la prohibición más estricta de todo dispositivo.",
+      "source": "Transp. Code §545.4251"
+    },
+    {
+      "id": "M06-031",
+      "chapter": "6.6",
+      "en": {
+        "q": "You see an orange diamond-shaped sign with a symbol of a worker holding a shovel. What does it tell you?",
+        "options": [
+          "A park or recreation area is ahead",
+          "You must stop at the sign",
+          "A detour begins and the road is closed",
+          "Workers may be ahead; slow down and watch for them"
+        ]
+      },
+      "es": {
+        "q": "Ves un letrero anaranjado en forma de rombo con el símbolo de un trabajador con una pala. ¿Qué te indica?",
+        "options": [
+          "Adelante hay un parque o área recreativa",
+          "Debes hacer alto en el letrero",
+          "Empieza un desvío y el camino está cerrado",
+          "Puede haber trabajadores adelante; baja la velocidad y ponte atento"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Orange is the color for construction and maintenance warnings. The worker symbol means people on foot may be close to traffic.",
+      "explanation_es": "El anaranjado es el color de las advertencias de construcción y mantenimiento. El símbolo del trabajador significa que puede haber gente a pie cerca del tráfico.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (standard colors); Goodlane ch. 6.6"
+    },
+    {
+      "id": "M06-032",
+      "chapter": "6.6",
+      "en": {
+        "q": "Ahead in a work zone, a large lighted board on a trailer shows a flashing arrow pointing to the left. What should you do?",
+        "options": [
+          "Stay in your lane, since arrow boards are only for trucks",
+          "Stop and wait for a flagger to wave you through",
+          "Merge left when safe; your lane is closing",
+          "Turn left at the next intersection to follow a detour"
+        ]
+      },
+      "es": {
+        "q": "Adelante, en una zona de trabajo, un tablero grande con luces sobre un remolque muestra una flecha intermitente que apunta a la izquierda. ¿Qué debes hacer?",
+        "options": [
+          "Quedarte en tu carril, porque los tableros de flecha son para camiones",
+          "Pararte y esperar a que un abanderado te dé el paso",
+          "Pasarte a la izquierda cuando sea seguro; tu carril se cierra",
+          "Dar vuelta a la izquierda en la siguiente intersección por un desvío"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "An arrow board tells you which direction to merge. Signal, check your mirrors and blind spot, and move over smoothly.",
+      "explanation_es": "El tablero de flecha te dice hacia qué lado incorporarte. Pon la direccional, revisa espejos y punto ciego, y cámbiate con suavidad.",
+      "source": "Goodlane ch. 6.6"
+    },
+    {
+      "id": "M06-033",
+      "chapter": "6.6",
+      "en": {
+        "q": "A work-zone arrow board shows only a flashing horizontal bar (or flashing corners) with no arrow. What does it mean?",
+        "options": [
+          "All lanes ahead are closed and you must stop",
+          "Use caution; no lane change is being directed",
+          "Merge into the right lane immediately",
+          "The work zone has ended and normal limits apply"
+        ]
+      },
+      "es": {
+        "q": "Un tablero de flecha en una zona de trabajo muestra solo una barra horizontal intermitente (o esquinas intermitentes) sin flecha. ¿Qué significa?",
+        "options": [
+          "Todos los carriles de adelante están cerrados y debes parar",
+          "Precaución; no te indican cambiar de carril",
+          "Pasarte al carril derecho de inmediato",
+          "Ya terminó la zona de trabajo y aplican los límites normales"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A bar or flashing corners with no arrow is a caution display. Slow down and stay alert for workers and equipment.",
+      "explanation_es": "Una barra o esquinas intermitentes sin flecha es una señal de precaución. Baja la velocidad y ponte atento a trabajadores y equipo.",
+      "source": "Goodlane ch. 6.6"
+    },
+    {
+      "id": "M06-034",
+      "chapter": "6.6",
+      "en": {
+        "q": "A flagger holding a red flag slowly waves it downward toward the road. What does that signal mean?",
+        "options": [
+          "Slow down and proceed with caution",
+          "Stop and stay stopped",
+          "Turn around; the road is closed",
+          "Speed up and clear the zone"
+        ]
+      },
+      "es": {
+        "q": "Un abanderado con una bandera roja la mueve despacio hacia abajo, hacia el camino. ¿Qué significa esa señal?",
+        "options": [
+          "Baja la velocidad y avanza con precaución",
+          "Detente y quédate detenido",
+          "Da la vuelta; el camino está cerrado",
+          "Acelera y sal rápido de la zona"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A flag extended straight across the lane means stop; a flag waved slowly downward means slow down and proceed.",
+      "explanation_es": "Una bandera extendida a lo ancho del carril significa alto; una bandera que se mueve despacio hacia abajo significa baja la velocidad y avanza.",
+      "source": "Goodlane ch. 6.6"
+    },
+    {
+      "id": "M06-035",
+      "chapter": "6.6",
+      "en": {
+        "q": "Inside a signed work zone, traffic loosens up and you see no workers for a mile. When may you return to the normal speed limit?",
+        "options": [
+          "As soon as you can no longer see any workers",
+          "When the cones move over to the other side of the road",
+          "After you have driven the first mile of the zone",
+          "After you pass the END ROAD WORK sign"
+        ]
+      },
+      "es": {
+        "q": "Dentro de una zona de trabajo señalizada, el tráfico se despeja y no ves trabajadores en una milla. ¿Cuándo puedes regresar al límite de velocidad normal?",
+        "options": [
+          "En cuanto ya no veas trabajadores",
+          "Cuando los conos se pasen al otro lado del camino",
+          "Después de manejar la primera milla de la zona",
+          "Después de pasar el letrero END ROAD WORK"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The work-zone speed limit and rules apply all the way to the END ROAD WORK sign, whether or not workers are visible.",
+      "explanation_es": "El límite de velocidad y las reglas de la zona de trabajo aplican hasta el letrero END ROAD WORK, haya o no trabajadores a la vista.",
+      "source": "Transp. Code §542.404; Goodlane ch. 6.6"
+    },
+    {
+      "id": "M06-036",
+      "chapter": "6.6",
+      "en": {
+        "q": "In a one-lane work zone, a pickup with a FOLLOW ME sign leads your line of traffic at 20 mph. What should you do?",
+        "options": [
+          "Pass it once you can see that the road ahead is clear",
+          "Drop far back, then speed up later to catch up to it",
+          "Stay behind it at a safe distance until it leads you out",
+          "Follow it bumper to bumper so no other car can cut in"
+        ]
+      },
+      "es": {
+        "q": "En una zona de trabajo de un solo carril, una pickup con un letrero FOLLOW ME (sígueme) va guiando tu fila de tráfico a 20 mph. ¿Qué debes hacer?",
+        "options": [
+          "Rebasarla cuando veas que el camino de adelante está libre",
+          "Quedarte muy atrás y luego acelerar para alcanzarla",
+          "Quedarte detrás a una distancia segura hasta que te saque",
+          "Seguirla pegado a su defensa para que nadie se meta"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A pilot car guides traffic safely past workers and oncoming equipment you can't see. Never pass it.",
+      "explanation_es": "El carro guía lleva el tráfico con seguridad junto a trabajadores y equipo que tú no ves. Nunca lo rebases.",
+      "source": "Goodlane ch. 6.6"
+    }
+  ]
+}

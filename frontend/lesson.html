@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); }
   .lesson-frame { max-width: 720px; margin: 0 auto; padding: 28px 20px 80px; }
@@ -201,17 +201,18 @@
     margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--hairline);
   }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="lesson-frame">
 
   <div class="lesson-header">
     <a href="dashboard.html" class="back-link">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <span data-icon="arrow-left" style="font-size:16px" aria-hidden="true"></span>
       <span data-en="Back to course" data-es="Volver al curso">Back to course</span>
     </a>
     <div style="display: flex; align-items: center; gap: 10px;">
-      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: var(--font-body);" onclick="toggleReadAloud()" title="Read this chapter aloud">🔊</button>
+      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: var(--font-body);" onclick="toggleReadAloud()" title="Read this chapter aloud" aria-label="Read this chapter aloud"><span data-icon="speaker-high-volume" style="font-size:18px" aria-hidden="true"></span></button>
       <div class="lang-pill" style="display:inline-flex;padding:3px;border-radius:7px;background:var(--bg-3);border:1px solid var(--hairline);">
         <button data-lang="en" onclick="setLang('en')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">EN</button>
         <button data-lang="es" onclick="setLang('es')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">ES</button>
@@ -224,6 +225,7 @@
   <h1 class="lesson-title" id="lessonTitle">Loading…</h1>
   <p class="lesson-sub" id="lessonSub"></p>
 
+  <div id="gateNote"></div>
   <div class="steps" id="steps"></div>
 
   <!-- Steps render dynamically -->
@@ -240,6 +242,7 @@
 <script src="scripts/slides.js"></script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/loop-player.js"></script>
+<script src="scripts/compliance/gate-messages.js"></script>
 <script>
   const s = APEX.guard();
 
@@ -259,13 +262,13 @@
   fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(lessonId), { credentials: 'same-origin' })
     .then(r => r.ok ? r.json() : {})
     .then(j => {
-      if (j.unlocked !== false) return;
-      const es = (localStorage.getItem('apex_lang') === 'es');
+      if (j.unlocked !== false) {
+        // After a failed module assessment: "review required" note on this chapter.
+        if (baseChapter.type !== 'checkpoint' && window.APEX_GATE) APEX_GATE.reviewBanner(lessonId, document.getElementById('gateNote'));
+        return;
+      }
       for (let i = 1; i < 10000; i++) clearInterval(i);  // stop the local lesson timer on this dead-end page
-      document.body.innerHTML = '<div style="max-width:520px;margin:96px auto;padding:0 20px;text-align:center;font-family:var(--font-body,Inter),system-ui,sans-serif;">'
-        + '<h1 style="font-family:var(--font-display,Fraunces),serif;font-size:28px;color:var(--ink-50);margin:0 0 12px;">' + (es ? 'Este capítulo está bloqueado' : 'This chapter is locked') + '</h1>'
-        + '<p style="color:var(--ink-400);font-size:15px;line-height:1.6;margin:0 0 24px;">' + (es ? 'Los capítulos se abren en orden. Termina el capítulo anterior para continuar.' : 'Chapters open in order. Finish the previous chapter to continue.') + '</p>'
-        + '<a href="dashboard.html" class="btn btn-primary">' + (es ? 'Volver a mi curso' : 'Back to my course') + '</a></div>';
+      document.body.innerHTML = window.APEX_GATE ? APEX_GATE.lockedHtml(j) : '';
     }).catch(() => {});
 
   // Apply Spanish overlay if user language is ES and a translation exists for this chapter.
@@ -306,7 +309,6 @@
           body: es.body || baseChapter.body,
           keyPoints: es.keyPoints || baseChapter.keyPoints,
           quiz: es.quiz || baseChapter.quiz,
-          exam: es.exam || baseChapter.exam,
           options: es.options || baseChapter.options,
           consequences: es.consequences || baseChapter.consequences,
           rule: es.rule || baseChapter.rule,
@@ -337,14 +339,14 @@
     const btn = document.getElementById('readAloud');
     if (window.APEX_SPEAK.speaking()) {
       window.APEX_SPEAK.stop();
-      btn.textContent = '🔊';
+      btn.innerHTML = GLIcon('speaker-high-volume');
       return;
     }
     let text = chapter.title + '. ';
     if (chapter.body) text += chapter.body.join(' ');
     else if (chapter.scene && chapter.scene.description) text += chapter.scene.description;
     if (chapter.keyPoints && chapter.keyPoints.length) text += ' ' + chapter.keyPoints.join('. ');
-    btn.textContent = '⏹';
+    btn.innerHTML = GLIcon('stop-sign');
     window.APEX_SPEAK.speak(text);
   };
 
@@ -380,7 +382,10 @@
   function render() {
     const host = document.getElementById('stepHost');
     const stepsEl = document.getElementById('steps');
-    if (window.APEX_LOOP && (chapter.body || chapter.exam || chapter.options)) {
+    // Checkpoint chapters: module review + entry to the server-graded module
+    // assessment. Their old client-side exam[] is never shown or graded.
+    if (chapter.type === 'checkpoint') { renderCheckpointEntry(); return; }
+    if (window.APEX_LOOP && (chapter.body || chapter.options)) {
       if (stepsEl) stepsEl.innerHTML = '';
       const mastery = (window.APEX_COMPLIANCE_CONFIG && window.APEX_COMPLIANCE_CONFIG.mastery_threshold) || 0.70;
       window.APEX_LOOP.play(chapter, host, {
@@ -406,8 +411,6 @@
       else renderDraftScenario();
     } else if (chapter.type === 'reading') {
       renderReading();
-    } else if (chapter.type === 'checkpoint') {
-      renderCheckpoint();
     }
   }
 
@@ -463,12 +466,12 @@
         </div>
         <p style="font-size: 13px; color: var(--ink-500); margin-top: 16px;">Quick mastery quiz next — ${chapter.quiz.length} questions. Get them all right and Chapter ${chapter.id} is yours.</p>
         <div class="skip-row">
-          <button class="btn btn-secondary btn-lg" onclick="goStep(3)">↩ Re-read consequence</button>
+          <button class="btn btn-secondary btn-lg" onclick="goStep(3)"><span data-icon="right-arrow-curving-left" style="font-size:18px" aria-hidden="true"></span> Re-read consequence</button>
           <button class="btn btn-primary btn-lg" onclick="goStep(5)">Take the quiz →</button>
         </div>
       </section>
       <section class="step" data-step="5">
-        <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">Mastery quiz · <span id="qNum">1</span>/${chapter.quiz.length}</h2>
+        <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">${L2('Knowledge check', 'Comprobación de conocimientos')} · <span id="qNum">1</span>/${chapter.quiz.length}</h2>
         <p style="color: var(--ink-500); font-size: 13px; margin: 0 0 22px;">Get all of them right to pass. Wrong answers loop back. No fake timers.</p>
         <div id="quizContent"></div>
       </section>
@@ -482,8 +485,7 @@
     document.getElementById('steps').innerHTML = '';
     document.getElementById('stepHost').innerHTML = `
       <div class="draft-banner">
-        <strong>Authoring in progress.</strong> This scenario is in the licensed-instructor review queue.
-        Engagement time still counts toward your TDLR hours while you read the placeholder.
+        <strong>${L2('Authoring in progress.', 'Edición en proceso.')}</strong> ${L2("This scenario isn't finished yet.", 'Este escenario todavía no está terminado.')}
       </div>
       <div class="reading-card">
         <h3>What this chapter will cover</h3>
@@ -512,7 +514,7 @@
         <div id="deckHost"></div>
       </section>
       <section class="step" data-step="2">
-        <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">Quick check · <span id="qNum">1</span>/${chapter.quiz.length}</h2>
+        <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">${L2('Knowledge check', 'Comprobación de conocimientos')} · <span id="qNum">1</span>/${chapter.quiz.length}</h2>
         <p style="color: var(--ink-500); font-size: 13px; margin: 0 0 22px;">Answer all ${chapter.quiz.length} correctly to complete the chapter. Wrong answers loop back.</p>
         <div id="quizContent"></div>
       </section>
@@ -625,12 +627,12 @@
   function renderArticleDisclosure(ch) {
     const bodyHtml = (ch.body || []).map(p => `<p>${escapeHtml(p)}</p>`).join('');
     const keyHtml = (ch.keyPoints || []).map(k =>
-      `<li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-300);"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="var(--signal)" stroke-width="2.5" style="flex-shrink:0;margin-top:3px;"><polyline points="20 6 9 17 4 12"/></svg><span>${escapeHtml(k)}</span></li>`).join('');
+      `<li style="display:flex;gap:10px;align-items:flex-start;font-size:14px;color:var(--ink-300);"><span data-icon="check" style="font-size:14px;color:var(--signal);flex-shrink:0;margin-top:3px" aria-hidden="true"></span><span>${escapeHtml(k)}</span></li>`).join('');
     return `
       <details class="article-disclosure" open>
         <summary>
-          📄 Read the full article
-          <svg class="chev" style="margin-left:auto;" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+          ${GLIcon('page-facing-up')} Read the full article
+          <span class="chev" data-icon="caret-down" style="font-size:18px;margin-left:auto" aria-hidden="true"></span>
         </summary>
         <div class="body">
           ${bodyHtml}
@@ -659,120 +661,80 @@
     `;
   }
 
-  // ---------- CHECKPOINT (module exam) ----------
-  // 8 questions, pass at 6 correct. Failing the threshold lets the user retry.
-  function renderCheckpoint() {
-    if (!chapter.exam) {
-      renderCheckpointStub(); return;
-    }
-    document.getElementById('steps').innerHTML = `
-      <div class="step-dot current"></div><div class="step-dot"></div>
-    `;
-    const total = chapter.exam.length;
-    const passNeeded = Math.max(6, Math.ceil(total * 0.7));
-    document.getElementById('stepHost').innerHTML = `
-      <section class="step active" data-step="1">
-        <div class="reading-card">
-          <h3 style="margin: 0 0 10px;">Module ${chapter.moduleNum} checkpoint</h3>
-          <p>This is the mastery exam for <strong>Module ${chapter.moduleNum}: ${chapter.moduleTitle}</strong>. ${total} questions. Pass at <strong>${passNeeded} correct</strong>. You can retake if you don't pass.</p>
-        </div>
+  // ---------- CHECKPOINT = module review + assessment entry ----------
+  // The graded module assessment is served and graded by the server
+  // (backend/compliance/assessments.py, assessment.html). This page is the
+  // module review (key points of every chapter) and the way in.
+  function chapterOverlay(ch) {
+    const es = (window.APEX_LANG && window.APEX_LANG.get() === 'es' && window.APEX_CHAPTER_ES) ? window.APEX_CHAPTER_ES(ch.id) : null;
+    return { title: (es && es.title) || ch.title, keyPoints: (es && es.keyPoints) || ch.keyPoints || [] };
+  }
+  async function renderCheckpointEntry() {
+    const stepsEl = document.getElementById('steps');
+    if (stepsEl) stepsEl.innerHTML = '';
+    const host = document.getElementById('stepHost');
+    const n = chapter.moduleNum;
+    const mod = APEX_CURRICULUM.moduleOf(chapter.id);
+    const others = ((mod && mod.chapters) || []).filter(ch => ch.id !== chapter.id && ch.type !== 'checkpoint');
+    const recap = others.map(ch => {
+      const o = chapterOverlay(ch);
+      return `<details class="article-disclosure"><summary>${escapeHtml(ch.id + ' · ' + o.title)}</summary><div class="body">` +
+        (o.keyPoints.length ? '<ul>' + o.keyPoints.map(k => `<li><p>${escapeHtml(k)}</p></li>`).join('') + '</ul>'
+                            : `<p><a href="${ch.type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(ch.id)}">${L2('Open the chapter', 'Abrir el capítulo')}</a></p>`) +
+        '</div></details>';
+    }).join('');
+    host.innerHTML = `
+      <section class="reading-card" aria-labelledby="cpReviewH">
+        <h3 id="cpReviewH">${L2('Module ' + n + ' review', 'Repaso del módulo ' + n)}</h3>
+        <p>${L2('Go over the key points of each chapter in this module. When the time bar at the top is full, finish the review. Then take the Module ' + n + ' assessment.',
+                'Repasa los puntos clave de cada capítulo de este módulo. Cuando la barra de tiempo de arriba esté completa, termina el repaso. Después presenta la evaluación del módulo ' + n + '.')}</p>
+        ${recap}
         <div class="lesson-actions">
-          <button class="btn btn-primary btn-lg" onclick="goStep(2)">Start the exam →</button>
+          <button class="btn btn-primary btn-lg" onclick="finishLesson()">${L2('Finish the review', 'Terminar el repaso')}</button>
         </div>
       </section>
-      <section class="step" data-step="2">
-        <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 4px;">Question <span id="qNum">1</span> / ${total}</h2>
-        <div id="examScore" style="font-family: var(--font-body); font-size: 11px; color: var(--ink-500); letter-spacing: 0.14em; margin-bottom: 18px;">CORRECT 0 · WRONG 0 · NEED ${passNeeded}</div>
-        <div id="quizContent"></div>
-      </section>
-      <section class="step" data-step="3">${completePanel()}</section>
-    `;
-    examState = { idx: 0, correct: 0, wrong: 0, passNeeded };
-    renderExamQuestion();
+      <section class="reading-card" style="margin-top: 18px;" aria-labelledby="cpTestH" id="cpTest">
+        <h3 id="cpTestH">${L2('Module ' + n + ' assessment', 'Evaluación del módulo ' + n)}</h3>
+        <p>${L2('Loading…', 'Cargando…')}</p>
+      </section>`;
+    renderAssessmentStatus();
   }
-  function renderCheckpointStub() {
-    document.getElementById('steps').innerHTML = '';
-    document.getElementById('stepHost').innerHTML = `
-      <div class="reading-card">
-        <h3>Module ${chapter.moduleNum} checkpoint</h3>
-        <p>Mastery exam for <strong>Module ${chapter.moduleNum}: ${chapter.moduleTitle}</strong>.</p>
-      </div>
-      <div class="lesson-actions">
-        <button class="btn btn-primary btn-lg" onclick="finishLesson()">Mark checkpoint complete →</button>
-      </div>
-    `;
-  }
-  let examState = null;
-  function renderExamQuestion() {
-    const q = chapter.exam[examState.idx];
-    document.getElementById('qNum').textContent = examState.idx + 1;
-    document.getElementById('examScore').textContent =
-      `CORRECT ${examState.correct} · WRONG ${examState.wrong} · NEED ${examState.passNeeded}`;
-    document.getElementById('quizContent').innerHTML = `
-      <p class="question" style="font-size: 18px;">${q.q}</p>
-      <div style="display: flex; flex-direction: column; gap: 10px;">
-        ${q.options.map((opt, i) => `
-          <button class="choice" data-i="${i}" onclick="answerExam(${i})">
-            <span class="choice-letter">${String.fromCharCode(65 + i)}</span>${opt}
-          </button>
-        `).join('')}
-      </div>
-      <div id="quizFeedback"></div>
-    `;
-  }
-  window.answerExam = function (picked) {
-    const q = chapter.exam[examState.idx];
-    document.querySelectorAll('#quizContent .choice').forEach(c => c.disabled = true);
-    const correct = picked === q.correct;
-    const pickedBtn = document.querySelector('#quizContent .choice[data-i="' + picked + '"]');
-    pickedBtn.classList.add(correct ? 'correct' : 'wrong');
-    if (!correct) {
-      const correctBtn = document.querySelector('#quizContent .choice[data-i="' + q.correct + '"]');
-      if (correctBtn) correctBtn.classList.add('correct');
-      examState.wrong++;
+  async function renderAssessmentStatus() {
+    const box = document.getElementById('cpTest');
+    if (!box) return;
+    const n = chapter.moduleNum;
+    let all = null;
+    try { const r = await fetch('/api/assessments/status', { credentials: 'include' }); if (r.ok) all = await r.json(); } catch (e) {}
+    if (!all) { box.querySelector('p').textContent = L2('Could not load the assessment status.', 'No se pudo cargar el estado de la evaluación.'); return; }
+    const st = all.modules[n - 1];
+    let body = `<p>${L2(st.question_count + ' questions · ' + Math.round(st.time_limit_seconds / 60) + ' minutes · pass at ' + st.pass_pct + '%.',
+                        st.question_count + ' preguntas · ' + Math.round(st.time_limit_seconds / 60) + ' minutos · se aprueba con ' + st.pass_pct + '%.')}</p>`;
+    let cta = '';
+    if (st.passed) {
+      body += `<p><strong>${L2('Passed with ' + st.score_pct + '%.', 'Aprobada con ' + st.score_pct + '%.')}</strong></p>`;
+      const next = APEX_CURRICULUM.nextChapter(chapter.id);
+      if (next) cta = `<a class="btn btn-primary btn-lg" href="${next.type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(next.id)}">${L2('Start module ' + (n + 1) + ' →', 'Empezar el módulo ' + (n + 1) + ' →')}</a>`;
+      else if (all.final.passed) body += `<p>${L2('Final exam passed.', 'Examen final aprobado.')}</p>`;
+      else if (all.final.can_start) cta = `<a class="btn btn-primary btn-lg" href="assessment.html?kind=final">${L2('Go to the final exam →', 'Ir al examen final →')}</a>`;
+      else body += `<p>${L2('The final exam opens when every chapter is complete and all 12 module assessments are passed.', 'El examen final se abre cuando todos los capítulos estén completos y apruebes las 12 evaluaciones de módulo.')}</p>`;
     } else {
-      examState.correct++;
-    }
-    document.getElementById('examScore').textContent =
-      `CORRECT ${examState.correct} · WRONG ${examState.wrong} · NEED ${examState.passNeeded}`;
-
-    document.getElementById('quizFeedback').innerHTML = `
-      <div class="feedback ${correct ? 'good' : 'bad'}" style="margin-top: 18px;">
-        <div class="feedback-icon">
-          ${correct ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>' : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'}
-        </div>
-        <div><div style="font-weight: 700;">${correct ? 'Correct.' : 'Not quite.'}</div></div>
-      </div>
-      <div class="lesson-actions">
-        <button class="btn btn-primary btn-lg" onclick="nextExam()">${examState.idx < chapter.exam.length - 1 ? 'Next question →' : 'See result →'}</button>
-      </div>
-    `;
-  };
-  window.nextExam = function () {
-    if (examState.idx < chapter.exam.length - 1) {
-      examState.idx++; renderExamQuestion();
-    } else {
-      // Done. Pass or fail.
-      const passed = examState.correct >= examState.passNeeded;
-      if (passed) {
-        finishLesson();
-      } else {
-        document.getElementById('stepHost').querySelector('.step.active').innerHTML = `
-          <div class="reading-card" style="border-color: var(--danger); background: var(--bg-2);">
-            <h3 style="color: var(--danger); margin-top: 0;">${L2('Not yet. Try again.', 'Todavía no. Intenta de nuevo.')}</h3>
-            <p>${L2('You got ' + examState.correct + ' of ' + chapter.exam.length + '. You need ' + examState.passNeeded + ' to pass.',
-                   'Obtuviste ' + examState.correct + ' de ' + chapter.exam.length + '. Necesitas ' + examState.passNeeded + ' para aprobar.')}</p>
-            <p>${L2('Review the chapters in this module from your course page, then come back.',
-                   'Repasa los capítulos de este módulo desde tu página del curso y luego regresa.')}</p>
-          </div>
-          <div class="lesson-actions">
-            <button class="btn btn-secondary btn-lg" onclick="location.reload()">${L2('Retake the exam', 'Volver a presentar el examen')}</button>
-            <a class="btn btn-primary btn-lg" href="dashboard.html">${L2('Back to course →', 'Volver al curso →')}</a>
-          </div>
-        `;
+      body += `<p>${L2('Attempts left: ' + st.attempts_remaining + ' of ' + st.max_failed_attempts + '. Failing the same test 3 times fails the course (Texas rule 16 TAC §84.501(d)).',
+                       'Intentos restantes: ' + st.attempts_remaining + ' de ' + st.max_failed_attempts + '. Reprobar la misma prueba 3 veces reprueba el curso (regla de Texas 16 TAC §84.501(d)).')}</p>`;
+      if (st.blocked_reason === 'chapters_incomplete') {
+        body += `<p>${L2('It opens when every chapter of this module, including this review, is finished.', 'Se abre cuando termines todos los capítulos de este módulo, incluido este repaso.')}</p>`;
+      } else if (st.blocked_reason === 'review_required') {
+        body += `<p>${L2('Before you retest, pass the knowledge check of these chapters again:', 'Antes de volver a presentar, vuelve a aprobar la comprobación de conocimientos de estos capítulos:')} ` +
+          st.review_required.map(id => `<a href="${(APEX_CURRICULUM.byId(id) || {}).type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(id)}">${escapeHtml(id)}</a>`).join(', ') + '</p>';
+      } else if (st.blocked_reason === 'course_failed') {
+        body += `<p>${L2('The course was failed. Course content is closed.', 'El curso se reprobó. El contenido del curso está cerrado.')}</p>`;
+      } else if (st.blocked_reason === 'bank_unavailable') {
+        body += `<p>${L2('This assessment is not available yet.', 'Esta evaluación aún no está disponible.')}</p>`;
       }
+      if (st.can_start) cta = `<a class="btn btn-primary btn-lg" href="assessment.html?module=${n}">${st.open_attempt ? L2('Resume the assessment →', 'Continuar la evaluación →') : L2('Go to the assessment →', 'Ir a la evaluación →')}</a>`;
     }
-  };
+    box.innerHTML = `<h3 id="cpTestH">${L2('Module ' + n + ' assessment', 'Evaluación del módulo ' + n)}</h3>${body}` +
+      (cta ? `<div class="lesson-actions">${cta}</div>` : '');
+  }
 
   // ---------- FINISH-BUTTON FLOOR GATE ----------
   // While the loop player is on its last beat ("Finish ✓"), poll the server's
@@ -820,13 +782,15 @@
   function completePanel() {
     const next = (window.APEX_CURRICULUM && APEX_CURRICULUM.nextChapter)
       ? APEX_CURRICULUM.nextChapter(chapter.id) : null;
-    const nextBtn = next
+    const nextBtn = chapter.type === 'checkpoint'
+      ? `<a href="assessment.html?module=${chapter.moduleNum}" class="btn btn-primary btn-lg">${L2('Take the Module ' + chapter.moduleNum + ' assessment →', 'Presentar la evaluación del módulo ' + chapter.moduleNum + ' →')}</a>`
+      : next
       ? `<a href="${next.type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(next.id)}" class="btn btn-primary btn-lg">${L2('Next chapter · ' + next.id + ' →', 'Siguiente capítulo · ' + next.id + ' →')}</a>`
       : `<a href="dashboard.html?done=1" class="btn btn-primary btn-lg">${L2('Back to course →', 'Volver al curso →')}</a>`;
     return `
       <div class="complete-frame">
         <div class="complete-circle">
-          <svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+          <span data-icon="check" style="font-size:48px;color:white" aria-hidden="true"></span>
         </div>
         <h2 class="font-display" style="font-size: 32px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.02em;">${L2('Chapter', 'Capítulo')} ${chapter.id} ${L2('mastered.', 'dominado.')}</h2>
         <p style="color: var(--ink-500); margin: 0 0 8px;" id="completeBlurb"></p>
@@ -867,8 +831,8 @@
       <div class="feedback ${c.good ? 'good' : 'bad'}">
         <div class="feedback-icon">
           ${c.good
-            ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>'
-            : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+            ? '<span data-icon="check" style="font-size:20px" aria-hidden="true"></span>'
+            : '<span data-icon="x" style="font-size:20px" aria-hidden="true"></span>'
           }
         </div>
         <div>
@@ -914,8 +878,8 @@
       <div class="feedback ${correct ? 'good' : 'bad'}" style="margin-top: 18px;">
         <div class="feedback-icon">
           ${correct
-            ? '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg>'
-            : '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>'
+            ? '<span data-icon="check" style="font-size:20px" aria-hidden="true"></span>'
+            : '<span data-icon="x" style="font-size:20px" aria-hidden="true"></span>'
           }
         </div>
         <div>
@@ -961,16 +925,23 @@
     } catch (e) { /* if status unavailable, fall through (server still enforces) */ }
     // The server is the authority: it checks time, order and the recorded
     // quiz score. Only mark the chapter done locally once it agrees.
+    let saved = null;
     try {
-      await APEX_API.completeLesson({ lesson_id: chapter.id });
+      saved = await APEX_API.completeLesson({ lesson_id: chapter.id });
     } catch (e) {
       const d = e && e.body && e.body.detail;
       const err = d && d.error;
       alert(err === 'quiz_not_passed'
         ? L2('You need at least 70% on this chapter\'s questions to finish. Go back through the questions you missed and try again.',
              'Necesitas al menos 70% en las preguntas de este capítulo para terminar. Repasa las que fallaste e intenta de nuevo.')
+        : err === 'chapter_locked' && d.reason === 'module_assessment'
+        ? L2('Pass the Module ' + d.module + ' assessment first.', 'Primero aprueba la evaluación del módulo ' + d.module + '.')
+        : err === 'chapter_locked' && d.reason === 'assessment_in_progress'
+        ? L2('A graded test is open. Finish it first.', 'Hay una prueba calificada abierta. Termínala primero.')
         : err === 'chapter_locked'
         ? L2('Finish the previous chapter first.', 'Termina primero el capítulo anterior.')
+        : err === 'identity_check_pending' || err === 'identity_check_required'
+        ? L2('Answer your identity check first.', 'Primero responde tu verificación de identidad.')
         : L2('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.'));
       return;
     }
@@ -984,7 +955,7 @@
     // Render complete panel. With the loop player active the step DOM is gone,
     // so always build the completion panel into stepHost. (Legacy scenario flow
     // had a step-6 panel, but the loop player replaces that.)
-    const _loopActive = !!(window.APEX_LOOP && (chapter.body || chapter.exam || chapter.options));
+    const _loopActive = !!(window.APEX_LOOP && (chapter.body || chapter.options));
     if (!_loopActive && chapter.type === 'scenario' && chapter.options && chapter.quiz) {
       goStep(6);
     } else {
@@ -995,9 +966,9 @@
     const cc = document.getElementById('completedCount');
     if (cc) cc.textContent = `${completed}/${total}`;
     const blurb = document.getElementById('completeBlurb');
-    if (blurb) blurb.textContent = L2(`Credited ${credit} min toward your course hours.`, `Se acreditaron ${credit} min hacia las horas de tu curso.`);
-    fireXpBurst(50);
-    fireConfetti(120);
+    const credit = (saved && saved.chapterMinutes && saved.chapterMinutes[chapter.id]) || null;
+    if (blurb && credit) blurb.textContent = L2(`Credited ${credit} min toward your course hours.`, `Se acreditaron ${credit} min hacia las horas de tu curso.`);
+    // No confetti or XP animation: nothing distracting in instructional views (16 TAC §84.501(b)).
   }
   window.finishLesson = finishLesson;
 
@@ -1022,5 +993,6 @@
 </script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

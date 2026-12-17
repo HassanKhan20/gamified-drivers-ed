@@ -1,0 +1,787 @@
+{
+  "module": 3,
+  "title_en": "Vehicle Operation",
+  "title_es": "Operación del vehículo",
+  "questions": [
+    {
+      "id": "M03-001",
+      "chapter": "3.1",
+      "en": {
+        "q": "At 50 mph your right wheels drop off the pavement edge onto the shoulder. What does the Texas Driver Handbook tell you to do?",
+        "options": [
+          "Ease off the gas, brake gently, and steer back once you have slowed",
+          "Jerk the wheel left right away so the tires climb back onto the pavement",
+          "Brake as hard as you can so you stop on the shoulder immediately",
+          "Speed up so the tires have enough momentum to climb the edge"
+        ]
+      },
+      "es": {
+        "q": "A 50 mph, tus llantas derechas se salen de la orilla del pavimento hacia el acotamiento. ¿Qué dice el Manual del Conductor de Texas que hagas?",
+        "options": [
+          "Soltar el acelerador, frenar suave y regresar cuando hayas bajado la velocidad",
+          "Dar un volantazo a la izquierda para que las llantas suban al pavimento",
+          "Frenar con toda tu fuerza para pararte en el acotamiento de inmediato",
+          "Acelerar para que las llantas tengan impulso y suban la orilla"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A sudden swerve back at speed causes the overcorrection that sends cars across the lane or into a rollover. Slow first, then return smoothly.",
+      "explanation_es": "Regresar de golpe a alta velocidad causa la sobrecorrección que manda el carro al otro carril o lo voltea. Primero baja la velocidad y luego regresa con suavidad.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (running off the pavement)"
+    },
+    {
+      "id": "M03-002",
+      "chapter": "3.1",
+      "en": {
+        "q": "A front tire blows out on the highway and the car pulls hard to one side. What is the correct response?",
+        "options": [
+          "Brake hard right away so the car stops before the tire comes apart",
+          "Steer sharply toward the shoulder at once to get out of traffic",
+          "Accelerate briefly so the car's weight keeps it stable",
+          "Hold the wheel firmly, keep straight, ease off the gas, then brake gently"
+        ]
+      },
+      "es": {
+        "q": "Se revienta una llanta delantera en la carretera y el carro jala fuerte hacia un lado. ¿Cuál es la respuesta correcta?",
+        "options": [
+          "Frenar fuerte de inmediato para parar antes de que la llanta se deshaga",
+          "Dar un volantazo hacia el acotamiento para salir del tráfico",
+          "Acelerar un momento para que el peso del carro lo mantenga estable",
+          "Sujetar firme el volante, ir derecho, soltar el acelerador y luego frenar suave"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Hard braking during a blowout can throw the car into a skid. Keep it straight, let it slow, then brake gently and pull off.",
+      "explanation_es": "Frenar fuerte con una llanta reventada puede mandar el carro a un derrape. Mantenlo derecho, deja que baje la velocidad, frena con suavidad y oríllate.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (flat tire or blowout)"
+    },
+    {
+      "id": "M03-003",
+      "chapter": "3.1",
+      "en": {
+        "q": "Why should you hold the steering wheel with a firm but relaxed grip rather than squeezing it tightly?",
+        "options": [
+          "A tight grip on the wheel can accidentally set off the airbag",
+          "You can feel the road through the wheel, like a tire starting to slip",
+          "A relaxed grip makes it easier to steer safely with one hand",
+          "Texas law sets a maximum grip pressure for new drivers"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué debes sujetar el volante con un agarre firme pero relajado, en vez de apretarlo fuerte?",
+        "options": [
+          "Un agarre apretado puede activar la bolsa de aire por accidente",
+          "Puedes sentir el camino en el volante, como una llanta que empieza a patinar",
+          "Un agarre relajado facilita manejar con seguridad con una mano",
+          "La ley de Texas fija una presión máxima de agarre para nuevos conductores"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The wheel transmits feedback from the tires. A relaxed grip lets you sense a loss of traction early.",
+      "explanation_es": "El volante transmite lo que sienten las llantas. Un agarre relajado te deja notar a tiempo una pérdida de tracción.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-004",
+      "chapter": "3.1",
+      "en": {
+        "q": "A dog runs into your lane. The right shoulder is wide open. Where should your eyes go as you react?",
+        "options": [
+          "At the dog, so you know exactly where it is at every moment",
+          "At the open shoulder, where you want the car to go",
+          "In your rearview mirror, to check who is behind you",
+          "Down at the steering wheel, to see how far you have turned"
+        ]
+      },
+      "es": {
+        "q": "Un perro se mete a tu carril. El acotamiento derecho está completamente libre. ¿Hacia dónde debe ir tu mirada al reaccionar?",
+        "options": [
+          "Al perro, para saber exactamente dónde está en todo momento",
+          "Al acotamiento libre, hacia donde quieres que vaya el carro",
+          "Al espejo retrovisor, para ver quién viene detrás",
+          "Abajo al volante, para ver cuánto has girado"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Your hands follow your eyes. Staring at the hazard tends to steer you into it.",
+      "explanation_es": "Tus manos siguen a tus ojos. Mirar fijamente el peligro tiende a llevarte directo hacia él.",
+      "source": "Goodlane ch. 3.1 (target fixation)"
+    },
+    {
+      "id": "M03-005",
+      "chapter": "3.1",
+      "en": {
+        "q": "Why do sharp, jerky steering corrections at highway speed so often end in a rollover or spin?",
+        "options": [
+          "The car swings past center, the driver corrects again, and the swings grow",
+          "Sharp corrections overload and shut off the power steering system",
+          "A sudden steering input can trigger the airbags to deploy",
+          "Stability systems lock the brakes whenever the wheel is jerked"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué las correcciones bruscas del volante a velocidad de carretera muchas veces terminan en volcadura o en un trompo?",
+        "options": [
+          "El carro se pasa del centro, el conductor corrige otra vez y el vaivén crece",
+          "Las correcciones bruscas sobrecargan y apagan la dirección hidráulica",
+          "Un volantazo repentino puede hacer que se activen las bolsas de aire",
+          "Los sistemas de estabilidad bloquean los frenos cuando das un volantazo"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Overcorrection builds a growing side-to-side swing. Smooth, small inputs and smooth unwinding prevent it.",
+      "explanation_es": "La sobrecorrección crea un vaivén cada vez más grande. Movimientos pequeños y suaves, y regresar el volante con suavidad, lo evitan.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-006",
+      "chapter": "3.1",
+      "en": {
+        "q": "Steering with one hand at the top of the wheel (12 o'clock) is risky mainly because:",
+        "options": [
+          "It is the hand position DPS examiners prefer to see on the road test",
+          "It makes the turn signal harder to cancel after a turn",
+          "It wears out the steering wheel cover faster than 9 and 3",
+          "It gives poor control and puts your arm in the airbag's path"
+        ]
+      },
+      "es": {
+        "q": "Manejar con una mano en la parte de arriba del volante (las 12) es riesgoso principalmente porque:",
+        "options": [
+          "Es la posición que prefieren ver los examinadores del DPS en el examen",
+          "Hace más difícil apagar la direccional después de una vuelta",
+          "Desgasta la funda del volante más rápido que 9 y 3",
+          "Da poco control y pone tu brazo en la trayectoria de la bolsa de aire"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Two hands at 9 and 3 give balanced control and keep your arms out of the airbag's path.",
+      "explanation_es": "Las dos manos en 9 y 3 dan control equilibrado y mantienen tus brazos fuera de la trayectoria de la bolsa de aire.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-007",
+      "chapter": "3.1",
+      "en": {
+        "q": "As you begin a right turn at an intersection, where should you look?",
+        "options": [
+          "At the curb right next to your front wheel, so you don't hit it",
+          "At the hood, to line the car up with the lane markings",
+          "Through the turn, toward where you want to end up",
+          "At the car behind you in the mirror, until the turn is done"
+        ]
+      },
+      "es": {
+        "q": "Al empezar una vuelta a la derecha en una intersección, ¿hacia dónde debes mirar?",
+        "options": [
+          "A la banqueta junto a tu llanta delantera, para no pegarle",
+          "Al cofre, para alinear el carro con las líneas del carril",
+          "A través de la vuelta, hacia donde quieres terminar",
+          "Al carro de atrás por el espejo, hasta terminar la vuelta"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Looking through the turn lets your hands steer a smooth path and shows you pedestrians and traffic in the lane you are entering.",
+      "explanation_es": "Mirar a través de la vuelta hace que tus manos sigan una trayectoria suave y te deja ver peatones y tráfico en el carril al que entras.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-008",
+      "chapter": "3.1",
+      "en": {
+        "q": "You glance at a billboard for a few seconds and notice the car has drifted toward the shoulder. What does this show?",
+        "options": [
+          "The steering is out of alignment and needs to be repaired",
+          "The car tends to drift toward where you are looking",
+          "Billboards are placed illegally close to the highway",
+          "You need to hold the wheel much tighter on the highway"
+        ]
+      },
+      "es": {
+        "q": "Miras un anuncio espectacular unos segundos y notas que el carro se fue hacia el acotamiento. ¿Qué te demuestra esto?",
+        "options": [
+          "La dirección está desalineada y hay que repararla",
+          "El carro tiende a irse hacia donde estás mirando",
+          "Los anuncios están ilegalmente cerca de la carretera",
+          "Necesitas apretar mucho más el volante en carretera"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Hands follow the eyes without you noticing. Keeping your eyes on your intended path keeps the car there.",
+      "explanation_es": "Las manos siguen a los ojos sin que te des cuenta. Mantener la vista en tu camino mantiene el carro ahí.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-009",
+      "chapter": "3.1",
+      "en": {
+        "q": "After finishing a normal turn, how should you bring the steering wheel back to straight?",
+        "options": [
+          "Feed it back through your hands with push-pull",
+          "Let go of the wheel so it spins back to center on its own",
+          "Wait until you are fully in the lane, then yank it straight",
+          "Leave it turned and correct your path with the brakes"
+        ]
+      },
+      "es": {
+        "q": "Al terminar una vuelta normal, ¿cómo debes regresar el volante a recto?",
+        "options": [
+          "Regresarlo pasándolo por tus manos con empuja-jala",
+          "Soltar el volante para que regrese solo al centro",
+          "Esperar a estar en el carril y luego jalarlo de golpe",
+          "Dejarlo girado y corregir el rumbo con los frenos"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Letting the wheel spin freely means you are not in control for a moment. Unwind smoothly with both hands available.",
+      "explanation_es": "Dejar que el volante gire solo significa que por un momento no tienes el control. Regrésalo con suavidad y con las dos manos disponibles.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-010",
+      "chapter": "3.1",
+      "en": {
+        "q": "On a two-lane road at night, you sense your car starting to slide toward the ditch. Which reaction gives you the best chance?",
+        "options": [
+          "Stare at the ditch so you can judge exactly how close it is",
+          "Brake as hard as possible and hold the wheel where it is",
+          "Turn the wheel hard in the opposite direction to pull away",
+          "Look down your lane and make small, smooth steering inputs"
+        ]
+      },
+      "es": {
+        "q": "En un camino de dos carriles de noche, sientes que el carro empieza a deslizarse hacia la cuneta. ¿Qué reacción te da la mejor oportunidad?",
+        "options": [
+          "Mirar fijo la cuneta para calcular qué tan cerca está",
+          "Frenar con toda la fuerza y dejar el volante donde está",
+          "Girar fuerte el volante al lado contrario para alejarte",
+          "Mirar hacia tu carril y hacer movimientos pequeños y suaves"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Eyes on the escape path and smooth inputs keep the tires gripping. Staring at the ditch or yanking the wheel makes the slide worse.",
+      "explanation_es": "La vista en la salida y movimientos suaves mantienen el agarre de las llantas. Mirar la cuneta o dar un volantazo empeora el derrape.",
+      "source": "Goodlane ch. 3.1"
+    },
+    {
+      "id": "M03-011",
+      "chapter": "3.2",
+      "en": {
+        "q": "The Texas Driver Handbook recommends what minimum following interval for a beginning driver traveling above 30 mph in good conditions?",
+        "options": [
+          "1 second",
+          "2 seconds",
+          "4 seconds",
+          "8 seconds"
+        ]
+      },
+      "es": {
+        "q": "¿Qué intervalo mínimo de distancia de seguimiento recomienda el Manual del Conductor de Texas para un conductor principiante que va a más de 30 mph en buenas condiciones?",
+        "options": [
+          "1 segundo",
+          "2 segundos",
+          "4 segundos",
+          "8 segundos"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "DL-7 calls a four-second interval the best practice above 30 mph for beginning drivers, with more time in poor conditions.",
+      "explanation_es": "El DL-7 dice que un intervalo de cuatro segundos es la mejor práctica arriba de 30 mph para conductores principiantes, y más tiempo en malas condiciones.",
+      "source": "Texas Driver Handbook DL-7 ch. 8 (speed and following distance)"
+    },
+    {
+      "id": "M03-012",
+      "chapter": "3.2",
+      "en": {
+        "q": "How do you measure your following distance in seconds?",
+        "options": [
+          "Count the number of car lengths between you and the car ahead",
+          "Read your speedometer and divide the number by ten",
+          "Count from when the car ahead passes a fixed point until you reach it",
+          "Count how long the car ahead takes to come to a stop"
+        ]
+      },
+      "es": {
+        "q": "¿Cómo mides tu distancia de seguimiento en segundos?",
+        "options": [
+          "Contar cuántos largos de carro hay entre tú y el de adelante",
+          "Leer el velocímetro y dividir el número entre diez",
+          "Contar desde que el carro de adelante pasa un punto fijo hasta que tú llegas",
+          "Contar cuánto tarda el carro de adelante en pararse"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Pick a sign, shadow, or overpass. The seconds between the other car passing it and you passing it is your gap.",
+      "explanation_es": "Escoge una señal, una sombra o un puente. Los segundos entre que el otro carro lo pasa y tú lo pasas son tu distancia.",
+      "source": "Goodlane ch. 3.2; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M03-013",
+      "chapter": "3.2",
+      "en": {
+        "q": "On dry pavement, about what happens to total stopping distance when you go from 30 mph to 60 mph?",
+        "options": [
+          "It exactly doubles, from about 110 feet to about 220 feet",
+          "It roughly triples, from about 110 to about 300 feet",
+          "It stays about the same if your brakes are in good shape",
+          "It goes up by only about 10 percent on dry pavement"
+        ]
+      },
+      "es": {
+        "q": "En pavimento seco, ¿qué pasa más o menos con la distancia total de frenado cuando pasas de 30 mph a 60 mph?",
+        "options": [
+          "Se duplica exactamente, de unos 110 pies a unos 220 pies",
+          "Casi se triplica, de unos 110 a unos 300 pies",
+          "Se queda más o menos igual si tus frenos están bien",
+          "Sube solo como un 10 por ciento en pavimento seco"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The handbook's table shows about 109 feet at 30 mph and 303 feet at 60 mph, because braking distance grows with the square of speed.",
+      "explanation_es": "La tabla del manual muestra unos 109 pies a 30 mph y 303 pies a 60 mph, porque la distancia de frenado crece con el cuadrado de la velocidad.",
+      "source": "Texas Driver Handbook DL-7 ch. 8 (approximate stopping distances)"
+    },
+    {
+      "id": "M03-014",
+      "chapter": "3.2",
+      "en": {
+        "q": "You are following a car at 40 mph with only a one-second gap. The driver ahead slams on the brakes. Why are you likely to hit them?",
+        "options": [
+          "Your reaction time alone is longer than your one-second gap",
+          "Your brakes are weaker than the brakes on the car ahead",
+          "Following closely makes your tires lose grip on the road",
+          "The car ahead stops instantly because it started braking first"
+        ]
+      },
+      "es": {
+        "q": "Vas detrás de un carro a 40 mph con solo un segundo de distancia. El conductor de adelante frena de golpe. ¿Por qué es probable que le pegues?",
+        "options": [
+          "Solo tu tiempo de reacción ya es más largo que tu segundo de distancia",
+          "Tus frenos son más débiles que los del carro de adelante",
+          "Seguir muy de cerca hace que tus llantas pierdan agarre",
+          "El carro de adelante se para al instante porque frenó primero"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "During reaction time you are still moving at full speed. A gap shorter than your reaction time leaves no room to brake.",
+      "explanation_es": "Durante el tiempo de reacción sigues a toda velocidad. Una distancia menor que tu tiempo de reacción no deja espacio para frenar.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-015",
+      "chapter": "3.2",
+      "en": {
+        "q": "Which of these makes your reaction distance longer?",
+        "options": [
+          "Having brand-new tires with deep tread",
+          "Driving on dry, clean pavement",
+          "Having anti-lock brakes (ABS)",
+          "Being tired or distracted"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál de estas cosas hace más larga tu distancia de reacción?",
+        "options": [
+          "Tener llantas nuevas con dibujo profundo",
+          "Manejar en pavimento seco y limpio",
+          "Tener frenos antibloqueo (ABS)",
+          "Estar cansado o distraído"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Reaction distance depends on how fast you notice and respond. Fatigue and distraction slow that down; tires and ABS affect braking, not reaction.",
+      "explanation_es": "La distancia de reacción depende de qué tan rápido notas y respondes. El cansancio y la distracción la alargan; las llantas y el ABS afectan el frenado, no la reacción.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-016",
+      "chapter": "3.2",
+      "en": {
+        "q": "In a car with anti-lock brakes (ABS), what should you do during an emergency stop?",
+        "options": [
+          "Pump the brake pedal quickly on and off to avoid a skid",
+          "Let off the brake as soon as you feel the pedal vibrate",
+          "Press firmly and keep pressing, even if the pedal pulses",
+          "Pull the parking brake instead of using the pedal"
+        ]
+      },
+      "es": {
+        "q": "En un carro con frenos antibloqueo (ABS), ¿qué debes hacer en un frenado de emergencia?",
+        "options": [
+          "Bombear el pedal rápido, pisando y soltando, para no derrapar",
+          "Soltar el freno en cuanto sientas que el pedal vibra",
+          "Pisar firme y no soltar, aunque el pedal vibre",
+          "Jalar el freno de mano en vez de usar el pedal"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The pulsing is the ABS working. Keep steady pressure; ABS keeps the wheels from locking so you can still steer.",
+      "explanation_es": "La vibración es el ABS funcionando. Mantén la presión; el ABS evita que se bloqueen las llantas para que puedas seguir dirigiendo.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-017",
+      "chapter": "3.2",
+      "en": {
+        "q": "Why is following distance measured as a time gap instead of a set number of feet?",
+        "options": [
+          "Distances in feet cannot be judged from inside a moving car",
+          "A time gap automatically grows in feet as your speed rises",
+          "Texas law states following distance only in seconds",
+          "A time gap stays the same number of feet at any speed"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué la distancia de seguimiento se mide en segundos en vez de un número fijo de pies?",
+        "options": [
+          "Las distancias en pies no se pueden calcular desde un carro en movimiento",
+          "Una distancia en segundos crece en pies cuando subes la velocidad",
+          "La ley de Texas marca la distancia de seguimiento solo en segundos",
+          "Una distancia en segundos equivale a los mismos pies a cualquier velocidad"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "At higher speeds you need more room. Counting seconds grows the distance in feet as you go faster.",
+      "explanation_es": "A mayor velocidad necesitas más espacio. Contar segundos hace que la distancia en pies crezca cuando vas más rápido.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-018",
+      "chapter": "3.2",
+      "en": {
+        "q": "A driver is tailgating you on a two-lane road. What is the safest response?",
+        "options": [
+          "Leave more room ahead so you can brake gently, and let them pass",
+          "Tap your brakes several times to warn the tailgater to back off",
+          "Speed up to put more distance between you and the tailgater",
+          "Stop suddenly so the tailgater learns to keep a safe distance"
+        ]
+      },
+      "es": {
+        "q": "Un conductor viene pegado detrás de ti en un camino de dos carriles. ¿Cuál es la respuesta más segura?",
+        "options": [
+          "Dejar más espacio adelante para frenar suave, y dejar que te rebase",
+          "Darle varios toques al freno para que se aleje",
+          "Acelerar para poner más distancia entre tú y él",
+          "Frenar de golpe para que aprenda a guardar su distancia"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "More room ahead means you won't have to brake hard, which protects you from the driver behind.",
+      "explanation_es": "Más espacio adelante significa que no vas a tener que frenar fuerte, y eso te protege del conductor de atrás.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-019",
+      "chapter": "3.2",
+      "en": {
+        "q": "You are driving down a long, steep hill. What does the Texas Driver Handbook advise?",
+        "options": [
+          "Shift to neutral to save fuel and brake only near the bottom",
+          "Keep light pressure on the brakes the whole way down the hill",
+          "Turn off the engine and let the car coast down",
+          "Use a lower gear to help slow down; never coast in neutral"
+        ]
+      },
+      "es": {
+        "q": "Vas bajando una cuesta larga y empinada. ¿Qué aconseja el Manual del Conductor de Texas?",
+        "options": [
+          "Poner neutral para ahorrar gasolina y frenar solo cerca del final",
+          "Ir pisando ligeramente el freno durante toda la bajada",
+          "Apagar el motor y dejar que el carro baje solo",
+          "Usar una velocidad baja para ayudar a frenar; nunca bajar en neutral"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A lower gear uses the engine to hold speed. Coasting in neutral or riding the brakes can overheat them and leave you unable to stop.",
+      "explanation_es": "Una velocidad baja usa el motor para controlar la velocidad. Bajar en neutral o con el pie en el freno puede sobrecalentarlos y dejarte sin frenos.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (driving down a steep hill)"
+    },
+    {
+      "id": "M03-020",
+      "chapter": "3.2",
+      "en": {
+        "q": "It has just started to rain on a 65 mph highway. Which part of your total stopping distance gets longer?",
+        "options": [
+          "Only the reaction distance, because rain distracts you",
+          "Neither part, as long as your car has ABS",
+          "The braking distance",
+          "Both parts get shorter because the pavement is cooler"
+        ]
+      },
+      "es": {
+        "q": "Acaba de empezar a llover en una carretera de 65 mph. ¿Qué parte de tu distancia total de frenado se alarga?",
+        "options": [
+          "Solo la de reacción, porque la lluvia te distrae",
+          "Ninguna, siempre que tu carro tenga ABS",
+          "La distancia de frenado",
+          "Las dos se acortan porque el pavimento está más fresco"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Reaction distance is the same wet or dry; braking distance can roughly double on wet pavement, so increase your gap.",
+      "explanation_es": "La distancia de reacción es igual en seco o mojado; la de frenado puede casi duplicarse en pavimento mojado, así que aumenta tu distancia.",
+      "source": "Goodlane ch. 3.2"
+    },
+    {
+      "id": "M03-021",
+      "chapter": "3.3",
+      "en": {
+        "q": "You are approaching a sharp curve too fast. When is the best time to slow down?",
+        "options": [
+          "In the middle of the curve, when you feel the car lean",
+          "Before the curve, while the car is still going straight",
+          "Right at the tightest point of the curve",
+          "After the curve, since braking in a curve is impossible"
+        ]
+      },
+      "es": {
+        "q": "Te acercas demasiado rápido a una curva cerrada. ¿Cuál es el mejor momento para bajar la velocidad?",
+        "options": [
+          "A la mitad de la curva, cuando sientes que el carro se inclina",
+          "Antes de la curva, mientras el carro todavía va derecho",
+          "Justo en la parte más cerrada de la curva",
+          "Después de la curva, porque es imposible frenar en curva"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Braking in a straight line can use almost all the tires' grip. Braking hard while turning asks for more grip than the tires have.",
+      "explanation_es": "Frenar en línea recta puede usar casi todo el agarre de las llantas. Frenar fuerte mientras das vuelta pide más agarre del que tienen.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-022",
+      "chapter": "3.3",
+      "en": {
+        "q": "On a wet curve, the rear of your car starts sliding to the right. According to the Texas Driver Handbook, what should you do?",
+        "options": [
+          "Ease off the gas and steer gently to the right",
+          "Steer hard to the left, away from the direction of the skid",
+          "Brake hard and hold the steering wheel perfectly still",
+          "Accelerate firmly so the car pulls itself back straight"
+        ]
+      },
+      "es": {
+        "q": "En una curva mojada, la parte de atrás de tu carro empieza a deslizarse hacia la derecha. Según el Manual del Conductor de Texas, ¿qué debes hacer?",
+        "options": [
+          "Soltar el acelerador y girar suavemente a la derecha",
+          "Girar fuerte a la izquierda, al lado contrario del derrape",
+          "Frenar fuerte y dejar el volante completamente quieto",
+          "Acelerar con firmeza para que el carro se enderece solo"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Do not brake hard; ease off the gas and steer in the direction of the skid, then gently straighten as you regain control.",
+      "explanation_es": "No frenes fuerte; suelta el acelerador y gira hacia donde se desliza la parte de atrás, y endereza suavemente al recuperar el control.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (steering out of a skid)"
+    },
+    {
+      "id": "M03-023",
+      "chapter": "3.3",
+      "en": {
+        "q": "You press the gas hard in the middle of a turn and the car keeps going wide instead of following the curve. What happened?",
+        "options": [
+          "The rear tires gained so much grip that they pushed the car wide",
+          "The brakes locked automatically when you pressed the gas",
+          "You turned the steering wheel too little before the turn began",
+          "Weight shifted rearward, taking grip from the front tires"
+        ]
+      },
+      "es": {
+        "q": "Aceleras fuerte a la mitad de una vuelta y el carro se sigue abriendo en vez de seguir la curva. ¿Qué pasó?",
+        "options": [
+          "Las llantas traseras agarraron tanto que empujaron el carro hacia afuera",
+          "Los frenos se bloquearon solos al pisar el acelerador",
+          "Giraste muy poco el volante antes de empezar la vuelta",
+          "El peso se fue hacia atrás y les quitó agarre a las llantas delanteras"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Accelerating unloads the front tires. In a turn that means less steering grip, so the car pushes wide.",
+      "explanation_es": "Acelerar le quita peso a las llantas delanteras. En una vuelta eso significa menos agarre para dirigir, y el carro se abre.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-024",
+      "chapter": "3.3",
+      "en": {
+        "q": "During a sharp left turn, which tires carry most of the car's weight?",
+        "options": [
+          "The left-side (inside) tires",
+          "The rear tires only",
+          "The right-side (outside) tires",
+          "All four tires equally"
+        ]
+      },
+      "es": {
+        "q": "En una vuelta cerrada a la izquierda, ¿qué llantas cargan la mayor parte del peso del carro?",
+        "options": [
+          "Las llantas del lado izquierdo (las de adentro)",
+          "Solo las llantas traseras",
+          "Las llantas del lado derecho (las de afuera)",
+          "Las cuatro por igual"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "In a turn, weight shifts toward the outside of the curve, so the outside tires do most of the cornering work.",
+      "explanation_es": "En una vuelta, el peso se va hacia el lado de afuera de la curva, así que las llantas de afuera hacen casi todo el trabajo.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-025",
+      "chapter": "3.3",
+      "en": {
+        "q": "Compared with dry pavement, about how much grip do your tires have on ice?",
+        "options": [
+          "About the same, if the tires are new",
+          "A small fraction, roughly a tenth",
+          "About three-quarters as much",
+          "More, because ice is smooth and flat"
+        ]
+      },
+      "es": {
+        "q": "Comparado con pavimento seco, ¿cuánto agarre tienen más o menos tus llantas sobre hielo?",
+        "options": [
+          "Más o menos lo mismo, si las llantas son nuevas",
+          "Una fracción pequeña, como una décima parte",
+          "Como tres cuartas partes",
+          "Más, porque el hielo es liso y plano"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Ice can cut available grip to around 10 percent, so every input must be gentle and every distance much longer.",
+      "explanation_es": "El hielo puede bajar el agarre a cerca del 10 por ciento, así que cada movimiento debe ser suave y cada distancia mucho más larga.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-026",
+      "chapter": "3.3",
+      "en": {
+        "q": "Pulling away from a light on a wet road, your drive wheels start to spin and the car slides a little. What should you do?",
+        "options": [
+          "Ease off the gas smoothly until the tires grip again",
+          "Press the gas harder to get through the slippery spot",
+          "Brake hard to stop the spinning",
+          "Turn the wheel sharply to find dry pavement"
+        ]
+      },
+      "es": {
+        "q": "Al arrancar en un semáforo con el camino mojado, las llantas empiezan a patinar y el carro se desliza un poco. ¿Qué debes hacer?",
+        "options": [
+          "Soltar el acelerador con suavidad hasta que las llantas vuelvan a agarrar",
+          "Acelerar más para pasar la parte resbalosa",
+          "Frenar fuerte para que dejen de patinar",
+          "Girar el volante de golpe para buscar pavimento seco"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A skid means you asked for more grip than the tires have. Reduce the input that caused it.",
+      "explanation_es": "Un derrape significa que pediste más agarre del que tienen las llantas. Reduce lo que lo provocó.",
+      "source": "Goodlane ch. 3.3; Texas Driver Handbook DL-7 ch. 9"
+    },
+    {
+      "id": "M03-027",
+      "chapter": "3.3",
+      "en": {
+        "q": "Which tire condition most increases the chance of skidding on a wet road?",
+        "options": [
+          "Brand-new tread",
+          "Tires inflated to the recommended pressure",
+          "Tires that were recently rotated",
+          "Worn tread with little depth left"
+        ]
+      },
+      "es": {
+        "q": "¿Qué condición de las llantas aumenta más la probabilidad de derrapar en un camino mojado?",
+        "options": [
+          "Dibujo nuevo",
+          "Llantas infladas a la presión recomendada",
+          "Llantas que se rotaron hace poco",
+          "Dibujo gastado con poca profundidad"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Tread grooves move water out from under the tire. Worn tread cannot, so grip drops sharply on wet roads.",
+      "explanation_es": "Las ranuras del dibujo sacan el agua de debajo de la llanta. Si están gastadas no pueden, y el agarre baja mucho en mojado.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (skids)"
+    },
+    {
+      "id": "M03-028",
+      "chapter": "3.3",
+      "en": {
+        "q": "In a car without ABS, you brake so hard that the wheels lock. You turn the wheel, but the car keeps sliding straight. Why?",
+        "options": [
+          "The steering wheel disconnects from the wheels whenever you brake hard",
+          "The car is too heavy to change direction at that speed",
+          "Sliding tires can't steer; easing off the brake lets them roll again",
+          "You did not turn the steering wheel far enough to the side"
+        ]
+      },
+      "es": {
+        "q": "En un carro sin ABS frenas tan fuerte que se bloquean las llantas. Giras el volante, pero el carro sigue deslizándose derecho. ¿Por qué?",
+        "options": [
+          "El volante se desconecta de las llantas cuando frenas fuerte",
+          "El carro es demasiado pesado para cambiar de dirección a esa velocidad",
+          "Las llantas que se deslizan no dirigen; aflojar el freno las deja girar",
+          "No giraste el volante lo suficiente hacia el lado"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Locked wheels have used all their grip for braking, leaving none for steering. Release enough brake to let them roll.",
+      "explanation_es": "Las llantas bloqueadas usan todo su agarre para frenar y no les queda para dirigir. Afloja el freno lo suficiente para que giren.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-029",
+      "chapter": "3.3",
+      "en": {
+        "q": "When you brake hard in a straight line, what happens to the rear tires?",
+        "options": [
+          "They gain grip because weight shifts back onto them",
+          "They lose some grip as weight shifts forward",
+          "Nothing changes for the rear tires during braking",
+          "They lift completely off the road surface"
+        ]
+      },
+      "es": {
+        "q": "Cuando frenas fuerte en línea recta, ¿qué les pasa a las llantas traseras?",
+        "options": [
+          "Ganan agarre porque el peso se carga sobre ellas",
+          "Pierden algo de agarre porque el peso se va adelante",
+          "No les pasa nada a las llantas traseras al frenar",
+          "Se levantan por completo del pavimento"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Braking loads the front tires and unloads the rear, which is why hard braking plus steering can make the rear step out.",
+      "explanation_es": "Frenar carga las llantas delanteras y descarga las traseras; por eso frenar fuerte y girar a la vez puede hacer que se salga la parte de atrás.",
+      "source": "Goodlane ch. 3.3"
+    },
+    {
+      "id": "M03-030",
+      "chapter": "3.3",
+      "en": {
+        "q": "Why does driving with smooth, gradual inputs ('slow hands, slow feet') help prevent skids?",
+        "options": [
+          "Sudden inputs demand a lot of grip at once and can exceed the limit",
+          "Smooth inputs make the engine produce more power to the wheels",
+          "Gradual inputs are what switch on the traction control system",
+          "Smooth driving keeps the tires cooler, which adds extra grip"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué manejar con movimientos suaves y graduales ('manos lentas, pies lentos') ayuda a evitar derrapes?",
+        "options": [
+          "Los movimientos bruscos piden mucho agarre de golpe y pasan el límite",
+          "Los movimientos suaves hacen que el motor mande más potencia a las llantas",
+          "Los movimientos graduales son los que activan el control de tracción",
+          "Manejar suave mantiene las llantas frías y eso da más agarre"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Grip is a limited budget. Smooth inputs spend it gradually and keep you under the limit.",
+      "explanation_es": "El agarre es un presupuesto limitado. Los movimientos suaves lo gastan poco a poco y te mantienen abajo del límite.",
+      "source": "Goodlane ch. 3.3"
+    }
+  ]
+}

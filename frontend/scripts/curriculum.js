@@ -21,23 +21,28 @@ window.APEX_CURRICULUM = {
           "minutes": 30,
           "type": "reading",
           "body": [
-            "Welcome to Goodlane's Texas teen driver education course. This course is delivered through the Parent-Taught Driver Education (PTDE) program: you complete the classroom portion online, and an eligible parent or guardian teaches the in-car portion. This first chapter explains how the course is organized, what the state requires, who is responsible for what, and how the highway transportation system you are joining fits together.",
-            "The course is divided into 12 modules and 54 chapters. Each chapter is one of three types. Readings explain a topic and end with a short quiz. Scenarios place you in a specific traffic situation, ask you to choose a response, and explain the outcome and the rule behind it. Checkpoints at the end of each module review that module's material. Module One covers the first six hours of classroom instruction, which you must finish before you can apply for a learner license.",
-            "Texas sets a minimum amount of classroom instruction for teen driver education. Under the rules of the Texas Department of Licensing and Regulation (TDLR), that minimum is currently 24 hours. This course is longer than the state minimum, so finishing every chapter more than satisfies it. Each chapter also has a minimum time, and you need to pass its quiz before moving on.",
-            "Because this course is taken online, the state requires certain checks. The course timer runs only while you are actively working and pauses when you are idle. During the course you will be asked personal validation questions to confirm that you are the person taking it. These checks protect the value of your certificate; they are not there to slow you down.",
-            "When you complete Module One, the course provider issues the first part of the Texas driver education certificate (form DE-964), which you need to apply for a learner license. When you complete the full course, the provider issues the second part, which you need for your provisional license. The certificate is issued by the course provider, not by TDLR or DPS.",
-            "Classroom work is only part of the process. In the Parent-Taught program the student must also complete 44 hours of in-car work: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice driving, at least 10 of them at night. Any adult supervising practice driving must be at least 21 and have held a license for at least one year. Before the driving test you must also complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, within 90 days before the test.",
-            "The roles are divided clearly. The student completes the lessons, quizzes, and checkpoints, and takes the in-car practice seriously. The parent-instructor teaches the in-car lessons, keeps the driving log accurate, and decides when the student is ready for more difficult conditions such as night, rain, or freeway driving. Parents should follow the matching parent guide for each module so the in-car lessons build on the classroom material.",
-            "Driving takes place inside the highway transportation system, which has three parts: people, vehicles, and roadways. People include drivers, passengers, pedestrians, cyclists, and the officials who make and enforce traffic laws. Vehicles range from bicycles and motorcycles to cars, buses, and 18-wheelers, each with a different size, weight, and stopping distance. Roadways include city streets, rural roads, and freeways, along with the signs, signals, and markings that control them. In Texas, the Legislature writes the traffic laws, DPS licenses drivers and gives the tests, TDLR regulates driver education courses, and local and state officers enforce the law.",
-            "Most crashes happen when one part of the system fails — a distracted driver, a worn tire, a hidden curve — and the other parts cannot make up for it. Motor vehicle crashes are a leading cause of death for U.S. teenagers, and risk is highest in the first months of driving alone, when experience is lowest. This course gives you the knowledge; supervised practice turns it into skill. When a scenario asks you to make a decision, choose what you would actually do on the road, and treat a missed quiz question as a signal to review that material."
+            "Welcome to Goodlane's Texas teen driver education course. It is delivered through the Parent-Taught Driver Education (PTDE) program: you complete the classroom portion online, and an eligible parent, guardian, or designated adult teaches the in-car portion. Before any in-car lesson starts, that adult must be approved by the Texas Department of Licensing and Regulation (TDLR) as your parent-taught instructor. This first chapter explains how the course is organized, what the state requires, who is responsible for what, and how the highway transportation system you are joining fits together.",
+            "The course is divided into 12 modules, and each module is a set of chapters. Readings explain a topic. Scenarios place you in a specific traffic situation, ask you to choose a response, and explain the outcome and the rule behind it. Checkpoints review what you have covered. Module One, called Traffic Laws by TDLR's Program of Organized Instruction, takes at least six hours. It covers driving as a privilege, your license, right-of-way, signs, signals and pavement markings, controlling traffic flow, alcohol and other drugs, and cooperating with other road users. You must finish and pass Module One before you can apply for a learner license.",
+            "Texas sets a minimum amount of classroom instruction for teen driver education: under TDLR rules it is currently 24 hours. This course meets that minimum. Every chapter also has its own minimum time, which is based on how much instruction the chapter contains, and the chapter is not complete until you have spent that time and passed its knowledge check.",
+            "There are two kinds of questions in this course, and they work differently. Knowledge checks are the questions inside each chapter. They are for learning: you see whether you were right, you read an explanation, and you need at least 70 percent to finish the chapter. Module tests are graded. At the end of every module the server gives you a secure test drawn from a question bank, and it never shows you the correct answers. The Module One test has 20 questions, and you pass with 70 percent or better. If you fail, you must review the module, which means reopening its chapters and passing their knowledge checks again, before you retest, and each retest uses questions you have not seen. Three failed attempts at the same test end the course, so treat every module test seriously. A final exam at the end of the course works the same way.",
+            "Because this course is taken online, the state requires certain checks. The course timer runs only while you are actively working and pauses when you are idle. During the course you will be asked personal validation questions to confirm that you are the person taking it. TDLR also limits instruction to six hours per day, and no more than two of those hours may be behind-the-wheel instruction, so plan to spread the course over several days. Short breaks are part of good learning; take them between chapters.",
+            "When you pass Module One, Goodlane issues the first part of your Texas Driver Education Certificate of Completion. It is issued electronically on TDLR's form DEE-964, the electronic version of the DE-964. You take that learner-license part to DPS when you apply for your learner license. When you finish the whole course and pass the final exam, Goodlane issues the second part, which carries the same certificate number and is needed for your provisional license. The certificate comes from the course provider, not from TDLR or DPS, and the name on it must match your legal name on your identification documents.",
+            "Your required reference for this course is the official Texas Driver Handbook, published free by the Texas Department of Public Safety (DPS). The English edition is form DL-7, at dps.texas.gov/Internetforms/Forms/DL-7.pdf, and the Spanish edition is form DL-7S, at dps.texas.gov/Internetforms/Forms/DL-7S.pdf. Download it now and keep it open while you study, because many chapters point to it. The DPS knowledge test is built on this handbook. The handbook itself says it is a guide, not the official text of the law, and the Legislature changes traffic laws every two years. When this course describes a recent change that an older printing of the handbook does not show yet, the law controls.",
+            "Classroom work is only part of the process. In the Parent-Taught program you must also complete 44 hours of in-car work: 7 hours of behind-the-wheel instruction and 7 hours of in-car observation with your parent-instructor, plus 30 hours of supervised practice driving, at least 10 of them at night. Any adult supervising practice driving must be at least 21 and have held a license for at least one year. You may not drive at all until you hold a learner license. Before the driving test you must also complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, within 90 days before the test.",
+            "The roles are divided clearly. You complete the lessons, knowledge checks, and module tests yourself, and you take the in-car practice seriously. Your parent-instructor teaches the in-car lessons, keeps the driving log accurate, and decides when you are ready for harder conditions such as night, rain, or freeway driving. Parents should follow the matching parent guide for each module so the in-car lessons build on the classroom material.",
+            "Driving takes place inside the highway transportation system, or HTS, which has three parts: people, vehicles, and roadways. People include drivers, passengers, pedestrians, cyclists, and the officials who make and enforce traffic laws. Vehicles range from bicycles and motorcycles to cars, buses, and 18-wheelers, each with a different size, weight, and stopping distance. Roadways include city streets, rural roads, and freeways, along with the signs, signals, and markings that control them. In Texas, the Legislature writes the traffic laws, DPS licenses drivers and gives the tests, the Texas Department of Motor Vehicles (TxDMV) handles vehicle titles and registration, TDLR regulates driver education, and local and state officers enforce the law.",
+            "Most crashes happen when one part of the system fails — a distracted driver, a worn tire, a hidden curve — and the other parts cannot make up for it. The difference between a new and an experienced driver is not courage or reflexes; it is pattern recognition. An experienced driver has seen thousands of intersections and knows where trouble usually comes from, so they spot it early. A new driver has not built that library yet. That is why, according to the DPS handbook, young drivers make up about 6.5 percent of drivers but are involved in about 13 percent of fatal crashes, and why risk is highest in the first months of driving alone.",
+            "Driving on public roads is a privilege, not a right. The state grants it on the condition that you know and follow the traffic laws, and it can suspend or take away that privilege when the conditions are broken. Knowing the law gives you the foundation to make informed, legal decisions quickly, before a situation forces one on you. This course gives you the knowledge; supervised practice turns it into skill. When a scenario asks for a decision, choose what you would really do on the road, and treat a missed question as a signal to review."
           ],
           "keyPoints": [
-            "Texas sets a 24-hour minimum for teen classroom instruction; this course is longer than the minimum",
-            "Module One covers the first 6 hours and is required before you apply for a learner license",
-            "The timer counts active work only, and identity checks run throughout the course",
-            "The course provider issues the DE-964 completion certificate in two parts",
+            "Module One (Traffic Laws) takes at least 6 hours and must be passed before you apply for a learner license",
+            "Texas requires at least 24 hours of classroom instruction for teens; every chapter has a minimum time based on its content",
+            "Knowledge checks are practice with feedback (70% to finish a chapter); module tests are secure, graded tests (70% to pass)",
+            "Fail a module test and you review the module, then retest with new questions; 3 failed attempts at the same test end the course",
+            "Instruction is limited to 6 hours a day, with no more than 2 hours behind the wheel; the timer counts active work only",
+            "Goodlane issues the DEE-964 certificate electronically: the learner part after Module One, the license part after the whole course",
+            "Your required reference is the DPS Texas Driver Handbook: DL-7 (English) or DL-7S (Spanish)",
             "Parent-Taught in-car work: 7 h instruction + 7 h observation + 30 h practice (10 at night) = 44 hours",
-            "Complete Impact Texas Teen Drivers (ITTD) within 90 days before the driving test",
             "The highway transportation system has three parts: people, vehicles, and roadways"
           ],
           "quiz": [
@@ -50,18 +55,18 @@ window.APEX_CURRICULUM = {
                 "40"
               ],
               "correct": 1,
-              "why": "TDLR rules set a 24-hour classroom minimum for teen courses. This course is longer than the minimum, which the rules allow."
+              "why": "TDLR rules set a 24-hour classroom minimum for teen courses."
             },
             {
               "q": "In the Parent-Taught program, who teaches the in-car lessons?",
               "options": [
                 "A DPS examiner",
                 "A driving school instructor",
-                "An eligible parent or guardian",
+                "An eligible parent or guardian approved by TDLR",
                 "Any licensed friend age 18 or older"
               ],
               "correct": 2,
-              "why": "In PTDE, an eligible parent or guardian serves as the instructor for the in-car portion of the course."
+              "why": "In PTDE, an eligible parent, guardian, or designated adult who has been approved by TDLR serves as the instructor for the in-car portion."
             },
             {
               "q": "Behind-the-wheel practice hours with a licensed adult are…",
@@ -116,26 +121,103 @@ window.APEX_CURRICULUM = {
                 "Only when driving at night"
               ],
               "correct": 1,
-              "why": "The first several months solo are highest-risk because pattern-recognition hasn't been built yet — which is exactly what the course and the in-car hours start to develop."
+              "why": "The first several months solo are highest-risk because pattern recognition hasn't been built yet — which is exactly what the course and the in-car hours start to develop."
             },
             {
-              "q": "The course completion certificate (DE-964) is:",
+              "q": "The Texas Driver Education Certificate of Completion (DEE-964) is:",
               "options": [
                 "Available to download before you start the course",
-                "Issued by the course provider after you complete the required instruction",
-                "Optional for the road test",
+                "Issued electronically by the course provider in two parts: after Module One and after the whole course",
+                "Issued by DPS when you pass the vision test",
                 "Valid in any state automatically"
               ],
               "correct": 1,
-              "why": "The course provider issues the DE-964 in two parts: one after Module One for the learner license, and one at course completion for the provisional license."
+              "why": "The course provider issues the certificate electronically. The learner-license part comes after you pass Module One, and the driver-license part, with the same certificate number, comes after you finish the whole course."
+            },
+            {
+              "q": "What score do you need to pass a module test?",
+              "options": [
+                "50 percent",
+                "60 percent",
+                "70 percent",
+                "100 percent"
+              ],
+              "correct": 2,
+              "why": "TDLR's standard for mastery is 70 percent or better, for module tests and the final exam alike."
+            },
+            {
+              "q": "You fail the Module One test. What happens next?",
+              "options": [
+                "You can retake the exact same test immediately",
+                "You review the module, pass its knowledge checks again, and then retest with questions you haven't seen",
+                "The course is over",
+                "Your parent can mark the test as passed"
+              ],
+              "correct": 1,
+              "why": "A failed module test sends you back to review the module. Each retest draws new questions. Only a third failed attempt at the same test ends the course."
+            },
+            {
+              "q": "How many failed attempts at the same module test end the course?",
+              "options": [
+                "One",
+                "Two",
+                "Three",
+                "There is no limit"
+              ],
+              "correct": 2,
+              "why": "Under the state's rules for online courses, three failed attempts at the same test mean the course is failed."
+            },
+            {
+              "q": "What is the difference between a knowledge check and a module test?",
+              "options": [
+                "There is no difference",
+                "Knowledge checks are practice with feedback; module tests are secure, graded, and never show the answers",
+                "Knowledge checks are graded; module tests are optional",
+                "Module tests are taken at DPS"
+              ],
+              "correct": 1,
+              "why": "Knowledge checks inside each chapter help you learn and show explanations. Module tests come from the server's question bank and are the graded measure of mastery."
+            },
+            {
+              "q": "Which document is the required reference for this course?",
+              "options": [
+                "The Texas Driver Handbook (DL-7, or DL-7S in Spanish) from DPS",
+                "Your vehicle's owner's manual",
+                "A commercial driver's license manual",
+                "Any driving website"
+              ],
+              "correct": 0,
+              "why": "The DPS Texas Driver Handbook is free, is the basis of the DPS knowledge test, and comes in English (DL-7) and Spanish (DL-7S)."
+            },
+            {
+              "q": "TDLR limits driver education instruction to how many hours per day?",
+              "options": [
+                "2 hours",
+                "4 hours",
+                "6 hours",
+                "No limit"
+              ],
+              "correct": 2,
+              "why": "TDLR limits instruction to six hours per day, including no more than two hours of behind-the-wheel instruction."
+            },
+            {
+              "q": "What are the three parts of the highway transportation system?",
+              "options": [
+                "Cars, trucks, and buses",
+                "People, vehicles, and roadways",
+                "Police, courts, and DPS",
+                "Signs, signals, and markings"
+              ],
+              "correct": 1,
+              "why": "The HTS is made of people, vehicles, and roadways. A crash usually happens when one part fails and the others can't make up for it."
             }
           ],
           "worked": {
-            "setup": "Maria is 15 and just started the course. She wants to know the fastest legal route to driving her younger brother to school. She's done 6 hours of the course so far and figures she's almost there. Walk through what Texas actually requires before she can do that.",
-            "walkthrough": "First, the 6 hours she's done (Module One) only qualify her to apply for a learner license once she passes the knowledge test. A learner license does not let her drive alone: an adult who is at least 21 and has held a license for at least a year must be in the front seat. To drive alone she needs a provisional license, and that requires finishing the full classroom course, completing the 44 hours of in-car work (including 30 hours of practice, 10 at night), holding the learner license for at least 6 months, being at least 16, completing Impact Texas Teen Drivers within 90 days before the road test, and passing the road test. Once licensed, she can drive her brother, because family members don't count toward the passenger limit. But for the first 12 months she can't drive between midnight and 5 a.m. (with limited exceptions), and until she turns 18 she can't use a phone while driving. Bottom line: at 6 hours she is at the start of the process. The realistic timeline is most of a year, and most of that time is supervised driving, not the course."
+            "setup": "Maria is 15 and just started the course. She wants to know the fastest legal route to driving her younger brother to school. She has finished Module One and figures she's almost there. Walk through what Texas actually requires before she can do that.",
+            "walkthrough": "First, passing Module One only qualifies her to apply for a learner license, and she still has to pass the vision test and, if it wasn't given in the course, the knowledge test at DPS. A learner license does not let her drive alone: an adult who is at least 21 and has held a license for at least a year must sit beside her. To drive alone she needs a provisional license, and that requires finishing the full classroom course, completing the 44 hours of in-car work (including 30 hours of practice, 10 at night), holding the learner license for at least 6 months, being at least 16, completing Impact Texas Teen Drivers within 90 days before the road test, and passing the road test. Once licensed, she can drive her brother, because family members don't count toward the passenger limit. But until she turns 18 she can't drive between midnight and 5 a.m. (except for work, a school activity, or a medical emergency), and she can't use a phone while driving, even hands-free. Bottom line: Module One is the start of the process. The realistic timeline is most of a year, and most of that time is supervised driving, not the course."
           },
           "miniScenario": {
-            "prompt": "You're moving quickly through the reading because you already 'kind of know this stuff.' A quiz question asks how long you must hold a learner license before the road test. You guess 3 months and get it wrong. What's the smart response?",
+            "prompt": "You're moving quickly through the reading because you already 'kind of know this stuff.' A knowledge-check question asks how long you must hold a learner license before the road test. You guess 3 months and get it wrong. What's the smart response?",
             "options": [
               "Brush it off — it's a detail you can look up later.",
               "Note that the answer is 6 months, and slow down a little, since you just learned you don't know this as well as you thought.",
@@ -145,11 +227,11 @@ window.APEX_CURRICULUM = {
             "feedback": {
               "0": {
                 "good": false,
-                "body": "The number is easy to look up, but the bigger signal — that you were confident and wrong — is the thing to pay attention to. Overconfidence is a costly trait in a new driver."
+                "body": "The number is easy to look up, but the bigger signal — that you were confident and wrong — is the thing to pay attention to. Overconfidence is a costly trait in a new driver, and the module test won't show you the answer."
               },
               "1": {
                 "good": true,
-                "body": "Right. The fact itself is easy to fix; the lesson is that 'I kind of know this' was wrong once, so it may be wrong again. Slowing down where you feel sure of yourself is how you find the gaps before the road does."
+                "body": "Right. The fact itself is easy to fix; the lesson is that 'I kind of know this' was wrong once, so it may be wrong again. Slowing down where you feel sure of yourself is how you find the gaps before the module test, and before the road does."
               },
               "2": {
                 "good": false,
@@ -161,30 +243,33 @@ window.APEX_CURRICULUM = {
         {
           "id": "1.2",
           "title": "The Texas licensing path",
-          "minutes": 45,
+          "minutes": 31,
           "type": "reading",
           "body": [
-            "Texas doesn't flip a switch from 'no license' to 'full license.' It uses a graduated driver licensing system — GDL — that walks you through three stages, each one loosening the leash a little as you prove you can handle more. The logic is simple and backed by crash data from every state that's tried it: let inexperience meet the low-risk situations first, and don't expose a brand-new driver to night driving, freeways, and a car full of friends all on day one. Every restriction you're about to read about exists because, statistically, removing it early gets teens hurt.",
-            "Stage one is the learner license, often called a learner permit. You can apply at 15, but not empty-handed: you must have completed the first 6 hours of classroom driver education (Module One of this course) and passed the knowledge test. The permit is a learning license, not a freedom license. The hard rule: whenever you drive, a licensed adult who is at least 21 and has held a license for at least one year must be in the front passenger seat, awake and able to take over. No solo trips, no friends in the car instead of a supervising adult. The permit's entire job is to give you supervised reps.",
-            "While you hold the permit, the clock is running on two requirements at once. You have to hold the permit for a minimum of 6 months before you can take the driving test — there's no testing your way out of that waiting period early. And during those months you complete the in-car work the Parent-Taught program requires: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice driving, at least 10 of them at night — 44 hours in all. Plenty of teens finish the classroom work fast and then get stuck because they didn't start the 6-month permit clock or the driving log early enough. Start both the day you get the permit.",
-            "Stage two is the provisional license, and this is the one most people mean when they say a teen 'got their license.' To get it you must be at least 16, have held the permit for at least 6 months, and have finished the full classroom course plus the 44 hours of in-car work. You must also complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, no more than 90 days before your driving test. Then you pass the driving test. The word 'provisional' matters: you can now drive alone, but the state still attaches restrictions to your license — the curfew and passenger limits for your first 12 months, and the phone ban until you turn 18.",
-            "The first provisional restriction is the nighttime curfew. For your first 12 months with the license, you may not drive between 12:00 a.m. and 5:00 a.m. — with specific exceptions for driving to or from work, a school activity, or a medical emergency. This isn't your parents being cautious; it's Texas law, and late-night hours are statistically the deadliest for teen drivers because of fatigue, lower visibility, and the kinds of trips that happen after midnight.",
-            "The second provisional restriction, also for your first 12 months, is the passenger limit: no more than one passenger under 21 who isn't a member of your immediate family. The reason is one of the most consistent findings in traffic safety research — a teen driver's crash risk rises with each additional teen passenger in the car. The car full of friends feels like the whole point of getting a license, and it's exactly the configuration the law is trying to delay.",
-            "The third restriction is a total ban on using a wireless device while driving — no texting, no scrolling, no hands-free calls. Under Transportation Code §545.424, drivers under 18 may not use a wireless communication device while driving except in an emergency, and this applies to learner license holders too. (Statewide, texting while driving is banned for everyone under §545.4251, but the under-18 rule is stricter and covers more.) The phone goes in the glove box before the car moves. This rule lasts until your 18th birthday, not just the first 12 months.",
-            "Stage three is the unrestricted license. The curfew and passenger limits end after your first 12 months with the provisional license, and the under-18 phone ban ends when you turn 18. Notice what doesn't change: the texting ban still applies, because that one's for everybody. Reaching 18 doesn't make you a veteran driver — it just means the state has decided you've had enough supervised experience to drive without the extra limits.",
-            "One practical warning that catches teens off guard: these restrictions are enforced. Tickets for curfew, passenger, or phone violations go on your driving record and can raise the insurance your family pays. The GDL system isn't a suggestion — it's the legal framework you drive inside as a new driver. Treat the restrictions as the price of the privilege, because that's exactly what they are."
+            "Texas doesn't flip a switch from 'no license' to 'full license.' It uses a Graduated Driver License (GDL) program for everyone under 18, which phases in driving privileges and keeps brand-new drivers out of the highest-risk situations until they have more experience. The DPS handbook explains why: teenagers and young adults have the highest crash rates of all drivers, and the GDL program has contributed to a decrease in fatal crashes. Every restriction you're about to read exists because removing it too early gets teens hurt.",
+            "Phase One is the learner license, also called an instruction permit. You can apply at 15 once you have finished the classroom portion the state requires for it, which in this course is Module One, and you have the learner-license part of your driver education certificate. At the DPS driver license office you pass a vision test and the Class C knowledge test, unless the knowledge test was given as part of your course. You need 70 percent to pass a knowledge test. The learner license costs $16, says 'Learner License' on the front, and expires on your 18th birthday.",
+            "Applying takes paperwork, so gather it early. You will need a completed driver license application; proof of identity, Social Security number, Texas residency, and U.S. citizenship or lawful presence; proof that your family's vehicles are registered and insured (or a statement that you don't own a vehicle); your driver education certificate; and a Verification of Enrollment and Attendance (VOE) form signed by your school, or a diploma or GED. The VOE is only good for 30 days during the school year, or 90 days in summer. In the Parent-Taught program, bring the receipt for your parent's instructor designation, and your parent-instructor must come with you. Because you are under 18, a parent or guardian signs your application under oath.",
+            "The learner license is a learning license, not a freedom license. Whenever you drive, a licensed driver who is at least 21 years old and has at least one year of driving experience must sit in the seat beside you. That person cannot be intoxicated, asleep, or doing anything that keeps them from watching and responding to your driving. No solo trips, and no friends in the car instead of a supervising adult. The learner license's whole job is to give you supervised practice.",
+            "While you hold the learner license, two clocks run at once. You must hold it for at least six months before you can get a provisional license, and if your license is suspended during that time, the six months are extended by the length of the suspension. During those months you also complete the in-car work: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice driving, at least 10 of them at night, which is 44 hours in all. Many teens finish the classroom work quickly and then wait because they started the six-month clock or the driving log too late. Start both the day you get the learner license.",
+            "Phase Two is the provisional license, the one most people mean when they say a teen 'got their license.' To get it you must be at least 16, have held a learner (or hardship) license for at least six months, have finished the full driver education course, classroom and in-car, and have completed Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours, within 90 days before your driving test. Then you pass the driving test, at a DPS office or an approved third-party testing school. The license is marked 'PROVISIONAL' and expires on your 18th birthday. If you fail the knowledge or driving test, your application stays open for 90 days; after 90 days or three failed tests you must reapply and pay again.",
+            "A provisional license lets you drive alone, but Texas Transportation Code §545.424 keeps three restrictions in place until you turn 18. First, you may not drive between midnight and 5:00 a.m. unless you need to drive for work, to attend or take part in a school-related activity, or because of a medical emergency. Late-night hours are the deadliest for teen drivers because of fatigue, darkness, and the kinds of trips that happen after midnight. Second, you may not carry more than one passenger under 21 who is not a family member. A teen driver's crash risk rises with each additional teen passenger, so the car full of friends is exactly the situation the law delays. The curfew and passenger rules do not apply while a licensed adult 21 or older sits beside you, the same way a learner is supervised.",
+            "The third restriction is a total ban on using a wireless communication device while driving, which means no texting, no scrolling, and no calls, even hands-free, except in an emergency. It applies to every driver under 18, including learner license holders, and the license itself carries a restriction code that says so. Statewide, reading, writing, or sending electronic messages while driving is banned for every driver of any age under §545.4251. The phone goes away before the car moves.",
+            "When you turn 18, your provisional license expires and you can renew to a regular Class C license. The curfew, passenger, and under-18 phone rules end; the texting ban never does. Until you turn 21, your license is printed in a vertical format and marked 'UNDER 21,' which matters because Texas has zero tolerance for alcohol for anyone under 21. Turning 18 doesn't make you a veteran driver. It only means the state no longer adds the extra limits.",
+            "These rules are enforced. A police officer may not stop you only to check whether you are breaking the under-18 restrictions, but if you are stopped for anything else, a curfew, passenger, or phone violation can be added. A minor with two or more traffic convictions in a 12-month period can have the license suspended after a hearing. Tickets also go on your driving record and raise the insurance your family pays. Treat the restrictions as the price of the privilege, because that is exactly what they are."
           ],
           "keyPoints": [
-            "Learner license at 15, after Module One (6 classroom hours) and the knowledge test; an adult 21+ licensed at least 1 year must ride in the front seat",
+            "Learner license at 15, after Module One, the vision test, and the knowledge test (70% to pass); expires on your 18th birthday",
+            "A licensed driver 21+ with at least 1 year of experience must sit beside a learner",
+            "Bring the VOE (valid 30 days, or 90 in summer), ID documents, your certificate, and in PTDE the parent's designation receipt; the parent-instructor comes along",
             "Hold the learner license 6+ months and complete 44 in-car hours: 7 instruction, 7 observation, 30 practice (10 at night)",
             "Provisional license at 16+; complete Impact Texas Teen Drivers (ITTD) within 90 days before the driving test",
-            "First 12 months: no driving 12 a.m.–5 a.m. (work, school activity, or medical emergency exceptions) and ≤1 non-family passenger under 21",
-            "Under 18: no wireless device use while driving, hands-free included (§545.424)",
-            "The texting ban (§545.4251) applies to every driver at every age"
+            "Until 18: no driving midnight–5 a.m. (work, school activity, or medical emergency exceptions) and no more than 1 non-family passenger under 21",
+            "Under 18: no wireless device use while driving, hands-free included (§545.424); the texting ban (§545.4251) applies to everyone",
+            "Two or more traffic convictions in 12 months can cost a minor the license"
           ],
           "quiz": [
             {
-              "q": "The minimum age to apply for a Texas learner permit is:",
+              "q": "The minimum age to apply for a Texas learner license is:",
               "options": [
                 "14",
                 "15",
@@ -192,21 +277,21 @@ window.APEX_CURRICULUM = {
                 "17"
               ],
               "correct": 1,
-              "why": "Texas allows learner permit applications at age 15, after completing at least 6 hours of classroom instruction."
+              "why": "Texas allows learner license applications at age 15, after the required classroom portion of driver education (Module One in this course)."
             },
             {
-              "q": "While holding a learner permit in Texas, you must:",
+              "q": "While holding a learner license in Texas, you must:",
               "options": [
                 "Drive only on weekends",
-                "Have a licensed adult 21+ in the front passenger seat",
+                "Have a licensed adult 21+ in the seat beside you",
                 "Stay under 30 mph",
                 "Carry no passengers at all"
               ],
               "correct": 1,
-              "why": "The permit requires a licensed adult 21 or older in the front seat at all times — its purpose is supervised practice."
+              "why": "A learner must be accompanied by a licensed driver at least 21 years old with at least one year of experience, sitting beside the driver."
             },
             {
-              "q": "Before moving from a permit to a provisional license, you must hold the permit for at least:",
+              "q": "Before moving from a learner license to a provisional license, you must hold the learner license for at least:",
               "options": [
                 "1 month",
                 "3 months",
@@ -214,10 +299,10 @@ window.APEX_CURRICULUM = {
                 "12 months"
               ],
               "correct": 2,
-              "why": "Texas requires a minimum 6-month permit-holding period; you can't test your way out of it early."
+              "why": "Texas requires at least six months in Phase One. A suspension during that time extends the six months."
             },
             {
-              "q": "During the provisional license stage, you may NOT drive between:",
+              "q": "With a provisional license and no adult in the car, you may NOT drive between:",
               "options": [
                 "10 p.m.–6 a.m.",
                 "11 p.m.–5 a.m.",
@@ -225,7 +310,7 @@ window.APEX_CURRICULUM = {
                 "Whatever your parents say"
               ],
               "correct": 2,
-              "why": "The TX provisional curfew is midnight to 5 a.m., with school, work, and medical-emergency exceptions."
+              "why": "Drivers under 18 may not drive from midnight to 5 a.m. unless it is necessary for work, a school-related activity, or a medical emergency."
             },
             {
               "q": "A teen with a provisional license can carry how many non-family passengers under 21?",
@@ -236,23 +321,100 @@ window.APEX_CURRICULUM = {
                 "No limit"
               ],
               "correct": 1,
-              "why": "Maximum one non-family passenger under 21 during the first 12 months. Crash risk rises with each additional teen passenger."
+              "why": "Until age 18, a driver may carry no more than one passenger under 21 who is not a family member. Crash risk rises with each additional teen passenger."
             },
             {
               "q": "For a Texas driver under 18, using a wireless device while driving is:",
               "options": [
                 "Allowed hands-free",
                 "Allowed for navigation only",
-                "Completely prohibited, even hands-free",
+                "Completely prohibited, even hands-free, except in an emergency",
                 "Allowed at red lights"
               ],
               "correct": 2,
-              "why": "Under-18 drivers are banned from ALL wireless device use while driving — including hands-free. The phone goes away before the car moves."
+              "why": "Under §545.424, drivers under 18 may not use a wireless communication device while driving, including hands-free, except in an emergency."
+            },
+            {
+              "q": "A Texas learner license expires:",
+              "options": [
+                "After one year",
+                "After six months",
+                "On your 18th birthday",
+                "When you pass the driving test, no matter your age"
+              ],
+              "correct": 2,
+              "why": "Learner and provisional licenses for drivers under 18 expire on the license holder's 18th birthday."
+            },
+            {
+              "q": "How long are the provisional curfew and passenger restrictions in effect?",
+              "options": [
+                "The first 30 days",
+                "The first 6 months",
+                "Until you turn 18",
+                "Until you turn 21"
+              ],
+              "correct": 2,
+              "why": "Under §545.424 these limits apply to drivers under 18. They end when you turn 18; the statewide texting ban never ends."
+            },
+            {
+              "q": "The Verification of Enrollment and Attendance (VOE) form is valid for how long during the school year?",
+              "options": [
+                "7 days",
+                "30 days",
+                "6 months",
+                "Until you graduate"
+              ],
+              "correct": 1,
+              "why": "A VOE may not be dated more than 30 days before you apply during the school year, or 90 days during summer."
+            },
+            {
+              "q": "When must you complete Impact Texas Teen Drivers (ITTD)?",
+              "options": [
+                "Before you start driver education",
+                "Within 90 days before your driving test",
+                "After you get your provisional license",
+                "Only if you fail the driving test"
+              ],
+              "correct": 1,
+              "why": "DPS requires ITTD, a free two-hour program, within 90 days before the driving test."
+            },
+            {
+              "q": "What score do you need to pass a DPS knowledge test?",
+              "options": [
+                "50%",
+                "60%",
+                "70%",
+                "90%"
+              ],
+              "correct": 2,
+              "why": "DPS requires a score of 70 percent or better on any knowledge test."
+            },
+            {
+              "q": "A driver under 18 with two or more traffic convictions in a 12-month period:",
+              "options": [
+                "Gets an automatic warning letter only",
+                "Can have the license suspended by DPS after a hearing",
+                "Is exempt because they are a minor",
+                "Must retake driver education from the start"
+              ],
+              "correct": 1,
+              "why": "DPS may suspend the license of a driver under 18 who has two or more separate traffic convictions within 12 months, after a hearing."
+            },
+            {
+              "q": "In the Parent-Taught program, who must go with you when you apply for your learner license?",
+              "options": [
+                "Your driving-test examiner",
+                "Your parent-instructor of record",
+                "A friend who already has a license",
+                "No one"
+              ],
+              "correct": 1,
+              "why": "TDLR's instructions say the parent-instructor on record must accompany the student to the driver license office, with the receipt for the instructor designation."
             }
           ],
           "worked": {
             "setup": "Jordan turned 16 last week, holds a provisional license, and wants to drive two teammates plus his 14-year-old sister to a Friday football game in Dallas, leaving the house at 7 p.m. and heading home around 11:30 p.m. Sort out which parts of this plan are legal.",
-            "walkthrough": "Start with passengers. Provisional drivers can carry only one non-family passenger under 21. Jordan's sister is immediate family, so she doesn't count against the limit — but two teammates is two non-family minors, which is one too many. To stay legal he can bring his sister plus one teammate, not both teammates. Next, timing: the curfew is midnight to 5 a.m., so a 7 p.m. departure and an 11:30 p.m. return are both clear of it — leaving with margin matters, because an accident or overtime that pushes him past midnight would put him in violation with no 'we left on time' defense. Finally, the phone: it stays in the glove box the entire trip, including the hands-free navigation he might be tempted to fiddle with, since under-18 drivers can't use a wireless device at all. Legal version: sister plus one teammate, home well before midnight, phone away."
+            "walkthrough": "Start with passengers. Until he turns 18, Jordan can carry only one passenger under 21 who isn't a family member. His sister is family, so she doesn't count against the limit, but two teammates are two non-family minors, which is one too many. To stay legal he can bring his sister plus one teammate. Next, timing: the curfew runs from midnight to 5 a.m., so a 7 p.m. departure and an 11:30 p.m. return are both outside it. Leaving margin matters, because overtime or a traffic jam that pushes him past midnight would put him in violation, and a football game isn't one of the exceptions unless it is his own school activity. Finally, the phone stays away the entire trip, including navigation he might be tempted to adjust, because drivers under 18 can't use a wireless device at all while driving. Legal version: sister plus one teammate, home well before midnight, phone away."
           },
           "miniScenario": {
             "prompt": "You've had your provisional license for two months. A friend asks you to pick up three people for a 1 a.m. ride home from a party because their other ride fell through. What do you do?",
@@ -265,15 +427,15 @@ window.APEX_CURRICULUM = {
             "feedback": {
               "0": {
                 "good": false,
-                "body": "Two laws broken at once: it's after midnight (curfew) and that's three non-family minors (passenger limit). 'Nobody will check' is a bet on luck, and a single crash or stop turns a favor into citations, a longer provisional period, and a wreck you weren't experienced enough to avoid at the deadliest hour for teen drivers."
+                "body": "Two laws broken at once: it's after midnight (curfew) and that's three non-family passengers under 21 (passenger limit). 'Nobody will check' is a bet on luck, and a single crash or stop turns a favor into citations, a possible suspension, and a crash you weren't experienced enough to avoid at the deadliest hour for teen drivers."
               },
               "1": {
                 "good": true,
-                "body": "Correct. The genuinely helpful move is finding a legal ride — an adult, a rideshare, a parent. You can be a good friend without breaking the curfew, blowing past the passenger cap, and driving the highest-risk crowd at the highest-risk hour while two months into solo driving."
+                "body": "Correct. The genuinely helpful move is finding a legal ride — an adult, a rideshare, a parent. You can be a good friend without breaking the curfew, going over the passenger limit, and driving the highest-risk group at the highest-risk hour two months into solo driving."
               },
               "2": {
                 "good": false,
-                "body": "Cutting it to one passenger fixes the passenger rule but it's still after midnight, so the curfew violation stands. And 1 a.m. is the deadliest window for teen drivers regardless of headcount. This is a 'find another ride' situation, not a 'trim the plan' one."
+                "body": "Cutting it to one passenger fixes the passenger rule, but it's still after midnight, so the curfew violation stands. And 1 a.m. is the deadliest window for teen drivers regardless of headcount. This is a 'find another ride' situation, not a 'trim the plan' one."
               }
             }
           }
@@ -281,7 +443,7 @@ window.APEX_CURRICULUM = {
         {
           "id": "1.3",
           "title": "The Pedestrian Pop-Up",
-          "minutes": 50,
+          "minutes": 25,
           "type": "scenario",
           "scene": {
             "tag": "SCENARIO 01",
@@ -396,18 +558,86 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "A blocked sight line hides risk; you can't confirm it's empty, so you reduce speed and cover the brake before the hazard appears instead of after."
+            },
+            {
+              "q": "A pedestrian starts across the crosswalk on a WALK signal, and your light turns green before they reach the other side. You must:",
+              "options": [
+                "Go, because your light is green",
+                "Honk so they hurry",
+                "Let the pedestrian finish crossing before you proceed",
+                "Go around them on the side they already passed"
+              ],
+              "correct": 2,
+              "why": "If the light changes after a pedestrian has entered the crosswalk, you still give the pedestrian the right-of-way until they finish crossing."
+            },
+            {
+              "q": "At an intersection with no traffic signal, a pedestrian is crossing in the crosswalk. You must:",
+              "options": [
+                "Yield to the pedestrian",
+                "Proceed if you were there first",
+                "Yield only if the pedestrian is a child",
+                "Flash your lights and continue"
+              ],
+              "correct": 0,
+              "why": "At an uncontrolled intersection, drivers must give pedestrians in the crosswalk the right-of-way."
+            },
+            {
+              "q": "A person with a white cane is about to cross in front of you. What does Texas law require?",
+              "options": [
+                "Nothing special",
+                "Take the necessary precautions, including a full stop if needed, to avoid injuring them",
+                "Honk twice to let them know you are there",
+                "Drive around them quickly"
+              ],
+              "correct": 1,
+              "why": "A white cane or assistance animal signals that the person may be blind or partially blind. Drivers must take necessary precautions and stop fully if that is what it takes."
+            },
+            {
+              "q": "On a four-lane road, the car in the lane beside you suddenly stops at a crosswalk for no reason you can see. What should you assume?",
+              "options": [
+                "The other driver is lost",
+                "A pedestrian may be crossing in front of it, so you should stop too",
+                "It is safe to pass it quickly",
+                "The other driver wants you to go first"
+              ],
+              "correct": 1,
+              "why": "A stopped car can hide a pedestrian. Passing it at a crosswalk is a classic way to hit someone you never saw."
+            },
+            {
+              "q": "A pedestrian crossing in the middle of a block, outside any crosswalk:",
+              "options": [
+                "Has the right-of-way over all vehicles",
+                "Must yield to vehicles, but drivers must still use due care to avoid hitting them",
+                "Can be ignored by drivers",
+                "Must be reported to police"
+              ],
+              "correct": 1,
+              "why": "Pedestrians outside a crosswalk must yield, but every driver still has a duty to avoid hitting a person. Right-of-way never permits a crash."
+            },
+            {
+              "q": "Where are pedestrians most likely to appear suddenly?",
+              "options": [
+                "On empty freeways",
+                "Between parked cars, near buses, and around schools and parks",
+                "Only at marked crosswalks",
+                "Only during the day"
+              ],
+              "correct": 1,
+              "why": "Parked cars, stopped buses, and places where children gather are the edges where pedestrians step out without warning."
             }
           ],
           "body": [
             "This scenario is about a specific, deadly trap: the blocked sight line. A parked van, a hedge, a big SUV stopped in the next lane — anything that hides part of the scene from you. The instinct of a new driver is to treat 'I can't see anything there' as 'there's nothing there.' Those are not the same sentence. The first one is about your eyes; the second one is a guess about reality, and it's the guess that gets people hurt.",
             "The professional habit is the opposite: when something blocks your view, you act as if there is something behind it until you can prove otherwise. That doesn't mean panic-braking at every parked car. It means buying yourself margin in advance — easing off the gas, covering the brake (foot hovering over it, not pressing), and actively scanning the edges where a hazard would emerge: the gap between vehicles, the curb line, the space a kid would step out from. A green light does not change any of this. Right-of-way is a legal idea, and a pedestrian already in a crosswalk has it over you regardless of your signal — but physics doesn't read the law, and a stop you can't make in time is just a crash with paperwork.",
-            "Why cover the brake matters comes down to numbers. Normal reaction time from 'see hazard' to 'foot on brake' is roughly 1.5 seconds; with your foot already hovering, you cut the travel time to a fraction of that. At 35 mph you're moving about 51 feet every second, so shaving even one second off your reaction is roughly 50 feet of stopping room you didn't have before — frequently the difference between a hard stop and a hospital. The whole scenario below turns on whether you bought that margin before the pedestrian appeared, not after."
+            "Why cover the brake matters comes down to numbers. Normal reaction time from 'see hazard' to 'foot on brake' is roughly 1.5 seconds; with your foot already hovering, you cut the travel time to a fraction of that. At 35 mph you're moving about 51 feet every second, so shaving even one second off your reaction is roughly 50 feet of stopping room you didn't have before — frequently the difference between a hard stop and a hospital. The whole scenario below turns on whether you bought that margin before the pedestrian appeared, not after.",
+            "The law backs up the habit. Under the Texas Transportation Code and the DPS handbook, you must yield to a pedestrian in a crosswalk at an intersection with no signal, to a pedestrian crossing with a WALK signal, and, where there is no pedestrian signal, to a pedestrian crossing on your green light. If the light changes after a pedestrian has started across, you still let them finish. A pedestrian who crosses outside a crosswalk must yield to vehicles, but you still have a duty to use due care to avoid hitting anyone, so 'they were jaywalking' is never a defense for not looking.",
+            "Some pedestrians need extra room. A person carrying a white cane or guided by an assistance animal may be blind or partially blind, and Texas law requires you to take the necessary precautions, including coming to a full stop, to avoid injuring them. Watch for children near schools, parks, and ice-cream trucks, and for people stepping out between parked cars, getting off buses, and crossing at mid-block. At night, pedestrians in dark clothing are hard to see until you are close, so slow down where people are likely to be walking. On a multi-lane road, if the car in the next lane stops for no clear reason, assume a pedestrian is crossing in front of it and stop too."
           ]
         },
         {
           "id": "1.4",
           "title": "The Late Yellow",
-          "minutes": 45,
+          "minutes": 25,
           "type": "scenario",
           "scene": {
             "tag": "SCENARIO 02",
@@ -436,7 +666,7 @@ window.APEX_CURRICULUM = {
             "A": {
               "good": false,
               "title": "Light goes red as you enter the intersection.",
-              "body": "A car starting from the cross street T-bones your front-right quarter. Yellow lights are 3–5 seconds in TX. The \"I can make it\" bet doesn't have to lose often to be a bad bet — and the loss is enormous when it does."
+              "body": "A car starting from the cross street T-bones your front-right quarter. Yellow lights last only about 3 to 6 seconds. The \"I can make it\" bet doesn't have to lose often to be a bad bet — and the loss is enormous when it does."
             },
             "B": {
               "good": true,
@@ -450,17 +680,17 @@ window.APEX_CURRICULUM = {
             }
           },
           "rule": {
-            "tag": "TX TRAFFIC CODE §544.007",
+            "tag": "TX TRAFFIC CODE §544.007 · DPS DL-7",
             "title": "Yellow means stop, when safe.",
-            "body": "A yellow light is a warning the green is ending. You must stop before the intersection unless stopping would be unsafe (e.g., car right on your bumper). The \"I can make it\" instinct is often wrong, and red-light running is a major cause of deadly side-impact crashes at intersections.",
+            "body": "Under §544.007, a steady yellow light warns that the green is ending and a red is about to show. The Texas Driver Handbook (DL-7) tells you to stop before the intersection if you can do so safely, and to go through only when stopping would be unsafe (e.g., car right on your bumper). The \"I can make it\" instinct is often wrong, and red-light running is a major cause of deadly side-impact crashes at intersections.",
             "stat": {
-              "num": "~3 SEC",
-              "body": "is the typical TX yellow-light duration. At 40 mph that's 176 feet of travel — barely enough to clear most intersections from the yellow trigger point."
+              "num": "3–6 SEC",
+              "body": "is the usual length of a yellow light, set by the approach speed. At 40 mph you cover about 59 feet every second, so a 3-second yellow is gone in about 176 feet."
             }
           },
           "quiz": [
             {
-              "q": "A yellow light legally means:",
+              "q": "A steady yellow light means:",
               "options": [
                 "Speed up to clear the intersection.",
                 "Stop if you safely can.",
@@ -468,7 +698,7 @@ window.APEX_CURRICULUM = {
                 "It's only advisory and has no legal meaning."
               ],
               "correct": 1,
-              "why": "TX §544.007: yellow = stop unless stopping is unsafe. It is NOT a 'go faster' signal."
+              "why": "Texas Transportation Code §544.007 says a steady yellow warns that the red is coming. The Texas Driver Handbook (DL-7) tells you to stop if you can do so safely. It is NOT a 'go faster' signal."
             },
             {
               "q": "At 40 mph on dry pavement, your total stopping distance (reaction + braking) is approximately:",
@@ -493,15 +723,15 @@ window.APEX_CURRICULUM = {
               "why": "If a safe stop isn't possible (e.g., a car on your bumper), the law and physics both say maintain speed and clear the intersection."
             },
             {
-              "q": "A typical Texas yellow light lasts about:",
+              "q": "How long does a yellow light usually last?",
               "options": [
-                "1 second",
-                "3 seconds",
-                "8 seconds",
-                "It varies with your speed"
+                "About 1 second",
+                "About 3 to 6 seconds, longer on faster roads",
+                "About 10 seconds",
+                "It stays yellow until the intersection is clear"
               ],
               "correct": 1,
-              "why": "TX yellow lights are typically around 3 seconds — barely enough time to clear most intersections from the moment it triggers."
+              "why": "Yellow intervals are usually 3 to 6 seconds, set by the approach speed. That's not much time, which is why you decide early whether to stop."
             },
             {
               "q": "The single worst response to a yellow light is to:",
@@ -524,18 +754,86 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Entering on red means arriving when cross-traffic gets its green, causing a side-impact T-bone — one of the most lethal crash configurations."
+            },
+            {
+              "q": "A flashing red light means:",
+              "options": [
+                "Slow down and proceed with caution",
+                "Stop completely, then go when it is safe, as at a stop sign",
+                "The signal is broken, so ignore it",
+                "Speed up to clear the intersection"
+              ],
+              "correct": 1,
+              "why": "A flashing red light is treated exactly like a stop sign: full stop, then proceed when it is safe."
+            },
+            {
+              "q": "After stopping at a steady red light, when may you turn right in Texas?",
+              "options": [
+                "Never",
+                "When it is safe and no sign prohibits it, after yielding to pedestrians and traffic",
+                "Only if a police officer waves you on",
+                "Only between 6 a.m. and 9 p.m."
+              ],
+              "correct": 1,
+              "why": "Texas allows a right turn on red after a complete stop unless a sign prohibits it. You must yield to pedestrians and other traffic first."
+            },
+            {
+              "q": "A flashing yellow left-turn arrow means:",
+              "options": [
+                "You have a protected turn; oncoming traffic is stopped",
+                "You may turn left after yielding to oncoming traffic and pedestrians",
+                "Left turns are prohibited",
+                "Stop and wait for a green arrow"
+              ],
+              "correct": 1,
+              "why": "A flashing yellow arrow allows a left turn, but oncoming traffic may have a green light, so you must yield."
+            },
+            {
+              "q": "You reach an intersection where the traffic signal is completely dark because of a power outage. You should:",
+              "options": [
+                "Drive through at normal speed",
+                "Treat it as an all-way stop",
+                "Honk and proceed",
+                "Wait until the power returns"
+              ],
+              "correct": 1,
+              "why": "A dark signal is treated as an all-way stop: stop, then go in turn when it is safe."
+            },
+            {
+              "q": "What is a 'stale green'?",
+              "options": [
+                "A green light that has been green for a while and may soon turn yellow",
+                "A green light that is broken",
+                "A green arrow for buses",
+                "A light that turns green twice"
+              ],
+              "correct": 0,
+              "why": "If the light was already green when you first saw it, it may change soon. Cover the brake and pick your 'point of no return' early."
+            },
+            {
+              "q": "The 'point of no return' approach to a yellow light means:",
+              "options": [
+                "Never stop once you see a green light",
+                "Pick a spot before the intersection: stop if the light changes before it, continue if you are past it",
+                "Always brake hard when a light turns yellow",
+                "Speed up as you approach every light"
+              ],
+              "correct": 1,
+              "why": "Deciding in advance replaces a split-second guess with a simple rule, so you are never caught undecided."
             }
           ],
           "body": [
-            "The yellow light is one of the most misread signals on the road, and the misreading is almost always the same: drivers treat yellow as 'hurry up' when the law treats it as 'stop, if you safely can.' Under Texas Transportation Code §544.007, a steady yellow is a warning that the green is ending and a red is coming — it is the signal to prepare to stop, not to floor it. The only time you continue through is when stopping would itself be unsafe, like when a car is right on your bumper and a hard stop would cause a rear-end crash.",
-            "The trap is the 'I can make it' bet, and it's a worse bet than it feels. A Texas yellow is typically only about 3 seconds long. The instinct to accelerate through is built on a confident guess about your speed, the intersection's width, and exactly when the light will turn red — three estimates a teen driver hasn't made enough times to be good at. When the guess is wrong you don't just run a red light; you arrive in the intersection at the exact moment cross-traffic gets its green, which is how T-bone collisions — the deadliest common crash type — happen.",
-            "The defense is to make the decision before the light forces it, and that means knowing your stopping distance as a number, not a vibe. At 40 mph on dry pavement, your total stopping distance is roughly 165 feet: about 88 feet covered while you react (around 1.5 seconds) plus about 77 feet of actual braking. So the honest question at a fresh yellow isn't 'can I make it?' — it's 'am I close enough that stopping is no longer safe?' If you have room to stop, you stop. If you're already so close that braking would be violent or get you rear-ended, you commit to clearing the intersection. What you never do is the third thing: drift along undecided and let the light decide for you."
+            "The yellow light is one of the most misread signals on the road, and the misreading is almost always the same: drivers treat yellow as 'hurry up' when the Texas Driver Handbook (DL-7) says 'stop, if you safely can.' Under Texas Transportation Code §544.007, a steady yellow is a warning that the green is ending and a red is coming — it is the signal to prepare to stop, not to floor it. The only time you continue through is when stopping would itself be unsafe, like when a car is right on your bumper and a hard stop would cause a rear-end crash.",
+            "The trap is the 'I can make it' bet, and it's a worse bet than it feels. A yellow light usually lasts between 3 and 6 seconds, shorter on slower city streets and longer on faster roads. The instinct to accelerate through is built on a confident guess about your speed, the intersection's width, and exactly when the light will turn red — three estimates a teen driver hasn't made enough times to be good at. When the guess is wrong you don't just run a red light; you arrive in the intersection at the exact moment cross-traffic gets its green, which is how T-bone collisions — the deadliest common crash type — happen.",
+            "The defense is to make the decision before the light forces it, and that means knowing your stopping distance as a number, not a vibe. At 40 mph on dry pavement, your total stopping distance is roughly 165 feet: about 88 feet covered while you react (around 1.5 seconds) plus about 77 feet of actual braking. So the honest question at a fresh yellow isn't 'can I make it?' — it's 'am I close enough that stopping is no longer safe?' If you have room to stop, you stop. If you're already so close that braking would be violent or get you rear-ended, you commit to clearing the intersection. What you never do is the third thing: drift along undecided and let the light decide for you.",
+            "A few other signal rules connect to this one. A steady red light means stop before the crosswalk or stop line; after stopping, you may turn right, or turn left from a one-way street onto another one-way street, unless a sign prohibits it, and you must yield to pedestrians and other traffic. A flashing red light means stop completely, then go when it is safe, just like a stop sign. A flashing yellow light means slow down and proceed with caution. A flashing yellow arrow lets you turn left only after yielding to oncoming traffic and pedestrians. And if a signal is completely dark because of a power failure, treat the intersection as an all-way stop.",
+            "Professional drivers handle yellow lights with a 'point of no return.' As you approach a green light that has been green for a while (a 'stale green'), pick a spot a little before the intersection. If the light turns yellow before you reach that spot, you stop. If you are already past it, you continue through at the same speed. Deciding in advance turns a split-second panic into a simple rule, and covering the brake as you approach a stale green shortens your reaction time even more."
           ]
         },
         {
           "id": "1.5",
-          "title": "Module 1 checkpoint",
-          "minutes": 30,
+          "title": "Module 1 checkpoint — part 1",
+          "minutes": 9,
           "type": "checkpoint",
           "exam": [
             {
@@ -569,7 +867,7 @@ window.APEX_CURRICULUM = {
               "correct": 1
             },
             {
-              "q": "A pedestrian in a crosswalk has right of way over a green-light driver:",
+              "q": "A pedestrian lawfully in a crosswalk has the right-of-way over a driver with a green light:",
               "options": [
                 "Always",
                 "Only if the walk signal is on",
@@ -611,6 +909,2077 @@ window.APEX_CURRICULUM = {
                 "Maintain speed",
                 "Cover the brake and scan",
                 "Honk and proceed"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "A learner license holder must be accompanied by a licensed driver who is at least:",
+              "options": [
+                "18 years old",
+                "21 years old with at least 1 year of driving experience",
+                "25 years old",
+                "Any age with a license"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "Drivers under 18 may use a phone while driving:",
+              "options": [
+                "Only hands-free",
+                "Only at red lights",
+                "Only in an emergency",
+                "Whenever they want"
+              ],
+              "correct": 2
+            },
+            {
+              "q": "A flashing red traffic light means:",
+              "options": [
+                "Proceed with caution",
+                "Stop, then go when safe",
+                "Signal is off; ignore it"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "The Texas Driver Handbook from DPS is form:",
+              "options": [
+                "DL-7 (DL-7S in Spanish)",
+                "DE-964",
+                "VOE",
+                "SR-22"
+              ],
+              "correct": 0
+            }
+          ]
+        },
+        {
+          "id": "1.6",
+          "title": "Your license: classes, restrictions, and keeping the privilege",
+          "minutes": 29,
+          "type": "reading",
+          "body": [
+            "A Texas driver license is more than a card with your photo. It is the state's record that you have shown the knowledge and skill to drive a certain kind of vehicle, under certain conditions. Whenever you drive, you must carry it, and you must show it when asked by a peace officer, sheriff, constable, state trooper, judge, or justice of the peace, and to anyone involved in a crash with you. Driving without a license can bring a fine of up to $200, and much more if you cause a serious crash.",
+            "Licenses come in classes, based on the size of the vehicle you are allowed to drive. Class C, the license almost every teen gets, covers ordinary cars, pickups, and SUVs: a single vehicle with a gross vehicle weight rating under 26,001 pounds, towing a trailer of no more than 10,000 pounds, plus three-wheeled autocycles. Class M is for motorcycles, and it requires a state-approved motorcycle operator training course. Class A and Class B cover heavy vehicles and combinations, such as a very large motor home, and people who drive trucks or buses for a living need a commercial driver license (CDL). A Class A, B, or C license does not let you ride a motorcycle.",
+            "Besides the learner and provisional licenses you read about in the last chapter, Texas has a few special types. A hardship license can go to a teen 15 or older who proves a real need to drive, such as an unusual economic hardship for the family or an illness, disability, or death in the family, and who has completed driver education and passed the exams. An occupational license, also called an essential need license, can be granted by a court to someone whose license was suspended, so they can drive for essential purposes such as work. DPS also issues ID cards to people who don't drive. Anyone under 21 gets a card printed in a vertical format and marked 'UNDER 21.'",
+            "A restriction is a condition printed on your license as a code. You must obey it every time you drive, because driving outside a restriction counts as driving in violation of your license. Common codes include A (you must wear corrective lenses), B (a licensed driver 21 or older must be in the front seat, the learner restriction), G (Transportation Code §545.424, the under-18 limits, applies until the date shown), and T (automatic transmission only). If your vision test shows you need glasses, code A goes on your license, and driving without them is a violation. Restrictions can be added or removed at a driver license office, sometimes after another test.",
+            "An endorsement is the opposite of a restriction: it adds a privilege. Endorsements mostly appear on commercial licenses, where they allow special kinds of driving, such as H for hazardous materials, N for tank vehicles, P for passenger vehicles, S for school buses, and T for double or triple trailers. A new teen driver won't need one, but knowing the difference keeps you from mixing them up on a test: a restriction limits you, an endorsement expands what you may drive.",
+            "Your card can also carry information that protects you. You can choose to be an organ donor, which puts a small heart and the word 'donor' on the front. You can register emergency contacts with DPS. Through Texas's Driving with Disability program, a person whose health condition may make it hard to communicate with a police officer, such as deafness or autism, can ask a doctor to complete DPS form DL-101 and add the 'Communication Impediment with a Peace Officer' code to the license. A matching TxDMV form, VTR-216, attaches the same alert to a vehicle's registration, so an officer sees it before walking up to the car during a traffic stop. Both choices are voluntary.",
+            "Keeping your license current is your job. If you move, report your new address to DPS within 30 days, online or by mail. A replacement card costs $11. Learner and provisional licenses expire on your 18th birthday, and most adult licenses last eight years. If you don't get a renewal notice, you are still responsible for renewing on time.",
+            "Because driving is a privilege, the state can take it back. A suspension withdraws your privilege for a set period. A revocation ends your license, and you must apply again once the revocation period ends. A cancellation withdraws a license you no longer qualify for: for example, if your parent withdraws consent before you turn 18, or if your driver education was never completed. A denial means DPS refuses to issue a license at all, for example because of unpaid child support or unpaid tickets. After most suspensions you must pay a reinstatement fee, usually $100, or $125 after an alcohol-related administrative suspension, and sometimes file an SR-22 insurance certificate.",
+            "Some convictions suspend your license automatically. They include driving while intoxicated, failing to stop and render aid after a crash, racing on a public street, evading arrest, driving while your license is invalid, lending your license to someone, carrying more than one license, and displaying a fake or altered license. DPS can also suspend a license after a hearing for repeated violations: four or more traffic convictions in 12 months, or seven or more in 24 months, for any driver, and just two or more in 12 months for a driver under 18. For drivers under 21, alcohol offenses such as minor in possession or using a fake ID to buy alcohol bring their own automatic suspensions.",
+            "Driving while your license is suspended, revoked, cancelled, or denied (DWLI) makes things much worse. A first offense is a Class C misdemeanor with a fine of up to $500. It becomes a Class B misdemeanor, with up to $2,000 and 180 days in jail, if you have a prior DWLI conviction, if you had no insurance, or if the suspension was for an intoxication offense. If you were uninsured and caused a crash that seriously injured or killed someone, it becomes a Class A misdemeanor. Finally, remember who signed your application: until you turn 18, the parent or guardian who signed can ask DPS in writing to cancel your license at any time."
+          ],
+          "keyPoints": [
+            "Carry your license whenever you drive; show it to officers, judges, and anyone in a crash with you",
+            "Class C covers ordinary vehicles under 26,001 lbs; Class M is for motorcycles; A, B, and CDL cover heavy and commercial vehicles",
+            "Restrictions limit you (A = corrective lenses, B = licensed adult 21+ in front seat); endorsements add privileges",
+            "Driving with Disability: form DL-101 adds a communication-impediment code to the license; VTR-216 adds it to the vehicle registration",
+            "Report an address change within 30 days; learner and provisional licenses expire on your 18th birthday",
+            "Suspension = set period; revocation = license ends; cancellation = no longer qualified; denial = license refused",
+            "Under 18, two traffic convictions in 12 months can cost you the license; adults lose it at 4 in 12 or 7 in 24 months",
+            "Driving while license invalid starts as a Class C misdemeanor (up to $500) and climbs quickly"
+          ],
+          "quiz": [
+            {
+              "q": "Which license class covers an ordinary car, pickup, or SUV?",
+              "options": [
+                "Class A",
+                "Class B",
+                "Class C",
+                "Class M"
+              ],
+              "correct": 2,
+              "why": "Class C covers single vehicles under 26,001 pounds gross vehicle weight rating, towing no more than 10,000 pounds. It is the license most teens get."
+            },
+            {
+              "q": "Restriction code A on a Texas license means:",
+              "options": [
+                "Automatic transmission only",
+                "The driver must wear corrective lenses",
+                "Daytime driving only",
+                "A licensed adult must be present"
+              ],
+              "correct": 1,
+              "why": "Code A means you must wear glasses or contact lenses while driving."
+            },
+            {
+              "q": "What is the difference between a restriction and an endorsement?",
+              "options": [
+                "They mean the same thing",
+                "A restriction limits what you may do; an endorsement adds a privilege",
+                "An endorsement is a penalty",
+                "Restrictions only apply to commercial drivers"
+              ],
+              "correct": 1,
+              "why": "Restrictions are conditions you must follow. Endorsements, such as a school bus or tank endorsement on a CDL, allow extra kinds of driving."
+            },
+            {
+              "q": "To whom must you show your driver license when asked?",
+              "options": [
+                "Only a DPS examiner",
+                "A peace officer, a judge, and anyone involved in a crash with you",
+                "Any passenger in your car",
+                "Only your insurance company"
+              ],
+              "correct": 1,
+              "why": "The DPS handbook lists peace officers, sheriffs, constables, state troopers, judges, justices of the peace, and anyone involved in a crash with you."
+            },
+            {
+              "q": "You move to a new address. How soon must you report it to DPS?",
+              "options": [
+                "Within 7 days",
+                "Within 30 days",
+                "Within 6 months",
+                "Only when you renew"
+              ],
+              "correct": 1,
+              "why": "A change of address must be reported to DPS within 30 days, online or by mail."
+            },
+            {
+              "q": "What does a revocation do to a driver license?",
+              "options": [
+                "Pauses it for a set number of days",
+                "Ends it, so you must apply again after the revocation period",
+                "Adds a restriction code",
+                "Changes it to a learner license"
+              ],
+              "correct": 1,
+              "why": "A suspension is temporary. A revocation terminates the license, and you must reapply when the revocation period is over."
+            },
+            {
+              "q": "Lending your driver license to a friend so they can use it is:",
+              "options": [
+                "Legal if they are family",
+                "An offense that leads to automatic suspension of your license",
+                "Allowed for one day",
+                "Only a warning"
+              ],
+              "correct": 1,
+              "why": "Lending a license, possessing more than one, or using an altered or fake license all bring a mandatory suspension."
+            },
+            {
+              "q": "A driver under 18 can have the license suspended after a hearing for:",
+              "options": [
+                "One parking ticket",
+                "Two or more traffic convictions within 12 months",
+                "Failing a school class",
+                "Driving at night with a parent"
+              ],
+              "correct": 1,
+              "why": "DPS may suspend a minor's license for two or more separate traffic convictions in a 12-month period."
+            },
+            {
+              "q": "For an adult driver, DPS may suspend the license for:",
+              "options": [
+                "Two convictions in 5 years",
+                "Four or more traffic convictions in 12 months, or seven or more in 24 months",
+                "Any single speeding ticket",
+                "Not washing the car"
+              ],
+              "correct": 1,
+              "why": "Repeated violations, meaning 4 or more convictions in 12 months or 7 or more in 24 months, can lead to an administrative suspension."
+            },
+            {
+              "q": "A first conviction for driving while your license is suspended (DWLI) is:",
+              "options": [
+                "Not a crime",
+                "A Class C misdemeanor with a fine of up to $500",
+                "Always a felony",
+                "A warning only"
+              ],
+              "correct": 1,
+              "why": "A first DWLI is a Class C misdemeanor. It becomes a Class B or Class A misdemeanor with prior convictions, no insurance, intoxication-related suspensions, or a serious crash."
+            },
+            {
+              "q": "What does the Texas Driving with Disability program let a driver do?",
+              "options": [
+                "Skip the driving test",
+                "Voluntarily alert officers to a condition that may make communication difficult",
+                "Park anywhere",
+                "Drive without insurance"
+              ],
+              "correct": 1,
+              "why": "Form DL-101 adds a 'Communication Impediment with a Peace Officer' code to the license, and form VTR-216 adds an alert to the vehicle registration that officers see before approaching."
+            },
+            {
+              "q": "Until you turn 18, who can ask DPS to cancel your license?",
+              "options": [
+                "Your school principal",
+                "The parent or guardian who signed your license application",
+                "Any police officer",
+                "Nobody"
+              ],
+              "correct": 1,
+              "why": "The adult who signed a minor's application may ask DPS in writing, sworn before an officer authorized to give oaths, to cancel the license any time before the minor turns 18."
+            }
+          ],
+          "worked": {
+            "setup": "Sam is 17 with a provisional license that carries restriction code A. He turns 18 next month. He left his glasses at home, it's 4 p.m., and he wants to drive one friend to the mall. Decide what is and isn't legal about this trip.",
+            "walkthrough": "Check each part of the license. Age and expiration: Sam is 17, so his provisional license is still valid until his 18th birthday next month. Time: 4 p.m. is outside the midnight to 5 a.m. curfew. Passenger: one friend under 21 is within the one non-family passenger limit. The problem is the restriction. Code A means he must wear corrective lenses whenever he drives. Without his glasses he is driving in violation of his license, he can be cited, and more importantly he can't see as well as the state required when it licensed him. The legal fix is simple: go home and get the glasses, or have someone else drive. Restrictions are not fine print; they are the conditions under which the state agreed to let you drive."
+          },
+          "miniScenario": {
+            "prompt": "An older friend says you look alike and asks to borrow your driver license to get into a 21-and-over concert. They promise to give it back tonight. What do you do?",
+            "options": [
+              "Lend it. It's just for one night, and you'll get it back.",
+              "Refuse. Lending your license is an offense that brings an automatic suspension, and it can tie you to whatever they do with it.",
+              "Lend it, but tell them not to drive with it."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Lending your license to someone is an offense under Texas law, and a conviction automatically suspends your license. You would be risking your own driving privilege, during the months you are trying to build it, for someone else's night out."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Your license is issued to you only. Lending it, even once, is an offense with a mandatory suspension, and the card ties your name to anything that happens while someone else is carrying it."
+              },
+              "2": {
+                "good": false,
+                "body": "Whether they drive with it doesn't matter. The offense is lending the license, and using it to misrepresent age to get into an alcohol venue adds more trouble. Keep your license in your own wallet."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.7",
+          "title": "Registration, insurance, and financial responsibility",
+          "minutes": 28,
+          "type": "reading",
+          "body": [
+            "Three legal pieces have to be in place every time a car moves on a Texas road. The driver must be licensed. The vehicle must be registered. And someone must be financially responsible for the harm the car could cause, which for almost everyone means liability insurance. Your license covers you; registration and insurance cover the vehicle and the people it might hurt. A missing piece can mean a ticket, a towed car, or a suspended license, even if you drive perfectly.",
+            "Vehicle registration is handled by the Texas Department of Motor Vehicles (TxDMV) through your county tax assessor-collector's office. Every vehicle must be registered in the owner's county of residence. When you buy a vehicle, it must be registered within 30 days of purchase. A dealer usually handles the paperwork and gives you a buyer's temporary tag, which is recognized for 60 days. In a private sale, the buyer takes the signed title and the application to the county tax office to transfer the title and register the vehicle. A new Texas resident has 30 days to register a vehicle brought from another state.",
+            "Once a vehicle is registered, you get a registration sticker that goes on the inside of the windshield, or on the rear license plate of a motorcycle or moped. Registration must be renewed every year, online, by mail, or in person, and you must show proof of insurance to renew. Passenger vehicles must display a license plate on both the front and the back. Driving with an expired registration can get you a ticket, so check the month on the sticker.",
+            "Texas inspection rules changed recently, and some older materials haven't caught up. Under House Bill 3297, starting January 1, 2025, most non-commercial vehicles no longer need an annual safety inspection before registration. Instead, owners pay a $7.50 inspection program replacement fee when they register (new vehicles pay $16.75 to cover their first two years). Vehicles registered in certain counties around Houston, Dallas–Fort Worth, Austin, and El Paso still need a yearly emissions test, and Bexar County was added in 2026. Commercial vehicles still need a safety inspection. If a copy of the driver handbook still describes the old annual safety inspection, the 2025 law controls.",
+            "No inspection does not mean no rules. Texas law still requires working equipment, and an officer can stop and cite you for a defect. Your vehicle needs brakes that work, including a parking brake; two headlights; two taillights and two brake lights (and the third, high-mounted brake light if the car has one); turn signals; a white light on the rear plate; a horn that can be heard from 200 feet; a rearview mirror that shows at least 200 feet behind; working wipers; a muffler and exhaust system; safety glass; and tires with at least 2/32 of an inch of tread. Checking these yourself is part of being a responsible owner.",
+            "Financial responsibility is the law's way of making sure that if you hurt someone, they can be paid. Under the Texas Motor Vehicle Safety Responsibility Act, every owner and driver must carry at least the state minimum liability coverage, often written 30/60/25: $30,000 for injury or death of one person, $60,000 for injury or death of two or more people, and $25,000 for property damage in one crash. Liability insurance pays for the damage you cause to other people and their property. It does not pay to fix your own car.",
+            "Families often add other coverage. Collision coverage pays to repair your own car after a crash. Comprehensive coverage pays for things like theft, hail, or flood damage. Uninsured and underinsured motorist coverage protects you when the driver who hits you has no insurance or not enough, and it can cover hit-and-run crashes that are reported to police. Personal injury protection (PIP) helps pay medical bills no matter who caused the crash. Texas insurers must offer PIP and uninsured motorist coverage, and you can only turn them down in writing. Remember that 30/60/25 is a minimum, and a serious crash can cost far more than that.",
+            "You must be able to prove your insurance. Keep the insurance card in the vehicle, or show it on your phone, which Texas accepts. You must show proof of financial responsibility to a police officer who asks, and to anyone involved in a crash with you. You also need it to get a driver license (or a signed statement that you don't own a vehicle), to register a vehicle, and to take the driving test in a car. Officers can also check coverage through TexasSure, the state's electronic insurance database.",
+            "The penalties for driving without insurance are serious. A first conviction is a fine of $175 to $350. A second or later conviction brings a fine of $350 to $1,000, suspension of your driver license, and, if you own the car, possible impoundment for 180 days. If you are uninsured and involved in a crash that kills or injures someone or causes at least $1,000 in property damage, your license and registration can be suspended until you settle the damages. You may also have to file an SR-22, proof that you are insured, for two years.",
+            "For a teen, insurance usually means being added to a family policy, and that affects everyone's costs. Tickets and at-fault crashes on your record can raise premiums for years. Before you borrow any car, including a friend's, ask whether it is registered and insured and whether the policy covers you as a driver. If the answer is no, the car does not move. Being financially responsible is part of accepting driving as a privilege."
+          ],
+          "keyPoints": [
+            "Every trip needs a licensed driver, a registered vehicle, and proof of financial responsibility",
+            "Register a newly bought vehicle within 30 days; renew registration every year; display front and rear plates",
+            "Since January 1, 2025, most non-commercial vehicles need no safety inspection; certain counties still require emissions tests",
+            "Equipment laws still apply: lights, brakes, horn, mirror, wipers, exhaust, and tires with at least 2/32 inch of tread",
+            "Texas minimum liability is 30/60/25: $30,000 per person, $60,000 per crash, $25,000 property damage",
+            "Liability pays for harm you cause others, not for your own car",
+            "Show proof of insurance to an officer or anyone in a crash with you; a phone image is accepted",
+            "No insurance: $175–$350 first conviction; later convictions add license suspension and possible impoundment"
+          ],
+          "quiz": [
+            {
+              "q": "You buy a car. Within how many days must it be registered?",
+              "options": [
+                "7 days",
+                "30 days",
+                "90 days",
+                "One year"
+              ],
+              "correct": 1,
+              "why": "A newly purchased vehicle must be registered within 30 days of purchase."
+            },
+            {
+              "q": "What is the Texas minimum liability insurance coverage?",
+              "options": [
+                "10/20/10",
+                "25/50/25",
+                "30/60/25",
+                "100/300/100"
+              ],
+              "correct": 2,
+              "why": "Texas requires at least $30,000 per injured person, $60,000 per crash for injuries, and $25,000 for property damage."
+            },
+            {
+              "q": "Liability insurance pays for:",
+              "options": [
+                "Repairs to your own car",
+                "Injuries and property damage you cause to others",
+                "Your speeding tickets",
+                "Theft of your car"
+              ],
+              "correct": 1,
+              "why": "Liability coverage pays others for harm you cause. Collision and comprehensive coverage are what pay for your own car."
+            },
+            {
+              "q": "Since January 1, 2025, most non-commercial vehicles in Texas:",
+              "options": [
+                "Need two safety inspections a year",
+                "No longer need an annual safety inspection, though certain counties still require emissions tests",
+                "Need no registration",
+                "Can drive without insurance"
+              ],
+              "correct": 1,
+              "why": "House Bill 3297 ended the annual safety inspection for most non-commercial vehicles and replaced it with a fee paid at registration. Emissions testing continues in certain counties."
+            },
+            {
+              "q": "Where does the registration sticker go on a car?",
+              "options": [
+                "The rear bumper",
+                "The inside of the windshield",
+                "The driver's door",
+                "The glove box"
+              ],
+              "correct": 1,
+              "why": "The registration sticker is displayed on the windshield; motorcycles and mopeds display it on the rear plate."
+            },
+            {
+              "q": "What is the minimum legal tire tread depth?",
+              "options": [
+                "1/32 inch",
+                "2/32 inch",
+                "4/32 inch",
+                "1/2 inch"
+              ],
+              "correct": 1,
+              "why": "Tires must be in safe condition with at least 2/32 of an inch of tread."
+            },
+            {
+              "q": "Which of these is accepted as proof of insurance during a traffic stop?",
+              "options": [
+                "Telling the officer your insurer's name",
+                "An insurance card or an image of it on your phone",
+                "A receipt from a gas station",
+                "Your registration sticker"
+              ],
+              "correct": 1,
+              "why": "Texas accepts the standard proof-of-insurance card, including an image displayed on a wireless device."
+            },
+            {
+              "q": "What is the fine for a first conviction for driving without insurance?",
+              "options": [
+                "$25 to $50",
+                "$175 to $350",
+                "$1,000 to $4,000",
+                "There is no fine"
+              ],
+              "correct": 1,
+              "why": "A first conviction is a fine of $175 to $350. A second conviction adds license suspension and possible impoundment of a car you own."
+            },
+            {
+              "q": "Which coverage protects you if the driver who hits you has no insurance?",
+              "options": [
+                "Liability",
+                "Uninsured/underinsured motorist coverage",
+                "Comprehensive only",
+                "None exists"
+              ],
+              "correct": 1,
+              "why": "Uninsured and underinsured motorist coverage pays when the at-fault driver can't. Texas insurers must offer it, and you can only reject it in writing."
+            },
+            {
+              "q": "How loud must a car's horn be?",
+              "options": [
+                "Audible from at least 200 feet",
+                "Audible from at least 20 feet",
+                "There is no requirement",
+                "Louder than a siren"
+              ],
+              "correct": 0,
+              "why": "Texas equipment rules require a horn that can be heard from at least 200 feet."
+            },
+            {
+              "q": "A friend offers to let you drive their car, but they aren't sure the insurance is current. What should you do?",
+              "options": [
+                "Drive carefully and hope for the best",
+                "Not drive it until you know it is registered and insured",
+                "Drive it only on side streets",
+                "Drive it only at night"
+              ],
+              "correct": 1,
+              "why": "If the car is uninsured, you can be cited, and a crash could leave you personally responsible for the damage. No insurance, no trip."
+            },
+            {
+              "q": "To whom must you show proof of financial responsibility?",
+              "options": [
+                "Only your parents",
+                "A police officer who asks, and anyone involved in a crash with you",
+                "Only the DMV",
+                "Nobody; it is private"
+              ],
+              "correct": 1,
+              "why": "Every owner or operator must furnish evidence of financial responsibility to an officer on request and to another person involved in a crash."
+            }
+          ],
+          "worked": {
+            "setup": "Your neighbor sells you her old sedan for $3,000 on Saturday. She signs the title over to you and hands you the keys. You want to drive it to school on Monday. What has to happen first, and in what order?",
+            "walkthrough": "Start with insurance, because it is required before the car moves and before you can register it: call your family's insurer and have the sedan added to the policy, with you listed as a driver. Next, the title and registration: take the signed title, the application for title, and proof of insurance to your county tax assessor-collector's office within 30 days of the sale to transfer the title into your name and register the car. You'll pay the title fee, registration fee, sales tax, and the $7.50 inspection program replacement fee; if you live in an emissions county, the car will also need an emissions test. Put the new registration sticker on the windshield and make sure there are plates on both the front and the back. Finally, do your own equipment check: lights, signals, brake lights, horn, wipers, and tire tread. If all of that is done, Monday's drive is legal. If the insurance isn't in place yet, the car stays parked."
+          },
+          "miniScenario": {
+            "prompt": "During a traffic stop, the officer asks for proof of insurance. You know the car is insured, but you can't find the card in the glove box. What's your best move?",
+            "options": [
+              "Tell the officer to look it up and refuse to say more.",
+              "Tell the officer the card isn't in the car, and offer to show the insurance card on your phone or the insurer's app.",
+              "Start searching under the seats without saying anything."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "You are required to show proof of financial responsibility when an officer asks. Officers can check TexasSure, but refusing to cooperate doesn't help you, and you may still get a citation."
+              },
+              "1": {
+                "good": true,
+                "body": "Good. Texas accepts an image of your insurance card on your phone. Tell the officer where your phone is before you reach for it. And if you get a ticket anyway, the court may dismiss it when you show that a policy was in effect at the time."
+              },
+              "2": {
+                "good": false,
+                "body": "Digging around the car without explaining can alarm an officer. Tell the officer what you are looking for and where, and follow their directions. A phone image of the card is accepted, too."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.8",
+          "title": "Right-of-way: who goes first, and who must yield",
+          "minutes": 29,
+          "type": "reading",
+          "body": [
+            "Right-of-way is the set of rules that decides who must yield when two road users want the same space at the same time. Notice the wording: the law tells drivers when they must yield. It never gives anyone the right to crash. As the DPS handbook puts it, right-of-way is something given, not taken. If another driver doesn't follow the rules, you let them go anyway. Failing to yield is a leading cause of crashes in Texas, and if it causes bodily injury the fine is $500 to $2,000; if it causes serious bodily injury, $1,000 to $4,000.",
+            "A controlled intersection has signs or signals telling drivers what to do, and you must obey them. At a stop sign you stop completely, then yield to pedestrians and to any vehicle close enough to be a hazard. At a yield sign you slow down and stop if needed. At an all-way stop, the first vehicle to stop goes first; if two arrive at the same time, the driver on the left yields to the driver on the right. When a police officer is directing traffic, the officer's directions override the signals and signs, even if the officer tells you to do something that would normally be against the rules.",
+            "An uncontrolled intersection has no signs or signals. There, you yield to any vehicle that has already entered the intersection or is approaching from your right. If the road to your right is clear, or approaching vehicles are far enough away, you may go, but check to the left as well, because the other driver may not know the rule. Slow down as you approach any uncontrolled intersection so you have time to yield.",
+            "Some roads outrank others. If you are on a one- or two-lane road that meets a divided road or a road with three or more lanes, you yield to traffic on the bigger road. If you are on an unpaved road that meets a paved road, you yield to traffic on the paved road. At a T-intersection, the driver on the road that ends must stop and yield to traffic on the through road. The idea behind all three is the same: the busier, faster, through road keeps moving.",
+            "Turns create many conflicts. When you turn left, you yield to oncoming vehicles going straight or turning right, and to pedestrians in the crosswalk you are turning across. When you turn right, watch for pedestrians and for cyclists riding beside you. Turning on a red light after a stop, or on a flashing yellow arrow, always means yielding to everyone else first. When you pull out of a private road, alley, parking lot, or driveway, you must stop before the sidewalk and yield to pedestrians and to all approaching vehicles.",
+            "Highways have their own rules. When you enter a freeway, you yield to vehicles already on it and use the acceleration lane to match their speed. On a frontage road of a controlled-access highway, you yield to vehicles leaving the highway onto the frontage road and to vehicles crossing the frontage road to enter the highway. On a road with three or more lanes in the same direction, a vehicle moving into a lane from the right yields to a vehicle moving into that same lane from the left.",
+            "Trains always have the right-of-way, because a train cannot stop quickly or swerve. Stop between 15 and 50 feet from the nearest rail when crossing signals are flashing, a gate is down, a flagger signals a train, a train sounds its horn within about 1,500 feet, or a train is visible and close. Stay stopped until it is safe. Never stop on the tracks; there may be a second track and a second train. If your car stalls on the tracks and a train is coming, get everyone out and move away quickly, toward the train at an angle so you are not hit by flying debris. The blue Emergency Notification System sign at the crossing lists a phone number and crossing ID for reporting stalled cars or broken signals. Failing to obey crossing laws carries a fine of $50 to $200.",
+            "Emergency vehicles come next. When a police car, fire truck, ambulance, or other emergency vehicle approaches with a siren or flashing lights, pull to the right edge of the road and stop, staying out of intersections, and wait until it passes. Do not follow within 500 feet of a fire truck or ambulance with its lights on. Texas's Move Over or Slow Down law (Transportation Code §545.157) also covers stopped vehicles: when you approach a police, fire, or emergency vehicle, a tow truck, a TxDOT or other highway maintenance or construction vehicle, or a utility vehicle that is stopped with its lights on, you must move out of the lane closest to it if there are two or more lanes going your way, or slow to 20 mph below the posted limit. If the limit is under 25 mph, slow to 5 mph.",
+            "School buses carry the most protected passengers on the road. When a school bus shows alternately flashing red lights, you must stop, whether you are behind it or approaching from the other direction, and stay stopped until the bus moves again, the driver signals you to proceed, or the red lights stop flashing. You do not have to stop if the bus is on a different road, or if you are on a controlled-access highway and the bus is stopped in a loading zone where pedestrians may not cross. A first conviction for passing a stopped school bus costs $500 to $1,250; later convictions cost up to $2,000 and can suspend your license; and seriously injuring someone can bring jail time.",
+            "Finally, pedestrians. You must yield to pedestrians in a crosswalk at intersections without signals, to pedestrians crossing with a WALK signal, and, if there is no pedestrian signal, to pedestrians crossing with your green light. Some crossings have a pedestrian hybrid beacon that stays dark until someone pushes the button; when its lights alternate flashing red, stop, and then go only if the crosswalk is clear. Knowing who must yield in each situation lets you predict what others will do, and being ready to yield anyway is what keeps a mistake from becoming a crash."
+          ],
+          "keyPoints": [
+            "Right-of-way tells you when you must yield; it is given, not taken, and never a license to crash",
+            "All-way stop: first to stop goes first; arrive together and the driver on the left yields to the driver on the right",
+            "Uncontrolled intersection: yield to vehicles already in it or approaching from your right",
+            "Yield when your road is smaller (1–2 lanes vs. divided or 3+), unpaved vs. paved, or ends at a T",
+            "Left turns yield to oncoming traffic; leaving a driveway or private road, stop before the sidewalk and yield",
+            "Railroad: stop 15–50 feet from the nearest rail when a train is coming; trains always have the right-of-way",
+            "Move Over or Slow Down: leave the lane next to a stopped emergency, tow, TxDOT, or utility vehicle, or slow 20 mph below the limit",
+            "Stop for a school bus with flashing red lights from either direction, except on a different road or a controlled-access highway loading zone"
+          ],
+          "quiz": [
+            {
+              "q": "Two cars arrive at an all-way stop at the same time. Who goes first?",
+              "options": [
+                "The faster car",
+                "The driver on the left",
+                "The driver on the right",
+                "Whoever honks first"
+              ],
+              "correct": 2,
+              "why": "When vehicles arrive at the same time, the driver on the left yields to the driver on the right."
+            },
+            {
+              "q": "At an intersection with no signs or signals, you must yield to:",
+              "options": [
+                "Vehicles approaching from your left only",
+                "Vehicles already in the intersection or approaching from your right",
+                "Nobody, if you are going straight",
+                "Only trucks"
+              ],
+              "correct": 1,
+              "why": "At an uncontrolled intersection, yield to vehicles that have entered or are approaching from your right, and still check left."
+            },
+            {
+              "q": "You are on a two-lane road that meets a four-lane divided highway with no signs. Who yields?",
+              "options": [
+                "Traffic on the divided highway",
+                "You, the driver on the two-lane road",
+                "Whoever is going faster",
+                "Nobody has to yield"
+              ],
+              "correct": 1,
+              "why": "A driver on a single- or two-lane road yields to vehicles on a divided road or a road with three or more lanes."
+            },
+            {
+              "q": "You are on a gravel road that meets a paved road. You must:",
+              "options": [
+                "Yield to vehicles on the paved road",
+                "Expect paved-road traffic to yield to you",
+                "Honk and enter",
+                "Go if you are on the right"
+              ],
+              "correct": 0,
+              "why": "Drivers on an unpaved road yield to vehicles on the paved road."
+            },
+            {
+              "q": "When turning left at a green light without an arrow, you must yield to:",
+              "options": [
+                "Nobody, because your light is green",
+                "Oncoming traffic going straight and pedestrians in the crosswalk",
+                "Only buses",
+                "Traffic behind you"
+              ],
+              "correct": 1,
+              "why": "A left turn crosses oncoming traffic, so you yield to vehicles coming straight through and to pedestrians you are turning across."
+            },
+            {
+              "q": "Leaving a parking lot onto a street, you should:",
+              "options": [
+                "Pull out quickly to merge",
+                "Stop before the sidewalk and yield to pedestrians and approaching vehicles",
+                "Yield only to cars on your left",
+                "Honk and enter"
+              ],
+              "correct": 1,
+              "why": "Drivers entering a road from a private road, alley, building, or driveway must stop before the sidewalk and yield to everyone approaching."
+            },
+            {
+              "q": "Railroad crossing lights are flashing. Where should you stop?",
+              "options": [
+                "On the tracks, to see better",
+                "Between 15 and 50 feet from the nearest rail",
+                "100 feet past the tracks",
+                "You don't need to stop if no train is visible"
+              ],
+              "correct": 1,
+              "why": "Texas law requires stopping 15 to 50 feet from the nearest rail when signals warn of a train."
+            },
+            {
+              "q": "Your car stalls on the tracks and a train is coming. What should you do?",
+              "options": [
+                "Stay in the car with your seat belt on",
+                "Keep trying to start the engine",
+                "Get everyone out and move away quickly, toward the train at an angle",
+                "Run along the tracks away from the train"
+              ],
+              "correct": 2,
+              "why": "Get out immediately. Moving toward the train at an angle keeps you away from the debris thrown forward when the train hits the car."
+            },
+            {
+              "q": "A tow truck is stopped on the shoulder with its lights flashing on a two-lane-each-way highway. Texas law requires you to:",
+              "options": [
+                "Honk as you pass",
+                "Move out of the lane closest to it, or slow to 20 mph below the speed limit",
+                "Stop behind it",
+                "Speed up to pass quickly"
+              ],
+              "correct": 1,
+              "why": "The Move Over or Slow Down law covers tow trucks, emergency vehicles, TxDOT and maintenance vehicles, and utility vehicles stopped with lights on."
+            },
+            {
+              "q": "An ambulance with a siren approaches from behind. You should:",
+              "options": [
+                "Speed up to stay ahead",
+                "Stop in the middle of your lane",
+                "Pull to the right edge of the road and stop until it passes",
+                "Follow it closely to get through traffic"
+              ],
+              "correct": 2,
+              "why": "Yield to emergency vehicles by pulling to the right and stopping. Never follow within 500 feet of an ambulance or fire truck with its lights on."
+            },
+            {
+              "q": "A school bus stopped on the other side of an undivided two-lane road turns on its flashing red lights. You must:",
+              "options": [
+                "Keep going, since the bus is on the other side",
+                "Stop and stay stopped until the bus moves, the driver signals, or the lights stop",
+                "Slow to 20 mph and pass",
+                "Honk to warn the children"
+              ],
+              "correct": 1,
+              "why": "You must stop for a school bus with alternating flashing red lights whether you approach from behind or from the opposite direction."
+            },
+            {
+              "q": "What is the fine for a first conviction for illegally passing a stopped school bus?",
+              "options": [
+                "$25 to $50",
+                "$100 to $200",
+                "$500 to $1,250",
+                "There is no fine"
+              ],
+              "correct": 2,
+              "why": "A first conviction costs $500 to $1,250. Repeat convictions cost more and can bring a license suspension."
+            }
+          ],
+          "worked": {
+            "setup": "You stop at an all-way stop at the same moment as a pickup to your right and a sedan directly across from you. You want to turn left; the sedan's turn signal is off, so it is probably going straight. A pedestrian is waiting at the corner to cross in front of the pickup. Work out the order.",
+            "walkthrough": "Because all three of you arrived together, the driver on the right goes before the driver on the left. The pickup is to your right, so it goes before you. But the pickup must yield to the pedestrian already waiting to cross in front of it, so the pedestrian crosses first, then the pickup goes. Between you and the sedan across from you, neither is on the other's right, so the turn rule decides it: you are turning left and the sedan is going straight, so you yield to the sedan. The likely order is pedestrian, pickup, sedan, then you. In real life, eye contact and patience matter more than winning the order. If the sedan waves you on, check that the pedestrian and the pickup are clear before you accept, and if anyone is unsure, letting them go first costs you two seconds."
+          },
+          "miniScenario": {
+            "prompt": "You're stopped at a red light, first in line, when you hear a siren and see an ambulance's lights in your mirror. There's room on the right shoulder, but the intersection ahead is busy. What do you do?",
+            "options": [
+              "Drive into the intersection on red to get out of the way.",
+              "Stay put, or ease to the right edge if you safely can without entering the intersection, and let the ambulance find a path.",
+              "Ignore it, since you're already stopped."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Rolling into a busy intersection on red can cause the very crash the ambulance is responding to. The law asks you to pull right and stop when you can do it safely, not to create a new hazard."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Make room if you can do it safely, by easing to the right edge without entering the intersection, and stay stopped. Emergency drivers are trained to work around stopped traffic; what they need from you is predictability."
+              },
+              "2": {
+                "good": false,
+                "body": "Doing nothing may block the ambulance's only path. If you can safely move toward the right edge without entering the intersection, do it, and then stay stopped until it passes."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.9",
+          "title": "Traffic signs: read the shape and color first",
+          "minutes": 29,
+          "type": "reading",
+          "body": [
+            "Traffic signs do four jobs: they warn you about hazards that are hard to see, guide you to where you are going, inform you about local rules, and regulate the speed and movement of traffic. Signs fall into three main families. Regulatory signs tell you what you must or must not do, and they have the force of law. Warning signs tell you what is ahead so you can prepare. Guide signs tell you where you are and how to get where you're going. Disobeying a warning sign or driving around a barricade is itself an offense, with a fine of $1 to $200, doubled in a work zone when workers are present.",
+            "Sign shapes are standardized so you can recognize them from far away, at night, or when they are covered in dirt or snow. An octagon (eight sides) is used only for STOP. A downward-pointing triangle is used only for YIELD. A vertical rectangle generally means a regulatory sign, such as a speed limit. A horizontal rectangle generally means a guide sign. A diamond is used only for warnings. A pennant, a sideways triangle on the left side of the road, marks the start of a no-passing zone. A pentagon, shaped like a house, means a school zone or school crossing. A round yellow sign warns of a railroad crossing ahead, and the white X-shaped crossbuck marks the crossing itself.",
+            "Colors carry meaning too. Red means stop, yield, or a prohibition, such as DO NOT ENTER or WRONG WAY. White with black letters is used for regulatory signs. Yellow is for general warnings. Fluorescent yellow-green is used for school, pedestrian, and bicycle warnings because it stands out. Orange means construction and maintenance work. Green gives direction and guidance, blue points to motorist services such as gas, food, lodging, and hospitals, and brown marks parks, recreation areas, and scenic or cultural sites.",
+            "A stop sign means a full stop, not a rolling slow-down, every time, for every vehicle that reaches it. Stop at the white stop line if there is one; if not, stop before the crosswalk; if there is no crosswalk, stop where you can see approaching traffic before entering the intersection. A small plaque under the stop sign reading ALL-WAY or 4-WAY means every direction must stop. A yield sign means slow down, be ready to stop, and let traffic and pedestrians on the other road go first.",
+            "Other regulatory signs tell you about speed, lanes, and turns. A speed limit sign gives the maximum legal speed; a school zone sign gives a lower limit that applies while its yellow lights flash or during the posted hours, and in a school zone you may not use a handheld wireless device. A DO NOT ENTER or WRONG WAY sign facing you means you are about to drive against traffic: stop and turn around safely. Lane-use signs with arrows show which turns each lane may make. Signs such as NO U-TURN, NO LEFT TURN, and KEEP RIGHT are as binding as any law. On roads with more than one lane in your direction, a LEFT LANE FOR PASSING ONLY sign means slower traffic must stay out of the far left lane.",
+            "Yellow warning signs describe the road ahead: a sharp curve or a winding road, a merge, a lane ending, a divided highway beginning or ending, a signal or stop sign ahead, a slippery-when-wet surface, a low clearance, a narrow bridge, a soft shoulder or a pavement drop-off, deer or cattle crossing, or trucks entering. Some carry a small yellow advisory speed plaque, such as 25 MPH under a curve sign. That number is the safe speed for the curve in good conditions. When you see a warning sign, slow down, look for the hazard, and be ready to act.",
+            "Orange signs mean you are entering a construction or maintenance work zone, where lanes may shift, narrow, or close, and workers may be only a few feet from traffic. Work zones also use cones, drums, barricades, and flashing arrow panels to guide you. On a barricade, the diagonal stripes slope down toward the side you should pass on. A flagger in an orange or yellow-green vest using a STOP/SLOW paddle or a red flag has the authority to direct traffic, and you must obey: when told to stop, stop in your lane and don't go until the flagger tells you to. Traffic fines double in a work zone when workers are present.",
+            "Guide signs help you navigate. Route markers identify the road: a red, white, and blue shield for Interstate highways, a white shield for U.S. highways, and other markers for Texas state highways, Farm-to-Market (FM) and Ranch-to-Market (RM) roads, and loops and spurs. Green signs show exits and distances to cities; exit numbers on freeways usually match the nearest milepost, and mileposts help you tell 911 exactly where you are. Blue signs show services, and brown signs show recreation areas. A sign announcing a litter barrel ahead is a reminder that a litter barrel or trash can is the only lawful place to throw trash along a highway.",
+            "Railroad crossings have their own signs. The round yellow advance warning sign, with an X and two Rs, means a crossing is a few hundred feet ahead: slow down, look, listen, and be ready to stop. The crossbuck marks the crossing itself, and a plaque below it shows the number of tracks if there is more than one. Many crossings add flashing red lights and gates. A small blue Emergency Notification System sign gives the railroad's emergency phone number and the crossing's ID number, which you can use to report a stalled vehicle or a broken signal.",
+            "One last symbol you'll see in rural Texas is the slow-moving vehicle emblem, an orange triangle with a red border, on the back of tractors, farm machinery, road equipment, and animal-drawn vehicles. It means the vehicle is designed to travel at 25 mph or less. When you see it, slow down early, because you will close the gap much faster than you expect, and pass only where it is legal and you can see far enough ahead."
+          ],
+          "keyPoints": [
+            "Regulatory signs are law; warning signs prepare you; guide signs show the way",
+            "Octagon = STOP only; triangle = YIELD only; diamond = warning; pennant = no-passing zone; pentagon = school; round = railroad ahead",
+            "Red = stop or prohibited; yellow = warning; fluorescent yellow-green = school, pedestrian, bicycle; orange = work zone",
+            "Green = guide, blue = services, brown = recreation",
+            "Stop at the stop line, else before the crosswalk, else where you can see cross traffic",
+            "An advisory speed plaque gives the safe speed for a curve in good conditions",
+            "Obey flaggers; work-zone fines double when workers are present",
+            "Slow-moving vehicle emblem: orange triangle with a red border, vehicle designed for 25 mph or less"
+          ],
+          "quiz": [
+            {
+              "q": "Which shape is used only for stop signs?",
+              "options": [
+                "Triangle",
+                "Octagon",
+                "Diamond",
+                "Pentagon"
+              ],
+              "correct": 1,
+              "why": "The eight-sided octagon is reserved for STOP, so you can recognize it even from the back or when it is covered."
+            },
+            {
+              "q": "A diamond-shaped sign means:",
+              "options": [
+                "A regulation you must obey",
+                "A warning about a possible hazard ahead",
+                "A guide to services",
+                "A school zone"
+              ],
+              "correct": 1,
+              "why": "Diamonds are used only for warning signs."
+            },
+            {
+              "q": "A pennant-shaped sign on the left side of the road marks:",
+              "options": [
+                "A school crossing",
+                "The start of a no-passing zone",
+                "A railroad crossing",
+                "A rest area"
+              ],
+              "correct": 1,
+              "why": "The pennant warns that a no-passing zone begins."
+            },
+            {
+              "q": "A five-sided sign shaped like a house warns of:",
+              "options": [
+                "A school zone or school crossing",
+                "A hospital",
+                "A curve",
+                "A toll road"
+              ],
+              "correct": 0,
+              "why": "The pentagon is used for school advance and school crossing signs."
+            },
+            {
+              "q": "What does an orange sign mean?",
+              "options": [
+                "Motorist services",
+                "Recreation area",
+                "Construction or maintenance work ahead",
+                "Railroad crossing"
+              ],
+              "correct": 2,
+              "why": "Orange is the color of construction and maintenance work zones."
+            },
+            {
+              "q": "Blue guide signs point to:",
+              "options": [
+                "Parks and scenic areas",
+                "Motorist services such as gas, food, lodging, and hospitals",
+                "Speed limits",
+                "School zones"
+              ],
+              "correct": 1,
+              "why": "Blue is for motorist services; brown is for recreation and cultural sites."
+            },
+            {
+              "q": "There is no stop line and no crosswalk at a stop sign. Where do you stop?",
+              "options": [
+                "In the middle of the intersection",
+                "Where you can see approaching traffic, before entering the intersection",
+                "Wherever you like, as long as you slow down",
+                "You don't need to stop if no one is coming"
+              ],
+              "correct": 1,
+              "why": "Stop at the stop line; if none, before the crosswalk; if neither, at the point where you can see cross traffic before entering."
+            },
+            {
+              "q": "You see a WRONG WAY sign facing you. What does it mean?",
+              "options": [
+                "The road ahead is closed for repairs",
+                "You are about to drive against the flow of traffic",
+                "You should speed up",
+                "The lane ends ahead"
+              ],
+              "correct": 1,
+              "why": "A WRONG WAY or DO NOT ENTER sign facing you means you are entering a road in the wrong direction. Stop and turn around safely."
+            },
+            {
+              "q": "A yellow plaque reading 25 MPH under a curve sign is:",
+              "options": [
+                "The minimum speed",
+                "An advisory speed: the safe speed for the curve in good conditions",
+                "Only for trucks",
+                "The speed limit for the next mile"
+              ],
+              "correct": 1,
+              "why": "Advisory speed plaques tell you the safe speed for the curve. In rain or at night you may need to go slower."
+            },
+            {
+              "q": "A flagger in a work zone holds up a STOP paddle. You should:",
+              "options": [
+                "Slow down and pass carefully",
+                "Stop in your lane and wait until the flagger tells you to proceed",
+                "Go around on the shoulder",
+                "Honk to get the flagger's attention"
+              ],
+              "correct": 1,
+              "why": "A flagger's instructions must be obeyed. Stop in your lane without veering, and go only when directed."
+            },
+            {
+              "q": "The orange triangle with a red border on the back of a tractor means:",
+              "options": [
+                "Hazardous materials",
+                "A slow-moving vehicle designed to travel 25 mph or less",
+                "A wide load with an escort",
+                "A farm stand ahead"
+              ],
+              "correct": 1,
+              "why": "The slow-moving vehicle emblem warns that you will close the distance quickly, so slow down early."
+            },
+            {
+              "q": "In a work zone with workers present, traffic fines:",
+              "options": [
+                "Stay the same",
+                "Are cut in half",
+                "Double",
+                "Are waived"
+              ],
+              "correct": 2,
+              "why": "Texas doubles traffic fines in construction and maintenance work zones when workers are present."
+            }
+          ],
+          "worked": {
+            "setup": "On a rural FM road at dusk you see, in order: a yellow diamond with a curving arrow and a 35 MPH plaque, a fluorescent yellow-green sign with a walking person, an orange sign reading ROAD WORK AHEAD, and a round yellow sign with an X. Your speed limit is 60. Plan your speed and attention for the next mile.",
+            "walkthrough": "Read each sign by shape and color before you read the words. The yellow diamond with the curve arrow and the 35 MPH plaque warns of a curve whose safe speed is 35, so brake before the curve, not in it, and at dusk you may want to be even slower. The fluorescent yellow-green sign is a pedestrian warning, so scan the shoulders and driveways for people walking, who are hard to see at dusk. The orange ROAD WORK AHEAD sign means a work zone is coming: expect lane shifts, a flagger, or slow equipment, keep a longer following distance, and remember that fines double if workers are present. The round yellow railroad advance sign means a crossing is a few hundred feet ahead, so turn down the radio, look both ways, and be ready to stop 15 to 50 feet from the tracks. Four signs, one plan: slow down, scan the edges, and expect to stop."
+          },
+          "miniScenario": {
+            "prompt": "You're driving at night in an unfamiliar city and turn onto a street. Halfway down the block you notice the back of a sign at the corner you just passed, and the reflectors on the pavement ahead look red. What's going on, and what do you do?",
+            "options": [
+              "Nothing; the lights are just a little odd.",
+              "You may be going the wrong way on a one-way street: slow down, pull over safely, and turn around.",
+              "Speed up to reach the next intersection before anyone comes."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Seeing the backs of signs and red reflectors are classic clues that you are going against traffic. Ignoring them is how wrong-way crashes happen."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Signs face the traffic they control, and red pavement reflectors are often placed to warn wrong-way drivers. Slow down, get out of the travel lane safely, and turn around when it is clear."
+              },
+              "2": {
+                "good": false,
+                "body": "Speeding up while you may be driving against traffic makes a head-on crash both more likely and more severe. Slow down and fix the mistake safely."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.10",
+          "title": "Signals and pavement markings",
+          "minutes": 29,
+          "type": "reading",
+          "body": [
+            "Traffic signals keep intersections moving in turns. You must obey them, with one exception: when a police officer is directing traffic, the officer's signals override the lights. A steady red light means stop before the stop line, crosswalk, or intersection and stay stopped. After a complete stop, Texas allows you to turn right on red, or to turn left from a one-way street onto another one-way street, unless a sign prohibits it, and only after yielding to pedestrians and other traffic. A steady green means you may go if the way is clear; it does not mean the intersection is empty, so look for red-light runners and for pedestrians and vehicles still crossing.",
+            "A steady yellow light warns that the signal is about to turn red. Stop before the crosswalk if you can do so safely; if you are too close to stop safely, continue through with care. Flashing signals mean something different. A flashing red light means stop completely and go when it is safe, exactly like a stop sign. A flashing yellow light means slow down and proceed with caution. If the signal is completely dark because of a power failure, treat the intersection as an all-way stop.",
+            "Arrows control turns. A green arrow means a protected turn: you may go in the direction of the arrow, because conflicting traffic has a red, but you still yield to any pedestrian or vehicle already in the intersection. A green arrow shown at the same time as a red light means you may move only in the direction of the arrow. A steady yellow arrow means the protected turn is ending. A flashing yellow arrow means you may turn, but only after yielding to oncoming traffic and pedestrians, because they may have a green light. A steady red arrow means stop; that movement is not allowed until the arrow changes.",
+            "Pedestrian signals tell walkers when to cross, and drivers should read them too. A walking person or WALK means pedestrians may start crossing; a flashing hand or countdown means they should not start but may finish; a steady hand means do not cross. A countdown also tells you when your own light is about to change. A pedestrian hybrid beacon, installed only at marked crosswalks, stays dark until a pedestrian presses the button. It then flashes yellow (slow down), turns steady yellow (prepare to stop), then steady red (stop), and finally alternates flashing red (stop, then go only if the crosswalk is clear). Some crosswalks have in-roadway lights that flash when someone is crossing.",
+            "Freeways and busy streets use a few special signals. Lane-use control signals hang over individual lanes: a steady red X means do not drive in that lane, a steady yellow X means prepare to leave that lane safely because its use is changing, and a green downward arrow means you may drive in that lane. Ramp meters at some freeway entrances turn red and green to space out merging cars; wait for the green, and usually only one vehicle goes per green unless a sign says otherwise.",
+            "Pavement markings work with signs and signals, and their colors follow one basic rule: yellow lines separate traffic moving in opposite directions, and white lines separate lanes moving in the same direction or mark the right edge of the road. A broken (dashed) line means you may cross it when it is safe, for example to pass or change lanes. A solid line means crossing is discouraged or prohibited. On a divided highway, a solid yellow line marks the left edge of the road, and you may not drive to the left of it.",
+            "Center lines tell you when passing is allowed. A broken yellow line means passing is allowed in both directions when it is safe. A solid yellow line on your side, with a broken yellow line on the other side, means you may not pass, but drivers on the broken side may. A double solid yellow line means no passing in either direction. A double solid white line between lanes going the same way means you may not cross it. Remember that a broken line only allows a pass; it never makes one safe.",
+            "Many Texas streets have a center two-way left-turn lane, marked with a solid yellow line on the outside and a broken yellow line on the inside on each side. Drivers from both directions share it to make left turns. Enter it only shortly before your turn, where you have room to slow down or stop. Never use it to pass, to travel through, or as an acceleration lane for long distances, and watch for drivers coming toward you in the same lane.",
+            "Other markings matter just as much. A white stop line shows where to stop at a sign or signal. White crosswalk lines show where pedestrians cross; if there is no stop line, stop before the crosswalk. A row of white triangles, called yield lines or 'shark's teeth,' shows where to yield, often before a midblock crosswalk. Words and arrows painted in a lane, such as ONLY with a turn arrow, show which lanes must turn. A diamond marks a high-occupancy vehicle (HOV) lane. A bicycle symbol with two chevrons, a shared-lane marking, shows where cyclists are likely to ride in a lane you share. Diagonal or chevron stripes mark areas you must not drive in, such as the gore between a freeway and an exit ramp.",
+            "Finally, some markings talk to you through your tires and headlights. Rumble strips on the shoulder or center line make a loud vibration if you drift, and that is your warning to correct gently and refocus. Raised pavement markers reflect your headlights at night; on some roads and ramps, red reflectors face drivers who are going the wrong way, so if the markers ahead of you glow red, stop and check that you are going the right direction. When signs, signals, and markings all agree, the message is clear. When they seem to conflict, follow the most restrictive one, and always follow an officer's directions."
+          ],
+          "keyPoints": [
+            "A police officer directing traffic overrides signals and signs",
+            "Steady red: stop; right on red (or one-way to one-way left) after a full stop unless a sign prohibits it",
+            "Flashing red = stop sign; flashing yellow = caution; dark signal = all-way stop",
+            "Green arrow = protected turn; flashing yellow arrow = turn only after yielding",
+            "Lane signals: red X = don't use the lane; yellow X = move out; green arrow = lane open",
+            "Yellow lines separate opposite directions; white lines separate the same direction; broken = may cross when safe, solid = don't",
+            "Double solid yellow: no passing either way; center two-way left-turn lane is only for turning left",
+            "Stop at the stop line, else before the crosswalk; shark's teeth mean yield here"
+          ],
+          "quiz": [
+            {
+              "q": "A police officer at an intersection waves you through while the light is red. You should:",
+              "options": [
+                "Wait for the green light",
+                "Follow the officer's directions",
+                "Honk to question the officer",
+                "Turn right instead"
+              ],
+              "correct": 1,
+              "why": "An officer directing traffic overrides the signal. Follow the officer's directions."
+            },
+            {
+              "q": "In Texas, after a complete stop at a red light, you may turn left on red:",
+              "options": [
+                "Never",
+                "From a one-way street onto another one-way street, unless a sign prohibits it",
+                "Anytime the road is clear",
+                "Only with a green arrow"
+              ],
+              "correct": 1,
+              "why": "Texas allows a left turn on red only from a one-way street onto a one-way street, after stopping and yielding, unless prohibited by a sign."
+            },
+            {
+              "q": "A flashing yellow light means:",
+              "options": [
+                "Stop and wait",
+                "Slow down and proceed with caution",
+                "The light is about to turn green",
+                "Speed up"
+              ],
+              "correct": 1,
+              "why": "A flashing yellow signal warns you to slow down and proceed carefully."
+            },
+            {
+              "q": "A steady green arrow pointing left means:",
+              "options": [
+                "You may turn left, and conflicting traffic should be stopped",
+                "You must yield to oncoming traffic before turning",
+                "Left turns are prohibited",
+                "Only buses may turn"
+              ],
+              "correct": 0,
+              "why": "A green arrow is a protected turn, but you still yield to anyone already in the intersection."
+            },
+            {
+              "q": "Over your freeway lane you see a steady red X. What should you do?",
+              "options": [
+                "Keep driving in the lane",
+                "Do not drive in that lane; move to an open lane safely",
+                "Speed up",
+                "Stop in the lane"
+              ],
+              "correct": 1,
+              "why": "A red X means the lane is closed to you. A yellow X means prepare to leave the lane; a green arrow means it is open."
+            },
+            {
+              "q": "Yellow center lines separate:",
+              "options": [
+                "Traffic moving in the same direction",
+                "Traffic moving in opposite directions",
+                "Bike lanes from car lanes",
+                "Parking spaces"
+              ],
+              "correct": 1,
+              "why": "Yellow lines separate opposite directions of traffic; white lines separate lanes going the same way."
+            },
+            {
+              "q": "There is a solid yellow line on your side of the center and a broken yellow line on the other side. You may:",
+              "options": [
+                "Pass whenever it is safe",
+                "Not pass; drivers on the broken-line side may pass",
+                "Pass only on hills",
+                "Pass only at night"
+              ],
+              "correct": 1,
+              "why": "The line closest to you controls you. A solid line on your side means no passing for you."
+            },
+            {
+              "q": "A double solid yellow center line means:",
+              "options": [
+                "Passing is allowed in both directions",
+                "No passing in either direction",
+                "Passing is allowed for motorcycles only",
+                "A turn lane is ahead"
+              ],
+              "correct": 1,
+              "why": "Double solid yellow lines prohibit passing from both directions."
+            },
+            {
+              "q": "The center two-way left-turn lane may be used to:",
+              "options": [
+                "Pass slow traffic",
+                "Travel for several blocks",
+                "Slow down and wait to make a left turn",
+                "Park temporarily"
+              ],
+              "correct": 2,
+              "why": "The center lane is only for vehicles turning left. Enter it shortly before your turn, never to pass or travel through."
+            },
+            {
+              "q": "A row of white triangles painted across your lane before a crosswalk means:",
+              "options": [
+                "Speed bump ahead",
+                "Yield here",
+                "No parking",
+                "HOV lane begins"
+              ],
+              "correct": 1,
+              "why": "Yield lines, or 'shark's teeth,' show where to yield, often to pedestrians at a midblock crosswalk."
+            },
+            {
+              "q": "A pedestrian hybrid beacon is alternating flashing red, and the crosswalk is now clear. You should:",
+              "options": [
+                "Wait until the beacon goes dark",
+                "Stop, and then go because the crosswalk is clear",
+                "Drive through without stopping",
+                "Back up"
+              ],
+              "correct": 1,
+              "why": "Alternating flashing red means stop, then proceed only if the crosswalk is clear."
+            },
+            {
+              "q": "The traffic signal at an intersection is completely dark during a power outage. You should:",
+              "options": [
+                "Treat it as an all-way stop",
+                "Go straight through at the speed limit",
+                "Treat it as a yield sign",
+                "Wait until power returns"
+              ],
+              "correct": 0,
+              "why": "An inoperative signal is treated as an all-way stop: stop, then take turns."
+            }
+          ],
+          "worked": {
+            "setup": "You are driving on a four-lane city street with a center turn lane and want to turn left into a store driveway two blocks ahead. Between you and the store there is one signalized intersection with a flashing yellow left arrow, and the curb lane is marked with an arrow and the word ONLY. Plan the trip lane by lane.",
+            "walkthrough": "Start in the left through lane, not the curb lane, because the curb lane's ONLY marking means it must turn, and you are going straight through the next intersection. At the signal, the flashing yellow arrow is for drivers turning left there; you are going straight, so you follow the circular signal for your lane. After you cross the intersection, check your mirror and blind spot, signal left, and move into the center two-way left-turn lane only when you are close to the driveway, with enough room to slow down and stop inside it. Watch for a driver coming the other way who may be using the same center lane to turn. Stop in the turn lane, yield to oncoming traffic and to pedestrians on the sidewalk you are crossing, and turn when there is a gap. You used the markings to choose every lane before you needed it."
+          },
+          "miniScenario": {
+            "prompt": "You're waiting on a flashing yellow arrow to turn left. Oncoming traffic is heavy, and the driver behind you honks. A gap opens that might be just big enough. What do you do?",
+            "options": [
+              "Go now, because the honking driver wants you to.",
+              "Wait for a gap you are sure of, or for the light to change; the flashing yellow arrow means you must yield.",
+              "Pull into the intersection and stop there to block oncoming traffic."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "The driver behind you isn't responsible for the crash if you misjudge the gap; you are. A flashing yellow arrow is a permission to turn only after yielding, and left turns across oncoming traffic are a leading cause of serious intersection crashes."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. A flashing yellow arrow means oncoming traffic may have a green light. Turn only when the gap is clearly big enough. A honk costs you nothing; a misjudged left turn can cost a life."
+              },
+              "2": {
+                "good": false,
+                "body": "Stopping in the intersection to force oncoming cars to stop puts you directly in their path. Yield from the stop line, and turn only when it is clearly safe."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.11",
+          "title": "Controlling traffic flow: signaling, space, passing, turning, and parking",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "Traffic flow is the movement of vehicles along a road as a stream. It is managed by traffic control devices, by police officers, and by other people with authority, such as flaggers and school crossing guards, but mostly it depends on drivers being predictable. When every driver signals, keeps a safe gap, and moves at the pace of traffic, the stream flows. When one driver makes a surprise move, everyone behind has to react, and that is when crashes happen.",
+            "Signals are how you tell others what you are about to do. Signal every time you turn, change lanes, pull away from a curb or parking space, enter or leave a highway, or pull over. Texas law requires you to signal continuously for at least 100 feet before you turn, and you should turn the signal off when you finish; a forgotten signal still tells other drivers you are about to turn. If your signal lights fail, use hand and arm signals out the driver's window: left arm straight out for a left turn, left arm bent upward for a right turn, and left arm bent downward to stop or slow down. To warn drivers behind you that you are stopping, tap your brakes a few times so the brake lights flash.",
+            "Every vehicle has blind spots, areas around it that the mirrors do not show. Before you change lanes or merge, check your mirrors and then turn your head to look over your shoulder into the blind spot. Don't drive in another driver's blind spot, either; either pass them or drop back so they can see you. Large trucks have huge blind spots, called no-zones, alongside, directly behind, and right in front of the cab. A good rule from the DPS handbook: if you can't see the truck driver in the truck's side mirror, the driver can't see you.",
+            "The space in front of you is your time to react. The DPS handbook recommends a following interval of at least 2 seconds at 30 mph or less and 4 seconds above 30 mph in good conditions, and calls 4 seconds the best practice for a beginning driver. Add more time on wet roads, at night, in heavy traffic, when you are behind a motorcycle (4 to 6 seconds), or when a large truck blocks your view. To measure it, watch the vehicle ahead pass a fixed object such as a sign, then count 'one-thousand-one, one-thousand-two' until your front bumper reaches the same spot. If you get there before you finish counting, back off.",
+            "Passing is one of the riskiest things you will do, because a mistake on a two-lane road can mean a head-on crash. Pass on the left, and only where it is legal and you can see that the lane is clear for the whole maneuver. Texas law prohibits driving on the left side of the road in a no-passing zone, on a hill or curve where you cannot see far enough ahead, within 100 feet of an intersection or railroad crossing, and within 100 feet of a bridge, viaduct, or tunnel. Check mirrors and your blind spot, signal, pass without lingering, and return to your lane only when you can see the car you passed in your rearview mirror.",
+            "You may pass on the right only when the road has room for two or more lanes going your way, when you are on a one-way road, or on a paved shoulder when the vehicle ahead is stopped, disabled, or turning left. You may never pass on the right by driving off the pavement. And when someone is passing you, do not speed up. Stay in your lane, ease off slightly if that helps them get back in safely, and move as far right as you safely can on roads without lane markings.",
+            "Turns are where a lot of conflicts happen. Decide early, check behind and to both sides, and get into the correct lane well before the turn; if you can't get into the right lane within half a block, go straight and turn somewhere else. Signal at least 100 feet before the turn and slow to a safe turning speed before you start turning. For a right turn, stay close to the right edge and turn into the nearest lane. For a left turn, approach from the lane farthest left for your direction, yield to oncoming traffic, keep your wheels straight while you wait, and finish in the lane where you will interfere least with other traffic. Finish every turn in the proper lane before changing lanes.",
+            "Backing up is slow but risky because you can't see much. Back only when it is safe and you won't interfere with other traffic, turn your head to look through the rear window, and use your mirrors and backup camera as helpers, not replacements. Never back up on the main lanes or shoulder of a controlled-access highway, even if you miss your exit; go on to the next one. And never coast downhill with the transmission in neutral, which is illegal because it takes away engine braking and some of your control.",
+            "Texas law also says where you may not stop, stand, or park. You may not stop on a sidewalk, in a crosswalk, inside an intersection, on a bridge or in a tunnel, on railroad tracks, or on the road side of a car already parked at the curb (double parking). You may not park in front of a driveway, within 15 feet of a fire hydrant, within 20 feet of a crosswalk at an intersection, within 30 feet of a stop sign, yield sign, or signal on the side of the road, within 20 feet of a fire station driveway (75 feet on the opposite side), or within 50 feet of the nearest rail of a railroad crossing. When you parallel park, your wheels must be within 18 inches of the curb. Parking in a disabled space without a disabled plate or placard costs $500 to $750 for a first offense. Before you leave a parked car, turn off the engine, set the parking brake, remove the key, and on a hill turn your wheels toward the curb, or toward the road's edge if there is no curb, when facing downhill, and away from the curb when facing uphill.",
+            "Some vehicles are simply too big for normal traffic rules. Oversize and overweight vehicles, such as trucks carrying wind turbine blades, manufactured homes, or heavy machinery, are larger or heavier than the legal limits and travel under special permits from TxDMV. They may move slowly, take up more than one lane, swing wide on turns, and travel with escort vehicles that display yellow 'OVERSIZE LOAD' signs and flags. Give them plenty of room, never cut in between an escort and the load, follow any directions from escort drivers or flaggers, and pass only where you can see a long, clear stretch of road. Their size makes them look slower than they are, so judge gaps carefully."
+          ],
+          "keyPoints": [
+            "Signal at least 100 feet before turning; hand signals: arm out = left, arm up = right, arm down = stop or slow",
+            "Check mirrors and look over your shoulder for blind spots; stay out of truck no-zones",
+            "Following interval: at least 4 seconds above 30 mph for a new driver, more in bad conditions or behind motorcycles",
+            "No passing in no-passing zones, on hills or curves without clear sight, or within 100 feet of intersections, railroad crossings, bridges, or tunnels",
+            "When being passed, do not speed up; never pass on the right by leaving the pavement",
+            "Never back up on a controlled-access highway; coasting downhill in neutral is illegal",
+            "No parking within 15 ft of a hydrant, 20 ft of a crosswalk, 30 ft of a stop sign or signal, or 50 ft of a railroad crossing",
+            "Give oversize loads and their escorts extra room; never cut between an escort and the load"
+          ],
+          "quiz": [
+            {
+              "q": "How far before a turn does Texas law require you to signal?",
+              "options": [
+                "At least 25 feet",
+                "At least 100 feet",
+                "At least 500 feet",
+                "Only when other cars are present"
+              ],
+              "correct": 1,
+              "why": "You must signal continuously for at least 100 feet before turning, whether or not you see other traffic."
+            },
+            {
+              "q": "The hand signal for a right turn is:",
+              "options": [
+                "Left arm straight out",
+                "Left arm bent upward",
+                "Left arm bent downward",
+                "Waving your hand"
+              ],
+              "correct": 1,
+              "why": "Left arm straight out means a left turn, bent upward means a right turn, and bent downward means stop or slow down."
+            },
+            {
+              "q": "What following interval does the DPS handbook call best practice for a beginning driver above 30 mph?",
+              "options": [
+                "1 second",
+                "2 seconds",
+                "4 seconds",
+                "10 seconds"
+              ],
+              "correct": 2,
+              "why": "The handbook recommends a 4-second gap above 30 mph in good conditions, and more when conditions are poor."
+            },
+            {
+              "q": "How do you check a blind spot before changing lanes?",
+              "options": [
+                "Use only the rearview mirror",
+                "Check your mirrors, then turn your head and look over your shoulder",
+                "Honk and move",
+                "Watch the car ahead"
+              ],
+              "correct": 1,
+              "why": "Mirrors leave blind spots. A quick look over your shoulder shows what the mirrors miss."
+            },
+            {
+              "q": "You may NOT drive on the left side of the road to pass:",
+              "options": [
+                "On a straight road with a broken yellow line",
+                "Within 100 feet of an intersection or railroad crossing",
+                "When the road ahead is clear",
+                "On a one-way street"
+              ],
+              "correct": 1,
+              "why": "Passing on the left is prohibited within 100 feet of an intersection, railroad crossing, bridge, viaduct, or tunnel, and on hills or curves where your view is limited."
+            },
+            {
+              "q": "After passing a car on a two-lane road, when is it safe to return to your lane?",
+              "options": [
+                "As soon as your front bumper is ahead",
+                "When you can see the passed car in your rearview mirror",
+                "After counting to one",
+                "When the other driver flashes the lights"
+              ],
+              "correct": 1,
+              "why": "Seeing the passed car in your rearview mirror means there is room to move back without cutting it off."
+            },
+            {
+              "q": "Another driver is passing you. You should:",
+              "options": [
+                "Speed up so they can't cut in",
+                "Maintain or slightly reduce speed and let them complete the pass",
+                "Move left to block them",
+                "Flash your high beams"
+              ],
+              "correct": 1,
+              "why": "Texas law requires you not to speed up while being passed. Make the pass easy and safe."
+            },
+            {
+              "q": "You may pass on the right on a paved shoulder when:",
+              "options": [
+                "You are in a hurry",
+                "The vehicle ahead is turning left, stopped, or disabled",
+                "Traffic is moving slowly in all lanes",
+                "Never"
+              ],
+              "correct": 1,
+              "why": "Passing on a paved shoulder is allowed only when the vehicle ahead is slowing or stopped, disabled, or preparing to turn left. Never pass by driving off the pavement."
+            },
+            {
+              "q": "You miss your exit on a freeway. You should:",
+              "options": [
+                "Back up on the shoulder",
+                "Stop and wait for a gap",
+                "Continue to the next exit",
+                "Make a U-turn through the median"
+              ],
+              "correct": 2,
+              "why": "Backing on any part of a controlled-access highway is illegal and extremely dangerous. Take the next exit."
+            },
+            {
+              "q": "How close to a fire hydrant may you park?",
+              "options": [
+                "5 feet",
+                "10 feet",
+                "No closer than 15 feet",
+                "Anywhere, if you stay in the car"
+              ],
+              "correct": 2,
+              "why": "You may not park within 15 feet of a fire hydrant, occupied or not."
+            },
+            {
+              "q": "When parallel parking, your wheels must be no more than how far from the curb?",
+              "options": [
+                "6 inches",
+                "18 inches",
+                "3 feet",
+                "Any distance"
+              ],
+              "correct": 1,
+              "why": "Texas requires parallel-parked vehicles to be within 18 inches of the curb."
+            },
+            {
+              "q": "An escorted truck with an OVERSIZE LOAD sign is ahead of you on a two-lane road. What is the safest approach?",
+              "options": [
+                "Pass right away to get it over with",
+                "Cut in between the escort car and the truck",
+                "Give it plenty of room and pass only where you can see a long, clear stretch, following any escort directions",
+                "Tailgate so the driver knows you want to pass"
+              ],
+              "correct": 2,
+              "why": "Oversize loads are wide and long and may take more than one lane. Patience, space, and following escort drivers keep everyone safe."
+            }
+          ],
+          "worked": {
+            "setup": "You're driving 45 mph on a two-lane rural road behind a pickup going 35. The center line is broken yellow. In the distance you see a hill crest and, beyond it, a sign for an intersection. Decide whether, where, and how to pass.",
+            "walkthrough": "First, check whether passing is legal here. The broken yellow line on your side allows passing, but the law forbids passing on a hill where you can't see ahead and within 100 feet of an intersection, and a hill crest followed by an intersection is exactly that kind of place. To pass from 35 mph at about 45 mph, you need a long, clear stretch: the pass takes several seconds, and an oncoming car closing at 50 or 60 mph eats up that space fast. So don't pass before the hill. Drop back to a 4-second following interval so you can see around the pickup, wait until you are past the hill and the intersection, and look for a long, straight section with a broken line. Then check your mirrors and blind spot, signal left, pass without lingering, and return to the right lane only when you can see the pickup in your rearview mirror. If the road never opens up, the cost of not passing is a few minutes. The cost of a bad pass can be a head-on crash."
+          },
+          "miniScenario": {
+            "prompt": "You're on a busy street looking for parking near a restaurant. The only open spot at the curb is right in front of a fire hydrant, and you'd only be inside for five minutes. What do you do?",
+            "options": [
+              "Park there. Five minutes is fine.",
+              "Keep looking for a legal spot at least 15 feet from the hydrant, even if it means walking farther.",
+              "Park there but leave your hazard lights on."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Parking within 15 feet of a hydrant is illegal for any length of time, because firefighters may need it at any moment. A ticket or a tow is the least of it; a blocked hydrant can cost a building or a life."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. The no-parking distances exist so emergency crews can do their jobs: 15 feet from a hydrant, 20 feet from a crosswalk, 30 feet from a stop sign. A short walk is the price of a legal spot."
+              },
+              "2": {
+                "good": false,
+                "body": "Hazard lights don't make an illegal spot legal. They also don't help firefighters connect a hose. Find a legal spot."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.12",
+          "title": "Controlling traffic flow: speed, lights, freeways, fatigue, and emergencies",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "Texas's basic speed law says you may not drive faster than is reasonable and prudent for the conditions, no matter what the sign says. A posted limit is the most you may drive in ideal conditions, not a target. In rain, fog, heavy traffic, construction, or darkness, the safe and legal speed can be well below the limit. You must also not drive so slowly that you block the normal flow of traffic, and some freeways post a minimum speed. If you can't or don't want to drive at least that fast, use another road.",
+            "Speed and stopping distance are tied together. The DPS handbook says it takes the average person about 1.5 seconds to see a hazard, react, and get a foot on the brake, and the car keeps moving the whole time. On dry, level pavement with good brakes and tires, the total distance to stop is about 109 feet at 30 mph, 164 feet at 40, 229 feet at 50, 303 feet at 60, and 387 feet at 70. Notice that going from 30 to 60 mph nearly triples the distance. Braking distance grows with the square of your speed, so a little extra speed costs a lot of extra road. On wet or icy pavement, those distances grow even more.",
+            "Unless a different limit is posted, Texas law sets these maximums: 30 mph in an urban district, 15 mph in an alley, 15 mph on a beach (and on county roads next to a public beach when the county commissioners court declares it), 70 mph on a numbered state or U.S. highway outside an urban district, including Farm-to-Market and Ranch-to-Market roads, and 60 mph on other roads outside an urban district. State and local authorities can raise or lower limits after traffic studies, and some Texas highways are posted at 75, 80, or even 85 mph. School zones post lower limits while their lights flash. Speed also narrows your vision: parked, you can see 180 degrees or more, but at 20 mph your useful field of vision shrinks to about two-thirds of that, at 40 mph to about two-fifths, and at 60 mph to about one-fifth.",
+            "Good drivers adjust before conditions force them to. Think about six things: traffic, weather, visibility, the roadway, your vehicle, and you. Heavy traffic, a storm, a dirty windshield, a gravel road, worn tires, or being tired or upset can each mean slowing down, leaving more space, choosing a different route, or not driving at all. Planning your route ahead of time, checking the weather, and leaving early are part of controlling speed, because they take away the reasons to hurry.",
+            "Lights help you see and help others see you. Texas law requires headlights from 30 minutes after sunset until 30 minutes before sunrise, and any time you can't clearly see people or vehicles 1,000 feet ahead. Switch to low beams within 500 feet of an oncoming vehicle and within 300 feet when you are following another vehicle, and use low beams in fog, heavy rain, sleet, snow, or dust, because high beams reflect back into your eyes. Don't overdrive your headlights: at night you should be able to stop within the distance your lights show. If oncoming headlights glare, look down and to the right edge of your lane until they pass.",
+            "Freeways are the safest roads per mile, but only if you use them correctly. Plan your entrance, direction, and exit before you start. To enter, use the acceleration lane to reach the speed of traffic, signal, find a gap, and merge; you must yield to vehicles already on the freeway. Once on, stay in the middle of your lane, keep a steady speed, keep at least a 4-second gap, use the right lane if you are slower than traffic and the left lanes to pass, and adjust your speed to let others merge. To exit, move into the exit lane early (exit signs usually appear at least 1,000 yards before the exit) and slow down on the ramp, not on the freeway. Many Texas freeways also have frontage roads with their own right-of-way rules.",
+            "Fatigue is a hidden danger, especially on long, straight highways. The steady hum of the engine, wind, and tires can lull you into highway hypnosis, a drowsy, unaware state where you are looking at the road but not really seeing it. Warning signs include yawning, heavy eyelids, drifting out of your lane, and not remembering the last few miles. The handbook advises stopping at least every two hours or every 100 miles, driving no more than eight hours in a day, keeping your eyes moving between near and far, and keeping fresh air in the car. If you are drowsy, coffee and loud music won't fix it. Pull off somewhere safe and rest, or let someone else drive.",
+            "If your vehicle breaks down, get it off the road if you possibly can; a car with a flat tire can be driven slowly onto the shoulder. Turn on your hazard lights, and at night also turn on the interior lights. Raise the hood or tie a white cloth to the antenna or door handle to show you need help, use reflective triangles or flares if you have them, and call for help. If you can't get the car off the road, get everyone out and well away from traffic. Standing beside or behind a disabled car is one of the most dangerous places to be.",
+            "Know what to do in an emergency before you face one. In a skid, ease off the gas, don't slam the brakes, and steer in the direction you want the car to go, then straighten the wheels gently as you regain control. If your brakes fail, pump them (unless you have anti-lock brakes), shift to a lower gear, and apply the parking brake gradually so you don't lock the wheels. If you run off the pavement, grip the wheel, ease off the gas, brake gently, and steer back only when you have slowed and checked traffic. In a blowout, hold the wheel firmly, take your foot off the gas, steer straight, and brake gently once the car is under control. On a long, steep downhill, shift to a lower gear to let the engine help slow you, and never coast in neutral.",
+            "Winter and flood conditions call for extra care. Ice forms first on bridges, overpasses, and shaded spots, even when the rest of the road looks clear. On ice or snow there is no 'safe' speed: start slowly, test your brakes gently, double your following distance, and make every input smooth. Floods are more common in Texas, and nearly half of flash-flood deaths in the U.S. are vehicle-related. Six inches of water reaches the bottom of most cars, a foot of water can float many cars, and two feet of rushing water can carry away pickups and SUVs. Turn Around Don't Drown. Driving around a barricade at a flooded road is a Class B misdemeanor.",
+            "Work zones combine many of these risks. A construction or maintenance work zone is a stretch of road where crews are building, repairing, or maintaining the road or nearby utilities, marked by orange signs, cones, barrels, and flaggers. Lanes shift and narrow, traffic stops suddenly, and workers stand just feet from moving cars. According to TDLR, Texas work zones saw about 27,900 crashes and 215 deaths in 2024. Most victims are drivers and passengers, not workers. Slow down to the posted work-zone limit, keep a long following distance, put the phone away, don't change lanes inside the zone unless directed, and obey flaggers. Fines double when workers are present, and a crash that injures or kills someone in a work zone can bring criminal charges."
+          ],
+          "keyPoints": [
+            "Basic speed law: never faster than is reasonable and prudent for conditions, even under the limit",
+            "Stopping distance on dry pavement: about 109 ft at 30 mph, 164 at 40, 229 at 50, 303 at 60, 387 at 70",
+            "Default limits: 30 urban, 15 alley, 15 beach, 70 numbered highways outside urban areas, 60 other rural roads",
+            "Headlights from 30 minutes after sunset to 30 minutes before sunrise, or when you can't see 1,000 feet",
+            "Dim high beams within 500 ft of oncoming traffic and 300 ft when following",
+            "Freeways: yield when entering, keep 4 seconds, move to the exit lane early, slow down on the ramp",
+            "Fight highway hypnosis: stop every 2 hours or 100 miles; no more than 8 hours of driving a day",
+            "Turn Around Don't Drown; work-zone fines double when workers are present"
+          ],
+          "quiz": [
+            {
+              "q": "Texas's basic speed law means:",
+              "options": [
+                "You may always drive at the posted limit",
+                "You may not drive faster than is reasonable and prudent for conditions",
+                "You may go 5 mph over the limit",
+                "Speed limits apply only during the day"
+              ],
+              "correct": 1,
+              "why": "The posted limit is a maximum for good conditions. Rain, fog, traffic, or darkness can make a lower speed the legal one."
+            },
+            {
+              "q": "According to the DPS handbook, about how many feet does it take to stop from 60 mph on dry pavement?",
+              "options": [
+                "About 100 feet",
+                "About 160 feet",
+                "About 300 feet",
+                "About 600 feet"
+              ],
+              "correct": 2,
+              "why": "At 60 mph, reaction plus braking takes about 303 feet, roughly the length of a football field."
+            },
+            {
+              "q": "Unless otherwise posted, what is the speed limit in a Texas urban district?",
+              "options": [
+                "25 mph",
+                "30 mph",
+                "35 mph",
+                "45 mph"
+              ],
+              "correct": 1,
+              "why": "The default limit in an urban district is 30 mph, and 15 mph in an alley."
+            },
+            {
+              "q": "What is the speed limit on a Texas public beach unless otherwise posted?",
+              "options": [
+                "10 mph",
+                "15 mph",
+                "25 mph",
+                "35 mph"
+              ],
+              "correct": 1,
+              "why": "Texas sets a 15 mph limit on beaches, and on county roads next to a public beach when the county declares it."
+            },
+            {
+              "q": "How does speed affect your field of vision?",
+              "options": [
+                "It widens it",
+                "It narrows it, to about one-fifth of normal at 60 mph",
+                "It has no effect",
+                "It only matters at night"
+              ],
+              "correct": 1,
+              "why": "The faster you go, the narrower your useful field of vision, so hazards at the edges are easier to miss."
+            },
+            {
+              "q": "When must you turn on your headlights in Texas?",
+              "options": [
+                "Only after full dark",
+                "From 30 minutes after sunset to 30 minutes before sunrise, and when you can't see 1,000 feet ahead",
+                "Only on highways",
+                "Only when it rains"
+              ],
+              "correct": 1,
+              "why": "Headlights are required in that window and whenever visibility drops so you can't clearly see people or vehicles 1,000 feet away."
+            },
+            {
+              "q": "You must switch from high beams to low beams when an oncoming vehicle is within:",
+              "options": [
+                "100 feet",
+                "300 feet",
+                "500 feet",
+                "1,000 feet"
+              ],
+              "correct": 2,
+              "why": "Dim within 500 feet of an oncoming vehicle and within 300 feet when following one."
+            },
+            {
+              "q": "When entering a freeway from an on-ramp, you should:",
+              "options": [
+                "Stop at the end of the ramp and wait",
+                "Use the acceleration lane to match traffic speed and yield to vehicles already on the freeway",
+                "Expect freeway traffic to let you in",
+                "Enter at a slow speed"
+              ],
+              "correct": 1,
+              "why": "Vehicles already on the freeway have the right-of-way. Build speed in the acceleration lane, signal, and merge into a gap."
+            },
+            {
+              "q": "What is highway hypnosis?",
+              "options": [
+                "A trick for staying alert",
+                "A drowsy, unaware state caused by long, monotonous driving",
+                "A type of road sign",
+                "A cruise-control setting"
+              ],
+              "correct": 1,
+              "why": "The steady sounds and sights of a long highway drive can make you drowsy while your eyes are still open. Stop at least every two hours or 100 miles."
+            },
+            {
+              "q": "Your car starts to skid on a wet road. You should:",
+              "options": [
+                "Slam on the brakes",
+                "Ease off the gas and steer in the direction you want to go",
+                "Accelerate hard",
+                "Turn the wheel sharply the opposite way"
+              ],
+              "correct": 1,
+              "why": "Hard braking makes a skid worse. Ease off the gas, steer where you want to go, and straighten gently as the tires regain grip."
+            },
+            {
+              "q": "A tire blows out at highway speed. What should you do first?",
+              "options": [
+                "Brake hard immediately",
+                "Hold the wheel firmly, ease off the gas, and steer straight",
+                "Swerve to the shoulder",
+                "Shift into neutral and coast"
+              ],
+              "correct": 1,
+              "why": "Keep control first: firm grip, foot off the gas, straight steering. Brake gently once the car is stable."
+            },
+            {
+              "q": "About how much moving water can float many cars?",
+              "options": [
+                "One inch",
+                "About 12 inches",
+                "Six feet",
+                "Cars cannot float"
+              ],
+              "correct": 1,
+              "why": "Six inches reaches the bottom of most cars, about a foot can float many cars, and two feet of rushing water can carry away trucks and SUVs."
+            }
+          ],
+          "worked": {
+            "setup": "It's raining at night. You're on a two-lane highway with a posted limit of 70 mph, and your headlights light up about 250 feet ahead on low beam. Use the numbers from this chapter to choose a safe speed.",
+            "walkthrough": "Start with the rule that you must be able to stop within the distance you can see. On dry pavement, the handbook's numbers say stopping takes about 164 feet at 40 mph and about 229 feet at 50 mph. At 70 mph it takes about 387 feet, much more than the 250 feet your lights show, so 70 would mean driving blind past the end of your lights. Rain makes it worse, because wet pavement lengthens braking distance, so even 50 mph, which needs about 229 feet on dry pavement, leaves too little margin. Something around 40 to 45 mph keeps your stopping distance inside your sight distance with some room for the wet road. The posted 70 is the maximum for ideal conditions; the basic speed law makes the slower speed the legal and safe choice tonight. Add a longer following gap, and dim your lights for oncoming traffic within 500 feet."
+          },
+          "miniScenario": {
+            "prompt": "You're on an unfamiliar freeway and realize, just as you pass it, that the exit you needed is behind you. Traffic is light. What do you do?",
+            "options": [
+              "Stop on the shoulder and back up to the exit.",
+              "Continue to the next exit, then turn around on surface streets or use the frontage road.",
+              "Cross the gore stripes quickly to catch the ramp."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Backing up on any part of a controlled-access highway is illegal, and drivers behind you don't expect a car moving toward them at freeway speeds. Missing an exit is a small problem; this turns it into a big one."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. A missed exit costs a few minutes. Take the next exit and come back, often on a Texas frontage road. Planning exits before you start the trip makes this rare."
+              },
+              "2": {
+                "good": false,
+                "body": "The striped gore area between the freeway and the ramp is a no-driving zone, and swerving across it at the last second is a common cause of crashes, including crashes into the barriers at the tip of the gore."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.13",
+          "title": "Alcohol, other drugs, and Texas law",
+          "minutes": 29,
+          "type": "reading",
+          "body": [
+            "This topic is in Module One because the law applies to you from your first day behind the wheel, and because Texas has zero tolerance for alcohol for anyone under 21. Module 7 goes deeper into how impairment works. Here you will learn the legal definitions, the offenses, and the penalties, so you can make the decision about alcohol and drugs long before anyone hands you a drink or a set of keys.",
+            "Under the Texas Penal Code, a person is intoxicated in either of two ways: by not having the normal use of their mental or physical faculties because of alcohol, a drug, a controlled substance, or any combination of these; or by having a blood alcohol concentration (BAC) of 0.08 or more. The first definition matters as much as the second. You can be arrested for driving while intoxicated with a BAC below 0.08, or with no alcohol at all, if a drug has taken away your normal control. And because you are under 21, any detectable amount of alcohol while driving is already an offense.",
+            "Alcohol is a depressant. One of its first effects is on judgment, which is why someone who has been drinking often feels fine to drive. Then it slows reaction time, blurs and narrows vision, weakens coordination, and makes it hard to judge the speed and distance of other vehicles. Other drugs do damage too. Marijuana affects concentration, judgment, and perception. Stimulants such as cocaine and amphetamines can cause lapses in attention and risky, edgy driving. Sedatives and tranquilizers make drivers drowsy, and many over-the-counter medicines, such as antihistamines and cold remedies, cause drowsiness as well; read the labels. Mixing drugs, especially with alcohol, multiplies the effects.",
+            "A standard drink, meaning a 12-ounce beer, a 5-ounce glass of wine, or a mixed drink with 1.5 ounces of liquor, contains about the same amount of alcohol. The body removes roughly one drink per hour, and nothing speeds that up: not coffee, not a cold shower, not exercise. Only time sobers a person up. The DPS handbook's chart shows how fast BAC rises: a 120-pound person who has two drinks can reach about 0.06, and three drinks can push them to about 0.09, over the adult legal limit. Body weight, food, medications, and health all change the numbers, which is why no one can safely guess their own BAC.",
+            "For anyone under 21, the law says no. A minor may not buy or try to buy alcohol, possess it, consume it, or lie about being 21, including by showing a fake or borrowed ID. A first conviction is a Class C misdemeanor with a fine of up to $500, 8 to 12 hours of community service, a required alcohol awareness course, and a 30-day license suspension (or a 30-day delay in getting a license if you don't have one yet). A second offense brings a 60-day suspension and 20 to 40 hours of community service. A third offense at 17 or older becomes a Class B misdemeanor with a fine of $250 to $2,000, possible jail time, and a 180-day suspension. Adults who furnish alcohol to a minor face up to $4,000 and a year in jail.",
+            "Driving Under the Influence by a minor (DUI) means a person under 21 driving in a public place with any detectable amount of alcohol in their system, even if they are not intoxicated. A first offense is a Class C misdemeanor with a fine of up to $500, 20 to 40 hours of community service, and an alcohol awareness course, which a parent may also have to attend. A third offense at 17 or older becomes a Class B misdemeanor with up to 180 days in jail and a one-year license suspension. The same zero-tolerance rule applies to operating a boat or watercraft.",
+            "Driving While Intoxicated (DWI) applies at any age. A first DWI is a Class B misdemeanor with a fine of up to $2,000, 72 hours to 180 days in jail, and loss of your license for up to a year. Having an open container of alcohol in the car raises the minimum jail time to six days. A second DWI is a Class A misdemeanor with up to $4,000 and 30 days to a year in jail, and a third is a felony with 2 to 10 years in prison. DWI with a passenger under 15 is a state jail felony. If an intoxicated driver causes serious bodily injury, the charge is intoxication assault, a third-degree felony with 2 to 10 years in prison. If someone dies, it is intoxication manslaughter, a second-degree felony with 2 to 20 years.",
+            "Texas's open container law makes it illegal to have an open container of alcohol in the passenger area of a motor vehicle on a public highway, whether the vehicle is moving, stopped, or parked. The fine is up to $500. If the driver is also charged with DWI, the open container makes the minimum jail time longer. Public intoxication, meaning being intoxicated in a public place to the point of endangering yourself or others, is a separate offense, and for anyone under 21 it also brings the minor penalties and a license suspension.",
+            "Texas has an implied consent law: by driving on Texas roads, you have already agreed to give a breath or blood sample if you are arrested for DWI, or, if you are under 21, if an officer believes you have any detectable alcohol in your system. Refusing has its own penalty through Administrative License Revocation (ALR), a DPS process separate from any criminal case. Refusing the test suspends your license for 180 days, or two years if you have refused before. An adult whose test shows 0.08 or more loses the license for 90 days on a first offense. A minor whose test shows any detectable alcohol loses it for 60 days the first time, 120 days the second, and 180 days after that. You can ask for a hearing to contest the suspension, but the deadline is short, so read the notice right away. Getting the license back after an ALR suspension costs a $125 reinstatement fee.",
+            "Improper use of a driver license connects to all of this. Lending your license, using someone else's, carrying more than one, or displaying a fake or altered license brings an automatic suspension, and using a fake ID to buy alcohol adds the minor's alcohol penalties on top. The most reliable way to avoid every penalty in this chapter is a plan made in advance: decide now that you won't drink or use drugs and drive, and that you won't ride with anyone who has. Agree with your parent that you can call for a ride at any hour with no questions asked that night. Zero tolerance isn't only a law; it's the decision that protects your license and your life."
+          ],
+          "keyPoints": [
+            "Intoxicated = loss of normal mental or physical faculties from alcohol or drugs, OR a BAC of 0.08 or more",
+            "Under 21: zero tolerance; any detectable alcohol while driving is DUI by a minor",
+            "Minor in possession, purchase, consumption, or fake ID, 1st offense: up to $500, 8–12 h community service, alcohol course, 30-day suspension",
+            "DWI 1st offense: up to $2,000, 72 hours to 180 days in jail, license loss; open container raises the minimum to 6 days",
+            "Intoxication assault (serious injury) is a 3rd-degree felony; intoxication manslaughter (death) is a 2nd-degree felony",
+            "Open container in the passenger area of a vehicle on a public highway: fine up to $500",
+            "Implied consent: refusing a breath or blood test means a 180-day ALR suspension (2 years if refused before)",
+            "Only time sobers you up: about one standard drink per hour"
+          ],
+          "quiz": [
+            {
+              "q": "In Texas, a person is legally intoxicated when:",
+              "options": [
+                "Their BAC is 0.08 or more, or they have lost the normal use of mental or physical faculties from alcohol or drugs",
+                "Their BAC is exactly 0.10",
+                "They have had more than three drinks",
+                "They feel drunk"
+              ],
+              "correct": 0,
+              "why": "Texas uses both definitions. You can be intoxicated below 0.08 if alcohol or drugs have taken away your normal control."
+            },
+            {
+              "q": "For a driver under 21, how much alcohol in the system is legal while driving?",
+              "options": [
+                "Up to 0.08",
+                "Up to 0.04",
+                "Up to 0.02",
+                "Any detectable amount is an offense"
+              ],
+              "correct": 3,
+              "why": "Texas zero tolerance makes driving with any detectable amount of alcohol an offense for anyone under 21."
+            },
+            {
+              "q": "Which of these will sober up a person who has been drinking?",
+              "options": [
+                "Black coffee",
+                "A cold shower",
+                "Exercise",
+                "Only time"
+              ],
+              "correct": 3,
+              "why": "The body removes about one drink per hour, and nothing speeds that up."
+            },
+            {
+              "q": "A 12-ounce beer, a 5-ounce glass of wine, and a drink with 1.5 ounces of liquor:",
+              "options": [
+                "Contain about the same amount of alcohol",
+                "Contain very different amounts",
+                "Are legal for minors in small amounts",
+                "Don't affect driving"
+              ],
+              "correct": 0,
+              "why": "Each is one standard drink with roughly the same alcohol content."
+            },
+            {
+              "q": "What is the penalty for a first conviction of minor in possession of alcohol?",
+              "options": [
+                "A warning only",
+                "Up to $500, 8–12 hours of community service, an alcohol awareness course, and a 30-day license suspension",
+                "Five years in prison",
+                "A $25 fine"
+              ],
+              "correct": 1,
+              "why": "It is a Class C misdemeanor with those penalties, and the suspension applies even if you don't have a license yet."
+            },
+            {
+              "q": "A first-offense DWI in Texas is punishable by:",
+              "options": [
+                "A $50 fine",
+                "Up to $2,000, 72 hours to 180 days in jail, and license suspension",
+                "Community service only",
+                "A warning letter"
+              ],
+              "correct": 1,
+              "why": "A first DWI is a Class B misdemeanor. An open container raises the minimum jail time to six days."
+            },
+            {
+              "q": "An intoxicated driver causes a crash that kills someone. The charge is:",
+              "options": [
+                "Public intoxication",
+                "Intoxication assault",
+                "Intoxication manslaughter, a second-degree felony",
+                "Open container"
+              ],
+              "correct": 2,
+              "why": "Intoxication manslaughter is a second-degree felony with 2 to 20 years in prison. Intoxication assault is the charge for serious bodily injury."
+            },
+            {
+              "q": "Texas's open container law applies:",
+              "options": [
+                "Only while the car is moving",
+                "In the passenger area of a vehicle on a public highway, whether moving, stopped, or parked",
+                "Only to the driver",
+                "Only at night"
+              ],
+              "correct": 1,
+              "why": "An open container in the passenger area is illegal whether the vehicle is moving, stopped, or parked on a public highway."
+            },
+            {
+              "q": "What does Texas's implied consent law mean?",
+              "options": [
+                "You agree to a vehicle search at any time",
+                "By driving, you have agreed to give a breath or blood sample if lawfully arrested for DWI",
+                "Your parents consent to your tickets",
+                "You may refuse any test with no penalty"
+              ],
+              "correct": 1,
+              "why": "Driving on Texas roads carries implied consent to a breath or blood test. Refusing leads to an automatic license suspension."
+            },
+            {
+              "q": "What happens if you refuse a breath or blood test for the first time?",
+              "options": [
+                "Nothing",
+                "A 30-day suspension",
+                "A 180-day license suspension",
+                "A lifetime ban"
+              ],
+              "correct": 2,
+              "why": "A first refusal brings a 180-day ALR suspension, or two years if you have refused before."
+            },
+            {
+              "q": "A minor's breath test shows a small but detectable amount of alcohol, below 0.08. On a first offense, the ALR suspension is:",
+              "options": [
+                "No suspension",
+                "60 days",
+                "2 years",
+                "Permanent"
+              ],
+              "correct": 1,
+              "why": "For a minor, a detectable amount means a 60-day suspension the first time, 120 days the second, and 180 days after that."
+            },
+            {
+              "q": "Which common medicine can make driving dangerous?",
+              "options": [
+                "Only illegal drugs",
+                "Antihistamines and cold remedies that cause drowsiness",
+                "Vitamins",
+                "None; medicine is always safe"
+              ],
+              "correct": 1,
+              "why": "Many over-the-counter medicines cause drowsiness. Read labels and ask a pharmacist before driving."
+            }
+          ],
+          "worked": {
+            "setup": "Alex, 17, had one beer at a friend's house two hours ago, feels completely normal, and wants to drive home. Alex weighs about 140 pounds. Work out Alex's legal situation if stopped on the way home.",
+            "walkthrough": "Start with the law for minors: because Alex is under 21, the question isn't whether Alex is drunk; it's whether any alcohol is detectable. One beer for a 140-pound person can produce a BAC around 0.03, according to the DPS chart, and the body removes only about one drink per hour, so two hours later some alcohol may still be detectable. If an officer stops Alex for anything, smells alcohol, and asks for a breath test, implied consent applies. Refusing means a 180-day suspension. Testing with any detectable amount means a 60-day ALR suspension, plus a DUI-by-a-minor charge: up to $500, 20 to 40 hours of community service, and an alcohol awareness course. And 'feeling normal' is exactly what alcohol does to judgment first. The decision that avoids all of this is the one made before the first drink: don't drink, or don't drive. Tonight, Alex should call a parent for a ride."
+          },
+          "miniScenario": {
+            "prompt": "You're at a party and your ride, a friend who is 19, has been drinking. They say they've only had 'a couple' and they're fine. It's 11 p.m. What do you do?",
+            "options": [
+              "Ride with them; they seem okay and they know the way.",
+              "Don't ride with them. Call a parent or another sober adult for a ride, and try to keep your friend from driving.",
+              "Drive their car yourself even though you only have a learner license."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "At 19, any detectable alcohol makes their driving illegal, and 'a couple' of drinks impairs judgment first, which is why they feel fine. Riding with an impaired driver is one of the most common ways teens die in crashes."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. A plan made ahead of time, like a parent who will pick you up with no questions asked that night, is what makes this easy. Helping your friend find another way home could save their life too."
+              },
+              "2": {
+                "good": false,
+                "body": "A learner license requires a licensed adult 21 or older beside you, and a 19-year-old who has been drinking doesn't qualify. You would be driving illegally at night with an impaired passenger. Call for a ride instead."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.14",
+          "title": "Sharing the road with every kind of road user",
+          "minutes": 28,
+          "type": "reading",
+          "body": [
+            "The highway transportation system isn't only cars. You share it with pedestrians, cyclists, motorcyclists, large trucks and buses, light-rail trains, farm equipment, people on horseback, horse-drawn wagons, scooters, neighborhood electric vehicles, road workers, and emergency responders. Some of them are vulnerable road users: people who have no metal shell around them, such as pedestrians, cyclists, motorcyclists, scooter riders, horseback riders, and road workers. In a crash with a car they almost always lose, so the law and common sense put the burden of care on the driver of the larger vehicle.",
+            "A bicycle is a vehicle under Texas law, and a cyclist has the same rights and duties as any driver, including obeying signals and signs. Cyclists who are slower than traffic must ride as far right as practicable, but they may take the full lane when passing, preparing to turn left, avoiding hazards such as debris, parked cars, or potholes, or when the lane is too narrow (less than 14 feet) for a car and a bike to share side by side. Give cyclists a wide berth when you pass, and pass only when you can do it safely; several Texas cities require a specific passing distance. The most common driver-caused bike crashes are turning left in front of an oncoming cyclist, turning right across a cyclist's path, and pulling out from a stop sign without yielding. Before you open your door on a street, check your mirror for cyclists so you don't 'door' one.",
+            "Motorcyclists also have all the rights of other drivers, and the DPS handbook says they are about 35 times more likely than car occupants to die in a crash. Drivers often look for cars and miss motorcycles, which are smaller and harder to judge for speed and distance. The most common car-motorcycle crash is a car turning left in front of an oncoming motorcycle. Always take a second look for motorcycles before turning or changing lanes, give a motorcycle the full width of a lane, never share a lane with one, and leave 4 to 6 seconds of following distance. Motorcycle turn signals often don't cancel themselves, so wait until the rider actually starts to turn. In Texas, riders under 21 must wear a helmet.",
+            "Large trucks and buses can't stop, turn, or see the way cars do. A car at 55 mph can stop in about 240 feet, while a fully loaded tractor-trailer may need more than 400 feet. Stay out of their no-zones beside and behind them, pass quickly on the left, and move back in only when you can see the whole front of the truck in your rearview mirror. Never cut in front of a truck, especially before an exit or a lane closure. Trucks make wide right turns and may swing left first, leaving a gap on the right; never try to squeeze into it. Dim your high beams when following a truck at night, and leave extra room when stopped behind one on a hill.",
+            "Light-rail trains run on or beside the street in several Texas cities, and they are much quieter than you'd expect. They can't stop quickly or swerve. Never drive, stop, or park on the tracks, cross only at designated crossings, obey crossing gates and signals, and never turn in front of an approaching train. Never drive around lowered gate arms, and remember that trains travel in both directions.",
+            "Several small vehicles have their own rules. A neighborhood electric vehicle (NEV), which has a top speed of about 35 mph, may only be driven on streets with a posted limit of 45 mph or less. A motor-assisted scooter may only be operated on streets with a posted limit of 35 mph or less, and on paths set aside for bicycles. Electric personal assistive mobility devices, such as Segways, may be used on sidewalks, bike paths, and, in limited cases, on roads with limits of 30 mph or less. Expect all of these to be slower than you, and give them room.",
+            "Rural Texas roads add animals and machinery. A person riding a horse or driving an animal-drawn vehicle on a road has the same rights and duties as the driver of a vehicle. When you meet one, slow down early, pass slowly and with plenty of space, and don't honk or rev your engine, which can spook the animal. Farm tractors, combines, and road equipment may display the orange-and-red slow-moving vehicle emblem, travel at 25 mph or less, and be wider than the lane. Be patient, and pass only where the road is clear and it is legal.",
+            "Pedestrians are the most vulnerable road users of all. Pedestrians must use sidewalks when available, walk facing traffic on the left side of the road when there's no sidewalk, and yield to vehicles when crossing outside a crosswalk. But your duty to avoid hitting a pedestrian never goes away. Watch for children, older adults, people using wheelchairs, and people with white canes or assistance animals. Never pass a vehicle that has stopped at a crosswalk, and be extra careful in parking lots, near schools and parks, and at night.",
+            "Cooperation runs both ways. Make your intentions clear with early signals and a steady lane position, make eye contact with pedestrians and cyclists when you can, and don't assume they see you. When someone else makes a mistake, such as a cyclist rolling a stop sign or a pedestrian stepping out, your job is to avoid the crash, not to prove who was right. The law requires every driver to use due care to protect other road users, even when they are in the wrong."
+          ],
+          "keyPoints": [
+            "Vulnerable road users (pedestrians, cyclists, motorcyclists, scooter and horseback riders, workers) have no protective shell; drivers carry the burden of care",
+            "Bicycles are vehicles; cyclists may take the full lane to pass, turn left, avoid hazards, or when the lane is under 14 feet wide",
+            "Check for cyclists before opening a door; never turn across a cyclist's path",
+            "Look twice for motorcycles, give them a full lane and 4–6 seconds; riders under 21 must wear a helmet",
+            "Loaded trucks need 400+ feet to stop from 55 mph; stay out of no-zones and never cut in front",
+            "Light rail is quiet and can't swerve; never stop on tracks or go around gates",
+            "NEVs only on roads posted 45 mph or less; motor-assisted scooters only on roads posted 35 mph or less",
+            "Horseback riders and animal-drawn vehicles have drivers' rights and duties; pass slowly and quietly"
+          ],
+          "quiz": [
+            {
+              "q": "Under Texas law, a bicycle is:",
+              "options": [
+                "A toy that must stay on the sidewalk",
+                "A vehicle whose rider has the same rights and duties as other drivers",
+                "Allowed only in bike lanes",
+                "Exempt from traffic signals"
+              ],
+              "correct": 1,
+              "why": "A cyclist has the rights and responsibilities of a vehicle driver, including obeying signs and signals."
+            },
+            {
+              "q": "When may a cyclist ride in the middle of the lane?",
+              "options": [
+                "Never",
+                "When passing, preparing to turn left, avoiding hazards, or when the lane is too narrow to share",
+                "Only on weekends",
+                "Only with a police escort"
+              ],
+              "correct": 1,
+              "why": "Slower cyclists keep right only when the lane can be safely shared side by side. Otherwise they may take the full lane."
+            },
+            {
+              "q": "What is the most common crash between a car and a motorcycle?",
+              "options": [
+                "A motorcycle rear-ending a car",
+                "A car turning left in front of an oncoming motorcycle",
+                "Two motorcycles colliding",
+                "A motorcycle hitting a parked car"
+              ],
+              "correct": 1,
+              "why": "Drivers misjudge a motorcycle's speed and distance or don't see it at all. Look twice before every left turn."
+            },
+            {
+              "q": "How much following distance should you leave behind a motorcycle?",
+              "options": [
+                "1 second",
+                "2 seconds",
+                "4 to 6 seconds",
+                "None; motorcycles are slow"
+              ],
+              "correct": 2,
+              "why": "A motorcycle can stop quickly, and the rider may need room to react to the road. Give at least 4 to 6 seconds."
+            },
+            {
+              "q": "Can a car share a lane side by side with a motorcycle?",
+              "options": [
+                "Yes, if the lane is wide",
+                "No; a motorcycle is entitled to the full width of the lane",
+                "Only on freeways",
+                "Only in heavy traffic"
+              ],
+              "correct": 1,
+              "why": "Motorcyclists need the whole lane to maneuver safely. Never squeeze in beside one."
+            },
+            {
+              "q": "A tractor-trailer signals right and swings left, leaving a gap on its right. You should:",
+              "options": [
+                "Squeeze into the gap on the right",
+                "Wait behind it; it is making a wide right turn",
+                "Honk and pass on the right",
+                "Pass on the left quickly"
+              ],
+              "correct": 1,
+              "why": "Trucks need extra room for right turns. A car in that gap can be crushed when the truck completes the turn."
+            },
+            {
+              "q": "A fully loaded tractor-trailer at 55 mph may need how much distance to stop?",
+              "options": [
+                "About 100 feet",
+                "About 200 feet",
+                "More than 400 feet",
+                "The same as a car"
+              ],
+              "correct": 2,
+              "why": "The handbook says a car at 55 mph stops in about 240 feet, but a loaded truck may need more than 400 feet. Never cut in front of one."
+            },
+            {
+              "q": "A neighborhood electric vehicle (NEV) may be driven on streets with a posted speed limit of:",
+              "options": [
+                "Any speed",
+                "45 mph or less",
+                "55 mph or less",
+                "70 mph or less"
+              ],
+              "correct": 1,
+              "why": "NEVs, with a top speed of about 35 mph, are limited to streets posted at 45 mph or less."
+            },
+            {
+              "q": "A motor-assisted scooter may be ridden on streets with a posted limit of:",
+              "options": [
+                "35 mph or less",
+                "45 mph or less",
+                "55 mph or less",
+                "Any speed"
+              ],
+              "correct": 0,
+              "why": "Motor-assisted scooters are limited to streets posted at 35 mph or less, plus paths set aside for bicycles."
+            },
+            {
+              "q": "You come up behind a person riding a horse on a country road. You should:",
+              "options": [
+                "Honk so the rider knows you are there",
+                "Slow down, pass slowly with plenty of room, and avoid honking or revving",
+                "Pass quickly to get by",
+                "Follow closely until the rider moves off the road"
+              ],
+              "correct": 1,
+              "why": "Horseback riders have drivers' rights and duties on the road, and a startled horse is dangerous to everyone."
+            },
+            {
+              "q": "Before opening your car door on a city street, you should:",
+              "options": [
+                "Open it quickly",
+                "Check your mirror and look back for cyclists and traffic",
+                "Honk first",
+                "Turn on your hazard lights"
+              ],
+              "correct": 1,
+              "why": "A door opened into a cyclist's path, called 'dooring,' can throw the rider into traffic."
+            },
+            {
+              "q": "In Texas, motorcycle riders must wear a helmet if they are:",
+              "options": [
+                "Under 21",
+                "Over 65",
+                "Riding at night",
+                "Carrying a passenger"
+              ],
+              "correct": 0,
+              "why": "Texas requires helmets for motorcycle riders and passengers under 21."
+            }
+          ],
+          "worked": {
+            "setup": "You're driving on a two-lane city street posted at 35 mph. Ahead, a cyclist is riding near the right edge, a parked delivery truck is just ahead of the cyclist, and an oncoming car is approaching. You want to turn right at the next corner, about 150 feet past the truck. Plan the next few seconds.",
+            "walkthrough": "Predict the cyclist's next move first. The parked truck is a hazard in their path, so they will likely move left into the lane to go around it, and the law allows them to. With an oncoming car, you can't give the cyclist enough room by moving left, so ease off the gas and stay behind the cyclist instead of trying to squeeze past. Once the truck and the oncoming car are behind you, check your mirror, and pass only if you can give the cyclist a wide berth and finish well before your turn. If not, stay behind. For your right turn, signal at least 100 feet before the corner, check your mirror and your right blind spot for the cyclist, and merge toward the curb behind them rather than turning across their path. The cost of waiting is a few seconds. The cost of a right hook is a cyclist under your car."
+          },
+          "miniScenario": {
+            "prompt": "You're waiting to turn left at a green light. The oncoming lane looks empty except for a single headlight far away that seems to be moving slowly. Your friend says, 'Go, you have time.' What do you do?",
+            "options": [
+              "Go immediately; it's just one headlight.",
+              "Take a second look. A single headlight could be a motorcycle moving faster than it seems, so wait until you are sure of its speed and distance.",
+              "Flash your lights to tell the vehicle to stop."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "A single headlight is often a motorcycle, and drivers routinely underestimate a motorcycle's speed because it is so small. A left turn in front of a motorcycle is the most common car-motorcycle crash."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Look twice, especially before a left turn. Waiting a few seconds until you are sure is how you avoid the crash type that kills the most motorcyclists."
+              },
+              "2": {
+                "good": false,
+                "body": "Flashing your lights doesn't give you the right-of-way, and the rider may read it as a signal that you are about to turn. Yield to oncoming traffic until it is clearly safe."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.15",
+          "title": "Cooperating on the road: belts, cargo, crashes, and traffic stops",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "A defensive driver protects themselves and others from dangerous and unexpected situations. The DPS handbook describes four habits: stay alert and keep your eyes moving, look for trouble spots developing all around you, have a plan of action, and know that the law requires drivers to protect each other from their own mistakes. DPS also lists the keys to safe driving: good vision, obeying traffic laws, proper care of your vehicle, courtesy (safety comes before the right-of-way), proper signaling, and fitness to drive, meaning you let someone else drive if you are not physically or mentally alert.",
+            "Seat belts are the single most effective way to survive a crash. Texas law requires the driver and every passenger, of any age and in any seat, to be buckled if the seat has a belt, in cars, pickups, and SUVs alike. Children younger than 8 must ride in a federally approved child safety seat or booster unless they are at least 4 feet 9 inches tall. Your chances of being killed are about five times greater if you are thrown from the vehicle. A driver can be fined $25 to $50 for not wearing a belt, $100 to $200 for each unbelted passenger under 17, and $25 to $250 for a child under 8 who isn't properly secured. As the driver, it is your job to make sure everyone is buckled before you move.",
+            "Pickup beds are not seats. It is an offense to drive a pickup or flatbed truck, or to tow an open flatbed trailer, with a child younger than 18 riding in the bed, and the fine is $25 to $200. There are narrow defenses, such as a parade, an emergency, moving farmworkers between fields on farm-to-market or county roads, a permitted hayride, or when the truck is the household's only vehicle. You also may not tow a boat or personal watercraft with anyone under 18 riding in it.",
+            "Anything you carry must stay in or on your vehicle. A load of loose material such as dirt, sand, gravel, mulch, or yard waste must be enclosed by the bed's sides and tailgate and covered with a secured tarp, so nothing can blow or spill onto the road. When you tow a trailer with a car or light truck, safety chains must connect the trailer to the towing vehicle so it can't break free. If one vehicle tows another with a chain, rope, or cable, the connection may be no longer than 15 feet and must have a white flag at least 12 inches square on it. Loose cargo inside the car is dangerous too: in a sudden stop, a loose bag or water bottle becomes a projectile, and a bottle can roll under the brake pedal.",
+            "Carbon monoxide (CO) is a colorless, odorless, deadly gas in every gasoline engine's exhaust. Never run the engine in a closed garage, never sit in a parked car with the engine running and the windows closed in an enclosed space, and get a damaged muffler or exhaust system fixed right away. If snow or mud blocks your tailpipe, clear it before starting the engine. Symptoms of CO poisoning include headache, dizziness, nausea, weakness, and sleepiness. If someone shows them, get them into fresh air and call 911.",
+            "Aggressive driving happens when a driver gets angry and stops following the rules: tailgating, cutting in, speeding up to block someone, brake-checking, or making obscene gestures. In its worst form, road rage, drivers deliberately try to provoke or hurt others. To avoid it, plan extra time for your trip, remember that traffic jams are temporary, tap the horn briefly instead of holding it, signal and change lanes only when it is safe, and never slow down or speed up to keep someone from passing or merging. If another driver is aggressive toward you, don't make eye contact or respond, give them room, and if you feel threatened, drive to a busy, well-lit place or a police station and call 911.",
+            "If you are involved in a crash, Texas law sets your duties. Stop immediately at or as close to the scene as possible without blocking traffic more than necessary. If anyone is hurt or killed, you must stay, give your name, address, vehicle registration number, and insurance company, show your license if asked, and give reasonable assistance to anyone injured, including arranging transport to a doctor or hospital if treatment is clearly needed or the injured person asks. Leaving the scene of a crash that injures or kills someone is a serious crime, punishable by years in prison. If no one is hurt and the cars can be driven, move them off the main lanes to a safe place nearby before exchanging information. Call police when someone is injured or killed, when the cars can't be moved, when a driver leaves the scene, or when you suspect a driver is intoxicated. If you hit an unattended vehicle, find the owner or leave a note with your name, address, and an explanation.",
+            "Texas has a Good Samaritan law (Civil Practice and Remedies Code §74.151): a person who gives emergency care in good faith at the scene of an emergency is generally not liable for civil damages unless they act willfully or wantonly negligent. That protects bystanders who help. Basic help means calling 911 with a clear location, not moving an injured person unless they are in immediate danger such as a fire, stopping serious bleeding with firm pressure using a clean cloth, and keeping the person calm and comfortable until help arrives. Don't assume someone is uninjured just because they say so.",
+            "If a police officer stops you, the DPS handbook recommends these steps: slow down and pull over safely to the right, as far from traffic as you can; put the car in park, set the parking brake, turn off the engine, and turn on your hazard lights; at night, turn on the interior light; lower your window, keep both hands on top of the steering wheel, and stay in the car unless the officer asks you to get out; tell the officer if there is a weapon in the car; and tell the officer where your license and insurance are before you reach for them. Passengers should stay in the car too. If you aren't sure the vehicle is a real police car, turn on your hazards, drive slowly to a well-lit public place, and you may call 911 to confirm.",
+            "You must show your driver license when an officer asks. You don't have to answer other questions, though explaining an emergency can help you. If you are lawfully arrested, you must give your name, address, and date of birth. Giving a false or fictitious name to an officer who has lawfully arrested or detained you is the offense of failure to identify, sometimes called the false identification offense. Fleeing from an officer is evading arrest, a serious crime that also brings a license suspension. You may say no to a request to search your car, but an officer with probable cause can search anyway, and you must never physically resist. Don't argue a ticket at the roadside: signing a citation is not admitting guilt, only a promise to respond to the court, where you can contest it. If you believe an officer acted improperly, get the officer's name and badge number and file a complaint with their agency afterward."
+          ],
+          "keyPoints": [
+            "Defensive driving: stay alert, look for trouble spots, have a plan, and protect others from their mistakes",
+            "DPS keys to safe driving: good vision, obey laws, vehicle care, courtesy, proper signaling, fitness to drive",
+            "Everyone buckled in every seat; children under 8 in a child safety seat unless at least 4 feet 9 inches tall",
+            "No one under 18 in an open truck bed, with narrow exceptions",
+            "Cover loose loads, use safety chains on trailers, and keep tow connections no longer than 15 feet",
+            "Carbon monoxide is odorless and deadly: never run the engine in a closed space",
+            "After a crash: stop, give information, help the injured; Good Samaritan law protects good-faith helpers",
+            "Traffic stop: pull right, engine off, hands on the wheel, interior light at night; never give a false name or flee"
+          ],
+          "quiz": [
+            {
+              "q": "Which is one of the four habits of a defensive driver in the DPS handbook?",
+              "options": [
+                "Always drive in the left lane",
+                "Have a plan of action",
+                "Follow closely to keep traffic moving",
+                "Use high beams at all times"
+              ],
+              "correct": 1,
+              "why": "A defensive driver stays alert, looks for trouble spots, has a plan of action, and protects others from their mistakes."
+            },
+            {
+              "q": "In Texas, who must wear a seat belt?",
+              "options": [
+                "Only the driver",
+                "Only front-seat riders",
+                "The driver and every passenger in a seat that has a belt",
+                "Only people under 18"
+              ],
+              "correct": 2,
+              "why": "Texas law requires the driver and all passengers, in every seating position with a belt, to buckle up."
+            },
+            {
+              "q": "A child must ride in a child safety seat if the child is:",
+              "options": [
+                "Under 8, unless at least 4 feet 9 inches tall",
+                "Under 12",
+                "Under 5 only",
+                "Under 100 pounds, regardless of age"
+              ],
+              "correct": 0,
+              "why": "Children under 8 must be in a federally approved child safety seat unless they are 4 feet 9 inches or taller."
+            },
+            {
+              "q": "As the driver, you carry a 15-year-old passenger who refuses to buckle up. Who can be fined?",
+              "options": [
+                "Only the passenger",
+                "You, the driver, $100 to $200",
+                "Nobody",
+                "The passenger's parents only"
+              ],
+              "correct": 1,
+              "why": "The driver is fined $100 to $200 for each unbelted passenger under 17."
+            },
+            {
+              "q": "Can your 16-year-old friends ride in the open bed of your pickup to a party?",
+              "options": [
+                "Yes, if you drive slowly",
+                "No; it's an offense to drive with anyone under 18 in an open bed, outside narrow exceptions",
+                "Yes, on side streets",
+                "Yes, if they hold on"
+              ],
+              "correct": 1,
+              "why": "Carrying a child under 18 in an open truck bed is an offense unless a narrow defense applies, such as a parade or an emergency."
+            },
+            {
+              "q": "When towing a trailer with a car or light truck in Texas, you must:",
+              "options": [
+                "Use safety chains between the trailer and the towing vehicle",
+                "Drive only at night",
+                "Use a rope no longer than 30 feet",
+                "Carry a passenger in the trailer"
+              ],
+              "correct": 0,
+              "why": "Safety chains keep a trailer attached if the hitch fails."
+            },
+            {
+              "q": "Which is true about carbon monoxide?",
+              "options": [
+                "It smells like gasoline",
+                "It is colorless and odorless, so you can't detect it yourself",
+                "It is harmless outdoors and indoors",
+                "It is only produced by diesel engines"
+              ],
+              "correct": 1,
+              "why": "CO can't be seen or smelled. Never run an engine in a closed space, and fix exhaust leaks right away."
+            },
+            {
+              "q": "Another driver tailgates you and gestures angrily. The best response is:",
+              "options": [
+                "Brake-check them",
+                "Gesture back",
+                "Avoid eye contact, let them pass, and if you feel threatened, drive to a public place and call 911",
+                "Speed up to get away"
+              ],
+              "correct": 2,
+              "why": "Don't engage an aggressive driver. Give them room and get help if you feel threatened."
+            },
+            {
+              "q": "You are in a crash and someone is hurt. Which is required?",
+              "options": [
+                "Leave and call your insurer later",
+                "Stop, give your information, and give reasonable assistance to the injured",
+                "Move the injured person into your car right away",
+                "Wait until a lawyer arrives before speaking to anyone"
+              ],
+              "correct": 1,
+              "why": "Drivers in a crash with injuries must stop, share their information, and give reasonable assistance. Leaving the scene can mean years in prison."
+            },
+            {
+              "q": "What does the Texas Good Samaritan law do?",
+              "options": [
+                "Requires every bystander to give first aid",
+                "Protects people who give emergency care in good faith from civil liability, unless they are willfully or wantonly negligent",
+                "Lets bystanders direct traffic",
+                "Pays people who help at crashes"
+              ],
+              "correct": 1,
+              "why": "Civil Practice and Remedies Code §74.151 protects good-faith helpers so people aren't afraid to help."
+            },
+            {
+              "q": "When stopped by police at night, which step does DPS recommend?",
+              "options": [
+                "Get out and walk to the police car",
+                "Turn on the interior light and keep your hands on the steering wheel",
+                "Search the glove box before the officer arrives",
+                "Keep the engine running"
+              ],
+              "correct": 1,
+              "why": "Interior light on, engine off, hands visible on the wheel, and tell the officer before you reach for documents."
+            },
+            {
+              "q": "Giving a false name to an officer who has lawfully arrested or detained you is:",
+              "options": [
+                "Legal if you are under 18",
+                "The offense of failure to identify (the false identification offense)",
+                "Allowed if you don't have your license",
+                "Only a warning"
+              ],
+              "correct": 1,
+              "why": "Giving a false or fictitious name to an officer who has lawfully arrested or detained you is a crime."
+            }
+          ],
+          "worked": {
+            "setup": "At dusk, the car ahead of you on a two-lane road clips a cyclist and keeps going. The cyclist is lying on the shoulder, moving and bleeding from the arm. You are a provisional driver with one friend in the car. Walk through what you do.",
+            "walkthrough": "First, protect the scene and yourself: pull onto the shoulder well beyond the cyclist, turn on your hazard lights, and check traffic before you get out. You weren't involved in the crash, so the hit-and-run duties don't fall on you, but you can help. Call 911 and give the exact location, using a milepost, cross street, or the map on your phone, and describe the car that left, including the color, model, direction, and plate if your friend saw it. Don't move the cyclist unless they are in immediate danger from traffic; keep them still and calm. Stop the bleeding by pressing firmly on the arm with the cleanest cloth you have. The Good Samaritan law protects you while you help in good faith. Stay until police and EMS arrive, then give a statement. Your friend's job is to watch for traffic and wave down help. Being a good member of the highway transportation system means knowing what to do when someone else breaks it."
+          },
+          "miniScenario": {
+            "prompt": "An officer pulls you over for a broken taillight. Your license is in your backpack on the back seat. What do you do?",
+            "options": [
+              "Reach into the back seat for the backpack as the officer walks up.",
+              "Stay still with your hands on the wheel, tell the officer the license is in the backpack on the back seat, and wait for directions before reaching.",
+              "Get out of the car to meet the officer with the backpack."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Reaching into the back seat as an officer approaches looks exactly like reaching for a weapon. Tell the officer first, then follow directions."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Keep your hands visible, explain where the license is, and move only when the officer says to. It keeps both of you safe and makes the stop shorter."
+              },
+              "2": {
+                "good": false,
+                "body": "Getting out of the car without being asked can be seen as aggressive and puts you next to moving traffic. Stay in the car unless the officer asks you to step out."
+              }
+            }
+          }
+        },
+        {
+          "id": "1.16",
+          "title": "Module 1 checkpoint — part 2",
+          "minutes": 9,
+          "type": "checkpoint",
+          "exam": [
+            {
+              "q": "Restriction code B on a learner license means:",
+              "options": [
+                "Corrective lenses required",
+                "A licensed driver 21 or older must be in the front seat",
+                "Daytime driving only",
+                "Automatic transmission only"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "Texas minimum liability insurance is:",
+              "options": [
+                "30/60/25",
+                "15/30/5",
+                "50/100/50",
+                "No insurance is required"
+              ],
+              "correct": 0
+            },
+            {
+              "q": "At an uncontrolled intersection, yield to vehicles:",
+              "options": [
+                "On your left",
+                "Already in the intersection or approaching from your right",
+                "Going faster than you",
+                "Turning left"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "At a railroad crossing with flashing lights, stop:",
+              "options": [
+                "On the tracks",
+                "15 to 50 feet from the nearest rail",
+                "5 feet from the nearest rail",
+                "Only if you see the train"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "A pentagon-shaped sign means:",
+              "options": [
+                "Railroad ahead",
+                "School zone or school crossing",
+                "No passing",
+                "Yield"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "A double solid yellow center line means:",
+              "options": [
+                "Passing allowed both ways",
+                "No passing in either direction",
+                "Turn lane ahead"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "Texas law requires you to signal at least how far before turning?",
+              "options": [
+                "50 feet",
+                "100 feet",
+                "300 feet"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "Unless otherwise posted, the speed limit in a Texas urban district is:",
+              "options": [
+                "25 mph",
+                "30 mph",
+                "35 mph",
+                "40 mph"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "Dim your high beams when an oncoming vehicle is within:",
+              "options": [
+                "200 feet",
+                "500 feet",
+                "1,000 feet"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "For a driver under 21, the legal amount of alcohol while driving is:",
+              "options": [
+                "Up to 0.08",
+                "Up to 0.02",
+                "None; any detectable amount is an offense"
+              ],
+              "correct": 2
+            },
+            {
+              "q": "Refusing a breath or blood test after a DWI arrest (first refusal) suspends your license for:",
+              "options": [
+                "30 days",
+                "90 days",
+                "180 days",
+                "No suspension"
+              ],
+              "correct": 2
+            },
+            {
+              "q": "Before turning left, take a second look especially for:",
+              "options": [
+                "Motorcycles, which are hard to see and to judge for speed",
+                "Parked cars",
+                "Billboards"
+              ],
+              "correct": 0
+            },
+            {
+              "q": "During a traffic stop at night you should:",
+              "options": [
+                "Get out and approach the officer",
+                "Turn on the interior light and keep your hands on the wheel",
+                "Search for your license before the officer arrives"
+              ],
+              "correct": 1
+            },
+            {
+              "q": "A child under 8 who is shorter than 4 feet 9 inches must ride:",
+              "options": [
+                "In the front seat",
+                "In a child safety seat",
+                "In the truck bed",
+                "With only a lap belt"
               ],
               "correct": 1
             }
@@ -1018,6 +3387,150 @@ window.APEX_CURRICULUM = {
           ]
         },
         {
+          "id": "2.5",
+          "title": "Occupant protection — belts, airbags, child seats, and hot cars",
+          "minutes": 25,
+          "type": "reading",
+          "body": [
+            "Before the car moves, the driver is responsible for every person inside it. That responsibility starts with restraints. In a crash at 30 mph, an unbelted person keeps moving at 30 mph after the car stops, until something — the dashboard, the windshield, another passenger, or the road — stops them. A seat belt spreads that stopping force across the strongest parts of the body, the hips and the chest, and keeps you in the seat so the airbags and crumple zones can do their jobs. Being thrown from the vehicle is one of the most deadly things that can happen in a crash, and belts almost completely prevent it.",
+            "Texas belt law is simple. Under Transportation Code §545.413, everyone age 15 and older must be buckled in every seat that has a belt — front and back — or face a fine of $25 to $50. The driver is also responsible for every child younger than 17 who is not in a child safety seat; letting one of them ride unbuckled is a fine of $100 to $200. On a provisional license, you are the one who gets that ticket for your younger siblings and friends. Under §545.414, nobody younger than 18 may ride in the open bed of a pickup truck or flatbed trailer, except in a few narrow cases such as parades, farm work, or a household's only vehicle.",
+            "A belt only works when it fits. The lap belt goes low and snug across the hips and upper thighs, never across the soft stomach. The shoulder belt crosses the middle of the chest and the collarbone, away from the neck. Never put the shoulder belt behind your back or under your arm, and never recline the seat far back while the car is moving — in a crash you can slide under the belt. One person per belt, always.",
+            "Airbags are supplemental: they are designed to work with a belt, not instead of one. A front airbag inflates in a fraction of a second at up to about 200 mph, which is why position matters. Sit with about 10 inches between your breastbone and the center of the steering wheel, keep your hands at 9 and 3 (or 8 and 4) so the bag doesn't throw your arms into your face, and keep passengers' feet off the dashboard. Children 12 and under are safest in the back seat, away from front airbags, and a rear-facing child seat must never be placed in front of an active airbag.",
+            "Child passenger safety seats are required by law and by physics. Under Transportation Code §545.412, a child younger than 8 must ride in a child safety seat system used according to the manufacturer's instructions, unless the child is taller than 4 feet 9 inches. The fine is $25 to $250. A booster seat counts as a child safety seat system; it raises the child so the adult belt fits correctly. Using no seat, the wrong seat, or a loose seat that has not been installed according to the instructions puts a child at risk even on a short trip to the store.",
+            "Safety experts recommend four stages. Infants and toddlers ride rear-facing as long as possible, until they reach the top height or weight limit of their seat. Then a forward-facing seat with a harness. Then a belt-positioning booster until the adult belt fits properly, which usually happens around 4 feet 9 inches and between ages 8 and 12. Finally, the adult belt alone, in the back seat until age 13. Most car seats are installed incorrectly in some way, so free help is worth it: the Texas Department of State Health Services Safe Riders program and many fire departments and hospitals offer free car seat checks with certified technicians.",
+            "The last part of occupant protection happens after you park. Children left in vehicles can die of heatstroke even on a mild day, and Texas has had more of these deaths than any other state since national tracking began in 1998. A closed car heats up fast — most of the temperature rise happens in the first 10 minutes — and a child's body heats up three to five times faster than an adult's. Cracking a window does not help. More than half of these deaths happen because a caregiver simply forgot the child was in the car, usually after a change in routine; many others happen when a child climbs into an unlocked car to play.",
+            "Texas law backs this up. Under Penal Code §22.10, it is an offense to knowingly leave a child younger than 7 in a vehicle for more than five minutes without someone 14 or older with them, and if the child is harmed, much more serious charges can apply. Habits prevent tragedy: look in the back seat every time you lock the car, put your phone or backpack in the back seat next to a child so you have to open that door, ask the daycare to call if a child does not show up, and always lock your car and keep the keys away from kids. If you see a child alone in a hot car, call 911 right away. Texas law (Civil Practice and Remedies Code §92A.002) protects a person who breaks into a locked car to rescue a child younger than 7 or another vulnerable person from imminent harm, as long as they call 911 first, use no more force than needed, and stay with the person until help arrives.",
+            "Pets and loose objects are part of the picture too. In a sudden stop, an unsecured phone, water bottle, or backpack becomes a projectile, and an unrestrained dog can injure itself and the people in front of it. Before every drive, the pre-drive checklist from earlier in this module ends with one more question: is everyone buckled correctly, is every child in the right seat, and is anything loose that could fly forward? Only then does the car move. When you park, the checklist runs in reverse: everyone out, back seat checked, car locked."
+          ],
+          "keyPoints": [
+            "Everyone 15+ must be belted in every seat (§545.413): $25–$50; driver pays $100–$200 for an unbelted child under 17",
+            "No one under 18 rides in an open pickup bed (§545.414), with narrow exceptions",
+            "Lap belt low on the hips, shoulder belt across chest and collarbone — never behind the back",
+            "Sit about 10 inches from the steering wheel; children 12 and under ride in the back seat",
+            "Child under 8 must use a child safety seat unless taller than 4'9\" (§545.412): fine up to $250",
+            "Stages: rear-facing → forward-facing harness → booster → adult belt (back seat until 13)",
+            "Texas leads the nation in hot-car child deaths — look before you lock, every time",
+            "Leaving a child under 7 alone in a car for more than 5 minutes is an offense (Penal Code §22.10)"
+          ],
+          "quiz": [
+            {
+              "q": "You are 16 and driving your 12-year-old brother, who refuses to buckle up in the back seat. Under Transportation Code §545.413, who can be fined?",
+              "options": [
+                "Nobody — back-seat belts are optional in Texas",
+                "Only your brother, because he is the one not wearing it",
+                "You, the driver, because you allowed a child under 17 to ride unbelted",
+                "Only your parents, because they own the car"
+              ],
+              "correct": 2,
+              "why": "The driver must make sure every child under 17 who isn't in a child seat is buckled. That violation carries a $100–$200 fine."
+            },
+            {
+              "q": "Under Texas law, a child must ride in a child passenger safety seat system (including a booster) until:",
+              "options": [
+                "Age 4",
+                "Age 8, unless the child is taller than 4 feet 9 inches",
+                "Age 13",
+                "The child weighs 40 pounds"
+              ],
+              "correct": 1,
+              "why": "§545.412 requires a child safety seat system for children younger than 8 unless they are taller than 4'9\", the height at which an adult belt usually fits."
+            },
+            {
+              "q": "Where should the lap portion of a seat belt sit?",
+              "options": [
+                "Across the stomach, above the belly button",
+                "Low and snug across the hips and upper thighs",
+                "Loose, so you can move freely",
+                "Behind your back, with only the lap part across your lap"
+              ],
+              "correct": 1,
+              "why": "The hip bones can take crash forces; the stomach cannot. A belt across the stomach can cause serious internal injuries."
+            },
+            {
+              "q": "Why should you sit about 10 inches from the center of the steering wheel?",
+              "options": [
+                "So you can reach the radio more easily",
+                "So the front airbag has room to inflate without striking you at full force",
+                "Because Texas law sets a 10-inch minimum",
+                "So you can see the speedometer"
+              ],
+              "correct": 1,
+              "why": "Airbags inflate extremely fast. Sitting too close puts you in the zone where the bag is still expanding and most likely to injure you."
+            },
+            {
+              "q": "Which child seat setup is NEVER safe?",
+              "options": [
+                "A forward-facing harness seat in the back seat",
+                "A booster seat with the adult lap and shoulder belt",
+                "A rear-facing infant seat in the front seat in front of an active airbag",
+                "A rear-facing convertible seat in the back seat"
+              ],
+              "correct": 2,
+              "why": "A deploying airbag strikes the back of a rear-facing seat right where the baby's head is. Rear-facing seats belong in the back seat."
+            },
+            {
+              "q": "It's 82°F outside. You plan to run into a store for 'just two minutes' and leave your 3-year-old cousin in the car with the windows cracked. What is true?",
+              "options": [
+                "It's safe because it's not very hot and the windows are cracked",
+                "A closed car heats up quickly even on mild days, cracked windows don't help, and a young child overheats much faster than an adult",
+                "It's only dangerous above 100°F",
+                "It's legal and safe as long as the engine is running"
+              ],
+              "correct": 1,
+              "why": "Most of a car's temperature rise happens in the first 10 minutes, and children heat up three to five times faster than adults. Take the child with you."
+            },
+            {
+              "q": "Which habit best prevents forgetting a child in the back seat?",
+              "options": [
+                "Playing loud music so you stay alert",
+                "Putting your phone or bag in the back seat so you open that door every time you park",
+                "Parking in the shade",
+                "Leaving the air conditioning on"
+              ],
+              "correct": 1,
+              "why": "Most of these deaths happen because a caregiver forgot. A habit that forces you to open the back door — look before you lock — breaks the 'autopilot' that causes it."
+            },
+            {
+              "q": "You see a toddler alone in a locked car in a hot parking lot and the child seems in distress. Under Texas law, what should you do first?",
+              "options": [
+                "Wait 30 minutes for the owner to return",
+                "Call 911; if the child is in imminent danger, you may break in to rescue them after making sure 911 has been called, and stay with the child until help arrives",
+                "Leave a note on the windshield",
+                "Break in immediately and drive the child to a hospital yourself"
+              ],
+              "correct": 1,
+              "why": "Civil Practice and Remedies Code §92A.002 protects rescuers who make sure 911 is called first, use only the force needed, and stay with the child until first responders arrive."
+            }
+          ],
+          "worked": {
+            "setup": "You're driving your 6-year-old neighbor and your 14-year-old sister to a soccer game. Your car has a booster seat in the trunk. The neighbor says, 'I'm big now, I don't use a booster,' and climbs into the front seat. She's about 3 feet 10 inches tall.",
+            "walkthrough": "Wrong way: you let her ride up front with the adult belt because the game starts in ten minutes. At her height, the shoulder belt crosses her neck and the lap belt rides on her stomach, and she is sitting directly in front of an airbag built for an adult. Under §545.412 you can be fined, but the real cost is the injury a belt that doesn't fit causes in even a moderate crash. Right way: put the booster in the back seat, buckle her in it so the shoulder belt crosses her chest and the lap belt sits on her hips, and check that your sister is belted too — she's under 17, so her belt is your responsibility as well. It takes about two minutes."
+          },
+          "miniScenario": {
+            "prompt": "You get home after dropping your mom off at work. Your baby brother fell asleep in his car seat in the back, and you're tired. What's your routine before walking into the house?",
+            "options": [
+              "Grab your phone from the cupholder and head inside — he'll wake up soon.",
+              "Check the back seat every time you park, take your brother inside with you, then lock the car.",
+              "Leave the car running with the A/C on so he can finish his nap."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "This is exactly how most hot-car deaths happen: a tired caregiver, a sleeping child, a change in routine. Never leave a child alone in a vehicle, not even for a minute."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Look before you lock, every time, and keep the car locked so children can't climb in later on their own."
+              },
+              "2": {
+                "good": false,
+                "body": "A running car can stall, the A/C can fail, and a child can shift the car into gear. Under Penal Code §22.10, leaving a child under 7 alone for more than five minutes is an offense even with the engine on."
+              }
+            }
+          }
+        },
+        {
           "id": "2.4",
           "title": "Module 2 checkpoint",
           "minutes": 30,
@@ -1368,6 +3881,28 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "ABS prevents wheel lockup so you retain steering during hard braking. It does not meaningfully shorten the stopping distance and can lengthen it on loose surfaces."
+            },
+            {
+              "q": "What is the most common type of crash in a highway work zone?",
+              "options": [
+                "Head-on collisions",
+                "Rear-end collisions when traffic ahead slows or stops suddenly",
+                "Rollovers on curves",
+                "Crashes with parked cars"
+              ],
+              "correct": 1,
+              "why": "Lane shifts, flaggers, and merges make traffic stop suddenly. Drivers who follow too closely or too fast can't stop in time, which is why slowing early and adding following distance matter so much."
+            },
+            {
+              "q": "You see 'ROAD WORK AHEAD' on a 70 mph highway. Based on stopping-distance physics, the best move is to:",
+              "options": [
+                "Keep 70 until you see workers, then brake hard.",
+                "Slow to the posted work-zone limit before the first cone and lengthen your following interval.",
+                "Speed up to get through the zone quickly.",
+                "Change lanes at the last cone."
+              ],
+              "correct": 1,
+              "why": "Braking distance grows with the square of speed, so slowing early buys far more stopping room than braking late. Extra following distance absorbs sudden stops, and fines double when workers are present (§542.404)."
             }
           ],
           "body": [
@@ -1377,8 +3912,9 @@ window.APEX_CURRICULUM = {
             "Put real numbers on it. On dry pavement, stopping from 30 mph takes roughly 110 feet total. From 60 mph it's not 220 feet — it's around 300 feet, because the braking portion roughly quadrupled while the speed only doubled. This is the trap behind 'I had plenty of room.' The gap that felt safe at 35 mph in a Houston neighborhood is nowhere near enough on a 65 mph stretch of I-45.",
             "Now make it wet, because in Texas it goes from dry to flooding in about ten minutes. Water cuts the friction between tire and road by roughly half. Your reaction distance doesn't change — that 140 feet at 65 mph is the same wet or dry, because it happens before braking. But the braking distance roughly doubles. So your total stopping distance at 65 mph jumps from around 340 feet dry to roughly 540 feet wet — about one and a half football fields.",
             "The first ten or fifteen minutes of rain are the most dangerous of all. Oil, rubber, and dust have been building up on the road since the last rain, and a light sprinkle floats all of it into a greasy film instead of washing it away. Texas drivers get caught by this constantly on the access roads and overpasses around Dallas and Austin. The road looks barely wet and behaves like it's been buttered.",
-            "This is where the rule of thumb comes from: leave a following distance of at least 3 seconds on dry pavement, and stretch it to 5 or more in rain. You measure it by picking a fixed point — an overpass shadow, a sign — and counting how long after the car ahead passes it until you do. Notice this is a time gap, not a fixed distance, which is exactly right, because a time gap automatically grows in feet as you go faster.",
-            "One more piece of gear that gets misunderstood: anti-lock brakes, or ABS. People assume ABS stops you shorter. It usually doesn't — on some loose surfaces it even stops you slightly longer. What ABS actually does is keep your wheels from locking up and skidding, which means you can still steer while you're braking hard. So ABS doesn't shrink the math you're about to work through. It lets you brake at maximum and swerve around the thing at the same time, instead of plowing straight into it with locked tires."
+            "This is where the rule of thumb comes from. The Texas Driver Handbook (DL-7) recommends a following interval of at least 2 seconds at 30 mph or less and at least 4 seconds above 30 mph in good conditions, and calls 4 seconds the best practice for a beginning driver. Stretch it further — 5 or 6 seconds or more — in rain, at night, or behind a large truck. You measure it by picking a fixed point — an overpass shadow, a sign — and counting how long after the car ahead passes it until you do. Notice this is a time gap, not a fixed distance, which is exactly right, because a time gap automatically grows in feet as you go faster.",
+            "One more piece of gear that gets misunderstood: anti-lock brakes, or ABS. People assume ABS stops you shorter. It usually doesn't — on some loose surfaces it even stops you slightly longer. What ABS actually does is keep your wheels from locking up and skidding, which means you can still steer while you're braking hard. So ABS doesn't shrink the math you're about to work through. It lets you brake at maximum and swerve around the thing at the same time, instead of plowing straight into it with locked tires.",
+            "Work zones are where stopping distance matters most, which is why Texas now requires every driver education course to teach work-zone safety (Senate Bill 1366, Education Code §1001.1102). The most common work-zone crash is a rear-end collision: traffic ahead stops suddenly at a lane shift or flagger, and the driver behind is too close and too fast. Texas work zones see tens of thousands of crashes a year, and most of the people killed are drivers and passengers, not workers. Apply this chapter's math: slow to the posted work-zone limit before the first cone, because cutting speed shrinks your braking distance with the square; add extra seconds to your following interval; and put the phone away so your reaction distance stays short. Fines for moving violations double when workers are present and signs are posted (Transportation Code §542.404)."
           ]
         },
         {
@@ -2019,7 +4555,8 @@ window.APEX_CURRICULUM = {
           "body": [
             "The acceleration lane on a Texas freeway entrance ramp is not a \"merge slowly and hope\" lane — it's a runway. Your job between the ramp and the freeway is to match the speed of traffic in the right lane, which on most TX freeways means getting yourself to 65–75 mph before the dashed line ends. Drivers who merge at 45 force everyone behind them to brake on a 70-mph road, which is how chain-reaction rear-end crashes start. Use the full length of the acceleration lane: signal, scan the gap you want, accelerate, and slide in. The pattern is signal-then-look-then-go, not look-then-signal-then-pray.",
             "Gap selection matters more than nerve. You want a gap roughly four car lengths long at freeway speed; smaller than that and you're cutting someone off, larger than that and you're probably waiting too long and running out of ramp. Once you're on the freeway, the right lane is the slowest lane by Texas convention and by Transportation Code §545.351, which sets prima facie limits but also requires you to drive at a speed \"reasonable and prudent under the circumstances.\" Cruising in the left lane below the flow of traffic is both rude and, on most TX freeways, illegal under §545.051(b) (the keep-right-except-to-pass rule). Use the left lane to pass, then come back.",
-            "Exits are where teen drivers crash most. The fix is simple: pick your exit lane a half-mile out, not 200 feet out. If you find yourself two lanes from the exit with the gore point coming up, take the next exit instead — weaving across three lanes at 65 mph to make an off-ramp is how single-vehicle rollovers happen. At lane closures (the orange-cone funnel), use the zipper merge: stay in your lane until the merge point, then alternate one-for-one with the lane next to you. Merging a mile early doesn't help anyone; it just makes the open lane shorter. Texans treat zipper merging as rude, which is wrong — TxDOT explicitly endorses it."
+            "Exits are where teen drivers crash most. The fix is simple: pick your exit lane a half-mile out, not 200 feet out. If you find yourself two lanes from the exit with the gore point coming up, take the next exit instead — weaving across three lanes at 65 mph to make an off-ramp is how single-vehicle rollovers happen. At lane closures (the orange-cone funnel), use the zipper merge: stay in your lane until the merge point, then alternate one-for-one with the lane next to you. Merging a mile early doesn't help anyone; it just makes the open lane shorter. Texans treat zipper merging as rude, which is wrong — TxDOT explicitly endorses it.",
+            "Leaving the freeway has its own rules. Signal, move into the deceleration lane, and do most of your slowing there — not in the main lanes, where the driver behind you expects you to hold speed. Then check your speedometer: after miles at 70, 45 feels like a crawl, and drivers routinely enter tight exit ramps far too fast. Watch for the posted ramp advisory speed. If you miss your exit, go on to the next one; never stop, back up, or cut across the gore area (the striped triangle between the ramp and the main lanes). Many Texas freeways have one-way frontage roads, so read the arrows and signs before you turn, and use the U-turn lanes at interchanges instead of improvising a turn across traffic."
           ],
           "keyPoints": [
             "Acceleration lane = match freeway speed before the dashed line ends",
@@ -2061,6 +4598,39 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "TxDOT explicitly endorses the zipper merge: use both lanes to the merge point, then alternate. It shortens the backup and uses the road's full capacity. Merging a mile early just makes the open lane shorter for everyone."
+            },
+            {
+              "q": "You realize you've just passed your exit on a Texas freeway. What should you do?",
+              "options": [
+                "Stop on the shoulder and back up to the ramp.",
+                "Cut across the striped gore area while you still can.",
+                "Continue to the next exit and use the frontage road or a U-turn lane to come back.",
+                "Slow to 30 mph in the right lane while you decide."
+              ],
+              "correct": 2,
+              "why": "Backing up or cutting across the gore on a freeway invites a high-speed crash. A missed exit costs a few minutes; take the next one and loop back."
+            },
+            {
+              "q": "Where should you do most of your slowing when you exit a freeway?",
+              "options": [
+                "In the main travel lane, before the exit begins",
+                "In the deceleration lane or exit ramp",
+                "Only after you reach the frontage road",
+                "Anywhere — it doesn't matter"
+              ],
+              "correct": 1,
+              "why": "Traffic behind you expects you to hold speed in the main lanes. Move into the deceleration lane first, then slow down, watching the ramp's posted advisory speed."
+            },
+            {
+              "q": "You're driving below the speed of other traffic on a multi-lane freeway. Under Transportation Code §545.051(b), which lane should you use?",
+              "options": [
+                "The left lane, so faster cars can pass on the right",
+                "Any lane you like",
+                "The right-hand lane available for traffic",
+                "The shoulder"
+              ],
+              "correct": 2,
+              "why": "§545.051(b) requires a driver moving more slowly than the normal speed of traffic to use the right-hand lane available for traffic (or keep as close as practical to the right edge). The left lane is for passing."
             }
           ]
         },
@@ -2290,11 +4860,13 @@ window.APEX_CURRICULUM = {
             "Now the physics that makes all of this non-negotiable: stopping distance. A loaded 18-wheeler traveling 60 mph needs roughly 525 feet to stop on dry pavement — close to the length of two football fields end to end, and nearly double what your car needs from the same speed. That distance comes from the sheer mass the brakes have to fight, plus a real lag in the air-brake system between the moment the driver presses the pedal and the moment the brakes actually grab. In rain it stretches even further. The truck physically cannot stop the way you can, no matter how skilled the driver is.",
             "Which is exactly why cutting in front of a truck and braking is one of the deadliest moves a new driver makes. When you dive into the gap a trucker left open in front of them and then tap your brakes — for an exit, for a slowdown, for anything — you've handed the truck a problem it cannot solve in the space available. That gap was not wasted road or the trucker being slow. The driver built it on purpose as a stopping cushion, the same way you should be building one. Steal it and you've removed the one thing standing between a normal commute and your car under a trailer.",
             "There's also wind and spray to respect, and they catch people off guard the first time. A passing truck pushes a pressure wave ahead of it and, at speed, drags a wake of turbulent air behind it that can tug a small car sideways — when you pass or get passed by a big rig, grip the wheel a little firmer and expect the nudge so it doesn't startle you into oversteering. In heavy rain, the wall of spray thrown off a truck's tires can blind you completely for a second or two. Plan any pass so you spend the least possible time in that water, and never start a pass you're not sure you can finish.",
-            "Tie all of it together with following distance, because distance is what buys you time to use everything above. Behind a truck, the standard three-second rule isn't enough — give yourself at least four seconds, both so you stay clear of that 200-foot rear No-Zone and so you can see past the trailer to read the traffic ahead of it. You cannot see through a truck, so the only way to know what's coming — brake lights, debris, a stopped lane — is to leave enough room to see around its edges and react in time.",
-            "The mindset that keeps you safe around trucks is the same one that keeps truckers safe around you: assume the other vehicle can't see you and can't stop fast, and give it room. A trucker hauling 40 tons is, more than almost anyone on the road, hoping you understand their blind spots and their stopping distance — their livelihood and their conscience both ride on not hurting anyone. Meet them halfway with space, patience, and clean decisive passes, and the most intimidating vehicle on the highway turns into one of the most predictable things out there."
+            "Tie all of it together with following distance, because distance is what buys you time to use everything above. Behind a truck, never cut below the handbook's 4-second interval — give yourself at least four seconds, and more at highway speed, both so you stay clear of that 200-foot rear No-Zone and so you can see past the trailer to read the traffic ahead of it. You cannot see through a truck, so the only way to know what's coming — brake lights, debris, a stopped lane — is to leave enough room to see around its edges and react in time.",
+            "The mindset that keeps you safe around trucks is the same one that keeps truckers safe around you: assume the other vehicle can't see you and can't stop fast, and give it room. A trucker hauling 40 tons is, more than almost anyone on the road, hoping you understand their blind spots and their stopping distance — their livelihood and their conscience both ride on not hurting anyone. Meet them halfway with space, patience, and clean decisive passes, and the most intimidating vehicle on the highway turns into one of the most predictable things out there.",
+            "Oversize and overweight loads deserve extra room, and Texas Education Code §1001.1092 requires driver education to cover them. These are permitted loads wider, longer, taller, or heavier than normal limits — wind-turbine blades, manufactured homes, oil-field equipment, construction machinery. Watch for 'OVERSIZE LOAD' banners, red or orange flags on the corners, flashing amber lights, and escort (pilot) vehicles running ahead and behind. Give them a long following distance, because they stop and turn even more slowly than an ordinary truck and can shed debris or straps. Pass only where you can see far ahead and have room to get completely by — a 100-foot load can take many seconds to pass — and never cut back in until you can see the whole load in your rearview mirror. Follow any directions from escort drivers, expect the load to take up more than one lane on narrow roads, bridges, and turns, and pull to the right and slow down if an oncoming wide load needs the space."
           ],
           "keyPoints": [
             "A loaded 18-wheeler weighs up to 80,000 lbs — 20-30x your car",
+            "Oversize/overweight loads (§1001.1092): extra following distance, pass only with a long clear view, follow escort vehicles' directions",
             "Four No-Zones: ~20 ft front, up to 200 ft rear, ~2 lanes on the right, less on the left",
             "If you can't see the driver in their side mirror, they can't see you",
             "Pass on the left and pass decisively — never linger alongside a trailer",
@@ -2381,6 +4953,28 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 2,
               "why": "At least four seconds — enough to stay out of the rear No-Zone and to see around the trailer to read traffic ahead."
+            },
+            {
+              "q": "Ahead of you on a two-lane highway is a truck with an 'OVERSIZE LOAD' banner carrying a wind-turbine blade, with an escort car behind it. What's the safest approach?",
+              "options": [
+                "Pass at the first dashed yellow line, even on a short straightaway.",
+                "Keep a long following distance and pass only where you can see far ahead and get completely past the load.",
+                "Tailgate the escort car so you can pass both at once.",
+                "Flash your lights until the load pulls over."
+              ],
+              "correct": 1,
+              "why": "Oversize loads are long and slow to stop or turn. Driver education must cover them under Education Code §1001.1092: give extra room and pass only with a long, clear view ahead."
+            },
+            {
+              "q": "An oncoming escort vehicle with flashing amber lights and a 'WIDE LOAD' sign signals you to move over on a narrow road. You should:",
+              "options": [
+                "Ignore it — escorts have no authority over other drivers.",
+                "Slow down and move as far right as you safely can, stopping if necessary, until the load passes.",
+                "Speed up to get past the load before the road narrows.",
+                "Stop in the middle of your lane."
+              ],
+              "correct": 1,
+              "why": "A wide load may need part of your lane. Slowing, moving right, and stopping if needed gives it the space it needs and keeps you out of its path."
             }
           ],
           "worked": {
@@ -2443,7 +5037,7 @@ window.APEX_CURRICULUM = {
             "A": {
               "good": false,
               "title": "TX Move Over violation.",
-              "body": "TX Transportation Code §545.157: when ANY vehicle with flashing lights is on the shoulder — police, fire, EMS, tow, or TxDOT — you must either change lanes OR slow to 20 mph below the posted limit. $500 first-offense fine."
+              "body": "TX Transportation Code §545.157: when a covered vehicle with flashing lights is stopped on the shoulder — police, fire, EMS, tow, TxDOT, and others — you must either change lanes OR slow to 20 mph below the posted limit. First-offense fine: $500 to $1,250."
             },
             "B": {
               "good": true,
@@ -2459,10 +5053,10 @@ window.APEX_CURRICULUM = {
           "rule": {
             "tag": "TX TRANSP. CODE §545.157",
             "title": "Move over or slow to limit-minus-20.",
-            "body": "Applies to police, fire, EMS, tow trucks, and TxDOT vehicles with activated flashing lights — even if they're fully on the shoulder. Up to $500 fine. Up to $2000 + jail if you cause an injury.",
+            "body": "Applies to police, fire, EMS, tow trucks, TxDOT and highway work vehicles, utility, garbage, and toll-road vehicles, and (since Sept. 1, 2025) animal-control and parking-enforcement vehicles with flashing lights — even if they're fully on the shoulder. $500–$1,250 fine; $1,000–$2,000 for a repeat within 5 years; Class A misdemeanor (up to 1 year in jail) if you injure someone.",
             "stat": {
-              "num": "~$500",
-              "body": "first-offense fine. Higher if you injure someone. The law was written after dozens of TX troopers were killed on roadside stops."
+              "num": "$500+",
+              "body": "minimum first-offense fine. Far higher if you injure someone. The law was written after dozens of TX troopers were killed on roadside stops."
             }
           },
           "quiz": [
@@ -2491,10 +5085,10 @@ window.APEX_CURRICULUM = {
               "options": [
                 "$50",
                 "$200",
-                "Up to $500"
+                "$500 to $1,250"
               ],
               "correct": 2,
-              "why": "Up to $500 for a first offense, with steeper penalties if injury results."
+              "why": "§545.157(c) sets a first-offense fine of $500 to $1,250, with steeper penalties for repeats and if injury results."
             },
             {
               "q": "On a posted 65 mph highway, if you can't safely change lanes, you must slow to:",
@@ -2520,17 +5114,17 @@ window.APEX_CURRICULUM = {
               "q": "If you cause bodily injury while violating Move Over, the penalty:",
               "options": [
                 "Stays a $500 fine",
-                "Escalates to a misdemeanor with fines up to $2,000 and possible jail",
+                "Escalates to a Class A misdemeanor — up to a year in jail and a $4,000 fine",
                 "Is only a warning"
               ],
               "correct": 1,
-              "why": "Causing injury bumps it to a Class A/B misdemeanor — up to $2,000 and possible jail time."
+              "why": "Causing bodily injury makes it a Class A misdemeanor (up to a year in jail and a $4,000 fine); a repeat injury offense is a state jail felony."
             }
           ],
           "body": [
             "Picture the person on that shoulder. A trooper leaning into a stopped car's window. A tow operator hooking up a wreck. A TxDOT worker setting out cones. They are standing a few feet from a lane where traffic is moving at 65, 70, sometimes 80 miles an hour, and a car at that speed covers about 100 feet every second. If your mirror clips them, they're gone. That is the entire reason the Move Over law exists, and Texas wrote it after burying dozens of its own troopers killed on roadside stops.",
             "The rule lives in Texas Transportation Code §545.157, and it's simpler than people make it. When you approach a stationary vehicle with its lights flashing on the shoulder — police, fire, EMS, a tow truck, OR a TxDOT vehicle — you owe it ONE of two things. Either you change lanes away from it (the move-over), or, if you genuinely can't change lanes safely, you slow down to 20 mph below the posted limit. On a 65 zone that means dropping to 45. You don't get to pick 'maintain speed because they're not in my lane' — being on the shoulder is exactly the situation the law covers.",
-            "The cost of getting this wrong runs two ways. Legally, a first offense is a fine up to $500, and if you cause bodily injury it jumps to a Class A or B misdemeanor with fines up to $2,000 and possible jail time. But the real cost is the worker, because at highway speed there is no second chance — a mirror at 65 mph hits like a baseball bat. The scenario below puts you in the right lane approaching exactly this situation, and your job is to pick the move that the law and the human on the shoulder both need from you."
+            "The cost of getting this wrong runs two ways. Legally, a first offense is a fine of $500 to $1,250, a repeat within five years is $1,000 to $2,000, and if you cause bodily injury it becomes a Class A misdemeanor with up to a year in jail and a $4,000 fine. But the real cost is the worker, because at highway speed there is no second chance — a mirror at 65 mph hits like a baseball bat. The scenario below puts you in the right lane approaching exactly this situation, and your job is to pick the move that the law and the human on the shoulder both need from you."
           ]
         },
         {
@@ -2664,6 +5258,151 @@ window.APEX_CURRICULUM = {
               "2": {
                 "good": false,
                 "body": "Backwards — hands-free use IS allowed in a school zone; it's the handheld phone that's illegal. And reading a text by hand is exactly the prohibited (and dangerous) move."
+              }
+            }
+          }
+        },
+        {
+          "id": "5.6",
+          "title": "Railroad crossings — the train always wins",
+          "minutes": 25,
+          "type": "reading",
+          "body": [
+            "Of everything you share the road with, a train is the one you can never out-brake, out-steer, or out-argue. A loaded freight train can weigh 6,000 tons or more; your car weighs about two. When they meet, the ratio is roughly the same as your car running over a soda can, and you are the can. Texas has more public highway-rail grade crossings than any other state, and in 2024 it also had more crossing collisions than any other state — about 280, according to Operation Lifesaver's analysis of federal railroad data. Almost all of them were driver errors at crossings that were marked.",
+            "Know the signs before you need them. A round yellow sign with a black X and two Rs is the advance warning: a crossing is ahead, so slow down, turn the radio down, and start looking. Many crossings also have a large white X with RR painted on the pavement and a stop line. At the crossing itself is the crossbuck, a white X-shaped sign reading RAILROAD CROSSING; it means the same thing as a yield sign, with the train always holding the right-of-way. A small sign under the crossbuck showing a number (for example, 2 TRACKS) warns that a second train can come on the other track. Active crossings add flashing red lights, bells, and gates. A sign reading DO NOT STOP ON TRACKS means traffic often backs up there.",
+            "Texas law spells out when you must stop. Under Transportation Code §545.251 you must stop not closer than 15 feet and not farther than 50 feet from the nearest rail when a crossing signal warns of a train, when a gate is lowered or a flagger signals, when an approaching train sounds its horn within about 1,500 feet and is an immediate hazard, or when a train is plainly visible and close to the crossing. You stay stopped until it is safe to go. Driving around, under, or through a gate that is closed, closing, or opening is a separate offense. Where TxDOT has put a stop sign at a crossing (§545.252), you stop in the same 15-to-50-foot zone every time and go only with due care.",
+            "At a crossing with only a crossbuck and no lights or gates, the law (§545.251(c)) still requires you to yield to any train close enough to be a hazard and to slow to a speed that is reasonable for the conditions. Slow down early, look both ways down the track, and listen with the windows cracked. Freight trains do not run on fixed schedules, so a track that is quiet every afternoon can carry a train at 4:10 today. Never assume a track is abandoned unless it has an official TRACKS OUT OF SERVICE or EXEMPT sign.",
+            "Some vehicles must stop at every crossing, signals or not. School buses (§545.2535), buses carrying paying passengers (§545.253), and trucks hauling explosives or flammable liquids (§545.254) stop 15 to 50 feet from the track, look and listen both ways, and cross without changing gears. If you are behind one of these vehicles and see its hazard lights come on near the tracks, expect it to stop even when no train is in sight, and leave plenty of room. Slow, heavy equipment with low ground clearance must notify the railroad before crossing (§545.255).",
+            "Why is a train so dangerous? First, it cannot stop. A freight train going 55 mph needs a mile or more to stop, even with the emergency brakes locked — by the time the engineer sees your car, the collision is already decided. Second, it is closer and faster than it looks. Because a train is so large, your brain misjudges its speed and distance; it seems to be crawling when it is moving at highway speed. Third, a train is wider than the rails: the cars overhang the track by at least three feet on each side, so stopping right at the rail is not safe. The 15-foot minimum in the law exists for that reason.",
+            "The most common deadly mistakes are predictable. Drivers race the train to beat the gates. Drivers go around lowered gates because the train 'looks far away' or because one train just passed — and a second train hits them on the other track. Drivers inch forward in stop-and-go traffic and end up stopped on the tracks with nowhere to go. The rule that prevents the last one: never enter a crossing unless there is room for your whole vehicle on the other side, at least 15 feet past the far rail. If traffic is backed up, wait before the stop line until the space clears.",
+            "Light rail is part of the picture in Dallas, Houston, and Austin, where trains share or cross city streets. Light-rail trains are quieter than freight trains and come more often. Obey the same signals and gates, never turn across light-rail tracks against a signal, and never stop on the trackway. Pedestrians and cyclists face the same rules: cross only at marked crossings and never walk along the tracks, which is both dangerous and trespassing.",
+            "If your vehicle ever stalls or gets stuck on the tracks, do not try to restart it or push it. Get everyone out immediately, even if no train is in sight, and move away from the tracks. If a train is coming, walk or run toward the train and away from the tracks at about a 45-degree angle; when a train hits a car, the debris flies forward along the track in the direction the train is moving, so moving toward the train keeps you out of that path. Once everyone is safe, find the blue-and-white Emergency Notification System (ENS) sign posted at the crossing. Call the phone number on it and give the crossing's U.S. DOT number printed on the sign, so the railroad knows exactly which crossing is blocked and can stop or slow trains. If there is no sign, call 911.",
+            "The ENS sign is also how you report a crossing problem that is not an emergency yet: gates stuck down with no train, lights flashing for no reason, a car stalled on the tracks, or a damaged signal. Operation Lifesaver, a national nonprofit with a Texas program, teaches the simple version of everything in this chapter: see tracks, think train. Look, listen, and expect a train on any track at any time, and treat every crossing as the one place on the road where there is no second chance."
+          ],
+          "keyPoints": [
+            "Advance warning: round yellow RR sign; crossbuck = yield to trains; number sign = more than one track",
+            "Stop 15 to 50 feet from the nearest rail when lights flash, gates are down, a flagger signals, or a train is near (§545.251)",
+            "Driving around, under, or through a closed or moving gate is a separate offense",
+            "A freight train at 55 mph needs a mile or more to stop and overhangs the rails by at least 3 feet",
+            "Never stop on the tracks — enter only when there is room for your whole vehicle on the far side",
+            "School buses, passenger buses, and hazmat trucks must stop at crossings — expect it and leave room",
+            "Stalled on the tracks: get everyone out, move toward the train at a 45° angle away from the tracks",
+            "Call the number on the blue ENS sign and give the crossing's DOT number; no sign → call 911"
+          ],
+          "quiz": [
+            {
+              "q": "Under Texas Transportation Code §545.251, when the crossing lights are flashing you must stop:",
+              "options": [
+                "Right at the first rail so you can see down the track",
+                "Not closer than 15 feet and not farther than 50 feet from the nearest rail",
+                "At least 100 feet from the tracks",
+                "Only if you can actually see a train"
+              ],
+              "correct": 1,
+              "why": "The law sets a 15-to-50-foot stopping zone. Closer than 15 feet puts you inside the train's overhang; farther than 50 feet blocks your view and invites others to pass you."
+            },
+            {
+              "q": "The gates are down and the lights are flashing, but a train has just passed and the track looks clear. What should you do?",
+              "options": [
+                "Drive carefully around the gates since the train is gone",
+                "Wait until the gates go all the way up and the lights stop, then look both ways before crossing",
+                "Honk to signal the railroad to lift the gates",
+                "Cross immediately if no other cars are waiting"
+              ],
+              "correct": 1,
+              "why": "Gates often stay down because a second train is coming on another track. Going around a closed or moving gate is illegal under §545.251(d) and is how many crossing deaths happen."
+            },
+            {
+              "q": "A crossbuck sign (white X reading RAILROAD CROSSING) with no lights or gates means:",
+              "options": [
+                "The crossing is abandoned",
+                "Treat it like a yield sign: slow down, look and listen, and yield to any approaching train",
+                "Stop only if you are driving a bus",
+                "Trains must stop for cars at this crossing"
+              ],
+              "correct": 1,
+              "why": "At a passive crossing, §545.251(c) requires you to yield to any train close enough to be a hazard and to slow to a reasonable speed, stopping if needed for safety."
+            },
+            {
+              "q": "Traffic is stop-and-go and the car ahead of you has just cleared the tracks. There is not enough room for your car past the far rail. You should:",
+              "options": [
+                "Pull onto the tracks — traffic will move soon",
+                "Stop before the stop line and wait until there is room for your whole vehicle on the other side",
+                "Straddle the near rail so you're ready to go",
+                "Change lanes onto the shoulder past the crossing"
+              ],
+              "correct": 1,
+              "why": "Never enter a crossing unless you can clear it completely. A car stopped on the tracks cannot get out of the way of a train that needs a mile to stop."
+            },
+            {
+              "q": "Your car stalls on the tracks and you hear a train horn. What is the right first move?",
+              "options": [
+                "Keep trying to restart the engine",
+                "Get everyone out at once and move away from the tracks toward the train at about a 45° angle",
+                "Run away from the train along the tracks",
+                "Stay in the car with seat belts on"
+              ],
+              "correct": 1,
+              "why": "People survive by getting out. Moving toward the train and away from the tracks at an angle keeps you out of the debris path, which follows the train's direction of travel."
+            },
+            {
+              "q": "After everyone is safely away from a car stuck on the tracks, the best way to alert the railroad is to:",
+              "options": [
+                "Post a warning on social media",
+                "Call the phone number on the blue-and-white ENS sign and give the crossing's DOT number",
+                "Wave a flashlight at the next train",
+                "Wait for a police officer to arrive"
+              ],
+              "correct": 1,
+              "why": "The Emergency Notification System sign gives the railroad's emergency number and the crossing ID so dispatchers can stop trains. If there is no sign, call 911."
+            },
+            {
+              "q": "Why does a train seem slower and farther away than it really is?",
+              "options": [
+                "Trains are required to slow to 20 mph near crossings",
+                "Its large size creates an optical illusion, so its speed and distance are easy to misjudge",
+                "Train horns make it sound farther away on purpose",
+                "It doesn't — trains are exactly as fast as they look"
+              ],
+              "correct": 1,
+              "why": "Large objects appear to move more slowly than they do. That illusion leads drivers to think they can beat the train."
+            },
+            {
+              "q": "You are following a school bus that turns on its hazard lights as it approaches a railroad crossing with no train in sight. You should expect it to:",
+              "options": [
+                "Speed up to clear the tracks quickly",
+                "Stop 15 to 50 feet from the track, look and listen, then cross without shifting gears",
+                "Pull onto the shoulder to let you pass",
+                "Stop only if the crossing lights are flashing"
+              ],
+              "correct": 1,
+              "why": "Texas law (§545.2535) requires school buses to stop at crossings even with no train visible. Leave extra space so you are not caught off guard."
+            }
+          ],
+          "worked": {
+            "setup": "It's 7:40 a.m. on a two-lane road outside Temple. You're running late for school. Ahead, the crossing lights start flashing and the gates begin to come down. You're about 200 feet back and doing 45 mph. You can't see a train yet.",
+            "walkthrough": "Wrong way: you speed up to slip under the gate before it closes — 'there's no train in sight.' But the lights start at least 20 seconds before the train arrives, a train at 50 mph covers more than 1,400 feet in those 20 seconds, and the tree line hides it from you. If the gate arm lands on your roof, you are now stopped on the tracks. Right way: you brake smoothly and stop at the stop line, which is between 15 and 50 feet from the nearest rail. You wait for the train to pass, then keep waiting until the gates are fully up and the lights have stopped, because a second train may be coming on the other track. Then you look both ways and cross. The cost of doing it right was about two minutes."
+          },
+          "miniScenario": {
+            "prompt": "You're crossing a set of tracks in traffic when your engine dies and won't restart. The gates are up and you don't see a train. What do you do?",
+            "options": [
+              "Keep cranking the engine — it will probably start.",
+              "Get everyone out and away from the tracks, then call the number on the blue ENS sign and give the crossing number.",
+              "Put the car in neutral and try to push it off the tracks with your passenger."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "A train can arrive with less warning than you think and needs a mile or more to stop. Every second spent in the car is a second you could die in it. Get out first."
+              },
+              "1": {
+                "good": true,
+                "body": "Correct. People first, then the call. The ENS number reaches the railroad directly, and the crossing's DOT number tells the dispatcher exactly where you are so trains can be stopped."
+              },
+              "2": {
+                "good": false,
+                "body": "Pushing keeps you and your passenger on the tracks. A car can be replaced; you can't. Get clear of the tracks and call the ENS number."
               }
             }
           }
@@ -2834,12 +5573,12 @@ window.APEX_CURRICULUM = {
             {
               "q": "In rain, your following distance should be:",
               "options": [
-                "3 seconds (same as dry)",
-                "At least 4-5 seconds",
+                "2 seconds (the city minimum)",
+                "More than your normal 4 seconds — 5 or 6 or more",
                 "Whatever feels safe"
               ],
               "correct": 1,
-              "why": "Add 1+ seconds per bad condition. Rain alone = 4 seconds, rain at night = 5+."
+              "why": "The DPS handbook baseline is 4 seconds above 30 mph in good conditions. Add time for each bad condition: rain means 5–6 seconds or more, and rain at night more still."
             },
             {
               "q": "Why are the first few minutes of a Texas rainstorm the most slippery?",
@@ -3176,7 +5915,7 @@ window.APEX_CURRICULUM = {
           "rule": {
             "tag": "TX §545.4251",
             "title": "No texting while driving — anywhere.",
-            "body": "Statewide ban. $25–$99 first offense, $100–$200 repeat. In a school zone, ALL phone use including hands-free is banned. Provisional license holders can't use a phone at all while driving — even hands-free.",
+            "body": "Statewide ban (§545.4251). $25–$99 first offense, $100–$200 repeat. In an active school crossing zone, handheld use is banned for everyone unless stopped; hands-free is allowed for adults (§545.425). Every driver under 18 — learner or provisional — can't use a wireless device at all while driving, even hands-free (§545.424).",
             "stat": {
               "num": "~23x",
               "body": "crash risk multiplier from a 5-second text glance at 45 mph (Virginia Tech Transportation Institute)."
@@ -3194,14 +5933,14 @@ window.APEX_CURRICULUM = {
               "why": "45 mph = 66 ft/sec. 2 seconds = 132 ft."
             },
             {
-              "q": "TX provisional license holders can use a phone:",
+              "q": "A TX driver under 18 can use a phone while driving:",
               "options": [
                 "Hands-free only",
-                "Never while driving",
+                "Never while driving, except to call for help in an emergency",
                 "Only for navigation"
               ],
               "correct": 1,
-              "why": "No phone use at all for provisional license holders, even hands-free, until age 18."
+              "why": "§545.424 bans every driver under 18 — learner or provisional — from using a wireless device while driving, even hands-free, except in an emergency."
             },
             {
               "q": "A 5-second text glance multiplies crash risk by approximately:",
@@ -3234,21 +5973,165 @@ window.APEX_CURRICULUM = {
               "why": "The ping taps your brain's reward chemistry, which is exactly why 'I'll just glance' overrides your better judgment."
             },
             {
-              "q": "In an active Texas school zone, phone use is:",
+              "q": "For a 16-year-old driving through an active Texas school zone, phone use is:",
               "options": [
                 "Allowed hands-free",
-                "Completely banned, including hands-free (Sec. 545.4251)",
+                "Completely banned, including hands-free (Sec. 545.424, drivers under 18)",
                 "Allowed only under 20 mph"
               ],
               "correct": 1,
-              "why": "Sec. 545.4251 bans ALL phone use, hands-free included, while driving through an active school zone."
+              "why": "For adults, Sec. 545.425 bans handheld use in an active school crossing zone but allows hands-free. A driver under 18 can't use a wireless device at all while driving, hands-free included (Sec. 545.424)."
             }
           ],
           "body": [
             "Distraction isn't a willpower problem - it's a wiring problem. Your brain physically cannot pay full attention to driving and to a phone at the same time; it just switches back and forth between them, leaving gaps where neither task is getting your real attention. Worse, a notification triggers a small dopamine hit, the same chemical reward that makes slot machines and social feeds so sticky. That ping literally pulls at your brain's reward system, which is why 'I'll just glance at it' feels almost impossible to resist even when you know better.",
             "The cost shows up in two ways, and people only think about one of them. The obvious one is the eyes-off-road time - the seconds you're literally not looking. The hidden one is cognitive distraction: even with your eyes up and a hands-free call going, part of your mind is on the conversation, your reaction time stretches, and you develop 'inattention blindness' where you look right at a hazard and never register it. Hands-free is legal in many situations, but legal is not the same as safe.",
-            "Texas backs this up with real law, and it's stricter for you than for adults. Transportation Code Sec. 545.4251 bans reading, writing, or sending an electronic message while driving statewide. In any active school zone, ALL phone use - including hands-free - is banned. And if you hold a provisional license or a learner permit (which means basically every teen), Texas prohibits you from using a wireless device at all while driving, even hands-free, until you turn 18. The simplest legal and safe answer for a teen is the same: phone away, every time."
+            "Texas backs this up with real law, and it's stricter for you than for adults. Transportation Code Sec. 545.4251 bans reading, writing, or sending an electronic message while driving statewide. In an active school crossing zone, Sec. 545.425 bans handheld phone use for every driver unless the car is stopped. And if you are under 18 — whatever license you hold — Sec. 545.424 prohibits you from using a wireless device at all while driving, even hands-free, except in an emergency. The simplest legal and safe answer for a teen is the same: phone away, every time."
           ]
+        },
+        {
+          "id": "6.6",
+          "title": "Work zones — signs, flaggers, and the price of a mistake",
+          "minutes": 25,
+          "type": "reading",
+          "body": [
+            "A work zone is a hazardous environment that changes from day to day. The lanes you drove last week may be shifted, narrowed, or closed today; concrete barriers sit inches from your mirror; trucks and equipment enter and leave traffic; and people are working on foot a few feet from cars moving at highway speed. Texas has a lot of them. In 2025, TxDOT counted more than 28,000 crashes in Texas work zones, and 203 people died — seven of them roadside workers. Most of the people killed in work-zone crashes are drivers and their passengers, and the most common crash is a rear-end collision: someone following too closely, looking at a phone, or going too fast to stop when traffic slowed.",
+            "Texas law defines a construction or maintenance work zone (Transportation Code §472.022) as a part of a highway or street where construction or maintenance is going on and that is marked by signs showing it is a work zone, showing where it begins and ends, and stating FINES DOUBLE WHEN WORKERS PRESENT. Learn to recognize the zone before you are in it. Work-zone warning signs are orange diamonds with black lettering or symbols: ROAD WORK AHEAD, RIGHT LANE CLOSED AHEAD, LANE ENDS MERGE LEFT, a symbol of a worker with a shovel, BE PREPARED TO STOP, and FLAGGER AHEAD. The END ROAD WORK sign tells you the zone is over.",
+            "Inside the zone, other devices guide you. Orange cones, drums, barricades, and tall vertical panels mark the edge of the open lane — they are not suggestions, and driving around a barricade is an offense under §472.022. A large flashing arrow board on a trailer or truck tells you which way to merge; a horizontal bar or flashing corners with no arrow means caution. Portable electronic message signs warn of delays, closures, and new traffic patterns. A white rectangular sign with a speed limit is a regulatory sign: a reduced work-zone speed limit is the law, not a recommendation, whether or not you can see anyone working.",
+            "Flaggers are workers who direct traffic by hand, usually where one lane carries both directions in turn. A flagger wears a high-visibility orange, yellow, or lime vest, and often a hard hat, and holds a STOP/SLOW paddle or a red flag. When the STOP side of the paddle faces you, stop at the flagger's stopping point and stay stopped until the paddle turns to SLOW. SLOW means proceed slowly and watch for workers and equipment. If the flagger uses a flag, a flag held straight out across your lane means stop, and a flag waved slowly downward means slow down and proceed. Some zones use a pilot car with a FOLLOW ME sign; stay behind it and do not pass. Under Texas law a flagger is a warning device, so disobeying one is an offense just like ignoring a sign.",
+            "Driving safely through a work zone comes down to a handful of habits. Slow down to the posted work-zone speed before you reach the first cones. Put the phone away entirely; a work zone is the worst possible place to look down. Increase your following distance — at least four seconds — because traffic in a work zone can stop suddenly, and the car ahead may brake for a lane shift you can't see. Stay in your lane, don't change lanes inside the zone unless the signs direct you to, and merge as soon as signs tell you a lane is closing, or take turns at the merge point when signs say to use both lanes. Watch for workers, flaggers, and equipment entering the roadway, and expect the unexpected: loose gravel, uneven pavement, and lane edge drop-offs.",
+            "Plan ahead so you don't feel rushed. Before a trip, check DriveTexas.org or a navigation app for closures, leave a few extra minutes, or choose another route. Night work zones deserve extra care: lighting is uneven, glare from work lights can blind you briefly, and fatigue makes it easier to miss a lane shift. If you are tempted to speed up once traffic loosens inside the zone, remember that the speed limit and the doubled fines apply all the way to the END ROAD WORK sign.",
+            "Texas puts real penalties on work-zone violations. Under Transportation Code §542.404, when a traffic offense is committed in a construction or maintenance work zone while workers are present, both the minimum and the maximum fine are doubled, as long as the citation states that workers were present. For speeding, the doubled fine applies when the zone is marked with a sign showing the speed limit. A ticket for following too closely, an unsafe lane change, or ignoring a flagger costs twice as much. Disobeying a warning sign or flagger, or driving around a barricade, is its own offense (§472.022) with a fine of up to $200, or up to $400 when workers are present; driving around a barricade set up because water is over the road is a Class B misdemeanor.",
+            "The Move Over / Slow Down law (§545.157) also applies in and around work zones. When you approach a TxDOT vehicle or a highway construction or maintenance vehicle with its warning lights on and no cones or barrier between it and your lane, you must move out of the lane next to it, or slow to 20 mph below the posted limit (5 mph when the limit is under 25). A first offense carries a fine of $500 to $1,250, and causing bodily injury makes it a Class A misdemeanor.",
+            "The biggest price is not the fine. Speeding, distraction, or impairment in a work zone can lead to criminal charges, a civil lawsuit, higher insurance rates for years, and most of all, injuries and deaths that cannot be undone — including your own and your passengers'. The bodily injury, death, and property damage caused by work-zone crashes are exactly why Texas now requires every driver education course to teach this topic. Orange means slow down, put the phone away, leave space, and follow every sign and flagger until you pass END ROAD WORK."
+          ],
+          "keyPoints": [
+            "2025: 28,000+ work-zone crashes and 203 deaths in Texas — most of those killed were drivers and passengers",
+            "Orange diamond signs warn (ROAD WORK AHEAD, FLAGGER AHEAD); a white speed-limit sign in the zone is the law",
+            "Flagger: STOP paddle = stop; SLOW = proceed slowly; flag straight out = stop; flag waved down = slow",
+            "Habits: slow down early, phone away, at least 4 seconds following distance, no lane changes, watch for workers",
+            "Fines double for traffic offenses in a work zone when workers are present (§542.404)",
+            "Ignoring a sign or flagger or driving around a barricade is an offense (§472.022): up to $400 with workers present",
+            "Move Over applies to TxDOT and construction vehicles with lights on: $500–$1,250 first offense",
+            "The zone and its rules last until the END ROAD WORK sign"
+          ],
+          "quiz": [
+            {
+              "q": "Under Transportation Code §542.404, when are traffic fines doubled in a construction or maintenance work zone?",
+              "options": [
+                "Any time cones are on the road",
+                "When workers are present and the citation states that workers were present",
+                "Only at night",
+                "Only if you cause a crash"
+              ],
+              "correct": 1,
+              "why": "The doubled minimum and maximum fines apply when workers are present and the citation says so. For speeding, the zone must also be marked with a speed-limit sign."
+            },
+            {
+              "q": "A flagger is holding a paddle with the STOP side facing you. What do you do?",
+              "options": [
+                "Slow down and continue carefully",
+                "Stop at the stopping point and wait until the paddle is turned to SLOW",
+                "Go around the flagger on the shoulder",
+                "Honk so the flagger knows you're waiting"
+              ],
+              "correct": 1,
+              "why": "STOP means stop and stay stopped. Under Texas law a flagger counts as a warning device, so disobeying one is an offense."
+            },
+            {
+              "q": "A flagger holds a red flag straight out horizontally across your lane. This means:",
+              "options": [
+                "Speed up and clear the zone",
+                "Stop",
+                "Change lanes to the left",
+                "Proceed at normal speed"
+              ],
+              "correct": 1,
+              "why": "A flag extended across the lane means stop. A flag waved slowly downward means slow down and proceed."
+            },
+            {
+              "q": "What is the most common type of crash in Texas work zones?",
+              "options": [
+                "Head-on collisions",
+                "Rear-end collisions",
+                "Rollovers",
+                "Collisions with trains"
+              ],
+              "correct": 1,
+              "why": "TxDOT reports that rear-end crashes are the most common. Extra following distance and full attention prevent them."
+            },
+            {
+              "q": "You see a white rectangular sign reading SPEED LIMIT 55 inside a work zone where the normal limit is 70. No workers are visible right now. What applies?",
+              "options": [
+                "70 mph, because no one is working",
+                "55 mph — a regulatory work-zone speed limit is the law whether or not you see workers",
+                "Any safe speed you choose",
+                "60 mph, splitting the difference"
+              ],
+              "correct": 1,
+              "why": "A white regulatory sign sets the legal limit. The doubled fine depends on workers being present, but the lower limit applies either way."
+            },
+            {
+              "q": "Which habit does the most to prevent a crash in a work zone?",
+              "options": [
+                "Changing lanes often to find the fastest one",
+                "Following closely so other drivers can't cut in",
+                "Slowing down early, putting the phone away, and leaving at least four seconds of following distance",
+                "Using cruise control to keep a steady speed"
+              ],
+              "correct": 2,
+              "why": "Work-zone traffic stops suddenly and lanes shift. Lower speed, full attention, and space give you time to react."
+            },
+            {
+              "q": "Driving around a barricade in a work zone while workers are present can bring a fine of up to:",
+              "options": [
+                "$50",
+                "$100",
+                "$400",
+                "Nothing — barricades are advisory"
+              ],
+              "correct": 2,
+              "why": "Under §472.022, disobeying a warning sign or flagger, or driving around a barricade, is an offense with a fine of up to $200, or up to $400 when workers are present."
+            },
+            {
+              "q": "On a 70-mph highway you approach a TxDOT truck with flashing lights parked on the shoulder, with no cones between it and your lane. You can't change lanes safely. You must slow to no more than:",
+              "options": [
+                "65 mph",
+                "60 mph",
+                "50 mph",
+                "25 mph"
+              ],
+              "correct": 2,
+              "why": "Under §545.157 you must move out of the lane next to the vehicle or slow to 20 mph below the posted limit: 70 − 20 = 50 mph."
+            }
+          ],
+          "worked": {
+            "setup": "You're on I-35 near Waco at 70 mph. You pass ROAD WORK AHEAD, then a sign reading RIGHT LANE CLOSED 1 MILE and a white SPEED LIMIT 60 sign with FINES DOUBLE WHEN WORKERS PRESENT. Traffic is moving, and you can see a crew and a dump truck ahead behind the cones.",
+            "walkthrough": "Wrong way: you hold 70 in the right lane to pass a few cars, then squeeze into the left lane at the last cone while checking a text. The car ahead brakes for the lane shift, and you rear-end it — the most common work-zone crash. You also face a speeding ticket with a doubled fine, because workers are present and the zone is signed. Right way: you slow to 60 as soon as you see the limit sign, put the phone face-down, signal and merge left when it's safe or when the signs direct you to, and open up a gap of at least four seconds. You watch for the dump truck entering the lane and for workers near the cones. Past END ROAD WORK, you return to the normal limit. You lost maybe 30 seconds."
+          },
+          "miniScenario": {
+            "prompt": "In a one-lane work zone on a rural highway, a flagger turns the paddle from STOP to SLOW. A pilot car with a FOLLOW ME sign pulls out ahead of the line. The pilot car is going 20 mph. What do you do?",
+            "options": [
+              "Pass the pilot car when you have a clear view ahead.",
+              "Follow the pilot car at a safe distance, at its speed, until it leads you out of the zone.",
+              "Wait for the pilot car to get far ahead, then speed up to catch up."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "The pilot car is guiding traffic through a single open lane, often past workers and oncoming equipment you can't see. Passing it defeats the whole system and violates the zone's traffic control."
+              },
+              "1": {
+                "good": true,
+                "body": "Correct. The pilot car sets the safe path and speed through the zone. Follow it, keep a safe gap, and watch for workers until you're out of the zone."
+              },
+              "2": {
+                "good": false,
+                "body": "Falling far behind and then speeding up breaks up the line and invites a crash with workers or equipment. Stay with the pilot car at its pace."
+              }
+            }
+          }
         },
         {
           "id": "6.5",
@@ -3645,18 +6528,18 @@ window.APEX_CURRICULUM = {
             "B": {
               "good": true,
               "title": "You understand implied consent.",
-              "body": "TX Transportation Code §724: getting a driver license = consenting to BAC testing if a peace officer arrests you for DWI. Refuse and your license is automatically suspended for 180 days (Administrative License Revocation), regardless of the criminal case outcome."
+              "body": "TX Transportation Code §724.011: driving a motor vehicle in a public place in Texas = consenting to breath or blood testing if a peace officer arrests you for DWI. Refuse and your license is automatically suspended for 180 days (Administrative License Revocation), regardless of the criminal case outcome."
             },
             "C": {
               "good": false,
               "title": "It's severe.",
-              "body": "180 days of automatic suspension is more than the 60–90 days most first-offense convictions get. Refusing makes it WORSE on average."
+              "body": "A first refusal brings a 180-day automatic suspension — twice the 90-day suspension for failing the test — and the DWI case can still go forward. Refusing makes it WORSE, not better."
             }
           },
           "rule": {
             "tag": "TX §724",
-            "title": "License = consent.",
-            "body": "Holding a Texas driver license means you have already consented to chemical testing if arrested for DWI. Refusal triggers Administrative License Revocation (ALR): 180 days suspended for a first refusal, 2 years for a second. The criminal case proceeds on other evidence.",
+            "title": "Driving = consent.",
+            "body": "Anyone who drives in Texas — licensed or not, Texan or visitor — has already consented to chemical testing if arrested for DWI (§724.011). Refusal triggers Administrative License Revocation (ALR): 180 days suspended for a first refusal, 2 years for a second. The criminal case proceeds on other evidence.",
             "stat": {
               "num": "180 DAYS",
               "body": "first-refusal automatic suspension. Second refusal: 2 years."
@@ -3667,11 +6550,11 @@ window.APEX_CURRICULUM = {
               "q": "Texas implied consent law (§724.011) means:",
               "options": [
                 "You can always legally refuse a test",
-                "Holding a TX license = consent to BAC testing if you're arrested for DWI",
+                "Driving in Texas = consent to breath or blood testing if you're arrested for DWI",
                 "It only applies to commercial drivers"
               ],
               "correct": 1,
-              "why": "§724.011: getting a Texas license is consent to chemical testing upon a DWI arrest."
+              "why": "§724.011: a person arrested for DWI after operating a motor vehicle in a public place is deemed to have consented to breath or blood testing. It applies to every driver, licensed or not."
             },
             {
               "q": "First-refusal license suspension under ALR is:",
@@ -3707,25 +6590,25 @@ window.APEX_CURRICULUM = {
               "q": "Why is refusing often WORSE than the typical first-offense conviction penalty?",
               "options": [
                 "It isn't — refusal is always lighter",
-                "180 days is longer than the 60-90 days many first convictions get, and you can still be convicted",
+                "180 days is twice the 90-day suspension for failing the test, and you can still be convicted",
                 "Refusal erases the criminal case"
               ],
               "correct": 1,
-              "why": "The 180-day ALR suspension can exceed a first-conviction suspension, and the criminal case proceeds anyway."
+              "why": "Under §724.035 a first refusal brings a 180-day ALR suspension, versus 90 days for failing the test, and the criminal case proceeds anyway."
             },
             {
               "q": "Implied consent was triggered the moment you:",
               "options": [
                 "Were pulled over",
-                "Accepted a Texas driver license",
+                "Drove a motor vehicle in a public place in Texas",
                 "Refused the test"
               ],
               "correct": 1,
-              "why": "Consent is built into holding the license itself — not into the individual traffic stop."
+              "why": "Consent comes from driving in Texas, not from the license card or the traffic stop. It applies to unlicensed and out-of-state drivers too."
             }
           ],
           "body": [
-            "Before you decide what to do at this stop, you need to understand a deal you already agreed to. The moment you accepted a Texas driver license, you signed up for something called implied consent under Transportation Code §724.011: by driving on Texas roads, you have already consented to give a breath or blood sample if a peace officer arrests you for DWI. You didn't sign a separate form for it — the license itself is the agreement.",
+            "Before you decide what to do at this stop, you need to understand a deal you already agreed to. It's called implied consent, under Transportation Code §724.011: by driving a motor vehicle in a public place in Texas, you have already consented to give a breath or blood sample if a peace officer arrests you for DWI. It doesn't depend on your license — it applies to every driver, including unlicensed drivers and visitors from other states. You didn't sign a separate form for it; getting behind the wheel is the agreement.",
             "Here's the part that trips up almost everyone, and it's why this scenario matters. People assume refusing the test is a clever move — no test, no evidence, no case. But Texas built a separate punishment specifically for refusing, called Administrative License Revocation (ALR) under §724.035. Refusal triggers an automatic civil license suspension that runs on its own track, completely separate from the criminal DWI case, and it kicks in whether or not you're ever convicted of anything.",
             "So a refusal doesn't make the problem disappear — it adds a second one. The criminal DWI case can still proceed on everything else: the officer's observations, your driving, field sobriety tests, and witnesses. On top of that, you now also eat the automatic ALR suspension for refusing. You can lose your license for refusing AND get convicted anyway. Keep that math in mind as you read the stop below.",
             "You're pulled over. Officer suspects DWI and asks for a breath test. You refuse, thinking that protects you. What happens?"
@@ -3786,7 +6669,7 @@ window.APEX_CURRICULUM = {
               "q": "TX implied consent =",
               "options": [
                 "Right to refuse always",
-                "License = pre-consent to BAC testing",
+                "Driving in TX = pre-consent to BAC testing",
                 "Only for repeat offenders"
               ],
               "correct": 1
@@ -3960,15 +6843,22 @@ window.APEX_CURRICULUM = {
           "minutes": 35,
           "type": "reading",
           "body": [
-            "Vehicle registration: required annually. Window sticker. Cost varies by county and weight, typically $50–$80. Buy or renew at the county tax office or online via TxDMV.",
-            "Vehicle inspection: TX phased out the safety inspection in 2025 for most vehicles. Emissions inspections are still required in 17 counties (DFW, Houston, Austin, El Paso). Done at any state-licensed inspection station.",
-            "Title transfer: when you buy/sell a car, the title must transfer at the county tax office within 30 days of sale. Both parties sign. Buyer pays sales tax (6.25% of purchase price, with a presumptive minimum so you can't buy your friend's $5k car for \"$1\"). Penalty for late transfer: $25/month, capped at $250."
+            "Every car on a Texas road carries three pieces of paperwork: a title, which proves who owns it; a registration, which lets it legally use public roads; and proof of liability insurance. As a new driver you'll probably not handle all three yourself yet, but the day you buy your first car you will — and the mistakes people make here cost real money.",
+            "Registration: every vehicle must be registered with the Texas Department of Motor Vehicles (TxDMV) and renewed every year. You renew online at TxDMV.gov, by mail, or in person at your county tax assessor-collector's office, and you get a registration sticker for the inside of the windshield. The base fee for a passenger car or light truck is $50.75, plus county fees that vary, so most people pay somewhere around $70 to $90. You need proof of current liability insurance to register, and the registration receipt should stay in the car.",
+            "Inspections changed in 2025. Under House Bill 3297, Texas ended the annual safety inspection for most non-commercial vehicles on January 1, 2025. In its place, owners pay a $7.50 inspection program replacement fee with each registration (new vehicles pay $16.75 with their first two-year registration). Commercial vehicles still need a safety inspection.",
+            "Emissions testing did not end. In 18 counties — Bexar (added November 1, 2026), Brazoria, Collin, Dallas, Denton, El Paso, Ellis, Fort Bend, Galveston, Harris, Johnson, Kaufman, Montgomery, Parker, Rockwall, Tarrant, Travis, and Williamson — gasoline vehicles from 2 through 24 years old must pass an emissions test at a licensed inspection station before they can be registered. Under Texas's 'Two Steps, One Sticker' system, you pass the inspection first and then renew your registration; the registration sticker is the only sticker on your windshield.",
+            "Title transfer when you buy a car: the buyer has 30 days from the sale date to title the vehicle in their name at the county tax office. Bring the title signed over by the seller, Form 130-U (Application for Texas Title and/or Registration) signed by both buyer and seller, proof of insurance, and an ID. Late transfers carry a penalty that starts at $25 and grows by $25 for every additional 30 days, up to $250.",
+            "Sales tax is 6.25% of the price. For a used car bought from a private seller, Texas charges tax on whichever is higher: the price you actually paid, or 80% of the vehicle's 'standard presumptive value' (a book value TxDMV publishes). That's why you can't dodge the tax by writing '$1' on the paperwork for your friend's $5,000 car. If you really paid less than the presumptive value, you can get a certified appraisal.",
+            "If you sell a car: in Texas the license plates normally stay with the vehicle. Before handing over the keys, file a Vehicle Transfer Notification with TxDMV (online or Form VTR-346) within 30 days. That record shows you no longer own the car, so tolls, parking tickets, or crimes involving it after the sale aren't pinned on you. Take your registration receipt and toll tag with you, and never sign over a title without being paid in full.",
+            "A buyer's checklist before money changes hands: compare the vehicle identification number (VIN) on the title with the one on the dashboard and door frame; make sure the seller's name matches the title; check that there's no lien listed, or that the lender has released it; and look up the car's history and any open safety recalls. A flood-damaged, salvage, or stolen car can look perfect in a parking lot."
           ],
           "keyPoints": [
-            "Register annually — county tax office or TxDMV online",
-            "Safety inspection phased out 2025; emissions still required in 17 counties",
-            "Title must transfer within 30 days of sale",
-            "6.25% sales tax on purchase, with presumptive minimum"
+            "Register every year — TxDMV.gov, by mail, or the county tax office; insurance required; base fee $50.75 plus county fees",
+            "Annual safety inspections ended Jan 1, 2025 (HB 3297); a $7.50 replacement fee is paid with registration",
+            "Emissions tests still required in 18 counties (Bexar joined Nov. 1, 2026) — pass first, then register ('Two Steps, One Sticker')",
+            "Buyer must title the car within 30 days: signed title + Form 130-U + insurance; late penalty $25 rising to $250",
+            "6.25% sales tax on the higher of price paid or 80% of standard presumptive value",
+            "Seller: plates usually stay with the car; file a Vehicle Transfer Notification within 30 days"
           ],
           "quiz": [
             {
@@ -3979,7 +6869,7 @@ window.APEX_CURRICULUM = {
                 "Every 2 years"
               ],
               "correct": 1,
-              "why": "Annual."
+              "why": "Texas registration is renewed every year, online, by mail, or at the county tax office, and you need proof of insurance to do it."
             },
             {
               "q": "After buying a used car, you must transfer the title within:",
@@ -3989,7 +6879,7 @@ window.APEX_CURRICULUM = {
                 "90 days"
               ],
               "correct": 1,
-              "why": "30 days; $25/month penalty capped at $250."
+              "why": "The buyer has 30 days. After that, the penalty starts at $25 and grows by $25 for each additional 30 days, up to $250."
             },
             {
               "q": "TX sales tax rate on a vehicle purchase:",
@@ -3999,7 +6889,40 @@ window.APEX_CURRICULUM = {
                 "8.25%"
               ],
               "correct": 1,
-              "why": "6.25% with a presumptive minimum to prevent fake low-price sales."
+              "why": "6.25%. On a private-party used car, it's charged on the higher of the price paid or 80% of the standard presumptive value, which blocks fake low-price sales."
+            },
+            {
+              "q": "You live in Lubbock County. What happened to your car's annual inspection in 2025?",
+              "options": [
+                "Nothing — every car still needs a yearly safety inspection",
+                "The safety inspection ended; you pay a $7.50 replacement fee when you register",
+                "You now need an emissions test instead",
+                "Inspections moved to every two years"
+              ],
+              "correct": 1,
+              "why": "HB 3297 ended the annual safety inspection for most non-commercial vehicles on January 1, 2025, replacing it with a $7.50 fee at registration. Lubbock isn't one of the 18 emissions counties, so no test is needed."
+            },
+            {
+              "q": "You live in Harris County and your registration is due. What's the correct order?",
+              "options": [
+                "Renew the registration, then get an emissions test within a year",
+                "Pass the emissions inspection first, then renew your registration",
+                "Skip the test — inspections ended in 2025",
+                "Get a safety inspection only"
+              ],
+              "correct": 1,
+              "why": "Harris is one of the 18 emissions counties. Under 'Two Steps, One Sticker,' the car must pass its emissions test before the registration can be renewed."
+            },
+            {
+              "q": "You sell your old car to a stranger. What protects you if the buyer racks up toll bills before titling it?",
+              "options": [
+                "Taking the license plates off and keeping them",
+                "Filing a Vehicle Transfer Notification with TxDMV within 30 days",
+                "Keeping a copy of the buyer's text messages",
+                "Nothing — you're responsible until the buyer titles it"
+              ],
+              "correct": 1,
+              "why": "The Vehicle Transfer Notification (online or Form VTR-346) records the sale date, so later tolls, tickets, or crimes aren't charged to you. In Texas, plates normally stay with the car."
             }
           ]
         },
@@ -4144,9 +7067,10 @@ window.APEX_CURRICULUM = {
           "minutes": 15,
           "type": "reading",
           "body": [
-            "Texas Transportation Code §501.145 gives you 30 days from the date of sale to transfer the title into your name. Miss that window and you start accruing a $25 penalty plus another $25 every month, capped at $250. More importantly, the seller can still legally rack up tickets, tolls, and even crash liability against the old title until you transfer it. Always do the transfer at the county tax office — not \"I'll mail it in later.\" Bring the signed title, a bill of sale, proof of insurance in your name, and the odometer disclosure (federally required for any car under 20 years old). The odometer disclosure isn't a formality: rolling back an odometer is a federal felony under 49 USC §32703, and the buyer's remedy includes triple damages.",
-            "Before you sign anything, do three checks. First, run the VIN — the 17-character number on the dash and door jamb — through the National Motor Vehicle Title Information System (vehiclehistory.gov) or CarFax/AutoCheck. You're looking for salvage titles, flood titles, odometer rollback flags, and undisclosed wrecks. Second, get an independent mechanic to inspect the car before purchase — $100–$150 at any shop, and it pays for itself the first time it catches a $4,000 transmission issue. Third, check the seller. A private seller has to hand you a signed title in their name. If the title is in someone else's name (\"my cousin owns it but I'm selling it for him\"), walk away — that's called a curbstone sale, it's illegal in TX, and you'll likely end up with a car you can't register.",
-            "The TX Lemon Law (Texas Occupations Code Chapter 2301) covers NEW vehicles, not used ones, and only for defects that substantially impair use, value, or safety. The thresholds: four repair attempts for the same defect in the first 24 months/24,000 miles, OR two attempts for a serious safety defect, OR 30 days out of service for repair. For used cars, you have weaker protection — Texas does not impose an implied warranty of merchantability on most private used-car sales, and dealers are allowed to sell \"as-is\" if they post the federal Buyers Guide window sticker. \"Buy here, pay here\" lots are where teens get crushed: interest rates of 20–29% APR, GPS kill switches that disable the car if you're a day late, and arbitration clauses that strip your right to sue. Read the contract. If it has the words \"GPS disabling device,\" that's a \"no.\" If you can't get financing through a credit union or a bank, the car isn't the right car for you yet — not because dealers say it isn't, because the math says it isn't."
+            "Texas Transportation Code §501.145 gives you 30 days from the date of sale to transfer the title into your name. Miss that window and you start accruing a $25 penalty plus another $25 every month, capped at $250. More importantly, until you transfer it, the state's records still show the seller as the owner, you can't register the car in your name, and tolls and tickets can end up in a dispute between you. Always do the transfer at the county tax office — not \"I'll mail it in later.\" Bring the signed title, Form 130-U (Application for Texas Title and/or Registration) signed by you and the seller, a bill of sale, proof of insurance in your name, and the odometer disclosure (federally required for any car under 20 years old). The odometer disclosure isn't a formality: rolling back an odometer is a federal felony under 49 USC §32703, and the buyer's remedy includes triple damages.",
+            "Before you sign anything, do three checks. First, run the VIN — the 17-character number on the dash and door jamb — through the National Motor Vehicle Title Information System (vehiclehistory.gov) or CarFax/AutoCheck. You're looking for salvage titles, flood titles, odometer rollback flags, and undisclosed wrecks. Second, get an independent mechanic to inspect the car before purchase — $100–$150 at any shop, and it pays for itself the first time it catches a $4,000 transmission issue. Third, check the seller. A private seller has to hand you a signed title in their name. If the title is in someone else's name (\"my cousin owns it but I'm selling it for him\"), walk away — passing along a title that was never put in the seller's name is called title jumping, it's a classic sign of a 'curbstoner' (an unlicensed dealer posing as a private seller), and you'll likely end up with a car you can't register.",
+            "The TX Lemon Law (Texas Occupations Code Chapter 2301) covers NEW vehicles, not used ones, and only for defects that substantially impair use, value, or safety. The thresholds: four repair attempts for the same defect in the first 24 months/24,000 miles, OR two attempts for a serious safety defect, OR 30 days out of service for repair. For used cars, you have weaker protection — Texas does not impose an implied warranty of merchantability on most private used-car sales, and dealers are allowed to sell \"as-is\" if they post the federal Buyers Guide window sticker. \"Buy here, pay here\" lots are where teens get crushed: interest rates of 20–29% APR, GPS kill switches that disable the car if you're a day late, and arbitration clauses that strip your right to sue. Read the contract. If it has the words \"GPS disabling device,\" that's a \"no.\" If you can't get financing through a credit union or a bank, the car isn't the right car for you yet — not because dealers say it isn't, because the math says it isn't.",
+            "Here's that math. Borrow $12,000 for 60 months at 7% APR from a credit union and your payment is about $238 a month; you repay about $14,257 in total, so the loan costs about $2,257. Borrow the same $12,000 for 60 months at 24% APR at a buy-here-pay-here lot and the payment jumps to about $345 a month, and you repay about $20,713 — roughly $8,700 in interest, more than two-thirds of the car's price. Before you sign, look at the total of payments on the contract, not just the monthly number, and remember insurance, registration, fuel, and maintenance come on top."
           ],
           "keyPoints": [
             "Title transfer within 30 days of purchase (TX Transp. Code §501.145) — fines and liability stack if you miss it",
@@ -4187,7 +7111,40 @@ window.APEX_CURRICULUM = {
                 "The car has aftermarket wheels."
               ],
               "correct": 2,
-              "why": "A title in a different name is the signature of a curbstone sale — illegal in TX, and you'll likely be unable to register the car. The other items can be normal in a private sale; a mismatched title cannot."
+              "why": "A title in someone else's name points to title jumping or a curbstoner, and you'll likely be unable to register the car. The other items can be normal in a private sale; a mismatched title cannot."
+            },
+            {
+              "q": "You borrow $12,000 for 60 months. About how much more do you repay in total at 24% APR than at 7% APR?",
+              "options": [
+                "About $500",
+                "About $1,500",
+                "About $6,500",
+                "No difference — the monthly payment is what matters"
+              ],
+              "correct": 2,
+              "why": "At 7% you repay about $14,257; at 24% about $20,713 — roughly $6,500 more for the same car. Always compare the total of payments, not just the monthly amount."
+            },
+            {
+              "q": "Which form do the buyer and seller sign to apply for a Texas title in the buyer's name?",
+              "options": [
+                "Form 130-U, Application for Texas Title and/or Registration",
+                "Form DL-14A",
+                "Form VTR-216",
+                "Form DE-964"
+              ],
+              "correct": 0,
+              "why": "Form 130-U is the title application. You bring it, the signed title, and proof of insurance to the county tax office within 30 days of the sale."
+            },
+            {
+              "q": "Before buying a used car, the best way to check for a salvage title, flood damage, or odometer rollback is to:",
+              "options": [
+                "Trust the seller's description",
+                "Run the VIN through a vehicle history service and have an independent mechanic inspect the car",
+                "Check that the paint is shiny",
+                "Ask for the car's original window sticker"
+              ],
+              "correct": 1,
+              "why": "A VIN check (for example through the National Motor Vehicle Title Information System) reveals branded titles and odometer problems, and an independent inspection catches mechanical issues the seller may not mention."
             }
           ]
         },
@@ -4286,23 +7243,23 @@ window.APEX_CURRICULUM = {
           "type": "reading",
           "body": [
             "Most of traffic law is just one idea dressed up in a thousand outfits: be predictable. Every rule below exists so that the strangers around you can guess what you're about to do. When you signal, when you light your headlights, when you hold the speed everyone expects on that road, you're sending the other drivers a message they can act on. Break the pattern and people guess wrong, and wrong guesses at 60 mph are how crashes happen.",
-            "Start with speed. Texas has default 'prima facie' limits that apply even when no sign is posted: 30 mph on a residential street, 70 mph on most highways, and 75 (occasionally up to 85 on a few designated rural tollways) on rural interstates. A posted sign always overrides the default — if the sign says 45, the limit is 45 no matter what the road looks like. And a missing sign never means 'no limit'; it means the statutory default kicks in.",
+            "Start with speed. Texas has default 'prima facie' limits that apply even when no sign is posted: 30 mph in an urban district (including residential streets), and 70 mph on numbered highways outside urban districts — rural interstates and farm-to-market roads included (§545.352). Many rural interstates are posted higher after a state study, and the highest posted limit anywhere in Texas is 85 mph. A posted sign always overrides the default — if the sign says 45, the limit is 45 no matter what the road looks like. And a missing sign never means 'no limit'; it means the statutory default kicks in.",
             "Here's the part new drivers underestimate: speed isn't only about the ticket. Going roughly 10+ over the posted limit is where many Texas prosecutors start treating it as reckless rather than a simple infraction, especially in a school or construction zone. But the real cost is physics — your stopping distance grows with the square of your speed, so going from 30 to 40 doesn't add a third more stopping distance, it nearly doubles it. The number on the sign is a safety ceiling, not a target.",
             "Headlights are a visibility rule, and the law is specific. In Texas you must run your headlights from 30 minutes after sunset until 30 minutes before sunrise. That twilight buffer matters — the half hour after the sun drops is when your eyes are adjusting and you're hardest to see. So 'it's not dark yet' is not a defense; the clock, not the brightness, decides.",
             "The headlight rule has a second trigger that has nothing to do with time of day: any time visibility drops below 1,000 feet, lights are required. That covers heavy rain, fog, dust storms, and smoke. Rain by itself doesn't automatically demand headlights, but rain heavy enough to cut your sight line does — and turning them on also makes YOU visible, which is the bigger point. Daytime running lights are not the same as headlights, and they don't light up your taillights.",
             "Turn signals are the cheapest safety device in the car, and Texas requires them for every turn and every lane change — no exceptions for 'I'm only moving over one lane.' The signal must come on at least 100 feet before the maneuver on a residential street, and you need more lead time at highway speed because cars are covering ground faster. Signaling as you're already turning is almost useless; the whole point is to warn people BEFORE you move.",
             "Seat belts in Texas are not an 'adults' choice, kids buckle up' rule — they're required for every occupant, in every seat, front and back. If anyone under 17 in your car is unbelted, YOU the driver get the ticket, even if they're in the back seat. Passengers 17 and over are legally responsible for themselves, but you're the one who has to insist, because in a crash an unbelted back-seat passenger becomes a projectile that can kill the people up front.",
             "Right-of-way rules are really just tie-breakers for who goes first so two cars don't try to occupy the same space. At a four-way stop, first to arrive goes first; if you arrive together, the car on the right has it. You yield when entering a road, when turning left across traffic, and to any vehicle already in the intersection. 'I had the right of way' is never a thing you get to say after a crash — right-of-way is something you give, not something you take.",
-            "Following distance ties all of this together. Texas doesn't post a magic number, but the standard taught and tested is the three-second rule: pick a fixed point ahead, and when the car in front passes it, you should be able to count 'one-one-thousand, two-one-thousand, three-one-thousand' before you reach the same point. Double it to six seconds in rain, more on ice. Tailgating erases every other margin you've built; it's the single habit that turns a small mistake ahead of you into your crash.",
+            "Following distance ties all of this together. The Texas Driver Handbook (DL-7) recommends at least 2 seconds at 30 mph or less and at least 4 seconds above 30 mph in good conditions — and 4 seconds is the best practice for a new driver. Pick a fixed point ahead, and when the car in front passes it, you should be able to count 'one-one-thousand, two-one-thousand, three-one-thousand, four-one-thousand' before you reach the same point. Add more time in rain, and much more on ice. Tailgating erases every other margin you've built; it's the single habit that turns a small mistake ahead of you into your crash.",
             "Put it together and the through-line is obvious: the code isn't a list of arbitrary 'gotchas,' it's a shared script. Hold the expected speed, light up when you're supposed to, announce every move 100 feet early, keep everyone belted, give right-of-way instead of grabbing it, and leave three seconds of air. Do those six things and you're predictable — and predictable drivers almost never surprise anyone into a crash."
           ],
           "keyPoints": [
-            "Default speeds: 30 residential, 70 most highways, 75–85 some rural interstates; posted sign always wins",
+            "Default speeds: 30 urban/residential, 70 numbered rural highways incl. interstates and FM roads; posted signs (up to 85) always win",
             "Headlights: 30 min after sunset to 30 min before sunrise, OR visibility under 1,000 ft",
             "Signal every turn AND lane change, at least 100 ft ahead (more on highways)",
             "Seat belts: ALL occupants, all seats — driver ticketed for any unbelted passenger under 17",
             "Right-of-way is given, not taken; four-way stop = first there goes, ties go to the right",
-            "Following distance: 3 seconds dry, double it in rain"
+            "Following distance (DL-7): at least 2 seconds at 30 mph or less, 4 seconds above 30 mph; more in rain"
           ],
           "quiz": [
             {
@@ -4361,15 +7318,15 @@ window.APEX_CURRICULUM = {
               "why": "First to arrive goes first; on a simultaneous arrival, the vehicle on the right has the right-of-way. Right-of-way is given, not grabbed."
             },
             {
-              "q": "The three-second following-distance rule in dry conditions should be adjusted to roughly how much in heavy rain?",
+              "q": "On the highway, the handbook's 4-second following interval should be adjusted to roughly how much in heavy rain?",
               "options": [
-                "Stay at three seconds",
-                "Cut it to one second",
-                "About six seconds (double it)",
+                "Stay at four seconds",
+                "Cut it to two seconds",
+                "Increase it — about six seconds or more",
                 "Tailgate to see better"
               ],
               "correct": 2,
-              "why": "Wet pavement roughly cuts traction, so double the gap to about six seconds — and more on ice. Following distance is the margin that absorbs a mistake ahead of you."
+              "why": "Wet pavement cuts traction and lengthens stopping distance, so add time to the 4-second baseline — about six seconds or more, and more again on ice. Following distance is the margin that absorbs a mistake ahead of you."
             },
             {
               "q": "Going roughly 10+ mph over the posted limit in Texas is significant mainly because:",
@@ -4429,11 +7386,11 @@ window.APEX_CURRICULUM = {
           "type": "reading",
           "body": [
             "Three Texas laws exist because somebody died or got maimed, and the legislature decided the old rules weren't enough. Anti-texting, Move Over, and the Lisa Torry Smith Act are not random bureaucracy — each one is a fence built at the edge of a specific cliff people kept driving off. Learn them as stories, not statute numbers, and they'll stick.",
-            "The anti-texting law, Transportation Code §545.4251, took effect statewide in 2017 and bans writing, sending, or reading an electronic message while driving. First offense runs $25 to $99; a repeat is $100 to $200. The myth is that 'I was only reading it, not typing' gets you off — it doesn't, because reading is named in the statute, and even if it weren't, holding the phone gives an officer a separate distracted-driving citation. If you're under 18 on a provisional license, the rule is harsher still: NO wireless device at all, hands-free included.",
+            "The anti-texting law, Transportation Code §545.4251, took effect statewide in 2017 and bans writing, sending, or reading an electronic message while driving. First offense runs $25 to $99; a repeat is $100 to $200. The myth is that 'I was only reading it, not typing' gets you off — it doesn't, because reading is named in the statute. If texting causes a crash that kills or seriously injures someone, it becomes a Class A misdemeanor with up to a year in jail and a $4,000 fine. Be precise about one detail: the statewide ban applies while you're operating the vehicle 'unless the vehicle is stopped' (§545.4251(b)), and it has defenses for hands-free use, navigation, music, and emergencies. That stopped-vehicle exception does NOT help a driver under 18: Transportation Code §545.424 bans any wireless device use by drivers under 18, hands-free included, with no exception for being stopped in traffic. Some Texas cities also have stricter hands-free ordinances.",
             "Why the law is so blunt about it: sending or reading a text takes your eyes off the road for about five seconds. At 55 mph, five seconds is the length of a football field traveled essentially blind. You are not 'multitasking' — your brain is time-slicing, and the slices it spends on the phone are slices where you are an unguided missile. The law is just trying to claw those five seconds back.",
-            "The Move Over / Slow Down law, §545.157, protects the people standing on the shoulder who can't protect themselves. When ANY vehicle with activated flashing lights is stopped on the shoulder — police, fire, EMS, a tow truck, a TxDOT crew, even a stranded motorist with hazards in some applications — you have two legal choices: move over a full lane away from them, or, if you can't move over safely, slow to 20 mph below the posted limit (or to 5 mph if the limit is 25 or less).",
-            "The penalties on Move Over climb fast because the harm is so predictable. A first offense with no harm is a fine up to $200; subsequent or aggravated offenses run up to $500; and if you cause bodily injury, it jumps to a Class B misdemeanor with up to $2,000 and possible jail time. Roadside workers and troopers get killed every year by drivers who 'didn't see' a wall of flashing lights — the law assumes you can see them and punishes you for not acting on it.",
-            "The Lisa Torry Smith Act, §552.0085, took effect in 2021 and is named for a mother killed in a crosswalk while walking her son to school. Before this law, a driver who hit a pedestrian and 'only' failed to yield often faced little more than a traffic ticket. The Act changed that: failing to yield to a pedestrian and causing injury can now be a criminal misdemeanor or, when the injury is serious bodily injury, a state-jail felony carrying up to two years.",
+            "The Move Over / Slow Down law, §545.157, protects the people standing on the shoulder who can't protect themselves. It covers stopped emergency vehicles with lights on (police, fire, EMS), tow trucks, TxDOT and highway maintenance or construction vehicles, utility service vehicles, garbage and recycling trucks, toll-road vehicles, and — since September 1, 2025 — animal control vehicles removing an animal from the road and local parking-enforcement vehicles, all using flashing lights. On approaching one, you have two legal choices: move out of the lane closest to it if there are two or more lanes in your direction, or slow to 20 mph below the posted limit (or to 5 mph if the limit is under 25). A stranded car with only its hazards on isn't covered by the statute, but moving over for it is still the safe thing to do.",
+            "The penalties on Move Over climb fast because the harm is so predictable. A first offense is a fine of $500 to $1,250. A second offense within five years is $1,000 to $2,000, and the court may suspend your license for up to six months. If you cause bodily injury, it becomes a Class A misdemeanor — up to a year in jail and a $4,000 fine — and a repeat injury offense is a state jail felony (§545.157(c)). Roadside workers and troopers get killed every year by drivers who 'didn't see' a wall of flashing lights — the law assumes you can see them and punishes you for not acting on it.",
+            "The Lisa Torry Smith Act (SB 1055, effective September 1, 2021, now Transportation Code §545.428) is named for a mother killed in a crosswalk while walking her son to school. Before this law, a driver who hit a pedestrian and 'only' failed to yield often faced little more than a traffic ticket. The Act changed that: a driver who, with criminal negligence, operates a vehicle in a crosswalk and injures a pedestrian or a person on a bicycle or scooter commits a Class A misdemeanor, and if the injury is serious bodily injury, a state jail felony carrying up to two years.",
             "The detail that trips drivers up: the duty to stop applies to UNMARKED crosswalks too, not just the painted ones with a sign. At basically any intersection, an invisible crosswalk extends across the road along the line of the sidewalks, and a pedestrian in it has the right-of-way. You don't get to argue 'there were no white lines' — the legal crosswalk is there whether or not anyone painted it.",
             "Here's how to actually drive these three laws instead of just memorizing them. Phone: it lives in a cupholder or your pocket, not your hand, the entire time the car is in drive — set navigation before you roll. Flashing lights ahead on the shoulder: lift off, signal, move over a lane; if you genuinely can't, drop 20 under and creep past. Intersections: treat every corner as if a crosswalk is painted there, because legally one is, and scan the sidewalks before you turn.",
             "Notice the common thread — all three laws are about people who are more fragile than you in your two-ton steel box. The texter endangers everyone because their attention is gone. The Move Over violator endangers a worker standing exposed on the asphalt. The crosswalk violator endangers a pedestrian with nothing but skin between them and your bumper. Texas wrote bigger penalties precisely where the power imbalance is greatest.",
@@ -4442,9 +7399,9 @@ window.APEX_CURRICULUM = {
           "keyPoints": [
             "Anti-texting (§545.4251): no writing, sending, OR reading; $25–$99 first offense; under-18 provisional = no device at all",
             "Texting takes eyes off the road ~5 sec — a football field blind at highway speed",
-            "Move Over (§545.157): flashing-light shoulder vehicle = move over a lane OR slow to 20 under the limit",
-            "Move Over penalties: up to $200 first, up to $500 repeat, Class B + up to $2,000 if you cause injury",
-            "Lisa Torry Smith Act (§552.0085): must yield to peds in UNMARKED crosswalks at intersections too",
+            "Move Over (§545.157): covered vehicle with flashing lights = vacate the closest lane OR slow to 20 under the limit (5 mph if the limit is under 25)",
+            "Move Over penalties: $500–$1,250 first; $1,000–$2,000 repeat within 5 years; Class A misdemeanor if someone is injured",
+            "Lisa Torry Smith Act (SB 1055, §545.428): injuring a pedestrian in a crosswalk is a crime — including UNMARKED crosswalks at intersections",
             "Lisa Torry Smith Act: causing injury can be a misdemeanor or state-jail felony (up to 2 years)"
           ],
           "quiz": [
@@ -4463,15 +7420,15 @@ window.APEX_CURRICULUM = {
               "q": "Under §545.4251, the claim 'I was only reading the text, not typing' is:",
               "options": [
                 "A valid defense — reading is legal",
-                "Not a defense — reading is named in the statute and holding the phone invites a separate citation",
+                "Not a defense — reading a message is named in the statute",
                 "Only a defense for drivers over 18",
                 "Only a defense in school zones"
               ],
               "correct": 1,
-              "why": "Reading an electronic message is expressly covered, and merely holding the phone supports a separate distracted-driving citation."
+              "why": "§545.4251(b) bans using a handheld device to read, write, or send an electronic message while operating a vehicle, so reading is expressly covered."
             },
             {
-              "q": "The Lisa Torry Smith Act (§552.0085) requires drivers to yield to pedestrians in:",
+              "q": "The Lisa Torry Smith Act (SB 1055, 2021) protects pedestrians in:",
               "options": [
                 "Marked crosswalks only",
                 "Any crosswalk, including UNMARKED ones at intersections",
@@ -4484,13 +7441,13 @@ window.APEX_CURRICULUM = {
             {
               "q": "TX Move Over law (§545.157) first-offense fine with no injury:",
               "options": [
+                "$500 to $1,250",
                 "Up to $200",
-                "Up to $1,000",
-                "Up to $2,000",
+                "Up to $50",
                 "No fine, just a warning"
               ],
               "correct": 0,
-              "why": "Up to $200 for a basic first offense; repeats run higher, and causing injury escalates to a Class B misdemeanor with up to $2,000 and possible jail."
+              "why": "§545.157(c): $500 to $1,250 for a first offense; $1,000 to $2,000 for a repeat within five years; and a Class A misdemeanor if someone is injured."
             },
             {
               "q": "Under the Move Over law, if you cannot safely change lanes away from a flashing-light vehicle on the shoulder, you must:",
@@ -4501,7 +7458,7 @@ window.APEX_CURRICULUM = {
                 "Speed up to clear the area faster"
               ],
               "correct": 1,
-              "why": "The two legal options are move over a lane OR slow to 20 mph under the posted limit (5 mph if the limit is 25 or less)."
+              "why": "The two legal options are move over a lane OR slow to 20 mph under the posted limit (5 mph if the limit is under 25)."
             },
             {
               "q": "Failing to yield to a pedestrian and causing serious bodily injury under the Lisa Torry Smith Act can be:",
@@ -4512,7 +7469,7 @@ window.APEX_CURRICULUM = {
                 "Nothing, if the crosswalk was unmarked"
               ],
               "correct": 1,
-              "why": "The Act elevated the penalty: causing injury can be a misdemeanor, and serious bodily injury can be a state-jail felony of up to two years."
+              "why": "Under §545.428 (added by SB 1055), causing bodily injury in a crosswalk is a Class A misdemeanor, and serious bodily injury makes it a state jail felony of up to two years."
             },
             {
               "q": "Roughly how far does a car travel at 55 mph during the ~5 seconds it takes to read or send a text?",
@@ -4539,28 +7496,28 @@ window.APEX_CURRICULUM = {
           ],
           "worked": {
             "setup": "You're driving 60 mph on a Texas highway when you see flashing amber lights on the right shoulder about a quarter mile ahead — a tow truck is hooking up a stalled car, and a person in a vest is standing beside it. There's a car in the lane to your left, but it's a couple seconds back.",
-            "walkthrough": "The Move Over law, §545.157, gives you exactly two legal moves and you must pick one before you reach that tow truck. Best option: signal left, check the mirror and blind spot, and move over a full lane so there's an empty lane of buffer between you and the worker in the vest — the car to your left is far enough back to let you in. If a faster lane to your left made merging unsafe, your fallback is to stay put and slow to 20 mph under the limit, so down to 40, and ease past. What you may NOT do is hold 60 in the right lane a few feet from a person standing on the asphalt. Do that and clip them, and you're not looking at a fine — you're looking at a Class B misdemeanor, up to $2,000, and possible jail. The whole law is one decision made a quarter mile early."
+            "walkthrough": "The Move Over law, §545.157, gives you exactly two legal moves and you must pick one before you reach that tow truck. Best option: signal left, check the mirror and blind spot, and move over a full lane so there's an empty lane of buffer between you and the worker in the vest — the car to your left is far enough back to let you in. If a faster lane to your left made merging unsafe, your fallback is to stay put and slow to 20 mph under the limit, so down to 40, and ease past. What you may NOT do is hold 60 in the right lane a few feet from a person standing on the asphalt. Even with no one hurt, that's a $500 to $1,250 fine. Clip them, and you're looking at a Class A misdemeanor — up to a year in jail and a $4,000 fine. The whole law is one decision made a quarter mile early."
           },
           "miniScenario": {
-            "prompt": "You're stopped at a red light and a text from your group chat lights up your phone in the cupholder. The light is still red. What's the move?",
+            "prompt": "You're 17, stopped at a red light, and a text from your group chat lights up your phone in the cupholder. The light is still red. What's the move?",
             "options": [
-              "Read and reply now — you're stopped, so the law doesn't apply.",
-              "Leave it; deal with it only after you're parked, because you're still 'driving' and could be cited.",
+              "Read and reply now — the texting law exempts a stopped vehicle, so it doesn't apply.",
+              "Leave it until you're parked: the under-18 device ban has no stopped-vehicle exception.",
               "Glance at it quickly while the light is red, then put it down before green."
             ],
             "correct": 1,
             "feedback": {
               "0": {
                 "good": false,
-                "body": "Being stopped at a light doesn't make you 'parked.' You're operating a vehicle in a travel lane, the light can turn green mid-text, and an officer can still cite you. The five-second eyes-off habit you build at the light is the same habit that kills at speed."
+                "body": "Half right, and that's the trap. The adult texting ban (§545.4251) does exempt a vehicle that is stopped, but at 17 you're covered by §545.424, which bans any wireless device use by drivers under 18 with no exception for being stopped in traffic. And the light can turn green mid-text."
               },
               "1": {
                 "good": true,
-                "body": "Right. The safe and legal default is the phone stays untouched until the car is actually parked. A red light is not a break in driving — it's a pause, and the message can wait two minutes."
+                "body": "Right. Under 18, the phone stays untouched until the car is actually parked. Even after you turn 18 and the stopped-vehicle exception applies to you, a red light is a pause, not a break — the message can wait two minutes."
               },
               "2": {
                 "good": false,
-                "body": "'Just a quick glance' is exactly the behavior §545.4251 targets — reading is named in the statute. And the glance trains the reflex to reach for the phone while in the driver's seat, which is the dangerous part."
+                "body": "A 'quick glance' is still using a wireless device, which §545.424 bans for every driver under 18. And the glance trains the reflex to reach for the phone while in the driver's seat, which is the dangerous part."
               }
             }
           }
@@ -4574,19 +7531,19 @@ window.APEX_CURRICULUM = {
             "Texas doesn't hand a 16-year-old the same license as a 40-year-old, and the reason is simple: crash risk for new drivers is highest in the first months and drops sharply with experience. The Graduated Driver License (GDL) system, built into Transportation Code §521.204 and related sections, is a ramp — it lets you build skill in lower-risk conditions before unlocking the riskier ones. Think of it as the difference between training wheels and a racing bike: same machine, very different settings.",
             "Phase 1 is the learner license, available starting at age 15 after you complete the first six hours of classroom instruction (Module One) and pass the knowledge test. A learner license is supervised driving ONLY: a licensed driver who is at least 21 and has held a license for at least one year must be in the front passenger seat every single time the car moves. Not in the back, not following in another car, not 'available by phone' — in the front seat, awake, sober, and able to grab the wheel. You must hold the learner license for at least six months and be at least 16 before you can take the road test.",
             "That six-month minimum is not a formality you can buy your way out of — it's a deliberate floor designed to put you through a range of driving conditions: day and night, dry and wet, light and heavy traffic. In the Parent-Taught program you also complete 44 hours of in-car work during this phase: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice, at least 10 of them at night. And within 90 days before your road test you must complete Impact Texas Teen Drivers (ITTD), a free DPS program of about two hours. The clock and the hours both have to be satisfied; you can't shortcut either.",
-            "Phase 2 is the provisional license, available at 16 after you've held the learner license six months and passed the road test. Now you can drive unsupervised — but restrictions still apply. For the first 12 months, there is a curfew and a passenger limit. Until you turn 18, there is a ban on wireless devices. These rules are the heart of the system and the part most likely to be tested, so know them well.",
-            "Provisional restriction one: a nighttime curfew. For the first 12 months, you may not drive between midnight and 5 a.m. unless it's for work, a school-related activity, or a medical emergency. This window exists because late-night driving combines fatigue, lower visibility, and a higher share of impaired drivers on the road — the deadliest hours for a new driver.",
-            "Restriction two: no wireless devices. Not handheld, not hands-free, not 'just navigation' — nothing, except to call for help in an emergency. Under Transportation Code §545.424, this applies to every driver under 18, including learner license holders, because a new driver has no spare attention to give a screen. Restriction three, also for the first 12 months: no more than one passenger under 21 who isn't a member of your immediate family. A car full of teenage friends is one of the most dangerous situations for a new driver, so the law caps it at one.",
+            "Phase 2 is the provisional license, available at 16 after you've held the learner license six months and passed the road test. Now you can drive unsupervised — but restrictions still apply. Until you turn 18, there is a curfew, a passenger limit, and a ban on wireless devices (Transportation Code §545.424). Since HB 3483 took effect in 2013, the curfew and passenger limits no longer end after your first 12 months; they last as long as you are under 18. These rules are the heart of the system and the part most likely to be tested, so know them well.",
+            "Provisional restriction one: a nighttime curfew. Until you turn 18, you may not drive between midnight and 5 a.m. unless it's for work, a school-related activity, or a medical emergency. This window exists because late-night driving combines fatigue, lower visibility, and a higher share of impaired drivers on the road — the deadliest hours for a new driver.",
+            "Restriction two: no wireless devices. Not handheld, not hands-free, not 'just navigation' — nothing, except to call for help in an emergency. Under Transportation Code §545.424, this applies to every driver under 18, including learner license holders, because a new driver has no spare attention to give a screen. Restriction three, also until you turn 18: no more than one passenger under 21 who isn't a member of your immediate family. A car full of teenage friends is one of the most dangerous situations for a new driver, so the law caps it at one.",
             "The GDL rules sit on top of every other traffic law, which still fully applies — seat belts, speed limits, and the statewide texting ban included. Violating a provisional restriction is a traffic offense: it can bring a fine, it goes on your driving record, and it can raise what your family pays for insurance.",
-            "Phase 3 is the unrestricted license. Notice how the timing works: if you get your provisional license at 16, the curfew and passenger limits end after 12 months, but the phone ban continues until your 18th birthday. If you get licensed at 17 and a half, all of the restrictions end when you turn 18, because they apply only to drivers under 18.",
+            "Phase 3 is the unrestricted license. Notice how the timing works: whether you get your provisional license at 16 or at 17 and a half, the curfew, the passenger limit, and the phone ban all stay in place until your 18th birthday, because they apply to every driver under 18. Some older guides still say the curfew and passenger limits end after 12 months — that was the law before 2013, and it isn't anymore. The statewide texting ban never ends.",
             "Here's a practical way to think about the GDL: every restriction targets a known cause of crashes among new drivers — night driving, distraction, and peer passengers. Following the rules also matches what safety research recommends. Drivers who treat the restrictions as a minimum standard for their own habits, not as rules to work around, are the ones who reach 18 with a clean record and real experience behind the wheel.",
             "The practical payoff is concrete: violations cost more than a fine. They show up on your record and can raise your family's insurance. The cheapest route to a full license is the simple one — don't drive during the hours you're barred from, leave the phone alone, and keep the passenger count within the limit."
           ],
           "keyPoints": [
             "Phase 1 Learner license (15+): after Module One + knowledge test; adult 21+ licensed 1+ year in the FRONT seat; hold 6 months minimum",
             "Parent-Taught in-car work: 7 h instruction + 7 h observation + 30 h practice (10 at night); ITTD within 90 days before the road test",
-            "Provisional (16+), first 12 months: no driving midnight–5 a.m. (work, school activity, or medical emergency exceptions)",
-            "First 12 months: no more than 1 passenger under 21 who isn't immediate family",
+            "Provisional (16+), until 18: no driving midnight–5 a.m. (work, school activity, or medical emergency exceptions) (§545.424)",
+            "Until 18: no more than 1 passenger under 21 who isn't immediate family — not just the first 12 months (HB 3483, 2013)",
             "Under 18 (learner or provisional): NO wireless device use while driving, hands-free included (§545.424)",
             "Violations bring fines, go on your record, and can raise insurance costs"
           ],
@@ -4622,7 +7579,7 @@ window.APEX_CURRICULUM = {
                 "1 a.m. and 6 a.m."
               ],
               "correct": 2,
-              "why": "Midnight to 5 a.m. during the first 12 months, with exceptions for work, school-related activities, and medical emergencies — the deadliest hours for new drivers."
+              "why": "Midnight to 5 a.m. for every driver under 18, with exceptions for work, school-related activities, and medical emergencies — the deadliest hours for new drivers."
             },
             {
               "q": "Phone use on a TX provisional license is:",
@@ -4644,44 +7601,44 @@ window.APEX_CURRICULUM = {
                 "Up to three friends"
               ],
               "correct": 1,
-              "why": "At most one non-family passenger under 21 during the first 12 months — peer passengers are one of the biggest crash-risk multipliers for new drivers."
+              "why": "At most one non-family passenger under 21 until you turn 18 — peer passengers are one of the biggest crash-risk multipliers for new drivers."
             },
             {
               "q": "The curfew and passenger limits on a TX provisional license apply:",
               "options": [
                 "Only for the first 30 days",
-                "For the first 12 months after the license is issued (while you're under 18)",
+                "Until you turn 18, however long you've held the license",
                 "Until you turn 21",
                 "Only on school nights"
               ],
               "correct": 1,
-              "why": "Both limits apply for the first 12 months after an under-18 driver gets the license. The wireless device ban is separate and lasts until 18."
+              "why": "Transportation Code §545.424(a-1) applies the curfew and passenger limit to every driver under 18. The old 12-month limit was removed by HB 3483 in 2013. The wireless device ban also lasts until 18."
             }
           ],
           "worked": {
             "setup": "Maria got her provisional license the day she turned 16. It's now four months later, a Friday night. Her shift at the movie theater ends at 11:40 p.m., and two coworkers — both 17, neither family — ask her for a ride home. The drive would put her on the road until about 12:15 a.m.",
-            "walkthrough": "Walk the restrictions one at a time. Curfew: she'd be driving past midnight, but the trip is a drive home from work, and work is a listed exception — driving home directly from a job is generally covered, so the curfew alone isn't the problem here. Passengers: she's in her first 12 months, and TWO non-family passengers under 21 is one too many — the limit is exactly one. That's a clear violation. Phone: if she so much as touches navigation, that's a third issue, since she's under 18. So the single ride home breaks the passenger rule. The consequence is a citation with a fine, a mark on her driving record, and possibly higher insurance for her family. The fix is simple and free: she drives one coworker home, or they split between two cars."
+            "walkthrough": "Walk the restrictions one at a time. Curfew: she'd be driving past midnight, but the trip is a drive home from work, and work is a listed exception — driving home directly from a job is generally covered, so the curfew alone isn't the problem here. Passengers: she's under 18, and TWO non-family passengers under 21 is one too many — the limit is exactly one. That's a clear violation. Phone: if she so much as touches navigation, that's a third issue, since she's under 18. So the single ride home breaks the passenger rule. The consequence is a citation with a fine, a mark on her driving record, and possibly higher insurance for her family. The fix is simple and free: she drives one coworker home, or they split between two cars."
           },
           "miniScenario": {
-            "prompt": "You're 16 and have had your provisional license for 11 months with a clean record — the curfew and passenger limits end next month. A friend asks you to use hands-free voice texting 'since it's not handheld.' What do you do?",
+            "prompt": "You're 17 and have had your provisional license for a year with a clean record. A friend says the under-18 rules 'expire after the first year' and asks you to use hands-free voice texting 'since it's not handheld.' What do you do?",
             "options": [
-              "Use it — hands-free isn't 'real' phone use and the restrictions are almost over anyway.",
-              "Decline — drivers under 18 can't use any wireless device while driving, hands-free included, and that rule doesn't end at the 12-month mark.",
+              "Use it — hands-free isn't 'real' phone use and the restrictions ended after the first year anyway.",
+              "Decline — drivers under 18 can't use any wireless device while driving, hands-free included, and none of the under-18 restrictions end at the 12-month mark.",
               "Use it only if you're stopped at a light."
             ],
             "correct": 1,
             "feedback": {
               "0": {
                 "good": false,
-                "body": "Hands-free is included in the under-18 device ban — there's no 'it's not handheld' loophole. And the timing doesn't help: the phone ban isn't one of the 12-month restrictions. It lasts until you turn 18."
+                "body": "Hands-free is included in the under-18 device ban — there's no 'it's not handheld' loophole. And your friend's timing is wrong: since 2013, the curfew, passenger, and phone restrictions all last until you turn 18."
               },
               "1": {
                 "good": true,
-                "body": "Exactly. The under-18 ban covers every device, hands-free included, and it continues after the curfew and passenger limits end. Keep the phone away until you're 18 — and ideally after."
+                "body": "Exactly. The under-18 ban covers every device, hands-free included, and like the curfew and passenger limit, it lasts until your 18th birthday. Keep the phone away until you're 18 — and ideally after."
               },
               "2": {
                 "good": false,
-                "body": "Stopped at a light, you are still operating the vehicle, and drivers under 18 can't use a wireless device while driving. A ticket isn't worth it, and neither is the distraction."
+                "body": "Unlike the adult texting ban (§545.4251), which exempts a stopped vehicle, the under-18 ban in §545.424 has no stopped-vehicle exception. Waiting at a red light in traffic, you're still operating the car. Pull over and park somewhere safe if you need the phone."
               }
             }
           }
@@ -4692,28 +7649,34 @@ window.APEX_CURRICULUM = {
           "minutes": 15,
           "type": "reading",
           "body": [
-            "Texas speed limits are not a single number — they're a tiered system in Transportation Code §§545.351–545.356. The default prima facie limits, when no sign is posted, are: 75 mph on rural interstates (90 mph stretches exist on a few designated rural toll roads, but those are exceptions), 70 mph on most numbered US/state highways, 60 mph on farm-to-market roads outside urban areas, 30 mph in an \"urban district\" (continuous developed property on both sides of the road), and 15 mph in alleys. School zones are 20 mph (or as posted) during posted hours. These limits exist whether or not a sign is up — if the sign is missing, the statutory default applies.",
-            "Texas treats speed limits as \"prima facie\" rather than absolute, which sounds like a loophole but isn't. §545.351(a) says the prima facie limit is the maximum that's presumptively safe — meaning the state assumes that's the safe number. But §545.351(b) requires every driver to operate at a speed that is \"reasonable and prudent under the circumstances then existing.\" This is the part most drivers don't know: you can be ticketed for doing the posted limit if conditions called for less. A 70-mph zone in a dust storm, fog, or torrential rain is functionally a 45-mph zone, and DPS will write you for the difference. Conversely, \"prima facie\" means you can contest a speeding ticket by proving your speed was actually safe — but that's an uphill fight, because the posted number is the presumed safe maximum.",
-            "A few special zones to know. School zones during posted hours are 20 mph (or as posted) and tickets there are aggressively enforced — phone use in a school zone is a separate offense under §545.4251 with its own fine. Construction zones already double fines when workers are present (SB 1366, covered elsewhere in this course). Residential streets default to 30 mph. Alleys top out at 15. And the \"reasonable and prudent\" clause means the legal speed limit when an officer pulls you over is whatever they can convince a judge was reasonable for the road that day — not whatever the sign said."
+            "Texas speed limits are not a single number — they're a tiered system in Transportation Code §§545.351–545.356. The default prima facie limits in §545.352(b), which apply when no other limit is posted, are: 30 mph in an \"urban district\" (continuous developed property along the road), 15 mph in an alley, 70 mph on a highway numbered by Texas or the United States outside an urban district — and that includes interstates and farm-to-market (FM) and ranch-to-market (RM) roads — 60 mph on a rural highway that isn't numbered, and 15 mph on a beach. These limits exist whether or not a sign is up — if the sign is missing, the statutory default applies.",
+            "Posted limits can be higher or lower than the defaults. After an engineering and traffic study, the Texas Transportation Commission can raise limits on parts of the state highway system (§545.353) — many rural interstates are posted at 75 or 80, and the highest posted limit anywhere in Texas is 85 mph, on a stretch of the SH 130 toll road. No Texas road has a 90 mph limit. Cities and counties can lower limits on their roads after a study, and must post signs when they do. Whatever the sign says is the limit for that road; when there is no sign, use the default for that type of road.",
+            "Texas treats speed limits as \"prima facie\" rather than absolute, which sounds like a loophole but isn't. Under §545.352(a), driving faster than the limit is prima facie evidence that your speed was unreasonable and unlawful — the state presumes the posted number is the safe maximum. But §545.351(b) requires every driver to operate at a speed that is \"reasonable and prudent under the circumstances then existing.\" This is the part most drivers don't know: you can be ticketed for doing the posted limit if conditions called for less. A 70-mph zone in a dust storm, fog, or torrential rain is functionally a 45-mph zone, and DPS will write you for the difference. Conversely, \"prima facie\" means you can contest a speeding ticket by proving your speed was actually safe — but that's an uphill fight, because the posted number is the presumed safe maximum.",
+            "A few special zones to know. School zone limits are set by the local authority and shown on signs — usually 20 mph — and apply during the posted hours or while the lights flash. Separately, Transportation Code §545.425 bars drivers from using a wireless device in a school crossing zone unless the vehicle is stopped or the device is hands-free (drivers under 18 can't use one at all). In a work zone, fines for moving violations double when workers are present and signs are posted (§542.404). Alleys top out at 15. And the \"reasonable and prudent\" clause means the legal speed when an officer pulls you over is what was reasonable for the road that day — not just whatever the sign said.",
+            "Beaches are roads too. Many Texas beaches, such as parts of Galveston, Padre, and Mustang Island, allow driving on the sand, and the statewide beach limit is 15 mph (§545.352(b)(5)); a county can also set 15 mph on a county road next to a public beach. People sunbathe, children run between cars, and soft sand changes how a car steers and stops. Drive only in marked driving lanes, stay off dunes and vegetation, watch for pedestrians in every direction, and never park where you block the way to the water.",
+            "Driving too slowly can also be illegal. Under §545.363, you may not drive so slowly that you block the normal and reasonable flow of traffic, unless a slower speed is needed for safety or to obey the law. On a highway with more than one lane in your direction, keep right except to pass. If conditions force you well below the speed of traffic — heavy rain, fog, a problem with the car — move to the right lane so faster traffic can get around you."
           ],
           "keyPoints": [
-            "Prima facie limits (§§545.351–545.356): 75 rural interstate, 70 most highways, 60 FM roads, 30 urban, 15 alleys",
-            "School zone: 20 mph or as posted, plus a separate phone-use ban (§545.4251)",
+            "Default limits (§545.352): 30 urban, 15 alley, 70 numbered highways outside urban districts (including interstates and FM/RM roads), 60 non-numbered rural roads, 15 beaches",
+            "The Transportation Commission can post higher limits (§545.353); the highest anywhere in Texas is 85 mph — there are no 90 mph roads",
+            "School zone: speed set by local signs (usually 20 mph); wireless devices banned in school crossing zones unless stopped or hands-free (§545.425)",
+            "Work zone fines double when workers are present and signs are posted (§542.404)",
+            "Driving so slowly that you block normal traffic is also an offense (§545.363)",
             "\"Reasonable and prudent\" rule: posted limit can be too fast for conditions (§545.351(b))",
             "You can be ticketed at the posted limit if weather/traffic warranted slower",
             "Missing sign = statutory default applies, not \"anything goes\""
           ],
           "quiz": [
             {
-              "q": "On an undivided farm-to-market (FM) road in rural Texas with no posted limit sign, the daytime prima facie speed limit is:",
+              "q": "On a farm-to-market (FM) road in rural Texas with no posted limit sign, the prima facie speed limit is:",
               "options": [
                 "45 mph",
                 "55 mph",
                 "60 mph",
                 "70 mph"
               ],
-              "correct": 2,
-              "why": "§§545.352 sets the prima facie limit for FM roads outside an urban district at 60 mph during daytime. Missing signs don't mean \"no limit\" — they mean the statutory default applies."
+              "correct": 3,
+              "why": "§545.352(b)(2) sets 70 mph for a highway numbered by Texas or the United States outside an urban district, and it names farm-to-market and ranch-to-market roads as included. The 60 mph default is for rural roads that aren't numbered. A missing sign doesn't mean \"no limit\" — the statutory default applies."
             },
             {
               "q": "You're driving the posted 70 mph on I-10 in a heavy thunderstorm with visibility under 300 ft. A DPS trooper pulls you over for \"unsafe speed.\" Can they ticket you when you weren't over the limit?",
@@ -4735,7 +7698,40 @@ window.APEX_CURRICULUM = {
                 "Only on the first and last day of the school year."
               ],
               "correct": 1,
-              "why": "School zone limits apply during the hours posted on the sign — typically 30 minutes before school, lunch periods, and 30 minutes after dismissal. Phone use is separately banned in school zones any time the reduced limit is in effect (§545.4251)."
+              "why": "School zone limits apply during the hours posted on the sign or while its lights flash — typically before school, at lunch, and after dismissal. Separately, §545.425 bans wireless device use in a school crossing zone unless you're stopped or using a hands-free device."
+            },
+            {
+              "q": "What is the speed limit on a Texas beach where driving is allowed?",
+              "options": [
+                "10 mph",
+                "15 mph",
+                "25 mph",
+                "30 mph"
+              ],
+              "correct": 1,
+              "why": "Transportation Code §545.352(b)(5) sets 15 mph on a beach. Sunbathers, children, and soft sand make the beach one of the slowest places you'll ever legally drive."
+            },
+            {
+              "q": "What is the highest speed limit posted anywhere in Texas?",
+              "options": [
+                "75 mph",
+                "80 mph",
+                "85 mph",
+                "90 mph"
+              ],
+              "correct": 2,
+              "why": "Under §545.353, the Texas Transportation Commission may set up to 85 mph on specific parts of the state highway system after a study; one stretch of the SH 130 toll road is posted at 85. There are no 90 mph roads in Texas."
+            },
+            {
+              "q": "You're on a 4-lane divided highway in Texas, driving 50 mph in a 70 zone in clear weather, in the left lane, with a line of cars behind you. Which rule are you breaking?",
+              "options": [
+                "None — you're under the limit, so you're always legal.",
+                "Driving so slowly that you block normal traffic (§545.363), and failing to keep right except to pass.",
+                "The 60 mph rural default.",
+                "The school zone law."
+              ],
+              "correct": 1,
+              "why": "§545.363 makes it an offense to drive so slowly that you block the normal and reasonable flow of traffic, unless slower speed is needed for safety. On multi-lane highways, keep right except to pass."
             }
           ]
         },
@@ -4794,8 +7790,8 @@ window.APEX_CURRICULUM = {
               "q": "Move Over first-offense fine:",
               "options": [
                 "Up to $200",
-                "Up to $500",
-                "Up to $2000"
+                "$500 to $1,250",
+                "Up to $50"
               ],
               "correct": 1
             },
@@ -4958,8 +7954,9 @@ window.APEX_CURRICULUM = {
             "Duty one: STOP. The single worst thing you can do after any crash is drive away, and it's worst precisely when someone is hurt. Stopping is not optional and it is not negotiable — you stop at the scene or as close to it as you can safely get, and you stay until your other duties are done. Everything else in Chapter 550 assumes you did this first.",
             "Duty two: render reasonable aid. Under §550.023 you must give reasonable assistance to anyone injured — which in practice means call 911 and request medical help, and arrange transport if EMS asks you to. 'Reasonable' is the key word: you are not expected to perform surgery, and you should NOT move an injured person unless leaving them risks greater harm, like a fire or a sinking car. Calling for help and not making things worse is the bar.",
             "Duty three: exchange information. You must give your name, address, vehicle registration (plate), and, on request, show your driver license to the other people involved — and get theirs. Add insurance carrier and policy info, because everyone will need it. If you strike an unattended parked car, you must leave a note with your name and contact info in a visible spot; quietly driving off from a dinged bumper in a parking lot is still a hit-and-run.",
-            "Now the part that should genuinely scare you into compliance: leaving the scene escalates by harm. Leaving a crash that caused injury is a third-degree felony — two to ten years in state prison. Leaving a crash that caused a death is a second-degree felony — two to twenty years. Read that again: the punishment for running is harsher than the punishment for the crash itself. A driver who causes an accidental injury and stays may face a manageable outcome; the same driver who panics and flees has manufactured a felony out of an accident.",
-            "Even when no one is hurt, paperwork duties remain. A police report (officer's crash report) is required when the crash involves injury, death, or apparent property damage of about $1,000 or more — which is almost any modern fender-bender, given repair costs. If police DON'T come to the scene for a reportable crash, the duty shifts to you: file a driver's crash report (historically the CR-2 'blue form') with the proper authority within the required window, generally treated as 10 days. Don't assume 'no cops, no paperwork.'",
+            "Now the part that should genuinely scare you into compliance: leaving the scene escalates by harm (§550.021). Leaving a crash that caused any injury can bring up to five years in prison or a year in county jail and a fine of up to $5,000. If the crash caused serious bodily injury, leaving is a third-degree felony — two to ten years in state prison. If it caused a death, it's a second-degree felony — two to twenty years. Even leaving a damage-only crash, or hitting a parked car without leaving a note (§550.024), is a misdemeanor. Read that again: the punishment for running is harsher than the punishment for the crash itself. A driver who causes an accidental injury and stays may face a manageable outcome; the same driver who panics and flees has manufactured a felony out of an accident.",
+            "Reporting works like this. If a crash injures or kills anyone, or damages a vehicle so it can't be driven normally and safely, you must immediately notify the police by the quickest means — the city police inside city limits, otherwise the sheriff or DPS (§550.026). In practice, call 911. An officer who investigates a crash with injury, death, or apparent property damage of $1,000 or more files the Texas Peace Officer's Crash Report (CR-3) with TxDOT within 10 days (§550.062), and you can buy a copy later from TxDOT's Crash Report Online Purchase System. There is no longer a driver's report to file with the state: since SB 312 (2017), TxDOT does not accept or keep the old CR-2 'blue form.' If no officer comes, write down everything yourself, exchange information, and report the crash to your insurance company promptly.",
+            "On a metro-area freeway, if no one is hurt and every car can be driven normally and safely, Texas law expects you to move the cars out of the travel lanes — to the shoulder, frontage road, or nearest cross street — before exchanging information (§550.022(b)). Standing in a live freeway lane to argue over a fender-bender is how a minor crash becomes a fatal one.",
             "There's a behavioral rule that isn't in the statute but matters just as much: at the scene, stick to facts and do NOT admit fault. 'I'm so sorry, I totally didn't see you' feels human, but it's an admission that insurers and lawyers will use, and you genuinely may not know who's at fault in the chaos of the moment. Exchange information, describe what happened factually to the police, photograph everything, and let the investigation and the insurers assign blame.",
             "Documentation is your friend, so build the habit before you need it. Photograph all vehicles, the positions before anything is moved if it's safe, the damage, the license plates, the road and signs, and any visible injuries. Get names and numbers of witnesses. Note the time, location, and weather. The driver with twenty time-stamped photos and a witness contact is in a vastly stronger position than the one relying on memory of a thirty-second adrenaline blur.",
             "A note on impairment and crashes, because the two intersect badly: if a crash involves any suspicion of drugs or alcohol, leaving the scene to 'sober up' or avoid a test compounds the charges enormously. The smart, lawful move — always — is to stop, call it in, cooperate with the basic exchange of information, and not flee. There is no version of running that improves your legal position; there are only versions that make it catastrophically worse.",
@@ -4969,13 +7966,13 @@ window.APEX_CURRICULUM = {
             "Chapter 550 duties: STOP, render reasonable aid, exchange information — in that order",
             "Render aid (§550.023): call 911; don't move the injured unless they're in greater danger",
             "Exchange name, address, plate, license, and insurance; leave a note for an unattended/parked car",
-            "Hit-and-run with injury = 3rd-degree felony (2–10 yrs); with death = 2nd-degree felony (2–20 yrs)",
-            "Police report required for injury, death, or ~$1,000+ damage; file the driver's report (CR-2) within ~10 days if no officer responds",
+            "Leaving the scene (§550.021): serious bodily injury = 3rd-degree felony (2–10 yrs); death = 2nd-degree felony (2–20 yrs); other injury = up to 5 yrs prison or 1 yr jail and $5,000",
+            "Injury, death, or a car that can't be driven safely: call police immediately (§550.026); the officer files the CR-3 — drivers no longer file a CR-2 (SB 312, 2017)",
             "Stick to facts — never admit fault at the scene; photograph and document everything"
           ],
           "quiz": [
             {
-              "q": "Hit-and-run from a crash that caused injuries in Texas is:",
+              "q": "In Texas, leaving the scene of a crash that caused serious bodily injury is:",
               "options": [
                 "A Class C misdemeanor",
                 "A 3rd-degree felony, 2–10 years",
@@ -4983,21 +7980,21 @@ window.APEX_CURRICULUM = {
                 "A civil matter only"
               ],
               "correct": 1,
-              "why": "Leaving the scene of a crash involving injury is a third-degree felony — 2 to 10 years — harsher than the penalty for the crash itself."
+              "why": "§550.021(c): leaving after a crash that causes serious bodily injury is a third-degree felony (2 to 10 years); if someone dies, it's a second-degree felony. Leaving after any other injury can still bring up to five years in prison."
             },
             {
-              "q": "After a reportable crash where no officer responds, the driver must file a driver's crash report (CR-2) within about:",
+              "q": "A crash leaves the other driver hurt and your car unable to be driven safely. What does Texas law require you to do about reporting?",
               "options": [
-                "24 hours",
-                "10 days",
-                "30 days",
-                "It's never required"
+                "Mail a CR-2 driver's report to TxDOT within 10 days",
+                "Immediately notify the police by the quickest means, such as calling 911",
+                "Nothing, unless the damage is over $5,000",
+                "Report it to DPS only when you renew your license"
               ],
               "correct": 1,
-              "why": "When police don't respond to a reportable crash, the duty shifts to the driver, generally treated as a 10-day window to file."
+              "why": "§550.026 requires immediate notice to police when a crash causes injury or death or leaves a vehicle unable to be driven normally and safely. TxDOT stopped accepting driver CR-2 reports after SB 312 (2017); the investigating officer files the CR-3."
             },
             {
-              "q": "A police/officer crash report is required when:",
+              "q": "An investigating officer must file a crash report (CR-3) when:",
               "options": [
                 "Always, for every minor scrape",
                 "There's injury, death, or apparent property damage of about $1,000 or more",
@@ -5005,7 +8002,7 @@ window.APEX_CURRICULUM = {
                 "Only on highways"
               ],
               "correct": 1,
-              "why": "Mandatory for injury, death, or roughly $1,000+ in apparent property damage — which covers almost any modern fender-bender."
+              "why": "§550.062 requires an investigating officer to report any crash with injury, death, or $1,000+ in apparent damage to one person's property — which covers almost any modern fender-bender — and to file it within 10 days."
             },
             {
               "q": "Under §550.023, 'render reasonable aid' primarily means:",
@@ -5043,7 +8040,7 @@ window.APEX_CURRICULUM = {
           ],
           "worked": {
             "setup": "You rear-end another car at a red light on a Dallas street going about 15 mph. Nobody seems hurt, but both bumpers are clearly damaged — easily over $1,000 in repairs. The other driver gets out looking angry. Your first instinct is to apologize and offer to just pay cash so it doesn't go on insurance.",
-            "walkthrough": "Run the Chapter 550 checklist instead of your instinct. STOP: already done, good. Aid: ask if they're hurt and call 911 — even a low-speed hit can cause whiplash that shows up hours later, and a police report is required because the damage tops $1,000. Exchange: trade names, addresses, plates, licenses, and insurance info; photograph both bumpers, the plates, the intersection, and the position of the cars. The thing you must NOT do is blurt 'I'm so sorry, totally my fault' — that's an admission, and the cash-payment idea backfires the moment a hidden injury or a bigger repair bill surfaces and there's no insurance claim on record. Stick to facts with the responding officer, let the insurers sort fault, and you walk away with a documented, lawful record instead of a private deal that can blow up on you."
+            "walkthrough": "Run the Chapter 550 checklist instead of your instinct. STOP: already done, good. Aid: ask if they're hurt and call 911 — even a low-speed hit can cause whiplash that shows up hours later. If anyone is hurt, you must notify police immediately (§550.026), and with damage over $1,000, an officer who investigates must file a CR-3 crash report. Exchange: trade names, addresses, plates, licenses, and insurance info; photograph both bumpers, the plates, the intersection, and the position of the cars. The thing you must NOT do is blurt 'I'm so sorry, totally my fault' — that's an admission, and the cash-payment idea backfires the moment a hidden injury or a bigger repair bill surfaces and there's no insurance claim on record. Stick to facts with the responding officer, let the insurers sort fault, and you walk away with a documented, lawful record instead of a private deal that can blow up on you."
           },
           "miniScenario": {
             "prompt": "You back into a parked, unoccupied car in a grocery store lot and leave a visible scratch and dent. No one is around and there are no cameras you can see. What's the lawful move?",
@@ -5075,9 +8072,11 @@ window.APEX_CURRICULUM = {
           "minutes": 15,
           "type": "reading",
           "body": [
-            "TX Transp. Code §550.023 requires every driver involved in a crash to render reasonable aid — meaning call 911, request medical help, and provide assistance you're actually capable of giving. You are protected when you do this. The Texas Good Samaritan statute (Civil Practice & Remedies Code §§74.151–74.152) shields you from civil liability for ordinary acts of emergency care given in good faith, as long as you weren't paid, weren't the cause of the emergency, and didn't act with willful or wanton negligence. You cannot be sued for trying to help. You CAN be charged criminally for driving away.",
+            "TX Transp. Code §550.023 requires every driver involved in a crash to render reasonable aid — meaning call 911, request medical help, and provide assistance you're actually capable of giving. You are protected when you do this. The Texas Good Samaritan statute (Civil Practice & Remedies Code §§74.151–74.152) shields you from civil liability for ordinary acts of emergency care given in good faith, as long as you weren't paid, weren't the cause of the emergency, and didn't act with willful or wanton negligence. In other words, an honest attempt to help won't cost you damages. The protection also expressly covers using an automated external defibrillator (AED). Driving away, on the other hand, can be a crime.",
             "The mental model paramedics teach for the first 90 seconds is DRABC. Danger — is the scene safe? Are you about to get hit by oncoming traffic, is the car on fire, is fuel pooling? If yes, fix the danger first (hazard lights, flares, move yourself out of the lane). Response — tap their shoulder, ask loudly if they're OK. If they respond, they're breathing and have a pulse; you can move to bleeding control. Airway — if unresponsive, check that the airway isn't blocked (don't tilt the head back if you suspect spine injury, which is most crash patients — do a jaw thrust instead). Breathing — look at the chest. Circulation — check for severe bleeding. This sequence takes 30 seconds and tells you which problem will kill the person first.",
-            "The two biggest don'ts: don't move a crash victim who may have a spine injury unless they're in greater danger where they are (active fire, sinking car, oncoming traffic on a freeway). Moving someone with a cervical spine fracture can convert a survivable injury into permanent paralysis. The two biggest do's: stop severe bleeding and prevent shock. For bleeding — direct pressure with the heel of your hand or a folded shirt for at least 10 minutes without lifting it to check. If pressure alone won't stop arterial bleeding from a limb, a tourniquet (belt, strap, commercial tourniquet) high and tight on the limb above the wound, tightened until bleeding stops. Note the time. Tourniquets save lives — the \"Stop the Bleed\" curriculum reversed decades of medical hesitation about them. For shock — keep the person warm, calm, and lying flat; shock kills people who had survivable injuries because their blood pressure collapses before help arrives. Your job is not to play doctor. Your job is to buy the 8 to 12 minutes it takes for EMS to reach the scene."
+            "The two biggest don'ts: don't move a crash victim who may have a spine injury unless they're in greater danger where they are (active fire, sinking car, oncoming traffic on a freeway). Moving someone with a cervical spine fracture can convert a survivable injury into permanent paralysis. The two biggest do's: stop severe bleeding and prevent shock. For bleeding — direct pressure with the heel of your hand or a folded shirt for at least 10 minutes without lifting it to check. If pressure alone won't stop arterial bleeding from a limb, a tourniquet (belt, strap, commercial tourniquet) high and tight on the limb above the wound, tightened until bleeding stops. Note the time. Tourniquets save lives — the \"Stop the Bleed\" curriculum reversed decades of medical hesitation about them. For shock — keep the person warm, calm, and lying flat; shock kills people who had survivable injuries because their blood pressure collapses before help arrives. Your job is not to play doctor. Your job is to buy the 8 to 12 minutes it takes for EMS to reach the scene.",
+            "If someone is unresponsive and not breathing normally — no breathing, or only gasping — call 911 (or have someone else call) and start hands-only CPR. Put the heel of one hand on the center of the chest with your other hand on top, lock your elbows, and push hard and fast: at least 2 inches deep, 100 to 120 times a minute (the beat of 'Stayin' Alive'), letting the chest come all the way back up between pushes. Don't stop until EMS takes over, an AED arrives, or the person starts breathing. If an AED is available, turn it on and follow its voice prompts; it will only shock if a shock is needed. If you have to move a person to do CPR, keep the head, neck, and body in line as much as you can — a person who isn't breathing can't wait.",
+            "Two more scene habits help everyone. Tell the 911 dispatcher exactly where you are — the highway, direction of travel, nearest exit or mile marker — and how many people are hurt, then stay on the line; dispatchers can coach you through CPR and bleeding control. And protect yourself: turn on your hazard lights, park well off the road, stay out of travel lanes, and use gloves or a barrier such as a plastic bag if you have to touch blood."
           ],
           "keyPoints": [
             "Duty to render aid (§550.023); Good Samaritan immunity (Civ. Prac. & Rem. Code §§74.151–74.152)",
@@ -5119,6 +8118,39 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Modern combat-medicine research reversed decades of fear about tourniquets — they save lives in arterial limb bleeding. Place high and tight above the wound, tighten until the bleeding stops, note the time so EMS knows how long it's been on. The myth that tourniquets automatically cost the limb is wrong; uncontrolled bleeding costs lives."
+            },
+            {
+              "q": "A crash victim is unresponsive and only gasping. After calling 911, what should you do?",
+              "options": [
+                "Wait for EMS — CPR is only for trained professionals.",
+                "Start hands-only CPR: push hard and fast in the center of the chest, at least 2 inches deep, 100–120 times a minute.",
+                "Give them water to help them breathe.",
+                "Shake them until they respond."
+              ],
+              "correct": 1,
+              "why": "Gasping is not normal breathing. Hands-only CPR keeps blood moving to the brain until EMS or an AED arrives, and the Good Samaritan law protects good-faith rescuers."
+            },
+            {
+              "q": "Someone brings an AED to the scene. What's the right way to use it?",
+              "options": [
+                "Don't touch it unless you're a nurse.",
+                "Turn it on and follow its voice prompts; it shocks only if a shock is needed.",
+                "Shock the person once, then stop CPR for good.",
+                "Use it only if the person is awake."
+              ],
+              "correct": 1,
+              "why": "AEDs are built for untrained bystanders: they talk you through each step and analyze the heart rhythm before allowing a shock. Texas's Good Samaritan statute (§74.151) expressly covers people who use one in good faith."
+            },
+            {
+              "q": "When you call 911 from a highway crash, what's most useful to tell the dispatcher first?",
+              "options": [
+                "Whose fault the crash was.",
+                "Your exact location — highway, direction, nearest exit or mile marker — and how many people are hurt.",
+                "The make and model of every car.",
+                "Your insurance company's name."
+              ],
+              "correct": 1,
+              "why": "Help can't arrive until it knows where to go. Location and number of injured come first; then stay on the line, because dispatchers can coach you through CPR and bleeding control."
             }
           ]
         },
@@ -5237,7 +8269,7 @@ window.APEX_CURRICULUM = {
               "correct": 1
             },
             {
-              "q": "Hit-and-run with injury =",
+              "q": "Leaving the scene of a crash with serious bodily injury =",
               "options": [
                 "Misdemeanor",
                 "3rd-degree felony",
@@ -5288,12 +8320,19 @@ window.APEX_CURRICULUM = {
           "minutes": 15,
           "type": "reading",
           "body": [
-            "Texas SB 9 (and the implementing TDLR rule under Texas Education Code §1001.107) requires every driver education course to cover human trafficking. The reason isn't paperwork — it's that traffickers move people on highways, and the people most likely to notice something off are drivers stopping at the same gas stations, truck stops, and rest areas. Trafficking means using force, fraud, or coercion to make someone perform labor or commercial sex. Minors involved in commercial sex are trafficking victims by definition under federal law — consent isn't a defense.",
+            "Texas Education Code §1001.1021 and TDLR's course rules (16 TAC §84.500) require every driver education course to cover human trafficking prevention. The reason isn't paperwork — it's that traffickers move people on highways, and the people most likely to notice something off are drivers stopping at the same gas stations, truck stops, and rest areas. Trafficking means using force, fraud, or coercion to make someone perform labor or commercial sex. Minors involved in commercial sex are trafficking victims by definition under federal law — consent isn't a defense.",
             "Indicators are rarely cinematic. You're looking for inconsistencies. A passenger who won't make eye contact or who lets a third party answer questions for them. A car or truck cab with someone who looks underage and a driver who doesn't match. Multiple people who appear coached, fearful, or unable to say where they're going. Branding tattoos (a name, a barcode, a dollar sign). At truck stops specifically: people moving between rigs late at night, knocking on cab doors, or being escorted by someone who controls all the money.",
-            "What you do NOT do is intervene. You are an 18-year-old with a driver's license, not a federal agent. Don't confront the suspected trafficker, don't try to \"rescue\" the victim, don't take photos that put you on a camera. You call. The National Human Trafficking Hotline is 1-888-373-7888 (text \"HELP\" to 233733). If someone is in immediate danger, 911. Note the vehicle plate, the make/model, and the direction of travel. That's the help that actually works."
+            "What you do NOT do is intervene. You are a teen driver, not a law enforcement officer. Don't confront the suspected trafficker, don't try to \"rescue\" the victim, don't take photos that put you on a camera. You call. The National Human Trafficking Hotline is 1-888-373-7888 (text \"HELP\" to 233733). If someone is in immediate danger, 911. Note the vehicle plate, the make/model, and the direction of travel. That's the help that actually works.",
+            "Trafficking takes two main forms, and both happen in Texas. Sex trafficking forces or tricks people into commercial sex, often advertised online or run through fake massage businesses, escort services, or hotels and motels along highways. Labor trafficking forces people to work for little or no pay — on farms and ranches, in construction, restaurants, nail salons, factories, private homes as domestic workers, or on traveling sales crews that move from city to city in vans. Common control tactics include taking a person's ID or passport, holding them in a debt they can never pay off, threatening them or their family, and keeping them isolated from anyone who could help.",
+            "Anyone can be a victim, but traffickers look for people who are vulnerable: runaway and homeless youth, young people in foster care, people struggling with addiction, people in debt, and immigrants who don't speak English or fear authorities. Teenagers are often recruited online. A trafficker may pose as a boyfriend or girlfriend who showers someone with gifts and attention, a talent scout or modeling agent, or an employer offering a job with great pay and a free trip. Warning signs for you and your friends: someone you met online pushes you to keep the relationship secret, asks for photos, offers a job that sounds too good to be true, or wants you to travel to meet them. Tell a parent or another trusted adult right away.",
+            "Signs that a person may be a victim include someone who seems fearful, anxious, or submissive; who does not hold their own ID or money; who is not allowed to speak for themselves or go anywhere alone; who shows signs of physical abuse, malnutrition, or exhaustion; who has a story that doesn't add up; or who is a minor in a situation involving commercial sex. One sign by itself proves nothing. A pattern of several is a reason to report.",
+            "How to help, step by step. If anyone is in immediate danger, call 911. Otherwise, call the National Human Trafficking Hotline at 1-888-373-7888 or text 233733; it is free, confidential, open 24 hours a day, and has interpreters in many languages, including Spanish. In Texas you can also report suspicious activity to the Department of Public Safety through iWatchTexas, by app or online. Share what you observed: the date, time, and place; descriptions of the people; and the vehicle's plate, make, model, color, and direction of travel. You don't need to be sure it's trafficking — trained investigators decide that. And remember that victims are not criminals; the goal of a report is to get them help and safety."
           ],
           "keyPoints": [
-            "Required by TX SB 9 / Education Code §1001.107",
+            "Required by Texas Education Code §1001.1021 and TDLR rule (16 TAC §84.500)",
+            "Sex trafficking and labor trafficking both happen in Texas — farms, construction, restaurants, homes, sales crews",
+            "Traffickers target vulnerable people and recruit teens online with fake relationships and job offers",
+            "In immediate danger: 911. Otherwise: 1-888-373-7888, text 233733, or iWatchTexas",
             "Trafficking = force, fraud, or coercion (minors in commercial sex = automatic)",
             "Watch for inconsistencies, not movie clichés",
             "Do NOT intervene — call 1-888-373-7888 or 911",
@@ -5309,7 +8348,7 @@ window.APEX_CURRICULUM = {
                 "Mind your business — you don't actually know anything."
               ],
               "correct": 1,
-              "why": "Per the TDLR-mandated curriculum under Education Code §1001.107, drivers report indicators — they do not intervene. The hotline (1-888-373-7888) and trained investigators handle confirmation. Confrontation endangers the victim and you."
+              "why": "Per the TDLR-mandated curriculum under Education Code §1001.1021, drivers report indicators — they do not intervene. The hotline (1-888-373-7888) and trained investigators handle confirmation. Confrontation endangers the victim and you."
             },
             {
               "q": "Under federal trafficking law, a 16-year-old engaged in commercial sex is:",
@@ -5320,7 +8359,7 @@ window.APEX_CURRICULUM = {
                 "A trafficking victim only if transported across state lines."
               ],
               "correct": 1,
-              "why": "Federal law (and the TX curriculum required by §1001.107) treats any minor in commercial sex as a trafficking victim regardless of consent, force, or interstate transport. The \"they said they wanted to\" defense does not exist."
+              "why": "Federal law (and the TX curriculum required by §1001.1021) treats any minor in commercial sex as a trafficking victim regardless of consent, force, or interstate transport. The \"they said they wanted to\" defense does not exist."
             },
             {
               "q": "Which of these is the WEAKEST trafficking indicator on its own?",
@@ -5332,6 +8371,39 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 2,
               "why": "A tired-looking kid in a back seat is just a tired-looking kid 99.9% of the time. The other three involve control or coercion patterns. Trafficking detection is about clusters of inconsistencies, not single innocuous observations."
+            },
+            {
+              "q": "Which situation is an example of labor trafficking?",
+              "options": [
+                "A teen who works part-time at a restaurant and gets a paycheck every two weeks",
+                "Workers whose boss keeps their IDs, says they owe a debt they can never pay off, and won't let them leave the job site",
+                "A college student doing an unpaid summer internship they applied for",
+                "A family member helping at a relative's business for a weekend"
+              ],
+              "correct": 1,
+              "why": "Confiscated IDs, endless debt, and restricted movement are classic control tactics of labor trafficking — force, fraud, or coercion used to make someone work."
+            },
+            {
+              "q": "Someone you met online two weeks ago says they love you, sends gifts, offers you a high-paying modeling job, and asks you to keep it secret and meet them in another city. What is the safest response?",
+              "options": [
+                "Go, but bring a friend",
+                "Recognize these as common recruitment warning signs, don't go, and tell a parent or another trusted adult",
+                "Ask them for proof the job is real, then decide",
+                "Keep it secret as they asked"
+              ],
+              "correct": 1,
+              "why": "Fast affection, gifts, a too-good-to-be-true job, secrecy, and pressure to travel are recognized trafficking recruitment tactics aimed at teens."
+            },
+            {
+              "q": "You notice a pattern of trafficking indicators but no one appears to be in immediate danger. Which is a correct way to report it?",
+              "options": [
+                "Confront the suspected trafficker yourself",
+                "Call 1-888-373-7888 or text 233733 to the National Human Trafficking Hotline, or report through iWatchTexas",
+                "Post photos online so others can identify them",
+                "Do nothing unless you're certain"
+              ],
+              "correct": 1,
+              "why": "The hotline is free, confidential, and open 24/7, and iWatchTexas sends reports to Texas DPS. You don't need certainty — investigators decide. Call 911 if someone is in immediate danger."
             }
           ]
         },
@@ -5342,15 +8414,19 @@ window.APEX_CURRICULUM = {
           "type": "reading",
           "body": [
             "Per TX Transportation Code §545.420, \"racing on a highway\" doesn't just mean two cars lined up at a light revving engines. The statute covers any attempt to outdistance another vehicle, test the physical endurance or speed of a vehicle, or make a speed record — on any public road, with or without a prearranged agreement. Two cars accelerating hard from a green light to \"see who gets there first\" is racing. A drift meetup that spills onto a public street is racing. A solo top-speed run on a frontage road is racing.",
-            "First offense is a Class B misdemeanor: up to 180 days in jail and a $2,000 fine. If you have a prior or you're intoxicated, it escalates to a Class A (up to a year in jail, $4,000). If someone gets seriously injured, it's a third-degree felony — 2 to 10 years in state prison. If anyone dies, it's a second-degree felony — 2 to 20 years. Texas also forfeits the vehicle: under §545.420(h), a court can permanently take the car used in the race, even if it belongs to your parents.",
-            "License consequences are separate from the criminal penalties. A racing conviction can lead to suspension of your driver license, and police can impound the vehicle involved. Expect your insurance costs to rise sharply for years afterward, and some carriers may decline to renew your policy at all. The car you raced is likely worth less than a few years of that insurance increase."
+            "First offense is a Class B misdemeanor: up to 180 days in jail and a $2,000 fine. It becomes a Class A misdemeanor (up to a year in jail and a $4,000 fine) if you have one prior racing conviction, or if you were intoxicated or had an open container of alcohol at the time. Two prior convictions make it a state jail felony. If anyone suffers bodily injury, it's a third-degree felony — 2 to 10 years in prison. If anyone suffers serious bodily injury or dies, it's a second-degree felony — 2 to 20 years. Texas Education Code §1001.1022 requires every driver education course to teach these dangers and consequences.",
+            "The car and the license pay too. Under §545.420(i), an officer must have the vehicle used in a race towed to a storage facility (or held as evidence), and the owner must pay all towing and storage fees before getting it back — even if the owner is your parent who had no idea. Under Transportation Code §521.350, your driver license is automatically suspended for one year when you are convicted of racing. The court must also order at least 10 hours of community service. If you are under 18, any occupational license you get during the suspension can only be used to drive between home and school.",
+            "Then come the costs nobody mentions at the scene. Expect your insurance costs to rise sharply for years afterward, and some carriers may decline to renew your policy at all — on a family policy, that hits your parents too. A criminal record can follow you into college and job applications. The car you raced is likely worth less than a few years of that insurance increase.",
+            "Why is racing so deadly? Every factor that turns a mistake into a fatal crash is pushed to the limit at once: very high speed, which multiplies stopping distance and crash force; attention locked on the other car instead of the road; and usually a street full of intersections, driveways, parked cars, and pedestrians who have no idea a race is coming. The people killed in street racing crashes are often not the racers but spectators, passengers, and other drivers. Takeover meetups, where crowds block an intersection so drivers can do donuts and drifts, put spectators within a few feet of a car that is sliding out of control.",
+            "Racing is also about pressure, and new drivers get pressured. A car pulls up next to you and revs its engine, or a friend in the passenger seat says, 'Go, go — beat him.' The skill that matters is refusing. Ease off, let the other car go, change lanes or turn off, and if a driver keeps harassing you, call 911 when you're safely stopped. If friends are planning a takeover or a race, don't go and don't ride along — passengers and spectators can be charged as participants, because the law covers anyone who participates 'in any manner.' If you want to drive fast, Texas has legal options: race tracks and supervised track days where speed happens in a controlled place with safety crews."
           ],
           "keyPoints": [
             "TX Transp. Code §545.420 — racing includes any attempt to outdistance or test speed",
-            "First offense: Class B misdemeanor (up to 180 days jail, $2,000 fine)",
-            "Serious injury → 3rd-degree felony; death → 2nd-degree felony (up to 20 years)",
-            "Vehicle forfeiture available — even if the car is your parents'",
-            "License suspension possible, plus years of higher insurance costs"
+            "First offense: Class B misdemeanor (up to 180 days jail, $2,000 fine); prior, intoxication, or open container → Class A",
+            "Bodily injury → 3rd-degree felony; serious bodily injury or death → 2nd-degree felony (up to 20 years)",
+            "The vehicle is towed and stored, and the owner pays the fees — even if it's your parents' car",
+            "Conviction = automatic one-year license suspension plus at least 10 hours of community service (§521.350)",
+            "Participating 'in any manner' is an offense — don't race, ride along, or join a takeover"
           ],
           "quiz": [
             {
@@ -5365,26 +8441,59 @@ window.APEX_CURRICULUM = {
               "why": "§545.420 covers attempts to outdistance another vehicle, test speed/endurance, or set a speed record — solo or otherwise. Cruising 5 over with traffic is speeding, not racing. The other three all fit the statutory definition."
             },
             {
-              "q": "Your friend is driving his parents' car when he gets convicted of racing under §545.420. The parents had no idea. What can a TX court do to the car?",
+              "q": "Your friend is driving his parents' car when police stop him for racing under §545.420. The parents had no idea. What happens to the car?",
               "options": [
                 "Nothing — the parents are the registered owners.",
-                "Order it impounded for 30 days, then returned.",
-                "Permanently forfeit the vehicle under §545.420(h), even though the parents own it.",
-                "Forfeit it only if drugs were also involved."
+                "The officer releases it to your friend at the scene.",
+                "The officer must have it towed to a storage facility, and the owner must pay all towing and storage fees to get it back.",
+                "It is held only if drugs were also involved."
               ],
               "correct": 2,
-              "why": "§545.420(h) allows permanent forfeiture of the vehicle used in racing regardless of who holds the title. Parental ignorance is not a defense to forfeiture. This is one of the reasons insurance carriers treat racing convictions as catastrophic."
+              "why": "§545.420(i) requires the officer to have the vehicle towed and stored (unless it's seized as evidence), and the owner is liable for all removal and storage fees, whether or not they knew."
             },
             {
-              "q": "A street race in Texas ends with a bystander seriously injured. The minimum criminal exposure for the driver is:",
+              "q": "A street race in Texas ends with a bystander seriously injured. The offense is:",
               "options": [
                 "Class B misdemeanor (up to 180 days).",
                 "Class A misdemeanor (up to 1 year).",
-                "Third-degree felony (2 to 10 years in state prison).",
-                "Second-degree felony (2 to 20 years)."
+                "Third-degree felony (2 to 10 years in prison).",
+                "Second-degree felony (2 to 20 years in prison)."
+              ],
+              "correct": 3,
+              "why": "Under §545.420(h), racing that causes serious bodily injury or death is a second-degree felony. Racing that causes bodily injury that isn't serious is a third-degree felony under §545.420(g). \"I didn't mean to hit anyone\" is irrelevant once you chose to race."
+            },
+            {
+              "q": "You're convicted of racing on a highway. What happens to your driver license under Transportation Code §521.350?",
+              "options": [
+                "Nothing — license penalties apply only to DWI",
+                "It is automatically suspended for one year, and you must do at least 10 hours of community service",
+                "You get 2 points but keep driving",
+                "It's suspended for 30 days"
+              ],
+              "correct": 1,
+              "why": "A racing conviction automatically suspends the license for one year. If you're under 18, an occupational license during that time is limited to driving between home and school."
+            },
+            {
+              "q": "Your friend is driving and says she's going to race the car next to you at the light. You're in the passenger seat. What's the best move?",
+              "options": [
+                "Cheer her on — passengers can't get in trouble",
+                "Film it for social media",
+                "Tell her clearly not to race, and if she won't listen, ask to be let out somewhere safe and don't ride with her again",
+                "Stay quiet so you don't embarrass her"
               ],
               "correct": 2,
-              "why": "Per §545.420(d), racing that causes serious bodily injury is a third-degree felony — 2 to 10 years. If the injury becomes a death, it escalates to a second-degree felony (2 to 20). Either way, \"I didn't mean to hit anyone\" is irrelevant once you elected to race."
+              "why": "§545.420 makes it an offense to participate 'in any manner,' and passengers die in racing crashes. Speaking up, or getting out, is the safe and legal choice."
+            },
+            {
+              "q": "Which statement about street racing is TRUE?",
+              "options": [
+                "It's legal on an empty road at night",
+                "A solo run to set a top-speed record on a public road can count as racing",
+                "It's only illegal if money is bet on it",
+                "Only the winner can be charged"
+              ],
+              "correct": 1,
+              "why": "The statute covers attempts to make a vehicle speed record and tests of speed, not just two-car races, on any public road at any time."
             }
           ]
         },
@@ -5396,13 +8505,18 @@ window.APEX_CURRICULUM = {
           "body": [
             "Texas law treats work zones seriously. Traffic fines for offenses committed in a marked construction or maintenance work zone are doubled when workers are present — speeding, following too close, unsafe lane changes. Causing a crash that injures or kills a worker can lead to criminal charges, including felony charges, on top of civil liability that can be very large.",
             "Work zones are dangerous in ways most teen drivers underestimate, and many of the people hurt in work-zone crashes are drivers and passengers, not just workers. The hazards stack: sudden lane shifts, narrower lanes, concrete barriers inches from your mirror, equipment entering and exiting traffic, and the driver in front of you braking for cones they didn't see until the last second. Phone glances that you \"get away with\" on an empty highway turn into rear-end crashes in a work zone almost immediately.",
-            "The TX Move Over / Slow Down law (Transp. Code §545.157) intersects with work zones constantly. Whenever a stopped vehicle on the shoulder or in a closed lane has activated flashing lights — TxDOT trucks, police, tow, utility — you must either change lanes away from it OR slow to 20 mph below the posted limit (or to 5 mph if the posted limit is 25 or below). In a work zone, violating this is the kind of mistake that turns a ticket into a criminal case if anyone gets hurt. Treat orange cones the way you'd treat a school zone with kids visible — speed down, phone away, hands at 9-and-3."
+            "The TX Move Over / Slow Down law (Transp. Code §545.157) intersects with work zones constantly. Whenever a stopped vehicle on the shoulder or in a closed lane has activated flashing lights — TxDOT trucks, police, tow, utility — you must either change lanes away from it OR slow to 20 mph below the posted limit (or to 5 mph if the posted limit is under 25). In a work zone, violating this is the kind of mistake that turns a ticket into a criminal case if anyone gets hurt. Treat orange cones the way you'd treat a school zone with kids visible — speed down, phone away, hands at 9-and-3.",
+            "Move Over covers more vehicles than most drivers realize. Under §545.157 it applies to stopped police, fire, and EMS vehicles with emergency lights; stopped tow trucks; TxDOT and highway construction or maintenance vehicles using warning lights when no cones or barrier separate them from traffic; utility service vehicles; stopped garbage and recycling trucks working at the roadside; and toll-road vehicles. TxDOT reports that since September 1, 2025, the law also covers certain animal control and parking enforcement vehicles. If you see flashing lights on a vehicle at the edge of the road, assume the law applies.",
+            "The penalties were raised because drivers kept hitting people on the shoulder. A first Move Over offense is a fine of $500 to $1,250. A second offense within five years is $1,000 to $2,000, and the court may suspend your license for up to six months. If the violation causes bodily injury to someone, it becomes a Class A misdemeanor — up to a year in jail and a $4,000 fine — and a repeat injury offense is a state jail felony. In a work zone with workers present, other traffic fines are doubled on top of that.",
+            "Module 6 covers the signs, flaggers, and safe-driving habits for work zones in detail. The civic part is simple: the people in orange vests and the troopers, tow operators, and paramedics on the shoulder are doing their jobs a few feet from traffic so the rest of us can drive safely. Giving them a lane, or a big cut in speed, costs you a few seconds. Not doing it can cost someone their life."
           ],
           "keyPoints": [
             "Texas doubles traffic fines in work zones when workers are present",
             "Injuring or killing a worker can bring felony charges",
             "Work-zone crashes injure and kill drivers and passengers, not just workers",
-            "TX Move Over §545.157: change lanes OR slow to limit-minus-20 (or 5 mph if limit ≤ 25)",
+            "TX Move Over §545.157: change lanes OR slow to limit-minus-20 (or 5 mph if the limit is under 25)",
+            "Move Over covers police, fire, EMS, tow, TxDOT, construction, utility, garbage, and toll vehicles with lights on",
+            "Move Over fines: $500–$1,250 first; $1,000–$2,000 repeat; Class A misdemeanor if someone is injured",
             "Phone away, speed down, no exceptions"
           ],
           "quiz": [
@@ -5429,15 +8543,37 @@ window.APEX_CURRICULUM = {
               "why": "§545.157 requires you to either move over OR slow to 20 below the posted limit when any vehicle with activated flashing lights is on the shoulder. If you can't safely change lanes, slowing to 45 satisfies the law. Maintaining 65 next to a stopped TxDOT crew is exactly what the statute was passed to prevent."
             },
             {
-              "q": "A driver in a TX work zone is distracted by their phone, drifts into a closed lane, and kills a flagger. The most likely criminal charge against the driver is:",
+              "q": "What is the fine range for a first violation of the Texas Move Over / Slow Down law when no one is hurt?",
               "options": [
-                "A Class C traffic ticket.",
-                "A Class B misdemeanor.",
-                "A state jail felony (180 days to 2 years).",
-                "A second-degree felony (2 to 20 years)."
+                "Up to $200",
+                "$500 to $1,250",
+                "$25 to $99",
+                "There is no fine for a first offense"
               ],
-              "correct": 3,
-              "why": "A death caused by a distracted driver in a work zone can be prosecuted as a felony, and the most serious charges carry 2 to 20 years in prison. \"I was just looking at a notification\" is not a defense."
+              "correct": 1,
+              "why": "Under §545.157(c), a first offense is a fine of $500 to $1,250. A repeat within five years is $1,000 to $2,000, and causing bodily injury makes it a Class A misdemeanor."
+            },
+            {
+              "q": "A city garbage truck is stopped at the curb on a 30-mph street with its warning lights on, and there's only one lane in your direction. What does Move Over require?",
+              "options": [
+                "Nothing — Move Over is only for police and ambulances",
+                "Slow to 10 mph (20 below the 30-mph limit) while passing",
+                "Honk and pass at the speed limit",
+                "Stop until the truck leaves"
+              ],
+              "correct": 1,
+              "why": "Stopped garbage and recycling trucks working at the roadside are covered. If you can't move over a lane, slow to 20 mph below the posted limit — here, 10 mph."
+            },
+            {
+              "q": "A driver who violates the Move Over law and injures a tow-truck operator faces:",
+              "options": [
+                "A warning",
+                "Only the normal $500–$1,250 fine",
+                "A Class A misdemeanor, with up to a year in jail and a $4,000 fine",
+                "Traffic school"
+              ],
+              "correct": 2,
+              "why": "When a Move Over violation results in bodily injury, §545.157(c)(2) makes it a Class A misdemeanor. A repeat injury offense is a state jail felony."
             }
           ]
         },
@@ -5446,13 +8582,34 @@ window.APEX_CURRICULUM = {
           "title": "Traffic stops — your rights, the officer's duties (CSEA)",
           "minutes": 15,
           "type": "reading",
+          "media": [
+            {
+              "kind": "video",
+              "title": "Flashing Lights — Community Safety Education Act video",
+              "provider": "Texas Department of Licensing and Regulation",
+              "url": "https://youtu.be/wn9NegqFqlk",
+              "embedUrl": "https://www.youtube.com/embed/wn9NegqFqlk",
+              "durationSec": 965,
+              "required": true,
+              "requirement": "Education Code §1001.109 — demonstration of proper actions during a traffic stop",
+              "sourcePage": "https://www.tdlr.texas.gov/driver/curriculum-resources.htm"
+            }
+          ],
           "body": [
-            "The Community Safety Education Act (TX HB 2305, 2017) requires every Texas driver education course to teach traffic-stop interactions — your rights, your responsibilities, and the officer's duties. The legal basis is Texas Education Code §1001.110. It exists because most people only learn how a traffic stop works while in the middle of one, which is the worst possible time. The point is to make the next five minutes predictable for both sides.",
+            "The Community Safety Education Act (Senate Bill 30, 2017) requires every Texas driver education course to teach traffic-stop interactions — your rights, your responsibilities, and the officer's duties. The legal basis is Texas Education Code §1001.109. It exists because most people only learn how a traffic stop works while in the middle of one, which is the worst possible time. The point is to make the next five minutes predictable for both sides.",
             "When you see the lights: signal, slow, and pull over to the right shoulder as soon as it's safe. If you're on a freeway, the nearest well-lit shoulder or exit is fine — you don't have to stop in a dangerous spot. Put it in park, turn off the engine, turn on your interior light if it's dark, lower the driver's window, and put both hands visibly on the wheel. Don't reach for your wallet, registration, or phone until the officer asks. Tell the officer if you have a License to Carry and where the firearm is. You must provide your license, registration, and proof of insurance on request. You do not have to answer questions like \"do you know why I stopped you?\" — a polite \"I'd rather not guess, officer\" is legal and fine.",
-            "The officer has duties too. Under §1001.110 and the model curriculum, officers are expected to identify themselves, state the reason for the stop, and conduct themselves professionally. You have the right to ask why you were stopped, to record the interaction (Texas is a one-party consent state for audio), and to receive a written citation or warning rather than a verbal one. If you believe the officer acted improperly, the time to fight that is later — through a complaint to the agency or a court challenge to the citation. Arguing on the shoulder of I-35 has never once helped anyone's case, and it has gotten people hurt."
+            "The officer has duties too. Peace officers enforce traffic and criminal laws to keep roads safe, and they are trained to approach every stop with caution because they can't know who is in the car. Under the CSEA curriculum, officers are expected to identify themselves, explain the reason for the stop, and conduct themselves professionally. You may politely ask why you were stopped and ask for the officer's name and badge number, and you may record the interaction as long as you don't interfere. If you believe the officer acted improperly, the time to fight that is later — through a complaint to the agency or a court challenge to the citation. Arguing on the shoulder of I-35 has never once helped anyone's case, and it has gotten people hurt.",
+            "Required activity: watch \"Flashing Lights,\" the official Community Safety Education Act video produced for TDLR with DPS, the Texas Commission on Law Enforcement, and the Texas Education Agency (about 16 minutes). It is posted on TDLR's YouTube channel at youtu.be/wn9NegqFqlk. The video shows two versions of the same traffic stop — one full of common mistakes by both sides and one done the right way — and walks through the proper actions for drivers, passengers, and officers. Watch it with your parent-instructor and talk through what changed between the two stops.",
+            "Know the identification law. Texas Transportation Code §521.025 requires you to carry your driver license while driving and to show it when a peace officer asks. Under Penal Code §38.02, it is an offense to give a false name, address, or date of birth to an officer who has lawfully detained or arrested you, and a driver who is lawfully stopped and doesn't show a license must give their name, license number, address, and date of birth when asked. Passengers generally don't have to identify themselves unless they are lawfully arrested, but they must never give false information, and everyone should keep their hands visible and follow lawful instructions, such as staying in the car or stepping out.",
+            "Know the rules about questioning and searches. You have the right to remain silent about where you're going or what you've been doing, and you can say so politely. If an officer asks to search your car, you may say, 'I don't consent to a search.' An officer may still search if they have probable cause or another legal basis; if that happens, do not physically resist or argue — state that you don't consent and let a court sort it out later. If you receive a citation, signing it is a promise to appear in court or pay, not an admission of guilt, and refusing to sign can lead to arrest. Both sides have consequences for failing to follow the law: a driver who flees, resists, or lies can face criminal charges, and an officer who violates someone's rights can face discipline and lawsuits.",
+            "How and where to file a complaint or a compliment. Texas law requires every law enforcement agency to have a process for receiving complaints and compliments about its officers and to tell the public how to use it. Note the officer's name, badge number, agency (city police, county sheriff, constable, or Texas DPS), and the date, time, and location — the citation itself lists much of this. Then contact that agency: most have an online form, an email address, or an internal affairs or professional standards office, and you can also file in person or by mail. Compliments go through the same channels and matter; agencies use them in officer evaluations. If you think a citation was wrong, contest it in the court listed on the ticket."
           ],
           "keyPoints": [
-            "Required by TX HB 2305 / Education Code §1001.110",
+            "Required by the Community Safety Education Act (SB 30, 2017) / Education Code §1001.109",
+            "Watch TDLR's \"Flashing Lights\" CSEA video (about 16 min) — youtu.be/wn9NegqFqlk",
+            "Drivers must show a license on request (§521.025); never give an officer false identifying information (Penal Code §38.02)",
+            "You may decline consent to a search — but never physically resist; signing a citation is not an admission of guilt",
+            "File complaints or compliments with the officer's agency: name, badge number, date, time, place",
             "Pull over safely, park, kill engine, interior light on, window down, hands on wheel",
             "Disclose License to Carry and firearm location if applicable",
             "You must show license/registration/insurance; you don't have to guess at violations",
@@ -5460,7 +8617,7 @@ window.APEX_CURRICULUM = {
           ],
           "quiz": [
             {
-              "q": "Per the Community Safety Education Act curriculum (Education Code §1001.110), which of these are you legally required to provide during a TX traffic stop?",
+              "q": "Per the Community Safety Education Act curriculum (Education Code §1001.109), which of these are you legally required to provide during a TX traffic stop?",
               "options": [
                 "Your driver's license, vehicle registration, and proof of insurance.",
                 "A verbal explanation of where you were going and why.",
@@ -5468,7 +8625,7 @@ window.APEX_CURRICULUM = {
                 "Your social media passwords if requested."
               ],
               "correct": 0,
-              "why": "§1001.110's model curriculum lists license, registration, and proof of insurance as the documents you must produce on request. You are not required to explain your destination, consent to a search, or hand over passwords. Politely declining to answer non-required questions is legal."
+              "why": "The §1001.109 traffic-stop curriculum lists license, registration, and proof of insurance as the documents you must produce on request. You are not required to explain your destination, consent to a search, or hand over passwords. Politely declining to answer non-required questions is legal."
             },
             {
               "q": "You have a TX License to Carry and a pistol in the glove box. An officer pulls you over. What does the CSEA curriculum recommend?",
@@ -5490,9 +8647,310 @@ window.APEX_CURRICULUM = {
                 "Speed off — the stop was illegitimate anyway."
               ],
               "correct": 2,
-              "why": "The CSEA curriculum and §1001.110 emphasize that the roadside is not the venue for legal arguments. Comply, document (including recording — TX is one-party consent), and use the agency complaint process or court for any remedy. Refusing to sign in TX can itself be an arrestable offense."
+              "why": "The CSEA curriculum required by §1001.109 emphasizes that the roadside is not the venue for legal arguments. Comply, document (including recording — TX is one-party consent), and use the agency complaint process or court for any remedy. Refusing to sign in TX can itself be an arrestable offense."
+            },
+            {
+              "q": "You're the driver in a lawful traffic stop and you left your license at home. The officer asks for your name, license number, address, and date of birth. Under Penal Code §38.02, you must:",
+              "options": [
+                "Refuse — you only have to talk to a lawyer",
+                "Give the information truthfully; refusing or giving false information is an offense",
+                "Give a friend's name so you don't get a ticket",
+                "Only give your first name"
+              ],
+              "correct": 1,
+              "why": "A lawfully detained driver who doesn't display a license must give their name, license number, residence address, and date of birth on request, and giving false information to an officer who has detained you is a separate offense."
+            },
+            {
+              "q": "An officer asks if they can search your car. You don't want them to. What is the lawful, safe response?",
+              "options": [
+                "Physically block the door",
+                "Calmly say, \"I don't consent to a search,\" and if the officer searches anyway, don't resist — challenge it later",
+                "Drive away",
+                "Argue loudly until the officer gives up"
+              ],
+              "correct": 1,
+              "why": "You may decline consent. An officer with probable cause can search anyway, and resisting puts everyone at risk. The legality of a search is decided later, in court."
+            },
+            {
+              "q": "An officer helped you safely after a crash and you want to thank them officially. How do you submit a compliment?",
+              "options": [
+                "You can't — agencies only take complaints",
+                "Contact the officer's agency (online form, email, phone, or in person) with the officer's name or badge number, date, time, and location",
+                "Post it on the officer's personal social media",
+                "Mail it to TDLR"
+              ],
+              "correct": 1,
+              "why": "Texas law enforcement agencies must have a process for both complaints and compliments and must tell the public how to use it. Compliments go to the officer's agency, just like complaints."
             }
           ]
+        },
+        {
+          "id": "11.6",
+          "title": "Recreational water safety — boating laws and the TPWD video",
+          "minutes": 30,
+          "type": "reading",
+          "media": [
+            {
+              "kind": "video",
+              "title": "Never Happens: True Stories from Texas Boaters and Swimmers",
+              "provider": "Texas Parks and Wildlife Department",
+              "url": "https://youtu.be/-qZJXEPh6PA",
+              "embedUrl": "https://www.youtube.com/embed/-qZJXEPh6PA",
+              "durationSec": 636,
+              "required": true,
+              "requirement": "POI-DE 11.1.5(A) — recreational water safety video from Texas Parks and Wildlife",
+              "sourcePage": "https://www.tdlr.texas.gov/driver/curriculum-resources.htm"
+            }
+          ],
+          "body": [
+            "Why does a driver education course talk about boats and swimming? Because the Texas Legislature decided that the choices that keep you alive on the road — staying sober, buckling up, paying attention, and respecting conditions — are the same ones that keep you alive on the water, and that teenagers in driver education are the right audience to hear it. Texas has thousands of miles of rivers, more than a hundred major lakes and reservoirs, and hundreds of miles of Gulf coastline, and every summer people drown in them. Drowning is the cause of death in about three out of four recreational boating deaths in the U.S., and nearly nine out of ten of those who drowned were not wearing a life jacket.",
+            "Required activity: watch the Texas Parks and Wildlife Department video \"Never Happens: True Stories from Texas Boaters and Swimmers\" (10 minutes 36 seconds). It is the recreational water safety video TDLR requires in every Texas driver education course, and it is posted by TPWD at youtu.be/-qZJXEPh6PA. Young Texans tell, in their own words, what happened on days that started as a party at the lake or a float on the river. Watch the whole video, ideally with your parent-instructor, and then answer the questions in this chapter. A companion video, \"Beautiful But Gone,\" tells the same kind of stories from parents' point of view.",
+            "Life jackets are the single most effective piece of water safety gear, and Texas law sets clear rules. On any recreational boat under 26 feet long, children younger than 13 must wear a U.S. Coast Guard-approved life jacket whenever the boat is underway — and that includes drifting, not just running with the motor on. Everyone else on board must have a properly fitting, Coast Guard-approved life jacket that is easy to reach, not buried in a locker. Anyone on a personal watercraft (PWC, such as a Jet Ski or WaveRunner) must wear one, and inflatable life jackets are not approved for PWC riders or for people being towed on skis, tubes, or wakeboards. A life jacket only works if it's on you before you hit the water; accidents happen too fast to put one on.",
+            "Texas also requires boater education. If you were born on or after September 1, 1993, you must pass a TPWD-approved boater education course (or an equivalency exam) before operating a personal watercraft, a motorboat with more than 15 horsepower, or a sailboat over 14 feet, unless a qualified adult is on board. You must be at least 13 to operate one of these alone, and you must carry your boater education card and a photo ID. Children under 13 may not operate a PWC unless an adult 18 or older is on board. Courses are offered in classrooms and online.",
+            "Personal watercraft have extra rules because they are fast, hard to steer at low throttle, and often driven by beginners. In Texas it is illegal to operate a PWC between sunset and sunrise. Within 50 feet of another boat, a PWC, a person in the water, a dock, an object, or the shore, you may go only at headway speed — just fast enough to steer, without making a wake. If a boat or PWC has an engine cut-off switch, the operator must attach the lanyard to their body or clothing (or carry the wireless fob) so the engine stops if they fall off. And just like on the road, the person at the controls is responsible for watching where they are going and for the safety of everyone around them.",
+            "Alcohol is the leading known factor in fatal boating accidents, and on the water its effects get worse. Sun, wind, glare, noise, and the motion of the boat cause fatigue that makes a drink hit harder. Texas law treats boating while intoxicated (BWI, Penal Code §49.06) much like driving while intoxicated: \"intoxicated\" means a blood alcohol concentration of 0.08 or more, or not having the normal use of your mental or physical faculties, and a first offense is a misdemeanor that can bring jail time and a fine. Game wardens patrol Texas lakes and can stop and inspect any boat. If you are arrested for BWI on a boat with 50 horsepower or more and refuse a breath or blood test, your driver license can be suspended — 180 days for a first refusal. And of course, anyone under 21 may not legally drink at all.",
+            "Safe operation follows a few basic rules. Check the weather before you go and head in at the first sign of lightning or high wind. Don't overload the boat; the capacity plate shows the maximum number of people and weight. Keep a sharp lookout and keep to the right when meeting another boat head-on. Keep people away from the back of the boat while the engine is running, where propellers and carbon monoxide from the exhaust can kill. If you are involved in a boating accident, Texas law requires you to stop, give aid, and exchange information, and to report the accident to a game warden or local law enforcement if someone dies or disappears, is injured beyond first aid, or there is more than $2,000 in damage.",
+            "Many drownings involve no boat at all. Learn to swim well, and never swim alone. When children are in or near water, assign a \"water watcher\" — one adult whose only job is to watch them, with no phone. Lakes and rivers hide drop-offs, currents, cold water, and underwater obstacles, so enter feet first and never dive into water you haven't checked. Rivers can rise fast after rain upstream, even when it's sunny where you are. On the Gulf coast, a rip current can pull a strong swimmer away from shore; don't fight it — swim parallel to the beach until you are out of it, then swim in, or float and wave for help.",
+            "Water safety also belongs on the road. Texas has more flood deaths than any other state, and many of them happen when someone drives into a flooded road or low-water crossing. Just six inches of moving water can make a car lose control or stall, about a foot of water can float many vehicles, and two feet of rushing water can carry away most vehicles, including SUVs and pickups. You cannot tell how deep the water is or whether the road under it has washed away. The rule is Turn Around, Don't Drown: find another route or wait. In Texas, driving around a barricade or warning sign placed because water is over the road is a Class B misdemeanor (Transportation Code §472.022).",
+            "Put it all together and water safety sounds a lot like the rest of this course. Wear the safety equipment every time. Learn the rules before you operate anything with a motor. Keep alcohol away from anyone at the controls. Watch the conditions and respect them. And when you're responsible for other people, especially children, give them your full attention. The video's title is the excuse almost everyone in it once believed: it never happens — until the day it does."
+          ],
+          "keyPoints": [
+            "Required: watch TPWD's \"Never Happens\" water safety video (10:36) — youtu.be/-qZJXEPh6PA",
+            "Under 13 must wear a life jacket on a boat under 26 ft while underway; everyone needs an accessible one",
+            "PWC riders must wear a life jacket; inflatables are not approved for PWC or towed sports",
+            "Born on or after Sept. 1, 1993: boater education required for PWCs, boats over 15 hp, and sailboats over 14 ft",
+            "No PWC between sunset and sunrise; headway speed within 50 feet of boats, people, docks, and shore",
+            "BWI (Penal Code §49.06) uses the same 0.08 / normal-faculties test as DWI; refusing a test can suspend your driver license",
+            "Report boating accidents with death, injury beyond first aid, or over $2,000 damage",
+            "Turn Around, Don't Drown — 2 feet of moving water can sweep away most vehicles"
+          ],
+          "quiz": [
+            {
+              "q": "On a 20-foot ski boat drifting in the middle of a Texas lake with the engine off, who must be wearing a life jacket?",
+              "options": [
+                "No one, because the boat isn't moving under power",
+                "Every child younger than 13, because the boat is still underway when drifting",
+                "Only the person driving",
+                "Only people who can't swim"
+              ],
+              "correct": 1,
+              "why": "On boats under 26 feet, children under 13 must wear a Coast Guard-approved life jacket while the boat is underway, and drifting counts. Everyone else must have one within easy reach."
+            },
+            {
+              "q": "You were born in 2010 and want to drive your family's 90-horsepower boat by yourself. What does Texas require?",
+              "options": [
+                "Nothing — a driver license covers boats",
+                "You must be at least 13, pass a TPWD-approved boater education course, and carry your boater education card and photo ID",
+                "You must be 18",
+                "Only a parent's written permission"
+              ],
+              "correct": 1,
+              "why": "Anyone born on or after September 1, 1993 needs boater education to operate a boat over 15 hp. You must be 13 to operate alone."
+            },
+            {
+              "q": "Which life jacket is NOT approved for riding a personal watercraft?",
+              "options": [
+                "A Coast Guard-approved foam vest",
+                "An inflatable life jacket",
+                "A properly fitting Type III vest",
+                "A Coast Guard-approved jacket with a PWC rating"
+              ],
+              "correct": 1,
+              "why": "Inflatable life jackets are not approved for PWC riders or for people being towed on skis, tubes, or wakeboards."
+            },
+            {
+              "q": "It's 9:30 p.m. and a friend wants to take the Jet Ski out for a quick ride under the moon. Under Texas law:",
+              "options": [
+                "It's legal if the PWC has lights",
+                "It's illegal — PWCs may not be operated between sunset and sunrise",
+                "It's legal at headway speed",
+                "It's legal if everyone wears a life jacket"
+              ],
+              "correct": 1,
+              "why": "Texas prohibits operating a personal watercraft between sunset and sunrise."
+            },
+            {
+              "q": "What legal limit defines \"intoxicated\" for boating while intoxicated (BWI) in Texas?",
+              "options": [
+                "0.15 BAC, because boats are slower than cars",
+                "0.08 BAC or more, or not having the normal use of mental or physical faculties — the same test as DWI",
+                "There is no limit on the water",
+                "Only drugs count on the water"
+              ],
+              "correct": 1,
+              "why": "Texas uses the same definition of intoxicated for BWI as for DWI. Refusing a test after a BWI arrest can also suspend your driver license."
+            },
+            {
+              "q": "Your PWC is equipped with an engine cut-off switch lanyard. What must you do with it?",
+              "options": [
+                "Leave it in the storage compartment",
+                "Attach it to your body, clothing, or life jacket so the engine stops if you fall off",
+                "Use it only at night",
+                "Give it to a passenger to hold"
+              ],
+              "correct": 1,
+              "why": "If a PWC or boat has a cut-off switch, the operator must use it. A rider who falls off can't be run over by — or left behind by — a runaway craft."
+            },
+            {
+              "q": "After heavy rain, the road ahead dips into a low-water crossing covered by moving water about a foot and a half deep. What should you do?",
+              "options": [
+                "Drive through slowly in a high vehicle",
+                "Follow the car ahead that just made it across",
+                "Turn around and find another route or wait",
+                "Speed through to avoid stalling"
+              ],
+              "correct": 2,
+              "why": "A foot of water can float many vehicles, and two feet of moving water can sweep away most SUVs and pickups. The road under the water may be gone. Turn Around, Don't Drown."
+            },
+            {
+              "q": "You're watching younger cousins swim at a lake. What is the most important thing you can do?",
+              "options": [
+                "Check your phone between laps",
+                "Act as the water watcher — keep your eyes on the children the whole time with no distractions",
+                "Let them swim alone in shallow water",
+                "Allow diving off the dock into unchecked water"
+              ],
+              "correct": 1,
+              "why": "Drowning is fast and often silent. A dedicated, undistracted water watcher is one of the most effective ways to prevent it."
+            }
+          ],
+          "worked": {
+            "setup": "It's the Fourth of July at Lake Travis. Your friend's older brother, 22, has been drinking since noon and wants to drive the family's 200-hp boat back to the marina. The life jackets are in a locker under the seats, and your 10-year-old cousin is on board.",
+            "walkthrough": "Wrong way: you go along because 'it's just a boat' and the marina is close. He is likely over 0.08, which is BWI under Penal Code §49.06; sun and waves make the alcohol worse; and if anyone goes into the water, the life jackets in the locker won't help. Your cousin, under 13, is also required to be wearing one while the boat is underway. Right way: put a life jacket on your cousin now and grab one for yourself. Say plainly that he shouldn't drive. If there's a sober adult who has taken boater education, they take the controls; if not, call the marina or a sober friend to come get you, or wait at anchor until someone sober can drive. The video you just watched is made of days that ended differently because nobody said anything."
+          },
+          "miniScenario": {
+            "prompt": "You're floating the Guadalupe River with friends. It's sunny, but clouds have been building upstream all afternoon, and the water is starting to look muddy and move faster. What do you do?",
+            "options": [
+              "Keep floating — it's sunny here, so the storm doesn't matter.",
+              "Get out of the river at the next safe exit point and move to higher ground.",
+              "Tie your tubes together so nobody gets separated and keep going."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Rain upstream can raise a river quickly where you are, even under a clear sky. Muddy, faster water is a warning sign."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Rising, muddy, faster water means the river is changing. Get out early and move to higher ground before it becomes dangerous."
+              },
+              "2": {
+                "good": false,
+                "body": "Tubes tied together can snag on trees or rocks in fast water and trap people. Getting out of the water is the safe choice."
+              }
+            }
+          }
+        },
+        {
+          "id": "11.7",
+          "title": "Litter prevention and clean air — Don't Mess with Texas",
+          "minutes": 20,
+          "type": "reading",
+          "body": [
+            "Litter is any trash that ends up somewhere other than an approved place for it — a can tossed from a window, a fast-food bag left at a rest area, a cigarette butt flicked onto the shoulder, or a mattress dumped on a county road. Texas law (Health and Safety Code §365.012) makes it an offense to dispose of litter anywhere that isn't an approved solid-waste site, including on or within 300 feet of a public highway, on a right-of-way, on public or private property, or into the state's lakes, rivers, and coastal waters. Every Texas driver education course must cover litter prevention under Education Code §1001.107.",
+            "The penalties depend on how much you dump. Five pounds or less (or five gallons or less) — roughly a bag of fast-food trash — is a Class C misdemeanor, with a fine of up to $500. More than five pounds but less than 500 pounds is a Class B misdemeanor, punishable by up to 180 days in jail and a $2,000 fine. Larger amounts become a Class A misdemeanor, and 1,000 pounds or more is a state jail felony. Throwing a lit cigarette, match, or cigar onto a roadside or open land that starts a fire is a separate offense with its own fine and possible jail time; in a Texas drought, one cigarette can start a grass fire that burns homes.",
+            "Litter doesn't only come from people tossing things. A lot of it blows out of pickup beds and trailers. Texas law (Transportation Code chapter 725) requires a vehicle carrying loose material to keep it from blowing or spilling — with sides, a closed tailgate, and a cover that is firmly secured when the load could blow out — and violations carry a fine of $25 to $500. If you're hauling trash, yard waste, or furniture, tie it down and cover it. Road debris isn't just ugly: drivers swerving to avoid objects in the road cause crashes, and a loose object can come through a windshield.",
+            "TxDOT's answer is Don't Mess with Texas, a litter-prevention campaign that started in 1986 and became one of the best-known slogans in the state. TxDOT and its partners spend tens of millions of dollars every year picking up litter along state highways — money that could have paved roads or improved safety. Through Don't Mess with Texas you can report a litterer online by giving the license plate, location, and what you saw; the registered owner receives a letter and a litter bag. Groups and families can also adopt a stretch of highway through the Adopt-a-Highway program and help clean it a few times a year.",
+            "The harm goes beyond looks. Litter clogs storm drains and adds to flooding, washes into lakes, rivers, and the Gulf, and harms fish, birds, livestock, and wildlife that eat it or get tangled in it. Plastic breaks into tiny pieces that stay in the environment for decades. Communities with a lot of litter attract more of it and more illegal dumping, and they lose property value, tourism, and business. Cleaning it up costs taxpayers — you and your family — every year.",
+            "Preventing litter is easy once it's a habit. Keep a trash bag in your car and empty it when you get gas. Never throw anything out the window, including food scraps like apple cores, which attract animals to the roadside where they get hit. Secure and cover any load. Use an ashtray, never the roadside, for cigarettes. Recycle cans, bottles, and paper. And if you see trash at a rest area or a park, pick it up — what you set as the norm, your friends tend to follow.",
+            "Cars also affect the environment through what comes out of the tailpipe. Burning gasoline and diesel releases carbon dioxide, along with nitrogen oxides and other pollutants that help form ground-level ozone (smog), which harms lungs, especially in children and people with asthma. Several Texas metro areas have had trouble meeting federal air quality standards for ozone, which is why vehicles registered in the Houston, Dallas–Fort Worth, Austin, and El Paso areas must still pass an emissions test. A car with a lit check-engine light or a smoking exhaust is often polluting far more than it should — getting it fixed protects the air and usually saves fuel.",
+            "The way you drive changes how much fuel you burn. Fast starts, hard braking, and speeding can lower gas mileage by roughly 15 to 30 percent at highway speeds, and fuel economy drops quickly above about 50 mph. Accelerate smoothly, keep a steady speed, look ahead so you can coast instead of braking, keep tires properly inflated, take extra weight out of the trunk, don't idle for long periods, and combine errands into one trip. Walking, biking, carpooling, and public transit cut pollution further. These habits are the same smooth, planned driving that keeps you safe — and they save you money every time you fill up.",
+            "Taking care of Texas roads and air is part of being a responsible driver, along with obeying traffic laws and respecting other road users. The personal benefits add up: you save money on fuel and avoid fines, your community stays cleaner and safer, and the air your family breathes is healthier. Don't mess with Texas is more than a slogan; it's a law and a habit."
+          ],
+          "keyPoints": [
+            "Litter = trash disposed anywhere that isn't an approved site, including within 300 feet of a highway (Health & Safety Code §365.012)",
+            "5 lbs or less: Class C (up to $500); over 5 to under 500 lbs: Class B (up to 180 days + $2,000); 1,000+ lbs: state jail felony",
+            "A lit cigarette that starts a fire is a separate offense",
+            "Loads must be contained and covered so they can't blow or spill (Transp. Code ch. 725): $25–$500",
+            "Don't Mess with Texas (TxDOT, since 1986): report litterers by license plate; Adopt-a-Highway",
+            "Litter costs taxpayers, harms wildlife and water, and causes road hazards",
+            "Vehicle exhaust contributes to ozone; emissions tests are still required in major Texas metro areas",
+            "Smooth driving, steady speeds, proper tire pressure, and combined trips save fuel and cut pollution"
+          ],
+          "quiz": [
+            {
+              "q": "Under Texas law, tossing a fast-food bag (under five pounds) out of your car window on the highway is:",
+              "options": [
+                "Legal if no officer sees it",
+                "A Class C misdemeanor with a fine of up to $500",
+                "Only a warning for a first offense",
+                "A felony"
+              ],
+              "correct": 1,
+              "why": "Health and Safety Code §365.012 makes disposing of five pounds or less of litter a Class C misdemeanor, punishable by a fine of up to $500."
+            },
+            {
+              "q": "You're hauling bags of yard waste in an open pickup bed on the freeway. What does Texas law require?",
+              "options": [
+                "Nothing, as long as you drive under the speed limit",
+                "The load must be contained and covered so it can't blow or spill out",
+                "Only commercial trucks must cover loads",
+                "You need a special permit"
+              ],
+              "correct": 1,
+              "why": "Transportation Code chapter 725 requires loose loads to be contained and covered when they could blow or spill. A violation is a $25–$500 fine, and lost loads cause crashes."
+            },
+            {
+              "q": "What is \"Don't Mess with Texas\"?",
+              "options": [
+                "A Texas Rangers recruiting slogan",
+                "TxDOT's litter-prevention campaign, which also lets you report litterers by license plate",
+                "A speeding enforcement program",
+                "A tourism ad for state parks"
+              ],
+              "correct": 1,
+              "why": "TxDOT launched the campaign in 1986. You can report a litterer with the plate number and location, and the owner gets a letter and a litter bag."
+            },
+            {
+              "q": "Why is throwing a lit cigarette out the window especially dangerous in Texas?",
+              "options": [
+                "It isn't — cigarettes burn out on pavement",
+                "It can start a grass fire on dry roadsides, and causing a fire this way is a separate offense",
+                "It only matters in state parks",
+                "It damages the paint of the car behind you"
+              ],
+              "correct": 1,
+              "why": "Dry grass along Texas roads ignites easily in drought. Discarding lighted litter that starts a fire is a specific offense under §365.012(a-1)."
+            },
+            {
+              "q": "Which driving habit saves the most fuel and reduces pollution?",
+              "options": [
+                "Fast starts to get up to speed quickly",
+                "Smooth acceleration, steady speeds, and looking ahead so you can coast instead of braking hard",
+                "Idling the car to keep the A/C cold while waiting",
+                "Driving 80 mph to spend less time on the road"
+              ],
+              "correct": 1,
+              "why": "Aggressive driving can lower highway gas mileage by roughly 15–30%, and mileage drops quickly at higher speeds. Smooth driving is also safer driving."
+            },
+            {
+              "q": "Why do vehicles in the Houston, Dallas–Fort Worth, Austin, and El Paso areas still need emissions tests?",
+              "options": [
+                "To check tire tread",
+                "Because vehicle exhaust contributes to ground-level ozone (smog), and those areas must meet federal air quality standards",
+                "To verify insurance",
+                "Emissions tests were eliminated statewide"
+              ],
+              "correct": 1,
+              "why": "Exhaust pollutants help form ozone, which harms lungs. Emissions testing continues in counties with air quality problems even though most safety inspections ended in 2025."
+            },
+            {
+              "q": "Which of these is NOT a real cost of roadside litter?",
+              "options": [
+                "Taxpayer money spent on cleanup",
+                "Clogged storm drains and polluted waterways",
+                "Crashes caused by debris in the road",
+                "Lower vehicle registration fees"
+              ],
+              "correct": 3,
+              "why": "Litter costs money, harms water and wildlife, and creates road hazards. It does nothing to lower anyone's fees."
+            }
+          ],
+          "worked": {
+            "setup": "You and three friends grab food after a game and eat in the car on the way home on FM 1960. When you're done, a friend rolls down the window to toss the bag and cups. Another friend is about to flick a cigarette out the window.",
+            "walkthrough": "Wrong way: you let it go — 'everyone does it.' The bag and cups are litter within 300 feet of a highway, a Class C misdemeanor with a fine of up to $500, and the cigarette could start a grass fire on a dry shoulder, which is a separate offense. A driver behind you can report your plate to Don't Mess with Texas, and the letter goes to your parents, who own the car. Right way: keep a trash bag in the car, hand it back, and toss it at the next gas station. Ask your friend to put the cigarette out in a cup with a little water. It takes ten seconds and costs nothing."
+          }
         },
         {
           "id": "11.5",
@@ -5555,7 +9013,7 @@ window.APEX_CURRICULUM = {
               "options": [
                 "Limit minus 5",
                 "Limit minus 10",
-                "Limit minus 20 (or 5 mph if limit ≤ 25)",
+                "Limit minus 20 (or 5 mph if the limit is under 25)",
                 "A complete stop"
               ],
               "correct": 2
@@ -5597,15 +9055,21 @@ window.APEX_CURRICULUM = {
           "type": "reading",
           "body": [
             "When you apply for or renew a Texas driver's license, you are asked one question that the legislature considered important enough to write into Transportation Code §521.401: do you want to register as an organ, eye, and tissue donor? Saying yes adds you to the Donate Life Texas registry and puts a small heart symbol on your license. Saying no, or skipping the question, leaves you off the registry — your family would be asked at the time of death, which is a hard conversation to have in an ICU waiting room.",
-            "One donor can save up to 8 lives through organ donation (heart, lungs, liver, kidneys, pancreas, intestines) and improve up to 75 more through tissue and cornea donation. About 10,000 Texans are on the transplant waiting list at any given time, and roughly 1,000 of them die each year before a match comes through. Donation costs the donor's family nothing — the recovery is handled by the organ procurement organization, not the family's estate or insurance — and it does not delay or alter funeral arrangements; open-casket services remain possible after most donations.",
-            "A few myths worth dispelling because they actually change people's answers. Doctors do not \"give up sooner\" on registered donors — the transplant team is legally separate from the trauma team and isn't even contacted until brain death is confirmed by neurologists who have nothing to do with the registry. Your religion almost certainly permits donation; every major US faith tradition treats it as compatible with their teachings, and many actively encourage it. And you are not \"too young\" or \"too unhealthy\" — eligibility is determined at the time of death based on the condition of specific organs, not on a checkbox somewhere. The answer to the DMV question is yours alone, but make sure you're answering it based on facts."
+            "One donor can save up to 8 lives through organ donation (heart, lungs, liver, kidneys, pancreas, intestines) and improve 75 or more through tissue and cornea donation. According to Donate Life Texas, about 13 people in the United States die every day waiting for the organ they need, and 44% of Texans haven't registered yet. All costs of organ, eye, and tissue donation are covered by the recovery organization once death is declared and donation is authorized — the family still pays for the funeral itself, as it would anyway. Donation does not interfere with funeral plans; an open-casket funeral or viewing is still possible.",
+            "A few myths worth dispelling because they actually change people's answers. Doctors do not \"give up sooner\" on registered donors — saving your life is always the top priority for doctors, nurses, paramedics, and emergency personnel, and your donor status plays no part in your care. Donation only becomes an option after every lifesaving effort has been exhausted and death has been declared. All major religions support donation as a charitable act or treat it as a personal choice. And you are not \"too unhealthy\" to register — medical suitability is decided at the time of donation, not when you check the box. Organs are matched by medical need and United Network for Organ Sharing (UNOS) rules, never by wealth or fame.",
+            "Why this is in your driver education course: Texas Education Code §1001.108 requires every driver education course to include information on anatomical gifts — what the registry is, how to join, and what it means — so you can make an informed choice before you face the question at the license counter.",
+            "Teens can register. Texans ages 15 to 17 can register as donors beginning when they apply for a learner license or first driver license, and they don't need a parent's permission to register. But until you turn 18, a parent or guardian must affirm the decision if donation ever becomes possible. Once you are 18 or older, your registration is legal authorization for donation, and no other person can overturn it. That's why it's worth talking to your family now — either way, they should know what you want.",
+            "You don't have to decide at the counter. You can register (or update your choice) any time online at DonateLifeTexas.org, not only when you apply for or renew your license. Donate Life Texas, which keeps the registry, is funded by charitable contributions, including optional donations Texans can add when they apply for or renew a license or ID card. Saying no, or skipping the question, never affects whether you get your license."
           ],
           "keyPoints": [
-            "TX Transp. Code §521.401 — the donor question is asked at every license issuance/renewal",
+            "TX Transp. Code §521.401 — the donor question is asked when you apply for or renew a license or ID",
+            "Education Code §1001.108 requires driver education to cover anatomical gifts",
             "Saying yes registers you with Donate Life Texas; a heart appears on your license",
-            "1 donor: up to 8 lives saved (organs) + 75 improved (tissue/cornea)",
-            "~10,000 Texans waiting; ~1,000 die annually before a match",
-            "No cost to family, no delay to funeral arrangements, no interference with medical care"
+            "1 donor: up to 8 lives saved (organs) + 75 or more improved (tissue/cornea)",
+            "About 13 people in the U.S. die each day waiting for an organ",
+            "Ages 15–17 can register without parent permission, but a parent/guardian must affirm donation until you're 18",
+            "At 18+, your registration is legal authorization that no one else can overturn",
+            "No cost to the family for donation, open-casket funerals still possible, no effect on your medical care"
           ],
           "quiz": [
             {
@@ -5623,12 +9087,12 @@ window.APEX_CURRICULUM = {
               "q": "A friend tells you they're not registering as a donor because \"doctors won't try as hard to save you if they know.\" The accurate response is:",
               "options": [
                 "They have a point — better to leave the question blank.",
-                "The transplant team is legally separate from the trauma team and isn't involved until brain death is independently confirmed.",
+                "Saving your life is always the top priority; donor status plays no part in your care, and donation is only considered after lifesaving efforts are exhausted.",
                 "It's only true at smaller hospitals.",
                 "True, but the lives saved make it worth it."
               ],
               "correct": 1,
-              "why": "This is the most common myth and it's false. The medical teams treating you have no role in organ procurement, no access to your donor status during treatment, and a legal duty to attempt to save your life regardless. The procurement organization is a separate entity contacted only after death has been declared by neutral physicians."
+              "why": "This is the most common myth and it's false. Donate Life Texas is explicit: every effort is made to save your life and no consideration is given to your registration status. Donation becomes an option only after lifesaving efforts have been exhausted and death has been declared."
             },
             {
               "q": "One registered organ donor can potentially save or improve approximately how many lives?",
@@ -5639,60 +9103,132 @@ window.APEX_CURRICULUM = {
                 "Around 1,000 — donations are pooled."
               ],
               "correct": 2,
-              "why": "Up to 8 lives saved through solid organ donation (heart, lungs, liver, two kidneys, pancreas, intestines) and up to ~75 more improved through tissue and cornea donation. The reason TX bothers asking the question at every renewal is this multiplier — and the ~1,000 Texans who die waiting each year."
+              "why": "Up to 8 lives saved through solid organ donation (heart, lungs, liver, two kidneys, pancreas, intestines) and 75 or more improved through tissue and cornea donation. The reason TX asks the question at every application and renewal is this multiplier — and the roughly 13 people in the U.S. who die each day waiting."
+            },
+            {
+              "q": "Maya is 16 and registers as a donor when she gets her provisional license. Which statement is accurate under Texas practice?",
+              "options": [
+                "She can't register until she's 18.",
+                "She needed a parent's signature to register.",
+                "She can register without parent permission, but until she's 18 a parent or guardian must affirm donation if it ever becomes possible.",
+                "Her registration is fully binding and her parents have no role."
+              ],
+              "correct": 2,
+              "why": "Texans 15–17 can register starting with their learner or first driver license, without parent permission. Until 18, a parent or guardian affirms the decision. At 18 and older, the registration is legal authorization that no one else can overturn."
+            },
+            {
+              "q": "Which Texas law requires driver education courses to teach about anatomical gifts?",
+              "options": [
+                "Penal Code §49.04",
+                "Education Code §1001.108",
+                "Transportation Code §545.351",
+                "Health and Safety Code §481.115"
+              ],
+              "correct": 1,
+              "why": "Education Code §1001.108 requires driver education courses to include information on anatomical gifts. Transportation Code §521.401 is the separate rule that puts the donor question on the license application."
+            },
+            {
+              "q": "Your family worries that donation would cost them money or rule out an open-casket funeral. What's accurate?",
+              "options": [
+                "The family pays for the organ recovery surgery.",
+                "Donation costs the family nothing, and an open-casket funeral is still possible.",
+                "Open-casket funerals are never possible after donation.",
+                "Insurance must approve donation first."
+              ],
+              "correct": 1,
+              "why": "The recovery organization covers all donation costs once death is declared and donation is authorized; the family pays only for the funeral itself, as they would anyway. The donor's body is carefully prepared, so an open-casket funeral or viewing remains possible."
             }
           ]
         },
         {
           "id": "12.2",
-          "title": "Driving with Disabilities — the TX voluntary registry",
+          "title": "Driving with Disabilities — the Texas Driving with Disability Program",
           "minutes": 15,
           "type": "reading",
           "body": [
-            "Texas HB 1554 (2021), codified at Transportation Code §521.142(g), created the Texas Driving with Disabilities Program. It's a voluntary registry that lets a driver — or any household member who routinely rides with them — note a communication-impacting condition that an officer should know about before walking up to the car. Eligible conditions include autism spectrum disorder, deafness or hard of hearing, Down syndrome, PTSD, traumatic brain injury, mobility-affecting conditions, and others that may make a standard traffic-stop interaction read as evasive or noncompliant when it isn't.",
-            "The mechanism is simple. You (or a parent/guardian) submit a one-page form to DPS along with a brief verification from a licensed physician or relevant professional. The disability flag is attached to the vehicle's registration record in the same database an officer queries when they run your plate — so the note appears on their in-car computer before the officer is even out of their cruiser. The information is not printed on the license or registration itself, doesn't affect insurance, and can be removed at any time by the registrant. It applies to the vehicle, not the person, so multiple household members can be listed.",
-            "The point is to prevent escalations that started with a misread. A deaf driver who doesn't respond to a verbal command, an autistic teen who avoids eye contact, a veteran with PTSD who flinches when a flashlight hits the window — all of these can look to an officer like resistance or impairment. The registry gives the officer the context up front, so they can adjust how they approach the stop (writing things down, removing the flashlight, calling for an interpreter). Signing up is free, takes a few minutes, and is one of the more effective civil-rights tools TX has passed in the last decade. The form is on the DPS website under \"Texas Driving with Disabilities.\""
+            "The Texas Driving with Disability Program exists to make traffic stops safer for drivers and passengers who communicate differently, and for the officers who stop them. A deaf driver who doesn't respond to a spoken command, an autistic teen who avoids eye contact or repeats a question, or a person with PTSD who startles when a flashlight hits the window can all look to an officer like someone who is resisting or impaired. When the officer knows about the condition before or at the start of the stop, they can slow down, write things down, explain each step, and avoid a misunderstanding that could escalate. Texas Education Code §1001.10161 requires every driver education course to teach this program.",
+            "How to participate: the program is completely voluntary, and there are two separate ways to take part. You can have an indicator added to your Texas driver license or state ID card through the Texas Department of Public Safety (DPS). And you can have the information added to your vehicle's registration record through the Texas Department of Motor Vehicles (TxDMV), so it shows up when an officer runs the license plate. You can do one or both. A parent or guardian can help a teen apply, and nobody is ever required to disclose a condition.",
+            "Which diagnoses may count as a communication impediment? The program recognizes two groups. The first group is conditions that can slow how quickly a person processes and responds to instructions: autism, brain injury, cerebral palsy, Down syndrome, mild intellectual disability, Parkinson's disease, post-traumatic stress disorder (PTSD), and speech and language disorders such as mutism, stuttering, speech delay, aphasia, and spasmodic dysphonia. The second group is people who are deaf or hard of hearing, who communicate in a different way but have no impairment in understanding. Your doctor decides whether your condition qualifies.",
+            "The driver license or ID indicator: ask your doctor to fill out DPS form DL-101, the Physician's Statement, and take it with you to a driver license office when you apply for, renew, or replace your license or ID card. DPS then prints the indicator — \"Communication Impediment\" or \"Deaf/Hard of Hearing\" — on the front of the card. That's where an officer will see it when you hand over your license during a stop.",
+            "The vehicle registration record: complete the TxDMV form that fits your situation and present it when you register or renew the vehicle. Form VTR-216 (Communication Impediment) is used for vehicles without a specialty license plate; it must be completed by a licensed physician for a physical condition, or by a physician, licensed psychologist, or non-physician mental health professional for a mental health condition. Form VTR-215 (Deaf Driver Awareness) is used with a specialty license plate. Once on file, the disclosure is attached to the vehicle's registration record in the Texas Law Enforcement Telecommunications System (TLETS), so an officer who runs the plate sees it on their computer before walking up to the car.",
+            "Law enforcement is trained for this. Texas peace officers take Texas Commission on Law Enforcement (TCOLE) training on communicating with people who have disabilities and with people who are deaf or hard of hearing. When an officer sees the indicator on a license or a registration alert, they're expected to adjust: speak slowly and clearly, use writing or gestures, avoid sudden movements, and give more time to respond.",
+            "If you have a communication impediment, a few extra steps help at any stop. Pull over safely, turn on the interior light at night, and keep your hands visible on the wheel. If you can, let the officer know right away — say it, point to your ear, or show a written card in your visor that explains your condition (tell the officer before reaching for it). Hand over your license with the indicator facing up. If you're a passenger with a disability, the same steps apply. And if you're a driver with a friend or sibling who has one of these conditions, you can help by calmly letting the officer know."
           ],
           "keyPoints": [
-            "TX HB 1554 (2021) / Transp. Code §521.142(g) — voluntary disability registry",
-            "Covers autism, deafness/HOH, Down syndrome, PTSD, TBI, mobility, and similar",
-            "Flag appears on the officer's screen when they run the plate — before they approach",
-            "Not printed on license/registration, doesn't affect insurance, removable anytime",
-            "Free, one-page DPS form + professional verification; signs up the vehicle, not the person"
+            "Required in every Texas driver education course (Education Code §1001.10161); participation is voluntary",
+            "Two ways to participate: DPS license/ID indicator and TxDMV vehicle registration record",
+            "Qualifying: autism, brain injury, cerebral palsy, Down syndrome, mild intellectual disability, Parkinson's, PTSD, speech and language disorders, and deaf/hard of hearing",
+            "DPS form DL-101 (Physician's Statement) → take it to a driver license office",
+            "The indicator (\"Communication Impediment\" or \"Deaf/Hard of Hearing\") appears on the FRONT of the license or ID",
+            "TxDMV form VTR-216 (no specialty plate) or VTR-215 (specialty plate) puts the disclosure in TLETS with the vehicle registration",
+            "An officer who runs the plate sees the alert before approaching the car"
           ],
           "quiz": [
             {
-              "q": "Under the TX Driving with Disabilities Program (Transp. Code §521.142(g)), where does a registered disability flag actually appear?",
+              "q": "Under the Texas Driving with Disability Program, where does the communication impediment indicator appear on a Texas driver license or ID card?",
               "options": [
-                "Printed on the front of the driver's license.",
-                "Visible on a window decal that the driver must display.",
-                "In the DPS database tied to the vehicle's plate, visible to an officer who runs the plate.",
-                "On a wristband the driver wears while operating the vehicle."
+                "On the back, in the magnetic strip only.",
+                "On a separate card that must be carried with the license.",
+                "On the front of the license or ID card.",
+                "It never appears on the card."
               ],
               "correct": 2,
-              "why": "§521.142(g) ties the flag to the vehicle registration record, not the license or any visible marker. An officer sees the note when they run the plate from their cruiser — before the approach — without the driver having to advertise the condition publicly."
+              "why": "DPS prints \"Communication Impediment\" or \"Deaf/Hard of Hearing\" on the front of the card, where an officer sees it when you hand over your license."
             },
             {
-              "q": "A teen with autism and a deaf older sister live in the same household and share a car. Per the program rules, who can be listed on the disability registry for that vehicle?",
+              "q": "Which form does your doctor complete so DPS can add the indicator to your driver license?",
               "options": [
-                "Only the registered owner of the car.",
-                "Only the teen, because they're the driver.",
-                "Both — the registry applies to the vehicle and can list multiple household members.",
-                "Neither, because autism and deafness are not eligible conditions."
+                "Form DL-14A, the license application",
+                "Form DL-101, the Physician's Statement",
+                "Form VTR-216, the vehicle registration disclosure",
+                "Form DE-964, the driver education certificate"
               ],
-              "correct": 2,
-              "why": "The registry attaches to the vehicle, so any household member who routinely rides in it can be listed. Both autism and deafness/hard-of-hearing are explicitly enumerated eligible conditions in the HB 1554 program. The goal is for the officer to know what they might encounter regardless of which family member is in which seat."
+              "correct": 1,
+              "why": "The doctor fills out DL-101, and you take it to a driver license office when you apply for, renew, or replace your license or ID."
             },
             {
-              "q": "A friend with PTSD is worried that signing up for the disability registry will hurt their car insurance rates or end up on their license. What's accurate?",
+              "q": "Which TxDMV form puts a communication impediment on a vehicle's registration record in TLETS when the vehicle does NOT have a specialty license plate?",
               "options": [
-                "They're right to worry — insurers receive registry data.",
-                "The flag will appear on their license, but insurance won't see it.",
-                "The flag is internal to DPS, not printed on the license, and has no effect on insurance; they can also remove it any time.",
-                "Registry data is shared with employers under TX law."
+                "VTR-216, Communication Impediment",
+                "VTR-215, Deaf Driver Awareness",
+                "DL-101, Physician's Statement",
+                "130-U, Application for Texas Title"
               ],
-              "correct": 2,
-              "why": "Per HB 1554 / §521.142(g), the registry is internal to DPS, not visible on the license or registration, not shared with insurers or employers, and revocable at the registrant's request. The whole design assumes people will only enroll if the cost of enrolling is zero — and it is."
+              "correct": 0,
+              "why": "VTR-216 is used without a specialty plate; VTR-215 (Deaf Driver Awareness) is used with a specialty plate. Either places the disclosure with the registration so it appears in TLETS when an officer runs the plate."
+            },
+            {
+              "q": "Which of these conditions may qualify as a communication impediment under the program?",
+              "options": [
+                "Seasonal allergies",
+                "Autism, Parkinson's disease, or a speech disorder such as stuttering",
+                "Nearsightedness corrected with glasses",
+                "A broken arm"
+              ],
+              "correct": 1,
+              "why": "Qualifying conditions include autism, brain injury, cerebral palsy, Down syndrome, mild intellectual disability, Parkinson's, PTSD, and speech and language disorders, plus deaf and hard of hearing."
+            },
+            {
+              "q": "Is a Texan required to join the Driving with Disability Program if they have a qualifying condition?",
+              "options": [
+                "Yes, it is required for a license",
+                "No, it is voluntary",
+                "Only drivers under 18",
+                "Only if they own a vehicle"
+              ],
+              "correct": 1,
+              "why": "Both the license indicator and the vehicle registration disclosure are optional. The program exists to help, not to restrict anyone's driving."
+            },
+            {
+              "q": "Your passenger is deaf and you're pulled over. What's the most helpful thing you can do?",
+              "options": [
+                "Tell your passenger to stay silent no matter what",
+                "Keep your hands visible and calmly tell the officer that your passenger is deaf, so the officer can communicate in writing or by gesture",
+                "Get out of the car to explain",
+                "Say nothing; the officer will figure it out"
+              ],
+              "correct": 1,
+              "why": "Letting the officer know early prevents a misunderstanding, like a passenger not responding to a spoken command, from looking like refusal."
             }
           ]
         },
@@ -5733,52 +9269,52 @@ window.APEX_CURRICULUM = {
               "correct": 1
             },
             {
-              "q": "TX Driving with Disabilities Program (HB 1554 / §521.142(g)) flag is:",
+              "q": "Under the Texas Driving with Disability Program, the DPS communication impediment indicator appears:",
               "options": [
-                "Printed on the license",
-                "A required window decal",
-                "A DPS database flag tied to the vehicle's plate",
-                "A medical bracelet"
+                "Only in the magnetic strip on the back",
+                "As a required window decal",
+                "On the front of the driver license or ID card",
+                "On a medical bracelet"
               ],
               "correct": 2
             },
             {
-              "q": "Eligible disabilities for the registry include:",
+              "q": "Which conditions can qualify as a communication impediment under the program?",
               "options": [
                 "Autism only",
                 "Deafness only",
-                "Autism, deafness/HOH, Down syndrome, PTSD, TBI, mobility",
+                "Autism, brain injury, cerebral palsy, Down syndrome, PTSD, speech disorders, deaf/hard of hearing, and others",
                 "Only physical disabilities"
               ],
               "correct": 2
             },
             {
-              "q": "Effect on insurance from joining the disabilities registry:",
+              "q": "To add the indicator to your license, your doctor completes DPS form:",
               "options": [
-                "Rates double",
-                "Rates increase 25%",
-                "None — registry is internal to DPS",
-                "Insurance is canceled"
+                "DL-14A",
+                "DL-101 (Physician's Statement)",
+                "130-U",
+                "DE-964"
               ],
-              "correct": 2
+              "correct": 1
             },
             {
-              "q": "You can remove yourself from the disabilities registry:",
+              "q": "Form VTR-216 filed with TxDMV puts a communication impediment disclosure:",
               "options": [
-                "Never",
-                "Only by court order",
-                "At any time, free of charge",
-                "Only after 5 years"
+                "On your insurance policy",
+                "In TLETS with the vehicle's registration, so an officer running the plate sees it",
+                "On your school records",
+                "On a bumper sticker"
               ],
-              "correct": 2
+              "correct": 1
             },
             {
-              "q": "Cost to enroll in the TX disabilities registry:",
+              "q": "Participation in the Texas Driving with Disability Program is:",
               "options": [
-                "$25",
-                "$50 + medical fee",
-                "Free",
-                "$100/year"
+                "Mandatory for anyone with a diagnosis",
+                "Required before taking the road test",
+                "Voluntary",
+                "Only available to drivers over 21"
               ],
               "correct": 2
             }

@@ -142,11 +142,17 @@ panels (landing hero/banner, dashboard "Up next" card). Use them, not hex.
 
 - **Never use raw hex in HTML or inline styles.** Use the tokens.
 - **Never introduce a new accent color** (no blue, purple, pink) without editing this document first.
+- **Category colours** (`--cat-green`, `--cat-blue`, `--cat-indigo`, `--cat-teal`, `--cat-orange`,
+  `--cat-purple`, `--cat-red`, `--cat-olive`, `--cat-gold`, `--cat-pink`, `--cat-sky`, `--cat-brown`)
+  are the one sanctioned exception: Khan-style course colours, one per module / practice tool.
+  Apply them through the `.c-<name>` hook classes (sets `--c`) — tinted icon tiles, chapter
+  squares, unit labels. Never for body text blocks or buttons. Each is >= 4.5:1 on white.
 - Gradients: brand-only — `var(--signal)` → `var(--signal-soft)`, or the pine trio for dark panels.
 
 ### Dark mode
 
-Auto on `prefers-color-scheme: dark`, or forced via `<html data-theme>`.
+Opt-in only, via `<html data-theme="dark">`. The OS dark-mode setting is ignored —
+the course is always white.
 Deep pine ground (`#0f1f18`), light leaf accents (`--signal: #6cc49c`).
 Use `--on-signal` (not `#fff`) for text on `--signal` so it flips correctly.
 
@@ -286,6 +292,24 @@ collapse to 2 columns; on < 560px collapse to 1.
 Solid white card, `border: 1px solid var(--hairline)`, `border-radius: 22px`,
 `box-shadow: var(--shadow-lg)`. Backdrop: pine scrim `rgba(14,40,26,0.55–0.78)`.
 
+### Course cards (Khan style — dashboard, practice, settings)
+
+Flat: `background: var(--bg-2)`, `border: 1px solid var(--hairline-strong)`,
+`border-radius: 12px`, **no shadow**. Hover changes the border colour, never lifts the card.
+Progress is shown as one square per chapter (`.sq`, filled with the module colour when done).
+
+### Icons
+
+- **Meaningful icons** (modules, tools, stats, status, sidebars) use the colour set in
+  `frontend/img/icons/` — Microsoft Fluent Emoji (Flat), MIT. Add new ones from
+  https://github.com/microsoft/fluentui-emoji, then add the name to `scripts/icons.js`.
+- **UI glyphs** (arrows, chevrons, ticks inside buttons) use Phosphor (fill), MIT, bundled in
+  `scripts/icons.js`.
+- Markup: `<span data-icon="fire"></span>` (auto-filled, also in HTML injected later) or
+  `GLIcon('fire')` in JS. Put icons in a `.ico-tile` (tinted square, `.sm` / `.lg` sizes).
+- **Never** hand-draw an SVG icon or use an emoji character as an icon. Keep the icon in its
+  own element, outside any `data-en` / `data-i18n` text node.
+
 ### App top bar
 
 Student pages open with the same sticky glass bar as the landing nav:
@@ -402,6 +426,7 @@ landing page is the reference implementation of every rule above.
 | 2026-08-15 | OKLCH tokens; dark mode via prefers-color-scheme; `scripts/design_lint.py` drift linter | perceptual color + dark mode + CI |
 | 2026-09-02 | Practice sim: camera panel, live objectives panel, maneuver timeline component | practice-sim build |
 | 2026-12-15 | Eco system: pine/leaf palette, Manrope only, pill buttons, 20px cards, logo image, app top bar — app matched to the landing page | eco restyle |
+| 2026-12-16 | Course always white (OS dark mode ignored); full-width Khan-style dashboard; Fluent Emoji colour icons + Phosphor UI glyphs via `scripts/icons.js`; category colour tokens | dashboard + icons |
 
 ---
 

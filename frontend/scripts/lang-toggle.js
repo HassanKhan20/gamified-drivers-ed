@@ -47,7 +47,7 @@
       '  font-family: "Manrope", system-ui, sans-serif !important;',
       '  align-items: center !important;',
       '}',
-      '#' + BTN_ID + ' .globe { padding: 0 8px 0 10px !important; font-size: 13px !important; }',
+      '#' + BTN_ID + ' .globe { padding: 0 6px 0 10px !important; display: inline-flex !important; align-items: center !important; }',
       '#' + BTN_ID + ' button {',
       '  background: transparent; border: 0; cursor: pointer;',
       '  padding: 7px 12px !important; border-radius: 999px !important;',
@@ -73,7 +73,7 @@
     wrap.id = BTN_ID;
     wrap.setAttribute('aria-label', 'Idioma / Language');
     wrap.innerHTML =
-      '<span class="globe" title="Idioma · Language">🌐</span>' +
+      '<span class="globe" title="Idioma · Language"><img src="img/icons/globe-with-meridians.svg" alt="" width="16" height="16" style="display:block" /></span>' +
       '<button data-l="en" class="' + (lang === 'en' ? 'active' : '') + '" aria-label="English">EN</button>' +
       '<button data-l="es" class="' + (lang === 'es' ? 'active' : '') + '" aria-label="Español">ES</button>';
     wrap.addEventListener('click', function (e) {
@@ -108,7 +108,6 @@
     "You": "Tú",
     "Driver": "Conductor",
     "driver": "conductor",
-    "No fake timers in APEX.": "Sin temporizadores falsos en APEX.",
     "No fake timers in Goodlane.": "Sin temporizadores falsos en Goodlane.",
     "Don't break the streak — one lesson a day keeps it alive.":
       "No rompas la racha — una lección al día la mantiene viva.",
@@ -167,7 +166,7 @@
     "Why? Show me the rule": "¿Por qué? Muéstrame la regla",
     "Skip to quiz →": "Saltar al cuestionario →",
     "Take the quiz →": "Tomar el cuestionario →",
-    "↩ Re-read consequence": "↩ Releer la consecuencia",
+    "Re-read consequence": "Releer la consecuencia",
     "Get all of them right to pass. Wrong answers loop back. No fake timers.":
       "Acierta todas para aprobar. Las respuestas incorrectas se repiten. Sin temporizadores falsos.",
     "Authoring in progress.": "Edición en proceso.",
@@ -182,7 +181,7 @@
     "Nailed it.": "¡Lo lograste!",
     "Not quite — let's lock this one in.": "Casi — vamos a repasarla.",
     "Read the article": "Leer el artículo",
-    "📄 Read the full article": "📄 Leer el artículo completo",
+    "Read the full article": "Leer el artículo completo",
     "Optional · the full article": "Opcional · el artículo completo",
     "If the shorts already clicked, skip straight to the quiz. The article is here as reference.":
       "Si los shorts ya te quedaron claros, ve directo al cuestionario. El artículo está aquí como referencia.",

@@ -1,0 +1,767 @@
+{
+ "module": 10,
+ "title_en": "Fixture module 10",
+ "title_es": "Módulo de prueba 10",
+ "questions": [
+  {
+   "id": "FX10-001",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 1?",
+    "options": [
+     "M10 Q1 option A",
+     "M10 Q1 option B",
+     "M10 Q1 option C",
+     "M10 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 10?",
+    "options": [
+     "M10 P1 opción A",
+     "M10 P1 opción B",
+     "M10 P1 opción C",
+     "M10 P1 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-1.",
+   "explanation_es": "Explicación de prueba 10-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-002",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 2?",
+    "options": [
+     "M10 Q2 option A",
+     "M10 Q2 option B",
+     "M10 Q2 option C",
+     "M10 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 10?",
+    "options": [
+     "M10 P2 opción A",
+     "M10 P2 opción B",
+     "M10 P2 opción C",
+     "M10 P2 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 10-2.",
+   "explanation_es": "Explicación de prueba 10-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-003",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 3?",
+    "options": [
+     "M10 Q3 option A",
+     "M10 Q3 option B",
+     "M10 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 10?",
+    "options": [
+     "M10 P3 opción A",
+     "M10 P3 opción B",
+     "M10 P3 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-3.",
+   "explanation_es": "Explicación de prueba 10-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-004",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 4?",
+    "options": [
+     "M10 Q4 option A",
+     "M10 Q4 option B",
+     "M10 Q4 option C",
+     "M10 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 10?",
+    "options": [
+     "M10 P4 opción A",
+     "M10 P4 opción B",
+     "M10 P4 opción C",
+     "M10 P4 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 10-4.",
+   "explanation_es": "Explicación de prueba 10-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-005",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 5?",
+    "options": [
+     "M10 Q5 option A",
+     "M10 Q5 option B",
+     "M10 Q5 option C",
+     "M10 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 10?",
+    "options": [
+     "M10 P5 opción A",
+     "M10 P5 opción B",
+     "M10 P5 opción C",
+     "M10 P5 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-5.",
+   "explanation_es": "Explicación de prueba 10-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-006",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 6?",
+    "options": [
+     "M10 Q6 option A",
+     "M10 Q6 option B",
+     "M10 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 10?",
+    "options": [
+     "M10 P6 opción A",
+     "M10 P6 opción B",
+     "M10 P6 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-6.",
+   "explanation_es": "Explicación de prueba 10-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-007",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 7?",
+    "options": [
+     "M10 Q7 option A",
+     "M10 Q7 option B",
+     "M10 Q7 option C",
+     "M10 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 10?",
+    "options": [
+     "M10 P7 opción A",
+     "M10 P7 opción B",
+     "M10 P7 opción C",
+     "M10 P7 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 10-7.",
+   "explanation_es": "Explicación de prueba 10-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-008",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 8?",
+    "options": [
+     "M10 Q8 option A",
+     "M10 Q8 option B",
+     "M10 Q8 option C",
+     "M10 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 10?",
+    "options": [
+     "M10 P8 opción A",
+     "M10 P8 opción B",
+     "M10 P8 opción C",
+     "M10 P8 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 10-8.",
+   "explanation_es": "Explicación de prueba 10-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-009",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 9?",
+    "options": [
+     "M10 Q9 option A",
+     "M10 Q9 option B",
+     "M10 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 10?",
+    "options": [
+     "M10 P9 opción A",
+     "M10 P9 opción B",
+     "M10 P9 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-9.",
+   "explanation_es": "Explicación de prueba 10-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-010",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 10?",
+    "options": [
+     "M10 Q10 option A",
+     "M10 Q10 option B",
+     "M10 Q10 option C",
+     "M10 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 10?",
+    "options": [
+     "M10 P10 opción A",
+     "M10 P10 opción B",
+     "M10 P10 opción C",
+     "M10 P10 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 10-10.",
+   "explanation_es": "Explicación de prueba 10-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-011",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 11?",
+    "options": [
+     "M10 Q11 option A",
+     "M10 Q11 option B",
+     "M10 Q11 option C",
+     "M10 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 10?",
+    "options": [
+     "M10 P11 opción A",
+     "M10 P11 opción B",
+     "M10 P11 opción C",
+     "M10 P11 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 10-11.",
+   "explanation_es": "Explicación de prueba 10-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-012",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 12?",
+    "options": [
+     "M10 Q12 option A",
+     "M10 Q12 option B",
+     "M10 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 10?",
+    "options": [
+     "M10 P12 opción A",
+     "M10 P12 opción B",
+     "M10 P12 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-12.",
+   "explanation_es": "Explicación de prueba 10-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-013",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 13?",
+    "options": [
+     "M10 Q13 option A",
+     "M10 Q13 option B",
+     "M10 Q13 option C",
+     "M10 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 10?",
+    "options": [
+     "M10 P13 opción A",
+     "M10 P13 opción B",
+     "M10 P13 opción C",
+     "M10 P13 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-13.",
+   "explanation_es": "Explicación de prueba 10-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-014",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 14?",
+    "options": [
+     "M10 Q14 option A",
+     "M10 Q14 option B",
+     "M10 Q14 option C",
+     "M10 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 10?",
+    "options": [
+     "M10 P14 opción A",
+     "M10 P14 opción B",
+     "M10 P14 opción C",
+     "M10 P14 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 10-14.",
+   "explanation_es": "Explicación de prueba 10-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-015",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 15?",
+    "options": [
+     "M10 Q15 option A",
+     "M10 Q15 option B",
+     "M10 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 10?",
+    "options": [
+     "M10 P15 opción A",
+     "M10 P15 opción B",
+     "M10 P15 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-15.",
+   "explanation_es": "Explicación de prueba 10-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-016",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 16?",
+    "options": [
+     "M10 Q16 option A",
+     "M10 Q16 option B",
+     "M10 Q16 option C",
+     "M10 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 10?",
+    "options": [
+     "M10 P16 opción A",
+     "M10 P16 opción B",
+     "M10 P16 opción C",
+     "M10 P16 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 10-16.",
+   "explanation_es": "Explicación de prueba 10-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-017",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 17?",
+    "options": [
+     "M10 Q17 option A",
+     "M10 Q17 option B",
+     "M10 Q17 option C",
+     "M10 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 10?",
+    "options": [
+     "M10 P17 opción A",
+     "M10 P17 opción B",
+     "M10 P17 opción C",
+     "M10 P17 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-17.",
+   "explanation_es": "Explicación de prueba 10-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-018",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 18?",
+    "options": [
+     "M10 Q18 option A",
+     "M10 Q18 option B",
+     "M10 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 10?",
+    "options": [
+     "M10 P18 opción A",
+     "M10 P18 opción B",
+     "M10 P18 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-18.",
+   "explanation_es": "Explicación de prueba 10-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-019",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 19?",
+    "options": [
+     "M10 Q19 option A",
+     "M10 Q19 option B",
+     "M10 Q19 option C",
+     "M10 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 10?",
+    "options": [
+     "M10 P19 opción A",
+     "M10 P19 opción B",
+     "M10 P19 opción C",
+     "M10 P19 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 10-19.",
+   "explanation_es": "Explicación de prueba 10-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-020",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 20?",
+    "options": [
+     "M10 Q20 option A",
+     "M10 Q20 option B",
+     "M10 Q20 option C",
+     "M10 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 10?",
+    "options": [
+     "M10 P20 opción A",
+     "M10 P20 opción B",
+     "M10 P20 opción C",
+     "M10 P20 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 10-20.",
+   "explanation_es": "Explicación de prueba 10-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-021",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 21?",
+    "options": [
+     "M10 Q21 option A",
+     "M10 Q21 option B",
+     "M10 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 10?",
+    "options": [
+     "M10 P21 opción A",
+     "M10 P21 opción B",
+     "M10 P21 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-21.",
+   "explanation_es": "Explicación de prueba 10-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-022",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 22?",
+    "options": [
+     "M10 Q22 option A",
+     "M10 Q22 option B",
+     "M10 Q22 option C",
+     "M10 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 10?",
+    "options": [
+     "M10 P22 opción A",
+     "M10 P22 opción B",
+     "M10 P22 opción C",
+     "M10 P22 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 10-22.",
+   "explanation_es": "Explicación de prueba 10-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-023",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 23?",
+    "options": [
+     "M10 Q23 option A",
+     "M10 Q23 option B",
+     "M10 Q23 option C",
+     "M10 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 10?",
+    "options": [
+     "M10 P23 opción A",
+     "M10 P23 opción B",
+     "M10 P23 opción C",
+     "M10 P23 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 10-23.",
+   "explanation_es": "Explicación de prueba 10-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-024",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 24?",
+    "options": [
+     "M10 Q24 option A",
+     "M10 Q24 option B",
+     "M10 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 10?",
+    "options": [
+     "M10 P24 opción A",
+     "M10 P24 opción B",
+     "M10 P24 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-24.",
+   "explanation_es": "Explicación de prueba 10-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-025",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 25?",
+    "options": [
+     "M10 Q25 option A",
+     "M10 Q25 option B",
+     "M10 Q25 option C",
+     "M10 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 10?",
+    "options": [
+     "M10 P25 opción A",
+     "M10 P25 opción B",
+     "M10 P25 opción C",
+     "M10 P25 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-25.",
+   "explanation_es": "Explicación de prueba 10-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-026",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 26?",
+    "options": [
+     "M10 Q26 option A",
+     "M10 Q26 option B",
+     "M10 Q26 option C",
+     "M10 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 10?",
+    "options": [
+     "M10 P26 opción A",
+     "M10 P26 opción B",
+     "M10 P26 opción C",
+     "M10 P26 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 10-26.",
+   "explanation_es": "Explicación de prueba 10-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-027",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 27?",
+    "options": [
+     "M10 Q27 option A",
+     "M10 Q27 option B",
+     "M10 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 10?",
+    "options": [
+     "M10 P27 opción A",
+     "M10 P27 opción B",
+     "M10 P27 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-27.",
+   "explanation_es": "Explicación de prueba 10-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-028",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 28?",
+    "options": [
+     "M10 Q28 option A",
+     "M10 Q28 option B",
+     "M10 Q28 option C",
+     "M10 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 10?",
+    "options": [
+     "M10 P28 opción A",
+     "M10 P28 opción B",
+     "M10 P28 opción C",
+     "M10 P28 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 10-28.",
+   "explanation_es": "Explicación de prueba 10-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-029",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 29?",
+    "options": [
+     "M10 Q29 option A",
+     "M10 Q29 option B",
+     "M10 Q29 option C",
+     "M10 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 10?",
+    "options": [
+     "M10 P29 opción A",
+     "M10 P29 opción B",
+     "M10 P29 opción C",
+     "M10 P29 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-29.",
+   "explanation_es": "Explicación de prueba 10-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX10-030",
+   "chapter": "10.1",
+   "en": {
+    "q": "Fixture module 10 question 30?",
+    "options": [
+     "M10 Q30 option A",
+     "M10 Q30 option B",
+     "M10 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 10?",
+    "options": [
+     "M10 P30 opción A",
+     "M10 P30 opción B",
+     "M10 P30 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 10-30.",
+   "explanation_es": "Explicación de prueba 10-30.",
+   "source": "test fixture"
+  }
+ ]
+}

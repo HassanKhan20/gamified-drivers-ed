@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); padding: 0; min-height: 100vh; }
   .wrap { max-width: 720px; margin: 0 auto; padding: 28px 22px 100px; }
@@ -16,20 +16,12 @@
   .crumb { font-family: var(--font-body); font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; margin-top: 18px; }
   h1{ font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); margin: 4px 0 26px; }
   .card {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px;
-    padding: 22px 22px 24px; margin-bottom: 18px;
-    box-shadow: 0 4px 16px -8px rgba(14,40,26,0.08);
+    background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 12px;
+    padding: 22px 22px 24px; margin-bottom: 16px; box-shadow: none;
   }
   .card-head {
-    display: flex; align-items: center; gap: 12px; margin-bottom: 4px;
+    display: flex; align-items: center; gap: 12px; margin-bottom: 8px;
   }
-  .card-icon {
-    width: 36px; height: 36px; border-radius: 9px;
-    background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
-  .card-icon.warn { background: #fff7e6; color: var(--warn); border-color: #fde68a; }
-  .card-icon.bad  { background: #fce8e8; color: var(--danger); border-color: #f5c6c6; }
   .card-title{ font-family: var(--font-display); font-size: 18px; font-weight: 700; color: var(--ink-50); margin: 0; }
   .card-sub   { font-size: 13.5px; color: var(--ink-500); margin: 2px 0 14px; line-height: 1.5; }
 
@@ -58,25 +50,30 @@
   .status { font-family: var(--font-body); font-size: 11.5px; padding: 8px 12px; border-radius: 7px; margin-top: 10px; letter-spacing: 0.06em; display: none; }
   .status.show { display: block; }
   .status.ok  { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft); }
-  .status.err { background: #fce8e8; color: var(--danger); border: 1px solid #f5c6c6; }
+  .status.err { background: color-mix(in srgb, var(--danger) 9%, var(--bg-2)); color: var(--danger); border: 1px solid color-mix(in srgb, var(--danger) 30%, var(--bg-2)); }
 
   .danger-zone {
-    border-color: #f5c6c6;
-    background: linear-gradient(180deg, #fff6f6 0%, #ffffff 100%);
+    border-color: color-mix(in srgb, var(--danger) 30%, var(--bg-2));
+    background: color-mix(in srgb, var(--danger) 3%, var(--bg-2));
   }
   .btn-danger {
-    background: var(--danger); color: #fff; border: 0;
+    background: var(--danger); color: var(--on-signal); border: 0;
     padding: 12px 18px; border-radius: 999px; font-weight: 700; font-family: inherit; font-size: 14px;
     cursor: pointer;
   }
   .btn-danger:hover { filter: brightness(0.92); }
   .btn-ghost-danger {
-    background: transparent; color: var(--danger); border: 1px solid #f5c6c6;
+    background: transparent; color: var(--danger); border: 1px solid color-mix(in srgb, var(--danger) 30%, var(--bg-2));
     padding: 11px 16px; border-radius: 999px; font-weight: 700; font-family: inherit; font-size: 13.5px;
     cursor: pointer;
   }
 
   .helper-mono { font-family: var(--font-body); font-size: 10.5px; color: var(--ink-500); letter-spacing: 0.06em; margin-top: 6px; }
+  .verify-row { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+  .verify-state { font-size: 13px; font-weight: 700; padding: 5px 12px; border-radius: 999px; border: 1px solid var(--hairline); }
+  .verify-state.ok { background: var(--signal-bg); color: var(--signal-deep); }
+  .verify-state.no { background: var(--ember-50); color: var(--warn); }
+  .btn-sm { padding: 8px 14px; font-size: 13px; }
   .who {
     display: flex; align-items: center; gap: 12px; padding: 10px 12px;
     background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px; margin-bottom: 16px;
@@ -100,6 +97,7 @@
   .modal-card h3{ font-family: var(--font-display); font-size: 22px; font-weight: 800; color: var(--ink-50); margin: 0 0 6px; }
   .modal-card p { color: var(--ink-500); font-size: 14px; line-height: 1.55; margin: 0 0 14px; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <header class="app-nav">
@@ -115,7 +113,7 @@
 
 <div class="wrap">
   <a class="back" href="dashboard.html">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    <span data-icon="arrow-left"></span>
     <span data-en="Back to dashboard" data-es="Regresar al panel">Back to dashboard</span>
   </a>
 
@@ -133,9 +131,7 @@
   <!-- ACCOUNT -->
   <div class="card">
     <div class="card-head">
-      <div class="card-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="4"/><path d="M3 21c0-4 4-7 9-7s9 3 9 7"/></svg>
-      </div>
+      <span class="ico-tile c-blue" data-icon="bust-in-silhouette"></span>
       <h2 class="card-title" data-en="Account" data-es="Cuenta">Account</h2>
     </div>
     <p class="card-sub" data-en="Update your name. Your email is shown — contact us to change it (KYC for the course certificate)."
@@ -149,9 +145,15 @@
     <div class="one">
       <label data-en="Email" data-es="Correo">Email</label>
       <input type="email" id="acctEmail" disabled />
-      <div class="helper-mono" data-en="Locked — contact privacy@goodlane.example to change."
-                                data-es="Bloqueado — escribe a privacy@goodlane.example para cambiarlo.">Locked — contact privacy@goodlane.example to change.</div>
+      <div class="helper-mono" data-en="Locked — contact privacy@goodlanedriving.com to change."
+                                data-es="Bloqueado — escribe a privacy@goodlanedriving.com para cambiarlo.">Locked — contact privacy@goodlanedriving.com to change.</div>
     </div>
+    <!-- Email verification (AUTH). Filled from /api/me.emailVerified. -->
+    <div class="one verify-row" id="verifyRow" hidden>
+      <span class="verify-state" id="verifyState"></span>
+      <button type="button" class="btn btn-secondary btn-sm" id="resendVerify" hidden data-en="Resend confirmation link" data-es="Reenviar enlace de confirmación">Resend confirmation link</button>
+    </div>
+    <div class="status" id="verifyStatus"></div>
     <div class="btn-row">
       <button class="btn btn-primary" id="saveAcct" data-en="Save changes" data-es="Guardar cambios">Save changes</button>
     </div>
@@ -161,9 +163,7 @@
   <!-- LANGUAGE -->
   <div class="card">
     <div class="card-head">
-      <div class="card-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2c3 4 3 16 0 20M12 2c-3 4-3 16 0 20"/></svg>
-      </div>
+      <span class="ico-tile c-teal" data-icon="globe-with-meridians"></span>
       <h2 class="card-title" data-en="Language" data-es="Idioma">Language</h2>
     </div>
     <p class="card-sub" data-en="Pick the language for course content and chrome." data-es="Elige el idioma del curso y la interfaz.">Pick the language for course content and chrome.</p>
@@ -176,11 +176,20 @@
   <!-- PASSWORD -->
   <div class="card">
     <div class="card-head">
-      <div class="card-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-      </div>
+      <span class="ico-tile c-purple" data-icon="locked-with-key"></span>
       <h2 class="card-title" data-en="Password" data-es="Contraseña">Password</h2>
     </div>
+    <!-- Google-only accounts have no password: they set one through the reset email. -->
+    <div id="pwSetBox" hidden>
+      <p class="card-sub" data-en="You sign in with Google, so your account has no password yet. We can email you a link to set one; then you can also sign in with email and password."
+                         data-es="Inicias sesión con Google, así que tu cuenta aún no tiene contraseña. Podemos enviarte un enlace para crear una; después también podrás entrar con correo y contraseña.">
+        You sign in with Google, so your account has no password yet. We can email you a link to set one; then you can also sign in with email and password.
+      </p>
+      <div class="btn-row">
+        <button class="btn btn-primary" id="sendSetPw" data-en="Email me a link to set a password" data-es="Envíame un enlace para crear contraseña">Email me a link to set a password</button>
+      </div>
+    </div>
+    <div id="pwChangeBox">
     <p class="card-sub" data-en="Change your password. At least 10 characters, with a mix of letters and numbers. Changing it signs you out of every other device."
                        data-es="Cambia tu contraseña. Mínimo 10 caracteres con mezcla de letras y números. Te cerrará sesión en cualquier otro dispositivo.">
       Change your password. At least 10 characters, with a mix of letters and numbers. Changing it signs you out of every other device.
@@ -200,17 +209,32 @@
       </div>
     </div>
     <div class="btn-row">
+      <a class="btn btn-ghost" href="forgot.html" data-en="Forgot it?" data-es="¿La olvidaste?">Forgot it?</a>
       <button class="btn btn-primary" id="savePw" data-en="Change password" data-es="Cambiar contraseña">Change password</button>
     </div>
+    </div>
     <div class="status" id="pwStatus"></div>
+  </div>
+
+  <!-- GOOGLE SIGN-IN (AUTH). Rendered only when Google sign-in is configured
+       on the server, or when this account is already linked. -->
+  <div class="card" id="googleCard" hidden>
+    <div class="card-head">
+      <span class="ico-tile c-blue" data-icon="link"></span>
+      <h2 class="card-title" data-en="Sign in with Google" data-es="Iniciar sesión con Google">Sign in with Google</h2>
+    </div>
+    <p class="card-sub" id="googleSub"></p>
+    <div class="btn-row">
+      <a class="btn btn-secondary" id="googleConnect" hidden href="/api/auth/google/start?mode=link" data-en="Connect Google" data-es="Conectar Google">Connect Google</a>
+      <button class="btn-ghost-danger" id="googleDisconnect" hidden data-en="Disconnect Google" data-es="Desconectar Google">Disconnect Google</button>
+    </div>
+    <div class="status" id="googleStatus"></div>
   </div>
 
   <!-- SESSIONS -->
   <div class="card">
     <div class="card-head">
-      <div class="card-icon warn">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4l3 2"/></svg>
-      </div>
+      <span class="ico-tile c-orange" data-icon="laptop"></span>
       <h2 class="card-title" data-en="Active sessions" data-es="Sesiones activas">Active sessions</h2>
     </div>
     <p class="card-sub" data-en="Think someone else got into your account? Sign out of every device. You'll have to sign back in on this one too."
@@ -226,9 +250,7 @@
   <!-- DATA -->
   <div class="card">
     <div class="card-head">
-      <div class="card-icon">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0l-5-5m5 5l5-5M5 21h14"/></svg>
-      </div>
+      <span class="ico-tile c-green" data-icon="inbox-tray"></span>
       <h2 class="card-title" data-en="Your data" data-es="Tus datos">Your data</h2>
     </div>
     <p class="card-sub" data-en="Download everything we have on you, as a single JSON file. It includes account info, course progress, audit events, and your behind-the-wheel log."
@@ -243,14 +265,12 @@
   <!-- DANGER ZONE -->
   <div class="card danger-zone">
     <div class="card-head">
-      <div class="card-icon bad">
-        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 22h20L12 2z"/><line x1="12" y1="9" x2="12" y2="14"/><circle cx="12" cy="18" r="0.8" fill="currentColor"/></svg>
-      </div>
+      <span class="ico-tile c-red" data-icon="wastebasket"></span>
       <h2 class="card-title" style="color: var(--danger);" data-en="Delete account" data-es="Borrar cuenta">Delete account</h2>
     </div>
-    <p class="card-sub" data-en="Permanent. Removes your name, email, course progress, drives, identity questions, and audit events. The only thing we keep is a tiny record TDLR requires (name + completion date) for 3 years. There is no recovery."
-                       data-es="Permanente. Borra tu nombre, correo, progreso, manejos, preguntas de identidad y eventos. Solo guardamos el registro mínimo que TDLR exige (nombre + fecha de finalización) por 3 años. No se puede recuperar.">
-      Permanent. Removes your name, email, course progress, drives, identity questions, and audit events. The only thing we keep is a tiny record TDLR requires (name + completion date) for 3 years. There is no recovery.
+    <p class="card-sub" data-en="Permanent. Closes your account and removes what we are not required to keep. Texas requires us to keep student records (enrollment, course time, tests, identity checks, driving log, certificates) for 3 years, so those stay until then. See the privacy policy. There is no recovery."
+                       data-es="Permanente. Cierra tu cuenta y borra lo que no estamos obligados a guardar. Texas nos exige guardar los registros del estudiante (inscripción, tiempo del curso, exámenes, verificaciones de identidad, bitácora de manejo, certificados) por 3 años, así que se quedan hasta entonces. Consulta la política de privacidad. No se puede recuperar.">
+      Permanent. Closes your account and removes what we are not required to keep. Texas requires us to keep student records (enrollment, course time, tests, identity checks, driving log, certificates) for 3 years, so those stay until then. See the privacy policy. There is no recovery.
     </p>
     <div class="btn-row">
       <button class="btn-danger" id="openDelete" data-en="Delete my account" data-es="Borrar mi cuenta">Delete my account</button>
@@ -330,6 +350,96 @@
   document.getElementById('acctName').value = u.name || '';
   document.getElementById('acctEmail').value = u.email || '';
 
+  // ---- Sign-in methods + email verification (AUTH) ----
+  const Tx = (en, es) => (getLang() === 'es' ? es : en);
+  async function rawMe() {
+    try { const r = await fetch('/api/me', { credentials: 'same-origin' }); return r.ok ? r.json() : null; }
+    catch (_) { return null; }
+  }
+  async function renderAuth() {
+    const full = await rawMe();
+    if (!full) return;
+    const auth = full.auth || {};
+    // Email verification
+    const vs = document.getElementById('verifyState');
+    vs.className = 'verify-state ' + (full.emailVerified ? 'ok' : 'no');
+    vs.textContent = full.emailVerified ? Tx('Email confirmed', 'Correo confirmado') : Tx('Email not confirmed yet', 'Correo sin confirmar');
+    document.getElementById('resendVerify').hidden = !!full.emailVerified;
+    document.getElementById('verifyRow').hidden = false;
+    // Password: set via email link when the account has none (Google-only)
+    document.getElementById('pwSetBox').hidden = !!auth.hasPassword;
+    document.getElementById('pwChangeBox').hidden = !auth.hasPassword;
+    // Google card — no button unless the server can actually do it.
+    let providers = { google: false };
+    try { const r = await fetch('/api/auth/providers', { credentials: 'same-origin' }); if (r.ok) providers = await r.json(); } catch (_) {}
+    const card = document.getElementById('googleCard');
+    if (!providers.google && !auth.googleLinked) { card.hidden = true; return; }
+    card.hidden = false;
+    const sub = document.getElementById('googleSub');
+    const connect = document.getElementById('googleConnect');
+    const disc = document.getElementById('googleDisconnect');
+    if (auth.googleLinked) {
+      connect.hidden = true;
+      disc.hidden = !auth.hasPassword;
+      sub.textContent = auth.hasPassword
+        ? Tx('Connected. You can sign in with Google or with your email and password.', 'Conectado. Puedes iniciar sesión con Google o con tu correo y contraseña.')
+        : Tx('Connected. Google is your only way to sign in, so set a password above before you disconnect it.', 'Conectado. Google es tu única forma de entrar; crea una contraseña arriba antes de desconectarlo.');
+    } else {
+      disc.hidden = true;
+      connect.hidden = false;
+      sub.textContent = Tx('Connect your Google account to sign in with one click. We only receive your name, email address and a Google account ID.', 'Conecta tu cuenta de Google para entrar con un clic. Solo recibimos tu nombre, tu correo y un identificador de la cuenta de Google.');
+    }
+  }
+  await renderAuth();
+
+  // Result of the Google connect round-trip (?google=…)
+  (function () {
+    const res = new URLSearchParams(location.search).get('google');
+    if (!res) return;
+    history.replaceState(null, '', location.pathname);
+    const msgs = {
+      linked: ['ok', 'Google connected.', 'Google conectado.'],
+      google_linked_elsewhere: ['err', 'That Google account is already connected to a different Goodlane account.', 'Esa cuenta de Google ya está conectada a otra cuenta de Goodlane.'],
+      google_cancelled: ['err', 'Connecting Google was cancelled.', 'Se canceló la conexión con Google.'],
+      google_unverified: ['err', 'Google says that email address is not verified.', 'Google indica que ese correo no está verificado.'],
+    };
+    const m = msgs[res] || ['err', 'Could not connect Google. Please try again.', 'No se pudo conectar Google. Inténtalo de nuevo.'];
+    setStatus('googleStatus', m[0], Tx(m[1], m[2]));
+  })();
+
+  document.getElementById('googleDisconnect').addEventListener('click', async () => {
+    if (!confirm(Tx('Disconnect Google? You will sign in with your email and password.', '¿Desconectar Google? Iniciarás sesión con tu correo y contraseña.'))) return;
+    try {
+      const r = await fetch('/api/auth/google/disconnect', { method: 'POST', credentials: 'same-origin' });
+      if (r.ok) { setStatus('googleStatus', 'ok', Tx('Google disconnected.', 'Google desconectado.')); await renderAuth(); }
+      else setStatus('googleStatus', 'err', Tx('Set a password before disconnecting Google.', 'Crea una contraseña antes de desconectar Google.'));
+    } catch (e) { setStatus('googleStatus', 'err', Tx('Offline.', 'Sin conexión.')); }
+  });
+
+  document.getElementById('resendVerify').addEventListener('click', async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+    try {
+      const r = await fetch('/api/auth/email/resend', { method: 'POST', credentials: 'same-origin' });
+      if (r.ok) setStatus('verifyStatus', 'ok', Tx('Sent. Check your inbox (and spam folder) for the link.', 'Enviado. Revisa tu bandeja de entrada (y spam) para ver el enlace.'));
+      else if (r.status === 429) { btn.disabled = false; setStatus('verifyStatus', 'err', Tx('Too many requests. Try again in a few minutes.', 'Demasiadas solicitudes. Inténtalo en unos minutos.')); }
+      else { btn.disabled = false; setStatus('verifyStatus', 'err', Tx('We couldn\'t send the email right now. Please try again later.', 'No pudimos enviar el correo ahora. Inténtalo más tarde.')); }
+    } catch (e) { btn.disabled = false; setStatus('verifyStatus', 'err', Tx('Offline.', 'Sin conexión.')); }
+  });
+
+  document.getElementById('sendSetPw').addEventListener('click', async (ev) => {
+    const btn = ev.currentTarget;
+    btn.disabled = true;
+    try {
+      const r = await fetch('/api/auth/password/forgot', {
+        method: 'POST', credentials: 'same-origin', headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({ email: u.email }),
+      });
+      if (r.ok) setStatus('pwStatus', 'ok', Tx('Check your inbox for a link to set your password. It expires in 30 minutes.', 'Revisa tu correo: te enviamos un enlace para crear tu contraseña. Vence en 30 minutos.'));
+      else { btn.disabled = false; setStatus('pwStatus', 'err', Tx('Too many requests. Try again in a few minutes.', 'Demasiadas solicitudes. Inténtalo en unos minutos.')); }
+    } catch (e) { btn.disabled = false; setStatus('pwStatus', 'err', Tx('Offline.', 'Sin conexión.')); }
+  });
+
   // ---- Account save ----
   document.getElementById('saveAcct').addEventListener('click', async () => {
     const newName = document.getElementById('acctName').value.trim();
@@ -360,6 +470,7 @@
       const lang = b.getAttribute('data-pick');
       try { localStorage.setItem('apex_lang', lang); } catch (e) {}
       applyLang(lang);
+      renderAuth();
     });
   });
 
@@ -436,5 +547,6 @@
   });
 })();
 </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

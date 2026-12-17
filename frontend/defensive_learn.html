@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); padding: 0; }
   .wrap { max-width: 800px; margin: 0 auto; padding: 24px 18px 100px; }
@@ -73,22 +73,22 @@
   .ps-content .ps-prev { background: rgba(250,246,236,0.14); color: var(--lp-on-dark); }
   .ps-content .ps-next { background: var(--signal-soft); color: var(--signal-ink); flex: 1; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="dashboard.html">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
     <span>Dashboard</span>
   </a>
 
   <div class="hero">
-    <div class="crumb">DEFENSIVE DRIVING · 8 TOPICS · 6 HOURS · TDLR DSC-APPROVED</div>
-    <h1>Dismiss the ticket. Or save 10% on insurance.</h1>
-    <p>Eight tight topics. Three to five cards each. Court-approved for one moving-violation dismissal per 12 months — or qualify for a 10% TX auto-insurance discount for 3 years. We issue the TDLR-format completion certificate the day you finish.</p>
+    <div class="crumb" data-en="Defensive driving · Coming soon" data-es="Manejo defensivo · Próximamente">Defensive driving · Coming soon</div>
+    <h1 data-en="Defensive driving preview" data-es="Vista previa de manejo defensivo">Defensive driving preview</h1>
+    <p data-en="A preview of a defensive driving course we plan to offer. It is not available yet and is not approved by TDLR or accepted by any court, so it cannot dismiss a ticket or earn an insurance discount, and no certificate is issued." data-es="Una vista previa de un curso de manejo defensivo que planeamos ofrecer. Todavía no está disponible, no está aprobado por TDLR ni aceptado por ningún tribunal, así que no puede quitar una multa ni dar un descuento de seguro, y no se emite ningún certificado.">A preview of a defensive driving course we plan to offer. It is not available yet and is not approved by TDLR or accepted by any court, so it cannot dismiss a ticket or earn an insurance discount, and no certificate is issued.</p>
     <div class="pill-row">
       <span class="meta-pill" id="doneCount">0 / 8 DONE</span>
-      <span class="meta-pill">~6 HOURS</span>
-      <span class="meta-pill">TDLR · COURT-APPROVED</span>
+      <span class="meta-pill" data-en="Preview" data-es="Vista previa">Preview</span>
       <span class="meta-pill">EN · ES</span>
     </div>
   </div>
@@ -100,10 +100,10 @@
 <div class="ps-mask" id="psMask">
   <div class="ps-card">
     <button class="ps-close" id="psClose" aria-label="Close">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span data-icon="x" style="font-size:18px" aria-hidden="true"></span>
     </button>
     <div class="ps-progress" id="psProgress"></div>
-    <div class="ps-visual" id="psVisual"><div class="glyph" id="psGlyph">★</div></div>
+    <div class="ps-visual" id="psVisual"><div class="glyph" id="psGlyph"><span data-icon="star" aria-hidden="true"></span></div></div>
     <div class="ps-content">
       <div class="ps-tag" id="psTag">SHORT 1 / 1</div>
       <h3 id="psTitle">—</h3>
@@ -130,5 +130,6 @@
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

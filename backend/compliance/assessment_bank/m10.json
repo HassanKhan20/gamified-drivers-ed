@@ -1,0 +1,787 @@
+{
+  "module": 10,
+  "title_en": "Emergencies & Crashes",
+  "title_es": "Emergencias y choques",
+  "questions": [
+    {
+      "id": "M10-001",
+      "chapter": "10.1",
+      "en": {
+        "q": "On a wet curve, the rear of your car starts sliding to the right. What should you do with the steering wheel?",
+        "options": [
+          "Steer gently in the direction you want the front of the car to go, and avoid slamming the brakes.",
+          "Turn hard to the left, away from the skid.",
+          "Lock the brakes and hold the wheel straight.",
+          "Let go of the wheel so the car straightens itself."
+        ]
+      },
+      "es": {
+        "q": "En una curva mojada, la parte de atrás de tu carro empieza a resbalarse hacia la derecha. ¿Qué debes hacer con el volante?",
+        "options": [
+          "Girar con suavidad hacia donde quieres que vaya el frente del carro, y no frenar de golpe.",
+          "Girar fuerte a la izquierda, en contra del derrape.",
+          "Bloquear los frenos y mantener el volante derecho.",
+          "Soltar el volante para que el carro se enderece solo."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Look and steer where you want to go, with small corrections. Hard braking or jerking the wheel makes a skid worse.",
+      "explanation_es": "Mira y gira hacia donde quieres ir, con correcciones pequeñas. Frenar fuerte o dar volantazos empeora el derrape.",
+      "source": "Texas Driver Handbook (DL-7), emergencies; curriculum 10.1"
+    },
+    {
+      "id": "M10-002",
+      "chapter": "10.1",
+      "en": {
+        "q": "Your car has anti-lock brakes (ABS) and a child runs into the street. What is the correct emergency braking technique?",
+        "options": [
+          "Pump the brake rapidly to prevent a skid.",
+          "Press the brake hard and hold it; pulsing in the pedal is normal, and you can still steer.",
+          "Pull the parking brake as hard as you can.",
+          "Shift into neutral and coast."
+        ]
+      },
+      "es": {
+        "q": "Tu carro tiene frenos antibloqueo (ABS) y un niño se mete corriendo a la calle. ¿Cuál es la técnica correcta para frenar en emergencia?",
+        "options": [
+          "Bombear el freno rápido para evitar un derrape.",
+          "Pisar el freno fuerte y mantenerlo; es normal que el pedal vibre, y todavía puedes girar.",
+          "Jalar el freno de mano lo más fuerte que puedas.",
+          "Poner neutral y dejar que el carro ruede."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "ABS pumps the brakes for you. Pumping the pedal yourself defeats it. Pumping is for a failed hydraulic system, not a normal hard stop.",
+      "explanation_es": "El ABS bombea los frenos por ti. Si tú bombeas el pedal, le quitas su efecto. Bombear es para cuando falla el sistema hidráulico, no para un frenón normal.",
+      "source": "Texas Driver Handbook (DL-7); curriculum 10.1"
+    },
+    {
+      "id": "M10-003",
+      "chapter": "10.1",
+      "en": {
+        "q": "Your brakes fail on a long downhill road. Which escape path is best?",
+        "options": [
+          "An uphill road, runaway-truck ramp or open area where the car can lose speed.",
+          "The oncoming lane, to pass slower cars.",
+          "Straight down the hill, hoping traffic clears.",
+          "A sharp turn at full speed into a side street."
+        ]
+      },
+      "es": {
+        "q": "Te fallan los frenos en una bajada larga. ¿Qué ruta de escape es la mejor?",
+        "options": [
+          "Una subida, una rampa de frenado de emergencia para camiones o un área abierta donde el carro pueda perder velocidad.",
+          "El carril contrario, para pasar a los carros más lentos.",
+          "Seguir derecho cuesta abajo, esperando que se despeje el tráfico.",
+          "Una vuelta cerrada a toda velocidad hacia una calle lateral."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Steer toward something that bleeds off speed safely, such as an uphill grade or escape ramp, while you downshift and apply the parking brake gradually.",
+      "explanation_es": "Dirige el carro hacia algo que le quite velocidad de forma segura, como una subida o una rampa de escape, mientras bajas de cambio y aplicas el freno de mano poco a poco.",
+      "source": "Curriculum 10.1"
+    },
+    {
+      "id": "M10-004",
+      "chapter": "10.1",
+      "en": {
+        "q": "Your accelerator sticks at 55 mph. What is the first move?",
+        "options": [
+          "Turn off the engine immediately while moving.",
+          "Shift to neutral, brake firmly and steer to a safe place, then turn off the engine once stopped.",
+          "Reach down and pull the pedal up with your hand.",
+          "Pump the gas pedal to free it."
+        ]
+      },
+      "es": {
+        "q": "El acelerador se te queda pegado a 55 mph. ¿Cuál es el primer paso?",
+        "options": [
+          "Apagar el motor de inmediato mientras vas en movimiento.",
+          "Poner neutral, frenar firme y llevar el carro a un lugar seguro, y apagar el motor cuando ya estés parado.",
+          "Agacharte y jalar el pedal con la mano.",
+          "Bombear el acelerador para soltarlo."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Neutral cuts power to the wheels while keeping power steering and brake assist. Turning off the engine while moving can lock the steering.",
+      "explanation_es": "El neutral quita la fuerza a las llantas y mantiene la dirección hidráulica y la asistencia de frenos. Apagar el motor en movimiento puede bloquear el volante.",
+      "source": "Texas Driver Handbook (DL-7), emergencies"
+    },
+    {
+      "id": "M10-005",
+      "chapter": "10.1",
+      "en": {
+        "q": "A front tire blows out at highway speed. What should you do?",
+        "options": [
+          "Brake hard immediately.",
+          "Turn sharply onto the shoulder at full speed.",
+          "Grip the wheel firmly, ease off the gas, keep the car straight, and brake gently once it slows.",
+          "Accelerate to keep the car stable."
+        ]
+      },
+      "es": {
+        "q": "Se revienta una llanta delantera a velocidad de carretera. ¿Qué debes hacer?",
+        "options": [
+          "Frenar fuerte de inmediato.",
+          "Girar bruscamente hacia el acotamiento a toda velocidad.",
+          "Agarrar el volante con firmeza, soltar el acelerador, mantener el carro derecho, y frenar suave cuando vaya más despacio.",
+          "Acelerar para mantener el carro estable."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A blowout pulls the car toward the flat tire. Hold it straight and let speed drop before gentle braking and moving to the shoulder.",
+      "explanation_es": "Un reventón jala el carro hacia la llanta ponchada. Mantenlo derecho y deja que baje la velocidad antes de frenar suave y orillarte.",
+      "source": "Texas Driver Handbook (DL-7), emergencies"
+    },
+    {
+      "id": "M10-006",
+      "chapter": "10.1",
+      "en": {
+        "q": "After coasting safely to the shoulder following a brake failure, what should you do next?",
+        "options": [
+          "Pump the brakes a few times and keep driving if they come back.",
+          "Drive slowly to the nearest shop on the shoulder.",
+          "Leave the car in the lane and walk away.",
+          "Turn on your hazard lights and call for a tow; do not drive the car until the brakes are repaired."
+        ]
+      },
+      "es": {
+        "q": "Después de llegar con seguridad al acotamiento por una falla de frenos, ¿qué debes hacer?",
+        "options": [
+          "Bombear los frenos unas veces y seguir manejando si regresan.",
+          "Manejar despacio por el acotamiento hasta el taller más cercano.",
+          "Dejar el carro en el carril e irte caminando.",
+          "Prender las intermitentes y pedir una grúa; no manejes el carro hasta que reparen los frenos."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A brake system that failed once cannot be trusted. Warn other drivers and get the car towed.",
+      "explanation_es": "Un sistema de frenos que falló una vez no es confiable. Avisa a los demás conductores y que se lleven el carro en grúa.",
+      "source": "Curriculum 10.1"
+    },
+    {
+      "id": "M10-007",
+      "chapter": "10.1",
+      "en": {
+        "q": "In a car with an automatic transmission, how do you use engine braking when the brakes fail?",
+        "options": [
+          "Move the gear selector into a lower gear, such as 2, 1 or L.",
+          "Shift into Park while moving.",
+          "Shift into Reverse briefly.",
+          "Press the gas and brake at the same time."
+        ]
+      },
+      "es": {
+        "q": "En un carro con transmisión automática, ¿cómo usas el freno de motor cuando fallan los frenos?",
+        "options": [
+          "Mover la palanca a un cambio más bajo, como 2, 1 o L.",
+          "Poner Park mientras vas en movimiento.",
+          "Poner reversa un momento.",
+          "Pisar el acelerador y el freno al mismo tiempo."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Lower gears make the engine hold back the wheels. Park or Reverse at speed can damage the transmission or cause loss of control.",
+      "explanation_es": "Los cambios más bajos hacen que el motor frene las llantas. Poner Park o reversa en movimiento puede dañar la transmisión o hacerte perder el control.",
+      "source": "Curriculum 10.1"
+    },
+    {
+      "id": "M10-008",
+      "chapter": "10.1",
+      "en": {
+        "q": "Your brakes start to feel weak and smell hot after riding them down a long mountain grade. What should you do on the next grade?",
+        "options": [
+          "Press the brakes harder the whole way down.",
+          "Use a lower gear so the engine helps hold your speed, instead of riding the brakes.",
+          "Shift to neutral to let the brakes cool.",
+          "Turn off the engine to save the brakes."
+        ]
+      },
+      "es": {
+        "q": "Tus frenos se empiezan a sentir débiles y huelen a quemado después de ir frenando en una bajada larga de montaña. ¿Qué debes hacer en la siguiente bajada?",
+        "options": [
+          "Pisar los frenos más fuerte toda la bajada.",
+          "Usar un cambio más bajo para que el motor ayude a controlar la velocidad, en vez de ir frenando todo el tiempo.",
+          "Poner neutral para que se enfríen los frenos.",
+          "Apagar el motor para ahorrar los frenos."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Constant braking overheats brakes and causes fade. A lower gear shares the work with the engine.",
+      "explanation_es": "Frenar todo el tiempo calienta los frenos y les quita fuerza. Un cambio más bajo reparte el trabajo con el motor.",
+      "source": "Texas Driver Handbook (DL-7)"
+    },
+    {
+      "id": "M10-009",
+      "chapter": "10.1",
+      "en": {
+        "q": "Your right wheels drop off the edge of the pavement onto a soft shoulder. What is the safe recovery?",
+        "options": [
+          "Jerk the wheel left immediately to climb back on.",
+          "Brake hard while turning back onto the road.",
+          "Ease off the gas, keep a firm grip, and steer back onto the pavement gently once you have slowed.",
+          "Speed up to bounce back onto the pavement."
+        ]
+      },
+      "es": {
+        "q": "Tus llantas derechas se salen del borde del pavimento hacia un acotamiento blando. ¿Cuál es la forma segura de recuperarte?",
+        "options": [
+          "Dar un volantazo a la izquierda de inmediato para subirte.",
+          "Frenar fuerte mientras regresas al camino.",
+          "Soltar el acelerador, agarrar firme el volante, y regresar al pavimento con suavidad cuando hayas bajado la velocidad.",
+          "Acelerar para rebotar de vuelta al pavimento."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Jerking the wheel at speed can send the car across the road. Slow down first, then return gently.",
+      "explanation_es": "Un volantazo a velocidad puede mandar el carro al otro lado del camino. Primero baja la velocidad y luego regresa con suavidad.",
+      "source": "Texas Driver Handbook (DL-7)"
+    },
+    {
+      "id": "M10-010",
+      "chapter": "10.2",
+      "en": {
+        "q": "You have a minor crash on a busy road. No one is hurt and both cars can be driven safely, but they are blocking a travel lane. What does Texas law expect?",
+        "options": [
+          "Leave the cars exactly where they are until police arrive.",
+          "Drive home and call the other driver later.",
+          "Stay in your cars in the lane with hazards on for at least an hour.",
+          "Move the cars out of the travel lanes to a safe nearby spot, then exchange information."
+        ]
+      },
+      "es": {
+        "q": "Tienes un choque menor en una calle con mucho tráfico. Nadie está herido y los dos carros se pueden manejar con seguridad, pero están bloqueando un carril. ¿Qué espera la ley de Texas?",
+        "options": [
+          "Dejar los carros exactamente donde están hasta que llegue la policía.",
+          "Irte a casa y llamar al otro conductor después.",
+          "Quedarse en los carros en el carril con las intermitentes por lo menos una hora.",
+          "Mover los carros fuera de los carriles a un lugar seguro cercano, y luego intercambiar información."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "When no one is injured and the vehicle can be normally and safely driven, the driver should move it out of the main lanes to a safe place near the scene.",
+      "explanation_es": "Cuando nadie está herido y el vehículo se puede manejar de forma normal y segura, el conductor debe sacarlo de los carriles principales a un lugar seguro cerca de la escena.",
+      "source": "Tex. Transp. Code §550.022"
+    },
+    {
+      "id": "M10-011",
+      "chapter": "10.2",
+      "en": {
+        "q": "You back into a neighbor's mailbox and fence and knock them down. No one is home. What does Texas law require?",
+        "options": [
+          "Take reasonable steps to find and notify the owner, and give your name, address and plate number.",
+          "Nothing, because it is not a vehicle.",
+          "Only report it if the damage is over $5,000.",
+          "Wait 10 minutes and then leave."
+        ]
+      },
+      "es": {
+        "q": "Le das en reversa al buzón y la cerca de un vecino y los tumbas. No hay nadie en casa. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Hacer lo razonable para encontrar y avisarle al dueño, y darle tu nombre, dirección y número de placa.",
+          "Nada, porque no es un vehículo.",
+          "Solo reportarlo si el daño es de más de $5,000.",
+          "Esperar 10 minutos y luego irte."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "§550.025 covers damage to fixtures and property on or next to a highway. You must notify the owner and provide your information.",
+      "explanation_es": "El §550.025 cubre daños a estructuras y propiedades en o junto a una vía. Debes avisarle al dueño y darle tu información.",
+      "source": "Tex. Transp. Code §550.025"
+    },
+    {
+      "id": "M10-012",
+      "chapter": "10.2",
+      "en": {
+        "q": "A driver panics and leaves the scene of a crash in which a pedestrian died. What level of offense is failing to stop in this case?",
+        "options": [
+          "Class C misdemeanor",
+          "Class A misdemeanor",
+          "Third-degree felony",
+          "Second-degree felony"
+        ]
+      },
+      "es": {
+        "q": "Un conductor entra en pánico y se va de la escena de un choque en el que murió un peatón. ¿Qué nivel de delito es no detenerse en este caso?",
+        "options": [
+          "Delito menor Clase C",
+          "Delito menor Clase A",
+          "Delito grave de tercer grado",
+          "Delito grave de segundo grado"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Failing to stop and render aid after a crash that results in a death is a second-degree felony (2 to 20 years).",
+      "explanation_es": "No detenerse y prestar ayuda después de un choque que resulta en una muerte es un delito grave de segundo grado (de 2 a 20 años).",
+      "source": "Tex. Transp. Code §550.021(c)"
+    },
+    {
+      "id": "M10-013",
+      "chapter": "10.2",
+      "en": {
+        "q": "You drive away after a bump at an intersection, then realize a block later that the other driver may have been hurt. What does the law require?",
+        "options": [
+          "Call your insurance company tomorrow.",
+          "Return to the scene immediately and stay until you have given information and rendered aid.",
+          "Keep going, since you already left.",
+          "Mail your information to the police within 30 days."
+        ]
+      },
+      "es": {
+        "q": "Te vas después de un golpe en una intersección, y una cuadra después te das cuenta de que el otro conductor pudo haber salido herido. ¿Qué exige la ley?",
+        "options": [
+          "Llamar a tu aseguradora mañana.",
+          "Regresar a la escena de inmediato y quedarte hasta dar tu información y prestar ayuda.",
+          "Seguir, porque ya te fuiste.",
+          "Enviar tu información por correo a la policía dentro de 30 días."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "§550.021 requires a driver involved in a crash with possible injury to stop or, if not stopped, to return immediately and remain until duties are met.",
+      "explanation_es": "El §550.021 exige que un conductor en un choque con posibles heridos se detenga o, si no se detuvo, que regrese de inmediato y se quede hasta cumplir con sus deberes.",
+      "source": "Tex. Transp. Code §550.021(a)"
+    },
+    {
+      "id": "M10-014",
+      "chapter": "10.2",
+      "en": {
+        "q": "Which information must you give the other driver after a crash?",
+        "options": [
+          "Only your first name and phone number.",
+          "Your Social Security number.",
+          "Your name, address, vehicle registration number and insurance, and your driver license if asked.",
+          "Nothing until your insurance company calls them."
+        ]
+      },
+      "es": {
+        "q": "¿Qué información debes darle al otro conductor después de un choque?",
+        "options": [
+          "Solo tu primer nombre y tu número de teléfono.",
+          "Tu número de Seguro Social.",
+          "Tu nombre, dirección, número de registro del vehículo y seguro, y tu licencia de manejar si te la piden.",
+          "Nada hasta que tu aseguradora lo llame."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "§550.023 lists name, address, registration number and insurance information, and showing your license on request.",
+      "explanation_es": "El §550.023 incluye nombre, dirección, número de registro e información del seguro, y mostrar tu licencia si te la piden.",
+      "source": "Tex. Transp. Code §550.023"
+    },
+    {
+      "id": "M10-015",
+      "chapter": "10.2",
+      "en": {
+        "q": "When must a driver involved in a crash immediately notify police or the sheriff?",
+        "options": [
+          "Only when the crash happens on an interstate.",
+          "Only when the other driver asks for it.",
+          "Never; police only come if a witness calls.",
+          "When anyone is injured or killed, or a vehicle cannot be normally and safely driven."
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo debe un conductor que tuvo un choque avisarle de inmediato a la policía o al sheriff?",
+        "options": [
+          "Solo cuando el choque es en una interestatal.",
+          "Solo cuando el otro conductor lo pide.",
+          "Nunca; la policía solo viene si llama un testigo.",
+          "Cuando alguien sale herido o muere, o un vehículo no se puede manejar de forma normal y segura."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "§550.026 requires immediate notice, by the quickest means, for crashes with injury, death or a vehicle that cannot be normally and safely driven.",
+      "explanation_es": "El §550.026 exige aviso inmediato, por el medio más rápido, en choques con heridos, muertos o un vehículo que no se puede manejar de forma normal y segura.",
+      "source": "Tex. Transp. Code §550.026"
+    },
+    {
+      "id": "M10-016",
+      "chapter": "10.2",
+      "en": {
+        "q": "Which photos are most useful to take after a crash, if it is safe to do so?",
+        "options": [
+          "Vehicle positions, damage, license plates, road signs and conditions, and any visible injuries.",
+          "Selfies to show you are calm.",
+          "Only the inside of your own car.",
+          "Photos are not useful; memory is enough."
+        ]
+      },
+      "es": {
+        "q": "¿Qué fotos son las más útiles después de un choque, si es seguro tomarlas?",
+        "options": [
+          "La posición de los vehículos, los daños, las placas, los letreros y las condiciones del camino, y cualquier herida visible.",
+          "Selfies para mostrar que estás tranquilo.",
+          "Solo el interior de tu propio carro.",
+          "Las fotos no sirven; la memoria basta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Time-stamped photos of positions, damage, plates and the scene are far more reliable than memory after an adrenaline-filled crash.",
+      "explanation_es": "Las fotos con fecha y hora de las posiciones, los daños, las placas y la escena son mucho más confiables que la memoria después de un choque lleno de adrenalina.",
+      "source": "Curriculum 10.2"
+    },
+    {
+      "id": "M10-017",
+      "chapter": "10.2",
+      "en": {
+        "q": "When you talk to the police officer at a crash scene, what is the best approach?",
+        "options": [
+          "Apologize and say the crash was entirely your fault.",
+          "Describe what happened factually and cooperate, without guessing or assigning blame.",
+          "Refuse to say anything at all, including your name.",
+          "Insist the other driver is lying."
+        ]
+      },
+      "es": {
+        "q": "Cuando hablas con el oficial en la escena de un choque, ¿cuál es la mejor manera de hacerlo?",
+        "options": [
+          "Disculparte y decir que el choque fue todo tu culpa.",
+          "Describir lo que pasó con hechos y cooperar, sin adivinar ni echar culpas.",
+          "Negarte a decir cualquier cosa, incluso tu nombre.",
+          "Insistir en que el otro conductor está mintiendo."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Facts help the investigation. Guesses and admissions of fault can be used later, and you may not know who was at fault yet.",
+      "explanation_es": "Los hechos ayudan a la investigación. Las suposiciones y las admisiones de culpa se pueden usar después, y quizá todavía no sabes quién tuvo la culpa.",
+      "source": "Curriculum 10.2"
+    },
+    {
+      "id": "M10-018",
+      "chapter": "10.2",
+      "en": {
+        "q": "After a low-speed crash, the other driver suggests settling with cash so insurance never hears about it. Why is that risky?",
+        "options": [
+          "It is illegal to pay cash for anything in Texas.",
+          "Cash deals always cost more than insurance.",
+          "Hidden injuries or higher repair costs can show up later, with no report or claim on record to protect you.",
+          "It is not risky; it is the standard practice."
+        ]
+      },
+      "es": {
+        "q": "Después de un choque a baja velocidad, el otro conductor sugiere arreglarse en efectivo para que el seguro nunca se entere. ¿Por qué eso es arriesgado?",
+        "options": [
+          "En Texas es ilegal pagar cualquier cosa en efectivo.",
+          "Los arreglos en efectivo siempre cuestan más que el seguro.",
+          "Pueden aparecer después lesiones ocultas o reparaciones más caras, sin un reporte ni un reclamo registrado que te proteja.",
+          "No es arriesgado; es lo que se acostumbra."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Whiplash and hidden damage often appear later. Without documentation, you have no protection if the other driver comes back with a bigger bill.",
+      "explanation_es": "El latigazo cervical y los daños ocultos muchas veces aparecen después. Sin documentación no tienes protección si el otro conductor regresa con una cuenta más grande.",
+      "source": "Curriculum 10.2 (worked example)"
+    },
+    {
+      "id": "M10-019",
+      "chapter": "10.3",
+      "en": {
+        "q": "You arrive first at a crash. Using DRABC, what do you check first?",
+        "options": [
+          "Breathing",
+          "Bleeding",
+          "Danger to yourself and others at the scene",
+          "Whether the victim responds"
+        ]
+      },
+      "es": {
+        "q": "Llegas primero a un choque. Usando PRVRC, ¿qué revisas primero?",
+        "options": [
+          "La respiración",
+          "El sangrado",
+          "El peligro para ti y para los demás en la escena",
+          "Si la víctima responde"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "D is Danger. Make sure the scene is safe from traffic, fire and fuel before you approach, or you become another victim.",
+      "explanation_es": "La P es de Peligro. Asegúrate de que la escena esté a salvo del tráfico, el fuego y la gasolina antes de acercarte, o te vuelves otra víctima.",
+      "source": "Curriculum 10.3"
+    },
+    {
+      "id": "M10-020",
+      "chapter": "10.3",
+      "en": {
+        "q": "An unresponsive crash victim may have a neck injury. How should you open the airway?",
+        "options": [
+          "Tilt the head back as far as it will go.",
+          "Sit the person up.",
+          "Turn the head sharply to the side.",
+          "Use a jaw thrust, lifting the jaw forward without tilting the head."
+        ]
+      },
+      "es": {
+        "q": "Una víctima de choque que no responde puede tener una lesión en el cuello. ¿Cómo debes abrirle la vía respiratoria?",
+        "options": [
+          "Inclinando la cabeza hacia atrás lo más que se pueda.",
+          "Sentando a la persona.",
+          "Girándole la cabeza bruscamente hacia un lado.",
+          "Con la maniobra de empuje mandibular, levantando la mandíbula hacia adelante sin inclinar la cabeza."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Crash victims are presumed to have possible spine injuries. A jaw thrust opens the airway while keeping the neck still.",
+      "explanation_es": "Se presume que las víctimas de choques pueden tener lesiones de columna. El empuje mandibular abre la vía respiratoria sin mover el cuello.",
+      "source": "Curriculum 10.3"
+    },
+    {
+      "id": "M10-021",
+      "chapter": "10.3",
+      "en": {
+        "q": "A passenger has heavy bleeding from a forearm cut. You apply direct pressure with a folded shirt. How long should you hold it?",
+        "options": [
+          "Firmly and continuously for at least 10 minutes, without lifting to check.",
+          "Thirty seconds, then lift and look.",
+          "Until it slows a little, then let go.",
+          "Only while the person is conscious."
+        ]
+      },
+      "es": {
+        "q": "Un pasajero sangra mucho por una cortada en el antebrazo. Le haces presión directa con una camisa doblada. ¿Cuánto tiempo debes sostenerla?",
+        "options": [
+          "Con firmeza y sin parar por lo menos 10 minutos, sin levantarla para revisar.",
+          "Treinta segundos, y luego levantarla para ver.",
+          "Hasta que baje un poco el sangrado, y luego soltarla.",
+          "Solo mientras la persona esté consciente."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Lifting to check breaks the clot that is forming. Keep steady pressure for 10 minutes or more.",
+      "explanation_es": "Levantar para revisar rompe el coágulo que se está formando. Mantén presión constante por 10 minutos o más.",
+      "source": "Curriculum 10.3; Stop the Bleed"
+    },
+    {
+      "id": "M10-022",
+      "chapter": "10.3",
+      "en": {
+        "q": "After applying a tourniquet, why should you note the time?",
+        "options": [
+          "Because Texas law requires a written report within an hour.",
+          "So paramedics and doctors know how long blood flow to the limb has been cut off.",
+          "So you know when to loosen it yourself after 5 minutes.",
+          "It does not matter; the time is only for insurance."
+        ]
+      },
+      "es": {
+        "q": "Después de poner un torniquete, ¿por qué debes anotar la hora?",
+        "options": [
+          "Porque la ley de Texas exige un reporte por escrito dentro de una hora.",
+          "Para que los paramédicos y los doctores sepan cuánto tiempo lleva cortado el flujo de sangre a la extremidad.",
+          "Para saber cuándo aflojarlo tú mismo después de 5 minutos.",
+          "No importa; la hora es solo para el seguro."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The time on helps medical staff make treatment decisions. Leave the tourniquet in place for EMS; do not loosen it yourself.",
+      "explanation_es": "La hora en que se puso ayuda al personal médico a decidir el tratamiento. Deja el torniquete puesto para los paramédicos; no lo aflojes tú.",
+      "source": "Curriculum 10.3; Stop the Bleed"
+    },
+    {
+      "id": "M10-023",
+      "chapter": "10.3",
+      "en": {
+        "q": "A crash victim is pale, with cool clammy skin and fast breathing. What should you do while waiting for EMS?",
+        "options": [
+          "Have the person walk around to stay awake.",
+          "Give the person water and food for energy.",
+          "Keep the person lying down, warm and calm, and give nothing to eat or drink.",
+          "Put ice on the person's chest."
+        ]
+      },
+      "es": {
+        "q": "Una víctima de choque está pálida, con la piel fría y pegajosa y respira rápido. ¿Qué debes hacer mientras llegan los paramédicos?",
+        "options": [
+          "Hacer que la persona camine para que no se duerma.",
+          "Darle agua y comida para que tenga energía.",
+          "Mantener a la persona acostada, abrigada y tranquila, y no darle nada de comer ni de tomar.",
+          "Ponerle hielo en el pecho."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "These are signs of shock. Keeping the person flat, warm and calm helps protect blood pressure until help arrives.",
+      "explanation_es": "Estas son señales de choque circulatorio (shock). Mantener a la persona acostada, abrigada y tranquila ayuda a proteger la presión arterial hasta que llegue ayuda.",
+      "source": "Curriculum 10.3"
+    },
+    {
+      "id": "M10-024",
+      "chapter": "10.3",
+      "en": {
+        "q": "Which rescuer is protected by the Texas Good Samaritan law?",
+        "options": [
+          "The driver whose negligence caused the crash.",
+          "Someone paid to provide care at the scene who acts carelessly.",
+          "Someone who acts with willful or wanton negligence.",
+          "A passerby who stops and gives first aid for free, in good faith."
+        ]
+      },
+      "es": {
+        "q": "¿Qué rescatista está protegido por la ley del Buen Samaritano de Texas?",
+        "options": [
+          "El conductor cuya negligencia causó el choque.",
+          "Alguien a quien le pagan por dar atención en la escena y actúa sin cuidado.",
+          "Alguien que actúa con negligencia intencional o temeraria.",
+          "Una persona que pasaba, se para y da primeros auxilios gratis y de buena fe."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The law shields unpaid, good-faith emergency care. It does not cover the person who caused the emergency or willful or wanton misconduct.",
+      "explanation_es": "La ley protege la atención de emergencia gratuita y de buena fe. No cubre a quien causó la emergencia ni la conducta intencional o temeraria.",
+      "source": "Tex. Civ. Prac. & Rem. Code §§74.151–74.152; curriculum 10.3"
+    },
+    {
+      "id": "M10-025",
+      "chapter": "10.3",
+      "en": {
+        "q": "When is it right to move an injured crash victim before EMS arrives?",
+        "options": [
+          "Only when staying put is more dangerous, such as a fire or oncoming traffic.",
+          "Always, so they can lie more comfortably.",
+          "Whenever they ask to be moved.",
+          "Only if they are unconscious."
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo está bien mover a una víctima herida de un choque antes de que lleguen los paramédicos?",
+        "options": [
+          "Solo cuando quedarse ahí es más peligroso, como si hay fuego o tráfico que viene.",
+          "Siempre, para que esté más cómoda.",
+          "Siempre que pida que la muevan.",
+          "Solo si está inconsciente."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Moving a person with a spine injury can cause paralysis. Move them only to escape a greater danger.",
+      "explanation_es": "Mover a una persona con una lesión de columna puede causarle parálisis. Muévela solo para escapar de un peligro mayor.",
+      "source": "Curriculum 10.3"
+    },
+    {
+      "id": "M10-026",
+      "chapter": "10.3",
+      "en": {
+        "q": "When you call 911 from a crash, what information should you give first?",
+        "options": [
+          "Your insurance policy number.",
+          "The exact location, such as the road, direction, nearest cross street or mile marker, and how many people are hurt.",
+          "Who you think caused the crash.",
+          "The make and model of your phone."
+        ]
+      },
+      "es": {
+        "q": "Cuando llamas al 911 desde un choque, ¿qué información debes dar primero?",
+        "options": [
+          "Tu número de póliza de seguro.",
+          "La ubicación exacta, como el camino, la dirección, la calle más cercana o el marcador de milla, y cuántas personas están heridas.",
+          "Quién crees que causó el choque.",
+          "La marca y el modelo de tu teléfono."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Dispatchers need location and the number and condition of injured people to send the right help quickly.",
+      "explanation_es": "Los operadores necesitan la ubicación y el número y estado de los heridos para mandar la ayuda correcta rápido.",
+      "source": "Curriculum 10.3"
+    },
+    {
+      "id": "M10-027",
+      "chapter": "10.3",
+      "en": {
+        "q": "A crash victim is unresponsive and not breathing normally. After calling 911, what should you do?",
+        "options": [
+          "Wait for EMS without touching the person.",
+          "Give the person water.",
+          "Start chest compressions, pushing hard and fast in the center of the chest.",
+          "Shake the person hard until they wake up."
+        ]
+      },
+      "es": {
+        "q": "Una víctima de choque no responde y no respira con normalidad. Después de llamar al 911, ¿qué debes hacer?",
+        "options": [
+          "Esperar a los paramédicos sin tocar a la persona.",
+          "Darle agua a la persona.",
+          "Empezar compresiones de pecho, empujando fuerte y rápido en el centro del pecho.",
+          "Sacudir fuerte a la persona hasta que despierte."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Without normal breathing, the heart may have stopped. Hands-only CPR at 100 to 120 compressions a minute keeps blood moving until help arrives.",
+      "explanation_es": "Sin respiración normal, el corazón pudo haberse parado. La RCP solo con las manos, de 100 a 120 compresiones por minuto, mantiene la sangre circulando hasta que llegue ayuda.",
+      "source": "American Heart Association hands-only CPR guidance"
+    },
+    {
+      "id": "M10-028",
+      "chapter": "10.4",
+      "en": {
+        "q": "A freight train traveling 55 mph spots a car stopped on the tracks ahead. About how much distance does the train need to stop?",
+        "options": [
+          "About 100 feet.",
+          "About the length of two cars.",
+          "About 300 feet.",
+          "A mile or more."
+        ]
+      },
+      "es": {
+        "q": "Un tren de carga que va a 55 mph ve un carro parado en las vías adelante. ¿Más o menos qué distancia necesita el tren para detenerse?",
+        "options": [
+          "Unos 100 pies.",
+          "Más o menos el largo de dos carros.",
+          "Unos 300 pies.",
+          "Una milla o más."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Trains are so heavy that they need a mile or more to stop. That is why you never stop on the tracks and never try to beat a train.",
+      "explanation_es": "Los trenes son tan pesados que necesitan una milla o más para detenerse. Por eso nunca te paras sobre las vías ni intentas ganarle a un tren.",
+      "source": "Curriculum 5.6, 10.4; Operation Lifesaver"
+    },
+    {
+      "id": "M10-029",
+      "chapter": "10.4",
+      "en": {
+        "q": "Before changing lanes, which sequence is correct?",
+        "options": [
+          "Signal, check mirrors, check over your shoulder, then move.",
+          "Move, then signal, then check mirrors.",
+          "Check over your shoulder, move, then signal.",
+          "Check mirrors and move; signaling is optional on multi-lane roads."
+        ]
+      },
+      "es": {
+        "q": "Antes de cambiarte de carril, ¿cuál es la secuencia correcta?",
+        "options": [
+          "Poner la direccional, revisar los espejos, voltear sobre el hombro y luego cambiarte.",
+          "Cambiarte, luego poner la direccional, luego revisar los espejos.",
+          "Voltear sobre el hombro, cambiarte y luego poner la direccional.",
+          "Revisar los espejos y cambiarte; la direccional es opcional en calles de varios carriles."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "SMOG: Signal, Mirrors, Over-the-shoulder, Go. The shoulder check covers the blind spot the mirrors miss.",
+      "explanation_es": "SMOG (en inglés): Signal, Mirror, Over-the-shoulder, Go — direccional, espejo, por encima del hombro, avanza. Voltear sobre el hombro cubre el punto ciego que los espejos no ven.",
+      "source": "Curriculum 10.4; Tex. Transp. Code §545.104"
+    },
+    {
+      "id": "M10-030",
+      "chapter": "10.4",
+      "en": {
+        "q": "At a crash with injuries, which order of actions follows both Texas law and first-aid guidance?",
+        "options": [
+          "Exchange insurance first, then decide whether to call 911.",
+          "Stop safely, make sure the scene is safe, call 911, give reasonable aid, then exchange information.",
+          "Move every injured person to the sidewalk, then call 911.",
+          "Leave to get help, then return the next day."
+        ]
+      },
+      "es": {
+        "q": "En un choque con heridos, ¿qué orden de acciones cumple tanto con la ley de Texas como con las guías de primeros auxilios?",
+        "options": [
+          "Intercambiar el seguro primero, y luego decidir si llamar al 911.",
+          "Pararte de forma segura, asegurarte de que la escena sea segura, llamar al 911, prestar ayuda razonable, y luego intercambiar información.",
+          "Mover a todos los heridos a la banqueta, y luego llamar al 911.",
+          "Irte a buscar ayuda y regresar al día siguiente."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Chapter 550 requires stopping, rendering reasonable aid and exchanging information. DRABC puts scene safety first.",
+      "explanation_es": "El Capítulo 550 exige pararse, prestar ayuda razonable e intercambiar información. PRVRC pone primero la seguridad de la escena.",
+      "source": "Tex. Transp. Code §§550.021, 550.023; curriculum 10.2, 10.3"
+    }
+  ]
+}

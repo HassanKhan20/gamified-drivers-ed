@@ -3,80 +3,88 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Sign in</title>
+<title data-en="Goodlane — Sign in" data-es="Goodlane — Iniciar sesión">Goodlane — Sign in</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-  .auth-frame { position: relative; max-width: 420px; width: 100%; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; padding: 36px; box-shadow: var(--shadow-lg); }
-
-  label { display: block; font-family: var(--font-body); font-size: 10.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; }
-  input[type=email], input[type=password] { width: 100%; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-100); font-size: 14.5px; font-family: inherit; }
-  input:focus { outline: none; border-color: var(--signal); box-shadow: 0 0 0 3px rgba(46,125,91,0.15); }
-
-  .auth-eyebrow { font-family: var(--font-body); font-size: 11px; font-weight: 700; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px; }
-  h1{ font-family: var(--font-display); font-size: 28px; font-weight: 800; margin: 0 0 6px; letter-spacing: -0.025em; color: var(--ink-50); }
-  .sub { color: var(--ink-500); font-size: 13.5px; margin: 0 0 24px; }
-  .err { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--ember-50); border: 1px solid var(--hairline); color: var(--danger); font-family: var(--font-body); font-size: 12px; letter-spacing: 0.05em; }
-  .alt-link { font-size: 13px; color: var(--ink-500); text-align: center; margin-top: 20px; }
-  .alt-link a { color: var(--signal); }
-</style>
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
 </head>
-<body>
-  <div class="auth-frame auth-corners fade-in">
-    <i></i>
-    <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;">
-      <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
-    </a>
+<body class="gl-auth">
+  <main class="auth-frame fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
 
-    <div class="auth-eyebrow">/ Sign in</div>
-    <h1 data-i18n="auth.welcome_back">Welcome back.</h1>
-    <p class="sub"><span data-i18n="auth.welcome_back_sub">Pick up where you left off — your streak is waiting.</span></p>
+    <div class="auth-eyebrow" data-en="Sign in" data-es="Iniciar sesión">Sign in</div>
+    <h1 data-en="Welcome back." data-es="Bienvenido de regreso.">Welcome back.</h1>
+    <p class="sub" data-en="Pick up where you left off." data-es="Continúa donde te quedaste.">Pick up where you left off.</p>
 
-    <form id="loginForm" onsubmit="handleLogin(event)">
-      <div style="margin-bottom: 14px;">
-        <label>Email</label>
-        <input type="email" id="email" placeholder="you@example.com" required autofocus />
+    <div id="topNote" class="gl-note" role="status" aria-live="polite"></div>
+
+    <div id="googleArea" hidden></div>
+
+    <form id="loginForm" novalidate>
+      <div class="field">
+        <label for="email" data-en="Email" data-es="Correo">Email</label>
+        <input type="email" id="email" autocomplete="email" required autofocus />
       </div>
-      <div style="margin-bottom: 22px;">
-        <label>Password</label>
-        <input type="password" id="password" placeholder="••••••••" required />
+      <div class="field">
+        <div class="field-row">
+          <label for="password" data-en="Password" data-es="Contraseña">Password</label>
+          <a href="forgot.html" data-en="Forgot password?" data-es="¿Olvidaste tu contraseña?">Forgot password?</a>
+        </div>
+        <input type="password" id="password" autocomplete="current-password" required />
       </div>
-      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-i18n="nav.signin">Sign in →</button>
-      <div id="err" class="err"></div>
+      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-en="Sign in →" data-es="Iniciar sesión →">Sign in →</button>
+      <div id="err" class="gl-note" role="alert"></div>
     </form>
 
-    <p class="alt-link"><span data-i18n="auth.no_account">No account yet?</span> <a href="signup.html"><span data-i18n="auth.create_one">Create one →</span></a></p>
-  </div>
+    <p class="alt-link"><span data-en="No account yet?" data-es="¿No tienes cuenta?">No account yet?</span>
+      <a href="signup.html" id="signupLink" data-en="Create one →" data-es="Crea una →">Create one →</a></p>
+
+    <footer class="gl-foot"></footer>
+  </main>
 
   <script src="scripts/api.js"></script>
   <script src="scripts/app.js"></script>
   <script>
-    async function handleLogin(e) {
+  (async function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    const params = new URLSearchParams(location.search);
+    const next = GLA.nextParam();
+    if (next) document.getElementById('signupLink').href = 'signup.html?next=' + encodeURIComponent(next);
+
+    // Back from Google: the server already set the session cookie.
+    if (params.get('continue') === '1') {
+      document.getElementById('loginForm').hidden = true;
+      GLA.say('topNote', 'info', 'Signing you in…', 'Iniciando sesión…');
+      await GLA.afterSignIn(next);
+      return;
+    }
+    if (params.get('error')) GLA.say('topNote', 'err', GLA.errorText(params.get('error')));
+    if (params.get('reset') === '1') GLA.say('topNote', 'ok', 'Password changed. Sign in with your new password.', 'Contraseña cambiada. Inicia sesión con tu nueva contraseña.');
+
+    GLA.renderGoogle('googleArea', { next: next });
+
+    document.getElementById('loginForm').addEventListener('submit', async function (e) {
       e.preventDefault();
       const btn = document.getElementById('submitBtn');
-      const errEl = document.getElementById('err');
       const email = document.getElementById('email').value.trim();
       const password = document.getElementById('password').value;
-
-      btn.disabled = true; btn.textContent = 'Signing in…'; errEl.style.display = 'none';
+      GLA.hide('err');
+      if (!email || !password) { GLA.say('err', 'err', 'Enter your email and password.', 'Escribe tu correo y contraseña.'); return; }
+      btn.disabled = true; btn.textContent = T('Signing in…', 'Iniciando…');
       try {
-        await APEX.login({ email, password });
-        const s = APEX.load();
-        // Not entitled yet → send to checkout. Entitled → their dashboard.
-        if (!Array.isArray(s.allowedTracks) || s.allowedTracks.length === 0) {
-          location.href = 'checkout.html';
-        } else {
-          location.href = s.role === 'parent' ? 'parent.html' : 'dashboard.html';
-        }
+        await APEX_API.login({ email, password });
+        await GLA.afterSignIn(next);
       } catch (err) {
-        errEl.textContent = '▸ ' + (err.message || 'Could not sign in').toUpperCase();
-        errEl.style.display = 'block';
-        btn.disabled = false; btn.textContent = 'Sign in →';
+        GLA.say('err', 'err', GLA.detailText(err, 'Could not sign in.', 'No se pudo iniciar sesión.'));
+        btn.disabled = false; btn.textContent = T('Sign in →', 'Iniciar sesión →');
       }
-    }
+    });
+  })();
   </script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>

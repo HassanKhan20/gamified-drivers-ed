@@ -1,0 +1,865 @@
+{
+  "module": 8,
+  "title_en": "Buying & Maintaining a Vehicle",
+  "title_es": "Comprar y mantener un vehículo",
+  "questions": [
+    {
+      "id": "M08-001",
+      "chapter": "8.1",
+      "en": {
+        "q": "You carry the Texas minimum 30/60/25 and cause a crash that injures three people. Each has $25,000 in medical bills ($75,000 total). How much will your policy pay toward their injuries?",
+        "options": [
+          "$30,000",
+          "$60,000",
+          "$75,000",
+          "$90,000"
+        ]
+      },
+      "es": {
+        "q": "Tienes el mínimo de Texas, 30/60/25, y causas un choque que lesiona a tres personas. Cada una tiene $25,000 en gastos médicos ($75,000 en total). ¿Cuánto pagará tu póliza por sus lesiones?",
+        "options": [
+          "$30,000",
+          "$60,000",
+          "$75,000",
+          "$90,000"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Each person's $25,000 is under the $30,000 per-person limit, but the policy caps bodily injury at $60,000 per crash. You personally owe the remaining $15,000.",
+      "explanation_es": "Los $25,000 de cada persona están por debajo del límite de $30,000 por persona, pero la póliza limita las lesiones a $60,000 por choque. Tú personalmente debes los $15,000 restantes.",
+      "source": "Tex. Transp. Code §601.072; curriculum 8.1"
+    },
+    {
+      "id": "M08-002",
+      "chapter": "8.1",
+      "en": {
+        "q": "An uninsured driver runs a red light and hits your car. Which coverage on your own policy is built for this situation?",
+        "options": [
+          "Uninsured/underinsured motorist (UM/UIM) coverage.",
+          "Your liability coverage.",
+          "Roadside assistance.",
+          "Rental car reimbursement."
+        ]
+      },
+      "es": {
+        "q": "Un conductor sin seguro se pasa un alto y choca tu carro. ¿Qué cobertura de tu propia póliza está hecha para esta situación?",
+        "options": [
+          "La cobertura de conductor sin seguro o con seguro insuficiente (UM/UIM).",
+          "Tu cobertura de responsabilidad civil.",
+          "La asistencia en el camino.",
+          "El reembolso de carro de renta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "UM/UIM pays for your injuries and damage when the at-fault driver has no insurance or not enough. Your liability coverage only pays for damage you cause to others.",
+      "explanation_es": "La UM/UIM paga tus lesiones y daños cuando el conductor culpable no tiene seguro o no tiene suficiente. Tu responsabilidad civil solo paga los daños que tú causas a otros.",
+      "source": "Tex. Ins. Code §1952.101; curriculum 8.1"
+    },
+    {
+      "id": "M08-003",
+      "chapter": "8.1",
+      "en": {
+        "q": "A hailstorm dents the roof and hood of your parked car. Which coverage pays for the repair?",
+        "options": [
+          "Liability",
+          "Collision",
+          "Personal injury protection (PIP)",
+          "Comprehensive"
+        ]
+      },
+      "es": {
+        "q": "Una granizada abolla el techo y el cofre de tu carro estacionado. ¿Qué cobertura paga la reparación?",
+        "options": [
+          "Responsabilidad civil",
+          "Colisión",
+          "Protección contra lesiones personales (PIP)",
+          "Amplia (comprehensive)"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Comprehensive covers non-crash damage such as hail, flood, theft, vandalism and hitting a deer.",
+      "explanation_es": "La cobertura amplia (comprehensive) cubre daños que no son por choque, como granizo, inundación, robo, vandalismo y pegarle a un venado.",
+      "source": "Curriculum 8.1; Texas Department of Insurance auto guide"
+    },
+    {
+      "id": "M08-004",
+      "chapter": "8.1",
+      "en": {
+        "q": "You slide on a wet road and hit a utility pole. No other car is involved. Which coverage repairs your own car?",
+        "options": [
+          "Liability",
+          "Comprehensive",
+          "Collision",
+          "Uninsured motorist"
+        ]
+      },
+      "es": {
+        "q": "Te derrapas en el pavimento mojado y le pegas a un poste. No hay otro carro involucrado. ¿Qué cobertura repara tu propio carro?",
+        "options": [
+          "Responsabilidad civil",
+          "Amplia (comprehensive)",
+          "Colisión",
+          "Conductor sin seguro"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Collision pays to repair or replace your car after a crash, whoever is at fault, including single-car crashes.",
+      "explanation_es": "La cobertura de colisión paga para reparar o reemplazar tu carro después de un choque, sin importar quién tuvo la culpa, incluso si solo participó tu carro.",
+      "source": "Curriculum 8.1"
+    },
+    {
+      "id": "M08-005",
+      "chapter": "8.1",
+      "en": {
+        "q": "Your family is buying a policy and does not want UM/UIM coverage. Under Texas law, what must happen for it to be left off?",
+        "options": [
+          "You only need to tell the agent on the phone.",
+          "Nothing; it is excluded unless you ask for it.",
+          "You must get a waiver from DPS.",
+          "You must reject it in writing."
+        ]
+      },
+      "es": {
+        "q": "Tu familia está comprando una póliza y no quiere la cobertura UM/UIM. Según la ley de Texas, ¿qué tiene que pasar para que no se incluya?",
+        "options": [
+          "Solo tienen que decírselo al agente por teléfono.",
+          "Nada; no se incluye a menos que la pidan.",
+          "Tienen que conseguir una exención del DPS.",
+          "Tienen que rechazarla por escrito."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Insurers must offer UM/UIM, and it is included unless the policyholder rejects it in writing.",
+      "explanation_es": "Las aseguradoras tienen que ofrecer la UM/UIM, y se incluye a menos que el asegurado la rechace por escrito.",
+      "source": "Tex. Ins. Code §1952.101; curriculum 8.1"
+    },
+    {
+      "id": "M08-006",
+      "chapter": "8.1",
+      "en": {
+        "q": "Which coverage pays medical bills for you and your passengers no matter who caused the crash, and must be offered in Texas unless you reject it in writing?",
+        "options": [
+          "Personal injury protection (PIP)",
+          "Property damage liability",
+          "Comprehensive",
+          "Gap insurance"
+        ]
+      },
+      "es": {
+        "q": "¿Qué cobertura paga los gastos médicos tuyos y de tus pasajeros sin importar quién causó el choque, y se debe ofrecer en Texas a menos que la rechaces por escrito?",
+        "options": [
+          "Protección contra lesiones personales (PIP)",
+          "Responsabilidad civil por daños a la propiedad",
+          "Amplia (comprehensive)",
+          "Seguro de brecha (gap)"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas requires insurers to include PIP (at least $2,500) unless it is rejected in writing. It pays medical costs and lost income regardless of fault.",
+      "explanation_es": "Texas exige que las aseguradoras incluyan la PIP (por lo menos $2,500) a menos que se rechace por escrito. Paga gastos médicos y salario perdido sin importar la culpa.",
+      "source": "Tex. Ins. Code §1952.152"
+    },
+    {
+      "id": "M08-007",
+      "chapter": "8.1",
+      "en": {
+        "q": "You cause a crash and the damage to the other driver is $20,000 more than your policy limits. Who is responsible for that $20,000?",
+        "options": [
+          "The State of Texas.",
+          "The other driver's insurer, automatically.",
+          "You are, personally.",
+          "Nobody; your limits cap what you owe."
+        ]
+      },
+      "es": {
+        "q": "Causas un choque y el daño al otro conductor es $20,000 más que los límites de tu póliza. ¿Quién es responsable de esos $20,000?",
+        "options": [
+          "El Estado de Texas.",
+          "La aseguradora del otro conductor, automáticamente.",
+          "Tú, personalmente.",
+          "Nadie; tus límites ponen un tope a lo que debes."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Policy limits cap what the insurer pays, not what you owe. The injured party can pursue your wages and savings for the rest.",
+      "explanation_es": "Los límites de la póliza ponen un tope a lo que paga la aseguradora, no a lo que tú debes. La parte lesionada puede ir tras tu sueldo y tus ahorros por el resto.",
+      "source": "Curriculum 8.1 (worked example)"
+    },
+    {
+      "id": "M08-008",
+      "chapter": "8.1",
+      "en": {
+        "q": "Your car is worth $4,000 and your collision deductible is $1,000. If the car is totaled, about how much is the most collision coverage would pay?",
+        "options": [
+          "$1,000",
+          "$3,000",
+          "$4,000",
+          "$5,000"
+        ]
+      },
+      "es": {
+        "q": "Tu carro vale $4,000 y tu deducible de colisión es de $1,000. Si el carro queda como pérdida total, ¿cuánto es lo máximo que pagaría la cobertura de colisión, más o menos?",
+        "options": [
+          "$1,000",
+          "$3,000",
+          "$4,000",
+          "$5,000"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Collision pays up to the car's actual value minus the deductible: $4,000 − $1,000 = $3,000. Compare that with what the coverage costs each year.",
+      "explanation_es": "La colisión paga hasta el valor real del carro menos el deducible: $4,000 − $1,000 = $3,000. Compara eso con lo que cuesta la cobertura cada año.",
+      "source": "Curriculum 8.1"
+    },
+    {
+      "id": "M08-009",
+      "chapter": "8.1",
+      "en": {
+        "q": "Your family finances a car with a bank loan. What will the lender almost always require until the loan is paid off?",
+        "options": [
+          "Liability coverage only.",
+          "No insurance, because the bank owns the car.",
+          "Roadside assistance only.",
+          "Collision and comprehensive coverage."
+        ]
+      },
+      "es": {
+        "q": "Tu familia financia un carro con un préstamo del banco. ¿Qué exigirá casi siempre el prestamista hasta que se termine de pagar el préstamo?",
+        "options": [
+          "Solo cobertura de responsabilidad civil.",
+          "Ningún seguro, porque el carro es del banco.",
+          "Solo asistencia en el camino.",
+          "Cobertura de colisión y amplia (comprehensive)."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The car is the lender's collateral, so lenders require coverage that protects the car itself: collision and comprehensive.",
+      "explanation_es": "El carro es la garantía del prestamista, así que piden cobertura que proteja al carro mismo: colisión y amplia.",
+      "source": "Curriculum 8.1; Texas Department of Insurance auto guide"
+    },
+    {
+      "id": "M08-010",
+      "chapter": "8.1",
+      "en": {
+        "q": "Why do many advisers recommend liability limits higher than the 30/60/25 minimum?",
+        "options": [
+          "A serious crash can easily cost more than the minimums, leaving you to pay the difference.",
+          "Higher limits also repair your own car.",
+          "The minimum is not legal to drive with.",
+          "Higher limits lower the deductible on collision."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué muchos asesores recomiendan límites de responsabilidad civil más altos que el mínimo de 30/60/25?",
+        "options": [
+          "Un choque serio puede costar fácilmente más que los mínimos, y tú tendrías que pagar la diferencia.",
+          "Los límites más altos también reparan tu propio carro.",
+          "No es legal manejar con el mínimo.",
+          "Los límites más altos bajan el deducible de colisión."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Hospital stays and newer vehicles can exceed $30,000 and $25,000. Higher limits protect your own savings and future wages.",
+      "explanation_es": "Las estancias en el hospital y los vehículos nuevos pueden pasar de $30,000 y $25,000. Los límites más altos protegen tus ahorros y tu sueldo futuro.",
+      "source": "Curriculum 8.1"
+    },
+    {
+      "id": "M08-011",
+      "chapter": "8.2",
+      "en": {
+        "q": "Where can you renew a Texas vehicle registration?",
+        "options": [
+          "At the county tax assessor-collector's office or online through TxDMV.",
+          "Only at a DPS driver license office.",
+          "At any inspection station.",
+          "Through your insurance agent only."
+        ]
+      },
+      "es": {
+        "q": "¿Dónde puedes renovar el registro de un vehículo en Texas?",
+        "options": [
+          "En la oficina del asesor-recaudador de impuestos del condado o en línea con el TxDMV.",
+          "Solo en una oficina de licencias de manejar del DPS.",
+          "En cualquier estación de inspección.",
+          "Solo con tu agente de seguros."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Registration is handled by county tax offices and TxDMV, not by DPS, which handles driver licenses.",
+      "explanation_es": "El registro lo manejan las oficinas de impuestos del condado y el TxDMV, no el DPS, que se encarga de las licencias de manejar.",
+      "source": "Tex. Transp. Code ch. 502; curriculum 8.2"
+    },
+    {
+      "id": "M08-012",
+      "chapter": "8.2",
+      "en": {
+        "q": "Your family lives in a Texas county that is not in an emissions area. In 2026, what inspection does your ordinary passenger car need before registration renewal?",
+        "options": [
+          "An annual safety inspection.",
+          "An annual emissions test.",
+          "None; the safety inspection program ended for most non-commercial vehicles in 2025.",
+          "Both a safety and an emissions inspection."
+        ]
+      },
+      "es": {
+        "q": "Tu familia vive en un condado de Texas que no está en un área de emisiones. En 2026, ¿qué inspección necesita tu carro de pasajeros normal antes de renovar el registro?",
+        "options": [
+          "Una inspección de seguridad anual.",
+          "Una prueba de emisiones anual.",
+          "Ninguna; el programa de inspección de seguridad terminó en 2025 para la mayoría de los vehículos no comerciales.",
+          "Una inspección de seguridad y una de emisiones."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Starting January 1, 2025, Texas ended safety inspections for most non-commercial vehicles and replaced them with a fee paid at registration. Emissions testing continues only in certain counties.",
+      "explanation_es": "A partir del 1 de enero de 2025, Texas eliminó las inspecciones de seguridad para la mayoría de los vehículos no comerciales y las reemplazó con una cuota que se paga al registrar. La prueba de emisiones sigue solo en ciertos condados.",
+      "source": "HB 3297 (88th Leg., 2023); Tex. Transp. Code ch. 548; curriculum 8.2"
+    },
+    {
+      "id": "M08-013",
+      "chapter": "8.2",
+      "en": {
+        "q": "A car registered in Harris County (Houston) still needs which inspection each year?",
+        "options": [
+          "No inspection of any kind.",
+          "A safety-only inspection.",
+          "A noise-level inspection.",
+          "An emissions inspection."
+        ]
+      },
+      "es": {
+        "q": "Un carro registrado en el condado de Harris (Houston) todavía necesita ¿qué inspección cada año?",
+        "options": [
+          "Ninguna inspección.",
+          "Solo una inspección de seguridad.",
+          "Una inspección del nivel de ruido.",
+          "Una inspección de emisiones."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Emissions inspections remain in 17 counties, including the Houston, Dallas-Fort Worth, Austin and El Paso areas.",
+      "explanation_es": "Las inspecciones de emisiones siguen en 17 condados, incluyendo las áreas de Houston, Dallas-Fort Worth, Austin y El Paso.",
+      "source": "Tex. Transp. Code ch. 548; TCEQ AirCheck Texas; curriculum 8.2"
+    },
+    {
+      "id": "M08-014",
+      "chapter": "8.2",
+      "en": {
+        "q": "You sell your old car to a private buyer. What protects you if the buyer never transfers the title and racks up tolls and tickets?",
+        "options": [
+          "Keeping the license plates on your new car.",
+          "Telling your insurance agent by phone.",
+          "Nothing; once you hand over the keys you are never liable.",
+          "Filing a vehicle transfer notification with TxDMV soon after the sale."
+        ]
+      },
+      "es": {
+        "q": "Le vendes tu carro viejo a un comprador particular. ¿Qué te protege si el comprador nunca transfiere el título y acumula casetas y multas?",
+        "options": [
+          "Ponerle las placas a tu carro nuevo.",
+          "Avisarle a tu agente de seguros por teléfono.",
+          "Nada; una vez que entregas las llaves nunca eres responsable.",
+          "Presentar una notificación de transferencia del vehículo ante el TxDMV poco después de la venta."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A vehicle transfer notification records the date of sale with TxDMV, which helps protect the seller from later tickets, tolls and liability tied to the car.",
+      "explanation_es": "Una notificación de transferencia del vehículo registra la fecha de la venta ante el TxDMV, lo que ayuda a proteger al vendedor de multas, casetas y responsabilidad posteriores ligadas al carro.",
+      "source": "Tex. Transp. Code §501.0721; TxDMV"
+    },
+    {
+      "id": "M08-015",
+      "chapter": "8.2",
+      "en": {
+        "q": "A friend offers to write \"$1\" on the bill of sale for a car he is really selling you for $6,000, \"to save on tax.\" What actually happens?",
+        "options": [
+          "Tax is figured on the higher of the real price or a state presumptive value, so the trick does not work and misstating the price is illegal.",
+          "You pay 6.25% of $1.",
+          "You pay no tax on private sales.",
+          "Only the seller pays the tax."
+        ]
+      },
+      "es": {
+        "q": "Un amigo ofrece poner \"$1\" en el contrato de compraventa de un carro que en realidad te vende por $6,000, \"para ahorrar impuestos.\" ¿Qué pasa en realidad?",
+        "options": [
+          "El impuesto se calcula sobre lo que sea mayor entre el precio real y un valor presuntivo del estado, así que el truco no funciona y mentir sobre el precio es ilegal.",
+          "Pagas el 6.25% de $1.",
+          "No pagas impuesto en ventas particulares.",
+          "Solo el vendedor paga el impuesto."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The 6.25% motor vehicle sales tax on a private sale is based on the greater of the price paid or a standard presumptive value, which blocks fake low prices.",
+      "explanation_es": "El impuesto de 6.25% sobre la venta de vehículos en una venta particular se basa en lo que sea mayor entre el precio pagado y un valor presuntivo estándar, lo que bloquea los precios falsos.",
+      "source": "Tex. Tax Code §152.0412; curriculum 8.2"
+    },
+    {
+      "id": "M08-016",
+      "chapter": "8.2",
+      "en": {
+        "q": "If you keep putting off a title transfer after the 30-day deadline, the late penalty keeps growing until it reaches a maximum of:",
+        "options": [
+          "$100",
+          "$250",
+          "$500",
+          "There is no maximum"
+        ]
+      },
+      "es": {
+        "q": "Si sigues dejando para después la transferencia del título pasado el plazo de 30 días, la multa por retraso sigue creciendo hasta llegar a un máximo de:",
+        "options": [
+          "$100",
+          "$250",
+          "$500",
+          "No hay máximo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The penalty starts at $25 and adds $25 for each additional 30 days, capped at $250.",
+      "explanation_es": "La multa empieza en $25 y suma $25 por cada 30 días adicionales, con un tope de $250.",
+      "source": "Tex. Transp. Code §501.146; curriculum 8.2"
+    },
+    {
+      "id": "M08-017",
+      "chapter": "8.3",
+      "en": {
+        "q": "A tire sidewall reads \"Max press 51 psi.\" The sticker in the driver's door jamb says 35 psi. What pressure should you set the cold tire to?",
+        "options": [
+          "30 psi",
+          "35 psi",
+          "45 psi",
+          "51 psi"
+        ]
+      },
+      "es": {
+        "q": "El costado de una llanta dice \"Max press 51 psi.\" La calcomanía en el marco de la puerta del conductor dice 35 psi. ¿A qué presión debes inflar la llanta en frío?",
+        "options": [
+          "30 psi",
+          "35 psi",
+          "45 psi",
+          "51 psi"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The door-jamb number is the manufacturer's recommended pressure. The sidewall number is only the tire's maximum.",
+      "explanation_es": "El número del marco de la puerta es la presión que recomienda el fabricante. El número del costado es solo el máximo de la llanta.",
+      "source": "Curriculum 8.3; NHTSA tire safety"
+    },
+    {
+      "id": "M08-018",
+      "chapter": "8.3",
+      "en": {
+        "q": "You set your tires to 35 psi on a 90°F afternoon. Overnight a cold front drops the temperature to 40°F. About what will they read the next morning?",
+        "options": [
+          "35 psi",
+          "33 psi",
+          "30 psi",
+          "25 psi"
+        ]
+      },
+      "es": {
+        "q": "Inflaste tus llantas a 35 psi en una tarde de 90°F. En la noche entra un frente frío y la temperatura baja a 40°F. ¿Más o menos cuánto marcarán a la mañana siguiente?",
+        "options": [
+          "35 psi",
+          "33 psi",
+          "30 psi",
+          "25 psi"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Pressure drops about 1 psi per 10°F. A 50°F drop takes off about 5 psi: 35 − 5 = 30.",
+      "explanation_es": "La presión baja más o menos 1 psi por cada 10°F. Una baja de 50°F quita unos 5 psi: 35 − 5 = 30.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-019",
+      "chapter": "8.3",
+      "en": {
+        "q": "Driving on tires that are well below their recommended pressure mainly increases the risk of:",
+        "options": [
+          "Better fuel economy.",
+          "Sharper, quicker steering.",
+          "Overheating and a blowout.",
+          "Longer tread life."
+        ]
+      },
+      "es": {
+        "q": "Manejar con llantas muy por debajo de su presión recomendada aumenta principalmente el riesgo de:",
+        "options": [
+          "Mejor rendimiento de gasolina.",
+          "Una dirección más precisa y rápida.",
+          "Que se sobrecalienten y revienten.",
+          "Que la banda de rodamiento dure más."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Underinflated tires flex more, build heat and lose grip. That is the leading cause of blowouts.",
+      "explanation_es": "Las llantas bajas se flexionan más, se calientan y pierden agarre. Esa es la causa principal de los reventones.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-020",
+      "chapter": "8.3",
+      "en": {
+        "q": "Your temperature gauge is in the red and steam is coming from under the hood. What should you do about the radiator or coolant cap?",
+        "options": [
+          "Open the radiator cap right away to release the pressure.",
+          "Pour cold water on the hot engine.",
+          "Pull over, turn off the engine and let it cool before opening anything.",
+          "Keep driving to a shop to cool the engine with moving air."
+        ]
+      },
+      "es": {
+        "q": "El indicador de temperatura está en rojo y sale vapor de debajo del cofre. ¿Qué debes hacer con el tapón del radiador o del anticongelante?",
+        "options": [
+          "Abrir el tapón del radiador de inmediato para soltar la presión.",
+          "Echarle agua fría al motor caliente.",
+          "Orillarte, apagar el motor y dejar que se enfríe antes de abrir nada.",
+          "Seguir manejando hasta un taller para que el aire enfríe el motor."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A hot cooling system is under pressure. Opening it can spray scalding coolant. Stop, shut the engine off and wait for it to cool.",
+      "explanation_es": "Un sistema de enfriamiento caliente está bajo presión. Abrirlo puede rociar anticongelante hirviendo. Para, apaga el motor y espera a que se enfríe.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-021",
+      "chapter": "8.3",
+      "en": {
+        "q": "After a correct check, the oil on the dipstick is below the lower \"add\" mark. What does that tell you?",
+        "options": [
+          "The level is normal.",
+          "The engine has too much oil.",
+          "The transmission needs service.",
+          "The engine is low on oil and you should add the correct type soon."
+        ]
+      },
+      "es": {
+        "q": "Después de revisarlo correctamente, el aceite en la varilla está por debajo de la marca inferior de \"add\". ¿Qué te dice eso?",
+        "options": [
+          "El nivel es normal.",
+          "El motor tiene demasiado aceite.",
+          "La transmisión necesita servicio.",
+          "Al motor le falta aceite y debes agregar del tipo correcto pronto."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The correct level is between the two marks. Below the lower mark means low oil, which can damage the engine.",
+      "explanation_es": "El nivel correcto está entre las dos marcas. Por debajo de la marca inferior significa que falta aceite, lo que puede dañar el motor.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-022",
+      "chapter": "8.3",
+      "en": {
+        "q": "On the freeway, the check-engine light starts flashing and the car shudders. What is the best response?",
+        "options": [
+          "Slow down, exit when it is safe and stop driving until it is diagnosed.",
+          "Ignore it until your next oil change.",
+          "Speed up to clear the engine.",
+          "Turn off the engine immediately in your lane."
+        ]
+      },
+      "es": {
+        "q": "En la autopista, la luz de \"check engine\" empieza a parpadear y el carro tiembla. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Bajar la velocidad, salir cuando sea seguro y dejar de manejar hasta que lo revisen.",
+          "Ignorarla hasta tu próximo cambio de aceite.",
+          "Acelerar para limpiar el motor.",
+          "Apagar el motor de inmediato en tu carril."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A flashing check-engine light means active misfiring that can quickly damage the catalytic converter. Stop as soon as it is safe, not in a travel lane.",
+      "explanation_es": "Una luz de \"check engine\" que parpadea significa fallas de encendido activas que pueden dañar rápido el convertidor catalítico. Para en cuanto sea seguro, no en un carril de circulación.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-023",
+      "chapter": "8.3",
+      "en": {
+        "q": "Your amber ABS light stays on, but the regular brakes still feel normal. What is reasonable?",
+        "options": [
+          "Stop the car in the road immediately.",
+          "Drive carefully, expect no anti-lock help in a hard stop, and get it checked soon.",
+          "Ignore it; ABS lights never matter.",
+          "Pump the brakes constantly to make up for it."
+        ]
+      },
+      "es": {
+        "q": "La luz ámbar del ABS se queda prendida, pero los frenos normales se sienten bien. ¿Qué es razonable?",
+        "options": [
+          "Detener el carro en la calle de inmediato.",
+          "Manejar con cuidado, contar con que no habrá ayuda antibloqueo en un frenón, y llevarlo a revisar pronto.",
+          "Ignorarla; las luces del ABS nunca importan.",
+          "Bombear los frenos todo el tiempo para compensar."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A solid amber light means attention soon, not an emergency. With the ABS off, the wheels can lock in a hard stop until it is fixed.",
+      "explanation_es": "Una luz ámbar fija significa atención pronto, no una emergencia. Con el ABS apagado, las llantas se pueden bloquear en un frenón hasta que lo reparen.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-024",
+      "chapter": "8.3",
+      "en": {
+        "q": "A red brake warning light comes on while you are driving. What should you do?",
+        "options": [
+          "Keep driving; red brake lights are reminders only.",
+          "Add windshield washer fluid.",
+          "Check that the parking brake is fully released; if the light stays on, stop safely and have the brakes checked before driving on.",
+          "Drive faster to get home before the brakes fail."
+        ]
+      },
+      "es": {
+        "q": "Se prende una luz roja de advertencia de los frenos mientras manejas. ¿Qué debes hacer?",
+        "options": [
+          "Seguir manejando; las luces rojas de los frenos son solo recordatorios.",
+          "Agregar líquido limpiaparabrisas.",
+          "Revisar que el freno de mano esté bien suelto; si la luz sigue prendida, parar de forma segura y revisar los frenos antes de seguir.",
+          "Manejar más rápido para llegar a casa antes de que fallen los frenos."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A red brake light can mean the parking brake is on, or low brake fluid or a brake system failure. Red means stop and check.",
+      "explanation_es": "Una luz roja de frenos puede significar que el freno de mano está puesto, o poco líquido de frenos o una falla en el sistema de frenos. Rojo significa parar y revisar.",
+      "source": "Curriculum 8.3"
+    },
+    {
+      "id": "M08-025",
+      "chapter": "8.4",
+      "en": {
+        "q": "Running a used car's VIN through the national title database (NMVTIS) before buying mainly helps you find:",
+        "options": [
+          "The seller's credit score.",
+          "A guarantee of future reliability.",
+          "The current owner's driving record.",
+          "Salvage, flood or junk title brands and odometer problems."
+        ]
+      },
+      "es": {
+        "q": "Revisar el VIN de un carro usado en la base de datos nacional de títulos (NMVTIS) antes de comprarlo te ayuda principalmente a encontrar:",
+        "options": [
+          "El historial de crédito del vendedor.",
+          "Una garantía de que el carro va a ser confiable.",
+          "El historial de manejo del dueño actual.",
+          "Títulos marcados como salvamento, inundación o chatarra, y problemas con el odómetro."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A VIN history check reveals title brands, reported wrecks and odometer flags the seller may not disclose.",
+      "explanation_es": "Una revisión del historial del VIN muestra marcas en el título, choques reportados y alertas del odómetro que el vendedor quizá no te diga.",
+      "source": "Curriculum 8.4"
+    },
+    {
+      "id": "M08-026",
+      "chapter": "8.4",
+      "en": {
+        "q": "A private seller refuses to let your own mechanic inspect the car before you buy it. What is the smart response?",
+        "options": [
+          "Treat it as a red flag and be ready to walk away.",
+          "Buy it anyway, since used cars are sold as-is.",
+          "Offer to pay more so he agrees.",
+          "Skip the inspection and rely on the seller's word."
+        ]
+      },
+      "es": {
+        "q": "Un vendedor particular no te deja que tu propio mecánico revise el carro antes de comprarlo. ¿Cuál es la respuesta inteligente?",
+        "options": [
+          "Tomarlo como una señal de alerta y estar listo para irte.",
+          "Comprarlo de todos modos, porque los carros usados se venden como están.",
+          "Ofrecer pagar más para que acepte.",
+          "Saltarte la inspección y confiar en lo que dice el vendedor."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A pre-purchase inspection costs about $100 to $150 and can catch thousands of dollars in hidden problems. A seller who blocks it may be hiding something.",
+      "explanation_es": "Una inspección antes de la compra cuesta unos $100 a $150 y puede detectar miles de dólares en problemas ocultos. Un vendedor que la impide puede estar escondiendo algo.",
+      "source": "Curriculum 8.4"
+    },
+    {
+      "id": "M08-027",
+      "chapter": "8.4",
+      "en": {
+        "q": "Your family's new SUV has gone back to the dealer four times in its first 14 months for the same transmission defect that seriously affects its use. What does Texas offer?",
+        "options": [
+          "Nothing, because the Lemon Law only covers used cars.",
+          "A Lemon Law complaint with TxDMV, which can lead to repurchase or replacement.",
+          "Only a complaint to DPS about the dealer.",
+          "Only a small-claims suit capped at $500."
+        ]
+      },
+      "es": {
+        "q": "La SUV nueva de tu familia ha regresado al concesionario cuatro veces en sus primeros 14 meses por el mismo defecto de transmisión que afecta seriamente su uso. ¿Qué ofrece Texas?",
+        "options": [
+          "Nada, porque la Ley del Limón solo cubre carros usados.",
+          "Una queja bajo la Ley del Limón ante el TxDMV, que puede llevar a la recompra o el reemplazo.",
+          "Solo una queja ante el DPS sobre el concesionario.",
+          "Solo una demanda de reclamos menores con un tope de $500."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The Texas Lemon Law (Occupations Code ch. 2301) covers new vehicles. Four repair attempts for the same defect within 24 months or 24,000 miles creates the presumption.",
+      "explanation_es": "La Ley del Limón de Texas (Código de Ocupaciones cap. 2301) cubre vehículos nuevos. Cuatro intentos de reparación por el mismo defecto dentro de 24 meses o 24,000 millas crean la presunción.",
+      "source": "Tex. Occ. Code ch. 2301; curriculum 8.4"
+    },
+    {
+      "id": "M08-028",
+      "chapter": "8.4",
+      "en": {
+        "q": "For a serious safety hazard in a new vehicle, how many repair attempts within 24 months or 24,000 miles create a Lemon Law presumption?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ]
+      },
+      "es": {
+        "q": "Para un peligro serio de seguridad en un vehículo nuevo, ¿cuántos intentos de reparación dentro de 24 meses o 24,000 millas crean una presunción bajo la Ley del Limón?",
+        "options": [
+          "1",
+          "2",
+          "4",
+          "6"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Two attempts are enough for a serious safety hazard. Ordinary defects need four, or 30 days out of service.",
+      "explanation_es": "Dos intentos bastan para un peligro serio de seguridad. Los defectos comunes necesitan cuatro, o 30 días fuera de servicio.",
+      "source": "Tex. Occ. Code §2301.605; curriculum 8.4"
+    },
+    {
+      "id": "M08-029",
+      "chapter": "8.4",
+      "en": {
+        "q": "A 2018 car shows 40,000 miles, but service records show 95,000 miles two years ago. What does this suggest?",
+        "options": [
+          "A normal reading after a new dashboard.",
+          "The car was barely driven recently.",
+          "Odometer rollback, a federal crime; walk away and report it.",
+          "A good deal, since lower miles add value."
+        ]
+      },
+      "es": {
+        "q": "Un carro 2018 marca 40,000 millas, pero los registros de servicio muestran 95,000 millas hace dos años. ¿Qué sugiere esto?",
+        "options": [
+          "Una lectura normal después de cambiar el tablero.",
+          "Que casi no lo han manejado últimamente.",
+          "Que alteraron el odómetro, un delito federal; vete y repórtalo.",
+          "Una buena oferta, porque menos millas suben el valor."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Mileage cannot go down. Rolling back an odometer violates federal law (49 U.S.C. §32703), and a buyer can recover triple damages.",
+      "explanation_es": "El millaje no puede bajar. Alterar el odómetro viola la ley federal (49 U.S.C. §32703), y el comprador puede cobrar daños triples.",
+      "source": "49 U.S.C. §§32703, 32710; curriculum 8.4"
+    },
+    {
+      "id": "M08-030",
+      "chapter": "8.4",
+      "en": {
+        "q": "A \"buy here, pay here\" contract has a 27% interest rate and a GPS disabling device that can shut the car off if you pay late. What is the better first step?",
+        "options": [
+          "Sign it, since all used-car loans work this way.",
+          "Sign it and plan to remove the device later.",
+          "Pay the first month and then stop paying.",
+          "Seek a loan from a credit union or bank, or choose a cheaper car."
+        ]
+      },
+      "es": {
+        "q": "Un contrato de \"compra aquí, paga aquí\" tiene un interés de 27% y un dispositivo de GPS que puede apagar el carro si pagas tarde. ¿Cuál es el mejor primer paso?",
+        "options": [
+          "Firmarlo, porque todos los préstamos de carros usados funcionan así.",
+          "Firmarlo y planear quitar el dispositivo después.",
+          "Pagar el primer mes y luego dejar de pagar.",
+          "Buscar un préstamo con una cooperativa de crédito o un banco, o escoger un carro más barato."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "High rates and disabling devices are traps. If a bank or credit union will not finance the car, the car is likely more than you can afford right now.",
+      "explanation_es": "Los intereses altos y los dispositivos para apagar el carro son trampas. Si un banco o una cooperativa no te financia el carro, probablemente cuesta más de lo que puedes pagar ahorita.",
+      "source": "Curriculum 8.4"
+    },
+    {
+      "id": "M08-031",
+      "chapter": "8.4",
+      "en": {
+        "q": "A dealer's Buyers Guide window sticker is marked \"As Is – No Dealer Warranty.\" What does that mean after you buy?",
+        "options": [
+          "You pay for any repairs; the dealer is not promising a warranty.",
+          "The dealer must fix anything for 30 days.",
+          "The Lemon Law fully covers the car.",
+          "The state pays for repairs in the first year."
+        ]
+      },
+      "es": {
+        "q": "La calcomanía de la Guía del Comprador en la ventana de un concesionario dice \"As Is – No Dealer Warranty\". ¿Qué significa después de comprar?",
+        "options": [
+          "Tú pagas cualquier reparación; el concesionario no promete garantía.",
+          "El concesionario tiene que arreglar todo por 30 días.",
+          "La Ley del Limón cubre el carro por completo.",
+          "El estado paga las reparaciones el primer año."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "\"As is\" means the dealer disclaims warranties. That is why a pre-purchase inspection matters before you sign.",
+      "explanation_es": "\"As is\" (como está) significa que el concesionario rechaza las garantías. Por eso importa la inspección antes de firmar.",
+      "source": "FTC Used Car Rule (Buyers Guide); curriculum 8.4"
+    },
+    {
+      "id": "M08-032",
+      "chapter": "8.4",
+      "en": {
+        "q": "At a private sale, the name on the title matches the seller's photo ID. Along with the signed title, what else should you get?",
+        "options": [
+          "Only a handshake and the keys.",
+          "A bill of sale and a signed Application for Texas Title (Form 130-U).",
+          "The seller's insurance card, to keep his coverage.",
+          "The seller's license plates."
+        ]
+      },
+      "es": {
+        "q": "En una venta particular, el nombre en el título coincide con la identificación con foto del vendedor. Además del título firmado, ¿qué más debes conseguir?",
+        "options": [
+          "Solo un apretón de manos y las llaves.",
+          "Un contrato de compraventa y la Solicitud de Título de Texas (Formulario 130-U) firmada.",
+          "La tarjeta de seguro del vendedor, para quedarte con su cobertura.",
+          "Las placas del vendedor."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "To transfer the title at the county tax office you need the signed title, the signed Form 130-U, proof of your own insurance and ID. A bill of sale documents the price.",
+      "explanation_es": "Para transferir el título en la oficina de impuestos del condado necesitas el título firmado, el Formulario 130-U firmado, prueba de tu propio seguro e identificación. El contrato de compraventa documenta el precio.",
+      "source": "TxDMV title transfer requirements; Tex. Transp. Code §501.145; curriculum 8.4"
+    },
+    {
+      "id": "M08-033",
+      "chapter": "8.5",
+      "en": {
+        "q": "Match the coverage to the job: which list is correct?",
+        "options": [
+          "Liability repairs your car; collision pays others; comprehensive covers your injuries.",
+          "Collision covers theft; comprehensive covers crashes; liability covers hail.",
+          "Liability pays others you damage; collision repairs your car after a crash; comprehensive covers theft and weather.",
+          "UM/UIM pays others when you are uninsured; liability covers theft."
+        ]
+      },
+      "es": {
+        "q": "Relaciona cada cobertura con su función: ¿qué lista es correcta?",
+        "options": [
+          "La responsabilidad civil repara tu carro; la colisión paga a otros; la amplia cubre tus lesiones.",
+          "La colisión cubre robo; la amplia cubre choques; la responsabilidad civil cubre granizo.",
+          "La responsabilidad civil paga a otros a quienes dañas; la colisión repara tu carro después de un choque; la amplia cubre robo y clima.",
+          "La UM/UIM paga a otros cuando tú no tienes seguro; la responsabilidad civil cubre robo."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Liability protects others from you. Collision and comprehensive protect your own car. UM/UIM protects you from uninsured at-fault drivers.",
+      "explanation_es": "La responsabilidad civil protege a otros de ti. La colisión y la amplia protegen tu propio carro. La UM/UIM te protege de conductores culpables sin seguro.",
+      "source": "Curriculum 8.1, 8.5"
+    }
+  ]
+}

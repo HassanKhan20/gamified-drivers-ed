@@ -52,10 +52,10 @@ window.APEX_PARENT_TOPICS = [
         visual: 'p-hours',
       },
       {
-        title_en: 'You sign every drive. Falsifying = state offense.',
-        title_es: 'Tú firmas cada práctica. Falsificar = delito estatal.',
-        body_en: 'When your teen logs a drive in Goodlane, you e-sign it from your phone. The signature is your attestation that the drive happened as recorded. Falsifying driver education records can be a criminal offense in Texas.',
-        body_es: 'Cuando tu adolescente registra una práctica, tú la firmas desde tu teléfono. Tu firma es una atestación legalmente vinculante.',
+        title_en: 'You log and certify every drive. Falsifying = state offense.',
+        title_es: 'Tú registras y certificas cada práctica. Falsificar = delito estatal.',
+        body_en: 'Only you, the parent-instructor, can add, correct or void entries in the Goodlane driving log; your teen can see it but not change it. Corrections keep the earlier version and nothing is deleted. When you certify entries you type your full legal name: that is your attestation that the drives happened as recorded. Falsifying driver education records can be a criminal offense in Texas.',
+        body_es: 'Solo tú, como padre o madre instructor, puedes agregar, corregir o anular entradas en la bitácora de Goodlane; tu adolescente puede verla pero no cambiarla. Las correcciones guardan la versión anterior y nada se borra. Al certificar entradas escribes tu nombre legal completo: es tu atestación de que las prácticas ocurrieron como se registraron. Falsificar registros de educación vial puede ser un delito en Texas.',
         visual: 'p-sign',
       },
       {

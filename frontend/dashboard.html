@@ -7,213 +7,201 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); }
   .app-nav-inner.wide { max-width: 1600px; padding: 0 clamp(16px, 3vw, 40px); }
 
-  .dash { max-width: 1600px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 40px) 64px; }
+  /* Khan-style flat card: thin border, small radius, no shadow. */
+  .k-card { background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 12px; }
+  .k-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 14px; }
+  .k-h h2, .k-h h3 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -0.015em; color: var(--ink-50); }
+  .bar { height: 8px; border-radius: 99px; background: var(--bg-3); overflow: hidden; }
+  .bar i { display: block; height: 100%; border-radius: 99px; background: var(--signal); }
 
-  /* ---------- Greeting row ---------- */
-  .greet { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 22px; }
-  .welcome { font-size: clamp(28px, 3.4vw, 40px); font-weight: 800; letter-spacing: -0.035em; color: var(--ink-50); margin: 0 0 6px; line-height: 1.05; }
+  /* ---------- Three-column layout ---------- */
+  .dash {
+    max-width: 1600px; margin: 0 auto; padding: 28px clamp(16px, 3vw, 40px) 40px;
+    display: grid; grid-template-columns: 250px minmax(0, 1fr) 320px; gap: 28px; align-items: start;
+  }
+
+  /* ---------- Left: course navigation ---------- */
+  .course-nav {
+    position: sticky; top: 88px; max-height: calc(100vh - 108px); overflow-y: auto; padding: 16px 10px 10px;
+    scrollbar-width: none; scrollbar-color: transparent transparent;   /* scrollbar only while scrolling / hovering */
+  }
+  .course-nav:hover, .course-nav.scrolling { scrollbar-width: thin; scrollbar-color: var(--hairline-strong) transparent; }
+  .course-nav::-webkit-scrollbar { width: 6px; }
+  .course-nav::-webkit-scrollbar-track { background: transparent; }
+  .course-nav::-webkit-scrollbar-thumb { background: transparent; border-radius: 99px; }
+  .course-nav:hover::-webkit-scrollbar-thumb, .course-nav.scrolling::-webkit-scrollbar-thumb { background: var(--hairline-strong); }
+  .cn-head { display: flex; align-items: center; gap: 12px; padding: 0 8px 14px; }
+  .cn-head b { display: block; font-size: 15px; font-weight: 800; color: var(--ink-50); line-height: 1.2; }
+  .cn-head span.sub { display: block; font-size: 12px; color: var(--ink-500); font-weight: 600; margin-top: 2px; }
+  .cn-prog { padding: 0 8px 14px; margin-bottom: 8px; border-bottom: 1px solid var(--hairline); }
+  .cn-prog .bar { height: 6px; }
+  .cn-prog span { display: block; margin-top: 6px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .cn-item { display: flex; align-items: center; gap: 10px; padding: 7px 8px; border-radius: 10px; text-decoration: none; color: var(--ink-300); }
+  .cn-item:hover { background: var(--bg-3); color: var(--ink-50); }
+  .cn-item.active { background: color-mix(in srgb, var(--c) 10%, var(--bg-2)); color: var(--ink-50); }
+  .cn-item.active .cn-txt small { color: var(--c); }
+  .cn-txt { flex: 1; min-width: 0; font-size: 13px; font-weight: 700; line-height: 1.25; }
+  .cn-txt small { display: block; font-size: 10.5px; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-500); font-weight: 700; }
+  .cn-txt span { display: block; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cn-c { font-size: 11.5px; color: var(--ink-500); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .cn-c .gl-i { font-size: 16px; color: var(--c); vertical-align: -3px; }
+
+  /* ---------- Greeting ---------- */
+  .greet { display: flex; align-items: flex-end; justify-content: space-between; gap: 16px; flex-wrap: wrap; margin-bottom: 20px; }
+  .welcome { font-size: clamp(28px, 3vw, 38px); font-weight: 800; letter-spacing: -0.035em; color: var(--ink-50); margin: 0 0 6px; line-height: 1.05; }
   .welcome-sub { color: var(--ink-500); font-size: 15px; line-height: 1.5; margin: 0; }
-  .greet-tools { display: flex; gap: 8px; align-items: center; }
+  .greet-tools { display: flex; gap: 8px; }
   .pill-btn {
-    display: inline-flex; align-items: center; gap: 6px; font: inherit; font-size: 13px; font-weight: 700;
-    padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--bg-2);
-    color: var(--ink-300); cursor: pointer; text-decoration: none;
+    display: inline-flex; align-items: center; gap: 7px; font: inherit; font-size: 13px; font-weight: 700;
+    padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline-strong); background: var(--bg-2);
+    color: var(--ink-300); cursor: pointer;
   }
   .pill-btn:hover { background: var(--bg-3); color: var(--ink-50); }
-  .pill-btn svg { width: 15px; height: 15px; }
+  .pill-btn .gl-i { font-size: 17px; color: var(--signal); }
 
-  /* ---------- Hero: up-next + overall progress ---------- */
-  .hero { display: grid; grid-template-columns: minmax(0, 1.75fr) minmax(300px, 1fr); gap: 18px; margin-bottom: 18px; }
+  /* ---------- Up next ---------- */
   .continue-card {
     --cc-ink: var(--lp-on-dark); --cc-soft: var(--lp-on-dark-soft); --cc-line: var(--lp-dark-line);
-    position: relative; overflow: hidden; border-radius: 24px; min-height: 290px;
-    background: var(--lp-pine-900); color: var(--cc-ink); box-shadow: var(--shadow-lg);
-    display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+    position: relative; overflow: hidden; border-radius: 14px; min-height: 260px; margin-bottom: 18px;
+    background: var(--lp-pine-900); color: var(--cc-ink);
+    display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   }
-  .cc-body { position: relative; z-index: 2; padding: 30px 32px 26px; display: flex; flex-direction: column; }
+  .cc-body { position: relative; z-index: 2; padding: 28px 30px 24px; display: flex; flex-direction: column; }
   .cc-photo { position: relative; background: url('img/drive-sunset.jpg') center / cover no-repeat; }
-  .cc-photo::before {
-    content: ''; position: absolute; inset: 0;
-    background: linear-gradient(90deg, var(--lp-pine-900) 0%, color-mix(in srgb, var(--lp-pine-900) 35%, transparent) 45%, transparent 100%);
-  }
-  .continue-eyebrow { font-size: 11.5px; color: var(--cc-soft); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-bottom: 12px; }
-  .continue-title { font-size: clamp(22px, 2.2vw, 30px); font-weight: 800; letter-spacing: -0.025em; color: var(--cc-ink); line-height: 1.15; margin: 0 0 14px; }
-  .cc-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 22px; }
+  .cc-photo::before { content: ''; position: absolute; inset: 0; background: linear-gradient(90deg, var(--lp-pine-900) 0%, color-mix(in srgb, var(--lp-pine-900) 35%, transparent) 45%, transparent 100%); }
+  .continue-eyebrow { display: flex; align-items: center; gap: 8px; font-size: 11.5px; color: var(--cc-soft); letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700; margin-bottom: 12px; }
+  .continue-eyebrow .gl-i { font-size: 16px; color: var(--lp-glow-strong); }
+  .continue-title { font-size: clamp(22px, 2.1vw, 28px); font-weight: 800; letter-spacing: -0.025em; color: var(--cc-ink); line-height: 1.15; margin: 0 0 14px; }
+  .cc-chips { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 20px; }
   .cc-chip {
     display: inline-flex; align-items: center; gap: 6px; font-size: 12.5px; font-weight: 600;
-    padding: 6px 12px; border-radius: 999px; border: 1px solid var(--cc-line); color: var(--cc-ink);
+    padding: 6px 11px; border-radius: 8px; border: 1px solid var(--cc-line); color: var(--cc-ink);
     background: color-mix(in srgb, var(--lp-on-dark) 8%, transparent);
   }
-  .cc-chip svg { width: 14px; height: 14px; }
+  .cc-chip .gl-i { font-size: 15px; color: var(--lp-glow-strong); }
   .continue-card .btn-go { align-self: flex-start; }
-  .time-floor {
-    margin-top: auto; padding-top: 16px; border-top: 1px solid var(--cc-line);
-    font-size: 12.5px; color: var(--cc-soft); display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
-  }
+  .continue-card .btn-go .arrow .gl-i { font-size: 16px; }
+  .time-floor { margin-top: auto; padding-top: 14px; border-top: 1px solid var(--cc-line); font-size: 12.5px; color: var(--cc-soft); display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
   .time-floor b { color: var(--cc-ink); font-weight: 700; font-variant-numeric: tabular-nums; }
   .tf-bar { flex: 1 1 120px; height: 6px; border-radius: 99px; background: var(--cc-line); overflow: hidden; min-width: 80px; }
   .tf-bar i { display: block; height: 100%; background: var(--lp-glow-strong); border-radius: 99px; }
-  .cc-spacer { margin-top: auto; }
-
-  .card {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: var(--radius-card);
-    box-shadow: var(--shadow-sm); padding: 22px 24px;
-  }
-  .card-h { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin: 0 0 14px; }
-  .card-h h2, .card-h h3 { margin: 0; font-size: 17px; font-weight: 800; letter-spacing: -0.015em; color: var(--ink-50); }
-  .card-h a { font-size: 13px; font-weight: 700; color: var(--signal); text-decoration: none; }
-  .card-h a:hover { text-decoration: underline; }
-
-  .prog-card { display: flex; flex-direction: column; }
-  .prog-top { display: flex; align-items: center; gap: 20px; margin-bottom: 18px; }
-  .ring { position: relative; width: 132px; height: 132px; flex: 0 0 auto; }
-  .ring svg { width: 100%; height: 100%; transform: rotate(-90deg); }
-  .ring .track { stroke: var(--bg-3); }
-  .ring .fill { stroke: var(--signal-soft); transition: stroke-dashoffset .6s ease; }
-  .ring-label { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; }
-  .ring-label b { display: block; font-size: 30px; font-weight: 800; letter-spacing: -0.03em; color: var(--ink-50); line-height: 1; font-variant-numeric: tabular-nums; }
-  .ring-label span { font-size: 11px; font-weight: 700; letter-spacing: .1em; text-transform: uppercase; color: var(--ink-500); }
-  .prog-copy h2 { margin: 0 0 6px; font-size: 17px; font-weight: 800; color: var(--ink-50); letter-spacing: -0.015em; }
-  .prog-copy p { margin: 0; font-size: 13.5px; line-height: 1.5; color: var(--ink-500); }
-  .meter { margin-top: 12px; }
-  .prog-top + .meter { margin-top: auto; }
-  .meter-row { display: flex; justify-content: space-between; font-size: 13px; color: var(--ink-300); font-weight: 600; margin-bottom: 6px; }
-  .meter-row b { color: var(--ink-50); font-variant-numeric: tabular-nums; }
-  .bar { height: 8px; border-radius: 99px; background: var(--bg-3); overflow: hidden; }
-  .bar i { display: block; height: 100%; border-radius: 99px; background: var(--signal-soft); }
-  .bar.alt i { background: var(--signal); }
+  .cc-spacer { margin-top: 18px; }
 
   /* ---------- KPI tiles ---------- */
-  .kpis { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 18px; margin-bottom: 26px; }
-  .kpi { display: flex; align-items: center; gap: 14px; padding: 18px 20px; }
-  .kpi-ic { width: 46px; height: 46px; border-radius: 14px; display: grid; place-items: center; flex: 0 0 auto; background: var(--signal-bg); color: var(--signal-deep); }
-  .kpi-ic svg { width: 22px; height: 22px; }
-  .kpi-ic.sun { background: color-mix(in srgb, var(--cyan) 14%, var(--bg-2)); color: var(--warn); }
-  .kpi .num { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); line-height: 1.05; font-variant-numeric: tabular-nums; }
-  .kpi .num small { font-size: 14px; font-weight: 700; color: var(--ink-500); }
-  .kpi .lbl { font-size: 12.5px; color: var(--ink-500); font-weight: 600; margin-top: 3px; }
-
-  /* ---------- Main grid ---------- */
-  .main-grid { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 26px; align-items: start; }
-  .sec-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin: 0 0 14px; flex-wrap: wrap; }
-  .sec-head h2 { margin: 0; font-size: 24px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink-50); }
-  .sec-head p { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-500); }
-  .legend { display: flex; gap: 14px; font-size: 12.5px; color: var(--ink-500); font-weight: 600; }
-  .legend span { display: inline-flex; align-items: center; gap: 6px; }
-  .legend i { width: 9px; height: 9px; border-radius: 50%; display: inline-block; }
-  .legend .l-done { background: var(--signal); }
-  .legend .l-now { background: var(--signal-soft); box-shadow: 0 0 0 3px var(--signal-glow); }
-  .legend .l-lock { background: var(--hairline-strong); }
-
-  .mod-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(232px, 1fr)); gap: 14px; }
-  .mod-card {
-    position: relative; text-align: left; font: inherit; color: inherit; cursor: pointer;
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px; padding: 16px 16px 14px;
-    box-shadow: var(--shadow-sm); display: flex; flex-direction: column; gap: 10px;
-    transition: border-color .14s, box-shadow .14s, transform .14s;
+  /* Stats: one slim row of pills — icon, number, one word. */
+  .stats { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 22px; }
+  .stat {
+    display: inline-flex; align-items: center; gap: 9px;
+    padding: 9px 18px 9px 12px; border-radius: 999px;
+    background: var(--bg-3); color: var(--ink-50); font-size: 14px; font-weight: 600;
   }
-  .mod-card:hover { border-color: var(--hairline-strong); box-shadow: var(--shadow); transform: translateY(-2px); }
-  .mod-card:focus-visible { outline: 2px solid var(--signal); outline-offset: 2px; }
-  .mod-card[aria-pressed="true"] { border-color: var(--signal-soft); box-shadow: 0 0 0 3px var(--signal-glow), var(--shadow); }
-  .mc-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
-  .mc-ic { width: 44px; height: 44px; border-radius: 13px; display: grid; place-items: center; background: var(--signal-bg); color: var(--signal-deep); }
-  .mc-ic svg { width: 22px; height: 22px; }
-  .mod-card.locked .mc-ic { background: var(--bg-3); color: var(--ink-500); }
-  .mod-card.done .mc-ic { background: var(--signal); color: var(--on-signal); }
-  .mc-badge { font-size: 11px; font-weight: 700; padding: 4px 9px; border-radius: 999px; background: var(--bg-3); color: var(--ink-500); white-space: nowrap; display: inline-flex; align-items: center; gap: 4px; }
-  .mc-badge svg { width: 11px; height: 11px; }
-  .mod-card.done .mc-badge { background: var(--signal-bg); color: var(--signal-deep); }
-  .mod-card.now .mc-badge { background: var(--signal-soft); color: var(--signal-ink); }
-  .mc-num { font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--ink-500); }
-  .mc-title { font-size: 15.5px; font-weight: 800; letter-spacing: -0.015em; color: var(--ink-50); line-height: 1.25; margin-top: -4px; }
-  .mc-blurb { font-size: 12.5px; color: var(--ink-500); line-height: 1.45; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
-  .mc-foot { margin-top: auto; display: flex; align-items: center; gap: 10px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
-  .mc-foot .bar { flex: 1; height: 6px; }
+  .stat .gl-i { font-size: 22px; }
+  .stat b { font-size: 17px; font-weight: 800; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; }
 
-  /* Chapter detail panel */
-  .mod-detail { margin-top: 16px; padding: 0; overflow: hidden; scroll-margin-top: 84px; }
-  .md-head { display: flex; align-items: center; gap: 16px; padding: 20px 24px; border-bottom: 1px solid var(--hairline); background: var(--bg-3); flex-wrap: wrap; }
-  .md-head .mc-ic { width: 52px; height: 52px; border-radius: 15px; background: var(--bg-2); }
-  .md-head .mc-ic svg { width: 26px; height: 26px; }
-  .md-title { flex: 1; min-width: 200px; }
-  .md-title .mc-num { display: block; margin-bottom: 4px; }
-  .md-title h3 { margin: 0; font-size: 20px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); }
-  .md-title p { margin: 4px 0 0; font-size: 13.5px; color: var(--ink-500); line-height: 1.45; }
-  .md-stats { display: flex; gap: 18px; }
-  .md-stats div { text-align: right; }
-  .md-stats b { display: block; font-size: 20px; font-weight: 800; color: var(--ink-50); font-variant-numeric: tabular-nums; }
-  .md-stats span { font-size: 11.5px; color: var(--ink-500); font-weight: 600; }
-  .ch-list { list-style: none; margin: 0; padding: 10px; display: grid; grid-template-columns: repeat(auto-fill, minmax(360px, 1fr)); gap: 4px 10px; }
-  .ch-row { display: flex; align-items: center; gap: 12px; padding: 11px 12px; border-radius: 14px; text-decoration: none; color: var(--ink-300); font-size: 14px; }
-  a.ch-row:hover { background: var(--bg-3); color: var(--ink-50); }
-  a.ch-row:focus-visible { outline: 2px solid var(--signal); outline-offset: 1px; }
-  .ch-dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; background: var(--bg-3); color: var(--ink-500); }
-  .ch-dot svg { width: 15px; height: 15px; }
-  .ch-row.done .ch-dot { background: var(--signal); color: var(--on-signal); }
-  .ch-row.current { background: var(--signal-bg); color: var(--ink-50); }
-  .ch-row.current .ch-dot { background: var(--signal-soft); color: var(--signal-ink); box-shadow: 0 0 0 4px var(--signal-glow); }
-  .ch-row.locked { color: var(--ink-500); }
-  .ch-main { flex: 1; min-width: 0; }
-  .ch-title { display: block; font-weight: 700; color: inherit; line-height: 1.3; }
-  .ch-row.done .ch-title, .ch-row.current .ch-title { color: var(--ink-50); }
-  .ch-sub { display: flex; gap: 8px; align-items: center; margin-top: 3px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
-  .ch-type { display: inline-flex; align-items: center; gap: 4px; }
-  .ch-type svg { width: 12px; height: 12px; }
+  /* ---------- Course mastery (one square per chapter) ---------- */
+  .mastery { padding: 20px 22px; margin-bottom: 28px; }
+  .m-top { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+  .m-top h2 { margin: 0; font-size: 18px; font-weight: 800; color: var(--ink-50); letter-spacing: -0.015em; }
+  .m-top p { margin: 3px 0 0; font-size: 13px; color: var(--ink-500); }
+  .m-pct { text-align: right; }
+  .m-pct b { display: block; font-size: 28px; font-weight: 800; color: var(--ink-50); line-height: 1; font-variant-numeric: tabular-nums; }
+  .m-pct span { font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .m-grid { display: flex; flex-wrap: wrap; gap: 12px 18px; }
+  .m-mod { display: flex; flex-direction: column; gap: 5px; text-decoration: none; }
+  .m-lbl { font-size: 10.5px; font-weight: 800; letter-spacing: .08em; color: var(--c); }
+  .sqs { display: flex; gap: 4px; }
+  .sq { width: 18px; height: 18px; border-radius: 4px; background: var(--bg-3); border: 1px solid var(--hairline-strong); }
+  .sq.done { background: var(--c); border-color: var(--c); }
+  .sq.now { background: var(--bg-2); border: 2px solid var(--signal); box-shadow: 0 0 0 3px var(--signal-glow); }
+  .m-legend { display: flex; gap: 16px; flex-wrap: wrap; margin-top: 16px; padding-top: 14px; border-top: 1px solid var(--hairline); font-size: 12.5px; color: var(--ink-500); font-weight: 600; }
+  .m-legend span { display: inline-flex; align-items: center; gap: 7px; }
+  .m-legend .sq { width: 14px; height: 14px; }
+  .m-legend .sq.done { --c: var(--signal); }
+  .m-meters { margin-left: auto; display: flex; gap: 18px; }
+  .m-meters b { color: var(--ink-50); font-variant-numeric: tabular-nums; }
+
+  /* ---------- Units (modules) ---------- */
+  .units-h { display: flex; align-items: baseline; justify-content: space-between; gap: 10px; margin: 0 0 12px; }
+  .units-h h2 { margin: 0; font-size: 22px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink-50); }
+  .units-h span { font-size: 13px; color: var(--ink-500); font-weight: 600; }
+  .unit { margin-bottom: 14px; scroll-margin-top: 88px; overflow: hidden; }
+  .unit-h { display: flex; align-items: center; gap: 16px; padding: 18px 20px; border-bottom: 1px solid var(--hairline); }
+  .unit-t { flex: 1; min-width: 0; }
+  .unit-k { font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--c); }
+  .unit-t h3 { margin: 2px 0 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); line-height: 1.25; }
+  .unit-t p { margin: 3px 0 0; font-size: 13px; color: var(--ink-500); line-height: 1.45; }
+  .unit-s { text-align: right; flex: 0 0 auto; }
+  .unit-s .sqs { justify-content: flex-end; }
+  .unit-s .u-meta { display: block; margin-top: 6px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .unit.complete .unit-h { background: color-mix(in srgb, var(--c) 6%, var(--bg-2)); }
+
+  .ch-grid { list-style: none; margin: 0; padding: 8px; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 2px 8px; }
+  .ch { display: flex; align-items: center; gap: 12px; padding: 10px 12px; border-radius: 10px; text-decoration: none; color: var(--ink-300); font-size: 14px; }
+  a.ch:hover { background: var(--bg-3); color: var(--ink-50); }
+  a.ch:focus-visible { outline: 2px solid var(--signal); outline-offset: 1px; }
+  .ch-st { font-size: 26px; line-height: 0; flex: 0 0 auto; }
+  .ch.locked .ch-st .ci { opacity: .5; filter: grayscale(.4); }
+  .ch.current { background: var(--signal-bg); }
+  .ch.locked { color: var(--ink-500); }
+  .ch-m { flex: 1; min-width: 0; }
+  .ch-t { display: block; font-weight: 700; line-height: 1.3; }
+  .ch.done .ch-t, .ch.current .ch-t { color: var(--ink-50); }
+  .ch-sub { display: flex; gap: 6px; align-items: center; margin-top: 2px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .ch-sub .gl-i { font-size: 14px; color: var(--c); }
+  .ch.locked .ch-sub .gl-i { color: var(--ink-500); }
+  .ch-go { font-size: 12px; font-weight: 800; padding: 6px 12px; border-radius: 999px; background: var(--signal-soft); color: var(--signal-ink); white-space: nowrap; }
 
   /* ---------- Right rail ---------- */
-  .rail { display: flex; flex-direction: column; gap: 18px; }
+  .rail { display: flex; flex-direction: column; gap: 16px; position: sticky; top: 88px; }
+  .rail .k-card { padding: 18px; }
   .streak-top { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
-  .streak-top .kpi-ic { width: 48px; height: 48px; }
-  .streak-top b { font-size: 26px; font-weight: 800; color: var(--ink-50); line-height: 1; }
-  .streak-top span { display: block; font-size: 12.5px; color: var(--ink-500); font-weight: 600; margin-top: 2px; }
+  .streak-top b { font-size: 24px; font-weight: 800; color: var(--ink-50); line-height: 1; }
+  .streak-top div > span { display: block; font-size: 12.5px; color: var(--ink-500); font-weight: 600; margin-top: 2px; }
   .week { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; text-align: center; }
   .week div span { display: block; font-size: 11px; font-weight: 700; color: var(--ink-500); margin-bottom: 6px; }
-  .week i { display: grid; place-items: center; width: 100%; aspect-ratio: 1; max-width: 34px; margin: 0 auto; border-radius: 50%; background: var(--bg-3); color: var(--on-signal); }
-  .week i.on { background: var(--signal-soft); color: var(--signal-ink); }
-  .week i.today { box-shadow: 0 0 0 2px var(--signal); }
-  .week i svg { width: 14px; height: 14px; }
+  .week i { display: grid; place-items: center; width: 100%; aspect-ratio: 1; max-width: 32px; margin: 0 auto; border-radius: 8px; background: var(--bg-3); border: 1px solid var(--hairline); font-size: 16px; color: var(--hairline-strong); }
+  .week i.on { background: color-mix(in srgb, var(--cat-orange) 14%, var(--bg-2)); border-color: color-mix(in srgb, var(--cat-orange) 45%, var(--bg-2)); }
+  .week i.today { border: 2px solid var(--cat-orange); }
   .rail-note { margin: 12px 0 0; font-size: 12.5px; color: var(--ink-500); line-height: 1.45; }
 
-  .practice-card { padding: 0; overflow: hidden; }
-  .pc-photo { height: 120px; background: url('img/drive-sim.jpg') center / cover no-repeat; position: relative; }
-  .pc-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, var(--lp-scrim) 100%); }
-  .pc-photo span { position: absolute; left: 18px; bottom: 12px; z-index: 1; color: var(--lp-on-dark); font-weight: 800; font-size: 17px; letter-spacing: -0.015em; }
-  .pc-body { padding: 14px 14px 16px; }
-  .pc-note { font-size: 12px; color: var(--ink-500); margin: 0 6px 8px; }
-  .tool { display: flex; align-items: center; gap: 12px; padding: 9px 8px; border-radius: 12px; text-decoration: none; color: var(--ink-300); font-weight: 700; font-size: 14px; }
-  .tool:hover { background: var(--bg-3); color: var(--ink-50); }
-  .tool .t-ic { width: 36px; height: 36px; border-radius: 11px; background: var(--signal-bg); color: var(--signal-deep); display: grid; place-items: center; flex: 0 0 auto; }
-  .tool .t-ic svg { width: 18px; height: 18px; }
-  .tool small { display: block; font-size: 12px; font-weight: 500; color: var(--ink-500); margin-top: 1px; }
-  .tool .chev { margin-left: auto; color: var(--ink-500); width: 16px; height: 16px; flex: 0 0 auto; }
-  .pc-all { display: block; text-align: center; margin: 8px 6px 0; padding: 10px; border-radius: 999px; background: var(--bg-3); color: var(--ink-50); font-weight: 700; font-size: 13.5px; text-decoration: none; }
-  .pc-all:hover { background: var(--signal-bg); color: var(--signal-deep); }
-
-  .lic-steps { list-style: none; margin: 0; padding: 0; position: relative; }
-  .lic-steps li { position: relative; display: flex; gap: 12px; padding-bottom: 16px; }
+  .lic-steps { list-style: none; margin: 0; padding: 0; }
+  .lic-steps li { position: relative; display: flex; gap: 12px; padding-bottom: 14px; }
   .lic-steps li:last-child { padding-bottom: 0; }
   .lic-steps li:not(:last-child)::before { content: ''; position: absolute; left: 15px; top: 34px; bottom: 2px; width: 2px; background: var(--hairline); }
   .lic-steps li.ok:not(:last-child)::before { background: var(--signal-soft); }
-  .step-dot { width: 32px; height: 32px; border-radius: 50%; display: grid; place-items: center; flex: 0 0 auto; background: var(--bg-3); color: var(--ink-500); font-size: 13px; font-weight: 800; position: relative; z-index: 1; }
-  .step-dot svg { width: 15px; height: 15px; }
-  .lic-steps li.ok .step-dot { background: var(--signal); color: var(--on-signal); }
-  .lic-steps li.now .step-dot { background: var(--signal-soft); color: var(--signal-ink); box-shadow: 0 0 0 4px var(--signal-glow); }
+  .lic-steps .ico-tile { width: 34px; height: 34px; border-radius: 9px; font-size: 20px; background: var(--bg-3); color: var(--ink-500); position: relative; z-index: 1; }
+  .lic-steps li.ok .ico-tile { background: var(--signal-bg); }
+  .lic-steps li.now .ico-tile { background: var(--signal-bg); color: var(--signal); box-shadow: 0 0 0 2px var(--signal-soft); }
   .step-t { font-size: 14px; font-weight: 700; color: var(--ink-50); line-height: 1.3; padding-top: 5px; }
   .step-d { font-size: 12.5px; color: var(--ink-500); line-height: 1.45; margin-top: 2px; }
   .step-d .bar { margin-top: 6px; height: 6px; }
 
-  .done-banner { background: var(--signal-bg); border: 1px solid var(--signal-soft); border-radius: 18px; padding: 16px 20px; margin-bottom: 16px; color: var(--ink-50); font-weight: 600; }
+  .rail .practice-card { padding: 0; overflow: hidden; }
+  .pc-photo { height: 112px; background: url('img/drive-sim.jpg') center / cover no-repeat; position: relative; }
+  .pc-photo::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 30%, var(--lp-scrim) 100%); }
+  .pc-photo span { position: absolute; left: 16px; bottom: 10px; z-index: 1; color: var(--lp-on-dark); font-weight: 800; font-size: 16px; }
+  .pc-body { padding: 10px 10px 12px; }
+  .pc-note { font-size: 12px; color: var(--ink-500); margin: 4px 6px 6px; }
+  .tool { display: flex; align-items: center; gap: 12px; padding: 8px 6px; border-radius: 10px; text-decoration: none; color: var(--ink-50); font-weight: 700; font-size: 14px; }
+  .tool:hover { background: var(--bg-3); }
+  .tool small { display: block; font-size: 12px; font-weight: 500; color: var(--ink-500); margin-top: 1px; }
+  .tool .chev { margin-left: auto; color: var(--ink-500); font-size: 16px; }
+  .pc-all { display: block; text-align: center; margin: 6px 6px 0; padding: 9px; border-radius: 999px; border: 1px solid var(--hairline-strong); color: var(--ink-50); font-weight: 700; font-size: 13.5px; text-decoration: none; }
+  .pc-all:hover { background: var(--bg-3); }
+
+  .done-banner { display: flex; align-items: center; gap: 10px; background: var(--signal-bg); border: 1px solid var(--signal-soft); border-radius: 12px; padding: 14px 18px; margin-bottom: 16px; color: var(--ink-50); font-weight: 700; }
+  .done-banner .gl-i { font-size: 22px; color: var(--signal); }
 
   /* ---------- Footer ---------- */
   .foot-row {
-    margin-top: 44px; padding-top: 20px; border-top: 1px solid var(--hairline);
+    max-width: 1600px; margin: 0 auto; padding: 20px clamp(16px, 3vw, 40px) 40px;
     display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap;
-    font-size: 13px; color: var(--ink-500);
+    font-size: 13px; color: var(--ink-500); border-top: 1px solid var(--hairline);
   }
   .foot-row .brand .brand-logo { height: 24px; }
   .foot-row a { color: var(--ink-500); }
@@ -221,39 +209,31 @@
   .foot-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
 
   /* ---------- Responsive ---------- */
-  @media (max-width: 1180px) {
-    .main-grid { grid-template-columns: minmax(0, 1fr); }
-    .rail { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
+  @media (max-width: 1320px) {
+    .dash { grid-template-columns: minmax(0, 1fr) 300px; }
+    .course-nav { display: none; }
   }
-  @media (max-width: 980px) {
-    .hero { grid-template-columns: minmax(0, 1fr); }
-    .kpis { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 1020px) {
+    .dash { grid-template-columns: minmax(0, 1fr); }
+    .rail { position: static; display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); align-items: start; }
   }
-  @media (max-width: 680px) {
+  @media (max-width: 700px) {
     .continue-card { grid-template-columns: minmax(0, 1fr); }
     .cc-photo { display: none; }
-    .cc-body { padding: 24px 22px 20px; }
-    .kpis { gap: 10px; }
-    .kpi { padding: 14px; gap: 10px; }
-    .kpi-ic { width: 38px; height: 38px; border-radius: 12px; }
-    .kpi .num { font-size: 20px; }
-    .ch-list { grid-template-columns: minmax(0, 1fr); }
-    .md-stats { width: 100%; justify-content: flex-start; }
-    .md-stats div { text-align: left; }
-    .prog-top { gap: 14px; }
-    .ring { width: 108px; height: 108px; }
-    .legend { display: none; }
-    .mod-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
-    .mod-card { padding: 12px; gap: 8px; border-radius: 16px; }
-    .mc-ic { width: 38px; height: 38px; border-radius: 11px; }
-    .mc-ic svg { width: 19px; height: 19px; }
-    .mc-badge { font-size: 10px; padding: 3px 7px; }
-    .mc-title { font-size: 14px; }
-    .mc-blurb { display: none; }
-    .mc-foot { flex-direction: column; align-items: stretch; gap: 6px; font-size: 11.5px; }
-    .mc-foot .bar { flex: none; }
+    .cc-body { padding: 22px 20px 18px; }
+    .stats { gap: 8px; }
+    .stat { padding: 8px 14px 8px 10px; font-size: 13px; }
+    .ch-grid { grid-template-columns: minmax(0, 1fr); }
+    .unit-h { flex-wrap: wrap; padding: 16px; gap: 12px; }
+    .unit-h .ico-tile.lg { width: 46px; height: 46px; font-size: 26px; }
+    .unit-s { width: 100%; text-align: left; display: flex; align-items: center; gap: 10px; }
+    .unit-s .sqs { justify-content: flex-start; }
+    .unit-s .u-meta { margin-top: 0; }
+    .m-meters { margin-left: 0; }
+    .sq { width: 15px; height: 15px; }
   }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <header class="app-nav">
@@ -267,40 +247,35 @@
   </div>
 </header>
 
-<main class="dash">
-  <div class="greet">
-    <div>
-      <h1 class="welcome" id="welcomeText">Welcome back</h1>
-      <p class="welcome-sub" id="welcomeSub"
-         data-en="12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on."
-         data-es="12 módulos, 54 capítulos. Lee a tu ritmo y pasa un examen corto para avanzar.">
-        12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on.
-      </p>
-    </div>
-    <div class="greet-tools">
-      <button type="button" class="pill-btn" id="replayIntro">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><circle cx="12" cy="17" r=".6" fill="currentColor"/></svg>
-        <span data-en="How it works" data-es="Cómo funciona">How it works</span>
-      </button>
-      <button type="button" class="pill-btn" id="langBtn" aria-label="Switch language / Cambiar idioma">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M2 12h20M12 2a15 15 0 0 1 0 20M12 2a15 15 0 0 0 0 20"/></svg>
-        <span id="langLabel">EN / ES</span>
-      </button>
-    </div>
-  </div>
+<div class="dash">
+  <!-- Left: module navigation -->
+  <nav class="course-nav k-card" id="courseNav" aria-label="Modules"></nav>
 
-  <div id="bannerSlot"></div>
+  <!-- Middle: the course -->
+  <main>
+    <div class="greet">
+      <div>
+        <h1 class="welcome" id="welcomeText">Welcome back</h1>
+        <p class="welcome-sub"
+           data-en="12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on."
+           data-es="12 módulos, 54 capítulos. Lee a tu ritmo y pasa un examen corto para avanzar.">12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on.</p>
+      </div>
+      <div class="greet-tools">
+        <button type="button" class="pill-btn" id="replayIntro"><span data-icon="red-question-mark"></span><span data-en="How it works" data-es="Cómo funciona">How it works</span></button>
+        <button type="button" class="pill-btn" id="langBtn" aria-label="Switch language / Cambiar idioma"><span data-icon="globe-with-meridians"></span><span id="langLabel">English</span></button>
+      </div>
+    </div>
 
-  <!-- Hero: up next + overall progress -->
-  <section class="hero">
+    <div id="bannerSlot"></div>
+
     <div class="continue-card" id="continueCard">
       <div class="cc-body">
-        <div class="continue-eyebrow" id="continueEyebrow">Up next</div>
+        <div class="continue-eyebrow" id="continueEyebrow"></div>
         <h2 class="continue-title" id="continueTitle">Loading…</h2>
         <div class="cc-chips" id="continueChips"></div>
         <a class="btn-go" id="continueBtn" href="read.html?id=1.1">
           <span id="continueBtnLabel">Continue reading</span>
-          <span class="arrow" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          <span class="arrow" aria-hidden="true" data-icon="arrow-right"></span>
         </a>
         <div class="cc-spacer"></div>
         <div class="time-floor" id="timeFloor" hidden>
@@ -312,131 +287,93 @@
       <div class="cc-photo" aria-hidden="true"></div>
     </div>
 
-    <div class="card prog-card">
-      <div class="prog-top">
-        <div class="ring" role="img" id="ringWrap" aria-label="">
-          <svg viewBox="0 0 120 120" aria-hidden="true">
-            <circle class="track" cx="60" cy="60" r="52" fill="none" stroke-width="12" />
-            <circle class="fill" id="ringFill" cx="60" cy="60" r="52" fill="none" stroke-width="12" stroke-linecap="round" stroke-dasharray="326.7" stroke-dashoffset="326.7" />
-          </svg>
-          <div class="ring-label"><div><b id="ringPct">0%</b><span data-en="Done" data-es="Listo">Done</span></div></div>
-        </div>
-        <div class="prog-copy">
-          <h2 data-en="Course progress" data-es="Progreso del curso">Course progress</h2>
-          <p data-en="Each chapter has a minimum reading time. We track it for you automatically."
-             data-es="Cada capítulo tiene un tiempo mínimo de lectura. Lo registramos por ti automáticamente.">Each chapter has a minimum reading time. We track it for you automatically.</p>
-        </div>
-      </div>
-      <div class="meter">
-        <div class="meter-row"><span data-en="Chapters" data-es="Capítulos">Chapters</span><b id="mChapters">0 / 54</b></div>
-        <div class="bar"><i id="mChaptersBar" style="width:0%"></i></div>
-      </div>
-      <div class="meter">
-        <div class="meter-row"><span data-en="Classroom hours" data-es="Horas de aula">Classroom hours</span><b id="mHours">0.0 / 34.3</b></div>
-        <div class="bar alt"><i id="mHoursBar" style="width:0%"></i></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- KPI tiles -->
-  <section class="kpis" aria-label="Stats">
-    <div class="card kpi">
-      <div class="kpi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></div>
-      <div><div class="num" id="kChapters">0</div><div class="lbl" data-en="Chapters finished" data-es="Capítulos terminados">Chapters finished</div></div>
-    </div>
-    <div class="card kpi">
-      <div class="kpi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg></div>
-      <div><div class="num" id="kHours">0.0</div><div class="lbl" data-en="Hours of class time" data-es="Horas de clase">Hours of class time</div></div>
-    </div>
-    <div class="card kpi">
-      <div class="kpi-ic sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></svg></div>
-      <div><div class="num" id="kStreak">0</div><div class="lbl" data-en="Day streak" data-es="Días seguidos">Day streak</div></div>
-    </div>
-    <div class="card kpi">
-      <div class="kpi-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5M2 17l10 5 10-5"/></svg></div>
-      <div><div class="num" id="kModules">0</div><div class="lbl" data-en="Modules complete" data-es="Módulos completos">Modules complete</div></div>
-    </div>
-  </section>
-
-  <div class="main-grid">
-    <!-- Course modules -->
-    <section aria-labelledby="courseHeading">
-      <div class="sec-head">
-        <div>
-          <h2 id="courseHeading" data-en="Your course" data-es="Tu curso">Your course</h2>
-          <p id="courseSummary"></p>
-        </div>
-        <div class="legend" aria-hidden="true">
-          <span><i class="l-done"></i><span data-en="Done" data-es="Listo">Done</span></span>
-          <span><i class="l-now"></i><span data-en="In progress" data-es="En curso">In progress</span></span>
-          <span><i class="l-lock"></i><span data-en="Locked" data-es="Bloqueado">Locked</span></span>
-        </div>
-      </div>
-      <div class="mod-grid" id="modGrid"></div>
-      <div class="card mod-detail" id="modDetail" aria-live="polite"></div>
+    <section class="stats" aria-label="Stats">
+      <div class="stat"><span data-icon="open-book" aria-hidden="true"></span><b id="kChapters">0</b><span data-en="chapters" data-es="capítulos">chapters</span></div>
+      <div class="stat"><span data-icon="stopwatch" aria-hidden="true"></span><b id="kHours">0</b><span data-en="hours" data-es="horas">hours</span></div>
+      <div class="stat"><span data-icon="fire" aria-hidden="true"></span><b id="kStreak">0</b><span data-en="day streak" data-es="días seguidos">day streak</span></div>
+      <div class="stat"><span data-icon="sports-medal" aria-hidden="true"></span><b id="kModules">0</b><span data-en="modules" data-es="módulos">modules</span></div>
     </section>
 
-    <!-- Right rail -->
-    <aside class="rail">
-      <div class="card">
-        <div class="streak-top">
-          <div class="kpi-ic sun"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2c1 4 6 6 6 12a6 6 0 0 1-12 0c0-3 2-5 3-6 0 2 1 3 2 3 0-4-1-6 1-9z"/></svg></div>
-          <div><b id="streakNum">0</b><span data-en="day streak" data-es="días seguidos">day streak</span></div>
+    <section class="k-card mastery" aria-labelledby="masteryH">
+      <div class="m-top">
+        <div>
+          <h2 id="masteryH" data-en="Course mastery" data-es="Dominio del curso">Course mastery</h2>
+          <p data-en="Each square is one chapter. Fill them all to finish the classroom part."
+             data-es="Cada cuadro es un capítulo. Llénalos todos para terminar la parte de aula.">Each square is one chapter. Fill them all to finish the classroom part.</p>
         </div>
-        <div class="week" id="week"></div>
-        <p class="rail-note" data-en="Read one chapter a day to keep your streak going." data-es="Lee un capítulo al día para mantener tu racha.">Read one chapter a day to keep your streak going.</p>
+        <div class="m-pct"><b id="mPct">0%</b><span data-en="complete" data-es="completo">complete</span></div>
       </div>
-
-      <div class="card">
-        <div class="card-h"><h3 data-en="Road to your license" data-es="Camino a tu licencia">Road to your license</h3></div>
-        <ol class="lic-steps" id="steps"></ol>
+      <div class="m-grid" id="masteryGrid"></div>
+      <div class="m-legend">
+        <span><i class="sq done"></i><span data-en="Done" data-es="Listo">Done</span></span>
+        <span><i class="sq now"></i><span data-en="Up next" data-es="Sigue">Up next</span></span>
+        <span><i class="sq"></i><span data-en="Not started" data-es="Sin empezar">Not started</span></span>
+        <span class="m-meters">
+          <span><span data-en="Classroom hours" data-es="Horas de aula">Classroom hours</span>&nbsp;<b id="mHours">0.0 / 34.3</b></span>
+        </span>
       </div>
+    </section>
 
-      <div class="card practice-card">
-        <div class="pc-photo"><span data-en="Practice tools" data-es="Herramientas de práctica">Practice tools</span></div>
-        <div class="pc-body">
-          <p class="pc-note" data-en="Optional. Great for practice, but it doesn't count toward course hours." data-es="Opcional. Buena práctica, pero no cuenta para las horas del curso.">Optional. Great for practice, but it doesn't count toward course hours.</p>
-          <a class="tool" href="drive.html?scenario=freedrive">
-            <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/><path d="M3 17h2M19 17h2M5 17l2-7h10l2 7M7 10l1-3h8l1 3"/></svg></span>
-            <span><span data-en="3D drive simulator" data-es="Simulador de manejo 3D">3D drive simulator</span><small data-en="Stops, turns, parking" data-es="Altos, vueltas, estacionarse">Stops, turns, parking</small></span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-          <a class="tool" href="practice.html">
-            <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M23 7l-7 5 7 5V7z"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg></span>
-            <span><span data-en="Camera practice" data-es="Práctica con cámara">Camera practice</span><small data-en="Mirror and shoulder checks" data-es="Espejos y giro de hombro">Mirror and shoulder checks</small></span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-          <a class="tool" href="hazard.html">
-            <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 22h20L12 2z"/><path d="M12 9v5"/><circle cx="12" cy="18" r=".8" fill="currentColor"/></svg></span>
-            <span><span data-en="Hazard spotting" data-es="Detectar peligros">Hazard spotting</span><small data-en="Train your scanning" data-es="Entrena tu observación">Train your scanning</small></span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-          <a class="tool" href="game-signs.html">
-            <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="8 2 16 2 22 8 22 16 16 22 8 22 2 16 2 8"/></svg></span>
-            <span><span data-en="Sign match" data-es="Reconocer señales">Sign match</span><small data-en="60-second sign quiz" data-es="Examen de 60 segundos">60-second sign quiz</small></span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-          <a class="tool" href="game-rightofway.html">
-            <span class="t-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M3 12h18"/><path d="M8 8l-3-3M16 8l3-3M8 16l-3 3M16 16l3 3"/></svg></span>
-            <span><span data-en="Right of way" data-es="Derecho de paso">Right of way</span><small data-en="Who goes first?" data-es="¿Quién pasa primero?">Who goes first?</small></span>
-            <svg class="chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l6 6-6 6"/></svg>
-          </a>
-          <a class="pc-all" href="beta.html" data-en="See all practice tools" data-es="Ver todas las herramientas">See all practice tools</a>
-        </div>
-      </div>
-    </aside>
-  </div>
-
-  <footer class="foot-row">
-    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
-    <div class="foot-links">
-      <a href="settings.html" data-en="Account + privacy" data-es="Cuenta + privacidad">Account + privacy</a>
-      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
-      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
-      <a href="#" id="logoutLink" data-en="Sign out" data-es="Cerrar sesión">Sign out</a>
+    <div class="units-h">
+      <h2 data-en="Your course" data-es="Tu curso">Your course</h2>
+      <span id="courseSummary"></span>
     </div>
-  </footer>
-</main>
+    <div id="units"></div>
+  </main>
+
+  <!-- Right rail -->
+  <aside class="rail">
+    <div class="k-card">
+      <div class="streak-top">
+        <span class="ico-tile c-orange" data-icon="fire"></span>
+        <div><b id="streakNum">0</b><span data-en="day streak" data-es="días seguidos">day streak</span></div>
+      </div>
+      <div class="week" id="week"></div>
+      <p class="rail-note" data-en="Read one chapter a day to keep your streak going." data-es="Lee un capítulo al día para mantener tu racha.">Read one chapter a day to keep your streak going.</p>
+    </div>
+
+    <div class="k-card">
+      <div class="k-h"><h3 data-en="Road to your license" data-es="Camino a tu licencia">Road to your license</h3></div>
+      <ol class="lic-steps" id="steps"></ol>
+    </div>
+
+    <!-- RECORDS: DEE-964 status (filled by the small script at the end) -->
+    <div class="k-card" id="certCard" hidden>
+      <div class="k-h"><h3 data-en="Your certificate" data-es="Tu certificado">Your certificate</h3></div>
+      <p class="rail-note" id="certLearner"></p>
+      <p class="rail-note" id="certLicense"></p>
+      <a class="pc-all" href="certificate.html" data-en="Certificate details" data-es="Detalles del certificado">Certificate details</a>
+    </div>
+
+    <div class="k-card practice-card">
+      <div class="pc-photo"><span data-en="Practice tools" data-es="Herramientas de práctica">Practice tools</span></div>
+      <div class="pc-body">
+        <p class="pc-note" data-en="Optional. Great practice, but it doesn't count toward course hours." data-es="Opcional. Buena práctica, pero no cuenta para las horas del curso.">Optional. Great practice, but it doesn't count toward course hours.</p>
+        <a class="tool" href="drive.html?scenario=freedrive"><span class="ico-tile sm c-blue" data-icon="automobile"></span>
+          <span><span data-en="3D drive simulator" data-es="Simulador de manejo 3D">3D drive simulator</span><small data-en="Stops, turns, parking" data-es="Altos, vueltas, estacionarse">Stops, turns, parking</small></span><span class="chev" data-icon="caret-right"></span></a>
+        <a class="tool" href="practice.html"><span class="ico-tile sm c-purple" data-icon="video-camera"></span>
+          <span><span data-en="Camera practice" data-es="Práctica con cámara">Camera practice</span><small data-en="Mirror and shoulder checks" data-es="Espejos y giro de hombro">Mirror and shoulder checks</small></span><span class="chev" data-icon="caret-right"></span></a>
+        <a class="tool" href="hazard.html"><span class="ico-tile sm c-orange" data-icon="warning"></span>
+          <span><span data-en="Hazard spotting" data-es="Detectar peligros">Hazard spotting</span><small data-en="Train your scanning" data-es="Entrena tu observación">Train your scanning</small></span><span class="chev" data-icon="caret-right"></span></a>
+        <a class="tool" href="game-signs.html"><span class="ico-tile sm c-red" data-icon="stop-sign"></span>
+          <span><span data-en="Sign match" data-es="Reconocer señales">Sign match</span><small data-en="60-second sign quiz" data-es="Examen de 60 segundos">60-second sign quiz</small></span><span class="chev" data-icon="caret-right"></span></a>
+        <a class="tool" href="game-rightofway.html"><span class="ico-tile sm c-teal" data-icon="vertical-traffic-light"></span>
+          <span><span data-en="Right of way" data-es="Derecho de paso">Right of way</span><small data-en="Who goes first?" data-es="¿Quién pasa primero?">Who goes first?</small></span><span class="chev" data-icon="caret-right"></span></a>
+        <a class="pc-all" href="beta.html" data-en="See all practice tools" data-es="Ver todas las herramientas">See all practice tools</a>
+      </div>
+    </div>
+  </aside>
+</div>
+
+<footer class="foot-row">
+  <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+  <div class="foot-links">
+    <a href="settings.html" data-en="Account + privacy" data-es="Cuenta + privacidad">Account + privacy</a>
+    <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+    <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+    <a href="#" id="logoutLink" data-en="Sign out" data-es="Cerrar sesión">Sign out</a>
+  </div>
+</footer>
 
 <script src="scripts/api.js"></script>
 <script src="scripts/app.js"></script>
@@ -448,6 +385,10 @@
   // ---------- Auth guard ----------
   const me = await APEX.refresh();
   if (!me || !me.user) { location.href = 'login.html'; return; }
+  // Parent-taught: the parent's home is the family page; a teen without a
+  // linked, active enrolment is told how to link (checkout.html explains).
+  if (me.role === 'parent') { location.href = 'parent.html'; return; }
+  if (me.role === 'teen' && !(me.allowedTracks || []).includes('teen')) { location.href = 'checkout.html'; return; }
 
   // ---------- Language ----------
   function getLang() { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {} return 'en'; }
@@ -469,6 +410,7 @@
   const completed = state.completedLessons || [];
   const chapterMinutes = state.chapterMinutes || {};
   const totalCh = C ? C.allChapters.length : 54;
+  const I = window.GLIcon;
 
   // Spanish module names + blurbs (curriculum_es.js is keyed by chapter only).
   const MOD_ES = {
@@ -485,64 +427,39 @@
     11: ['Responsabilidades cívicas en Texas', 'Contenido exigido por Texas: trata de personas, carreras y zonas de trabajo, y la ley Community Safety Education.'],
     12: ['Responsabilidades personales', 'Donación de órganos en el DPS y el registro voluntario Texas Driving with Disabilities.'],
   };
+  // Each module gets a real icon (Phosphor) and its own course colour.
+  const MOD_LOOK = {
+    1:  ['motorway', 'c-green'],       2:  ['eyes', 'c-blue'],               3:  ['gear', 'c-indigo'],
+    4:  ['p-button', 'c-teal'],        5:  ['bicycle', 'c-orange'],          6:  ['cloud-with-rain', 'c-sky'],
+    7:  ['prohibited', 'c-red'],       8:  ['wrench', 'c-brown'],            9:  ['balance-scale', 'c-gold'],
+    10: ['ambulance', 'c-pink'],       11: ['classical-building', 'c-purple'], 12: ['heart-hands', 'c-olive'],
+  };
+  const look = m => MOD_LOOK[m.num] || ['books', 'c-green'];
   const modTitle = m => (getLang() === 'es' && MOD_ES[m.num]) ? MOD_ES[m.num][0] : m.title;
   const modBlurb = m => (getLang() === 'es' && MOD_ES[m.num]) ? MOD_ES[m.num][1] : m.blurb;
   const chTitle = ch => (getLang() === 'es' && ES[ch.id] && ES[ch.id].title) || ch.title;
-
-  // ---------- Icons ----------
-  const S = (d, sw) => '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="' + (sw || 2) + '" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + d + '</svg>';
-  const MOD_ICON = {
-    1:  '<path d="M4 21l5-18M20 21L15 3M12 6v2M12 11v2M12 16v3"/>',
-    2:  '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="2.5"/><path d="M12 14.5V21M9.6 11.2L3.6 9M14.4 11.2l6-2.2"/>',
-    3:  '<path d="M4.5 18a9 9 0 1 1 15 0"/><path d="M12 14l4-5"/><circle cx="12" cy="14" r="1.4"/>',
-    4:  '<path d="M6 21v-8a4 4 0 0 1 4-4h9"/><path d="M15 5l4 4-4 4"/>',
-    5:  '<circle cx="8" cy="7" r="3"/><circle cx="17" cy="8" r="2.5"/><path d="M2 21v-1a6 6 0 0 1 12 0v1M14 15a5 5 0 0 1 8 4v2"/>',
-    6:  '<path d="M12 3L2 21h20L12 3z"/><path d="M12 10v5"/><circle cx="12" cy="18" r=".8" fill="currentColor"/>',
-    7:  '<path d="M7 3h10l-1.5 9a3.5 3.5 0 0 1-7 0z"/><path d="M12 15.5V21M8 21h8"/><path d="M3 3l18 18"/>',
-    8:  '<path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/>',
-    9:  '<path d="M12 2l2.9 6.3 6.9.7-5.2 4.6 1.5 6.8L12 17l-6.1 3.4 1.5-6.8L2.2 9l6.9-.7z"/>',
-    10: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/>',
-    11: '<path d="M3 21h18M5 21V10M9.5 21V10M14.5 21V10M19 21V10M2 10l10-7 10 7z"/>',
-    12: '<path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/><path d="M8.5 12l2.5 2.5 4.5-5"/>',
-  };
-  const I = {
-    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
-    play:  '<path d="M8 5v14l11-7z" fill="currentColor"/>',
-    lock:  '<rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/>',
-    book:  '<path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/>',
-    sign:  '<path d="M12 2v20M5 5h11l3 3-3 3H5z"/>',
-    quiz:  '<path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/>',
-    clock: '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
-    layers:'<path d="M12 2l10 5-10 5L2 7z"/><path d="M2 12l10 5 10-5"/>',
-  };
   const TYPE = {
-    reading:    { icon: I.book, en: 'Reading',    es: 'Lectura' },
-    scenario:   { icon: I.sign, en: 'Scenario',   es: 'Escenario' },
-    checkpoint: { icon: I.quiz, en: 'Checkpoint', es: 'Repaso' },
+    reading:    { icon: 'open-book', en: 'Reading',    es: 'Lectura' },
+    scenario:   { icon: 'thinking-face',       en: 'Scenario',   es: 'Escenario' },
+    checkpoint: { icon: 'memo',    en: 'Checkpoint', es: 'Repaso' },
   };
-  const typeLabel = t => { const x = TYPE[t] || TYPE.reading; return T(x.en, x.es); };
+  const typeOf = t => TYPE[t] || TYPE.reading;
 
   // ---------- Helpers ----------
   function escHtml(v) { return String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
   function chapterHref(ch) { return (ch.type === 'reading' ? 'read.html?id=' : 'lesson.html?id=') + encodeURIComponent(ch.id); }
   function nextChapter() {
     if (!C) return null;
-    for (const ch of C.allChapters) {
-      if (!completed.includes(ch.id) && C.isUnlocked(ch.id, completed)) return ch;
-    }
+    for (const ch of C.allChapters) if (!completed.includes(ch.id) && C.isUnlocked(ch.id, completed)) return ch;
     return null;
   }
-  function modState(m, nxt) {
-    const done = m.chapters.filter(ch => completed.includes(ch.id)).length;
-    if (done === m.chapters.length) return 'done';
-    if (nxt && m.chapters.some(ch => ch.id === nxt.id)) return 'now';
-    return done > 0 ? 'now' : 'locked';
-  }
-  function fmt(sec) { const m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+  const doneIn = m => m.chapters.filter(ch => completed.includes(ch.id)).length;
+  const minsIn = m => m.chapters.reduce((s, ch) => s + ch.minutes, 0);
+  const fmt = sec => { const m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; };
   const pct = (a, b) => b ? Math.max(0, Math.min(100, Math.round(a / b * 100))) : 0;
-
   const nxt = nextChapter();
-  let selMod = nxt ? nxt.moduleNum : (C ? C.modules[C.modules.length - 1].num : 1);
+  const squares = m => m.chapters.map(ch =>
+    '<i class="sq' + (completed.includes(ch.id) ? ' done' : (nxt && ch.id === nxt.id ? ' now' : '')) + '" title="' + escHtml(ch.id + ' · ' + chTitle(ch)) + '"></i>').join('');
 
   // ---------- Greeting ----------
   function renderGreeting() {
@@ -550,29 +467,72 @@
     document.getElementById('welcomeText').textContent = T('Welcome back, ', 'Hola, ') + firstName;
   }
 
-  // ---------- Progress + KPIs ----------
+  // ---------- Stats + mastery ----------
   function renderStats() {
     const totalMin = Object.values(chapterMinutes).reduce((s, m) => s + (m || 0), 0);
     const courseMin = C ? C.totalMinutes : 2055;
     const hours = (totalMin / 60).toFixed(1), courseHours = (courseMin / 60).toFixed(1);
-    const chPct = pct(completed.length, totalCh);
-    const modsDone = C ? C.modules.filter(m => m.chapters.every(ch => completed.includes(ch.id))).length : 0;
-
-    document.getElementById('ringPct').textContent = chPct + '%';
-    document.getElementById('ringFill').style.strokeDashoffset = String(326.7 * (1 - chPct / 100));
-    document.getElementById('ringWrap').setAttribute('aria-label', T(chPct + '% of the course done', chPct + '% del curso completo'));
-    document.getElementById('mChapters').textContent = completed.length + ' / ' + totalCh;
-    document.getElementById('mChaptersBar').style.width = chPct + '%';
-    document.getElementById('mHours').textContent = hours + ' / ' + courseHours;
-    document.getElementById('mHoursBar').style.width = pct(totalMin, courseMin) + '%';
-
-    document.getElementById('kChapters').innerHTML = completed.length + ' <small>/ ' + totalCh + '</small>';
-    document.getElementById('kHours').innerHTML = hours + ' <small>/ ' + courseHours + '</small>';
+    const modsDone = C ? C.modules.filter(m => doneIn(m) === m.chapters.length).length : 0;
+    document.getElementById('kChapters').textContent = String(completed.length);
+    document.getElementById('kHours').textContent = String(Math.round(totalMin / 6) / 10).replace(/\.0$/, '');
     document.getElementById('kStreak').textContent = String(state.streak || 0);
-    document.getElementById('kModules').innerHTML = modsDone + ' <small>/ ' + (C ? C.modules.length : 12) + '</small>';
+    document.getElementById('kModules').textContent = String(modsDone);
+    document.getElementById('mPct').textContent = pct(completed.length, totalCh) + '%';
+    document.getElementById('mHours').textContent = hours + ' / ' + courseHours;
     document.getElementById('courseSummary').textContent =
-      T(completed.length + ' of ' + totalCh + ' chapters done · tap a module to see its chapters',
-        completed.length + ' de ' + totalCh + ' capítulos completos · toca un módulo para ver sus capítulos');
+      T(completed.length + ' of ' + totalCh + ' chapters done', completed.length + ' de ' + totalCh + ' capítulos completos');
+    if (!C) return;
+    document.getElementById('masteryGrid').innerHTML = C.modules.map(m =>
+      '<a class="m-mod ' + look(m)[1] + '" href="#mod-' + m.num + '" title="' + escHtml(modTitle(m)) + '">' +
+      '<span class="m-lbl">' + T('M', 'M') + m.num + '</span><span class="sqs">' + squares(m) + '</span></a>').join('');
+  }
+
+  // ---------- Left nav ----------
+  function renderNav() {
+    if (!C) return;
+    const p = pct(completed.length, totalCh);
+    document.getElementById('courseNav').innerHTML =
+      '<div class="cn-head"><span class="ico-tile c-green">' + I('graduation-cap') + '</span><div><b>' +
+      escHtml(T('Teen Driver Ed', 'Manejo para adolescentes')) + '</b><span class="sub">' +
+      escHtml(T('Texas · Parent-Taught', 'Texas · Impartido por padres')) + '</span></div></div>' +
+      '<div class="cn-prog"><div class="bar"><i style="width:' + p + '%"></i></div><span>' + escHtml(T(p + '% complete', p + '% completo')) + '</span></div>' +
+      C.modules.map(m => {
+        const d = doneIn(m), all = d === m.chapters.length;
+        return '<a class="cn-item ' + look(m)[1] + '" href="#mod-' + m.num + '" data-mod="' + m.num + '">' +
+          '<span class="ico-tile sm">' + I(look(m)[0]) + '</span>' +
+          '<span class="cn-txt"><small>' + T('Module ', 'Módulo ') + m.num + '</small><span>' + escHtml(modTitle(m)) + '</span></span>' +
+          '<span class="cn-c">' + (all ? I('check-mark-button') : d + '/' + m.chapters.length) + '</span></a>';
+      }).join('');
+  }
+
+  // ---------- Units ----------
+  function renderUnits() {
+    if (!C) return;
+    document.getElementById('units').innerHTML = C.modules.map(m => {
+      const [icon, col] = look(m);
+      const d = doneIn(m), all = d === m.chapters.length;
+      const rows = m.chapters.map(ch => {
+        const isDone = completed.includes(ch.id), isCur = nxt && ch.id === nxt.id;
+        const cls = isDone ? 'done' : (isCur ? 'current' : 'locked');
+        const st = isDone ? I('check-mark-button') : isCur ? I('play-button') : I('locked');
+        const tp = typeOf(ch.type);
+        const status = isDone ? T('Done', 'Listo') : isCur ? T('Up next', 'Sigue') : T('Locked', 'Bloqueado');
+        const inner = '<span class="ch-st" aria-hidden="true">' + st + '</span><span class="ch-m">' +
+          '<span class="ch-t">' + ch.id + ' · ' + escHtml(chTitle(ch)) + '</span>' +
+          '<span class="ch-sub">' + I(tp.icon) + escHtml(T(tp.en, tp.es)) + ' · ' + ch.minutes + ' min' +
+          '<span class="sr-only"> · ' + escHtml(status) + '</span></span></span>' +
+          (isCur ? '<span class="ch-go">' + escHtml(T('Start', 'Empezar')) + '</span>' : '');
+        return (isDone || isCur)
+          ? '<li><a class="ch ' + cls + '" href="' + chapterHref(ch) + '">' + inner + '</a></li>'
+          : '<li><div class="ch ' + cls + '" aria-disabled="true">' + inner + '</div></li>';
+      }).join('');
+      return '<section class="k-card unit ' + col + (all ? ' complete' : '') + '" id="mod-' + m.num + '" aria-labelledby="mod-h-' + m.num + '">' +
+        '<div class="unit-h"><span class="ico-tile lg">' + I(icon) + '</span>' +
+        '<div class="unit-t"><div class="unit-k">' + T('Module ', 'Módulo ') + m.num + '</div><h3 id="mod-h-' + m.num + '">' + escHtml(modTitle(m)) + '</h3><p>' + escHtml(modBlurb(m)) + '</p></div>' +
+        '<div class="unit-s"><span class="sqs">' + squares(m) + '</span><span class="u-meta">' +
+        escHtml(T(d + ' of ' + m.chapters.length + ' chapters · ' + minsIn(m) + ' min', d + ' de ' + m.chapters.length + ' capítulos · ' + minsIn(m) + ' min')) +
+        '</span></div></div><ul class="ch-grid">' + rows + '</ul></section>';
+    }).join('');
   }
 
   // ---------- Streak week ----------
@@ -584,7 +544,7 @@
     for (let i = 6; i >= 0; i--) {
       const d = new Date(today); d.setDate(today.getDate() - i);
       const on = i < streak;
-      html += '<div><span>' + days[d.getDay()] + '</span><i class="' + (on ? 'on' : '') + (i === 0 ? ' today' : '') + '">' + (on ? S(I.check, 3) : '') + '</i></div>';
+      html += '<div><span>' + days[d.getDay()] + '</span><i class="' + (on ? 'on' : '') + (i === 0 ? ' today' : '') + '">' + (on ? I('fire') : '') + '</i></div>';
     }
     document.getElementById('week').innerHTML = html;
     document.getElementById('streakNum').textContent = String(streak);
@@ -593,25 +553,23 @@
   // ---------- Road to license ----------
   function renderSteps() {
     const m1 = C && C.modules[0];
-    const m1Done = m1 ? m1.chapters.every(ch => completed.includes(ch.id)) : false;
-    const allDone = !nxt;
+    const m1Done = m1 ? doneIn(m1) === m1.chapters.length : false;
     const driveH = Number(state.totalDriveHours || 0);
     const steps = [
-      { ok: m1Done, t: T('Finish Module 1', 'Termina el Módulo 1'),
+      { ok: m1Done, icon: 'identification-card', t: T('Finish Module 1', 'Termina el Módulo 1'),
         d: T('Then you can apply for your learner license at DPS.', 'Después puedes solicitar tu permiso de aprendizaje en el DPS.') },
-      { ok: allDone, t: T('Finish all 54 chapters', 'Termina los 54 capítulos'),
+      { ok: !nxt, icon: 'books', t: T('Finish all 54 chapters', 'Termina los 54 capítulos'),
         d: T(completed.length + ' of ' + totalCh + ' done', completed.length + ' de ' + totalCh + ' completos'), bar: pct(completed.length, totalCh) },
-      { ok: driveH >= 30, t: T('Log 30 practice hours', 'Registra 30 horas de práctica'),
+      { ok: driveH >= 30, icon: 'oncoming-automobile', t: T('Log 30 practice hours', 'Registra 30 horas de práctica'),
         d: T(driveH.toFixed(1) + ' h logged with your parent (10 at night)', driveH.toFixed(1) + ' h registradas con tu padre o madre (10 de noche)'), bar: pct(driveH, 30) },
-      { ok: false, t: T('Take your road test', 'Presenta tu examen de manejo'),
+      { ok: false, icon: 'chequered-flag', t: T('Take your road test', 'Presenta tu examen de manejo'),
         d: T('The last step before your provisional license.', 'El último paso antes de tu licencia provisional.') },
     ];
     let nowSet = false;
-    document.getElementById('steps').innerHTML = steps.map((s, i) => {
+    document.getElementById('steps').innerHTML = steps.map(s => {
       let cls = s.ok ? 'ok' : '';
       if (!s.ok && !nowSet) { cls = 'now'; nowSet = true; }
-      const dot = s.ok ? S(I.check, 3) : String(i + 1);
-      return '<li class="' + cls + '"><span class="step-dot">' + dot + '</span><div><div class="step-t">' + escHtml(s.t) + '</div>' +
+      return '<li class="' + cls + '"><span class="ico-tile">' + I(s.ok ? 'check-mark-button' : s.icon) + '</span><div><div class="step-t">' + escHtml(s.t) + '</div>' +
         '<div class="step-d">' + escHtml(s.d) + (s.bar != null && !s.ok ? '<div class="bar"><i style="width:' + s.bar + '%"></i></div>' : '') + '</div></div></li>';
     }).join('');
   }
@@ -620,27 +578,25 @@
   async function renderContinue() {
     const btn = document.getElementById('continueBtn');
     const label = document.getElementById('continueBtnLabel');
+    const eyebrow = document.getElementById('continueEyebrow');
     if (!nxt) {
-      document.getElementById('continueEyebrow').textContent = T('Course complete', 'Curso completo');
+      eyebrow.innerHTML = I('trophy') + escHtml(T('Course complete', 'Curso completo'));
       document.getElementById('continueTitle').textContent = T('All 54 chapters done.', 'Los 54 capítulos completos.');
-      document.getElementById('continueChips').innerHTML =
-        '<span class="cc-chip">' + S(I.check, 2.4) + escHtml(T('Classroom part finished', 'Parte de aula terminada')) + '</span>';
+      document.getElementById('continueChips').innerHTML = '<span class="cc-chip">' + I('check-mark-button') + escHtml(T('Classroom part finished', 'Parte de aula terminada')) + '</span>';
       label.textContent = T('Review a chapter', 'Revisar un capítulo');
       btn.href = 'read.html?id=1.1';
       return;
     }
     const m = C.modules.find(x => x.num === nxt.moduleNum);
-    document.getElementById('continueEyebrow').textContent =
-      T('Up next · Module ' + nxt.moduleNum, 'Sigue · Módulo ' + nxt.moduleNum);
+    const tp = typeOf(nxt.type);
+    eyebrow.innerHTML = I('play-button') + escHtml(T('Up next · Module ' + nxt.moduleNum, 'Sigue · Módulo ' + nxt.moduleNum));
     document.getElementById('continueTitle').textContent = nxt.id + ' — ' + chTitle(nxt);
-    const tp = TYPE[nxt.type] || TYPE.reading;
     document.getElementById('continueChips').innerHTML =
-      '<span class="cc-chip">' + S(tp.icon) + escHtml(typeLabel(nxt.type)) + '</span>' +
-      '<span class="cc-chip">' + S(I.clock) + escHtml(T(nxt.minutes + ' min', nxt.minutes + ' min')) + '</span>' +
-      (m ? '<span class="cc-chip">' + S(MOD_ICON[m.num] || I.layers) + escHtml(modTitle(m)) + '</span>' : '');
+      '<span class="cc-chip">' + I(tp.icon) + escHtml(T(tp.en, tp.es)) + '</span>' +
+      '<span class="cc-chip">' + I('stopwatch') + nxt.minutes + ' min</span>' +
+      (m ? '<span class="cc-chip">' + I(look(m)[0]) + escHtml(modTitle(m)) + '</span>' : '');
     btn.href = chapterHref(nxt);
     label.textContent = nxt.type === 'reading' ? T('Continue reading', 'Continuar lectura') : T('Open chapter', 'Abrir capítulo');
-
     try {
       const r = await fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(nxt.id), { credentials: 'include' });
       if (r.ok) {
@@ -655,81 +611,39 @@
     } catch (e) {}
   }
 
-  // ---------- Module grid + chapter panel ----------
-  function renderModules() {
-    if (!C) return;
-    document.getElementById('modGrid').innerHTML = C.modules.map(m => {
-      const st = modState(m, nxt);
-      const done = m.chapters.filter(ch => completed.includes(ch.id)).length;
-      const mins = m.chapters.reduce((s, ch) => s + ch.minutes, 0);
-      const badge = st === 'done' ? S(I.check, 3) + T('Done', 'Listo')
-                  : st === 'now'  ? T('In progress', 'En curso')
-                  : S(I.lock, 2.4) + T('Locked', 'Bloqueado');
-      return '<button type="button" class="mod-card ' + st + '" data-mod="' + m.num + '" aria-pressed="' + (m.num === selMod) + '" aria-controls="modDetail">' +
-        '<div class="mc-top"><span class="mc-ic">' + S(MOD_ICON[m.num] || I.layers) + '</span><span class="mc-badge">' + badge + '</span></div>' +
-        '<div class="mc-num">' + T('Module ', 'Módulo ') + m.num + '</div>' +
-        '<div class="mc-title">' + escHtml(modTitle(m)) + '</div>' +
-        '<div class="mc-blurb">' + escHtml(modBlurb(m)) + '</div>' +
-        '<div class="mc-foot"><div class="bar"><i style="width:' + pct(done, m.chapters.length) + '%"></i></div>' +
-        '<span>' + done + '/' + m.chapters.length + ' · ' + mins + ' min</span></div>' +
-        '</button>';
-    }).join('');
-    renderDetail();
-  }
-
-  function renderDetail() {
-    const m = C.modules.find(x => x.num === selMod);
-    if (!m) return;
-    const done = m.chapters.filter(ch => completed.includes(ch.id)).length;
-    const mins = m.chapters.reduce((s, ch) => s + ch.minutes, 0);
-    const rows = m.chapters.map(ch => {
-      const isDone = completed.includes(ch.id);
-      const isCur = nxt && ch.id === nxt.id;
-      const cls = isDone ? 'done' : (isCur ? 'current' : 'locked');
-      const dot = isDone ? S(I.check, 3) : isCur ? S(I.play) : S(I.lock, 2.2);
-      const status = isDone ? T('Done', 'Listo') : isCur ? T('Up next', 'Sigue') : T('Locked', 'Bloqueado');
-      const tp = TYPE[ch.type] || TYPE.reading;
-      const inner = '<span class="ch-dot">' + dot + '</span><span class="ch-main">' +
-        '<span class="ch-title">' + ch.id + ' · ' + escHtml(chTitle(ch)) + '</span>' +
-        '<span class="ch-sub"><span class="ch-type">' + S(tp.icon, 2.2) + escHtml(typeLabel(ch.type)) + '</span>·<span>' + ch.minutes + ' min</span>·<span>' + escHtml(status) + '</span></span></span>';
-      return (isDone || isCur)
-        ? '<li><a class="ch-row ' + cls + '" href="' + chapterHref(ch) + '">' + inner + '</a></li>'
-        : '<li><div class="ch-row ' + cls + '" aria-disabled="true">' + inner + '</div></li>';
-    }).join('');
-    document.getElementById('modDetail').innerHTML =
-      '<div class="md-head"><span class="mc-ic">' + S(MOD_ICON[m.num] || I.layers) + '</span>' +
-      '<div class="md-title"><span class="mc-num">' + T('Module ', 'Módulo ') + m.num + '</span><h3>' + escHtml(modTitle(m)) + '</h3><p>' + escHtml(modBlurb(m)) + '</p></div>' +
-      '<div class="md-stats"><div><b>' + done + '/' + m.chapters.length + '</b><span>' + T('chapters', 'capítulos') + '</span></div>' +
-      '<div><b>' + mins + '</b><span>' + T('minutes', 'minutos') + '</span></div></div></div>' +
-      '<ul class="ch-list">' + rows + '</ul>';
-  }
-
-  document.getElementById('modGrid').addEventListener('click', e => {
-    const card = e.target.closest('.mod-card');
-    if (!card) return;
-    selMod = Number(card.dataset.mod);
-    document.querySelectorAll('.mod-card').forEach(c => c.setAttribute('aria-pressed', String(c === card)));
-    renderDetail();
-    const panel = document.getElementById('modDetail');
-    const r = panel.getBoundingClientRect();
-    if (r.top > innerHeight - 120 || r.top < 0) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
-  });
-
-  // ---------- Course complete banner ----------
+  // ---------- Banner ----------
   function renderBanner() {
     const slot = document.getElementById('bannerSlot');
     slot.innerHTML = '';
     if (new URLSearchParams(location.search).get('done') === '1' && !nxt) {
-      const b = document.createElement('div');
-      b.className = 'done-banner'; b.setAttribute('role', 'status');
-      b.textContent = T('You finished all 54 chapters. Well done.', 'Terminaste los 54 capítulos. Buen trabajo.');
-      slot.appendChild(b);
+      slot.innerHTML = '<div class="done-banner" role="status">' + I('trophy') +
+        escHtml(T('You finished all 54 chapters. Well done.', 'Terminaste los 54 capítulos. Buen trabajo.')) + '</div>';
     }
   }
 
+  // ---------- Left nav: highlight the module in view ----------
+  let io;
+  function watchUnits() {
+    if (io) io.disconnect();
+    if (!('IntersectionObserver' in window)) return;
+    const setActive = n => document.querySelectorAll('.cn-item').forEach(a => a.classList.toggle('active', a.dataset.mod === String(n)));
+    io = new IntersectionObserver(entries => {
+      const vis = entries.filter(e => e.isIntersecting).sort((a, b) => a.boundingClientRect.top - b.boundingClientRect.top)[0];
+      if (vis) setActive(vis.target.id.replace('mod-', ''));
+    }, { rootMargin: '-90px 0px -60% 0px' });
+    document.querySelectorAll('.unit').forEach(u => io.observe(u));
+    setActive(nxt ? nxt.moduleNum : 1);
+  }
+
+  (function () {
+    const nav = document.getElementById('courseNav'); let t;
+    nav.addEventListener('scroll', () => { nav.classList.add('scrolling'); clearTimeout(t); t = setTimeout(() => nav.classList.remove('scrolling'), 900); }, { passive: true });
+  })();
+
   function renderAll() {
     applyLang(getLang());
-    renderGreeting(); renderStats(); renderWeek(); renderSteps(); renderContinue(); renderModules(); renderBanner();
+    renderGreeting(); renderStats(); renderNav(); renderUnits(); renderWeek(); renderSteps(); renderContinue(); renderBanner();
+    watchUnits();
   }
   renderAll();
 
@@ -741,12 +655,8 @@
 
   // ---------- First-run orientation ----------
   const startHref = nxt ? chapterHref(nxt) : 'dashboard.html';
-  if (window.GoodlaneOnboarding && !GoodlaneOnboarding.seen() && completed.length === 0) {
-    GoodlaneOnboarding.open({ startHref });
-  }
-  document.getElementById('replayIntro').addEventListener('click', () => {
-    if (window.GoodlaneOnboarding) GoodlaneOnboarding.open({ startHref });
-  });
+  if (window.GoodlaneOnboarding && !GoodlaneOnboarding.seen() && completed.length === 0) GoodlaneOnboarding.open({ startHref });
+  document.getElementById('replayIntro').addEventListener('click', () => { if (window.GoodlaneOnboarding) GoodlaneOnboarding.open({ startHref }); });
 
   // ---------- Sign out ----------
   document.getElementById('logoutLink').addEventListener('click', async (e) => {
@@ -754,6 +664,27 @@
     try { await APEX.logout(); } catch (err) {}
     location.href = 'index.html';
   });
+})();
+</script>
+<script src="scripts/provider.js"></script>
+<script>
+/* RECORDS: certificate status card (both DEE-964 halves). Stays hidden if
+   the status can't be loaded. */
+(function () {
+  function lang() { try { return localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) { return 'en'; } }
+  function T(en, es) { return lang() === 'es' ? es : en; }
+  function line(h, en, es) {
+    if (h.certificate) return T(en + ': issued · No. ', es + ': emitido · No. ') + h.certificate.control_number;
+    if (h.pending_signature_id) return T(en + ': signed, being numbered', es + ': firmado, en numeración');
+    if (h.eligible) return T(en + ': ready for your parent to sign', es + ': listo para que tu padre o madre firme');
+    return T(en + ': ' + h.missing.length + ' step(s) to go', es + ': faltan ' + h.missing.length + ' paso(s)');
+  }
+  fetch('/api/certificates/status', { credentials: 'include' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (st) {
+    if (!st || !st.halves) return;
+    document.getElementById('certLearner').textContent = line(st.halves.learner, 'Learner license half', 'Mitad del permiso de aprendiz');
+    document.getElementById('certLicense').textContent = line(st.halves.license, 'Driver license half', 'Mitad de la licencia de conducir');
+    document.getElementById('certCard').hidden = false;
+  }).catch(function () {});
 })();
 </script>
 </body>

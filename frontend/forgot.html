@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Goodlane — Reset password" data-es="Goodlane — Restablecer contraseña">Goodlane — Reset password</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
+</head>
+<body class="gl-auth">
+  <main class="auth-frame fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+
+    <div class="auth-eyebrow" data-en="Account recovery" data-es="Recuperar cuenta">Account recovery</div>
+    <h1 data-en="Forgot your password?" data-es="¿Olvidaste tu contraseña?">Forgot your password?</h1>
+    <p class="sub" data-en="Enter the email you signed up with. We'll send a link to choose a new password. If you signed up with Google, this sets a password too."
+       data-es="Escribe el correo con el que te registraste. Te enviaremos un enlace para elegir una contraseña nueva. Si te registraste con Google, así también puedes crear una contraseña.">
+      Enter the email you signed up with. We'll send a link to choose a new password. If you signed up with Google, this sets a password too.</p>
+
+    <form id="forgotForm" novalidate>
+      <div class="field">
+        <label for="email" data-en="Email" data-es="Correo">Email</label>
+        <input type="email" id="email" autocomplete="email" required autofocus />
+      </div>
+      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-en="Email me a link →" data-es="Envíame un enlace →">Email me a link →</button>
+    </form>
+    <div id="note" class="gl-note" role="status" aria-live="polite"></div>
+
+    <p class="alt-link"><a href="login.html" data-en="← Back to sign in" data-es="← Volver a iniciar sesión">← Back to sign in</a></p>
+    <footer class="gl-foot"></footer>
+  </main>
+
+  <script>
+  (function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    document.getElementById('forgotForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      const btn = document.getElementById('submitBtn');
+      const email = document.getElementById('email').value.trim();
+      if (!email || email.indexOf('@') < 1) return GLA.say('note', 'err', 'Enter a valid email address.', 'Escribe un correo válido.');
+      btn.disabled = true;
+      try {
+        await GLA.postJSON('/api/auth/password/forgot', { email });
+        // Same message whether or not an account exists.
+        GLA.say('note', 'ok',
+          'If an account exists for that email, we sent a link to reset the password. It works once and expires in 30 minutes. Check your spam folder too.',
+          'Si existe una cuenta con ese correo, enviamos un enlace para restablecer la contraseña. Funciona una vez y vence en 30 minutos. Revisa también tu carpeta de spam.');
+        document.getElementById('forgotForm').hidden = true;
+      } catch (err) {
+        btn.disabled = false;
+        GLA.say('note', 'err', GLA.detailText(err));
+      }
+    });
+  })();
+  </script>
+<script src="scripts/i18n.js"></script>
+<script src="scripts/lang-toggle.js"></script>
+</body>
+</html>

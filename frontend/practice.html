@@ -8,7 +8,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 
 <style>
   body { padding: 0; margin: 0; overflow: hidden; background: var(--bg-1); color: var(--ink-100); }
@@ -109,6 +109,7 @@
     background: var(--signal-bg); color: var(--signal-deep);
   }
   .guide .step-dot svg { width: 19px; height: 19px; }
+  .guide .step-dot .gl-i { font-size: 20px; }
   .guide .body { flex: 1; min-width: 0; }
   .guide .k {
     font-family: var(--font-body); font-size: 10px; font-weight: 700;
@@ -227,6 +228,7 @@
   .cue.show { opacity: 1; }
   .cue .arrow { color: var(--cyan); display: flex; }
   .cue .arrow svg { width: 26px; height: 26px; }
+  .cue .arrow .gl-i { font-size: 28px; }
   .cue .txt {
     font-family: var(--font-body); font-weight: 800;
     font-size: 17px; color: var(--ink-50); letter-spacing: -0.02em;
@@ -268,6 +270,7 @@
     background: var(--signal-bg); color: var(--signal-deep);
   }
   .how-ico svg { width: 19px; height: 19px; }
+  .how-ico .gl-i { font-size: 22px; }
   .how-title {
     font-family: var(--font-body); font-weight: 700;
     font-size: 14.5px; color: var(--ink-50); margin-bottom: 5px; letter-spacing: -0.01em;
@@ -446,6 +449,7 @@
     .cal-cam { width: 100%; }
   }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 
@@ -519,7 +523,7 @@
 
   <!-- Coach -->
   <div class="panel coach" id="coach">
-    <span class="icon" id="coachIcon">💡</span>
+    <span class="icon" id="coachIcon"><span data-icon="light-bulb" aria-hidden="true"></span></span>
     <span class="msg" id="coachMsg">—</span>
   </div>
 
@@ -531,10 +535,10 @@
     </div>
     <div class="signal-bay">
       <div class="sig" id="sigLeft" title="Left signal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        <span data-icon="arrow-left" aria-hidden="true"></span>
       </div>
       <div class="sig" id="sigRight" title="Right signal">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+        <span data-icon="arrow-right" aria-hidden="true"></span>
       </div>
     </div>
     <div class="panel inst wheel-gauge" id="wheelGauge">
@@ -556,7 +560,7 @@
 
     <div class="how-grid">
       <div class="how-card">
-        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><path d="M12 3v6M4.2 16.5l5.2-3M19.8 16.5l-5.2-3"/></svg></div>
+        <div class="how-ico" data-icon="raised-hand" aria-hidden="true"></div>
         <div class="how-title" data-en="1 &middot; Steer with your hands" data-es="1 &middot; Gira con tus manos">1 &middot; Steer with your hands</div>
         <div class="how-body" data-en="Hold both hands up where a wheel would be, at 9 and 3. Tilt them and the car turns. Let one drop and the drill notices &mdash; because in a real car, that matters."
              data-es="Sost&eacute;n ambas manos donde estar&iacute;a el volante, en 9 y 3. Incl&iacute;nalas y el carro gira. Si bajas una, el ejercicio lo nota &mdash; porque en un carro real, eso importa.">
@@ -564,7 +568,7 @@
         </div>
       </div>
       <div class="how-card">
-        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v16M6 10l6-6 6 6"/></svg></div>
+        <div class="how-ico" data-icon="up-arrow" aria-hidden="true"></div>
         <div class="how-title" data-en="2 &middot; Signal like a real stalk" data-es="2 &middot; Se&ntilde;aliza como una palanca real">2 &middot; Signal like a real stalk</div>
         <div class="how-body" data-en="Push your left hand straight down for a left signal. Lift it straight up for a right. To switch a signal off, move your hand the other way, back to centre &mdash; that only cancels it. That is exactly how the lever works in an American car, so the motion transfers the day you get into one."
              data-es="Baja tu mano izquierda para se&ntilde;alizar a la izquierda. S&uacute;bela para la derecha. Para apagar la se&ntilde;al, mueve la mano en sentido contrario, de vuelta al centro &mdash; eso solo la cancela. As&iacute; funciona la palanca en un carro americano, as&iacute; que el movimiento te sirve el d&iacute;a que te subas a uno.">
@@ -572,7 +576,7 @@
         </div>
       </div>
       <div class="how-card">
-        <div class="how-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"/><path d="M5 10h9a5 5 0 0 1 5 5v4"/></svg></div>
+        <div class="how-ico" data-icon="eyes" aria-hidden="true"></div>
         <div class="how-title" data-en="3 &middot; Look before you move" data-es="3 &middot; Mira antes de moverte">3 &middot; Look before you move</div>
         <div class="how-body" data-en="Mirror first, then turn your head and look over your shoulder. Your mirrors have a gap in them and a whole car fits inside it. Most drills put one there at least once."
              data-es="Primero el espejo, luego gira la cabeza y mira sobre tu hombro. Tus espejos tienen un hueco y ah&iacute; cabe un carro entero. Casi todos los ejercicios ponen uno ah&iacute; al menos una vez.">
@@ -606,21 +610,21 @@
     <div class="sec-k mono-label" data-en="About your camera" data-es="Sobre tu c&aacute;mara" style="margin-bottom:8px">About your camera</div>
     <ul class="privacy-list">
       <li>
-        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg></span>
+        <span class="ico"><span data-icon="locked" aria-hidden="true"></span></span>
         <span class="body" data-en="<strong>The video never leaves this device.</strong> The analysis runs inside your browser. No frame, image, or body-position data is uploaded, recorded, or stored &mdash; there is no server that receives it, so there is nothing for anyone to look at later."
               data-es="<strong>El video nunca sale de este dispositivo.</strong> El an&aacute;lisis ocurre dentro de tu navegador. Ning&uacute;n fotograma, imagen o dato de posici&oacute;n se sube, graba ni guarda &mdash; no hay servidor que lo reciba, as&iacute; que no hay nada que nadie pueda ver despu&eacute;s.">
           <strong>The video never leaves this device.</strong> The analysis runs inside your browser. No frame, image, or body-position data is uploaded, recorded, or stored &mdash; there is no server that receives it, so there is nothing for anyone to look at later.
         </span>
       </li>
       <li>
-        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg></span>
+        <span class="ico"><span data-icon="check" aria-hidden="true"></span></span>
         <span class="body" data-en="<strong>Only your score reaches your account.</strong> It reads like &ldquo;blind-spot check: passed&rdquo; &mdash; numbers, and nothing else."
               data-es="<strong>Solo tu puntaje llega a tu cuenta.</strong> Se lee como &ldquo;punto ciego: aprobado&rdquo; &mdash; n&uacute;meros, y nada m&aacute;s.">
           <strong>Only your score reaches your account.</strong> It reads like &ldquo;blind-spot check: passed&rdquo; &mdash; numbers, and nothing else.
         </span>
       </li>
       <li>
-        <span class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 6L6 18M6 6l12 12"/></svg></span>
+        <span class="ico"><span data-icon="x" aria-hidden="true"></span></span>
         <span class="body" data-en="<strong>Optional, and reversible at any moment.</strong> Turn the camera off mid-drill and everything keeps working on the keyboard. Anything we could not see is marked &ldquo;not measured&rdquo; &mdash; never counted against you."
               data-es="<strong>Opcional, y reversible en cualquier momento.</strong> Apaga la c&aacute;mara a mitad del ejercicio y todo sigue funcionando con el teclado. Lo que no pudimos ver se marca como &ldquo;no medido&rdquo; &mdash; nunca cuenta en tu contra.">
           <strong>Optional, and reversible at any moment.</strong> Turn the camera off mid-drill and everything keeps working on the keyboard. Anything we could not see is marked &ldquo;not measured&rdquo; &mdash; never counted against you.
@@ -632,9 +636,9 @@
       <button class="btn btn-primary btn-lg" id="btnAllowCam" data-en="Turn on my camera and begin &rarr;" data-es="Encender mi c&aacute;mara y comenzar &rarr;">Turn on my camera and begin &rarr;</button>
       <button class="btn btn-ghost" id="btnNoCam" data-en="Use the keyboard instead" data-es="Usar el teclado">Use the keyboard instead</button>
     </div>
-    <p class="fine" data-en="Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything."
+    <p class="fine" data-en="Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your required classroom hours, and they are never required to finish your course or to pass anything."
        data-es="Tu navegador pedir&aacute; permiso a continuaci&oacute;n &mdash; ese aviso viene del navegador, no de nosotros. Los ejercicios de pr&aacute;ctica son adicionales: no cuentan para las horas requeridas de tu curso, y nunca son obligatorios para terminar tu curso ni para aprobar nada.">
-      Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your 32 required TDLR course hours, and they are never required to finish your course or to pass anything.
+      Your browser will ask permission next &mdash; that prompt comes from the browser, not from us. Practice drills are extra: they do not count toward your required classroom hours, and they are never required to finish your course or to pass anything.
     </p>
   </div>
 </div>
@@ -903,14 +907,14 @@ const camVideo = $('cam');
 // the guidance and the grade always agree.
 
 const ICON = {
-  hand: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 11V6a2 2 0 0 0-4 0v5M14 10V4a2 2 0 0 0-4 0v6M10 10.5V6a2 2 0 0 0-4 0v8"/><path d="M18 8a2 2 0 1 1 4 0v6a8 8 0 0 1-8 8h-2a8 8 0 0 1-8-8"/></svg>',
-  down: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 5v14M19 12l-7 7-7-7"/></svg>',
-  up:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M5 12l7-7 7 7"/></svg>',
-  eye:  '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>',
-  turn: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14l-4-4 4-4"/><path d="M5 10h9a5 5 0 0 1 5 5v4"/></svg>',
-  go:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>',
-  ok:   '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>',
-  wait: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>',
+  hand: '<span data-icon="raised-hand" aria-hidden="true"></span>',
+  down: '<span data-icon="down-arrow" aria-hidden="true"></span>',
+  up:   '<span data-icon="up-arrow" aria-hidden="true"></span>',
+  eye:  '<span data-icon="eye" aria-hidden="true"></span>',
+  turn: '<span data-icon="right-arrow-curving-left" aria-hidden="true"></span>',
+  go:   '<span data-icon="right-arrow" aria-hidden="true"></span>',
+  ok:   '<span data-icon="check-mark-button" aria-hidden="true"></span>',
+  wait: '<span data-icon="hourglass-not-done" aria-hidden="true"></span>',
 };
 
 let guideKey = null;
@@ -1047,15 +1051,15 @@ let coachUntil = 0;
 function coach(en, es, alert = false) {
   const el = $('coach');
   $('coachMsg').textContent = pick(en, es);
-  $('coachIcon').textContent = alert ? '⚠️' : '💡';
+  $('coachIcon').innerHTML = GLIcon(alert ? 'warning' : 'light-bulb');
   el.classList.toggle('alert', alert);
   el.classList.add('show');
   coachUntil = performance.now() + 3800;
 }
 
 // ---------------------------------------------------------------- cues
-const ARROW_LEFT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>';
-const ARROW_RIGHT = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>';
+const ARROW_LEFT = '<span data-icon="arrow-left" aria-hidden="true"></span>';
+const ARROW_RIGHT = '<span data-icon="arrow-right" aria-hidden="true"></span>';
 
 // Sides are decided at cue time from the lane the car is ACTUALLY in. A
 // pre-baked queue drifts out of sync the moment a maneuver is abandoned and
@@ -1947,5 +1951,6 @@ function stepDriving(dt, t) {
 $('boot').style.display = 'none';
 frame();
 </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

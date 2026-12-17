@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="no-referrer" />
+<title data-en="Goodlane — Confirm your email" data-es="Goodlane — Confirma tu correo">Goodlane — Confirm your email</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
+</head>
+<body class="gl-auth">
+  <main class="auth-frame fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+
+    <div class="auth-eyebrow" data-en="Email" data-es="Correo">Email</div>
+    <h1 id="title" data-en="Confirming your email…" data-es="Confirmando tu correo…">Confirming your email…</h1>
+    <div id="note" class="gl-note" role="status" aria-live="polite"></div>
+
+    <p class="alt-link" id="resendRow" hidden>
+      <button type="button" class="btn btn-secondary" id="resendBtn" data-en="Send me a new link" data-es="Envíame un enlace nuevo">Send me a new link</button>
+    </p>
+    <p class="alt-link" id="continueRow" hidden>
+      <a class="btn btn-primary" id="continueBtn" href="login.html" data-en="Continue →" data-es="Continuar →">Continue →</a>
+    </p>
+    <footer class="gl-foot"></footer>
+  </main>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/app.js"></script>
+  <script>
+  (async function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    const title = document.getElementById('title');
+    let token = new URLSearchParams(location.hash.replace(/^#/, '')).get('token') || '';
+    if (location.hash) history.replaceState(null, '', location.pathname);
+
+    async function signedIn() {
+      try { const r = await fetch('/api/me', { credentials: 'same-origin' }); return r.ok ? r.json() : null; }
+      catch (_) { return null; }
+    }
+
+    async function done() {
+      title.textContent = T('Email confirmed', 'Correo confirmado');
+      GLA.say('note', 'ok', 'Thanks — your email address is confirmed.', 'Gracias: tu correo quedó confirmado.');
+      const me = await signedIn();
+      const btn = document.getElementById('continueBtn');
+      btn.href = me ? (me.user.role === 'parent' ? 'parent.html' : 'dashboard.html') : 'login.html';
+      document.getElementById('continueRow').hidden = false;
+    }
+
+    async function failed() {
+      title.textContent = T('Link expired', 'Enlace vencido');
+      const me = await signedIn();
+      if (me && me.emailVerified) return done();
+      if (me) {
+        GLA.say('note', 'err', 'This link has expired or was already used. We can send you a new one.',
+                               'Este enlace venció o ya se usó. Podemos enviarte uno nuevo.');
+        document.getElementById('resendRow').hidden = false;
+      } else {
+        GLA.say('note', 'err', 'This link has expired or was already used. Sign in, then send a new link from Settings.',
+                               'Este enlace venció o ya se usó. Inicia sesión y envía uno nuevo desde Ajustes.');
+        document.getElementById('continueBtn').href = 'login.html?next=' + encodeURIComponent('/settings.html');
+        document.getElementById('continueRow').hidden = false;
+      }
+    }
+
+    document.getElementById('resendBtn').addEventListener('click', async function () {
+      this.disabled = true;
+      try {
+        await GLA.postJSON('/api/auth/email/resend');
+        GLA.say('note', 'ok', 'Sent. Check your inbox (and spam folder) for the new link.', 'Enviado. Revisa tu bandeja de entrada (y spam) para ver el nuevo enlace.');
+      } catch (e) {
+        this.disabled = false;
+        if (e.message === 'email_not_sent') GLA.say('note', 'err', 'We couldn\'t send the email right now. Please try again later.', 'No pudimos enviar el correo ahora. Inténtalo más tarde.');
+        else GLA.say('note', 'err', GLA.detailText(e));
+      }
+    });
+
+    if (!token) return failed();
+    try {
+      await GLA.postJSON('/api/auth/email/verify', { token });
+      await done();
+    } catch (e) {
+      await failed();
+    }
+  })();
+  </script>
+<script src="scripts/i18n.js"></script>
+<script src="scripts/lang-toggle.js"></script>
+</body>
+</html>

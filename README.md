@@ -65,10 +65,28 @@ gamified-drivers-ed/
 
 ```bash
 pip install -r backend/requirements.txt
-python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
+APEX_ENV=development python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
+# PowerShell: $env:APEX_ENV = "development"; python -m uvicorn backend.main:app --host 127.0.0.1 --port 8000 --reload
 ```
 
 Open **http://127.0.0.1:8000/** — the FastAPI app serves both the API and the static frontend on a single port.
+
+**`APEX_ENV` defaults to `production` (fail closed).** Only an explicit
+`APEX_ENV=development` turns on `/docs`, the `/api/compliance/_debug/*`
+routes, loopback CORS, no-cache assets, the simulated payment provider and
+link building from the request URL. Tests set it in `backend/tests/conftest.py`.
+In development, emails (password reset, verification) are not sent; they are
+written to the `email_outbox` table, where you can copy the link.
+
+### Auth configuration (env vars)
+
+| Variable | Purpose |
+|---|---|
+| `APEX_PUBLIC_URL` | Public base URL, e.g. `https://goodlanedriving.com`. Base for reset / verification links and the default Google redirect URI. Required in production. |
+| `RESEND_API_KEY` | Sends email through Resend. Without it, production reports "email not sent". |
+| `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Enable "Continue with Google". The button appears only when both are set. |
+| `GOOGLE_REDIRECT_URI` | Optional; defaults to `APEX_PUBLIC_URL` + `/api/auth/google/callback`. Must match the URI registered in Google Cloud. |
+| `APEX_SECURE_COOKIE=1`, `APEX_HSTS=1`, `APEX_ALLOWED_ORIGINS` | HTTPS cookie flag, HSTS, extra trusted origins for CORS + the CSRF Origin check. |
 
 DB auto-creates at `backend/apex.db`. Delete the file to reset.
 
@@ -93,7 +111,7 @@ DB auto-creates at `backend/apex.db`. Delete the file to reset.
 | GET | `/api/drives/recent` | Recent runs |
 | GET | `/api/leaderboard` | Top XP (overall) or top score per game |
 
-Auth = stdlib PBKDF2-SHA256 password hashing + DB-backed sessions in an httpOnly `apex_sess` cookie. No external auth provider.
+Auth = stdlib PBKDF2-SHA256 password hashing + DB-backed sessions in an httpOnly `apex_sess` cookie (only the SHA-256 of the token is stored; rotated on login and password change). Optional "Sign in with Google" is our own server-side OAuth code flow with PKCE (`backend/auth_google.py`), no third-party auth service. Password reset and email verification: `backend/auth_recovery.py`. Terms/Privacy acceptance is recorded server-side: `backend/legal.py`.
 
 ---
 

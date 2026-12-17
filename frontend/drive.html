@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 
 <style>
   body { padding: 0; margin: 0; overflow: hidden; background: #cfddea; color: var(--ink-100); }
@@ -196,10 +196,10 @@
     width: 28px; height: 28px; border-radius: 50%;
     background: var(--signal-bg); color: var(--signal-deep);
     display: inline-flex; align-items: center; justify-content: center;
-    flex-shrink: 0; font-size: 14px;
+    flex-shrink: 0; font-size: 18px;
   }
-  .coach-card.warn .icon { background: #fef3e3; color: var(--warn); }
-  .coach-card.bad .icon  { background: #fdeeee; color: #8a3925; }
+  .coach-card.warn .icon { background: color-mix(in srgb, var(--warn) 12%, var(--bg-2)); color: var(--warn); }
+  .coach-card.bad .icon  { background: color-mix(in srgb, var(--danger) 10%, var(--bg-2)); color: var(--danger); }
   .coach-card .body .tit {
     font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
     color: var(--ink-700); letter-spacing: 0.14em; text-transform: uppercase; margin-bottom: 3px;
@@ -381,6 +381,7 @@
   .touch-card p { color: var(--ink-500); font-size: 14px; line-height: 1.55; margin: 0 0 18px; }
   .touch-card .row { display: flex; gap: 10px; flex-wrap: wrap; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 
@@ -395,7 +396,7 @@
 <div class="hud-overlay">
   <div class="hud-top-left">
     <a class="hud-back" href="roadmap.html">
-      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <span data-icon="arrow-left" style="font-size:12px" aria-hidden="true"></span>
       <span data-en="EXIT" data-es="SALIR">EXIT</span>
     </a>
     <span class="hud-pill" id="scenarioBadge">FREE DRIVE</span>
@@ -475,10 +476,10 @@
   <!-- Turn signals -->
   <div class="signal-bay">
     <div class="signal-light" id="signalLeft" title="Left turn signal (Q)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+      <span data-icon="arrow-left" aria-hidden="true"></span>
     </div>
     <div class="signal-light" id="signalRight" title="Right turn signal (E)">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      <span data-icon="arrow-right" aria-hidden="true"></span>
     </div>
   </div>
 
@@ -542,7 +543,7 @@
 
   <!-- Coach context tips -->
   <div class="coach-card" id="coachCard">
-    <div class="icon" id="coachIcon">💡</div>
+    <div class="icon" id="coachIcon"><span data-icon="light-bulb" aria-hidden="true"></span></div>
     <div class="body">
       <div class="tit" id="coachTit">COACH</div>
       <div class="msg" id="coachMsg">—</div>
@@ -632,7 +633,7 @@
   function fail(msg) {
     bootEl.style.display = 'flex';
     bootEl.querySelector('.ring').style.display = 'none';
-    bootEl.querySelector('.lbl').textContent = '✕ ' + msg.toUpperCase();
+    bootEl.querySelector('.lbl').textContent = msg.toUpperCase();
     unsupp.style.display = 'block';
   }
 
@@ -1338,7 +1339,8 @@
   let coachTimer = null;
   function showCoach(icon, title, msg, kind /* 'ok' | 'warn' | 'bad' */) {
     const card = document.getElementById('coachCard');
-    document.getElementById('coachIcon').textContent = icon || '💡';
+    { const el = document.getElementById('coachIcon'); const h = window.GLIcons && GLIcons.fromEmoji(icon || '💡');
+      if (h) el.innerHTML = h; else el.textContent = icon || ''; }
     document.getElementById('coachTit').textContent = title || T('COACH', 'INSTRUCTOR');
     document.getElementById('coachMsg').textContent = msg || '';
     card.classList.remove('warn', 'bad');
@@ -2422,5 +2424,6 @@
 <!-- Optional practice: no course timer or identity check here (time doesn't count toward course hours). -->
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

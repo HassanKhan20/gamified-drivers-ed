@@ -3,212 +3,204 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Contact &amp; Refund Policy</title>
+<title data-en="Goodlane — Contact" data-es="Goodlane — Contacto">Goodlane — Contact</title>
+<meta name="description" content="Contact Goodlane support: email, support hours, refund requests and how to file a complaint with TDLR." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { padding: 0; }
-  .container { max-width: 920px; margin: 0 auto; padding: 0 24px; }
-  .container.wide { max-width: 1180px; }
-
-  .top-strip { background: var(--ink-50); border-bottom: 1px solid var(--ink-50); color: #f5f1e8; font-family: var(--font-body); font-size: 11px; letter-spacing: 0.12em; text-transform: uppercase; padding: 9px 0; text-align: center; position: relative; z-index: 60; }
-  .top-strip a { color: var(--signal-soft); }
-  .top-strip .pulse { display: inline-block; width: 6px; height: 6px; border-radius: 50%; background: var(--signal-soft); margin-right: 8px; vertical-align: middle; animation: tspulse 1.6s ease-in-out infinite; }
-  @keyframes tspulse { 0%,100% { opacity: 1; } 50% { opacity: 0.4; } }
-
-  .nav-wrap { position: sticky; top: 0; z-index: 50; background: color-mix(in srgb, var(--bg-2) 85%, transparent); backdrop-filter: blur(20px); border-bottom: 1px solid var(--hairline); }
-  .nav { height: 64px; display: flex; align-items: center; justify-content: space-between; }
-  .nav-logo { display: flex; align-items: center; gap: 10px; }
-  .nav-logo-mark { width: 32px; height: 32px; border-radius: 8px; background: var(--signal); color: var(--on-signal); display: flex; align-items: center; justify-content: center; font-family: var(--font-body); font-weight: 800; font-size: 17px; box-shadow: var(--shadow-primary); }
-  .nav-logo-text { font-family: var(--font-body); font-weight: 700; font-size: 17px; }
-  .nav-links { display: none; gap: 28px; font-size: 13.5px; color: var(--ink-500); }
-  @media (min-width: 768px) { .nav-links { display: flex; } }
-  .nav-links a { color: var(--ink-500); }
-  .nav-links a.active { color: var(--signal); }
-  .nav-cta { background: var(--signal-soft); color: var(--signal-ink); font-family: var(--font-body); font-weight: 600; font-size: 13px; padding: 10px 16px; border-radius: 999px; box-shadow: var(--shadow-primary); }
-
-  .hero { padding: 80px 0 30px; }
-  h1{ font-family: var(--font-display); font-weight: 700; font-size: clamp(34px, 5vw, 54px); letter-spacing: -0.03em; line-height: 1.05; color: var(--ink-50); margin-bottom: 16px; }
-  h2{ font-family: var(--font-display); font-weight: 700; font-size: 22px; letter-spacing: -0.02em; color: var(--ink-50); margin: 32px 0 10px; }
-  h3 { font-family: var(--font-body); font-weight: 700; font-size: 16px; color: var(--ink-50); margin: 18px 0 6px; }
-  p.lead { color: var(--ink-300); font-size: 17px; line-height: 1.6; max-width: 620px; }
-  p { color: var(--ink-500); line-height: 1.65; font-size: 14.5px; }
-  p strong { color: var(--ink-100); }
-  .eyebrow { font-family: var(--font-body); font-size: 11px; letter-spacing: 0.20em; text-transform: uppercase; color: var(--signal); margin-bottom: 18px; }
-
-  .contact-grid { display: grid; grid-template-columns: 1fr; gap: 16px; margin-top: 32px; }
-  @media (min-width: 700px) { .contact-grid { grid-template-columns: 1fr 1fr; } }
-  .contact-card {
-    padding: 24px; border-radius: 20px;
-    background: var(--bg-2); border: 1px solid var(--hairline);
-    box-shadow: var(--shadow-sm);
-  }
-  .contact-card .lbl { font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-700); margin-bottom: 10px; }
-  .contact-card .val{ font-family: var(--font-display); font-weight: 700; font-size: 22px; color: var(--ink-50); letter-spacing: -0.01em; word-break: break-all; }
-  .contact-card .val.signal { color: var(--signal); }
-  .contact-card .sub { font-size: 13px; color: var(--ink-500); margin-top: 8px; line-height: 1.5; }
-  .contact-card a { color: var(--signal); }
-
-  .refund {
-    margin-top: 60px; padding: 36px;
-    border: 1px solid var(--signal);
-    background: var(--signal-bg);
-    border-radius: 14px;
-    box-shadow: var(--shadow-sm);
-  }
-  .refund h2 { margin-top: 0; }
-  .refund ul { padding-left: 20px; color: var(--ink-300); font-size: 14.5px; line-height: 1.7; }
-  .refund ul li { margin-bottom: 6px; }
-  .refund ul li strong { color: var(--ink-50); }
-
-  .form-card {
-    margin-top: 40px; padding: 32px;
-    background: var(--bg-2); border: 1px solid var(--hairline);
-    border-radius: 20px; box-shadow: var(--shadow-sm);
-  }
-  .form-row { display: grid; gap: 14px; margin-bottom: 14px; }
-  @media (min-width: 600px) { .form-row.two { grid-template-columns: 1fr 1fr; } }
-  label { display: block; font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-500); margin-bottom: 6px; }
-  textarea { min-height: 120px; resize: vertical; }
-  .form-card button {
-    background: var(--signal-soft); color: var(--signal-ink);
-    font-family: var(--font-body); font-weight: 600; font-size: 14px;
-    padding: 13px 22px; border-radius: 999px; border: 0; cursor: pointer;
-    box-shadow: var(--shadow-primary);
-    margin-top: 6px;
-  }
-  .form-card button:hover { background: var(--signal-soft-hover); transform: translateY(-1px); }
-
-  footer { padding: 40px 0 60px; border-top: 1px solid var(--hairline); margin-top: 60px; }
-</style>
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 </head>
 <body>
 
-<div class="top-strip">
-  <span class="pulse"></span>
-  <span>Real humans. Real refund window.</span>
-</div>
-
-<div class="nav-wrap">
-  <div class="container wide nav">
-    <a href="index.html" class="nav-logo">
-      <div class="nav-logo-mark">A</div>
-      <span class="nav-logo-text">Goodlane</span>
-    </a>
-    <nav class="nav-links">
-      <a href="index.html#how">How it works</a>
-      <a href="plans.html">Plans</a>
-      <a href="about.html">About</a>
-      <a href="compliance.html">Compliance</a>
-      <a href="contact.html" class="active">Contact</a>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" aria-current="page" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang-pill" id="langBtn" type="button">Español</button>
     </nav>
-    <a href="login.html" style="font-size:13.5px;font-weight:600;color:var(--ink-500);padding:8px 12px;text-decoration:none;">Sign in</a>
-      <a href="plans.html" class="nav-cta">Get started</a>
   </div>
-</div>
+</header>
 
-<section class="hero">
-  <div class="container">
-    <div class="eyebrow">/ Contact &amp; refund policy</div>
-    <h1>Talk to a human.<br/>Cancel like one too.</h1>
-    <p class="lead">A Auto Driving School publishes their phone, email, and Irving address — that's the right move for a TDLR-licensed school. We do the same. And we publish the refund policy in writing instead of burying it three menus deep.</p>
+<main class="pub wide">
+  <p class="pub-eyebrow" data-en="Contact" data-es="Contacto">Contact</p>
+  <h1 data-en="Contact us" data-es="Contáctanos">Contact us</h1>
+  <p class="pub-lead" data-en="Questions about the course, your account, a refund or the parent-taught program? Email us or use the form below. We reply within one business day during support hours." data-es="¿Preguntas sobre el curso, tu cuenta, un reembolso o el programa enseñado por los padres? Escríbenos o usa el formulario. Respondemos en un día hábil dentro del horario de soporte.">Questions about the course, your account, a refund or the parent-taught program? Email us or use the form below. We reply within one business day during support hours.</p>
 
-    <div class="contact-grid">
-      <div class="contact-card">
-        <div class="lbl">Phone</div>
-        <div class="val signal">Pending launch</div>
-        <div class="sub">Live phone support opens at TX public launch. Until then we answer email within one business day.</div>
-      </div>
-      <div class="contact-card">
-        <div class="lbl">Email</div>
-        <div class="val"><a href="mailto:hello@apexdriving.co">hello@apexdriving.co</a></div>
-        <div class="sub">Owner reads every email. No ticket queue, no offshore tier-1 deflection.</div>
-      </div>
-      <div class="contact-card">
-        <div class="lbl">Mailing address</div>
-        <div class="val" style="font-size: 16px;">Pending TDLR filing</div>
-        <div class="sub">Texas school address will be published once the TDLR provider application clears.</div>
-      </div>
-      <div class="contact-card">
-        <div class="lbl">TDLR regulator</div>
-        <div class="val signal">Direct line</div>
-        <div class="sub">If we're not solving your problem, file a complaint at <a href="https://www.tdlr.texas.gov/complaints/" target="_blank" rel="noopener">tdlr.texas.gov/complaints</a>. We will not retaliate. We will fix it.</div>
-      </div>
+  <div class="pub-grid">
+    <div class="card">
+      <h3 data-en="Email" data-es="Correo">Email</h3>
+      <p><a data-provider="support_email"></a></p>
     </div>
-
-    <!-- REFUND -->
-    <div class="refund">
-      <h2>The refund policy. In writing.</h2>
-      <ul>
-        <li><strong>14-day full refund.</strong> Inside 14 days of purchase, request a refund by email — we issue 100% back to your original payment method, typically within 3 business days. We do not require an explanation.</li>
-        <li><strong>No restocking fee.</strong> No "non-refundable processing charge." No partial refunds. The full amount comes back.</li>
-        <li><strong>No clawback if you complete the course.</strong> If you finish the course inside the refund window and pass, the certificate is yours to keep — we still refund. We're betting that doesn't happen often, and even if it does, the brand is worth more than $59.</li>
-        <li><strong>No surprise re-bills.</strong> One charge, ever. We do not bundle "free roadside assistance" trials that auto-renew at $5/mo. We do not enroll you in anything you didn't pick.</li>
-        <li><strong>Chargeback?</strong> If your bank reverses a charge, we don't deactivate your course access while we sort it out. The student is who matters; the payment dispute can wait.</li>
-        <li><strong>Past 14 days?</strong> Email us. If you have a real reason — duplicate purchase, wrong course, illness — we still refund.</li>
-      </ul>
+    <div class="card" data-provider-if="support_hours">
+      <h3 data-en="Support hours" data-es="Horario de soporte">Support hours</h3>
+      <p data-provider="support_hours"></p>
     </div>
-
-    <!-- CONTACT FORM -->
-    <div class="form-card">
-      <h2 style="margin-top: 0;">Send us anything.</h2>
-      <p style="margin-bottom: 22px;">Refund request, course question, parent question, regulatory question, or just a "hey, your competitor is doing X." All of it lands in the founder's inbox.</p>
-
-      <form onsubmit="event.preventDefault(); document.getElementById('thx').style.display='block'; this.style.display='none';">
-        <div class="form-row two">
-          <div>
-            <label for="cname">Your name</label>
-            <input id="cname" name="name" type="text" required style="width: 100%;" />
-          </div>
-          <div>
-            <label for="cemail">Email</label>
-            <input id="cemail" name="email" type="email" required style="width: 100%;" />
-          </div>
-        </div>
-        <div class="form-row">
-          <div>
-            <label for="ctopic">What's this about?</label>
-            <select id="ctopic" name="topic" style="width: 100%;">
-              <option>Refund request</option>
-              <option>Course question</option>
-              <option>Parent question</option>
-              <option>Regulatory / TDLR</option>
-              <option>Press / partnership</option>
-              <option>Other</option>
-            </select>
-          </div>
-        </div>
-        <div class="form-row">
-          <div>
-            <label for="cmsg">Message</label>
-            <textarea id="cmsg" name="message" required style="width: 100%;"></textarea>
-          </div>
-        </div>
-        <button type="submit">Send</button>
-      </form>
-      <p id="thx" style="display: none; margin-top: 18px; color: var(--signal); font-family: var(--font-body); font-size: 13px; letter-spacing: 0.10em;">▸ GOT IT. WE'LL REPLY WITHIN ONE BUSINESS DAY.</p>
+    <div class="card" data-provider-if="phone" style="display:none">
+      <h3 data-en="Phone" data-es="Teléfono">Phone</h3>
+      <p><a data-provider="phone"></a></p>
+    </div>
+    <div class="card" data-provider-if="address" style="display:none">
+      <h3 data-en="Mailing address" data-es="Dirección postal">Mailing address</h3>
+      <p data-provider="address"></p>
+    </div>
+    <div class="card">
+      <h3 data-en="Privacy requests" data-es="Solicitudes de privacidad">Privacy requests</h3>
+      <p><a data-provider="privacy_email"></a></p>
     </div>
   </div>
-</section>
 
-<footer>
-  <div class="container wide" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 16px; color: var(--ink-700); font-size: 13px;">
-    <div style="display: flex; align-items: center; gap: 10px;">
-      <div style="width: 24px; height: 24px; border-radius: 6px; background: linear-gradient(135deg, var(--signal), var(--cyan)); display: flex; align-items: center; justify-content: center; color: var(--bg-0); font-family: var(--font-body); font-weight: 800; font-size: 13px;">A</div>
-      <span class="font-display" style="font-weight: 700; color: var(--ink-100);">Goodlane</span>
-      <span>© 2026</span>
+  <h2 data-en="Refunds and cancellations" data-es="Reembolsos y cancelaciones">Refunds and cancellations</h2>
+  <p data-en="The course costs $29, paid once. You can cancel for a full refund before midnight of the third business day after signing the enrollment contract. Within 14 days of enrollment you get a full refund if the course is not finished; after that, a pro rata refund for the classroom hours not completed. Refunds are paid within 30 days. Read the full <a href='refunds.html'>refund policy</a>, then email us or use the form with the topic “Refund or cancellation”." data-es="El curso cuesta $29, en un solo pago. Puedes cancelar con reembolso completo antes de la medianoche del tercer día hábil después de firmar el contrato de inscripción. Dentro de los 14 días posteriores a la inscripción recibes reembolso completo si el curso no está terminado; después, un reembolso proporcional por las horas de clase no completadas. Los reembolsos se pagan dentro de 30 días. Lee la <a href='refunds.html'>política de reembolso</a> completa y luego escríbenos o usa el formulario con el tema “Reembolso o cancelación”.">The course costs $29, paid once. You can cancel for a full refund before midnight of the third business day after signing the enrollment contract. Within 14 days of enrollment you get a full refund if the course is not finished; after that, a pro rata refund for the classroom hours not completed. Refunds are paid within 30 days. Read the full <a href="refunds.html">refund policy</a>, then email us or use the form with the topic “Refund or cancellation”.</p>
+
+  <h2 data-en="Send us a message" data-es="Envíanos un mensaje">Send us a message</h2>
+  <form class="card pub-form" id="contactForm" novalidate>
+    <div class="pub-grid">
+      <div class="field">
+        <label class="pub-label" for="cname" data-en="Your name" data-es="Tu nombre">Your name</label>
+        <input id="cname" name="name" type="text" autocomplete="name" maxlength="120" required />
+      </div>
+      <div class="field">
+        <label class="pub-label" for="cemail" data-en="Email" data-es="Correo">Email</label>
+        <input id="cemail" name="email" type="email" autocomplete="email" maxlength="254" required />
+      </div>
     </div>
-    <div style="display: flex; gap: 24px;">
-      <a href="plans.html" style="color: var(--ink-500);">Plans</a>
-      <a href="about.html" style="color: var(--ink-500);">About</a>
-      <a href="compliance.html" style="color: var(--ink-500);">Compliance</a>
+    <div class="field">
+      <label class="pub-label" for="ctopic" data-en="Topic" data-es="Tema">Topic</label>
+      <select id="ctopic" name="topic">
+        <option value="course" data-en="Course question" data-es="Pregunta sobre el curso">Course question</option>
+        <option value="refund" data-en="Refund or cancellation" data-es="Reembolso o cancelación">Refund or cancellation</option>
+        <option value="parent" data-en="Parent / instructor question" data-es="Pregunta de padre / instructor">Parent / instructor question</option>
+        <option value="account" data-en="Account or sign-in" data-es="Cuenta o inicio de sesión">Account or sign-in</option>
+        <option value="accessibility" data-en="Accessibility or accommodation" data-es="Accesibilidad o adaptación">Accessibility or accommodation</option>
+        <option value="privacy" data-en="Privacy request" data-es="Solicitud de privacidad">Privacy request</option>
+        <option value="tdlr" data-en="Regulatory / TDLR" data-es="Regulación / TDLR">Regulatory / TDLR</option>
+        <option value="other" data-en="Other" data-es="Otro">Other</option>
+      </select>
     </div>
+    <div class="field">
+      <label class="pub-label" for="cmsg" data-en="Message" data-es="Mensaje">Message</label>
+      <textarea id="cmsg" name="message" minlength="10" maxlength="5000" required></textarea>
+    </div>
+    <div class="hp-field" aria-hidden="true">
+      <label for="cweb">Website</label>
+      <input id="cweb" name="website" type="text" tabindex="-1" autocomplete="off" />
+    </div>
+    <button class="btn btn-primary" type="submit" id="csend" data-en="Send message" data-es="Enviar mensaje">Send message</button>
+    <div class="pub-status" id="cstatus" role="status" aria-live="polite" hidden></div>
+  </form>
+
+  <h2 data-en="Complaints to TDLR" data-es="Quejas ante TDLR">Complaints to TDLR</h2>
+  <p data-en="If we haven’t resolved a problem, you can file a complaint with the Texas Department of Licensing and Regulation, which regulates driver education in Texas:" data-es="Si no hemos resuelto un problema, puedes presentar una queja ante el Departamento de Licencias y Regulación de Texas, que regula la educación vial en Texas:">If we haven’t resolved a problem, you can file a complaint with the Texas Department of Licensing and Regulation, which regulates driver education in Texas:</p>
+  <ul>
+    <li><span data-en="Mail:" data-es="Correo postal:">Mail:</span> Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711</li>
+    <li><span data-en="Phone:" data-es="Teléfono:">Phone:</span> 1-800-803-9202 <span data-en="(toll free) or" data-es="(gratuito) o">(toll free) or</span> 512-463-6599 · <span data-en="Fax:" data-es="Fax:">Fax:</span> 512-463-9468</li>
+    <li><span data-en="Online:" data-es="En línea:">Online:</span> <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a></li>
+  </ul>
+</main>
+
+<footer class="pub-footer">
+  <div class="pub-footer-inner">
+    <span>© 2026 Goodlane</span>
+    <nav aria-label="Legal">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
+      <a href="compliance.html" data-en="Compliance" data-es="Cumplimiento">Compliance</a>
+    </nav>
   </div>
 </footer>
 
-<script src="scripts/i18n.js"></script>
-<script src="scripts/lang-toggle.js"></script>
+<script>
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  var btn = document.getElementById('langBtn');
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-' + lang); if (v != null) el.innerHTML = v;
+    });
+    btn.textContent = lang === 'es' ? 'English' : 'Español';
+    btn.lang = lang === 'es' ? 'en' : 'es';
+  }
+  btn.addEventListener('click', function () {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+
+  // ---- Contact form: real POST /api/contact; shows the server's real outcome. ----
+  var form = document.getElementById('contactForm');
+  var status = document.getElementById('cstatus');
+  var send = document.getElementById('csend');
+  function T(en, es) { return lang === 'es' ? es : en; }
+  function say(kind, text) {
+    status.hidden = false;
+    status.className = 'pub-status ' + kind;
+    status.textContent = text;
+  }
+  function supportEmail() {
+    return window.GoodlaneProvider
+      ? window.GoodlaneProvider.get().then(function (p) { return (p && p.support_email) || ''; })
+      : Promise.resolve('');
+  }
+  form.addEventListener('submit', function (e) {
+    e.preventDefault();
+    var f = function (id) { return document.getElementById(id); };
+    var name = f('cname').value.trim();
+    var email = f('cemail').value.trim();
+    var message = f('cmsg').value.trim();
+    if (!name || !email || !f('cemail').checkValidity() || message.length < 10) {
+      say('err', T('Please enter your name, a valid email and a message of at least 10 characters.',
+                   'Escribe tu nombre, un correo válido y un mensaje de al menos 10 caracteres.'));
+      return;
+    }
+    send.disabled = true;
+    fetch('/api/contact', {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      credentials: 'same-origin',
+      body: JSON.stringify({ name: name, email: email, topic: f('ctopic').value, message: message,
+                             language: lang, website: f('cweb').value })
+    }).then(function (r) {
+      if (r.ok) {
+        form.reset();
+        say('ok', T('Thanks, your message was sent. We reply within one business day during support hours.',
+                    'Gracias, tu mensaje se envió. Respondemos en un día hábil dentro del horario de soporte.'));
+        return;
+      }
+      if (r.status === 502) {
+        return supportEmail().then(function (addr) {
+          say('err', T('We saved your message but could not send it to our inbox. Please also email us directly' + (addr ? ' at ' + addr : '') + '.',
+                       'Guardamos tu mensaje, pero no pudimos enviarlo a nuestro buzón. Por favor escríbenos también directamente' + (addr ? ' a ' + addr : '') + '.'));
+        });
+      }
+      if (r.status === 429) {
+        say('err', T('Too many messages from this connection. Please wait a minute and try again.',
+                     'Demasiados mensajes desde esta conexión. Espera un minuto e inténtalo de nuevo.'));
+        return;
+      }
+      if (r.status === 422) {
+        say('err', T('Please check the form: a valid email and a message of 10 to 5,000 characters are required.',
+                     'Revisa el formulario: se necesita un correo válido y un mensaje de 10 a 5,000 caracteres.'));
+        return;
+      }
+      say('err', T('Your message was not sent (error ' + r.status + '). Please try again or email us.',
+                   'Tu mensaje no se envió (error ' + r.status + '). Inténtalo de nuevo o escríbenos por correo.'));
+    }).catch(function () {
+      say('err', T('We could not reach the server, so your message was not sent. Check your connection and try again, or email us.',
+                   'No pudimos conectar con el servidor, así que tu mensaje no se envió. Revisa tu conexión e inténtalo de nuevo, o escríbenos por correo.'));
+    }).then(function () { send.disabled = false; });
+  });
+})();
+</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

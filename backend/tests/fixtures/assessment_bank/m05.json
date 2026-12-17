@@ -1,0 +1,767 @@
+{
+ "module": 5,
+ "title_en": "Fixture module 5",
+ "title_es": "Módulo de prueba 5",
+ "questions": [
+  {
+   "id": "FX05-001",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 1?",
+    "options": [
+     "M5 Q1 option A",
+     "M5 Q1 option B",
+     "M5 Q1 option C",
+     "M5 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 5?",
+    "options": [
+     "M5 P1 opción A",
+     "M5 P1 opción B",
+     "M5 P1 opción C",
+     "M5 P1 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-1.",
+   "explanation_es": "Explicación de prueba 5-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-002",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 2?",
+    "options": [
+     "M5 Q2 option A",
+     "M5 Q2 option B",
+     "M5 Q2 option C",
+     "M5 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 5?",
+    "options": [
+     "M5 P2 opción A",
+     "M5 P2 opción B",
+     "M5 P2 opción C",
+     "M5 P2 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 5-2.",
+   "explanation_es": "Explicación de prueba 5-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-003",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 3?",
+    "options": [
+     "M5 Q3 option A",
+     "M5 Q3 option B",
+     "M5 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 5?",
+    "options": [
+     "M5 P3 opción A",
+     "M5 P3 opción B",
+     "M5 P3 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-3.",
+   "explanation_es": "Explicación de prueba 5-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-004",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 4?",
+    "options": [
+     "M5 Q4 option A",
+     "M5 Q4 option B",
+     "M5 Q4 option C",
+     "M5 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 5?",
+    "options": [
+     "M5 P4 opción A",
+     "M5 P4 opción B",
+     "M5 P4 opción C",
+     "M5 P4 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 5-4.",
+   "explanation_es": "Explicación de prueba 5-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-005",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 5?",
+    "options": [
+     "M5 Q5 option A",
+     "M5 Q5 option B",
+     "M5 Q5 option C",
+     "M5 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 5?",
+    "options": [
+     "M5 P5 opción A",
+     "M5 P5 opción B",
+     "M5 P5 opción C",
+     "M5 P5 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-5.",
+   "explanation_es": "Explicación de prueba 5-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-006",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 6?",
+    "options": [
+     "M5 Q6 option A",
+     "M5 Q6 option B",
+     "M5 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 5?",
+    "options": [
+     "M5 P6 opción A",
+     "M5 P6 opción B",
+     "M5 P6 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-6.",
+   "explanation_es": "Explicación de prueba 5-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-007",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 7?",
+    "options": [
+     "M5 Q7 option A",
+     "M5 Q7 option B",
+     "M5 Q7 option C",
+     "M5 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 5?",
+    "options": [
+     "M5 P7 opción A",
+     "M5 P7 opción B",
+     "M5 P7 opción C",
+     "M5 P7 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-7.",
+   "explanation_es": "Explicación de prueba 5-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-008",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 8?",
+    "options": [
+     "M5 Q8 option A",
+     "M5 Q8 option B",
+     "M5 Q8 option C",
+     "M5 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 5?",
+    "options": [
+     "M5 P8 opción A",
+     "M5 P8 opción B",
+     "M5 P8 opción C",
+     "M5 P8 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 5-8.",
+   "explanation_es": "Explicación de prueba 5-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-009",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 9?",
+    "options": [
+     "M5 Q9 option A",
+     "M5 Q9 option B",
+     "M5 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 5?",
+    "options": [
+     "M5 P9 opción A",
+     "M5 P9 opción B",
+     "M5 P9 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-9.",
+   "explanation_es": "Explicación de prueba 5-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-010",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 10?",
+    "options": [
+     "M5 Q10 option A",
+     "M5 Q10 option B",
+     "M5 Q10 option C",
+     "M5 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 5?",
+    "options": [
+     "M5 P10 opción A",
+     "M5 P10 opción B",
+     "M5 P10 opción C",
+     "M5 P10 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 5-10.",
+   "explanation_es": "Explicación de prueba 5-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-011",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 11?",
+    "options": [
+     "M5 Q11 option A",
+     "M5 Q11 option B",
+     "M5 Q11 option C",
+     "M5 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 5?",
+    "options": [
+     "M5 P11 opción A",
+     "M5 P11 opción B",
+     "M5 P11 opción C",
+     "M5 P11 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-11.",
+   "explanation_es": "Explicación de prueba 5-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-012",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 12?",
+    "options": [
+     "M5 Q12 option A",
+     "M5 Q12 option B",
+     "M5 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 5?",
+    "options": [
+     "M5 P12 opción A",
+     "M5 P12 opción B",
+     "M5 P12 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-12.",
+   "explanation_es": "Explicación de prueba 5-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-013",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 13?",
+    "options": [
+     "M5 Q13 option A",
+     "M5 Q13 option B",
+     "M5 Q13 option C",
+     "M5 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 5?",
+    "options": [
+     "M5 P13 opción A",
+     "M5 P13 opción B",
+     "M5 P13 opción C",
+     "M5 P13 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-13.",
+   "explanation_es": "Explicación de prueba 5-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-014",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 14?",
+    "options": [
+     "M5 Q14 option A",
+     "M5 Q14 option B",
+     "M5 Q14 option C",
+     "M5 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 5?",
+    "options": [
+     "M5 P14 opción A",
+     "M5 P14 opción B",
+     "M5 P14 opción C",
+     "M5 P14 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 5-14.",
+   "explanation_es": "Explicación de prueba 5-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-015",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 15?",
+    "options": [
+     "M5 Q15 option A",
+     "M5 Q15 option B",
+     "M5 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 5?",
+    "options": [
+     "M5 P15 opción A",
+     "M5 P15 opción B",
+     "M5 P15 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-15.",
+   "explanation_es": "Explicación de prueba 5-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-016",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 16?",
+    "options": [
+     "M5 Q16 option A",
+     "M5 Q16 option B",
+     "M5 Q16 option C",
+     "M5 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 5?",
+    "options": [
+     "M5 P16 opción A",
+     "M5 P16 opción B",
+     "M5 P16 opción C",
+     "M5 P16 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 5-16.",
+   "explanation_es": "Explicación de prueba 5-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-017",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 17?",
+    "options": [
+     "M5 Q17 option A",
+     "M5 Q17 option B",
+     "M5 Q17 option C",
+     "M5 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 5?",
+    "options": [
+     "M5 P17 opción A",
+     "M5 P17 opción B",
+     "M5 P17 opción C",
+     "M5 P17 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-17.",
+   "explanation_es": "Explicación de prueba 5-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-018",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 18?",
+    "options": [
+     "M5 Q18 option A",
+     "M5 Q18 option B",
+     "M5 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 5?",
+    "options": [
+     "M5 P18 opción A",
+     "M5 P18 opción B",
+     "M5 P18 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-18.",
+   "explanation_es": "Explicación de prueba 5-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-019",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 19?",
+    "options": [
+     "M5 Q19 option A",
+     "M5 Q19 option B",
+     "M5 Q19 option C",
+     "M5 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 5?",
+    "options": [
+     "M5 P19 opción A",
+     "M5 P19 opción B",
+     "M5 P19 opción C",
+     "M5 P19 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-19.",
+   "explanation_es": "Explicación de prueba 5-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-020",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 20?",
+    "options": [
+     "M5 Q20 option A",
+     "M5 Q20 option B",
+     "M5 Q20 option C",
+     "M5 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 5?",
+    "options": [
+     "M5 P20 opción A",
+     "M5 P20 opción B",
+     "M5 P20 opción C",
+     "M5 P20 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 5-20.",
+   "explanation_es": "Explicación de prueba 5-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-021",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 21?",
+    "options": [
+     "M5 Q21 option A",
+     "M5 Q21 option B",
+     "M5 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 5?",
+    "options": [
+     "M5 P21 opción A",
+     "M5 P21 opción B",
+     "M5 P21 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-21.",
+   "explanation_es": "Explicación de prueba 5-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-022",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 22?",
+    "options": [
+     "M5 Q22 option A",
+     "M5 Q22 option B",
+     "M5 Q22 option C",
+     "M5 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 5?",
+    "options": [
+     "M5 P22 opción A",
+     "M5 P22 opción B",
+     "M5 P22 opción C",
+     "M5 P22 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 5-22.",
+   "explanation_es": "Explicación de prueba 5-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-023",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 23?",
+    "options": [
+     "M5 Q23 option A",
+     "M5 Q23 option B",
+     "M5 Q23 option C",
+     "M5 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 5?",
+    "options": [
+     "M5 P23 opción A",
+     "M5 P23 opción B",
+     "M5 P23 opción C",
+     "M5 P23 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-23.",
+   "explanation_es": "Explicación de prueba 5-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-024",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 24?",
+    "options": [
+     "M5 Q24 option A",
+     "M5 Q24 option B",
+     "M5 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 5?",
+    "options": [
+     "M5 P24 opción A",
+     "M5 P24 opción B",
+     "M5 P24 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-24.",
+   "explanation_es": "Explicación de prueba 5-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-025",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 25?",
+    "options": [
+     "M5 Q25 option A",
+     "M5 Q25 option B",
+     "M5 Q25 option C",
+     "M5 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 5?",
+    "options": [
+     "M5 P25 opción A",
+     "M5 P25 opción B",
+     "M5 P25 opción C",
+     "M5 P25 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-25.",
+   "explanation_es": "Explicación de prueba 5-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-026",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 26?",
+    "options": [
+     "M5 Q26 option A",
+     "M5 Q26 option B",
+     "M5 Q26 option C",
+     "M5 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 5?",
+    "options": [
+     "M5 P26 opción A",
+     "M5 P26 opción B",
+     "M5 P26 opción C",
+     "M5 P26 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 5-26.",
+   "explanation_es": "Explicación de prueba 5-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-027",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 27?",
+    "options": [
+     "M5 Q27 option A",
+     "M5 Q27 option B",
+     "M5 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 5?",
+    "options": [
+     "M5 P27 opción A",
+     "M5 P27 opción B",
+     "M5 P27 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-27.",
+   "explanation_es": "Explicación de prueba 5-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-028",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 28?",
+    "options": [
+     "M5 Q28 option A",
+     "M5 Q28 option B",
+     "M5 Q28 option C",
+     "M5 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 5?",
+    "options": [
+     "M5 P28 opción A",
+     "M5 P28 opción B",
+     "M5 P28 opción C",
+     "M5 P28 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 5-28.",
+   "explanation_es": "Explicación de prueba 5-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-029",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 29?",
+    "options": [
+     "M5 Q29 option A",
+     "M5 Q29 option B",
+     "M5 Q29 option C",
+     "M5 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 5?",
+    "options": [
+     "M5 P29 opción A",
+     "M5 P29 opción B",
+     "M5 P29 opción C",
+     "M5 P29 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 5-29.",
+   "explanation_es": "Explicación de prueba 5-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX05-030",
+   "chapter": "5.1",
+   "en": {
+    "q": "Fixture module 5 question 30?",
+    "options": [
+     "M5 Q30 option A",
+     "M5 Q30 option B",
+     "M5 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 5?",
+    "options": [
+     "M5 P30 opción A",
+     "M5 P30 opción B",
+     "M5 P30 opción C"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 5-30.",
+   "explanation_es": "Explicación de prueba 5-30.",
+   "source": "test fixture"
+  }
+ ]
+}

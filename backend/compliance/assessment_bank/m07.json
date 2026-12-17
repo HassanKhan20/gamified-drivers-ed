@@ -1,0 +1,813 @@
+{
+  "module": 7,
+  "title_en": "Alcohol, Drugs & Impairment",
+  "title_es": "Alcohol, drogas e incapacidad",
+  "questions": [
+    {
+      "id": "M07-001",
+      "chapter": "7.1",
+      "en": {
+        "q": "A 19-year-old drinks one beer at dinner, drives home, and a breath test at a traffic stop reads 0.02. Under Texas law, what is her situation?",
+        "options": [
+          "She is legal, because she is well under the 0.08 limit.",
+          "She is legal unless she also fails the field sobriety tests.",
+          "She is legal, because she is 19 rather than under 18.",
+          "She has committed an offense, because any detectable alcohol is illegal for a driver under 21."
+        ]
+      },
+      "es": {
+        "q": "Una joven de 19 años se toma una cerveza en la cena, maneja a casa, y en una parada de tránsito la prueba de aliento marca 0.02. Según la ley de Texas, ¿cuál es su situación?",
+        "options": [
+          "Está dentro de la ley, porque está muy por debajo del límite de 0.08.",
+          "Está dentro de la ley a menos que también repruebe las pruebas de sobriedad de campo.",
+          "Está dentro de la ley, porque tiene 19 años y no es menor de 18.",
+          "Cometió una infracción, porque cualquier cantidad detectable de alcohol es ilegal para un conductor menor de 21."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas applies zero tolerance to every driver under 21, not only to minors under 18. Any detectable amount is an offense under Alcoholic Beverage Code §106.041.",
+      "explanation_es": "Texas aplica tolerancia cero a todo conductor menor de 21, no solo a los menores de 18. Cualquier cantidad detectable es una infracción bajo el Código de Bebidas Alcohólicas §106.041.",
+      "source": "Tex. Alco. Bev. Code §106.041; curriculum 7.1"
+    },
+    {
+      "id": "M07-002",
+      "chapter": "7.1",
+      "en": {
+        "q": "A 24-year-old blows 0.06, but he was weaving across lanes and could not keep his balance during the field sobriety tests. Can he still be convicted of DWI?",
+        "options": [
+          "Yes. DWI can also be proven by loss of the normal use of mental or physical faculties, even below 0.08.",
+          "No. Any result under 0.08 is legal for a driver 21 or older.",
+          "Only if he had refused the breath test.",
+          "Only if his driving caused a crash."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 24 años sopla 0.06, pero iba zigzagueando entre carriles y no pudo mantener el equilibrio en las pruebas de sobriedad de campo. ¿Lo pueden condenar por DWI de todos modos?",
+        "options": [
+          "Sí. El DWI también se puede probar por la pérdida del uso normal de las facultades mentales o físicas, aun por debajo de 0.08.",
+          "No. Cualquier resultado por debajo de 0.08 es legal para un conductor de 21 años o más.",
+          "Solo si se hubiera negado a la prueba de aliento.",
+          "Solo si su manera de manejar causó un choque."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Penal Code §49.01 defines \"intoxicated\" two ways: 0.08 or more, OR not having the normal use of mental or physical faculties. The second definition has no number.",
+      "explanation_es": "El Código Penal §49.01 define \"intoxicado\" de dos formas: 0.08 o más, O no tener el uso normal de las facultades mentales o físicas. La segunda definición no tiene número.",
+      "source": "Tex. Penal Code §§49.01(2), 49.04"
+    },
+    {
+      "id": "M07-003",
+      "chapter": "7.1",
+      "en": {
+        "q": "A 30-year-old driver blows 0.09. She drove perfectly and passed the walk-and-turn test. Is she legally intoxicated?",
+        "options": [
+          "No, because she showed no signs of impairment.",
+          "Yes. At 0.08 or more she is intoxicated by definition, with no proof of bad driving needed.",
+          "Only if a second breath test also reads 0.09.",
+          "Only if she was speeding."
+        ]
+      },
+      "es": {
+        "q": "Una conductora de 30 años sopla 0.09. Manejó perfecto y pasó la prueba de caminar y girar. ¿Está legalmente intoxicada?",
+        "options": [
+          "No, porque no mostró señales de deterioro.",
+          "Sí. Con 0.08 o más está intoxicada por definición, sin necesidad de probar que manejaba mal.",
+          "Solo si una segunda prueba de aliento también marca 0.09.",
+          "Solo si iba con exceso de velocidad."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "0.08 is a \"per se\" limit: the number itself is the proof. Driving well does not change the result.",
+      "explanation_es": "0.08 es un límite \"per se\": el número por sí solo es la prueba. Manejar bien no cambia el resultado.",
+      "source": "Tex. Penal Code §49.01(2)(B); curriculum 7.1"
+    },
+    {
+      "id": "M07-004",
+      "chapter": "7.1",
+      "en": {
+        "q": "A 17-year-old driver tests at 0.09. Which charge can he face?",
+        "options": [
+          "Only the under-21 offense, because minors cannot be charged with DWI.",
+          "No charge, because juveniles only receive warnings.",
+          "Adult DWI, because the 0.08 per-se limit applies to drivers of every age.",
+          "Only a seat-belt citation."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 17 años marca 0.09. ¿Qué cargo puede enfrentar?",
+        "options": [
+          "Solo la infracción para menores de 21, porque a los menores no se les puede acusar de DWI.",
+          "Ningún cargo, porque a los menores solo se les da una advertencia.",
+          "DWI de adulto, porque el límite per se de 0.08 aplica a conductores de cualquier edad.",
+          "Solo una multa por no usar el cinturón."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Zero tolerance adds an offense for under-21 drivers; it does not protect them from DWI. At 0.08 or more, a minor can be charged with DWI like an adult.",
+      "explanation_es": "La tolerancia cero agrega una infracción para menores de 21; no los protege del DWI. Con 0.08 o más, un menor puede ser acusado de DWI igual que un adulto.",
+      "source": "Tex. Penal Code §49.04; Alco. Bev. Code §106.041; TX DPS alcohol-related offenses"
+    },
+    {
+      "id": "M07-005",
+      "chapter": "7.1",
+      "en": {
+        "q": "Your 17-year-old friend says, \"I only had one drink, so I'm legal to drive.\" Why is that wrong in Texas?",
+        "options": [
+          "One drink is legal only if he waits 15 minutes.",
+          "One drink is legal only on roads under 45 mph.",
+          "One drink is legal if a passenger is 21 or older.",
+          "For a driver under 21, the offense is any detectable alcohol, so the number of drinks does not matter."
+        ]
+      },
+      "es": {
+        "q": "Tu amigo de 17 años dice: \"Solo me tomé una, así que puedo manejar legalmente.\" ¿Por qué eso está mal en Texas?",
+        "options": [
+          "Una bebida es legal solo si espera 15 minutos.",
+          "Una bebida es legal solo en calles de menos de 45 mph.",
+          "Una bebida es legal si un pasajero tiene 21 años o más.",
+          "Para un conductor menor de 21, la infracción es cualquier cantidad detectable de alcohol, así que el número de bebidas no importa."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Zero tolerance removes the \"only one\" argument. One drink can register on a test, and that alone is the offense.",
+      "explanation_es": "La tolerancia cero elimina el argumento de \"solo una\". Una bebida puede aparecer en una prueba, y eso por sí solo es la infracción.",
+      "source": "Tex. Alco. Bev. Code §106.041; curriculum 7.1"
+    },
+    {
+      "id": "M07-006",
+      "chapter": "7.1",
+      "en": {
+        "q": "After a party, a friend plans to drink two cups of coffee and take a cold shower so he can drive in 20 minutes. What actually lowers his BAC?",
+        "options": [
+          "Only time. The body clears alcohol slowly, roughly one standard drink per hour.",
+          "Coffee, because caffeine burns off alcohol.",
+          "A cold shower, because it speeds up the liver.",
+          "Eating a large meal after drinking, because food removes alcohol already in the blood."
+        ]
+      },
+      "es": {
+        "q": "Después de una fiesta, un amigo piensa tomarse dos tazas de café y darse un baño frío para poder manejar en 20 minutos. ¿Qué es lo que de verdad baja su BAC?",
+        "options": [
+          "Solo el tiempo. El cuerpo elimina el alcohol despacio, más o menos una bebida estándar por hora.",
+          "El café, porque la cafeína quema el alcohol.",
+          "Un baño frío, porque acelera el hígado.",
+          "Comer mucho después de tomar, porque la comida saca el alcohol que ya está en la sangre."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Coffee and cold water may make a person feel more alert, but they do not lower BAC. Only time does.",
+      "explanation_es": "El café y el agua fría pueden hacer que alguien se sienta más despierto, pero no bajan el BAC. Solo el tiempo lo hace.",
+      "source": "Texas Driver Handbook (DL-7), alcohol and drugs; curriculum 7.1"
+    },
+    {
+      "id": "M07-007",
+      "chapter": "7.1",
+      "en": {
+        "q": "At a BAC of about 0.02, well below the adult limit, what is already measurably affected?",
+        "options": [
+          "Nothing, because impairment starts at 0.08.",
+          "Reaction time and the ability to track moving objects.",
+          "Only your sense of hearing.",
+          "Only color vision at night."
+        ]
+      },
+      "es": {
+        "q": "Con un BAC de alrededor de 0.02, muy por debajo del límite para adultos, ¿qué ya está afectado de forma medible?",
+        "options": [
+          "Nada, porque el deterioro empieza en 0.08.",
+          "El tiempo de reacción y la capacidad de seguir objetos en movimiento.",
+          "Solo el sentido del oído.",
+          "Solo la visión de colores de noche."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Impairment begins well before 0.08. At about 0.02, reaction time and visual tracking already slip, while the driver usually feels normal.",
+      "explanation_es": "El deterioro empieza mucho antes de 0.08. Alrededor de 0.02, el tiempo de reacción y el seguimiento visual ya fallan, aunque el conductor normalmente se siente bien.",
+      "source": "Curriculum 7.1; NHTSA BAC effects chart"
+    },
+    {
+      "id": "M07-008",
+      "chapter": "7.1",
+      "en": {
+        "q": "Besides the fine and the 60-day license suspension, what else does a first under-21 DUI conviction in Texas require?",
+        "options": [
+          "A mandatory 30 days in county jail.",
+          "Permanent loss of the right to hold a license.",
+          "An alcohol awareness course and 20 to 40 hours of community service.",
+          "Nothing else; the fine and suspension are the whole penalty."
+        ]
+      },
+      "es": {
+        "q": "Además de la multa y la suspensión de la licencia por 60 días, ¿qué más exige una primera condena por DUI de menor de 21 en Texas?",
+        "options": [
+          "Treinta días obligatorios en la cárcel del condado.",
+          "La pérdida permanente del derecho a tener licencia.",
+          "Un curso de concientización sobre el alcohol y de 20 a 40 horas de servicio comunitario.",
+          "Nada más; la multa y la suspensión son toda la pena."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A first offense is a Class C misdemeanor: fine up to $500, 60-day suspension, an alcohol awareness course and 20 to 40 hours of alcohol-related community service.",
+      "explanation_es": "Una primera infracción es un delito menor Clase C: multa de hasta $500, suspensión de 60 días, un curso de concientización sobre el alcohol y de 20 a 40 horas de servicio comunitario relacionado con el alcohol.",
+      "source": "Tex. Alco. Bev. Code §106.041; TX DPS form DL-20"
+    },
+    {
+      "id": "M07-009",
+      "chapter": "7.1",
+      "en": {
+        "q": "A driver at 0.15 BAC compared with a sober driver: which statement is accurate?",
+        "options": [
+          "Crash risk is about the same if the driver goes slowly.",
+          "Crash risk is only slightly higher than at 0.08.",
+          "Crash risk is lower because the driver is more cautious.",
+          "Crash risk is many times higher, because impairment grows faster than BAC rises."
+        ]
+      },
+      "es": {
+        "q": "Un conductor con 0.15 de BAC comparado con un conductor sobrio: ¿qué afirmación es correcta?",
+        "options": [
+          "El riesgo de choque es casi igual si el conductor va despacio.",
+          "El riesgo de choque es solo un poco mayor que con 0.08.",
+          "El riesgo de choque es menor porque el conductor tiene más cuidado.",
+          "El riesgo de choque es muchas veces mayor, porque el deterioro crece más rápido de lo que sube el BAC."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Impairment is not linear. Crash risk climbs steeply as BAC rises; at 0.15 it is many times that of a sober driver.",
+      "explanation_es": "El deterioro no es lineal. El riesgo de choque sube muy rápido conforme sube el BAC; con 0.15 es muchas veces el de un conductor sobrio.",
+      "source": "Curriculum 7.1; NHTSA"
+    },
+    {
+      "id": "M07-010",
+      "chapter": "7.1",
+      "en": {
+        "q": "You are going to a party where people will be drinking. What is the most reliable way to make sure you get home safely?",
+        "options": [
+          "Arrange a sober ride or a parent pickup before you go.",
+          "Plan to have only one drink per hour.",
+          "Leave as soon as you start to feel buzzed.",
+          "Drive home with the windows down to stay alert."
+        ]
+      },
+      "es": {
+        "q": "Vas a ir a una fiesta donde la gente va a tomar. ¿Cuál es la forma más segura de asegurarte de llegar bien a casa?",
+        "options": [
+          "Arreglar antes de ir quién te va a llevar sobrio o que tus papás pasen por ti.",
+          "Planear tomarte solo una bebida por hora.",
+          "Irte en cuanto empieces a sentirte mareado.",
+          "Manejar a casa con las ventanas abiertas para mantenerte alerta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Decisions made after drinking are unreliable. Planning the ride before the party removes the decision from the moment when judgment is weakest.",
+      "explanation_es": "Las decisiones que se toman después de tomar no son confiables. Planear el viaje antes de la fiesta quita la decisión del momento en que el juicio está más débil.",
+      "source": "Curriculum 7.1 (worked example and mini-scenario)"
+    },
+    {
+      "id": "M07-011",
+      "chapter": "7.1",
+      "en": {
+        "q": "A 25-year-old driver, completely sober, has an open, half-empty can of beer in the cupholder. What is the legal result?",
+        "options": [
+          "It is legal, because the driver is over 21 and sober.",
+          "It is an open-container offense, even though the driver is not intoxicated.",
+          "It is legal as long as the can is not in the driver's hand.",
+          "It is only illegal on interstate highways."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 25 años, completamente sobrio, tiene una lata de cerveza abierta y a medio tomar en el portavasos. ¿Cuál es el resultado legal?",
+        "options": [
+          "Es legal, porque el conductor tiene más de 21 y está sobrio.",
+          "Es una infracción de envase abierto, aunque el conductor no esté intoxicado.",
+          "Es legal mientras la lata no esté en la mano del conductor.",
+          "Solo es ilegal en carreteras interestatales."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Penal Code §49.031 makes it a Class C misdemeanor (fine up to $500) to knowingly have an open container of alcohol in the passenger area of a vehicle on a public road.",
+      "explanation_es": "El Código Penal §49.031 hace que sea un delito menor Clase C (multa de hasta $500) tener a sabiendas un envase abierto de alcohol en el área de pasajeros de un vehículo en una vía pública.",
+      "source": "Tex. Penal Code §49.031"
+    },
+    {
+      "id": "M07-012",
+      "chapter": "7.1",
+      "en": {
+        "q": "Your 26-year-old cousin drives drunk with your 10-year-old brother in the back seat. How does Texas treat this?",
+        "options": [
+          "As an ordinary first DWI, because the child was not hurt.",
+          "As a seat-belt violation only.",
+          "As DWI with a child passenger, a state jail felony.",
+          "As a civil matter for Child Protective Services only."
+        ]
+      },
+      "es": {
+        "q": "Tu primo de 26 años maneja borracho con tu hermano de 10 años en el asiento de atrás. ¿Cómo lo trata Texas?",
+        "options": [
+          "Como un DWI común por primera vez, porque el niño no salió lastimado.",
+          "Solo como una infracción del cinturón de seguridad.",
+          "Como DWI con un pasajero menor de edad, un delito grave de cárcel estatal.",
+          "Solo como un asunto civil para Servicios de Protección Infantil."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Driving while intoxicated with a passenger younger than 15 is a state jail felony under Penal Code §49.045, even if no one is hurt.",
+      "explanation_es": "Manejar intoxicado con un pasajero menor de 15 años es un delito grave de cárcel estatal bajo el Código Penal §49.045, aunque nadie salga lastimado.",
+      "source": "Tex. Penal Code §49.045"
+    },
+    {
+      "id": "M07-013",
+      "chapter": "7.1",
+      "en": {
+        "q": "An intoxicated driver causes a crash in which another person dies. What offense does Texas law provide for this?",
+        "options": [
+          "A Class B misdemeanor DWI.",
+          "A Class C traffic citation.",
+          "Only a civil lawsuit by the family.",
+          "Intoxication manslaughter, a second-degree felony."
+        ]
+      },
+      "es": {
+        "q": "Un conductor intoxicado causa un choque en el que muere otra persona. ¿Qué delito establece la ley de Texas para esto?",
+        "options": [
+          "Un DWI como delito menor Clase B.",
+          "Una multa de tránsito Clase C.",
+          "Solo una demanda civil de la familia.",
+          "Homicidio por intoxicación, un delito grave de segundo grado."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Penal Code §49.08 makes causing a death while intoxicated a second-degree felony (2 to 20 years). Causing serious bodily injury is intoxication assault, §49.07.",
+      "explanation_es": "El Código Penal §49.08 hace que causar una muerte estando intoxicado sea un delito grave de segundo grado (de 2 a 20 años). Causar lesiones graves es agresión por intoxicación, §49.07.",
+      "source": "Tex. Penal Code §§49.07, 49.08"
+    },
+    {
+      "id": "M07-014",
+      "chapter": "7.1",
+      "en": {
+        "q": "You are 18. Your designated driver, who is 20, says he had \"just two beers\" an hour ago and feels fine. What should you do?",
+        "options": [
+          "Find another ride. He is under 21, so any alcohol is an offense, and impairment starts before people feel it.",
+          "Ride with him, because two beers in an hour is under the limit.",
+          "Ride with him if he drives under the speed limit.",
+          "Drive his car yourself, even though you also had a drink."
+        ]
+      },
+      "es": {
+        "q": "Tienes 18 años. Tu conductor designado, que tiene 20, dice que se tomó \"solo dos cervezas\" hace una hora y que se siente bien. ¿Qué debes hacer?",
+        "options": [
+          "Buscar otra forma de irte. Él es menor de 21, así que cualquier alcohol es una infracción, y el deterioro empieza antes de que la persona lo sienta.",
+          "Irte con él, porque dos cervezas en una hora están por debajo del límite.",
+          "Irte con él si maneja por debajo del límite de velocidad.",
+          "Manejar tú su carro, aunque tú también te tomaste una."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A designated driver must not drink at all. For a driver under 21, any detectable alcohol is illegal, and \"I feel fine\" is not a reliable measure.",
+      "explanation_es": "Un conductor designado no debe tomar nada. Para un conductor menor de 21, cualquier alcohol detectable es ilegal, y \"me siento bien\" no es una medida confiable.",
+      "source": "Tex. Alco. Bev. Code §106.041; curriculum 7.1"
+    },
+    {
+      "id": "M07-015",
+      "chapter": "7.2",
+      "en": {
+        "q": "A driver smoked marijuana an hour ago. Texas has no numeric THC limit. How can the State still prove DWI?",
+        "options": [
+          "It cannot; without a numeric limit there is no DWI for THC.",
+          "With evidence that he lost the normal use of his faculties: his driving, field sobriety tests, officer observations and a blood test.",
+          "Only if alcohol is also found in his blood.",
+          "Only if he admits that he was high."
+        ]
+      },
+      "es": {
+        "q": "Un conductor fumó marihuana hace una hora. Texas no tiene un límite numérico de THC. ¿Cómo puede el Estado probar el DWI de todos modos?",
+        "options": [
+          "No puede; sin un límite numérico no hay DWI por THC.",
+          "Con evidencia de que perdió el uso normal de sus facultades: su manera de manejar, las pruebas de sobriedad de campo, lo que observó el oficial y un análisis de sangre.",
+          "Solo si también encuentran alcohol en su sangre.",
+          "Solo si admite que estaba drogado."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "§49.01 covers loss of normal faculties from any substance. The case is built on observed driving, field tests and lab results rather than a single number.",
+      "explanation_es": "El §49.01 cubre la pérdida de las facultades normales por cualquier sustancia. El caso se arma con la manera de manejar, las pruebas de campo y los resultados del laboratorio, no con un solo número.",
+      "source": "Tex. Penal Code §49.01(2)(A); curriculum 7.2"
+    },
+    {
+      "id": "M07-016",
+      "chapter": "7.2",
+      "en": {
+        "q": "Ana takes a sedating medicine exactly as her doctor prescribed and feels foggy and slow. Is it legal for her to drive?",
+        "options": [
+          "Yes. Prescribed medicines are exempt from DWI laws.",
+          "Yes, as long as she carries the pharmacy bottle.",
+          "No. If the drug takes away the normal use of her faculties, driving can be DWI even with a valid prescription.",
+          "Only if she mixes it with alcohol does it become illegal."
+        ]
+      },
+      "es": {
+        "q": "Ana toma un medicamento que causa sueño exactamente como se lo recetó su doctor, y se siente aturdida y lenta. ¿Es legal que maneje?",
+        "options": [
+          "Sí. Los medicamentos recetados están exentos de las leyes de DWI.",
+          "Sí, mientras lleve el frasco de la farmacia.",
+          "No. Si el medicamento le quita el uso normal de sus facultades, manejar puede ser DWI aunque tenga una receta válida.",
+          "Solo se vuelve ilegal si lo mezcla con alcohol."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "\"Intoxicated\" includes impairment from a drug or \"any other substance.\" A prescription makes the medicine legal to take, not legal to drive on while impaired.",
+      "explanation_es": "\"Intoxicado\" incluye el deterioro por una droga o por \"cualquier otra sustancia\". Una receta hace legal tomar el medicamento, no manejar deteriorado con él.",
+      "source": "Tex. Penal Code §49.01(2)(A); curriculum 7.2"
+    },
+    {
+      "id": "M07-017",
+      "chapter": "7.2",
+      "en": {
+        "q": "You took a nighttime sleep aid at 11 p.m. and still feel groggy at 7 a.m. when it is time to drive to school. What is the safest choice?",
+        "options": [
+          "Drive, because the medicine was taken the night before.",
+          "Drink an energy drink and then drive.",
+          "Drive with the radio loud so you stay awake.",
+          "Get a ride or wait, because sedating medicines can still affect you the next morning."
+        ]
+      },
+      "es": {
+        "q": "Te tomaste una pastilla para dormir a las 11 p.m. y todavía te sientes aturdido a las 7 a.m., cuando te toca manejar a la escuela. ¿Cuál es la decisión más segura?",
+        "options": [
+          "Manejar, porque el medicamento lo tomaste la noche anterior.",
+          "Tomarte una bebida energética y luego manejar.",
+          "Manejar con el radio a todo volumen para no dormirte.",
+          "Pedir que te lleven o esperar, porque los medicamentos que dan sueño todavía pueden afectarte a la mañana siguiente."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Timing matters: a sleep aid can still be in your system the next morning. Caffeine and loud music do not remove the impairment.",
+      "explanation_es": "El tiempo importa: una pastilla para dormir todavía puede estar en tu cuerpo a la mañana siguiente. La cafeína y la música fuerte no quitan el deterioro.",
+      "source": "Curriculum 7.2"
+    },
+    {
+      "id": "M07-018",
+      "chapter": "7.2",
+      "en": {
+        "q": "You need allergy medicine on a day you will drive. What is the smartest choice?",
+        "options": [
+          "Read the label and choose a non-drowsy formula.",
+          "Take a nighttime formula, since it works better.",
+          "Take a double dose so the allergy clears faster.",
+          "Any allergy medicine is fine because none need a prescription."
+        ]
+      },
+      "es": {
+        "q": "Necesitas medicina para la alergia un día en que vas a manejar. ¿Cuál es la decisión más inteligente?",
+        "options": [
+          "Leer la etiqueta y escoger una fórmula que no cause sueño.",
+          "Tomar una fórmula de noche, porque funciona mejor.",
+          "Tomar doble dosis para que la alergia se quite más rápido.",
+          "Cualquier medicina para la alergia está bien porque ninguna necesita receta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Many over-the-counter antihistamines, such as diphenhydramine, cause drowsiness that impairs driving. The label tells you which ones.",
+      "explanation_es": "Muchos antihistamínicos de venta libre, como la difenhidramina, causan sueño que afecta el manejo. La etiqueta te dice cuáles.",
+      "source": "Curriculum 7.2; Texas Driver Handbook (DL-7)"
+    },
+    {
+      "id": "M07-019",
+      "chapter": "7.2",
+      "en": {
+        "q": "A 23-year-old had one beer (about 0.02) and an allergy pill. He reasons he is far below 0.08, so he is fine. What is wrong with his reasoning?",
+        "options": [
+          "Nothing; under 0.08 an adult cannot be charged.",
+          "Two mild substances can add up to real impairment, and DWI can be based on lost faculties rather than BAC alone.",
+          "Allergy pills cancel out the effects of alcohol.",
+          "The only problem is that he is not carrying the pill bottle."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 23 años se tomó una cerveza (alrededor de 0.02) y una pastilla para la alergia. Piensa que está muy por debajo de 0.08, así que está bien. ¿Qué está mal en su razonamiento?",
+        "options": [
+          "Nada; con menos de 0.08 a un adulto no lo pueden acusar.",
+          "Dos sustancias leves pueden sumarse y causar un deterioro real, y el DWI se puede basar en la pérdida de facultades y no solo en el BAC.",
+          "Las pastillas para la alergia anulan los efectos del alcohol.",
+          "El único problema es que no lleva el frasco de las pastillas."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Effects of combined substances stack. The legal question is whether he lost normal use of his faculties, which can happen well below 0.08.",
+      "explanation_es": "Los efectos de sustancias combinadas se suman. La pregunta legal es si perdió el uso normal de sus facultades, lo que puede pasar muy por debajo de 0.08.",
+      "source": "Tex. Penal Code §49.01(2)(A); curriculum 7.2"
+    },
+    {
+      "id": "M07-020",
+      "chapter": "7.2",
+      "en": {
+        "q": "Which is a documented effect of THC on driving?",
+        "options": [
+          "Sharper focus on the road ahead.",
+          "Faster braking in emergencies.",
+          "Slower reactions and more drifting within the lane.",
+          "Better judgment of gaps in traffic."
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es un efecto comprobado del THC en el manejo?",
+        "options": [
+          "Más concentración en el camino.",
+          "Frenado más rápido en emergencias.",
+          "Reacciones más lentas y más desviación dentro del carril.",
+          "Mejor cálculo de los espacios en el tráfico."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Controlled studies show THC slows reaction time, distorts judgment of distance and speed, and weakens lane control.",
+      "explanation_es": "Estudios controlados muestran que el THC hace más lento el tiempo de reacción, distorsiona el cálculo de distancia y velocidad, y debilita el control del carril.",
+      "source": "Curriculum 7.2; NHTSA"
+    },
+    {
+      "id": "M07-021",
+      "chapter": "7.2",
+      "en": {
+        "q": "A friend says cannabis users who drive slower and leave more space are safe. What does the research show?",
+        "options": [
+          "Driving slower fully cancels the effects of THC.",
+          "Cannabis users crash less than sober drivers.",
+          "There is no research on cannabis and driving.",
+          "They often do slow down, but the slower speed does not make up for the slower reactions and weaker lane control."
+        ]
+      },
+      "es": {
+        "q": "Un amigo dice que quienes usan cannabis y manejan más despacio y dejan más espacio están seguros. ¿Qué muestra la investigación?",
+        "options": [
+          "Manejar más despacio anula por completo los efectos del THC.",
+          "Quienes usan cannabis chocan menos que los conductores sobrios.",
+          "No hay investigación sobre el cannabis y el manejo.",
+          "Muchas veces sí bajan la velocidad, pero eso no compensa las reacciones más lentas y el control más débil del carril."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The compensation is real but incomplete. Studies consistently find impairment remains after the driver slows down.",
+      "explanation_es": "La compensación es real pero incompleta. Los estudios encuentran una y otra vez que el deterioro sigue aunque el conductor baje la velocidad.",
+      "source": "Curriculum 7.2"
+    },
+    {
+      "id": "M07-022",
+      "chapter": "7.2",
+      "en": {
+        "q": "A medicine box warns, \"May cause drowsiness. Use care when operating machinery.\" You have to drive in an hour. How should you read that warning?",
+        "options": [
+          "As a warning about driving, because a car is the machinery it means.",
+          "As a warning for factory workers only.",
+          "As legal fine print that does not apply to cars.",
+          "As a warning only if you take more than the label says."
+        ]
+      },
+      "es": {
+        "q": "Una caja de medicina advierte: \"Puede causar sueño. Tenga cuidado al operar maquinaria.\" Tienes que manejar en una hora. ¿Cómo debes entender esa advertencia?",
+        "options": [
+          "Como una advertencia sobre manejar, porque el carro es la maquinaria a la que se refiere.",
+          "Como una advertencia solo para trabajadores de fábricas.",
+          "Como letra pequeña legal que no aplica a los carros.",
+          "Como una advertencia solo si tomas más de lo que dice la etiqueta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A car is heavy machinery. The warning means the drug affects the alertness and coordination that driving depends on.",
+      "explanation_es": "Un carro es maquinaria pesada. La advertencia significa que el medicamento afecta la atención y la coordinación de las que depende el manejo.",
+      "source": "Curriculum 7.2"
+    },
+    {
+      "id": "M07-023",
+      "chapter": "7.3",
+      "en": {
+        "q": "A visitor with an Oklahoma license is arrested for DWI on a Texas highway. Does the Texas implied consent law apply to her?",
+        "options": [
+          "No. Only people who hold a Texas license are covered.",
+          "Yes. Anyone arrested for DWI after driving on a public road in Texas is considered to have consented to testing.",
+          "Only if she has lived in Texas for at least 30 days.",
+          "Only if she is driving a commercial vehicle."
+        ]
+      },
+      "es": {
+        "q": "Una visitante con licencia de Oklahoma es arrestada por DWI en una carretera de Texas. ¿Le aplica la ley de consentimiento implícito de Texas?",
+        "options": [
+          "No. Solo cubre a quienes tienen licencia de Texas.",
+          "Sí. Cualquier persona arrestada por DWI después de manejar en una vía pública de Texas se considera que dio su consentimiento para la prueba.",
+          "Solo si ha vivido en Texas por lo menos 30 días.",
+          "Solo si va manejando un vehículo comercial."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "§724.011 deems consent from anyone arrested for DWI who was operating a motor vehicle in a public place in Texas. Holding a Texas license is not required.",
+      "explanation_es": "El §724.011 considera que dio su consentimiento cualquier persona arrestada por DWI que estaba manejando un vehículo en un lugar público de Texas. No se necesita tener licencia de Texas.",
+      "source": "Tex. Transp. Code §724.011"
+    },
+    {
+      "id": "M07-024",
+      "chapter": "7.3",
+      "en": {
+        "q": "Jordan refuses the breath test after a DWI arrest and is later convicted of DWI anyway. What happens with the refusal suspension?",
+        "options": [
+          "The refusal suspension is canceled once he is convicted.",
+          "The refusal suspension replaces all criminal penalties.",
+          "He still faces the 180-day refusal suspension, which is separate from the criminal penalties.",
+          "Nothing, because refusing is a legal right with no consequence."
+        ]
+      },
+      "es": {
+        "q": "Jordan se niega a la prueba de aliento después de un arresto por DWI y luego lo condenan por DWI de todos modos. ¿Qué pasa con la suspensión por negarse?",
+        "options": [
+          "La suspensión por negarse se cancela una vez que lo condenan.",
+          "La suspensión por negarse reemplaza todas las penas del caso penal.",
+          "Todavía enfrenta la suspensión de 180 días por negarse, que es aparte de las penas del caso penal.",
+          "Nada, porque negarse es un derecho sin consecuencias."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "ALR is a civil, administrative track that runs separately from the criminal case. Refusing adds a penalty; it does not replace one.",
+      "explanation_es": "El ALR es un proceso civil y administrativo que corre aparte del caso penal. Negarse agrega una pena; no reemplaza otra.",
+      "source": "Tex. Transp. Code §§724.035, 724.032; curriculum 7.3"
+    },
+    {
+      "id": "M07-025",
+      "chapter": "7.3",
+      "en": {
+        "q": "A driver who already has a prior alcohol-related enforcement contact refuses a breath test again. How long is the ALR suspension?",
+        "options": [
+          "90 days",
+          "180 days",
+          "2 years",
+          "5 years"
+        ]
+      },
+      "es": {
+        "q": "Un conductor que ya tiene un contacto previo con la ley relacionado con alcohol se niega otra vez a la prueba de aliento. ¿Cuánto dura la suspensión del ALR?",
+        "options": [
+          "90 días",
+          "180 días",
+          "2 años",
+          "5 años"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A first refusal brings 180 days. With a prior alcohol or drug enforcement contact, a refusal brings 2 years.",
+      "explanation_es": "Una primera negativa trae 180 días. Con un contacto previo con la ley por alcohol o drogas, la negativa trae 2 años.",
+      "source": "Tex. Transp. Code §724.035; curriculum 7.3"
+    },
+    {
+      "id": "M07-026",
+      "chapter": "7.3",
+      "en": {
+        "q": "After a driver refuses a breath test, what can officers in Texas still seek in order to obtain evidence?",
+        "options": [
+          "Nothing; a refusal ends the evidence gathering.",
+          "Only a written confession.",
+          "Only a urine sample, and only with the driver's permission.",
+          "A search warrant from a judge for a blood sample."
+        ]
+      },
+      "es": {
+        "q": "Después de que un conductor se niega a la prueba de aliento, ¿qué pueden pedir todavía los oficiales en Texas para obtener evidencia?",
+        "options": [
+          "Nada; negarse termina la búsqueda de evidencia.",
+          "Solo una confesión por escrito.",
+          "Solo una muestra de orina, y solo con el permiso del conductor.",
+          "Una orden de cateo de un juez para tomar una muestra de sangre."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Refusal does not block evidence. Officers can ask a judge for a warrant to draw blood, and the DWI case can proceed on that and other evidence.",
+      "explanation_es": "Negarse no bloquea la evidencia. Los oficiales pueden pedirle a un juez una orden para sacar sangre, y el caso de DWI puede seguir con esa y otra evidencia.",
+      "source": "Tex. Code Crim. Proc. art. 18.01(j); Tex. Transp. Code ch. 724"
+    },
+    {
+      "id": "M07-027",
+      "chapter": "7.3",
+      "en": {
+        "q": "A 17-year-old agrees to a breath test after a stop, and it shows a small but detectable amount of alcohol, below 0.08. What happens to his license administratively?",
+        "options": [
+          "It can be suspended under ALR, because for a minor any detectable amount counts as failing the test.",
+          "Nothing, because he passed the adult 0.08 standard.",
+          "Nothing, because he agreed to take the test.",
+          "He receives a warning and a free safety course instead."
+        ]
+      },
+      "es": {
+        "q": "Un joven de 17 años acepta hacerse la prueba de aliento después de una parada, y muestra una cantidad pequeña pero detectable de alcohol, por debajo de 0.08. ¿Qué pasa con su licencia en el proceso administrativo?",
+        "options": [
+          "La pueden suspender bajo el ALR, porque para un menor cualquier cantidad detectable cuenta como reprobar la prueba.",
+          "Nada, porque pasó el estándar de 0.08 para adultos.",
+          "Nada, porque aceptó hacerse la prueba.",
+          "Le dan una advertencia y un curso de seguridad gratis."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Under Transportation Code ch. 524, a minor with any detectable alcohol faces an administrative suspension (60 days for a first offense), separate from the criminal case.",
+      "explanation_es": "Bajo el Código de Transporte cap. 524, un menor con cualquier cantidad detectable de alcohol enfrenta una suspensión administrativa (60 días la primera vez), aparte del caso penal.",
+      "source": "Tex. Transp. Code §§524.012, 524.022; TX DPS ALR"
+    },
+    {
+      "id": "M07-028",
+      "chapter": "7.3",
+      "en": {
+        "q": "A friend says, \"If they ever stop you, just refuse the test and they have nothing.\" Which response is accurate?",
+        "options": [
+          "He is right; without a test the case is dropped.",
+          "Refusing brings an automatic license suspension, and the DWI case can still go forward on other evidence.",
+          "He is right, but only for drivers under 21.",
+          "Refusing is only a problem if you already have a DWI conviction."
+        ]
+      },
+      "es": {
+        "q": "Un amigo dice: \"Si alguna vez te paran, niégate a la prueba y no tienen nada.\" ¿Qué respuesta es correcta?",
+        "options": [
+          "Tiene razón; sin la prueba se cae el caso.",
+          "Negarte trae una suspensión automática de la licencia, y el caso de DWI puede seguir con otra evidencia.",
+          "Tiene razón, pero solo para conductores menores de 21.",
+          "Negarse solo es un problema si ya tienes una condena por DWI."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Refusal triggers ALR on its own track, and prosecutors can use driving behavior, field sobriety tests, video and a warrant blood draw.",
+      "explanation_es": "Negarse activa el ALR por su propio lado, y la fiscalía puede usar la manera de manejar, las pruebas de sobriedad de campo, el video y una muestra de sangre con orden.",
+      "source": "Tex. Transp. Code §724.035; curriculum 7.3"
+    },
+    {
+      "id": "M07-029",
+      "chapter": "7.3",
+      "en": {
+        "q": "Which statement correctly describes the relationship between an ALR suspension and the criminal DWI case?",
+        "options": [
+          "ALR only starts after a criminal conviction.",
+          "If the criminal case is dismissed, the ALR suspension never happened.",
+          "They are separate; a driver can lose the license through ALR even if the criminal case is later dismissed.",
+          "ALR is decided by the jury in the criminal trial."
+        ]
+      },
+      "es": {
+        "q": "¿Qué afirmación describe correctamente la relación entre una suspensión del ALR y el caso penal de DWI?",
+        "options": [
+          "El ALR solo empieza después de una condena penal.",
+          "Si se desestima el caso penal, es como si la suspensión del ALR nunca hubiera pasado.",
+          "Son procesos separados; un conductor puede perder la licencia por el ALR aunque después se desestime el caso penal.",
+          "El ALR lo decide el jurado en el juicio penal."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "ALR is an administrative action by DPS, decided at an administrative hearing, independent of the criminal court outcome.",
+      "explanation_es": "El ALR es una acción administrativa del DPS, que se decide en una audiencia administrativa, sin depender del resultado del tribunal penal.",
+      "source": "Tex. Transp. Code ch. 524, ch. 724; curriculum 7.3"
+    },
+    {
+      "id": "M07-030",
+      "chapter": "7.4",
+      "en": {
+        "q": "Which pair correctly states the Texas alcohol limits for drivers under 21 and for drivers 21 and older?",
+        "options": [
+          "Under 21: 0.02. 21 and older: 0.08.",
+          "Under 21: 0.05. 21 and older: 0.10.",
+          "Under 21: 0.08. 21 and older: 0.08.",
+          "Under 21: any detectable amount. 21 and older: 0.08."
+        ]
+      },
+      "es": {
+        "q": "¿Qué par indica correctamente los límites de alcohol de Texas para conductores menores de 21 y para conductores de 21 años o más?",
+        "options": [
+          "Menores de 21: 0.02. De 21 o más: 0.08.",
+          "Menores de 21: 0.05. De 21 o más: 0.10.",
+          "Menores de 21: 0.08. De 21 o más: 0.08.",
+          "Menores de 21: cualquier cantidad detectable. De 21 o más: 0.08."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas uses zero tolerance under 21 (Alco. Bev. Code §106.041) and a 0.08 per-se limit for everyone (Penal Code §49.01).",
+      "explanation_es": "Texas usa tolerancia cero para menores de 21 (Código de Bebidas Alcohólicas §106.041) y un límite per se de 0.08 para todos (Código Penal §49.01).",
+      "source": "Tex. Alco. Bev. Code §106.041; Penal Code §49.01"
+    },
+    {
+      "id": "M07-031",
+      "chapter": "7.4",
+      "en": {
+        "q": "Which single question best tells you whether you should drive after taking any substance, legal or not?",
+        "options": [
+          "Does it change how my brain or body works right now?",
+          "Did I buy it legally?",
+          "Do I have a prescription for it?",
+          "Has it been at least 30 minutes?"
+        ]
+      },
+      "es": {
+        "q": "¿Qué pregunta te dice mejor si debes manejar después de tomar cualquier sustancia, legal o no?",
+        "options": [
+          "¿Cambia cómo funcionan mi cerebro o mi cuerpo en este momento?",
+          "¿La compré legalmente?",
+          "¿Tengo receta para ella?",
+          "¿Ya pasaron por lo menos 30 minutos?"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Legality and prescriptions do not decide safety or DWI. If a substance changes how you think or move, you do not drive.",
+      "explanation_es": "Que sea legal o recetado no decide si es seguro ni si es DWI. Si una sustancia cambia cómo piensas o te mueves, no manejas.",
+      "source": "Curriculum 7.2, 7.4"
+    }
+  ]
+}

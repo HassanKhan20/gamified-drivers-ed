@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import hmac
+import logging
 import os
 import secrets
 import sqlite3
@@ -39,11 +40,17 @@ SESSION_COOKIE = "apex_sess"
 SESSION_DAYS = 30
 
 # --- Environment mode ------------------------------------------------------
-# APEX_ENV: "development" (default) or "production". Controls everything that
-# should NEVER ship publicly: debug routes, permissive CORS, no-cache headers,
-# admin-unlock helper, etc. Set explicitly in your production deploy env.
-APEX_ENV = os.environ.get("APEX_ENV", "development").strip().lower()
-IS_PRODUCTION = APEX_ENV == "production"
+# APEX_ENV: "production" (default) or "development". Controls everything that
+# should NEVER ship publicly: debug routes, /docs, permissive CORS, no-cache
+# headers, the simulated payment provider, the admin-unlock helper, etc.
+# FAIL CLOSED: anything other than an explicit APEX_ENV=development (unset,
+# empty, typo, "staging") is production. Local dev and tests set
+# APEX_ENV=development explicitly (see README and backend/tests/conftest.py).
+APEX_ENV = "development" if os.environ.get("APEX_ENV", "").strip().lower() == "development" else "production"
+# Normalise the process env so modules that read os.environ themselves at call
+# time (billing.SimulatedProvider, mailer) reach the same verdict.
+os.environ["APEX_ENV"] = APEX_ENV
+IS_PRODUCTION = APEX_ENV != "development"
 
 # Loud startup warnings for insecure production configs.
 if IS_PRODUCTION:
@@ -64,6 +71,13 @@ if IS_PRODUCTION:
         warnings.warn(
             "APEX_ENV=production but APEX_ALLOWED_ORIGINS is unset — "
             "CORS will reject every real origin. Set it to your prod domain.",
+            RuntimeWarning,
+        )
+    if not os.environ.get("APEX_PUBLIC_URL"):
+        warnings.warn(
+            "APEX_ENV=production but APEX_PUBLIC_URL is unset — password-reset "
+            "and verification links cannot be built, and Google sign-in is off "
+            "unless GOOGLE_REDIRECT_URI is set. Set it to https://your-domain.",
             RuntimeWarning,
         )
 
@@ -96,6 +110,66 @@ app.add_middleware(
     allow_methods=["*"],
     allow_headers=["*"],
 )
+
+
+# ---------- CSRF defence (Origin / Referer check) ----------
+# The session cookie is SameSite=Lax, which already stops most cross-site
+# POSTs. This is the second layer: a state-changing /api request that carries
+# an Origin (or, failing that, a Referer) from another site is refused.
+# Same-origin, APEX_ALLOWED_ORIGINS and APEX_PUBLIC_URL are allowed. A request
+# with neither header (curl, server-to-server, the test client) is allowed:
+# browsers always send Origin on cross-site fetch/form POSTs.
+_CSRF_SAFE_METHODS = {"GET", "HEAD", "OPTIONS", "TRACE"}
+
+
+def _origin_of(url: str) -> Optional[str]:
+    from urllib.parse import urlsplit
+    try:
+        p = urlsplit(url.strip())
+    except ValueError:
+        return None
+    if not p.scheme or not p.netloc:
+        return None
+    return f"{p.scheme.lower()}://{p.netloc.lower()}"
+
+
+def _trusted_origins() -> set[str]:
+    out = {o.lower().rstrip("/") for o in _cors_origins()}
+    pub = os.environ.get("APEX_PUBLIC_URL", "").strip()
+    if pub and _origin_of(pub):
+        out.add(_origin_of(pub))
+    return out
+
+
+def _csrf_origin_ok(request: Request) -> bool:
+    origin = request.headers.get("origin")
+    if origin is None or origin == "":
+        ref = request.headers.get("referer")
+        if not ref:
+            return True  # non-browser client
+        origin = _origin_of(ref)
+        if origin is None:
+            return False
+    if origin == "null":
+        return False  # sandboxed iframe / file:// / privacy-redirect: never trusted
+    o = _origin_of(origin)
+    if o is None:
+        return False
+    # Same origin: compare host[:port] with the Host header the browser sent.
+    host = (request.headers.get("host") or "").lower()
+    if host and o.split("://", 1)[1] == host:
+        return True
+    return o in _trusted_origins()
+
+
+@app.middleware("http")
+async def csrf_origin_guard(request: Request, call_next):
+    if (request.method not in _CSRF_SAFE_METHODS
+            and request.url.path.startswith("/api/")
+            and not _csrf_origin_ok(request)):
+        return JSONResponse(status_code=403, content={"detail": "cross_site_request_blocked"})
+    return await call_next(request)
+
 
 # Security + cache headers. One pass:
 #  - dev: no-cache everywhere (fast iteration)
@@ -153,6 +227,7 @@ async def security_and_cache_headers(request: Request, call_next):
             "media-src  'self' blob: mediastream:; "
             "worker-src 'self' blob:; "
             "connect-src 'self' https://cdn.jsdelivr.net https://storage.googleapis.com; "
+            "frame-src https://www.youtube-nocookie.com; "
             "frame-ancestors 'none'; "
             "base-uri 'self'; "
             "form-action 'self'",
@@ -183,7 +258,8 @@ async def security_and_cache_headers(request: Request, call_next):
         "font-src   'self' https://fonts.gstatic.com data:; "
         "img-src    'self' data:; "
         "connect-src 'self'; "
-        "frame-ancestors 'none'; "
+        "frame-src https://www.youtube-nocookie.com; "
+            "frame-ancestors 'none'; "
         "base-uri 'self'; "
         "form-action 'self'",
     )
@@ -210,14 +286,19 @@ def _client_ip(request: Request) -> str:
             return fwd.split(",")[-1].strip()
     return request.client.host if request.client else "unknown"
 
-def _check_rate_limit(request: Request, route_key: str) -> None:
-    ip = _client_ip(request)
+def _check_rate_limit(request: Optional[Request], route_key: str, *,
+                      limit: int = _RATE_MAX_PER_WINDOW, window: float = _RATE_WINDOW_SEC,
+                      subject: Optional[str] = None) -> None:
+    """Sliding-window limit. Keyed by client IP + route, or by `subject`
+    (e.g. a normalised email) + route when given, for per-account throttles
+    that an attacker can't dodge by rotating IPs."""
+    ip = ("subj:" + subject) if subject is not None else _client_ip(request)
     now = time.time()
     key = (ip, route_key)
     bucket = _rate_limit_buckets.get(key, [])
     # Drop timestamps outside the window
-    bucket = [t for t in bucket if now - t < _RATE_WINDOW_SEC]
-    if len(bucket) >= _RATE_MAX_PER_WINDOW:
+    bucket = [t for t in bucket if now - t < window]
+    if len(bucket) >= limit:
         # Optional: include a Retry-After header on the 429
         raise HTTPException(status_code=429, detail="Too many requests. Slow down.")
     bucket.append(now)
@@ -447,9 +528,53 @@ def init_db() -> None:
         init_lockouts_schema(c)
         from backend.compliance.quiz import init_quiz_schema
         init_quiz_schema(c)
+        from backend.compliance.assessments import init_assessments_schema  # ENGINE
+        init_assessments_schema(c)
         c.execute("CREATE TABLE IF NOT EXISTS practice_xp (user_id INTEGER NOT NULL, activity TEXT NOT NULL, day TEXT NOT NULL, PRIMARY KEY (user_id, activity, day))")
         init_spacedrep_schema(c)
         init_billing_schema(c)
+        from backend.mailer import init_mailer_schema
+        init_mailer_schema(c)
+        from backend.family import init_family_schema
+        from backend.drivelog import init_drivelog_schema
+        init_family_schema(c)
+        init_drivelog_schema(c)   # also migrates legacy btw_drives rows (category 'practice')
+        from backend.contact import init_contact_schema
+        init_contact_schema(c)
+        _init_auth_schema(c)  # AUTH: users auth columns, session-hash migration, auth tables
+        # RECORDS: certificates + completions, then retention LAST (it adds
+        # retain_until to every student-record table and builds the trigger
+        # that blocks deleting a user while records exist; keep it last).
+        from backend.certificates import init_certificates_schema
+        from backend.retention import init_retention_schema
+        init_certificates_schema(c)
+        init_retention_schema(c)
+
+
+def _init_auth_schema(c: sqlite3.Connection) -> None:
+    """AUTH workstream schema. Idempotent."""
+    for ddl in (
+        "ALTER TABLE users ADD COLUMN email_verified_at TEXT",
+        "ALTER TABLE users ADD COLUMN google_sub TEXT",
+        "ALTER TABLE sessions ADD COLUMN created_at TEXT",
+    ):
+        try:
+            c.execute(ddl)
+        except sqlite3.OperationalError:
+            pass
+    c.execute("CREATE UNIQUE INDEX IF NOT EXISTS idx_users_google_sub ON users(google_sub) "
+              "WHERE google_sub IS NOT NULL")
+    # sessions.token now holds SHA-256(token) as 64 hex chars; the raw token
+    # lives only in the browser cookie. Legacy rows stored the raw
+    # token_urlsafe(32) (43 chars): drop them, those users simply sign in again.
+    c.execute("DELETE FROM sessions WHERE length(token) != 64")
+    c.execute("CREATE INDEX IF NOT EXISTS idx_sessions_user ON sessions(user_id)")
+    from backend.legal import init_legal_schema
+    from backend.auth_recovery import init_auth_recovery_schema
+    from backend.auth_google import init_auth_google_schema
+    init_legal_schema(c)
+    init_auth_recovery_schema(c)
+    init_auth_google_schema(c)
 
 
 init_db()
@@ -477,7 +602,25 @@ def _dummy_hash() -> str:
     return _DUMMY_HASH
 
 
+# Accounts without a usable password (Google-only sign-up, anonymised deleted
+# accounts) store a marker starting with "!". verify_password() rejects it
+# without doing any work; callers that must not leak timing (login) run the
+# dummy hash instead — see password_is_usable().
+UNUSABLE_PASSWORD_PREFIX = "!"
+
+
+def unusable_password() -> str:
+    return UNUSABLE_PASSWORD_PREFIX + "unusable$" + secrets.token_hex(16)
+
+
+def password_is_usable(stored: Optional[str]) -> bool:
+    return bool(stored) and not stored.startswith(UNUSABLE_PASSWORD_PREFIX) \
+        and stored.startswith("pbkdf2_sha256$")
+
+
 def verify_password(password: str, stored: str) -> bool:
+    if not password_is_usable(stored):
+        return False
     try:
         scheme, iters_str, salt_hex, hash_hex = stored.split("$")
         if scheme != "pbkdf2_sha256":
@@ -491,11 +634,50 @@ def verify_password(password: str, stored: str) -> bool:
 
 # ---------- Session helpers ----------
 
-def create_session(user_id: int) -> str:
+def hash_session_token(token: str) -> str:
+    """Only SHA-256(token) is stored. A DB leak does not yield usable cookies.
+    (The token is 256 bits of randomness, so a fast hash is the right tool.)"""
+    return hashlib.sha256(token.encode("utf-8")).hexdigest()
+
+
+def create_session(user_id: int, c: Optional[sqlite3.Connection] = None) -> str:
+    """Create a session and return the RAW token (for the cookie only)."""
     token = secrets.token_urlsafe(32)
-    expires = (datetime.utcnow() + timedelta(days=SESSION_DAYS)).isoformat()
+    now = datetime.utcnow()
+    expires = (now + timedelta(days=SESSION_DAYS)).isoformat()
+    args = (hash_session_token(token), user_id, expires, now.isoformat())
+    sql = "INSERT INTO sessions (token, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)"
+    if c is not None:
+        c.execute(sql, args)
+    else:
+        with db() as conn:
+            conn.execute(sql, args)
+    return token
+
+
+def revoke_session(token: Optional[str]) -> None:
+    if token:
+        with db() as c:
+            c.execute("DELETE FROM sessions WHERE token = ?", (hash_session_token(token),))
+
+
+def revoke_all_sessions(c: sqlite3.Connection, user_id: int) -> None:
+    c.execute("DELETE FROM sessions WHERE user_id = ?", (user_id,))
+
+
+def rotate_session(response: Response, user_id: int, old_token: Optional[str] = None,
+                   *, revoke_all: bool = False) -> str:
+    """Issue a fresh session (new cookie) and kill the old one — or every
+    session of the user when `revoke_all`. Call on login, on any privilege
+    change (role/link change) and on password change, so a token captured
+    before the change is worthless afterwards."""
     with db() as c:
-        c.execute("INSERT INTO sessions (token, user_id, expires_at) VALUES (?, ?, ?)", (token, user_id, expires))
+        if revoke_all:
+            revoke_all_sessions(c, user_id)
+        elif old_token:
+            c.execute("DELETE FROM sessions WHERE token = ?", (hash_session_token(old_token),))
+        token = create_session(user_id, c)
+    _set_session_cookie(response, token)
     return token
 
 
@@ -503,13 +685,13 @@ _DUMMY_HASH = None  # set lazily below once hash_password exists
 
 
 def session_user(token: Optional[str]) -> Optional[sqlite3.Row]:
-    if not token:
+    if not token or len(token) > 256:
         return None
     with db() as c:
         row = c.execute(
             "SELECT u.* FROM users u JOIN sessions s ON s.user_id = u.id "
             "WHERE s.token = ? AND s.expires_at > ? AND u.deleted_at IS NULL",
-            (token, datetime.utcnow().isoformat()),
+            (hash_session_token(token), datetime.utcnow().isoformat()),
         ).fetchone()
     return row
 
@@ -588,6 +770,34 @@ class SignupIn(BaseModel):
     role: Optional[str] = Field(default="teen", pattern="^(teen|parent)$")
     language: Optional[str] = Field(default="en", pattern="^(en|es)$")
     date_of_birth: date  # COPPA + TX teen-ed age gate; required on every new account.
+    # Server-recorded legal acceptance (backend/legal.py). Must be true and
+    # name the CURRENT Terms/Privacy version the user was shown.
+    accept_terms: bool = False
+    terms_version: Optional[str] = Field(default=None, max_length=20)
+
+
+def _age_gate(dob: date, role: str) -> None:
+    """COPPA + TX teen-ed age gate, shared by password signup and the Google
+    finish-account step. Raises 422 with a user-facing message."""
+    today = datetime.utcnow().date()
+    if dob > today:
+        raise HTTPException(status_code=422, detail="Date of birth cannot be in the future.")
+    # Exact age in whole years (birthday-aware), not days // 365.
+    age_yrs = today.year - dob.year - ((today.month, today.day) < (dob.month, dob.day))
+    if age_yrs < 13:
+        # Hard-decline. Goodlane does not collect or process data for under-13.
+        raise HTTPException(status_code=422, detail="Goodlane is not available for users under 13.")
+    if age_yrs < 18 and role == "parent":
+        raise HTTPException(
+            status_code=422,
+            detail="Parent accounts are for adults 18 or older. Students should sign up as a student.",
+        )
+    if age_yrs < 14 and role == "teen":
+        raise HTTPException(
+            status_code=422,
+            detail="Texas teen driver education requires you to be at least 14. "
+                   "Please come back on your 14th birthday.",
+        )
 
 
 class PasswordChangeIn(BaseModel):
@@ -596,7 +806,10 @@ class PasswordChangeIn(BaseModel):
 
 
 class AccountDeleteIn(BaseModel):
-    password: str = Field(min_length=1, max_length=128)
+    # Re-authentication: the password, or (accounts with no usable password,
+    # e.g. Google-only) a session under 10 minutes old + the account email.
+    password: Optional[str] = Field(default=None, max_length=128)
+    email: Optional[str] = Field(default=None, max_length=254)
     confirm: str = Field(min_length=1, max_length=20)  # must be the literal "DELETE"
 
 
@@ -677,24 +890,6 @@ class TopicProgressIn(BaseModel):
     drive_done:   Optional[bool] = None
 
 
-class BTWDriveIn(BaseModel):
-    date: str = Field(min_length=8, max_length=10, pattern=r"^\d{4}-\d{2}-\d{2}$")
-    start_time: Optional[str] = Field(default=None, max_length=8, pattern=r"^\d{1,2}:\d{2}(:\d{2})?$")
-    end_time:   Optional[str] = Field(default=None, max_length=8, pattern=r"^\d{1,2}:\d{2}(:\d{2})?$")
-    duration_min: int = Field(ge=1, le=600)
-    miles: float = Field(default=0, ge=0, le=1000)
-    is_night: bool = False
-    weather:   Optional[str] = Field(default=None, max_length=24)
-    road_type: Optional[str] = Field(default=None, max_length=24)
-    gps_start_lat: Optional[float] = Field(default=None, ge=-90,  le=90)
-    gps_start_lng: Optional[float] = Field(default=None, ge=-180, le=180)
-    gps_end_lat:   Optional[float] = Field(default=None, ge=-90,  le=90)
-    gps_end_lng:   Optional[float] = Field(default=None, ge=-180, le=180)
-    parent_name:    Optional[str] = Field(default=None, max_length=80)
-    parent_license: Optional[str] = Field(default=None, max_length=20)
-    notes:          Optional[str] = Field(default=None, max_length=500)
-
-
 # Authoritative car catalog. Frontend mirrors this in cars.js but the server
 # enforces level-based unlock when a user tries to select one.
 CAR_CATALOG = [
@@ -770,31 +965,15 @@ def signup(payload: SignupIn, request: Request, response: Response):
     if pw_err:
         raise HTTPException(status_code=422, detail=pw_err)
 
+    # Server-recorded legal acceptance: must accept the CURRENT versions.
+    from backend import legal as _legal
+    _legal.require_current_acceptance(payload.accept_terms, payload.terms_version)
+
     # COPPA + TX teen-ed age gate. Reject under-13 always (COPPA); reject
-    # under-14 teen-ed signups (TX eligibility floor). Parents have no
-    # age floor on their own account — they may be supervising a teen.
-    today = datetime.utcnow().date()
+    # under-14 teen-ed signups (TX eligibility floor); parents must be 18+.
+    role = payload.role or "teen"   # pattern-restricted to teen|parent: admin can't be self-assigned
     dob = payload.date_of_birth
-    if dob > today:
-        raise HTTPException(status_code=422, detail="Date of birth cannot be in the future.")
-    age_yrs = (today - dob).days // 365
-    if age_yrs < 13:
-        # Hard-decline. Goodlane does not collect or process data for under-13.
-        raise HTTPException(
-            status_code=422,
-            detail="Goodlane is not available for users under 13.",
-        )
-    if age_yrs < 18 and payload.role == "parent":
-        raise HTTPException(
-            status_code=422,
-            detail="Parent accounts are for adults 18 or older. Students should sign up as a student.",
-        )
-    if age_yrs < 14 and (payload.role or "teen") == "teen":
-        raise HTTPException(
-            status_code=422,
-            detail="Texas teen driver education requires you to be at least 14. "
-                   "Please come back on your 14th birthday.",
-        )
+    _age_gate(dob, role)
 
     # Normalize email (case-insensitive lookups)
     email = payload.email.lower().strip()
@@ -806,49 +985,55 @@ def signup(payload: SignupIn, request: Request, response: Response):
         cur = c.execute(
             "INSERT INTO users (email, password_hash, name, role, language, date_of_birth) "
             "VALUES (?, ?, ?, ?, ?, ?)",
-            (email, hash_password(payload.password), payload.name,
-             payload.role or "teen", payload.language or "en", dob.isoformat()),
+            (email, hash_password(payload.password), (payload.name or "").strip() or None,
+             role, payload.language or "en", dob.isoformat()),
         )
         user_id = cur.lastrowid
         c.execute("INSERT INTO progress (user_id) VALUES (?)", (user_id,))
+        _legal.record_acceptance(c, user_id, request, source="signup")
         user = c.execute("SELECT * FROM users WHERE id = ?", (user_id,)).fetchone()
-        try:
-            from backend.compliance.audit import log_event
-            log_event(c, user_id, "auth_signup", None, {"ip": _client_ip(request)})
-        except Exception:
-            pass
-    token = create_session(user["id"])
+        from backend.compliance.audit import log_event
+        log_event(c, user_id, "auth_signup", None, {"ip": _client_ip(request), "method": "password"})
+        token = create_session(user_id, c)
     _set_session_cookie(response, token)
+    # Verification email. Failure to send never blocks signup: /api/me reports
+    # emailVerified=false and Settings offers "resend".
+    from backend import auth_recovery as _recovery
+    _recovery.send_verification_email(user_id, request)
     return {"user": serialize_user(user), "progress": serialize_progress(user["id"])}
 
 
 @app.post("/api/login")
-def login(payload: LoginIn, request: Request, response: Response):
+def login(payload: LoginIn, request: Request, response: Response,
+          apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE)):
     _check_rate_limit(request, "login")
-    _cleanup_expired_sessions()
     email = payload.email.lower().strip()
+    # Per-account throttle too, so rotating IPs doesn't buy unlimited guesses.
+    _check_rate_limit(None, "login_acct", limit=10, window=300.0, subject=email)
+    _cleanup_expired_sessions()
     with db() as c:
         user = c.execute("SELECT * FROM users WHERE LOWER(email) = ?", (email,)).fetchone()
-    if not user:
-        verify_password(payload.password, _dummy_hash())  # equalize timing
-    if not user or user["deleted_at"] or not verify_password(payload.password, user["password_hash"]):
+    usable = bool(user) and not user["deleted_at"] and password_is_usable(user["password_hash"])
+    if not usable:
+        # Unknown email, deleted account or Google-only account: do the same
+        # PBKDF2 work so response time doesn't reveal which.
+        verify_password(payload.password, _dummy_hash())
+    if not usable or not verify_password(payload.password, user["password_hash"]):
         # Same message regardless of which field is wrong (no account enumeration).
         if user:
             try:
                 from backend.compliance.audit import log_event
                 with db() as c:
                     log_event(c, user["id"], "auth_login_fail", None, {"ip": _client_ip(request)})
-            except Exception:
-                pass
+            except Exception:  # never block sign-in/out on audit, but don't hide it
+                logging.getLogger("goodlane.audit").exception("audit log_event failed: %s", "auth_login_fail")
         raise HTTPException(status_code=401, detail="Invalid email or password")
-    token = create_session(user["id"])
-    _set_session_cookie(response, token)
-    try:
-        from backend.compliance.audit import log_event
-        with db() as c:
-            log_event(c, user["id"], "auth_login_ok", None, {"ip": _client_ip(request)})
-    except Exception:
-        pass
+    # Rotate: whatever session cookie the browser held before (possibly planted
+    # by an attacker — session fixation) is dropped and a fresh one issued.
+    rotate_session(response, user["id"], apex_sess)
+    from backend.compliance.audit import log_event
+    with db() as c:
+        log_event(c, user["id"], "auth_login_ok", None, {"ip": _client_ip(request), "method": "password"})
     return {"user": serialize_user(user), "progress": serialize_progress(user["id"])}
 
 
@@ -884,9 +1069,13 @@ def change_password(payload: PasswordChangeIn, request: Request, response: Respo
                     apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE),
                     user: sqlite3.Row = Depends(require_user)):
     """Change password. Verifies the current password, enforces strength rules,
-    and invalidates every OTHER session for this user (current session keeps
-    living). Defends against a stolen-cookie attacker who can't change pw."""
+    revokes EVERY session of this user and issues this browser a fresh one
+    (rotation). Defends against a stolen-cookie attacker who can't change pw.
+    Accounts without a password (Google-only) set one via the reset email."""
     _check_rate_limit(request, "password_change")
+    _check_rate_limit(None, "password_change_acct", limit=10, window=600.0, subject=str(user["id"]))
+    if not password_is_usable(user["password_hash"]):
+        raise HTTPException(status_code=409, detail="no_password_set")
     if not verify_password(payload.current_password, user["password_hash"]):
         raise HTTPException(status_code=401, detail="Current password is incorrect.")
     pw_err = _password_check(payload.new_password)
@@ -897,13 +1086,9 @@ def change_password(payload: PasswordChangeIn, request: Request, response: Respo
     new_hash = hash_password(payload.new_password)
     with db() as c:
         c.execute("UPDATE users SET password_hash = ? WHERE id = ?", (new_hash, user["id"]))
-        # Invalidate every session except the one making this request.
-        c.execute("DELETE FROM sessions WHERE user_id = ? AND token != ?", (user["id"], apex_sess or ""))
-        try:
-            from backend.compliance.audit import log_event
-            log_event(c, user["id"], "auth_password_changed", None, {"ip": _client_ip(request)})
-        except Exception:
-            pass
+        from backend.compliance.audit import log_event
+        log_event(c, user["id"], "auth_password_changed", None, {"ip": _client_ip(request)})
+    rotate_session(response, user["id"], apex_sess, revoke_all=True)
     return {"ok": True}
 
 
@@ -917,8 +1102,8 @@ def signout_all(request: Request, response: Response,
         try:
             from backend.compliance.audit import log_event
             log_event(c, user["id"], "auth_signout_all", None, {"ip": _client_ip(request)})
-        except Exception:
-            pass
+        except Exception:  # never block sign-in/out on audit, but don't hide it
+            logging.getLogger("goodlane.audit").exception("audit log_event failed: %s", "auth_signout_all")
     response.delete_cookie(SESSION_COOKIE, samesite="lax", secure=SECURE_COOKIE, httponly=True)
     return {"ok": True}
 
@@ -945,56 +1130,59 @@ def export_my_data(user: sqlite3.Row = Depends(require_user)):
             "shorts_watched":    rows("SELECT short_id, completed_at FROM shorts_watched WHERE user_id = ?", uid),
             "audit_events":      rows("SELECT event_type, lesson_id, payload_json, occurred_at FROM audit_events WHERE user_id = ?", uid),
         }
-        try:
-            from backend.compliance.audit import log_event
-            log_event(c, uid, "data_exported")
-        except Exception:
-            pass
+        # RECORDS: the student's own graded, identity, lockout, attendance and
+        # certificate records (identity answers excluded).
+        from backend.records import self_export_extras
+        data.update(self_export_extras(c, uid))
+        # A release of records is logged; if the log write fails, no release.
+        from backend.compliance.audit import log_event
+        log_event(c, uid, "data_exported")
     return JSONResponse(
-        content=data,
+        content=_stdlib_json.loads(_stdlib_json.dumps(data, default=str)),
         headers={"Content-Disposition": f'attachment; filename="goodlane-data-{uid}.json"'},
     )
 
 
 @app.post("/api/me/delete")
 def delete_my_account(payload: AccountDeleteIn, request: Request, response: Response,
+                      apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE),
                       user: sqlite3.Row = Depends(require_user)):
-    """Hard-delete the account. Requires the current password + the literal
-    string "DELETE" as a typo-guard. Cascades remove dependent rows. There is
-    no recovery from this — for TDLR-record retention, the audit trail keeps
-    a single "account_deleted" row in audit_events.log keyed by the gone uid."""
+    """Close the account (16 TAC §84.81: records are kept 3 years from the
+    last transaction, so nothing is hard-deleted). Requires the current
+    password + the literal "DELETE" as a typo-guard. backend/retention.py
+    close_account(): ends access and signs out everywhere; keeps every record
+    §84.81 / §84.501(e) requires, with the legal name sealed (not anonymised);
+    erases data no rule requires (games, XP, settings, sim drives); schedules
+    the full purge for last transaction + 3 years + 1 day. The closure is
+    audit-logged and is not done if the log write fails."""
     if payload.confirm.strip().upper() != "DELETE":
         raise HTTPException(status_code=422, detail='Type DELETE to confirm.')
-    if not verify_password(payload.password, user["password_hash"]):
-        raise HTTPException(status_code=401, detail="Incorrect password.")
-    uid = user["id"]
+    if password_is_usable(user["password_hash"]):
+        if not verify_password(payload.password or "", user["password_hash"]):
+            raise HTTPException(status_code=401, detail="Incorrect password.")
+    else:
+        # No password to check (Google-only): a fresh sign-in (< 10 min) plus
+        # typing the account email stands in for it.
+        with db() as c:
+            sess = c.execute("SELECT created_at FROM sessions WHERE token = ?",
+                             (hash_session_token(apex_sess or ""),)).fetchone()
+        fresh = bool(sess and sess["created_at"]) and \
+            datetime.fromisoformat(sess["created_at"]) > datetime.utcnow() - timedelta(minutes=10)
+        if not fresh:
+            raise HTTPException(status_code=401, detail={"error": "reauth_required",
+                                                         "hint": "Sign in again, then delete within 10 minutes."})
+        if (payload.email or "").strip().lower() != (user["email"] or "").strip().lower():
+            raise HTTPException(status_code=422, detail={"error": "email_mismatch"})
+    from backend.retention import close_account
     with db() as c:
-        try:
-            from backend.compliance.audit import log_event
-            log_event(c, uid, "account_deleted", None, {"ip": _client_ip(request)})
-        except Exception:
-            pass
-        # Anonymize instead of DELETE. A hard delete would cascade away
-        # chapter_seconds, identity_challenges, completed_lessons and the
-        # audit_events rows (breaking the hash chain for every student), all of
-        # which TDLR requires us to retain for 3 years (16 TAC §84.81). The
-        # login identity, password and sessions go now; course records are
-        # purged by the retention job once retain_until passes.
-        c.execute(
-            "UPDATE users SET email = ?, name = NULL, password_hash = '!', "
-            "deleted_at = ? WHERE id = ?",
-            (f"deleted+{uid}@deleted.invalid", datetime.utcnow().isoformat(), uid),
-        )
-        c.execute("DELETE FROM sessions WHERE user_id = ?", (uid,))
+        result = close_account(c, user["id"], _client_ip(request))
     response.delete_cookie(SESSION_COOKIE, samesite="lax", secure=SECURE_COOKIE, httponly=True)
-    return {"ok": True}
+    return {"ok": True, "purge_after": result["purge_after"]}
 
 
 @app.post("/api/logout")
 def logout(response: Response, apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE)):
-    if apex_sess:
-        with db() as c:
-            c.execute("DELETE FROM sessions WHERE token = ?", (apex_sess,))
+    revoke_session(apex_sess)
     # Match the original cookie attributes when deleting so Set-Cookie actually clears it.
     response.delete_cookie(SESSION_COOKIE, samesite="lax", secure=SECURE_COOKIE, httponly=True)
     return {"ok": True}
@@ -1003,14 +1191,24 @@ def logout(response: Response, apex_sess: Optional[str] = Cookie(default=None, a
 @app.get("/api/me")
 def me(user: sqlite3.Row = Depends(require_user)):
     import backend.billing as _billing
+    from backend import legal as _legal
     with db() as c:
         skus = _billing.active_skus(c, user["id"])
         tracks = sorted(_billing.allowed_tracks(c, user["id"]))
+        needs_legal = _legal.needs_acceptance(c, user["id"])
+    # Never include password_hash, google_sub, session or reset tokens here.
     return {
         "user": serialize_user(user),
         "progress": serialize_progress(user["id"]),
         "entitlements": skus,
         "allowedTracks": tracks,
+        "emailVerified": bool(user["email_verified_at"]),
+        "needsLegalAcceptance": needs_legal,
+        "legalVersions": {"terms": _legal.TERMS_VERSION, "privacy": _legal.PRIVACY_VERSION},
+        "auth": {
+            "hasPassword": password_is_usable(user["password_hash"]),
+            "googleLinked": bool(user["google_sub"]),
+        },
     }
 
 
@@ -1025,7 +1223,7 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
     # Only real chapters can be completed, only in course order, and the
     # minutes/XP recorded are derived on the server — the client's `minutes`
     # and `xp` fields are ignored (kept in the schema for old clients).
-    from backend.compliance.timer import is_unlocked
+    from backend.compliance.timer import unlock_state
     floor_min = _CURRICULUM_MINUTES.get(payload.lesson_id)
     if floor_min is None:
         raise HTTPException(status_code=422, detail={"error": "unknown_chapter"})
@@ -1034,13 +1232,15 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
             "SELECT seconds FROM chapter_seconds WHERE user_id = ? AND chapter_id = ?",
             (user["id"], payload.lesson_id),
         ).fetchone()
-        unlocked = is_unlocked(c, user["id"], payload.lesson_id)
+        # Order, module-assessment gate, course failure (ENGINE: timer.unlock_state).
+        lock = unlock_state(c, user["id"], payload.lesson_id)
         already = c.execute(
             "SELECT 1 FROM completed_lessons WHERE user_id = ? AND lesson_id = ?",
             (user["id"], payload.lesson_id),
         ).fetchone() is not None
-    if not unlocked:
-        raise HTTPException(status_code=409, detail={"error": "chapter_locked"})
+    if not lock["unlocked"]:
+        raise HTTPException(status_code=409, detail={
+            "error": "chapter_locked", "reason": lock["reason"], "module": lock["module"]})
     # Identity (16 TAC §84.501(c)): no completing while a check is unanswered,
     # and a module's last chapter can't be completed until the student has
     # answered at least one personal-validation question in that module.
@@ -1086,12 +1286,12 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
             "ON CONFLICT(user_id, chapter_id) DO UPDATE SET minutes = excluded.minutes",
             (user["id"], payload.lesson_id, minutes),
         )
-        try:
-            from backend.compliance.audit import log_event
-            log_event(c, user["id"], "chapter_completed", payload.lesson_id,
-                      {"credited_seconds": have_seconds, "floor_seconds": floor_min * 60})
-        except Exception:
-            pass
+        # Not wrapped in try/except: a chapter completion without its audit
+        # record must not be saved (16 TAC §84.501(e)). A failure here rolls
+        # back the whole completion.
+        from backend.compliance.audit import log_event
+        log_event(c, user["id"], "chapter_completed", payload.lesson_id,
+                  {"credited_seconds": have_seconds, "floor_seconds": floor_min * 60})
         # XP + level + streak
         prev = c.execute("SELECT xp, level, streak, last_active_date FROM progress WHERE user_id = ?", (user["id"],)).fetchone()
         new_xp = prev["xp"] + CHAPTER_XP
@@ -1245,101 +1445,7 @@ def log_drive(payload: DriveIn, user: sqlite3.Row = Depends(require_teen)):
     return {"ok": True, "xp_awarded": xp_award, "progress": serialize_progress(user["id"])}
 
 
-# ---------- Behind-the-wheel drive log (TX DE-964 / DE-964E) ----------
-
-@app.post("/api/btw_drives")
-def add_btw_drive(payload: BTWDriveIn, user: sqlite3.Row = Depends(require_parent)):
-    gps_verified = 1 if (payload.gps_start_lat is not None and payload.gps_end_lat is not None) else 0
-    with db() as c:
-        cur = c.execute(
-            "INSERT INTO btw_drives (user_id, date, start_time, end_time, duration_min, miles, is_night, weather, road_type, "
-            "gps_start_lat, gps_start_lng, gps_end_lat, gps_end_lng, gps_verified, parent_name, parent_license, notes) "
-            "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)",
-            (user["id"], payload.date, payload.start_time, payload.end_time,
-             payload.duration_min, payload.miles, 1 if payload.is_night else 0,
-             payload.weather, payload.road_type,
-             payload.gps_start_lat, payload.gps_start_lng,
-             payload.gps_end_lat, payload.gps_end_lng,
-             gps_verified, payload.parent_name, payload.parent_license, payload.notes),
-        )
-    return {"ok": True, "id": cur.lastrowid, "gps_verified": bool(gps_verified)}
-
-
-def _btw_summary(user_id: int) -> dict[str, Any]:
-    with db() as c:
-        rows = c.execute(
-            "SELECT * FROM btw_drives WHERE user_id = ? ORDER BY date DESC, id DESC", (user_id,)
-        ).fetchall()
-    drives = [dict(r) for r in rows]
-    total_min = sum(d["duration_min"] or 0 for d in drives)
-    night_min = sum(d["duration_min"] or 0 for d in drives if d["is_night"])
-    miles = sum(d["miles"] or 0 for d in drives)
-    return {
-        "drives": drives,
-        "total_min": total_min,
-        "total_hours": round(total_min / 60.0, 2),
-        "night_min": night_min,
-        "night_hours": round(night_min / 60.0, 2),
-        "miles": round(miles, 1),
-        # TX DE-964 requirement: 30 hours BTW total + 10 night
-        "required_hours": 30,
-        "required_night_hours": 10,
-        "verified_count": sum(1 for d in drives if d["gps_verified"]),
-    }
-
-
-@app.get("/api/btw_drives")
-def list_btw_drives(user: sqlite3.Row = Depends(require_user)):
-    return _btw_summary(user["id"])
-
-
-@app.delete("/api/btw_drives/{drive_id}")
-def delete_btw_drive(drive_id: int, user: sqlite3.Row = Depends(require_user)):
-    with db() as c:
-        c.execute("DELETE FROM btw_drives WHERE id = ? AND user_id = ?", (drive_id, user["id"]))
-    return {"ok": True}
-
-
-@app.get("/api/btw_drives/export")
-def export_btw_csv(user: sqlite3.Row = Depends(require_user)):
-    """CSV in TX DE-964 / DE-964E-compatible columns. Parent prints, signs, hands to DPS."""
-    summary = _btw_summary(user["id"])
-    user_name = user["name"] or user["email"].split("@")[0]
-    lines = [
-        f"# TX TDLR Behind-the-Wheel Drive Log · DE-964 export",
-        f"# Student,{user_name}",
-        f"# Generated,{datetime.utcnow().isoformat()}",
-        f"# Total hours,{summary['total_hours']} of {summary['required_hours']} required",
-        f"# Night hours,{summary['night_hours']} of {summary['required_night_hours']} required",
-        f"# GPS-verified entries,{summary['verified_count']} of {len(summary['drives'])}",
-        "",
-        "Date,Start,End,Duration (min),Miles,Day/Night,Weather,Road type,GPS verified,Parent name,Parent license,Notes",
-    ]
-    for d in summary["drives"]:
-        # CSV-escape any commas / quotes in user-entered fields
-        def esc(v):
-            if v is None: return ""
-            s = str(v)
-            if any(c in s for c in [',', '"', '\n']):
-                s = '"' + s.replace('"', '""') + '"'
-            return s
-        lines.append(",".join([
-            esc(d["date"]),
-            esc(d["start_time"]),
-            esc(d["end_time"]),
-            str(d["duration_min"] or 0),
-            f"{d['miles'] or 0:.1f}",
-            "Night" if d["is_night"] else "Day",
-            esc(d["weather"]),
-            esc(d["road_type"]),
-            "Yes" if d["gps_verified"] else "No",
-            esc(d["parent_name"]),
-            esc(d["parent_license"]),
-            esc(d["notes"]),
-        ]))
-    csv = "\n".join(lines) + "\n"
-    headers = {"Content-Disposition": f"attachment; filename=\"apex-de964-{user_name}.csv\""}
-    return Response(content=csv, media_type="text/csv", headers=headers)
+# Behind-the-wheel / in-car log: moved to backend/drivelog.py (/api/drivelog).
 
 
 # ---------- Shorts ----------
@@ -1668,11 +1774,18 @@ compliance_timer.bind_routes(require_user, db, require_student=require_teen)
 from backend.compliance import quiz as compliance_quiz
 compliance_quiz.bind_routes(require_teen, db, compliance_timer.is_unlocked)
 app.include_router(compliance_quiz.router)
+from backend.compliance import assessments as compliance_assessments  # ENGINE: graded tests
+compliance_assessments.bind_routes(require_teen, require_admin, db)
+app.include_router(compliance_assessments.router); app.include_router(compliance_assessments.admin_router)
 compliance_identity.bind_routes(require_user, db)
 compliance_multimedia.bind_routes(require_user, db)
 compliance_lockouts.bind_routes(require_user, require_admin, db)
 compliance_spacedrep.bind_routes(require_user, db)
 billing.bind_routes(require_user, db)
+import backend.family as family
+import backend.drivelog as drivelog
+family.bind_routes(require_user, require_admin, db, _client_ip)
+drivelog.bind_routes(require_user, db)
 app.include_router(compliance_timer.router)
 app.include_router(compliance_identity.router)
 app.include_router(compliance_multimedia.router)
@@ -1680,11 +1793,24 @@ app.include_router(compliance_lockouts.router)
 app.include_router(compliance_lockouts.admin_router)
 app.include_router(compliance_spacedrep.router)
 app.include_router(billing.router)
+app.include_router(family.router)
+app.include_router(drivelog.router)
+from backend.provider_info import router as provider_router
+app.include_router(provider_router)
+from backend.contact import router as contact_router
+app.include_router(contact_router)
+from backend import legal as _legal_mod, auth_recovery as _auth_recovery, auth_google as _auth_google
+app.include_router(_legal_mod.router); app.include_router(_auth_recovery.router); app.include_router(_auth_google.router)
+# RECORDS: certificates (DEE-964 + Versa), student file, retention purge.
+from backend import certificates as _certificates, records as _records, retention as _retention
+app.include_router(_certificates.build_router(require_user, require_admin, db, _client_ip))
+app.include_router(_records.build_router(require_admin, db))
+app.include_router(_retention.build_router(require_admin, db)); _retention.install(app, db)
 
 # Debug / test-only routers — never expose in production. They accept authed
 # writes that would let a normal user manufacture audit events, force-close
 # lockouts, or grade fake multimedia clip answers.
-if not IS_PRODUCTION:
+if APEX_ENV == "development":  # only an explicit APEX_ENV=development
     compliance_multimedia.bind_debug_routes(require_user, db)
     compliance_lockouts.bind_debug_routes(require_user, db)
     app.include_router(compliance_multimedia.debug_router)
@@ -1719,13 +1845,15 @@ from starlette.responses import RedirectResponse, Response as _RawResponse
 
 _OUTLINE_PATH = Path(__file__).resolve().parent / "compliance" / "curriculum_outline.js"
 _SIGNED_IN_PAGES = {
+    "/enroll.html", "/contract.html",
     "/dashboard.html", "/settings.html", "/checkout.html", "/identity-setup.html",
     "/lesson.html", "/read.html", "/topic.html", "/drive.html", "/hazard.html",
     "/garage.html", "/roadmap.html", "/dmv-test.html", "/game-signs.html",
     "/game-rightofway.html", "/shorts.html", "/practice.html", "/parent.html",
-    "/parent_learn.html", "/lockout.html", "/beta.html",
+    "/parent_learn.html", "/lockout.html", "/beta.html", "/certificate.html",
+    "/assessment.html",
 }
-_ADMIN_PAGES = {"/admin-lockouts.html"}
+_ADMIN_PAGES = {"/admin-lockouts.html", "/admin-student.html", "/admin-certificates.html"}
 # Not sellable yet ("Coming soon") or dev-only: admins only.
 _UNRELEASED = {
     "/adult_learn.html", "/defensive_learn.html", "/preview-loop.html",

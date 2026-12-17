@@ -1,0 +1,1177 @@
+{
+  "module": 11,
+  "title_en": "Texas Civic Responsibilities",
+  "title_es": "Responsabilidades cívicas en Texas",
+  "questions": [
+    {
+      "id": "M11-001",
+      "chapter": "11.1",
+      "en": {
+        "q": "Besides calling 1-888-373-7888, how else can you reach the National Human Trafficking Hotline?",
+        "options": [
+          "Text 911 with the word \"HOTLINE.\"",
+          "Email DPS from the driver license website.",
+          "Dial 311 from any phone.",
+          "Text 233733."
+        ]
+      },
+      "es": {
+        "q": "Además de llamar al 1-888-373-7888, ¿de qué otra forma puedes comunicarte con la Línea Nacional contra la Trata de Personas?",
+        "options": [
+          "Enviando un texto al 911 con la palabra \"HOTLINE\".",
+          "Mandando un correo al DPS desde la página de licencias.",
+          "Marcando 311 desde cualquier teléfono.",
+          "Enviando un texto al 233733."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The hotline accepts calls at 1-888-373-7888 and texts to 233733. If someone is in immediate danger, call 911.",
+      "explanation_es": "La línea recibe llamadas al 1-888-373-7888 y textos al 233733. Si alguien está en peligro inmediato, llama al 911.",
+      "source": "National Human Trafficking Hotline; curriculum 11.1"
+    },
+    {
+      "id": "M11-002",
+      "chapter": "11.1",
+      "en": {
+        "q": "At a rest area, you see a person being forced into a van against her will right now. Whom should you call?",
+        "options": [
+          "911, because someone is in immediate danger.",
+          "The trafficking hotline next week.",
+          "Your insurance company.",
+          "No one; follow the van yourself instead."
+        ]
+      },
+      "es": {
+        "q": "En un área de descanso, ves que están metiendo a una persona a la fuerza en una camioneta en este momento. ¿A quién debes llamar?",
+        "options": [
+          "Al 911, porque alguien está en peligro inmediato.",
+          "A la línea contra la trata la próxima semana.",
+          "A tu aseguradora.",
+          "A nadie; mejor sigue tú a la camioneta."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Immediate danger calls for 911. The hotline is for tips and suspected situations that are not emergencies in progress.",
+      "explanation_es": "El peligro inmediato requiere el 911. La línea es para reportes y situaciones sospechosas que no son emergencias en curso.",
+      "source": "Curriculum 11.1"
+    },
+    {
+      "id": "M11-003",
+      "chapter": "11.1",
+      "en": {
+        "q": "You notice several trafficking warning signs at a motel by the highway, but you are not sure it is trafficking. Should you still report it?",
+        "options": [
+          "No. Only report when you have proof.",
+          "Yes. You do not need to be sure; trained investigators decide, and the goal is to get any victim help and safety.",
+          "No. Reporting could get the victim arrested as a criminal.",
+          "Only if you personally saw a crime being committed."
+        ]
+      },
+      "es": {
+        "q": "Notas varias señales de alerta de trata en un motel junto a la carretera, pero no estás seguro de que sea trata. ¿Debes reportarlo de todos modos?",
+        "options": [
+          "No. Solo reporta cuando tengas pruebas.",
+          "Sí. No necesitas estar seguro; los investigadores capacitados deciden, y la meta es que cualquier víctima reciba ayuda y quede a salvo.",
+          "No. Reportar podría hacer que arresten a la víctima como si fuera criminal.",
+          "Solo si tú viste personalmente que se cometía un delito."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A pattern of indicators is enough to call the hotline (1-888-373-7888) or use iWatchTexas. Victims are not criminals; reports are meant to get them help.",
+      "explanation_es": "Un patrón de señales basta para llamar a la línea (1-888-373-7888) o usar iWatchTexas. Las víctimas no son criminales; los reportes buscan conseguirles ayuda.",
+      "source": "Curriculum 11.1; National Human Trafficking Hotline; TX DPS iWatchTexas"
+    },
+    {
+      "id": "M11-004",
+      "chapter": "11.1",
+      "en": {
+        "q": "If you suspect trafficking at a gas station, which details are most useful to report?",
+        "options": [
+          "Your guess about the people's immigration status.",
+          "Photos you took up close of the people's faces.",
+          "Only the name of the gas station chain.",
+          "License plate, vehicle make, model and color, direction of travel, descriptions of the people, and the time and place."
+        ]
+      },
+      "es": {
+        "q": "Si sospechas de trata de personas en una gasolinera, ¿qué detalles son los más útiles para reportar?",
+        "options": [
+          "Lo que tú creas sobre el estatus migratorio de las personas.",
+          "Fotos que tomaste de cerca de las caras de las personas.",
+          "Solo el nombre de la cadena de gasolineras.",
+          "La placa, la marca, el modelo y el color del vehículo, hacia dónde iba, cómo eran las personas, y la hora y el lugar."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Specific, observable details help investigators act. Getting close to take photos can put you and the victim at risk.",
+      "explanation_es": "Los detalles concretos que puedes observar ayudan a los investigadores a actuar. Acercarte a tomar fotos puede ponerte en riesgo a ti y a la víctima.",
+      "source": "Curriculum 11.1"
+    },
+    {
+      "id": "M11-005",
+      "chapter": "11.1",
+      "en": {
+        "q": "Why should a driver not confront a suspected trafficker or try to rescue the victim?",
+        "options": [
+          "It can put both you and the victim in danger; trained investigators should handle it.",
+          "Because reporting is illegal for anyone under 21.",
+          "Because trafficking is a civil matter, not a crime.",
+          "Because the victim will always deny it."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué un conductor no debe enfrentar a alguien que sospecha que es tratante ni intentar rescatar a la víctima?",
+        "options": [
+          "Puede ponerte en peligro a ti y a la víctima; los investigadores capacitados deben encargarse.",
+          "Porque reportar es ilegal para menores de 21.",
+          "Porque la trata es un asunto civil, no un delito.",
+          "Porque la víctima siempre lo va a negar."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Your role is to observe and report. Confrontation can trigger violence or cause the trafficker to move the victim.",
+      "explanation_es": "Tu papel es observar y reportar. Enfrentarlos puede provocar violencia o hacer que el tratante se lleve a la víctima.",
+      "source": "Curriculum 11.1"
+    },
+    {
+      "id": "M11-006",
+      "chapter": "11.1",
+      "en": {
+        "q": "Why are drivers in a good position to notice human trafficking?",
+        "options": [
+          "Traffickers often move people by road, through gas stations, truck stops and rest areas.",
+          "Because only drivers can legally report it.",
+          "Because all trafficking happens inside cars.",
+          "Because police only accept reports from licensed drivers."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué los conductores están en buena posición para notar la trata de personas?",
+        "options": [
+          "Porque los tratantes muchas veces mueven a las personas por carretera, pasando por gasolineras, paradas de camiones y áreas de descanso.",
+          "Porque solo los conductores pueden reportarla legalmente.",
+          "Porque toda la trata pasa dentro de carros.",
+          "Porque la policía solo acepta reportes de conductores con licencia."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Highways connect trafficking routes, and drivers stop at the same places where victims are moved.",
+      "explanation_es": "Las carreteras conectan las rutas de la trata, y los conductores paran en los mismos lugares por donde mueven a las víctimas.",
+      "source": "Curriculum 11.1"
+    },
+    {
+      "id": "M11-007",
+      "chapter": "11.1",
+      "en": {
+        "q": "A coworker tells you her \"uncle\" holds her passport and that she owes him a debt she can never seem to pay off. What is a helpful response?",
+        "options": [
+          "Tell her that is normal for family.",
+          "Recognize it as a possible trafficking sign and share the hotline number, or call it yourself.",
+          "Confront the uncle at his home.",
+          "Post about it on social media with her name."
+        ]
+      },
+      "es": {
+        "q": "Una compañera de trabajo te cuenta que su \"tío\" le guarda el pasaporte y que le debe una deuda que nunca parece terminar de pagar. ¿Qué respuesta ayuda?",
+        "options": [
+          "Decirle que eso es normal en la familia.",
+          "Reconocerlo como una posible señal de trata y darle el número de la línea, o llamar tú.",
+          "Ir a enfrentar al tío a su casa.",
+          "Publicarlo en redes sociales con su nombre."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Holding someone's documents and debt bondage are common trafficking indicators. The hotline can advise without putting her at risk.",
+      "explanation_es": "Guardarle los documentos a alguien y la servidumbre por deudas son señales comunes de trata. La línea puede orientar sin ponerla en riesgo.",
+      "source": "Curriculum 11.1; National Human Trafficking Hotline indicators"
+    },
+    {
+      "id": "M11-008",
+      "chapter": "11.2",
+      "en": {
+        "q": "A first-time street racer is found to have an open container of alcohol in the car at the time of the race. What level of offense is it?",
+        "options": [
+          "Class C misdemeanor",
+          "Class B misdemeanor",
+          "Class A misdemeanor",
+          "First-degree felony"
+        ]
+      },
+      "es": {
+        "q": "A alguien que corre carreras por primera vez le encuentran un envase abierto de alcohol en el carro al momento de la carrera. ¿Qué nivel de delito es?",
+        "options": [
+          "Delito menor Clase C",
+          "Delito menor Clase B",
+          "Delito menor Clase A",
+          "Delito grave de primer grado"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Racing is a Class B misdemeanor, raised to Class A with a prior conviction, intoxication or an open container.",
+      "explanation_es": "Correr carreras es un delito menor Clase B, que sube a Clase A con una condena previa, intoxicación o un envase abierto.",
+      "source": "Tex. Transp. Code §545.420(d)–(e)"
+    },
+    {
+      "id": "M11-009",
+      "chapter": "11.2",
+      "en": {
+        "q": "Friends invite you to watch a street takeover where drivers do donuts in a blocked intersection. What is the risk of going just to watch?",
+        "options": [
+          "None; watching is always legal.",
+          "Only the drivers can ever be charged or hurt.",
+          "The only risk is a parking ticket.",
+          "You could face charges, because the law covers anyone who participates in any manner, and spectators are often the people hurt."
+        ]
+      },
+      "es": {
+        "q": "Unos amigos te invitan a ver una toma de calle (street takeover) donde los conductores hacen donas en una intersección bloqueada. ¿Cuál es el riesgo de ir solo a ver?",
+        "options": [
+          "Ninguno; ver siempre es legal.",
+          "Solo a los conductores los pueden acusar o lastimar.",
+          "El único riesgo es una multa de estacionamiento.",
+          "Podrías enfrentar cargos, porque la ley cubre a cualquiera que participe de cualquier manera, y muchas veces los heridos son los espectadores."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "§545.420 makes it an offense to participate \"in any manner\" in a race or exhibition of speed. Spectators stand feet from cars that can slide out of control.",
+      "explanation_es": "El §545.420 hace que sea delito participar \"de cualquier manera\" en una carrera o exhibición de velocidad. Los espectadores están a unos pies de carros que se pueden salir de control.",
+      "source": "Tex. Transp. Code §545.420(a); curriculum 11.2"
+    },
+    {
+      "id": "M11-010",
+      "chapter": "11.2",
+      "en": {
+        "q": "At a red light, the driver next to you revs his engine and nods at you to race. What should you do?",
+        "options": [
+          "Race him once to end it quickly.",
+          "Rev your engine back but stay at the speed limit.",
+          "Follow him to get his plate number.",
+          "Do not engage: let him go, change lanes or turn off, and call 911 once safely stopped if he keeps harassing you."
+        ]
+      },
+      "es": {
+        "q": "En un semáforo en rojo, el conductor de al lado acelera el motor y te hace señas para echar carreras. ¿Qué debes hacer?",
+        "options": [
+          "Echarle una carrera para acabar rápido.",
+          "Acelerar tu motor también pero quedarte en el límite de velocidad.",
+          "Seguirlo para conseguir su número de placa.",
+          "No hacerle caso: dejarlo ir, cambiarte de carril o dar vuelta, y llamar al 911 cuando estés parado en un lugar seguro si te sigue acosando."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Refusing is the skill that matters. Racing even once exposes you to criminal charges, license suspension and a serious crash.",
+      "explanation_es": "Negarte es la habilidad que importa. Echar una sola carrera te expone a cargos penales, suspensión de la licencia y un choque grave.",
+      "source": "Curriculum 11.2"
+    },
+    {
+      "id": "M11-011",
+      "chapter": "11.2",
+      "en": {
+        "q": "Two drivers on a highway take turns blocking each other from passing so they can reach the exit first. Is this racing under Texas law?",
+        "options": [
+          "Yes; using a vehicle to block a pass or to arrive first is included in the definition of a race.",
+          "No; racing requires a starting line.",
+          "No; it only counts if money is bet.",
+          "Only if both drivers exceed 100 mph."
+        ]
+      },
+      "es": {
+        "q": "Dos conductores en una carretera se turnan para bloquearse y no dejarse rebasar para llegar primero a la salida. ¿Es una carrera según la ley de Texas?",
+        "options": [
+          "Sí; usar un vehículo para bloquear un rebase o para llegar primero está incluido en la definición de carrera.",
+          "No; una carrera necesita una línea de salida.",
+          "No; solo cuenta si se apuesta dinero.",
+          "Solo si los dos pasan de 100 mph."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The statute defines a race to include trying to outgain or outdistance another vehicle, prevent it from passing, or arrive at a destination ahead of it.",
+      "explanation_es": "La ley define una carrera para incluir tratar de ganarle o dejar atrás a otro vehículo, impedir que te rebase, o llegar antes que él a un destino.",
+      "source": "Tex. Transp. Code §545.420(b)"
+    },
+    {
+      "id": "M11-012",
+      "chapter": "11.2",
+      "en": {
+        "q": "A driver with two prior racing convictions is caught racing again, and no one is hurt. What level of offense is it?",
+        "options": [
+          "Class B misdemeanor",
+          "Class A misdemeanor",
+          "State jail felony",
+          "Capital felony"
+        ]
+      },
+      "es": {
+        "q": "Un conductor con dos condenas previas por correr carreras es sorprendido corriendo otra vez, y nadie sale herido. ¿Qué nivel de delito es?",
+        "options": [
+          "Delito menor Clase B",
+          "Delito menor Clase A",
+          "Delito grave de cárcel estatal",
+          "Delito grave capital"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Two prior racing convictions raise the offense to a state jail felony. Injuries raise it further, into the felony degrees.",
+      "explanation_es": "Dos condenas previas por carreras suben el delito a delito grave de cárcel estatal. Si hay heridos, sube más, a los grados de delito grave.",
+      "source": "Tex. Transp. Code §545.420(f)"
+    },
+    {
+      "id": "M11-013",
+      "chapter": "11.2",
+      "en": {
+        "q": "You want to find out how quickly your car accelerates. Where can you do that legally?",
+        "options": [
+          "On an empty frontage road late at night.",
+          "At a sanctioned track or closed-course event.",
+          "On a highway when traffic is light.",
+          "In a parking lot open to the public."
+        ]
+      },
+      "es": {
+        "q": "Quieres saber qué tan rápido acelera tu carro. ¿Dónde lo puedes hacer legalmente?",
+        "options": [
+          "En una vía de servicio vacía tarde en la noche.",
+          "En una pista autorizada o en un evento en circuito cerrado.",
+          "En una carretera cuando hay poco tráfico.",
+          "En un estacionamiento abierto al público."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Speed tests on public roads are racing. Sanctioned tracks have safety barriers, rules and emergency staff.",
+      "explanation_es": "Las pruebas de velocidad en vías públicas son carreras. Las pistas autorizadas tienen barreras de seguridad, reglas y personal de emergencia.",
+      "source": "Tex. Transp. Code §545.420; curriculum 11.2"
+    },
+    {
+      "id": "M11-014",
+      "chapter": "11.2",
+      "en": {
+        "q": "Why can a single racing conviction cost a teen far more than the fine?",
+        "options": [
+          "Because racing fines are always over $10,000.",
+          "Because the state takes the family home.",
+          "License suspension, impound fees and years of much higher insurance premiums add up.",
+          "It cannot; the fine is the only cost."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué una sola condena por carreras le puede costar a un adolescente mucho más que la multa?",
+        "options": [
+          "Porque las multas por carreras siempre pasan de $10,000.",
+          "Porque el estado se queda con la casa de la familia.",
+          "Porque se suman la suspensión de la licencia, los costos del corralón y años de primas de seguro mucho más altas.",
+          "No puede; la multa es el único costo."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Insurers treat racing convictions as high risk, and the suspension and impound costs come on top of fines and possible jail.",
+      "explanation_es": "Las aseguradoras ven las condenas por carreras como de alto riesgo, y la suspensión y el corralón se suman a las multas y la posible cárcel.",
+      "source": "Curriculum 11.2"
+    },
+    {
+      "id": "M11-015",
+      "chapter": "11.3",
+      "en": {
+        "q": "A two-lane highway is down to one lane in a work zone, and a pilot car with a \"Follow Me\" sign leads your line of traffic. What should you do?",
+        "options": [
+          "Pass the pilot car if the lane ahead looks clear.",
+          "Wait until the pilot car is out of sight, then go.",
+          "Use the shoulder to get around the line.",
+          "Follow the pilot car at its speed and do not pass it."
+        ]
+      },
+      "es": {
+        "q": "Una carretera de dos carriles queda en un solo carril en una zona de trabajo, y un vehículo guía con un letrero de \"Follow Me\" (sígame) dirige tu fila de tráfico. ¿Qué debes hacer?",
+        "options": [
+          "Rebasar al vehículo guía si el carril de adelante se ve libre.",
+          "Esperar a que el vehículo guía ya no se vea, y luego avanzar.",
+          "Usar el acotamiento para darle la vuelta a la fila.",
+          "Seguir al vehículo guía a su velocidad y no rebasarlo."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A pilot car guides traffic safely through the single open lane, past workers and oncoming traffic. Stay behind it.",
+      "explanation_es": "Un vehículo guía lleva el tráfico de forma segura por el único carril abierto, pasando a los trabajadores y al tráfico de frente. Quédate detrás de él.",
+      "source": "Texas MUTCD; Texas Driver Handbook (DL-7), work zones"
+    },
+    {
+      "id": "M11-016",
+      "chapter": "11.3",
+      "en": {
+        "q": "You enter a work zone with a lane shift and narrower lanes. What is the safest approach?",
+        "options": [
+          "Slow down, leave extra following distance, merge early and keep your phone away.",
+          "Keep your speed and merge at the last second.",
+          "Follow closely so other cars cannot cut in.",
+          "Change lanes often to find the fastest lane."
+        ]
+      },
+      "es": {
+        "q": "Entras a una zona de trabajo con un cambio de carriles y carriles más angostos. ¿Cuál es la forma más segura de manejar?",
+        "options": [
+          "Bajar la velocidad, dejar más distancia con el carro de adelante, incorporarte con tiempo y guardar el teléfono.",
+          "Mantener tu velocidad e incorporarte en el último segundo.",
+          "Ir pegado al de adelante para que nadie se meta.",
+          "Cambiarte de carril seguido para encontrar el más rápido."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Work zones combine sudden braking, narrow lanes and barriers close to your mirrors. Extra space and early merging prevent rear-end crashes.",
+      "explanation_es": "Las zonas de trabajo combinan frenones repentinos, carriles angostos y barreras cerca de tus espejos. Más espacio e incorporarte con tiempo evitan choques por alcance.",
+      "source": "Curriculum 11.3"
+    },
+    {
+      "id": "M11-017",
+      "chapter": "11.3",
+      "en": {
+        "q": "In a work zone, old painted lane lines are still faintly visible next to new temporary lines and a row of barrels. What should guide your path?",
+        "options": [
+          "The old painted lines, because they are permanent.",
+          "The temporary markings, cones, barrels and signs that set up the work zone.",
+          "The car ahead, even if it crosses the barrels.",
+          "Whatever lane looks least crowded."
+        ]
+      },
+      "es": {
+        "q": "En una zona de trabajo, todavía se ven un poco las líneas de carril viejas junto a líneas temporales nuevas y una fila de barriles. ¿Qué debe guiar tu camino?",
+        "options": [
+          "Las líneas pintadas viejas, porque son permanentes.",
+          "Las marcas temporales, los conos, los barriles y los letreros que forman la zona de trabajo.",
+          "El carro de adelante, aunque cruce los barriles.",
+          "El carril que se vea menos lleno."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Temporary traffic control devices override the old markings in a work zone. Slow down so you have time to read the new path.",
+      "explanation_es": "Los dispositivos temporales de control de tránsito mandan sobre las marcas viejas en una zona de trabajo. Baja la velocidad para tener tiempo de entender el nuevo camino.",
+      "source": "Texas MUTCD; curriculum 11.3"
+    },
+    {
+      "id": "M11-018",
+      "chapter": "11.3",
+      "en": {
+        "q": "Who are most of the people killed in work-zone crashes?",
+        "options": [
+          "Highway workers only.",
+          "Police officers only.",
+          "Drivers and passengers in vehicles.",
+          "Pedestrians crossing the highway."
+        ]
+      },
+      "es": {
+        "q": "¿Quiénes son la mayoría de las personas que mueren en choques en zonas de trabajo?",
+        "options": [
+          "Solo trabajadores de la carretera.",
+          "Solo policías.",
+          "Conductores y pasajeros en los vehículos.",
+          "Peatones que cruzan la carretera."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Workers are at real risk, but most people killed in work-zone crashes are motorists, often in rear-end crashes.",
+      "explanation_es": "Los trabajadores corren un riesgo real, pero la mayoría de quienes mueren en choques en zonas de trabajo son automovilistas, muchas veces en choques por alcance.",
+      "source": "Curriculum 11.3; FHWA work zone safety data"
+    },
+    {
+      "id": "M11-019",
+      "chapter": "11.3",
+      "en": {
+        "q": "A driver with a Move Over conviction three years ago violates the law again, and no one is hurt. What fine range applies?",
+        "options": [
+          "$25 to $200",
+          "$500 to $1,250",
+          "$1,000 to $2,000",
+          "No fine; only a warning"
+        ]
+      },
+      "es": {
+        "q": "Un conductor con una condena por la ley Move Over de hace tres años la viola otra vez, y nadie sale herido. ¿Qué rango de multa aplica?",
+        "options": [
+          "De $25 a $200",
+          "De $500 a $1,250",
+          "De $1,000 a $2,000",
+          "Ninguna multa; solo una advertencia"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A first violation is $500 to $1,250. A repeat within five years is $1,000 to $2,000, and the court may suspend the license for up to six months.",
+      "explanation_es": "Una primera violación es de $500 a $1,250. Repetirla dentro de cinco años es de $1,000 a $2,000, y el tribunal puede suspender la licencia hasta seis meses.",
+      "source": "Tex. Transp. Code §545.157(c), (d-1); curriculum 11.3"
+    },
+    {
+      "id": "M11-020",
+      "chapter": "11.3",
+      "en": {
+        "q": "Which stopped vehicle requires you to move over a lane or slow down under the Texas Move Over law?",
+        "options": [
+          "A parked delivery van with no lights.",
+          "A car that has pulled into a gas station.",
+          "A bus stopped in a bus pull-out with no flashing lights.",
+          "A utility company truck on the shoulder with its warning lights flashing."
+        ]
+      },
+      "es": {
+        "q": "¿Qué vehículo parado te obliga a cambiarte de carril o bajar la velocidad bajo la ley Move Over de Texas?",
+        "options": [
+          "Una camioneta de reparto estacionada sin luces.",
+          "Un carro que se metió a una gasolinera.",
+          "Un autobús parado en una bahía sin luces intermitentes.",
+          "Un camión de la compañía de luz o servicios en el acotamiento con sus luces de advertencia prendidas."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The law covers stopped utility service vehicles using their warning lights, along with emergency vehicles, tow trucks, TxDOT and certain other vehicles.",
+      "explanation_es": "La ley cubre vehículos de servicios públicos parados que usan sus luces de advertencia, junto con vehículos de emergencia, grúas, el TxDOT y otros vehículos.",
+      "source": "Tex. Transp. Code §545.157(a)"
+    },
+    {
+      "id": "M11-021",
+      "chapter": "11.3",
+      "en": {
+        "q": "You see a series of orange, diamond-shaped signs ahead. What do they usually tell you?",
+        "options": [
+          "You are approaching a construction or maintenance work zone.",
+          "You are entering a school zone.",
+          "The road ahead is a toll road.",
+          "A hospital is nearby."
+        ]
+      },
+      "es": {
+        "q": "Ves adelante una serie de letreros anaranjados en forma de diamante. ¿Qué te indican normalmente?",
+        "options": [
+          "Que te acercas a una zona de construcción o de mantenimiento.",
+          "Que vas entrando a una zona escolar.",
+          "Que el camino de adelante es de cuota.",
+          "Que hay un hospital cerca."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Orange is the color of temporary traffic control in work zones. Slow down, watch for lane shifts and workers, and put the phone away.",
+      "explanation_es": "El anaranjado es el color del control de tránsito temporal en zonas de trabajo. Baja la velocidad, fíjate en los cambios de carril y en los trabajadores, y guarda el teléfono.",
+      "source": "Texas MUTCD; Texas Driver Handbook (DL-7); curriculum 11.3"
+    },
+    {
+      "id": "M11-022",
+      "chapter": "11.4",
+      "en": {
+        "q": "At night, a patrol car signals you to stop on a dark road with no shoulder. What is a reasonable response?",
+        "options": [
+          "Speed up to find a gas station quickly.",
+          "Signal, slow down, turn on your hazards, and continue at a low speed to the nearest safe, well-lit place.",
+          "Stop in the travel lane immediately.",
+          "Ignore the lights until you get home."
+        ]
+      },
+      "es": {
+        "q": "De noche, una patrulla te indica que te pares en un camino oscuro sin acotamiento. ¿Qué respuesta es razonable?",
+        "options": [
+          "Acelerar para encontrar una gasolinera rápido.",
+          "Poner la direccional, bajar la velocidad, prender las intermitentes y seguir despacio hasta el lugar seguro e iluminado más cercano.",
+          "Pararte de inmediato en el carril.",
+          "Ignorar las luces hasta llegar a tu casa."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Show the officer you see them and are cooperating, then stop at the first safe, lit place. Speeding up can look like fleeing.",
+      "explanation_es": "Muéstrale al oficial que lo viste y que estás cooperando, y luego párate en el primer lugar seguro e iluminado. Acelerar puede parecer que estás huyendo.",
+      "source": "Community Safety Education Act (SB 30, 2017) materials; curriculum 11.4"
+    },
+    {
+      "id": "M11-023",
+      "chapter": "11.4",
+      "en": {
+        "q": "The officer walks up and your wallet is in your back pocket. What should you do?",
+        "options": [
+          "Dig for the wallet before the officer reaches the window.",
+          "Step out of the car to get it.",
+          "Keep your hands on the wheel, tell the officer where your wallet is, and reach for it only when asked.",
+          "Hand over your phone instead."
+        ]
+      },
+      "es": {
+        "q": "El oficial se acerca y tu cartera está en la bolsa de atrás del pantalón. ¿Qué debes hacer?",
+        "options": [
+          "Buscar la cartera antes de que el oficial llegue a la ventana.",
+          "Bajarte del carro para sacarla.",
+          "Mantener las manos en el volante, decirle al oficial dónde está tu cartera, y sacarla solo cuando te lo pida.",
+          "Darle tu teléfono en su lugar."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Sudden movements toward pockets can alarm an officer. Say what you are going to do and move slowly when asked.",
+      "explanation_es": "Los movimientos repentinos hacia las bolsas pueden alarmar a un oficial. Di lo que vas a hacer y muévete despacio cuando te lo pida.",
+      "source": "Community Safety Education Act (SB 30, 2017) materials; curriculum 11.4"
+    },
+    {
+      "id": "M11-024",
+      "chapter": "11.4",
+      "en": {
+        "q": "An officer asks, \"Do you know how fast you were going?\" What are you required to do?",
+        "options": [
+          "You must state your exact speed.",
+          "You must admit to the violation.",
+          "You must explain where you were going.",
+          "You may politely decline to answer; you must provide your license and proof of insurance when asked."
+        ]
+      },
+      "es": {
+        "q": "Un oficial te pregunta: \"¿Sabe a qué velocidad iba?\" ¿Qué estás obligado a hacer?",
+        "options": [
+          "Debes decir tu velocidad exacta.",
+          "Debes admitir la infracción.",
+          "Debes explicar a dónde ibas.",
+          "Puedes negarte con respeto a contestar; debes mostrar tu licencia y tu comprobante de seguro cuando te lo pidan."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "You do not have to guess at or admit a violation. Drivers must show a license and proof of financial responsibility on request.",
+      "explanation_es": "No tienes que adivinar ni admitir una infracción. Los conductores deben mostrar su licencia y su comprobante de responsabilidad financiera cuando se los pidan.",
+      "source": "Tex. Transp. Code §§521.025, 601.053; curriculum 11.4"
+    },
+    {
+      "id": "M11-025",
+      "chapter": "11.4",
+      "en": {
+        "q": "During a traffic stop, an officer asks your passenger for his name. He is not under arrest. Which statement is accurate?",
+        "options": [
+          "Passengers generally do not have to identify themselves unless lawfully arrested, but they must never give false information.",
+          "Passengers must always show a photo ID.",
+          "Passengers may give a made-up name if they are not under arrest.",
+          "Passengers must leave the car and walk away."
+        ]
+      },
+      "es": {
+        "q": "Durante una parada de tránsito, un oficial le pide su nombre a tu pasajero. No está arrestado. ¿Qué afirmación es correcta?",
+        "options": [
+          "En general, los pasajeros no tienen que identificarse a menos que los arresten legalmente, pero nunca deben dar información falsa.",
+          "Los pasajeros siempre tienen que mostrar una identificación con foto.",
+          "Los pasajeros pueden dar un nombre inventado si no están arrestados.",
+          "Los pasajeros tienen que bajarse del carro e irse caminando."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Penal Code §38.02 makes it an offense to give false identifying information to an officer who has lawfully detained or arrested you. Silence and honesty are both lawful; lying is not.",
+      "explanation_es": "El Código Penal §38.02 hace que sea delito dar información de identidad falsa a un oficial que te detuvo o arrestó legalmente. Quedarse callado y decir la verdad son legales; mentir no.",
+      "source": "Tex. Penal Code §38.02; curriculum 11.4"
+    },
+    {
+      "id": "M11-026",
+      "chapter": "11.4",
+      "en": {
+        "q": "What does signing a Texas traffic citation mean?",
+        "options": [
+          "You admit you committed the violation.",
+          "You promise to appear or respond to the citation; it is not an admission of guilt.",
+          "You agree to pay the fine on the spot.",
+          "You give up the right to contest it in court."
+        ]
+      },
+      "es": {
+        "q": "¿Qué significa firmar una multa de tránsito en Texas?",
+        "options": [
+          "Admites que cometiste la infracción.",
+          "Prometes presentarte o responder a la multa; no es una admisión de culpa.",
+          "Aceptas pagar la multa en ese momento.",
+          "Renuncias al derecho de impugnarla en el tribunal."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The signature is a written promise to appear. You can still plead not guilty and contest the citation.",
+      "explanation_es": "La firma es una promesa por escrito de presentarte. Todavía puedes declararte no culpable e impugnar la multa.",
+      "source": "Tex. Transp. Code §543.005; curriculum 11.4"
+    },
+    {
+      "id": "M11-027",
+      "chapter": "11.4",
+      "en": {
+        "q": "You hold a Texas License to Carry and have a handgun in the car. The officer asks for your identification. What does Texas law require you to show?",
+        "options": [
+          "Only your License to Carry.",
+          "Only your driver license.",
+          "Both your driver license and your License to Carry.",
+          "The handgun itself."
+        ]
+      },
+      "es": {
+        "q": "Tienes una Licencia para Portar de Texas y llevas una pistola en el carro. El oficial te pide identificación. ¿Qué te exige mostrar la ley de Texas?",
+        "options": [
+          "Solo tu Licencia para Portar.",
+          "Solo tu licencia de manejar.",
+          "Tu licencia de manejar y tu Licencia para Portar.",
+          "La pistola misma."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A license holder carrying a handgun who is asked for ID must show both the driver license and the License to Carry. Keep your hands visible and do not reach for the gun.",
+      "explanation_es": "Una persona con licencia que lleva una pistola y a quien le piden identificación debe mostrar su licencia de manejar y su Licencia para Portar. Mantén las manos a la vista y no toques el arma.",
+      "source": "Tex. Gov't Code §411.205; curriculum 11.4"
+    },
+    {
+      "id": "M11-028",
+      "chapter": "11.4",
+      "en": {
+        "q": "Can you use your phone to record your own traffic stop in Texas?",
+        "options": [
+          "No, recording police is always illegal in Texas.",
+          "Only with the officer's written consent.",
+          "Only if a lawyer is present.",
+          "Yes, as a participant you may record, as long as you do not interfere with the officer."
+        ]
+      },
+      "es": {
+        "q": "¿Puedes usar tu teléfono para grabar tu propia parada de tránsito en Texas?",
+        "options": [
+          "No, grabar a la policía siempre es ilegal en Texas.",
+          "Solo con el consentimiento por escrito del oficial.",
+          "Solo si hay un abogado presente.",
+          "Sí, como participante puedes grabar, siempre que no interfieras con el oficial."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas allows a party to a conversation to record it. Keep the phone where the officer can see it and follow instructions.",
+      "explanation_es": "Texas permite que una persona que participa en una conversación la grabe. Deja el teléfono donde el oficial lo vea y sigue sus instrucciones.",
+      "source": "Tex. Penal Code §16.02; curriculum 11.4"
+    },
+    {
+      "id": "M11-029",
+      "chapter": "11.4",
+      "en": {
+        "q": "During a stop, what can you expect a trained officer to do?",
+        "options": [
+          "Identify themselves and tell you the reason for the stop.",
+          "Require you to unlock your phone.",
+          "Order every passenger to leave the car in every stop.",
+          "Require you to explain your travel plans."
+        ]
+      },
+      "es": {
+        "q": "Durante una parada, ¿qué puedes esperar que haga un oficial capacitado?",
+        "options": [
+          "Identificarse y decirte el motivo de la parada.",
+          "Exigirte que desbloquees tu teléfono.",
+          "Ordenar que se bajen todos los pasajeros en cada parada.",
+          "Exigirte que expliques tus planes de viaje."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Under the Community Safety Education Act, officers are trained on their duties at stops, including identifying themselves and explaining the stop.",
+      "explanation_es": "Bajo la Ley de Educación sobre Seguridad Comunitaria, los oficiales reciben capacitación sobre sus deberes en las paradas, incluyendo identificarse y explicar el motivo.",
+      "source": "Community Safety Education Act (SB 30, 2017); curriculum 11.4"
+    },
+    {
+      "id": "M11-030",
+      "chapter": "11.4",
+      "en": {
+        "q": "Why should you turn on your interior light during a nighttime traffic stop?",
+        "options": [
+          "Because it is required to read the citation.",
+          "So the officer can see inside the car and your hands, which makes the stop safer for everyone.",
+          "So other drivers know you were stopped.",
+          "To show you have nothing in the back seat."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué debes prender la luz interior durante una parada de tránsito de noche?",
+        "options": [
+          "Porque es obligatorio para leer la multa.",
+          "Para que el oficial pueda ver dentro del carro y tus manos, lo que hace la parada más segura para todos.",
+          "Para que los otros conductores sepan que te pararon.",
+          "Para demostrar que no traes nada en el asiento de atrás."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Visibility reduces uncertainty for the officer. Interior light on, window down and hands on the wheel all help.",
+      "explanation_es": "La visibilidad reduce la incertidumbre del oficial. La luz interior prendida, la ventana abajo y las manos en el volante ayudan.",
+      "source": "Curriculum 11.4"
+    },
+    {
+      "id": "M11-031",
+      "chapter": "11.4",
+      "en": {
+        "q": "During a traffic stop, what should passengers in your car do?",
+        "options": [
+          "Get out and walk toward the officer.",
+          "Start recording from outside the car.",
+          "Stay in the car with hands visible unless the officer gives other directions.",
+          "Look for their IDs under the seats."
+        ]
+      },
+      "es": {
+        "q": "Durante una parada de tránsito, ¿qué deben hacer los pasajeros de tu carro?",
+        "options": [
+          "Bajarse y caminar hacia el oficial.",
+          "Empezar a grabar desde afuera del carro.",
+          "Quedarse en el carro con las manos a la vista, a menos que el oficial indique otra cosa.",
+          "Buscar sus identificaciones debajo de los asientos."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Passengers follow the same principle as the driver: stay put, keep hands visible and follow the officer's instructions.",
+      "explanation_es": "Los pasajeros siguen el mismo principio que el conductor: quedarse en su lugar, mantener las manos a la vista y seguir las instrucciones del oficial.",
+      "source": "Community Safety Education Act (SB 30, 2017) materials; curriculum 11.4"
+    },
+    {
+      "id": "M11-032",
+      "chapter": "11.5",
+      "en": {
+        "q": "Which set of actions makes a nighttime traffic stop safest for everyone?",
+        "options": [
+          "Get out of the car and walk to the patrol car with your documents.",
+          "Keep the engine running and your phone in your hand to record.",
+          "Reach for your documents while the officer is walking up.",
+          "Pull over safely, turn off the engine, turn on the interior light, lower the window, keep hands on the wheel and follow instructions."
+        ]
+      },
+      "es": {
+        "q": "¿Qué conjunto de acciones hace que una parada de tránsito de noche sea lo más segura posible para todos?",
+        "options": [
+          "Bajarte del carro y caminar a la patrulla con tus documentos.",
+          "Dejar el motor prendido y el teléfono en la mano para grabar.",
+          "Buscar tus documentos mientras el oficial se acerca.",
+          "Orillarte con seguridad, apagar el motor, prender la luz interior, bajar la ventana, mantener las manos en el volante y seguir las instrucciones."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "These steps let the officer see you and your hands and show you are cooperating, which keeps the stop calm and short.",
+      "explanation_es": "Estos pasos permiten que el oficial te vea a ti y a tus manos y muestran que estás cooperando, lo que mantiene la parada tranquila y corta.",
+      "source": "Community Safety Education Act (SB 30, 2017); curriculum 11.4"
+    },
+    {
+      "id": "M11-033",
+      "chapter": "11.6",
+      "en": {
+        "q": "Your 12-year-old cousin wants to ride the family Jet Ski by himself. What does Texas law say?",
+        "options": [
+          "He may not operate a personal watercraft unless an adult 18 or older is on board.",
+          "He may ride alone if he wears a life jacket.",
+          "He may ride alone during daylight only.",
+          "There is no age rule for personal watercraft."
+        ]
+      },
+      "es": {
+        "q": "Tu primo de 12 años quiere manejar solo la moto acuática (Jet Ski) de la familia. ¿Qué dice la ley de Texas?",
+        "options": [
+          "No puede manejar una moto acuática a menos que vaya a bordo un adulto de 18 años o más.",
+          "Puede manejarla solo si usa chaleco salvavidas.",
+          "Puede manejarla solo de día.",
+          "No hay regla de edad para las motos acuáticas."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Children under 13 may not operate a personal watercraft unless a person 18 or older is on board.",
+      "explanation_es": "Los menores de 13 años no pueden manejar una moto acuática a menos que vaya a bordo una persona de 18 años o más.",
+      "source": "Tex. Parks & Wild. Code ch. 31 (TPWD boater rules); curriculum 11.6"
+    },
+    {
+      "id": "M11-034",
+      "chapter": "11.6",
+      "en": {
+        "q": "On a personal watercraft, you come within 50 feet of a dock where people are swimming. How fast may you go?",
+        "options": [
+          "Any speed, as long as you sound a horn.",
+          "Headway speed only: just fast enough to steer, without making a wake.",
+          "Up to 25 mph.",
+          "Full speed, to get past quickly."
+        ]
+      },
+      "es": {
+        "q": "En una moto acuática, llegas a menos de 50 pies de un muelle donde hay gente nadando. ¿Qué tan rápido puedes ir?",
+        "options": [
+          "A cualquier velocidad, siempre que toques una bocina.",
+          "Solo a velocidad mínima de gobierno: lo justo para poder dirigir, sin hacer oleaje.",
+          "Hasta 25 mph.",
+          "A toda velocidad, para pasar rápido."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Within 50 feet of another boat, a person in the water, a dock, an object or the shore, a PWC must slow to headway speed.",
+      "explanation_es": "A menos de 50 pies de otra embarcación, una persona en el agua, un muelle, un objeto o la orilla, una moto acuática debe bajar a velocidad mínima de gobierno.",
+      "source": "TPWD personal watercraft rules; curriculum 11.6"
+    },
+    {
+      "id": "M11-035",
+      "chapter": "11.6",
+      "en": {
+        "q": "Two boats collide on a lake. No one is hurt, but the damage totals about $3,000. Must it be reported?",
+        "options": [
+          "No, because no one was injured.",
+          "Only if one of the operators asks.",
+          "Yes, to a game warden or local law enforcement, because the damage is more than $2,000.",
+          "Only if alcohol was involved."
+        ]
+      },
+      "es": {
+        "q": "Dos lanchas chocan en un lago. Nadie sale herido, pero los daños suman unos $3,000. ¿Hay que reportarlo?",
+        "options": [
+          "No, porque nadie salió herido.",
+          "Solo si uno de los operadores lo pide.",
+          "Sí, a un guardabosques (game warden) o a la policía local, porque los daños son de más de $2,000.",
+          "Solo si había alcohol de por medio."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A boating accident must be reported if someone dies or disappears, is injured beyond first aid, or damage exceeds $2,000. Operators must also stop, give aid and exchange information.",
+      "explanation_es": "Un accidente de embarcación se debe reportar si alguien muere o desaparece, se lesiona más allá de primeros auxilios, o los daños pasan de $2,000. Los operadores también deben pararse, ayudar e intercambiar información.",
+      "source": "Tex. Parks & Wild. Code §31.105; curriculum 11.6"
+    },
+    {
+      "id": "M11-036",
+      "chapter": "11.6",
+      "en": {
+        "q": "Why should people stay away from the back of a boat while the engine is running?",
+        "options": [
+          "It makes the boat go slower.",
+          "It is the only place the captain can see.",
+          "There is no particular reason.",
+          "The propeller can cause severe injuries, and exhaust can build up dangerous carbon monoxide."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué la gente debe alejarse de la parte de atrás de una lancha mientras el motor está prendido?",
+        "options": [
+          "Hace que la lancha vaya más despacio.",
+          "Es el único lugar que puede ver el capitán.",
+          "No hay ninguna razón en particular.",
+          "La propela puede causar heridas graves, y el escape puede acumular monóxido de carbono peligroso."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Propeller strikes and carbon monoxide poisoning near the stern are known causes of boating deaths.",
+      "explanation_es": "Los golpes de propela y el envenenamiento por monóxido de carbono cerca de la popa son causas conocidas de muertes en lanchas.",
+      "source": "TPWD boating safety; curriculum 11.6"
+    },
+    {
+      "id": "M11-037",
+      "chapter": "11.6",
+      "en": {
+        "q": "Swimming at a Gulf beach, you feel a current pulling you away from shore. What should you do?",
+        "options": [
+          "Swim parallel to the beach until you are out of the current, then swim in, or float and wave for help.",
+          "Swim straight toward shore as hard as you can.",
+          "Dive to the bottom and push off.",
+          "Take off your swimsuit to reduce drag."
+        ]
+      },
+      "es": {
+        "q": "Nadando en una playa del Golfo, sientes una corriente que te jala mar adentro. ¿Qué debes hacer?",
+        "options": [
+          "Nadar paralelo a la playa hasta salir de la corriente y luego nadar hacia la orilla, o flotar y hacer señas para pedir ayuda.",
+          "Nadar directo hacia la orilla con todas tus fuerzas.",
+          "Sumergirte hasta el fondo e impulsarte.",
+          "Quitarte el traje de baño para tener menos resistencia."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Fighting a rip current exhausts even strong swimmers. Rip currents are narrow, so swimming sideways gets you out.",
+      "explanation_es": "Luchar contra una corriente de resaca agota hasta a los mejores nadadores. Estas corrientes son angostas, así que nadar de lado te saca de ellas.",
+      "source": "Curriculum 11.6; NOAA rip current guidance"
+    },
+    {
+      "id": "M11-038",
+      "chapter": "11.6",
+      "en": {
+        "q": "After a storm, a barricade with a \"High Water\" sign blocks a road. The water past it looks shallow. What does Texas law say about driving around the barricade?",
+        "options": [
+          "It is legal if your vehicle is a pickup or SUV.",
+          "It is a Class B misdemeanor, and the road under the water may be washed out.",
+          "It is legal if you drive slowly.",
+          "It is only a warning, not a law."
+        ]
+      },
+      "es": {
+        "q": "Después de una tormenta, una barricada con un letrero de \"High Water\" (agua alta) bloquea un camino. El agua más adelante se ve poco profunda. ¿Qué dice la ley de Texas sobre rodear la barricada?",
+        "options": [
+          "Es legal si tu vehículo es una troca o una SUV.",
+          "Es un delito menor Clase B, y el camino bajo el agua puede estar deslavado.",
+          "Es legal si manejas despacio.",
+          "Es solo una advertencia, no una ley."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Driving around a barricade placed because water is over the road is a Class B misdemeanor. Turn around, don't drown.",
+      "explanation_es": "Rodear una barricada puesta porque hay agua sobre el camino es un delito menor Clase B. Da la vuelta, no te ahogues.",
+      "source": "Tex. Transp. Code §472.022; curriculum 11.6"
+    },
+    {
+      "id": "M11-039",
+      "chapter": "11.6",
+      "en": {
+        "q": "You are driving a boat and another boat is coming straight toward you, head-on. What is the basic rule?",
+        "options": [
+          "Both boats keep to the left.",
+          "The faster boat has the right-of-way and goes straight.",
+          "Both boats keep to the right, passing port side to port side.",
+          "Both boats stop and wait."
+        ]
+      },
+      "es": {
+        "q": "Vas manejando una lancha y otra viene directo hacia ti, de frente. ¿Cuál es la regla básica?",
+        "options": [
+          "Las dos lanchas se mantienen a la izquierda.",
+          "La lancha más rápida tiene preferencia y sigue derecho.",
+          "Las dos lanchas se mantienen a la derecha y se pasan por el lado izquierdo (babor con babor).",
+          "Las dos lanchas se paran y esperan."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "When meeting head-on, each boat keeps to the right, just as cars do on the road.",
+      "explanation_es": "Cuando se encuentran de frente, cada lancha se mantiene a la derecha, igual que los carros en el camino.",
+      "source": "TPWD boater education (navigation rules); curriculum 11.6"
+    },
+    {
+      "id": "M11-040",
+      "chapter": "11.7",
+      "en": {
+        "q": "Someone dumps an old recliner, about 60 pounds, on the side of a county road. What level of offense is that under Texas litter law?",
+        "options": [
+          "Class C misdemeanor",
+          "Class B misdemeanor",
+          "Class A misdemeanor",
+          "State jail felony"
+        ]
+      },
+      "es": {
+        "q": "Alguien tira un sillón reclinable viejo, de unas 60 libras, a un lado de un camino del condado. ¿Qué nivel de delito es según la ley de Texas sobre basura?",
+        "options": [
+          "Delito menor Clase C",
+          "Delito menor Clase B",
+          "Delito menor Clase A",
+          "Delito grave de cárcel estatal"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "More than 5 pounds but less than 500 pounds of litter is a Class B misdemeanor (up to 180 days in jail and a $2,000 fine).",
+      "explanation_es": "Más de 5 libras pero menos de 500 libras de basura es un delito menor Clase B (hasta 180 días de cárcel y multa de $2,000).",
+      "source": "Tex. Health & Safety Code §365.012; curriculum 11.7"
+    },
+    {
+      "id": "M11-041",
+      "chapter": "11.7",
+      "en": {
+        "q": "A friend says tossing an apple core out the window is fine because it is biodegradable. What is the problem?",
+        "options": [
+          "There is no problem; food is not litter.",
+          "It is only a problem in state parks.",
+          "It is only a problem if it hits another car.",
+          "Food on the roadside draws animals near traffic, where they get hit, and it is still litter."
+        ]
+      },
+      "es": {
+        "q": "Un amigo dice que tirar el corazón de una manzana por la ventana está bien porque es biodegradable. ¿Cuál es el problema?",
+        "options": [
+          "No hay problema; la comida no es basura.",
+          "Solo es problema en los parques estatales.",
+          "Solo es problema si le pega a otro carro.",
+          "La comida a la orilla del camino atrae animales cerca del tráfico, donde los atropellan, y de todos modos es basura."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Food scraps attract wildlife to the shoulder, which leads to animal strikes and crashes. Keep a trash bag in the car instead.",
+      "explanation_es": "Los restos de comida atraen animales al acotamiento, lo que lleva a atropellos y choques. Mejor lleva una bolsa de basura en el carro.",
+      "source": "Curriculum 11.7"
+    },
+    {
+      "id": "M11-042",
+      "chapter": "11.7",
+      "en": {
+        "q": "You see the driver ahead throw a bag of trash out the window. What can you do?",
+        "options": [
+          "Note the license plate and location and report it to Don't Mess with Texas, which sends the registered owner a letter.",
+          "Throw it back at their car.",
+          "Follow them home to confront them.",
+          "Nothing; there is no way to report it."
+        ]
+      },
+      "es": {
+        "q": "Ves que el conductor de adelante tira una bolsa de basura por la ventana. ¿Qué puedes hacer?",
+        "options": [
+          "Anotar la placa y el lugar y reportarlo a Don't Mess with Texas, que le manda una carta al dueño registrado.",
+          "Aventársela de regreso a su carro.",
+          "Seguirlo hasta su casa para enfrentarlo.",
+          "Nada; no hay forma de reportarlo."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "TxDOT's Don't Mess with Texas program accepts litter reports by plate number. Never confront another driver on the road.",
+      "explanation_es": "El programa Don't Mess with Texas del TxDOT acepta reportes de basura por número de placa. Nunca enfrentes a otro conductor en el camino.",
+      "source": "TxDOT Don't Mess with Texas; curriculum 11.7"
+    },
+    {
+      "id": "M11-043",
+      "chapter": "11.7",
+      "en": {
+        "q": "Your check-engine light is on and the exhaust is smoking. Apart from safety, why should you get it fixed soon?",
+        "options": [
+          "It makes the car quieter.",
+          "The car is probably polluting far more than it should and wasting fuel.",
+          "It lowers your insurance premium.",
+          "There is no reason other than safety."
+        ]
+      },
+      "es": {
+        "q": "La luz de \"check engine\" está prendida y sale humo del escape. Aparte de la seguridad, ¿por qué debes arreglarlo pronto?",
+        "options": [
+          "Porque hace que el carro sea más silencioso.",
+          "Porque el carro probablemente está contaminando mucho más de lo que debe y desperdiciando gasolina.",
+          "Porque baja la prima de tu seguro.",
+          "No hay otra razón aparte de la seguridad."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Engine problems often raise emissions that help form ozone, and fixing them usually improves fuel economy.",
+      "explanation_es": "Los problemas del motor muchas veces aumentan las emisiones que ayudan a formar ozono, y arreglarlos normalmente mejora el rendimiento de gasolina.",
+      "source": "Curriculum 11.7"
+    },
+    {
+      "id": "M11-044",
+      "chapter": "11.7",
+      "en": {
+        "q": "You will wait about 10 minutes in a school pickup line. What saves fuel and cuts pollution?",
+        "options": [
+          "Revving the engine every few minutes.",
+          "Idling with the A/C on high the whole time.",
+          "Turning the engine off instead of idling for a long time.",
+          "Driving around the block until the line moves."
+        ]
+      },
+      "es": {
+        "q": "Vas a esperar unos 10 minutos en la fila para recoger a alguien en la escuela. ¿Qué ahorra gasolina y reduce la contaminación?",
+        "options": [
+          "Acelerar el motor cada pocos minutos.",
+          "Dejarlo prendido con el aire acondicionado al máximo todo el tiempo.",
+          "Apagar el motor en vez de dejarlo prendido mucho tiempo.",
+          "Darle vueltas a la cuadra hasta que avance la fila."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Idling burns fuel while going nowhere. Avoiding long idles is one of the habits the chapter lists for saving fuel.",
+      "explanation_es": "Dejar el motor prendido quema gasolina sin avanzar. Evitar dejarlo prendido mucho rato es uno de los hábitos que el capítulo menciona para ahorrar gasolina.",
+      "source": "Curriculum 11.7; U.S. DOE fuel economy guidance"
+    },
+    {
+      "id": "M11-045",
+      "chapter": "11.7",
+      "en": {
+        "q": "Your family wants to help keep a stretch of state highway clean on a regular schedule. Which TxDOT program fits?",
+        "options": [
+          "Impact Texas Teen Drivers",
+          "AirCheck Texas",
+          "The Driving with Disability Program",
+          "Adopt-a-Highway"
+        ]
+      },
+      "es": {
+        "q": "Tu familia quiere ayudar a mantener limpio un tramo de carretera estatal de forma regular. ¿Qué programa del TxDOT es el adecuado?",
+        "options": [
+          "Impact Texas Teen Drivers",
+          "AirCheck Texas",
+          "El programa Driving with Disability",
+          "Adopt-a-Highway (Adopta una Carretera)"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Through Adopt-a-Highway, groups and families commit to cleaning a stretch of highway several times a year.",
+      "explanation_es": "Con Adopt-a-Highway, grupos y familias se comprometen a limpiar un tramo de carretera varias veces al año.",
+      "source": "TxDOT Adopt-a-Highway; curriculum 11.7"
+    }
+  ]
+}

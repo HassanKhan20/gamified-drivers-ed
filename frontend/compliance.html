@@ -3,283 +3,113 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Compliance & Trust</title>
-<meta name="description" content="How Goodlane is built to comply with TDLR, ROSCA, and COPPA — and how that's different from the incumbents." />
+<title data-en="Goodlane — Compliance" data-es="Goodlane — Cumplimiento">Goodlane — Compliance</title>
+<meta name="description" content="How the Goodlane parent-taught course follows Texas driver education rules, and where to verify them." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { background: var(--bg-2); }
-  .compliance-frame { max-width: 1080px; margin: 0 auto; padding: 28px 24px 80px; }
-  .nav-back { display: inline-flex; align-items: center; gap: 8px; color: var(--ink-500); font-size: 13px; font-weight: 600; margin-bottom: 24px; }
-  .nav-back:hover { color: var(--ink-900); }
-
-  .hero {
-    background: linear-gradient(135deg, var(--racing-50) 0%, var(--ember-50) 100%);
-    border: 1px solid #fecaca; border-radius: 22px;
-    padding: 48px; margin-bottom: 36px;
-    position: relative; overflow: hidden;
-  }
-  .hero::before { content: ''; position: absolute; top: -60px; right: -60px; width: 240px; height: 240px; border-radius: 50%; background: radial-gradient(circle, rgba(239,43,29,0.2), transparent 70%); }
-  .hero h1{ font-family: var(--font-display); font-size: 44px; font-weight: 800; letter-spacing: -0.025em; margin: 0 0 14px; line-height: 1.05; max-width: 720px; }
-  .hero p { font-size: 17px; color: var(--ink-700); max-width: 600px; line-height: 1.55; margin: 0; }
-  .hero .pill { display: inline-flex; align-items: center; gap: 6px; padding: 6px 14px; border-radius: 999px; background: var(--bg-2); border: 1px solid #fecaca; font-size: 11px; font-weight: 700; color: var(--racing); letter-spacing: 0.12em; text-transform: uppercase; margin-bottom: 18px; }
-  .hero .pill-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--racing); animation: pulse-dot 2s ease-in-out infinite; }
-  @keyframes pulse-dot { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
-
-  .pillars { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px; margin-bottom: 36px; }
-  .pillar {
-    background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; padding: 24px;
-    position: relative;
-  }
-  .pillar-icon {
-    width: 44px; height: 44px; border-radius: 12px; display: flex; align-items: center; justify-content: center;
-    margin-bottom: 16px; color: white;
-  }
-  .pillar h3 { font-family: var(--font-body); font-size: 17px; font-weight: 700; margin: 0 0 8px; }
-  .pillar p { font-size: 14px; color: var(--ink-500); margin: 0; line-height: 1.55; }
-  .pillar-status { display: inline-block; margin-top: 12px; font-size: 11px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; }
-
-  .section-h{ font-family: var(--font-display); font-size: 26px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 6px; }
-  .section-sub { color: var(--ink-500); font-size: 15px; margin: 0 0 22px; }
-
-  .deny-list { background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; padding: 28px; margin-bottom: 36px; }
-  .deny-row { display: flex; gap: 16px; padding: 16px 0; border-bottom: 1px solid var(--stone-200); align-items: flex-start; }
-  .deny-row:last-child { border-bottom: none; }
-  .deny-cross { width: 28px; height: 28px; border-radius: 8px; background: var(--racing-50); color: var(--racing); display: flex; align-items: center; justify-content: center; flex-shrink: 0; border: 1px solid #fecaca; font-weight: 700; }
-  .deny-content h4 { font-family: var(--font-body); font-size: 15px; font-weight: 700; margin: 0 0 4px; }
-  .deny-content p { font-size: 13px; color: var(--ink-500); margin: 0; line-height: 1.55; }
-  .deny-cite { font-size: 11px; color: var(--ink-400); margin-top: 6px; font-weight: 600; }
-
-  .compare-table { background: var(--bg-2); border: 1px solid var(--stone-200); border-radius: 16px; overflow: hidden; margin-bottom: 36px; }
-  .compare-table table { width: 100%; border-collapse: collapse; font-size: 14px; }
-  .compare-table th, .compare-table td { padding: 16px 18px; text-align: left; border-bottom: 1px solid var(--stone-200); }
-  .compare-table th { background: var(--paper-2); font-weight: 700; color: var(--ink-700); font-size: 13px; text-transform: uppercase; letter-spacing: 0.06em; }
-  .compare-table tr:last-child td { border-bottom: none; }
-  .compare-table .yes { color: var(--signal-deep); font-weight: 700; }
-  .compare-table .no { color: var(--danger); font-weight: 700; }
-  .compare-table .me { color: var(--signal-deep); font-weight: 800; }
-
-  .verify {
-    background: var(--bg-2); color: var(--ink-50);
-    border: 1px solid var(--hairline); box-shadow: var(--shadow-sm);
-    border-radius: 16px; padding: 32px; margin-bottom: 28px;
-  }
-  .verify h2{ font-family: var(--font-display); font-size: 22px; font-weight: 700; margin: 0 0 8px; letter-spacing: -0.02em; }
-  .verify p { color: var(--ink-500); font-size: 14px; margin: 0 0 20px; }
-  .verify-links { display: flex; flex-wrap: wrap; gap: 8px; }
-  .verify-link { display: inline-flex; align-items: center; gap: 8px; padding: 9px 14px; background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 10px; font-size: 13px; font-weight: 500; color: var(--ink-100); transition: all 0.15s; }
-  .verify-link:hover { background: var(--signal-bg); border-color: var(--signal); color: var(--signal-deep); }
-
-  .cta-foot { text-align: center; padding: 40px 0 8px; }
-  .cta-foot h2{ font-family: var(--font-display); font-size: 28px; font-weight: 800; letter-spacing: -0.02em; margin: 0 0 12px; }
-  .cta-foot p { color: var(--ink-500); margin: 0 0 20px; }
-</style>
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/icons.js"></script>
 </head>
 <body>
-<div class="compliance-frame fade-in">
 
-  <a class="nav-back" href="index.html">
-    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    Back to Goodlane
-  </a>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang-pill" id="langBtn" type="button">Español</button>
+    </nav>
+  </div>
+</header>
 
-  <!-- HERO -->
-  <div class="hero">
-    <span class="pill"><span class="pill-dot"></span> Compliance &amp; Trust</span>
-    <h1>We built Goodlane to follow the law,<br/>not exploit it.</h1>
-    <p>Every promise on this page is a written commitment. The incumbents bury terms in fine print, auto-enroll your kid in subscriptions you didn't ask for, and lock courses on day 366. We don't.</p>
+<main class="pub">
+  <p class="pub-eyebrow" data-en="Compliance" data-es="Cumplimiento">Compliance</p>
+  <h1 data-en="How the course follows Texas rules" data-es="Cómo el curso cumple las reglas de Texas">How the course follows Texas rules</h1>
+  <p class="pub-lead" data-en="Texas driver education is regulated by the Texas Department of Licensing and Regulation (TDLR) under Texas Education Code chapter 1001 and 16 TAC chapter 84. This page explains how the Goodlane parent-taught course applies those rules." data-es="La educación vial en Texas está regulada por el Departamento de Licencias y Regulación de Texas (TDLR) según el capítulo 1001 del Código de Educación de Texas y el capítulo 84 de 16 TAC. Esta página explica cómo el curso de Goodlane enseñado por los padres aplica esas reglas.">Texas driver education is regulated by the Texas Department of Licensing and Regulation (TDLR) under Texas Education Code chapter 1001 and 16 TAC chapter 84. This page explains how the Goodlane parent-taught course applies those rules.</p>
+
+  <div class="pub-callout">
+    <span data-provider-if-not="tdlr_license_number"><strong data-en="TDLR approval pending; enrollment opens after approval." data-es="Aprobación de TDLR pendiente; la inscripción abre después de la aprobación.">TDLR approval pending; enrollment opens after approval.</strong> <span data-en="Until then we take no enrollments or payments and issue no certificates." data-es="Hasta entonces no aceptamos inscripciones ni pagos, ni emitimos certificados.">Until then we take no enrollments or payments and issue no certificates.</span></span>
+    <span data-provider-if="tdlr_license_number" style="display:none"><span data-provider="licensed_name"></span> · <span data-en="TDLR license no." data-es="Licencia de TDLR n.º">TDLR license no.</span> <strong data-provider="tdlr_license_number"></strong></span>
   </div>
 
-  <!-- 4 TRUST PILLARS -->
-  <div class="pillars">
-    <div class="pillar">
-      <div class="pillar-icon" style="background: var(--racing);">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      </div>
-      <h3>State approval</h3>
-      <p>TDLR (Texas Department of Licensing and Regulation) approval pending. We follow the Program of Organized Instruction: every required topic, every minimum hour.</p>
-      <span class="pillar-status" style="color: #fbbf24;">In approval</span>
-    </div>
+  <h2 data-en="Classroom time" data-es="Tiempo de clase">Classroom time</h2>
+  <ul>
+    <li data-en="The classroom course is longer than the state’s 24-hour (1,440-minute) minimum. Module One is at least 6 hours." data-es="El curso de clase dura más que el mínimo estatal de 24 horas (1,440 minutos). El Módulo Uno dura al menos 6 horas.">The classroom course is longer than the state’s 24-hour (1,440-minute) minimum. Module One is at least 6 hours.</li>
+    <li data-en="Each chapter has a minimum time. Our server credits only active time: the timer pauses when the course isn’t the active tab or window, or after 60 seconds with no input." data-es="Cada capítulo tiene un tiempo mínimo. Nuestro servidor acredita solo el tiempo activo: el contador se pausa cuando el curso no es la pestaña o ventana activa, o después de 60 segundos sin actividad.">Each chapter has a minimum time. Our server credits only active time: the timer pauses when the course isn’t the active tab or window, or after 60 seconds with no input.</li>
+    <li data-en="Classroom time beyond the daily limit in Texas rules is not credited." data-es="El tiempo de clase por encima del límite diario de las reglas de Texas no se acredita.">Classroom time beyond the daily limit in Texas rules is not credited.</li>
+    <li data-en="The practice tools (simulator, camera practice, games) are optional and earn no classroom time." data-es="Las herramientas de práctica (simulador, práctica con cámara, juegos) son opcionales y no suman tiempo de clase.">The practice tools (simulator, camera practice, games) are optional and earn no classroom time.</li>
+  </ul>
 
-    <div class="pillar">
-      <div class="pillar-icon" style="background: #16a34a;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
-      </div>
-      <h3>ROSCA-clean</h3>
-      <p>The federal Restore Online Shoppers Confidence Act bans negative-option marketing without clear disclosure. We don't sell roadside assistance, recurring add-ons, or any subscription. One charge. Done.</p>
-      <span class="pillar-status" style="color: #16a34a;">Compliant</span>
-    </div>
+  <h2 data-en="Identity checks" data-es="Verificación de identidad">Identity checks</h2>
+  <p data-en="The student sets up personal questions at the start. During the course we ask them at random; each must be answered within 90 seconds. If more than 30% are answered wrong (after the first 10), the course locks until our staff verify the student’s identity. Every question, answer and result is recorded." data-es="El estudiante configura preguntas personales al empezar. Durante el curso las hacemos al azar; cada una se debe responder en 90 segundos. Si más del 30% de las respuestas son incorrectas (después de las primeras 10), el curso se bloquea hasta que nuestro personal verifique la identidad del estudiante. Cada pregunta, respuesta y resultado queda registrado.">The student sets up personal questions at the start. During the course we ask them at random; each must be answered within 90 seconds. If more than 30% are answered wrong (after the first 10), the course locks until our staff verify the student’s identity. Every question, answer and result is recorded.</p>
 
-    <div class="pillar">
-      <div class="pillar-icon" style="background: #16a34a;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-      </div>
-      <h3>COPPA-aware</h3>
-      <p>For students under 18, the parent confirms the account before any purchase. Minors can't authorize add-on charges. Cancellation works from the parent's email — not buried inside the kid's account.</p>
-      <span class="pillar-status" style="color: #16a34a;">Compliant</span>
-    </div>
+  <h2 data-en="Tests" data-es="Exámenes">Tests</h2>
+  <p data-en="Each chapter closes with a knowledge check (70% to pass). Each of the 12 modules ends with a test and the course ends with a final exam; the pass mark is 70%. A retest comes only after reviewing the module and uses different questions, correct answers are never shown, and failing the same test three times ends the course." data-es="Cada capítulo cierra con un repaso de conocimiento (se aprueba con 70%). Cada uno de los 12 módulos termina con un examen y el curso termina con un examen final; se aprueba con 70%. Solo se puede volver a presentar un examen después de repasar el módulo, el nuevo intento usa preguntas diferentes, nunca se muestran las respuestas correctas, y reprobar el mismo examen tres veces termina el curso.">Each chapter closes with a knowledge check (70% to pass). Each of the 12 modules ends with a test and the course ends with a final exam; the pass mark is 70%. A retest comes only after reviewing the module and uses different questions, correct answers are never shown, and failing the same test three times ends the course.</p>
 
-    <div class="pillar">
-      <div class="pillar-icon" style="background: #16a34a;">
-        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-      </div>
-      <h3>Lifetime access · 14-day refund</h3>
-      <p>Other courses void your purchase after 365 days, no notice. Yours never expires — even if your teen takes a year off. And if you change your mind in 14 days, full refund, no questions, even on partial completion.</p>
-      <span class="pillar-status" style="color: #16a34a;">Guaranteed</span>
-    </div>
+  <h2 data-en="The in-car part" data-es="La parte en el carro">The in-car part</h2>
+  <p data-en="In the parent-taught program the parent is the instructor. Texas requires 44 hours in the car: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation and 30 hours of practice, including at least 10 at night. Only the linked parent can add or certify sessions in the driving log; corrections keep the earlier version." data-es="En el programa enseñado por los padres, el padre es el instructor. Texas exige 44 horas en el carro: 7 horas de instrucción al volante, 7 horas de observación dentro del carro y 30 horas de práctica, de las cuales al menos 10 deben ser de noche. Solo el padre vinculado puede agregar o certificar sesiones en la bitácora; las correcciones conservan la versión anterior.">In the parent-taught program the parent is the instructor. Texas requires 44 hours in the car: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation and 30 hours of practice, including at least 10 at night. Only the linked parent can add or certify sessions in the driving log; corrections keep the earlier version.</p>
+
+  <h2 data-en="Contract, price and refunds" data-es="Contrato, precio y reembolsos">Contract, price and refunds</h2>
+  <p data-en="The parent signs an electronic enrollment contract before paying. The price is $29, paid once, with no subscription or add-ons. Cancel before midnight of the third business day after signing for a full refund; within 14 days of enrollment, a full refund if the course is not finished; after that, a pro rata refund for the classroom hours not completed; refunds paid within 30 days. See the <a href='refunds.html'>refund policy</a>." data-es="El padre firma un contrato electrónico de inscripción antes de pagar. El precio es $29, en un solo pago, sin suscripción ni extras. Cancela antes de la medianoche del tercer día hábil después de firmar para recibir reembolso completo; dentro de los 14 días posteriores a la inscripción, reembolso completo si el curso no está terminado; después, reembolso proporcional por las horas de clase no completadas; los reembolsos se pagan dentro de 30 días. Consulta la <a href='refunds.html'>política de reembolso</a>.">The parent signs an electronic enrollment contract before paying. The price is $29, paid once, with no subscription or add-ons. Cancel before midnight of the third business day after signing for a full refund; within 14 days of enrollment, a full refund if the course is not finished; after that, a pro rata refund for the classroom hours not completed; refunds paid within 30 days. See the <a href="refunds.html">refund policy</a>.</p>
+
+  <h2 data-en="Certificates" data-es="Certificados">Certificates</h2>
+  <p data-en="Once licensed, we issue the TDLR driver education certificate (DEE-964) electronically when the requirements are met, and report it to TDLR. We withhold a certificate only for an unpaid obligation." data-es="Una vez con licencia, emitimos electrónicamente el certificado de educación vial de TDLR (DEE-964) cuando se cumplen los requisitos, y lo reportamos a TDLR. Solo retenemos un certificado por una deuda pendiente.">Once licensed, we issue the TDLR driver education certificate (DEE-964) electronically when the requirements are met, and report it to TDLR. We withhold a certificate only for an unpaid obligation.</p>
+
+  <h2 data-en="Records" data-es="Registros">Records</h2>
+  <p data-en="We keep each student’s records (contract, classroom time, identity checks, answers and grades, driving log, certificates) for at least 3 years, as 16 TAC §84.81 requires, and make them available to TDLR. Record changes are written to a hash-chained audit log. See the <a href='privacy.html'>privacy policy</a>." data-es="Guardamos los registros de cada estudiante (contrato, tiempo de clase, verificaciones de identidad, respuestas y calificaciones, bitácora de manejo, certificados) durante al menos 3 años, como exige 16 TAC §84.81, y los ponemos a disposición de TDLR. Los cambios a los registros se escriben en un registro de auditoría encadenado con hashes. Consulta la <a href='privacy.html'>política de privacidad</a>.">We keep each student’s records (contract, classroom time, identity checks, answers and grades, driving log, certificates) for at least 3 years, as 16 TAC §84.81 requires, and make them available to TDLR. Record changes are written to a hash-chained audit log. See the <a href="privacy.html">privacy policy</a>.</p>
+
+  <h2 data-en="Complaints" data-es="Quejas">Complaints</h2>
+  <p data-en="You can file a complaint with the Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711, 1-800-803-9202 or 512-463-6599, fax 512-463-9468, <a href='https://www.tdlr.texas.gov/help/' target='_blank' rel='noopener'>tdlr.texas.gov/help</a>." data-es="Puedes presentar una queja ante el Departamento de Licencias y Regulación de Texas, P.O. Box 12157, Austin, Texas 78711, 1-800-803-9202 o 512-463-6599, fax 512-463-9468, <a href='https://www.tdlr.texas.gov/help/' target='_blank' rel='noopener'>tdlr.texas.gov/help</a>.">You can file a complaint with the Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711, 1-800-803-9202 or 512-463-6599, fax 512-463-9468, <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a>.</p>
+
+  <h2 data-en="Check the rules yourself" data-es="Consulta las reglas tú mismo">Check the rules yourself</h2>
+  <ul>
+    <li><a href="https://www.tdlr.texas.gov/driver/education/parent-taught/" target="_blank" rel="noopener" data-en="TDLR: parent-taught driver education" data-es="TDLR: educación vial enseñada por los padres">TDLR: parent-taught driver education</a></li>
+    <li><a href="https://www.tdlr.texas.gov/driver/driver.htm" target="_blank" rel="noopener" data-en="TDLR: driver education and safety" data-es="TDLR: educación y seguridad vial">TDLR: driver education and safety</a></li>
+    <li><a href="https://statutes.capitol.texas.gov/Docs/ED/htm/ED.1001.htm" target="_blank" rel="noopener" data-en="Texas Education Code chapter 1001" data-es="Código de Educación de Texas, capítulo 1001">Texas Education Code chapter 1001</a></li>
+    <li><a href="https://www.dps.texas.gov/internetforms/Forms/DL-7.pdf" target="_blank" rel="noopener" data-en="Texas Driver Handbook DL-7 (DPS, English, PDF)" data-es="Manual del Conductor de Texas DL-7 (DPS, inglés, PDF)">Texas Driver Handbook DL-7 (DPS, English, PDF)</a></li>
+    <li><a href="https://www.dps.texas.gov/internetforms/Forms/DL-7S.pdf" target="_blank" rel="noopener" data-en="Texas Driver Handbook DL-7S (DPS, Spanish, PDF)" data-es="Manual del Conductor de Texas DL-7S (DPS, español, PDF)">Texas Driver Handbook DL-7S (DPS, Spanish, PDF)</a></li>
+  </ul>
+</main>
+
+<footer class="pub-footer">
+  <div class="pub-footer-inner">
+    <span>© 2026 Goodlane</span>
+    <nav aria-label="Legal">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
+      <a href="compliance.html" data-en="Compliance" data-es="Cumplimiento">Compliance</a>
+    </nav>
   </div>
+</footer>
 
-  <!-- WHAT WE DON'T DO -->
-  <h2 class="section-h">What Goodlane won't do.</h2>
-  <p class="section-sub">A list of practices we've audited from competitors' BBB filings and refused to copy.</p>
-
-  <div class="deny-list">
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Auto-enroll your minor in a recurring subscription</h4>
-        <p>A Texas competitor ties their discounted course price to a 30-day "free" Allstate Roadside trial that renews at $5/mo, with cancellation only available via the minor's login. We don't do this.</p>
-        <div class="deny-cite">Reference: BBB complaints citing FTC ROSCA &amp; TX Bus &amp; Comm §17.46(b)(24)</div>
-      </div>
-    </div>
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Use "minister's discounts" — a fake list price next to a fake sale price</h4>
-        <p>Competitors list "$115 → $74 today only" permanently. We don't. Our price is the price.</p>
-      </div>
-    </div>
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Expire your purchased course after a year</h4>
-        <p>Industry-standard contracts let providers void a course you paid for at day 366 with no notice. Lifetime access is non-negotiable for us.</p>
-      </div>
-    </div>
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Force per-page timers that lock you on a slide for 60 seconds</h4>
-        <p>TDLR rules require minimum total hours, not per-slide timers — that's a competitor invention. We track real engagement; idle time pauses the clock; quiz wins count toward your hours.</p>
-        <div class="deny-cite">Reference: TDLR Rule 84, Texas Education Code Ch. 1001 Subchapter C</div>
-      </div>
-    </div>
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Charge processing fees on refunds</h4>
-        <p>Some industry players keep 10% as a "processing fee" on refunds. Ours are 100% within the 14-day window.</p>
-      </div>
-    </div>
-    <div class="deny-row">
-      <div class="deny-cross">✗</div>
-      <div class="deny-content">
-        <h4>Sell or share your data with marketing partners</h4>
-        <p>Student progress data stays inside Goodlane. Beyond our payment processor, we share it only where Texas law requires, such as with TDLR, which regulates driver education.</p>
-      </div>
-    </div>
-  </div>
-
-  <!-- COMPARISON TABLE -->
-  <h2 class="section-h">Side-by-side.</h2>
-  <p class="section-sub">How Goodlane policy compares to publicly-documented competitor practices.</p>
-
-  <div class="compare-table">
-    <table>
-      <thead>
-        <tr>
-          <th style="width: 38%;">Policy</th>
-          <th style="width: 28%;">Aceable (per BBB)</th>
-          <th style="width: 16%;">Industry standard</th>
-          <th style="width: 18%;">Goodlane</th>
-        </tr>
-      </thead>
-      <tbody>
-        <tr>
-          <td><strong>Bundled recurring add-ons</strong></td>
-          <td><span class="no">Yes — $5/mo Roadside</span></td>
-          <td><span class="no">Often</span></td>
-          <td><span class="me">Never</span></td>
-        </tr>
-        <tr>
-          <td><strong>Course expiration</strong></td>
-          <td>365 days</td>
-          <td>365 days typical</td>
-          <td><span class="me">Lifetime</span></td>
-        </tr>
-        <tr>
-          <td><strong>Refund window</strong></td>
-          <td>30 days, only if not started</td>
-          <td>3–30 days, often with fees</td>
-          <td><span class="me">14 days, no questions</span></td>
-        </tr>
-        <tr>
-          <td><strong>Per-slide forced timer</strong></td>
-          <td><span class="no">Yes</span></td>
-          <td><span class="no">Yes</span></td>
-          <td><span class="me">No — engagement-based</span></td>
-        </tr>
-        <tr>
-          <td><strong>Cancel sub from parent account</strong></td>
-          <td><span class="no">Must use minor's login</span></td>
-          <td>—</td>
-          <td><span class="me">Not applicable (no subs)</span></td>
-        </tr>
-        <tr>
-          <td><strong>Sells/shares student data</strong></td>
-          <td>Allstate Roadside data sharing</td>
-          <td>Varies</td>
-          <td><span class="me">Never</span></td>
-        </tr>
-        <tr>
-          <td><strong>Pricing transparency</strong></td>
-          <td><span class="no">"List price → discounted"</span></td>
-          <td><span class="no">Common</span></td>
-          <td><span class="me">One flat price</span></td>
-        </tr>
-      </tbody>
-    </table>
-  </div>
-
-  <!-- VERIFY -->
-  <div class="verify">
-    <h2>Don't take our word for it.</h2>
-    <p>Verify any of these claims directly with the regulators and laws we reference.</p>
-    <div class="verify-links">
-      <a class="verify-link" href="https://www.tdlr.texas.gov/driver/" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-        TDLR Driver Education
-      </a>
-      <a class="verify-link" href="https://www.ftc.gov/legal-library/browse/statutes/restore-online-shoppers-confidence-act" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-        FTC: ROSCA
-      </a>
-      <a class="verify-link" href="https://www.ftc.gov/legal-library/browse/rules/childrens-online-privacy-protection-rule-coppa" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-        FTC: COPPA
-      </a>
-      <a class="verify-link" href="https://www.bbb.org/us/tx/austin/profile/real-estate-school/aceable-0825-1000135026/complaints" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-        Aceable BBB record
-      </a>
-      <a class="verify-link" href="https://statutes.capitol.texas.gov/Docs/BC/htm/BC.17.htm" target="_blank" rel="noopener">
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6M15 3h6v6M10 14L21 3"/></svg>
-        TX Bus &amp; Comm Code §17
-      </a>
-    </div>
-  </div>
-
-  <!-- CTA -->
-  <div class="cta-foot">
-    <h2>Drivers ed shouldn't require a lawyer.</h2>
-    <p>Try Goodlane. See how the actual product feels.</p>
-    <a href="plans.html" class="btn btn-primary btn-lg">Get started →</a>
-  </div>
-
-</div>
-<script src="scripts/i18n.js"></script>
-<script src="scripts/lang-toggle.js"></script>
+<script>
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  var btn = document.getElementById('langBtn');
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-' + lang); if (v != null) el.innerHTML = v;
+    });
+    btn.textContent = lang === 'es' ? 'English' : 'Español';
+    btn.lang = lang === 'es' ? 'en' : 'es';
+  }
+  btn.addEventListener('click', function () {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+})();
+</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

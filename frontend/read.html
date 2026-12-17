@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   /* ---------- Lean reader.
        Text-first. No gamification, no XP, no streaks, no 3D.
@@ -53,6 +53,8 @@
   .prog-line .fill { height: 100%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 0 999px 999px 0; transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
 
   /* Reading content — serif body, wide margins, calm rhythm */
+  .gate-note { max-width: 640px; margin: 24px auto 0; padding: 0 22px; }
+  .gate-note:empty { display: none; }
   .reader {
     max-width: 640px; margin: 0 auto; padding: 44px 22px 140px;
     font-family: var(--font-body);
@@ -200,7 +202,14 @@
     color: var(--signal-deep); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--hairline);
   }
   .bottombar .save:hover { color: var(--ink-50); background: var(--bg-3); }
+.chapter-media { margin: 28px 0; }
+.chapter-media-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--hairline); background: var(--bg-3); }
+.chapter-media-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.chapter-media figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-500); }
+.chapter-media figcaption .tag { font-weight: 700; color: var(--signal); letter-spacing: .04em; font-size: 12px; }
+.chapter-media figcaption a { color: var(--signal); font-weight: 600; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 
@@ -213,6 +222,7 @@
 </div>
 <div class="prog-line"><div class="fill" id="progFill" style="width: 0%"></div></div>
 
+<div class="gate-note" id="gateNote"></div>
 <div class="reader" id="reader">
   <p style="color: var(--ink-500); font-family: var(--font-body); font-size: 14px;">
     Loading chapter…
@@ -231,6 +241,7 @@
 <script src="scripts/app.js"></script>
 <script src="scripts/curriculum.js"></script>
 <script src="scripts/curriculum_es.js"></script>
+<script src="scripts/compliance/gate-messages.js"></script>
 <script>
 (async function () {
   // ---------- State ----------
@@ -255,14 +266,12 @@
 
   // Locked chapter (opened by URL before finishing the previous one): show a
   // clear message instead of content the server won't credit.
+  let gateStatus = {};
   window.__apexGate = fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'same-origin' })
-    .then(r => r.ok ? r.json() : {}).then(j => j.unlocked !== false).catch(() => true);
+    .then(r => r.ok ? r.json() : {}).then(j => { gateStatus = j || {}; return j.unlocked !== false; }).catch(() => true);
   function showLocked(el) {
-    const es = (localStorage.getItem('apex_lang') === 'es');
-    el.innerHTML = '<div style="max-width:520px;margin:96px auto;text-align:center;font-family:var(--font-body,Inter),system-ui,sans-serif;">'
-      + '<h1 style="font-family:var(--font-display,Fraunces),serif;font-size:28px;color:var(--ink-50);margin:0 0 12px;">' + (es ? 'Este capítulo está bloqueado' : 'This chapter is locked') + '</h1>'
-      + '<p style="color:var(--ink-400);font-size:15px;line-height:1.6;margin:0 0 24px;">' + (es ? 'Los capítulos se abren en orden. Termina el capítulo anterior para continuar.' : 'Chapters open in order. Finish the previous chapter to continue.') + '</p>'
-      + '<a href="dashboard.html" class="btn btn-primary">' + (es ? 'Volver a mi curso' : 'Back to my course') + '</a></div>';
+    // The server says why: previous chapter, module assessment, test in progress, course failed.
+    el.innerHTML = window.APEX_GATE ? APEX_GATE.lockedHtml(gateStatus) : '';
   }
 
   // ---------- Bilingual overlay (uses curriculum_es for content) ----------
@@ -278,7 +287,13 @@
     const body   = chapterField('body') || [];
     const rule   = chapterField('rule') || chapter.rule;
     const kp     = chapterField('keyPoints') || chapter.keyPoints || [];
-    const quiz   = chapter.quiz || [];  // quiz answers stay in English for now
+    // Knowledge check in the student's language. The server grades by option
+    // index, so the Spanish overlay is used only when it lines up exactly.
+    const esQuiz = (lang === 'es' && esData && Array.isArray(esData.quiz)) ? esData.quiz : null;
+    const quiz = (esQuiz && chapter.quiz && esQuiz.length === chapter.quiz.length &&
+                  esQuiz.every((q, i) => q && q.correct === chapter.quiz[i].correct &&
+                                         (q.options || []).length === (chapter.quiz[i].options || []).length))
+      ? esQuiz : (chapter.quiz || []);
 
     // Crumb + progress
     document.getElementById('crumb').textContent =
@@ -301,6 +316,25 @@
       T(chapter.minutes + ' min · reading', chapter.minutes + ' min · lectura') +
       '</div>');
     body.forEach(p => parts.push('<p>' + escapeHtml(p) + '</p>'));
+
+    // Required multimedia (e.g. TDLR's CSEA "Flashing Lights" video, TPWD's
+    // water-safety video, POI 11.1.5(A)). Embedded from the official source
+    // via youtube-nocookie; the CSP allows only that frame origin.
+    const media = chapterField('media') || chapter.media || [];
+    media.forEach(m => {
+      const id = String(m.embedUrl || '').match(/youtube\.com\/embed\/([A-Za-z0-9_-]{6,20})/);
+      if (!id) return;
+      const mins = m.durationSec ? Math.round(m.durationSec / 60) : null;
+      parts.push('<figure class="chapter-media">');
+      parts.push('<div class="chapter-media-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + id[1] +
+        '?rel=0" title="' + escapeHtml(m.title || '') + '" loading="lazy" ' +
+        'allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>');
+      parts.push('<figcaption><span class="tag">' + (m.required ? T('REQUIRED VIDEO', 'VIDEO OBLIGATORIO') : T('VIDEO', 'VIDEO')) + '</span> ' +
+        escapeHtml(m.title || '') + (m.provider ? ' · ' + escapeHtml(m.provider) : '') +
+        (mins ? ' · ' + mins + ' min' : '') +
+        (m.url ? ' · <a href="' + escapeHtml(m.url) + '" target="_blank" rel="noopener">' + T('Open on YouTube', 'Abrir en YouTube') + '</a>' : '') +
+        '</figcaption></figure>');
+    });
 
     if (rule && (rule.title || rule.body)) {
       parts.push('<div class="rule-callout">');
@@ -327,7 +361,7 @@
     // require pass to enable the Next button.)
     if (quiz.length) {
       parts.push('<div class="quiz-gate">');
-      parts.push('<h3>' + T('Check for understanding', 'Verificación de comprensión') + '</h3>');
+      parts.push('<h3>' + T('Knowledge check', 'Comprobación de conocimientos') + '</h3>');
       parts.push('<p class="quiz-sub">' +
         T('Answer to unlock the next chapter. You can retake.',
           'Responde para desbloquear el siguiente capítulo. Puedes reintentarlo.') +
@@ -417,7 +451,15 @@
     }
     if (err === 'quiz_not_passed') return T('Answer the chapter questions and score at least 70% to continue.',
                                             'Responde las preguntas del capítulo con al menos 70% para continuar.');
+    if (err === 'chapter_locked' && detail.reason === 'module_assessment')
+      return T('Pass the Module ' + detail.module + ' assessment first.', 'Primero aprueba la evaluación del módulo ' + detail.module + '.');
+    if (err === 'chapter_locked' && detail.reason === 'assessment_in_progress')
+      return T('A graded test is open. Finish it first.', 'Hay una prueba calificada abierta. Termínala primero.');
+    if (err === 'chapter_locked' && detail.reason === 'course_failed')
+      return T('The course was failed. Course content is closed.', 'El curso se reprobó. El contenido del curso está cerrado.');
     if (err === 'chapter_locked') return T('Finish the previous chapter first.', 'Termina primero el capítulo anterior.');
+    if (err === 'identity_check_pending' || err === 'identity_check_required')
+      return T('Answer your identity check first.', 'Primero responde tu verificación de identidad.');
     return T('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.');
   }
 
@@ -480,7 +522,8 @@
   }
 
   function isPaused() {
-    return document.hidden || (Date.now() - lastInputAt > IDLE_MS);
+    // APEX_TIMER_HOLD: required break or daily cap (scripts/compliance/limits-notice.js).
+    return document.hidden || !!window.APEX_TIMER_HOLD || (Date.now() - lastInputAt > IDLE_MS);
   }
 
   function renderTimeBox() {
@@ -579,6 +622,8 @@
   if (!(await window.__apexGate)) { showLocked(document.getElementById('reader')); document.querySelectorAll('.bottombar, .prog-line').forEach(n => { n.style.display = 'none'; }); document.getElementById('crumb').textContent = ''; return; }
   render();
   loadFloorStatus();
+  // After a failed module assessment: "review required" note on this chapter.
+  if (window.APEX_GATE) APEX_GATE.reviewBanner(chapter.id, document.getElementById('gateNote'));
 })();
 </script>
 <script type="module">
@@ -595,5 +640,6 @@
   }
 </script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

@@ -3,210 +3,267 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — User Agreement</title>
+<title data-en="Goodlane — Terms of use" data-es="Goodlane — Términos de uso">Goodlane — Terms of use</title>
+<meta name="description" content="Terms of use for the Goodlane Texas parent-taught driver education course." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { background: var(--bg-1); padding: 0; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 100px; line-height: 1.65; color: var(--ink-300); }
-  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
-  .back:hover { background: var(--bg-3); color: var(--ink-50); }
-  h1{ font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); margin: 18px 0 6px; }
-  h2{ font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink-50); margin: 28px 0 8px; }
-  h3 { font-family: var(--font-body); font-size: 15px; font-weight: 700; color: var(--ink-50); margin: 18px 0 4px; }
-  p, li { font-size: 14.5px; }
-  ul { padding-left: 20px; }
-  .crumb { font-family: var(--font-body); font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
-  .legal-meta { font-family: var(--font-body); font-size: 11.5px; color: var(--ink-700); margin: 6px 0 24px; }
-  .lang-switch { font-size: 12px; color: var(--ink-500); margin-bottom: 18px; }
-  .lang-switch a { color: var(--signal-deep); }
-  .callout { padding: 14px 18px; border-radius: 12px; background: #fef3c7; border: 1px solid #f3d7b1; color: #8a6d36; margin: 14px 0; font-size: 13.5px; }
-</style>
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/icons.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="javascript:history.back()">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    <span>Back</span>
-  </a>
 
-  <div class="lang-switch">
-    <a href="#en" onclick="showLang('en'); return false;">English</a> · <a href="#es" onclick="showLang('es'); return false;">Español</a>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang-pill" id="langBtn" type="button">Español</button>
+    </nav>
   </div>
+</header>
+
+<main class="pub">
 
   <!-- ENGLISH -->
-  <section id="lang-en">
-    <div class="crumb">USER AGREEMENT · TERMS OF SERVICE</div>
-    <h1>Goodlane User Agreement</h1>
-    <p class="legal-meta">Last updated: 2026-05-06 · Effective: 2026-05-06</p>
+  <section data-lang="en">
+    <p class="pub-eyebrow">Terms of use</p>
+    <h1>Goodlane terms of use</h1>
+    <p class="pub-meta">Version 2026-12-16 · Last updated December 16, 2026</p>
 
-    <p>This agreement is between you ("you," "your") and Goodlane ("Goodlane," "we," "us"), the operator of this driver education platform. By creating an account or using Goodlane, you agree to be bound by these terms. If you don't agree, don't use the service.</p>
+    <p>These terms are an agreement between you and the provider named in section 1 (“Goodlane”, “we”, “us”). They apply to the Goodlane website and the Texas parent-taught driver education course. By creating an account or using the course, you agree to them. If you are under 18, your parent or legal guardian must agree to them for you. If you don’t agree, please don’t use Goodlane.</p>
 
-    <h2>1. Who can use Goodlane</h2>
+    <h2>1. Who provides the course</h2>
+    <p>The course is provided by <strong data-provider="licensed_name"></strong>, which operates under the name Goodlane.
+      <span data-provider-if="tdlr_license_number">Texas Department of Licensing and Regulation (TDLR) driver education provider license no. <strong data-provider="tdlr_license_number"></strong>.</span>
+      <span data-provider-if-not="tdlr_license_number"><strong>TDLR approval pending; enrollment opens after approval.</strong> Until TDLR licenses the course, no one can enroll or pay, and no completion certificate can be issued.</span></p>
+    <p><span data-provider-if="address">Address: <span data-provider="address"></span>. </span><span data-provider-if="phone">Phone: <a data-provider="phone"></a>. </span>Email: <a data-provider="support_email" href="contact.html">support</a>.</p>
+
+    <h2>2. How the parent-taught course works</h2>
     <ul>
-      <li>You must be at least 14 years old to create a teen account.</li>
-      <li>If you are under 18, your parent or legal guardian must consent to your use of APEX. By creating a teen account, you confirm a parent has consented.</li>
-      <li>Parent/guardian accounts are for individuals 18 or older who supervise a teen's behind-the-wheel practice.</li>
-      <li>You must provide accurate information and keep your account credentials secret. You are responsible for activity under your account.</li>
+      <li><strong>The parent is the instructor and the account holder.</strong> A parent or other person allowed by Texas Education Code §1001.112 to teach the parent-taught course (“the parent”) opens the parent account, signs the enrollment contract, pays, and is the instructor for the in-car part.</li>
+      <li><strong>The teen has a linked account.</strong> The student uses their own account, linked to the parent’s enrollment with an invite code. A student account that is not linked to an active enrollment cannot open the course.</li>
+      <li><strong>The classroom part is online.</strong> The student completes the classroom course on Goodlane. It is longer than the state’s 24-hour classroom minimum.</li>
+      <li><strong>The in-car part is with the parent.</strong> Texas requires 44 hours in the car: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of practice, including at least 10 hours at night. The parent records each in-car session in the Goodlane driving log and certifies it.</li>
+      <li>The parent is responsible for meeting TDLR’s requirements for parent-taught instructors, including requesting the parent-taught program designation from TDLR before instruction begins.</li>
     </ul>
 
-    <h2>2. What Goodlane is — and what it isn't</h2>
+    <h2>3. Eligibility</h2>
     <ul>
-      <li>Goodlane delivers Texas TDLR-aligned teen driver education content (more than the state’s 24-hour classroom minimum), behind-the-wheel logging tools, and practice simulations. Goodlane is a study and tracking tool — not a substitute for real on-road practice with a licensed adult.</li>
-      <li>Goodlane is regulated by the Texas Department of Licensing and Regulation (TDLR). When applicable, our TDLR Provider License number is displayed in the site footer.</li>
-      <li>Goodlane does NOT issue Texas driver licenses. Licensing is solely administered by the Texas Department of Public Safety. Goodlane issues the course-completion certificate (TDLR-prescribed format) that you present at the DPS.</li>
-      <li>The driving simulator and games are educational practice. They cannot replicate real-world conditions and do not certify physical driving ability.</li>
+      <li>The student must be at least 14 years old to begin the classroom course. Texas sets the ages for the learner license and the driver license.</li>
+      <li>The parent must be at least 18, must be eligible to teach under Texas Education Code §1001.112 (for example, its license-history and driving-record requirements), and must confirm that eligibility when enrolling. Giving false eligibility information ends the enrollment.</li>
+      <li>We do not accept accounts from anyone under 13.</li>
     </ul>
 
-    <h2>3. Acceptable use</h2>
-    <p>You agree NOT to:</p>
+    <h2>4. Accounts</h2>
     <ul>
-      <li>Share your account, certificate, or completion credentials with anyone else.</li>
-      <li>Falsify behind-the-wheel hours, GPS locations, or parent signatures. Falsifying records on TDLR-regulated forms is a state offense.</li>
-      <li>Reverse-engineer, scrape at scale, copy, or redistribute Goodlane course content. The course is licensed to you for personal study only.</li>
-      <li>Attempt to bypass topic gating, manipulate quiz scores, or exploit the simulator.</li>
-      <li>Use Goodlane while operating a vehicle. Pull over and park before logging drives.</li>
-      <li>Upload or submit content that is illegal, abusive, infringing, or misleading.</li>
-    </ul>
-    <p>We may suspend or terminate accounts that violate these rules. If your account is terminated for falsified records, your completion certificate is void.</p>
-
-    <h2>4. Behind-the-wheel logging and GPS</h2>
-    <ul>
-      <li>To verify your behind-the-wheel hours, Goodlane requests location access during a logged drive. GPS coordinates are stored with the drive entry.</li>
-      <li>Your parent or guardian co-signs each drive entry through their parent account. Their e-signature is treated as a legally binding attestation that the drive occurred as recorded.</li>
-      <li>If TDLR audits your records, Goodlane may share your drive logs (including GPS) with TDLR or law enforcement as legally required.</li>
+      <li>You can sign in with an email and password or with Google sign-in. Keep your sign-in details private. You are responsible for what happens under your account.</li>
+      <li>Each account belongs to one person. The student’s account may be used only by the student, and the parent’s account only by the parent.</li>
+      <li>Give us accurate information. The student’s legal name must match their government ID, because it is printed on the certificate.</li>
     </ul>
 
-    <h2>5. Payments and refunds</h2>
+    <h2>5. The enrollment contract</h2>
+    <p>Before any payment, the parent signs an electronic enrollment contract for the student. It records the student’s legal name, date of birth, address and phone; the provider’s name and license number; the price; the refund policy; the start date and the date by which the course must be finished; and how to file a complaint with TDLR. We email a copy to the parent and keep it in the student’s file. If these terms and the signed contract differ, the contract controls for that enrollment.</p>
+
+    <h2>6. Course rules</h2>
     <ul>
-      <li>If Goodlane charges a fee for the course, the price is shown before checkout. We do not auto-renew without explicit consent.</li>
-      <li>Refund policy: full refund within 7 days of purchase if you have completed less than 25% of the course (≤ 8 hours of credited engagement). After that, no refunds. Refund requests go to <a href="mailto:support@apexdrivers.example">support@apexdrivers.example</a>.</li>
-      <li>Course-completion certificates are non-transferable.</li>
+      <li><strong>Time floors.</strong> Each chapter has a minimum time. Only active time counts: the timer pauses when the course is not the active tab or window, or after 60 seconds with no input. A chapter can’t be completed before its minimum time is reached.</li>
+      <li><strong>Daily limit.</strong> Texas rules limit how much instruction a student may receive in one day. Classroom time beyond the daily limit is not credited.</li>
+      <li><strong>Identity checks.</strong> At the start, the student sets up answers to personal questions. During the course we ask those questions at random. Each one must be answered within 90 seconds. If too many are answered wrong (more than 30% after the first 10), the course locks until our staff verify the student’s identity.</li>
+      <li><strong>Knowledge checks.</strong> Each chapter ends with a short knowledge check. A score of at least 70% completes the chapter.</li>
+      <li><strong>Module tests and the final exam.</strong> Each of the 12 modules ends with a test, and the course ends with a final exam. The pass mark is 70%. Each module opens only after the previous module’s test is passed. After a failed test, the student must review that module before retesting, and each retest uses different questions. We do not show the correct answers. <strong>Failing the same test three times ends the course</strong>: the failure is recorded, the enrollment ends, and the <a href="refunds.html">refund policy</a> applies.</li>
+      <li><strong>Deadline.</strong> The student must finish by the deadline in the enrollment contract. Any extension needs the parent’s written agreement.</li>
     </ul>
 
-    <h2>6. Disclaimer of warranty</h2>
-    <p>Goodlane IS PROVIDED "AS IS." WE MAKE NO WARRANTY THAT THE SERVICE WILL BE UNINTERRUPTED, ERROR-FREE, OR THAT IT WILL CAUSE YOU TO PASS ANY DPS OR DRIVING TEST. EDUCATION HELPS; OUTCOMES DEPEND ON YOU.</p>
-    <p>SAFE DRIVING IS YOUR RESPONSIBILITY. ANYTHING YOU LEARN ON Goodlane IS GENERAL EDUCATIONAL CONTENT. ALWAYS FOLLOW REAL-WORLD ROAD CONDITIONS, LAWS, AND THE INSTRUCTIONS OF YOUR LICENSED SUPERVISING ADULT.</p>
-
-    <h2>7. Limitation of liability</h2>
-    <p>To the maximum extent permitted by law, Goodlane's total liability for any claim is limited to the greater of (a) the amount you paid Goodlane in the 12 months before the claim, or (b) $50. Goodlane is NOT liable for indirect, consequential, incidental, or punitive damages, including any loss arising from real-world driving incidents. If you are in an accident, this is not Goodlane's responsibility.</p>
-
-    <h2>8. Account termination</h2>
+    <h2>7. Certificates</h2>
     <ul>
-      <li>You may delete your account at any time through Settings or by emailing support. Deletion removes your personal data within 30 days, except where retention is required by TDLR (course records held 3 years post-completion).</li>
-      <li>We may terminate accounts for violations of these terms, fraud, or non-payment.</li>
+      <li>When the requirements are met, we issue the TDLR driver education certificate (DEE-964) electronically. The learner license part is issued after Module One (at least 6 hours of classroom instruction and a passed Module One test). The driver license part is issued after the whole classroom course and every test are passed and the parent has recorded and certified the required in-car hours. We report certificates to TDLR as its rules require.</li>
+      <li>We withhold a certificate only if the student has an unpaid obligation to us (Texas Education Code §1001.355).</li>
+      <li>If a certificate has an error, we correct it free of charge.</li>
+      <li>Finishing the course does not guarantee that the Texas Department of Public Safety (DPS) will issue a license. DPS sets its own tests and requirements.</li>
     </ul>
 
-    <h2>9. Dispute resolution and governing law</h2>
+    <h2>8. Price and refunds</h2>
+    <p>The course costs $29, paid once. You can cancel for a full refund before midnight of the third business day after signing the contract (Texas Education Code §1001.401). Within 14 days of enrollment you get a full refund if the course is not finished. After that, you get a pro rata refund for the classroom hours not completed. Refunds are paid within 30 days. The full policy is on the <a href="refunds.html">refund policy page</a>.</p>
+
+    <h2>9. Acceptable use</h2>
+    <p>You agree not to:</p>
     <ul>
-      <li>This agreement is governed by the laws of the State of Texas.</li>
-      <li>You and Goodlane agree to resolve any dispute first by good-faith negotiation. If that fails, disputes will be resolved by binding individual arbitration in Travis County, Texas, under the rules of the American Arbitration Association — except for small-claims-court matters, which either party may bring.</li>
-      <li>You waive your right to participate in a class action against APEX. Disputes must be brought individually.</li>
+      <li>let anyone else take the course, answer identity questions, or take tests for the student;</li>
+      <li>record in-car time that did not happen, or certify a session you did not supervise. Falsifying driver education records can be a crime in Texas;</li>
+      <li>use scripts, bots or other tools to run the timer, answer questions or get around the course rules;</li>
+      <li>use Goodlane while driving. Record a session after you have parked;</li>
+      <li>copy, resell or publish the course content, or try to break into the service.</li>
+    </ul>
+    <p>If these rules are broken we may suspend the account, record what happened in the student’s file, and end the enrollment. A refund is then worked out under the <a href="refunds.html">refund policy</a>.</p>
+
+    <h2>10. Practice tools</h2>
+    <p>The 3D simulator, camera practice and games are optional. They earn no classroom time and don’t replace real driving with the parent. The camera practice runs on your device; see the <a href="privacy.html">privacy policy</a>.</p>
+
+    <h2>11. Records we must keep</h2>
+    <p>Texas requires us to keep student records, including the enrollment contract, classroom time and test records, identity checks, the driving log and certificates, for at least 3 years (16 TAC §84.81), and to show them to TDLR on request. Because of this, some records can’t be deleted when you ask, even if you close your account. The <a href="privacy.html">privacy policy</a> explains what we keep and why.</p>
+
+    <h2>12. Safety and liability</h2>
+    <p>Driving is dangerous. The course teaches Texas traffic law and safe driving, but the parent decides when and where the student is ready to drive, and the student must obey traffic laws. We are not responsible for what happens while anyone is driving. To the extent Texas law allows, our total liability to you for any claim is limited to the amount you paid us. Nothing in these terms limits any right you have under Texas law, including your rights under Texas Education Code chapter 1001.</p>
+
+    <h2>13. Complaints</h2>
+    <p>Please contact us first so we can try to fix the problem. You can also file a complaint with the Texas Department of Licensing and Regulation at any time:</p>
+    <ul>
+      <li>Mail: Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711</li>
+      <li>Phone: 1-800-803-9202 (toll free) or 512-463-6599 · Fax: 512-463-9468</li>
+      <li>Online: <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a></li>
     </ul>
 
-    <h2>10. Changes to this agreement</h2>
-    <p>We may update these terms. If we change them in a material way, we will email account holders and post a notice on the dashboard at least 14 days before they take effect. Continued use after the effective date means you accept the changes.</p>
+    <h2>14. Texas law</h2>
+    <p>These terms are governed by the laws of the State of Texas. Any lawsuit about them is brought in a court in Texas.</p>
 
-    <h2>11. Contact</h2>
-    <p>Questions: <a href="mailto:support@apexdrivers.example">support@apexdrivers.example</a><br>
-    Mailing: Goodlane, [TX address on file with TDLR]</p>
+    <h2>15. Changes to these terms</h2>
+    <p>If we change these terms, we publish a new version with a new date, and we ask you to accept it the next time you sign in. Changes don’t alter a contract you have already signed unless you agree.</p>
 
-    <div class="callout"><strong>If you are a parent reviewing this for your teen:</strong> Section 4 (BTW logging) and Section 6 (driving safety disclaimer) are the most important. By approving your teen's account, you accept that GPS-verified drive logs may be reviewed by TDLR.</div>
+    <h2>16. Contact</h2>
+    <p>Email <a data-provider="support_email" href="contact.html">support</a> or use the <a href="contact.html">contact page</a>.<span data-provider-if="support_hours"> Support hours: <span data-provider="support_hours"></span>.</span></p>
   </section>
 
-  <!-- SPANISH -->
-  <section id="lang-es" style="display: none;">
-    <div class="crumb">ACUERDO DE USUARIO · TÉRMINOS DE SERVICIO</div>
-    <h1>Acuerdo de Usuario de Goodlane</h1>
-    <p class="legal-meta">Última actualización: 2026-05-06 · Vigencia: 2026-05-06</p>
+  <!-- ESPAÑOL -->
+  <section data-lang="es" hidden>
+    <p class="pub-eyebrow">Términos de uso</p>
+    <h1>Términos de uso de Goodlane</h1>
+    <p class="pub-meta">Versión 2026-12-16 · Última actualización: 16 de diciembre de 2026</p>
 
-    <p>Este acuerdo es entre tú ("tú", "tu") y Goodlane ("Goodlane", "nosotros"), operador de esta plataforma de educación vial. Al crear una cuenta o usar Goodlane, aceptas estos términos. Si no aceptas, no uses el servicio.</p>
+    <p>Estos términos son un acuerdo entre tú y el proveedor indicado en la sección 1 (“Goodlane”, “nosotros”). Se aplican al sitio web de Goodlane y al curso de educación vial de Texas enseñado por los padres. Al crear una cuenta o usar el curso, los aceptas. Si tienes menos de 18 años, tu padre, madre o tutor legal debe aceptarlos por ti. Si no estás de acuerdo, por favor no uses Goodlane.</p>
 
-    <h2>1. Quién puede usar Goodlane</h2>
+    <h2>1. Quién ofrece el curso</h2>
+    <p>El curso lo ofrece <strong data-provider="licensed_name"></strong>, que opera con el nombre Goodlane.
+      <span data-provider-if="tdlr_license_number">Licencia de proveedor de educación vial del Departamento de Licencias y Regulación de Texas (TDLR) n.º <strong data-provider="tdlr_license_number"></strong>.</span>
+      <span data-provider-if-not="tdlr_license_number"><strong>Aprobación de TDLR pendiente; la inscripción abre después de la aprobación.</strong> Hasta que TDLR otorgue la licencia del curso, nadie puede inscribirse ni pagar, y no se puede emitir ningún certificado.</span></p>
+    <p><span data-provider-if="address">Dirección: <span data-provider="address"></span>. </span><span data-provider-if="phone">Teléfono: <a data-provider="phone"></a>. </span>Correo: <a data-provider="support_email" href="contact.html">soporte</a>.</p>
+
+    <h2>2. Cómo funciona el curso enseñado por los padres</h2>
     <ul>
-      <li>Debes tener al menos 14 años para crear una cuenta de adolescente.</li>
-      <li>Si eres menor de 18 años, tu padre o tutor legal debe consentir tu uso de APEX. Al crear una cuenta de adolescente, confirmas que un padre ha consentido.</li>
-      <li>Las cuentas de padre/tutor son para personas de 18 años o más que supervisan la práctica al volante de un adolescente.</li>
-      <li>Debes proporcionar información veraz y mantener tus credenciales en secreto. Eres responsable de la actividad bajo tu cuenta.</li>
+      <li><strong>El padre o la madre es el instructor y el titular de la cuenta.</strong> Un padre, una madre u otra persona autorizada por el Código de Educación de Texas §1001.112 para enseñar el curso (“el padre”) abre la cuenta de padre, firma el contrato de inscripción, paga y es el instructor de la parte en el carro.</li>
+      <li><strong>El adolescente tiene una cuenta vinculada.</strong> El estudiante usa su propia cuenta, vinculada a la inscripción del padre con un código de invitación. Una cuenta de estudiante que no esté vinculada a una inscripción activa no puede abrir el curso.</li>
+      <li><strong>La parte de clase es en línea.</strong> El estudiante completa el curso de clase en Goodlane. Dura más que el mínimo estatal de 24 horas de clase.</li>
+      <li><strong>La parte en el carro es con el padre.</strong> Texas exige 44 horas en el carro: 7 horas de instrucción al volante, 7 horas de observación dentro del carro y 30 horas de práctica, de las cuales al menos 10 deben ser de noche. El padre registra y certifica cada sesión en la bitácora de manejo de Goodlane.</li>
+      <li>El padre es responsable de cumplir los requisitos de TDLR para instructores del programa enseñado por los padres, incluido solicitar a TDLR la designación del programa antes de empezar la instrucción.</li>
     </ul>
 
-    <h2>2. Qué es Goodlane — y qué no es</h2>
+    <h2>3. Requisitos</h2>
     <ul>
-      <li>Goodlane entrega contenido de educación vial alineado con TDLR Texas (más del mínimo estatal de 24 horas de clase), herramientas para registrar manejo al volante y simulaciones. Goodlane es una herramienta de estudio — no sustituye la práctica real con un adulto licenciado.</li>
-      <li>Goodlane está regulado por el Departamento de Licencias y Regulación de Texas (TDLR). Nuestro número de Licencia de Proveedor TDLR se muestra en el pie del sitio.</li>
-      <li>Goodlane NO emite licencias de conducir de Texas. Las licencias son emitidas únicamente por el Departamento de Seguridad Pública de Texas. Goodlane emite el certificado de finalización (formato prescrito por TDLR) que presentas en el DPS.</li>
-      <li>El simulador y los juegos son práctica educativa. No replican condiciones reales ni certifican habilidad física para manejar.</li>
+      <li>El estudiante debe tener al menos 14 años para empezar el curso de clase. Texas fija las edades para el permiso de aprendizaje y la licencia de manejo.</li>
+      <li>El padre debe tener al menos 18 años, cumplir los requisitos para enseñar del Código de Educación de Texas §1001.112 (por ejemplo, los de historial de licencia y de récord de manejo) y confirmarlo al inscribirse. Dar información falsa sobre estos requisitos termina la inscripción.</li>
+      <li>No aceptamos cuentas de menores de 13 años.</li>
     </ul>
 
-    <h2>3. Uso aceptable</h2>
-    <p>Aceptas NO:</p>
+    <h2>4. Cuentas</h2>
     <ul>
-      <li>Compartir tu cuenta, certificado o credenciales con nadie más.</li>
-      <li>Falsificar horas de manejo, ubicaciones GPS, o firmas de padres. Falsificar registros de formularios regulados por TDLR es delito estatal.</li>
-      <li>Hacer ingeniería inversa, copiar o redistribuir el contenido del curso. El curso está licenciado solo para tu estudio personal.</li>
-      <li>Saltar el orden de los temas, manipular puntajes o explotar el simulador.</li>
-      <li>Usar Goodlane mientras conduces. Estaciónate antes de registrar manejo.</li>
-      <li>Subir contenido ilegal, abusivo, que infrinja derechos o engañoso.</li>
+      <li>Puedes entrar con correo y contraseña o con Google. Mantén privados tus datos de acceso. Eres responsable de lo que pase en tu cuenta.</li>
+      <li>Cada cuenta pertenece a una sola persona. La cuenta del estudiante solo la usa el estudiante, y la del padre solo el padre.</li>
+      <li>Danos información verdadera. El nombre legal del estudiante debe coincidir con su identificación oficial, porque se imprime en el certificado.</li>
     </ul>
 
-    <h2>4. Registro al volante y GPS</h2>
+    <h2>5. El contrato de inscripción</h2>
+    <p>Antes de cualquier pago, el padre firma un contrato electrónico de inscripción para el estudiante. Incluye el nombre legal, la fecha de nacimiento, la dirección y el teléfono del estudiante; el nombre y número de licencia del proveedor; el precio; la política de reembolso; la fecha de inicio y la fecha límite para terminar el curso; y cómo presentar una queja ante TDLR. Enviamos una copia al padre por correo y la guardamos en el expediente del estudiante. Si estos términos y el contrato firmado no coinciden, el contrato prevalece para esa inscripción.</p>
+
+    <h2>6. Reglas del curso</h2>
     <ul>
-      <li>Para verificar tus horas de manejo, Goodlane solicita acceso a tu ubicación durante un manejo registrado. Las coordenadas GPS se guardan con el registro.</li>
-      <li>Tu padre o tutor co-firma cada registro a través de su cuenta. Su firma electrónica es legalmente vinculante como atestación de que el manejo ocurrió como se registró.</li>
-      <li>Si TDLR audita tus registros, Goodlane puede compartir tus datos (incluido GPS) con TDLR o autoridades cuando la ley lo requiera.</li>
+      <li><strong>Tiempos mínimos.</strong> Cada capítulo tiene un tiempo mínimo. Solo cuenta el tiempo activo: el contador se pausa cuando el curso no es la pestaña o ventana activa, o después de 60 segundos sin actividad. Un capítulo no se puede completar antes de llegar a su tiempo mínimo.</li>
+      <li><strong>Límite diario.</strong> Las reglas de Texas limitan cuánta instrucción puede recibir un estudiante en un día. El tiempo de clase por encima del límite diario no se acredita.</li>
+      <li><strong>Verificación de identidad.</strong> Al empezar, el estudiante responde preguntas personales. Durante el curso hacemos esas preguntas al azar. Cada una se debe responder en 90 segundos. Si demasiadas respuestas son incorrectas (más del 30% después de las primeras 10), el curso se bloquea hasta que nuestro personal verifique la identidad del estudiante.</li>
+      <li><strong>Repasos de conocimiento.</strong> Cada capítulo termina con un repaso corto. Con 70% o más se completa el capítulo.</li>
+      <li><strong>Exámenes de módulo y examen final.</strong> Cada uno de los 12 módulos termina con un examen, y el curso termina con un examen final. Se aprueba con 70%. Cada módulo se abre solo después de aprobar el examen del módulo anterior. Después de reprobar un examen, el estudiante debe repasar ese módulo antes de volver a presentarlo, y cada nuevo intento usa preguntas diferentes. No mostramos las respuestas correctas. <strong>Reprobar el mismo examen tres veces termina el curso</strong>: se registra el resultado, la inscripción termina y se aplica la <a href="refunds.html">política de reembolso</a>.</li>
+      <li><strong>Fecha límite.</strong> El estudiante debe terminar antes de la fecha límite del contrato. Cualquier extensión requiere el acuerdo por escrito del padre.</li>
     </ul>
 
-    <h2>5. Pagos y reembolsos</h2>
+    <h2>7. Certificados</h2>
     <ul>
-      <li>Si Goodlane cobra por el curso, el precio se muestra antes del pago. No renovamos automáticamente sin tu consentimiento explícito.</li>
-      <li>Política de reembolso: reembolso completo dentro de los 7 días de compra si has completado menos del 25% del curso (≤ 8 horas acreditadas). Después, no hay reembolsos. Solicítalos en <a href="mailto:support@apexdrivers.example">support@apexdrivers.example</a>.</li>
-      <li>Los certificados de finalización son intransferibles.</li>
+      <li>Cuando se cumplen los requisitos, emitimos electrónicamente el certificado de educación vial de TDLR (DEE-964). La parte del permiso de aprendizaje se emite después del Módulo Uno (al menos 6 horas de instrucción de clase y el examen del Módulo Uno aprobado). La parte de la licencia de manejo se emite cuando se aprueban todo el curso de clase y todos los exámenes y el padre ha registrado y certificado las horas en el carro requeridas. Reportamos los certificados a TDLR como lo exigen sus reglas.</li>
+      <li>Solo retenemos un certificado si el estudiante tiene una deuda pendiente con nosotros (Código de Educación de Texas §1001.355).</li>
+      <li>Si un certificado tiene un error, lo corregimos sin costo.</li>
+      <li>Terminar el curso no garantiza que el Departamento de Seguridad Pública de Texas (DPS) emita una licencia. El DPS tiene sus propios exámenes y requisitos.</li>
     </ul>
 
-    <h2>6. Renuncia de garantías</h2>
-    <p>Goodlane SE PROPORCIONA "TAL CUAL". NO GARANTIZAMOS QUE EL SERVICIO ESTÉ LIBRE DE ERRORES NI QUE TE HARÁ APROBAR EXAMEN ALGUNO. LA EDUCACIÓN AYUDA; LOS RESULTADOS DEPENDEN DE TI.</p>
-    <p>MANEJAR CON SEGURIDAD ES TU RESPONSABILIDAD. SIGUE SIEMPRE LAS CONDICIONES REALES DEL CAMINO, LAS LEYES, Y LAS INSTRUCCIONES DE TU SUPERVISOR ADULTO LICENCIADO.</p>
+    <h2>8. Precio y reembolsos</h2>
+    <p>El curso cuesta $29, en un solo pago. Puedes cancelar con reembolso completo antes de la medianoche del tercer día hábil después de firmar el contrato (Código de Educación de Texas §1001.401). Dentro de los 14 días posteriores a la inscripción recibes reembolso completo si el curso no está terminado. Después, recibes un reembolso proporcional por las horas de clase no completadas. Los reembolsos se pagan dentro de 30 días. La política completa está en la <a href="refunds.html">página de reembolsos</a>.</p>
 
-    <h2>7. Limitación de responsabilidad</h2>
-    <p>En la máxima medida permitida por la ley, la responsabilidad total de Goodlane por cualquier reclamo se limita al mayor de (a) lo que pagaste a Goodlane en los 12 meses previos, o (b) $50. Goodlane NO es responsable por daños indirectos, consecuentes, incidentales o punitivos, incluyendo pérdidas por incidentes reales de manejo.</p>
-
-    <h2>8. Terminación de cuenta</h2>
+    <h2>9. Uso aceptable</h2>
+    <p>Aceptas no:</p>
     <ul>
-      <li>Puedes eliminar tu cuenta en Configuración o por correo. La eliminación retira tus datos personales en 30 días, salvo cuando TDLR exige retención (registros del curso por 3 años después de finalizar).</li>
-      <li>Podemos terminar cuentas por violaciones, fraude o falta de pago.</li>
+      <li>dejar que otra persona tome el curso, conteste las preguntas de identidad o presente los exámenes por el estudiante;</li>
+      <li>registrar tiempo en el carro que no ocurrió, ni certificar una sesión que no supervisaste. Falsificar registros de educación vial puede ser delito en Texas;</li>
+      <li>usar scripts, bots u otras herramientas para correr el contador, contestar preguntas o saltarse las reglas del curso;</li>
+      <li>usar Goodlane mientras manejas. Registra la sesión después de estacionarte;</li>
+      <li>copiar, revender o publicar el contenido del curso, o intentar entrar sin autorización al servicio.</li>
+    </ul>
+    <p>Si se rompen estas reglas, podemos suspender la cuenta, anotar lo ocurrido en el expediente del estudiante y terminar la inscripción. El reembolso se calcula entonces según la <a href="refunds.html">política de reembolso</a>.</p>
+
+    <h2>10. Herramientas de práctica</h2>
+    <p>El simulador 3D, la práctica con cámara y los juegos son opcionales. No suman tiempo de clase y no reemplazan el manejo real con el padre. La práctica con cámara funciona en tu dispositivo; consulta la <a href="privacy.html">política de privacidad</a>.</p>
+
+    <h2>11. Registros que debemos guardar</h2>
+    <p>Texas nos exige guardar los registros del estudiante, incluidos el contrato de inscripción, el tiempo de clase y los exámenes, las verificaciones de identidad, la bitácora de manejo y los certificados, durante al menos 3 años (16 TAC §84.81), y mostrarlos a TDLR cuando lo pida. Por eso, algunos registros no se pueden borrar cuando lo pides, aunque cierres tu cuenta. La <a href="privacy.html">política de privacidad</a> explica qué guardamos y por qué.</p>
+
+    <h2>12. Seguridad y responsabilidad</h2>
+    <p>Manejar es peligroso. El curso enseña las leyes de tránsito de Texas y a manejar con seguridad, pero el padre decide cuándo y dónde el estudiante está listo para manejar, y el estudiante debe obedecer las leyes de tránsito. No somos responsables de lo que ocurra mientras alguien maneja. En la medida en que la ley de Texas lo permita, nuestra responsabilidad total ante ti por cualquier reclamo se limita a lo que nos pagaste. Nada en estos términos limita los derechos que tienes según la ley de Texas, incluidos tus derechos según el capítulo 1001 del Código de Educación de Texas.</p>
+
+    <h2>13. Quejas</h2>
+    <p>Por favor contáctanos primero para intentar resolver el problema. También puedes presentar una queja ante el Departamento de Licencias y Regulación de Texas en cualquier momento:</p>
+    <ul>
+      <li>Correo postal: Texas Department of Licensing and Regulation, P.O. Box 12157, Austin, Texas 78711</li>
+      <li>Teléfono: 1-800-803-9202 (gratuito) o 512-463-6599 · Fax: 512-463-9468</li>
+      <li>En línea: <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a></li>
     </ul>
 
-    <h2>9. Resolución de disputas y ley aplicable</h2>
-    <ul>
-      <li>Este acuerdo se rige por las leyes del Estado de Texas.</li>
-      <li>Tú y Goodlane acuerdan resolver disputas primero por negociación de buena fe. Si falla, las disputas se resuelven por arbitraje individual vinculante en el Condado de Travis, Texas, bajo reglas de la American Arbitration Association — excepto disputas de tribunal de menor cuantía.</li>
-      <li>Renuncias a participar en demandas colectivas contra APEX. Las disputas deben presentarse individualmente.</li>
-    </ul>
+    <h2>14. Ley de Texas</h2>
+    <p>Estos términos se rigen por las leyes del Estado de Texas. Cualquier demanda sobre ellos se presenta ante un tribunal de Texas.</p>
 
-    <h2>10. Cambios al acuerdo</h2>
-    <p>Podemos actualizar estos términos. Si los cambios son materiales, enviaremos correo y publicaremos aviso en el panel al menos 14 días antes. El uso continuado tras la fecha vigente significa que aceptas los cambios.</p>
+    <h2>15. Cambios a estos términos</h2>
+    <p>Si cambiamos estos términos, publicamos una nueva versión con nueva fecha y te pedimos que la aceptes la próxima vez que entres. Los cambios no modifican un contrato que ya firmaste, salvo que estés de acuerdo.</p>
 
-    <h2>11. Contacto</h2>
-    <p>Preguntas: <a href="mailto:support@apexdrivers.example">support@apexdrivers.example</a></p>
-
-    <div class="callout"><strong>Si eres padre revisando esto:</strong> Sección 4 (registro al volante) y Sección 6 (descargo de responsabilidad de manejo) son las más importantes. Al aprobar la cuenta de tu adolescente, aceptas que TDLR puede revisar los registros GPS.</div>
+    <h2>16. Contacto</h2>
+    <p>Escribe a <a data-provider="support_email" href="contact.html">soporte</a> o usa la <a href="contact.html">página de contacto</a>.<span data-provider-if="support_hours"> Horario de soporte: <span data-provider="support_hours"></span>.</span></p>
   </section>
-</div>
+
+</main>
+
+<footer class="pub-footer">
+  <div class="pub-footer-inner">
+    <span>© 2026 Goodlane</span>
+    <nav aria-label="Legal">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
+      <a href="compliance.html" data-en="Compliance" data-es="Cumplimiento">Compliance</a>
+    </nav>
+  </div>
+</footer>
 
 <script>
-  function showLang(l) {
-    document.getElementById('lang-en').style.display = l === 'en' ? '' : 'none';
-    document.getElementById('lang-es').style.display = l === 'es' ? '' : 'none';
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  var btn = document.getElementById('langBtn');
+  function apply() {
+    document.documentElement.lang = lang;
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-' + lang); if (v != null) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-lang]').forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== lang; });
+    btn.textContent = lang === 'es' ? 'English' : 'Español';
+    btn.lang = lang === 'es' ? 'en' : 'es';
   }
-  // Load with current language preference
-  try {
-    const v = localStorage.getItem('apex_lang');
-    if (v === 'es') showLang('es');
-  } catch (e) {}
+  btn.addEventListener('click', function () {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+})();
 </script>
-<script src="scripts/i18n.js"></script>
-<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

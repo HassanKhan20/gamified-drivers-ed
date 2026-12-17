@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); padding: 0; }
   .wrap { max-width: 800px; margin: 0 auto; padding: 24px 18px 100px; }
@@ -166,11 +166,12 @@
   .ack-card label { display: flex; gap: 10px; align-items: flex-start; font-size: 13.5px; cursor: pointer; }
   .ack-card .btn-row { display: flex; gap: 10px; margin-top: 16px; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="parent.html">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
     <span>Parent dashboard</span>
   </a>
 
@@ -193,10 +194,10 @@
 <div class="ps-mask" id="psMask">
   <div class="ps-card">
     <button class="ps-close" id="psClose" aria-label="Close">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      <span data-icon="x" style="font-size:18px" aria-hidden="true"></span>
     </button>
     <div class="ps-progress" id="psProgress"></div>
-    <div class="ps-visual" id="psVisual"><div class="glyph" id="psGlyph">★</div></div>
+    <div class="ps-visual" id="psVisual"><div class="glyph" id="psGlyph"><span data-icon="star" aria-hidden="true"></span></div></div>
     <div class="ps-content">
       <div class="ps-tag" id="psTag">SHORT 1 / 1</div>
       <h3 id="psTitle">—</h3>
@@ -233,7 +234,7 @@
       const title = lang === 'es' ? t.title_es : t.title_en;
       return `
         <div class="topic-card ${isDone ? 'done' : ''}" data-id="${t.id}">
-          <div class="num">${isDone ? '✓' : (i + 1)}</div>
+          <div class="num">${isDone ? GLIcon('check-mark-button') : (i + 1)}</div>
           <div>
             <div class="ttl">${title}</div>
             <div class="sub">${t.shorts.length} ${T('shorts', 'shorts')} · ${t.minutes} ${T('min', 'min')}</div>
@@ -277,7 +278,7 @@
     if (isAck) {
       const ack = lang === 'es' ? t.ack_es : t.ack_en;
       document.getElementById('psVisual').className = 'ps-visual';
-      document.getElementById('psGlyph').textContent = '✓';
+      document.getElementById('psGlyph').innerHTML = GLIcon('check-mark-button');
       document.getElementById('psTag').textContent =
         T('ACKNOWLEDGE', 'CONFIRMAR');
       document.getElementById('psTitle').textContent = T('Got it?', '¿Entendido?');
@@ -330,5 +331,6 @@
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("parent");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

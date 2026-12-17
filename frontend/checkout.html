@@ -3,28 +3,17 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Enroll · Goodlane</title>
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<title data-en="Payment · Goodlane" data-es="Pago · Goodlane">Payment · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
 <style>
-  body { background: var(--bg-1); }
-  .wrap { max-width: 520px; margin: 0 auto; padding: 56px 20px; }
-  .card { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 24px;
-          padding: 32px; box-shadow: var(--shadow-lg); }
-  .plan-name { font-family: var(--font-body), system-ui, sans-serif; font-weight: 800; font-size: 24px; margin: 0 0 6px; }
-  .price { font-size: 52px; font-weight: 800; letter-spacing: -.03em; color: var(--ink-50); margin: 12px 0 2px; }
+  .price { font-size: 52px; font-weight: 800; letter-spacing: -.03em; color: var(--ink-50); margin: 12px 0 2px; line-height: 1; }
   .price .c { font-size: 22px; vertical-align: super; color: var(--ink-500); }
-  .blurb { color: var(--ink-500); line-height: 1.55; margin: 8px 0 20px; }
-  ul.feat { list-style: none; padding: 0; margin: 0 0 22px; }
-  ul.feat li { padding: 8px 0 8px 26px; position: relative; border-bottom: 1px solid var(--hairline); }
-  ul.feat li:before { content: '✓'; position: absolute; left: 0; color: var(--signal); font-weight: 800; }
-  .btn-go { display: block; width: 100%; padding: 16px; border: 0; border-radius: 999px; box-shadow: var(--shadow-primary);
-            background: var(--signal-soft); color: var(--signal-ink); font-weight: 700; font-size: 16px; cursor: pointer; }
-  .btn-go:disabled { background: var(--ink-900); cursor: default; }
-  .proto { font-family: var(--font-body); font-size: 11px; letter-spacing: .1em;
-           text-transform: uppercase; color: var(--ink-500); text-align: center; margin-top: 14px; }
-  .err { color: var(--danger); min-height: 1.2em; margin-top: 10px; text-align: center; }
-  .muted { color: var(--ink-500); font-size: 13px; text-align: center; margin-top: 18px; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <header class="app-nav">
@@ -33,90 +22,104 @@
   </div>
 </header>
 
-  <main class="wrap">
-    <div class="card">
-      <p style="font-family: var(--font-body);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--signal-deep);font-weight:700;margin:0 0 10px;" id="eyebrow">Enroll</p>
-      <h1 class="plan-name" id="planName">Parent-Taught Teen Driver Ed</h1>
-      <p class="blurb" id="blurb"></p>
-      <div class="price"><span class="c">$</span><span id="price">29</span></div>
-      <p style="color:var(--ink-500);font-size:12.5px;margin:0 0 18px;" id="oneTime">One-time · no auto-renew</p>
-      <ul class="feat" id="feat"></ul>
-      <button class="btn-go" id="go" disabled>…</button>
-      <p class="err" id="err"></p>
-      <p class="proto" id="proto">Secure one-time enrollment · No subscriptions</p>
-      <p class="muted"><a href="dashboard.html" id="later" style="color:var(--signal);">Maybe later</a></p>
+<main class="fam-wrap narrow">
+  <!-- Teen without a linked, active enrolment -->
+  <section class="fam-card" id="teenView" hidden>
+    <p class="fam-eyebrow" data-en="Course access" data-es="Acceso al curso">Course access</p>
+    <h1 class="fam-h1" data-en="Your parent enrolls you" data-es="Tu padre o madre te inscribe">Your parent enrolls you</h1>
+    <p class="fam-sub" id="teenMsg" data-en="In the parent-taught course your parent or legal guardian is the instructor. They create a parent account, sign the enrollment contract and pay, then send you an invite code. Enter it to link your account."
+       data-es="En el curso impartido por los padres, tu padre, madre o tutor legal es el instructor. Crea una cuenta de padre, firma el contrato de inscripción y paga, y luego te envía un código de invitación. Escríbelo para vincular tu cuenta."></p>
+    <div class="fam-actions"><a class="btn btn-primary" href="join.html" data-en="I have an invite code →" data-es="Tengo un código de invitación →">I have an invite code →</a></div>
+  </section>
+
+  <!-- Parent: pay for a signed enrolment -->
+  <section class="fam-card" id="payView" hidden>
+    <p class="fam-eyebrow" data-en="Step 4 · Payment" data-es="Paso 4 · Pago">Step 4 · Payment</p>
+    <h1 class="fam-h1" id="planName" data-en="Parent-Taught Teen Driver Ed" data-es="Educación Vial para Adolescentes Impartida por los Padres">Parent-Taught Teen Driver Ed</h1>
+    <p class="fam-sub" id="forStudent"></p>
+    <div class="price"><span class="c">$</span><span id="price">29</span></div>
+    <p class="fam-sub" data-en="One payment · the only charge in your contract · no subscription" data-es="Un solo pago · el único cargo de tu contrato · sin suscripción"></p>
+    <p class="fam-note" data-en="Your contract is signed. Full refund if you cancel before midnight of the 3rd business day after signing, or within 14 days if the course isn't finished; after that, a refund for the classroom time not completed."
+       data-es="Tu contrato está firmado. Reembolso completo si cancelas antes de la medianoche del 3.er día hábil después de firmar, o dentro de 14 días si el curso no está terminado; después, un reembolso por el tiempo de clase no completado."></p>
+    <div class="fam-actions">
+      <button class="btn btn-primary btn-lg" id="go" data-en="Pay and open the course" data-es="Pagar y abrir el curso">Pay and open the course</button>
+      <a class="btn btn-secondary" id="contractLink" href="contract.html" data-en="View contract" data-es="Ver contrato">View contract</a>
     </div>
-  </main>
+    <p class="fam-err" id="err" role="alert"></p>
+  </section>
 
-  <script src="scripts/api.js"></script>
-  <script src="scripts/app.js"></script>
-  <script>
-  (function () {
-    function lang() { try { const v = localStorage.getItem('apex_lang'); if (v==='es'||v==='en') return v; } catch(e){} return 'en'; }
-    function T(en, es) { return lang() === 'es' ? es : en; }
+  <p class="fam-warn" id="closed" hidden data-en="Enrollment opens after Goodlane is approved by the Texas Department of Licensing and Regulation (TDLR). No payment is taken before then."
+     data-es="La inscripción abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe a Goodlane. No se cobra nada antes."></p>
+</main>
 
-    const goBtn = document.getElementById('go');
-    const errEl = document.getElementById('err');
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var T = GLF.T, api = GLF.api, $ = function (id) { return document.getElementById(id); };
+  var enrollmentId = null;
 
-    // Localize static chrome.
-    document.getElementById('eyebrow').textContent = T('Enroll', 'Inscríbete');
-    document.getElementById('oneTime').textContent = T('One-time · no auto-renew', 'Pago único · sin renovación automática');
-    document.getElementById('proto').textContent = T('Secure one-time enrollment · No subscriptions', 'Inscripción única segura · Sin suscripciones');
-    document.getElementById('later').textContent = T('Maybe later', 'Quizás después');
-    document.title = T('Enroll · Goodlane', 'Inscríbete · Goodlane');
-
-    async function init() {
-      // Must be signed in.
-      const me = await APEX.refresh();
-      if (!me || !me.user) { location.href = 'login.html'; return; }
-      // Already entitled → straight to dashboard.
-      if (Array.isArray(me.allowedTracks) && me.allowedTracks.includes('teen')) {
-        location.href = 'dashboard.html'; return;
-      }
-      // Load the PTDE plan from the catalog.
-      let plan = null;
+  async function init() {
+    GLF.applyLang();
+    var me;
+    try { me = await api('GET', '/api/me'); }
+    catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/checkout.html' + location.search); return; }
+    var tracks = me.allowedTracks || [];
+    if (me.user.role === 'teen') {
+      if (tracks.indexOf('teen') !== -1) { location.href = 'dashboard.html'; return; }
       try {
-        const r = await fetch('/api/plans');
-        const { plans } = await r.json();
-        plan = (plans || []).find(p => p.sku === 'ptde');
+        var f = await api('GET', '/api/family/me');
+        if (f.linked) {
+          $('teenMsg').textContent = T(
+            'Your account is linked. The course opens when your parent completes payment. Enrollment status: ',
+            'Tu cuenta está vinculada. El curso se abre cuando tu padre o madre complete el pago. Estado de la inscripción: ') +
+            GLF.statusLabel(f.enrollment.status) + '.';
+          document.querySelector('#teenView .fam-actions').hidden = true;
+        }
       } catch (e) {}
-      if (plan) {
-        document.getElementById('planName').textContent = plan.name;
-        document.getElementById('price').textContent = Math.round(plan.price_cents / 100);
-        document.getElementById('blurb').textContent = T(
-          'The complete Texas teen course (more than the state’s 24-hour minimum), parent-taught — curriculum, parent track, and BTW logbook.',
-          'El curso completo para adolescentes de Texas, con supervisión de un padre — currículo, módulo para padres y bitácora de manejo.'
-        );
-      }
-      document.getElementById('feat').innerHTML = [
-        T('All 12 modules · 2,055 minutes of interactive content', 'Los 12 módulos · 2,055 minutos de contenido interactivo'),
-        T('3D drive simulator, mini-games & hazard drills', 'Simulador de manejo 3D, minijuegos y prácticas de peligros'),
-        T('Parent track + behind-the-wheel logbook (DE-964 export)', 'Módulo para padres + bitácora de manejo (exporta DE-964)'),
-        T('English & Spanish', 'Inglés y español'),
-      ].map(f => `<li>${f}</li>`).join('');
-
-      goBtn.disabled = false;
-      goBtn.textContent = T('Complete enrollment →', 'Completar inscripción →');
+      $('teenView').hidden = false; return;
     }
+    var prov = await api('GET', '/api/provider');
+    if (!prov.enrollment_open) { $('closed').hidden = false; return; }
+    var fam = await api('GET', '/api/family/me');
+    var list = fam.enrollments || [];
+    var qid = parseInt(new URLSearchParams(location.search).get('enrollment') || '', 10);
+    var enr = list.find(function (e) { return e.id === qid; }) || list.find(function (e) { return e.status === 'signed'; });
+    if (!enr) {
+      location.href = list.some(function (e) { return e.status === 'active'; }) ? 'parent.html' : 'enroll.html';
+      return;
+    }
+    if (enr.status === 'draft') { location.href = 'enroll.html?id=' + enr.id; return; }
+    if (enr.status !== 'signed') { location.href = 'parent.html'; return; }
+    enrollmentId = enr.id;
+    try {
+      var plans = (await api('GET', '/api/plans')).plans || [];
+      var plan = plans.find(function (p) { return p.sku === 'ptde'; });
+      if (plan) $('price').textContent = (plan.price_cents / 100).toFixed(2).replace(/\.00$/, '');
+    } catch (e) {}
+    var name = [enr.student_legal_first, enr.student_legal_last].filter(Boolean).join(' ');
+    $('forStudent').textContent = T('Student: ', 'Estudiante: ') + name;
+    $('contractLink').href = 'contract.html?id=' + enr.id;
+    $('payView').hidden = false;
+  }
 
-    goBtn.addEventListener('click', async () => {
-      goBtn.disabled = true; goBtn.textContent = T('Enrolling…', 'Inscribiendo…'); errEl.textContent = '';
-      try {
-        await APEX.checkout('ptde');
-        location.href = 'identity-setup.html';
-      } catch (e) {
-        errEl.textContent = (e && e.status === 401)
-          ? T('Please sign in first.', 'Primero inicia sesión.')
-          : T('Enrollment failed — please retry.', 'La inscripción falló — intenta de nuevo.');
-        goBtn.disabled = false; goBtn.textContent = T('Complete enrollment →', 'Completar inscripción →');
-        if (e && e.status === 401) setTimeout(() => location.href = 'login.html', 1200);
-      }
-    });
+  $('go').addEventListener('click', async function () {
+    $('go').disabled = true; $('err').textContent = '';
+    try {
+      await api('POST', '/api/checkout', { sku: 'ptde', enrollment_id: enrollmentId });
+      location.href = 'parent.html?paid=1';
+    } catch (e) {
+      $('err').textContent = e.status === 503
+        ? T('Payments are not available right now. Nothing was charged. Please try again later.',
+            'Los pagos no están disponibles ahora. No se cobró nada. Inténtalo más tarde.')
+        : GLF.errMsg(e);
+      $('go').disabled = false;
+    }
+  });
 
-    init();
-  })();
-  </script>
-  <script src="scripts/i18n.js"></script>
-  <script src="scripts/lang-toggle.js"></script>
+  init();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

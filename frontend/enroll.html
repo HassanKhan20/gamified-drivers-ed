@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Enroll your teen · Goodlane" data-es="Inscribe a tu adolescente · Goodlane">Enroll your teen · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="parent.html" data-en="Family" data-es="Familia">Family</a>
+      <a href="enroll.html" aria-current="page" data-en="Enroll" data-es="Inscripción">Enroll</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Parent-taught · Texas" data-es="Impartido por los padres · Texas">Parent-taught · Texas</p>
+  <h1 class="fam-h1" data-en="Enroll your teen" data-es="Inscribe a tu adolescente">Enroll your teen</h1>
+  <p class="fam-lead" data-en="You are the account holder and the instructor. Three steps: confirm you can teach, enter your student's details, then read and sign the enrollment contract. You pay only after signing."
+     data-es="Tú eres el titular de la cuenta y el instructor. Tres pasos: confirma que puedes enseñar, escribe los datos de tu estudiante y luego lee y firma el contrato de inscripción. Pagas solo después de firmar.">
+    You are the account holder and the instructor.</p>
+
+  <div id="closed" class="fam-warn" hidden data-en="Enrollment opens after Goodlane is approved by the Texas Department of Licensing and Regulation (TDLR). No payment is taken before then."
+       data-es="La inscripción abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe a Goodlane. No se cobra nada antes."></div>
+  <div id="teenNote" class="fam-note" hidden>
+    <span data-en="Enrollment is done by your parent or legal guardian. If they gave you an invite code, enter it here:" data-es="La inscripción la hace tu padre, madre o tutor legal. Si te dieron un código de invitación, escríbelo aquí:"></span>
+    <a href="join.html" data-en="Join with a code →" data-es="Unirme con un código →"></a>
+  </div>
+  <div id="verifyNote" class="fam-warn" hidden data-en="Verify your email address before you sign: open the link we emailed you. You can fill in the steps now."
+       data-es="Verifica tu correo antes de firmar: abre el enlace que te enviamos. Puedes llenar los pasos ahora."></div>
+
+  <ol class="fam-steps" id="steps" hidden>
+    <li id="st1" data-en="1 · Instructor" data-es="1 · Instructor"></li>
+    <li id="st2" data-en="2 · Student" data-es="2 · Estudiante"></li>
+    <li id="st3" data-en="3 · Contract" data-es="3 · Contrato"></li>
+    <li id="st4" data-en="4 · Payment" data-es="4 · Pago"></li>
+  </ol>
+
+  <!-- STEP 1: instructor eligibility -->
+  <section class="fam-card" id="step1" hidden>
+    <h2 data-en="Parent-instructor eligibility" data-es="Elegibilidad del padre o la madre instructor">Parent-instructor eligibility</h2>
+    <p class="fam-sub" data-en="Texas law (Education Code §1001.112) sets who may teach a parent-taught course. DPS checks your driving record when your teen applies for a licence."
+       data-es="La ley de Texas (Código de Educación §1001.112) define quién puede enseñar un curso impartido por los padres. El DPS revisa tu historial de manejo cuando tu adolescente solicita la licencia."></p>
+    <form id="f1" novalidate>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="i-first" data-en="Legal first name" data-es="Nombre legal">Legal first name</label><input id="i-first" required maxlength="60" autocomplete="given-name" /></div>
+        <div class="fam-field"><label for="i-last" data-en="Legal last name" data-es="Apellido legal">Legal last name</label><input id="i-last" required maxlength="60" autocomplete="family-name" /></div>
+        <div class="fam-field"><label for="i-rel" data-en="Relationship to the student" data-es="Relación con el estudiante">Relationship</label><select id="i-rel" required></select></div>
+        <div class="fam-field"><label for="i-dl" data-en="Driver licence number" data-es="Número de licencia de conducir">Driver licence number</label><input id="i-dl" required maxlength="20" /></div>
+        <div class="fam-field"><label for="i-dlstate" data-en="Licence state" data-es="Estado de la licencia">Licence state</label><input id="i-dlstate" required maxlength="2" value="TX" /></div>
+        <div class="fam-field"><label for="i-pt" data-en="TDLR PT designation or receipt # (optional)" data-es="N.º de designación o recibo de TDLR (opcional)">TDLR PT designation</label><input id="i-pt" maxlength="40" /></div>
+        <p class="fam-sub full" data-en="TDLR requires a parent-taught instructor designation application ($20, paid to TDLR) before you teach. We are asking TDLR whether we must record its number; add it here once you have it."
+           data-es="TDLR exige una solicitud de designación de instructor ($20, se paga a TDLR) antes de enseñar. Estamos consultando a TDLR si debemos registrar su número; agrégalo aquí cuando lo tengas."></p>
+      </div>
+      <p id="relWarn" class="fam-warn" hidden data-en="You can teach the course, but a minor's enrollment contract must be signed by a parent or legal guardian (16 TAC §84.82). Ask the student's parent or guardian to create the account."
+         data-es="Puedes enseñar el curso, pero el contrato de un menor debe firmarlo un padre, madre o tutor legal (16 TAC §84.82). Pide al padre, madre o tutor del estudiante que cree la cuenta."></p>
+      <h3 data-en="I confirm that:" data-es="Confirmo que:">I confirm that:</h3>
+      <div id="attest"></div>
+      <div id="attestDesignee" hidden></div>
+      <div class="fam-actions">
+        <button class="btn btn-primary" type="submit" data-en="Save and continue →" data-es="Guardar y continuar →">Save and continue →</button>
+      </div>
+      <p class="fam-err" id="e1" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- STEP 2: student -->
+  <section class="fam-card" id="step2" hidden>
+    <h2 data-en="Student details" data-es="Datos del estudiante">Student details</h2>
+    <p class="fam-sub" data-en="Use the student's legal name and date of birth exactly as they will appear on the licence application. The student must be 14 to 17."
+       data-es="Usa el nombre legal y la fecha de nacimiento del estudiante tal como aparecerán en la solicitud de licencia. El estudiante debe tener de 14 a 17 años."></p>
+    <form id="f2" novalidate>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="s-first" data-en="Legal first name" data-es="Nombre legal">First</label><input id="s-first" required maxlength="60" /></div>
+        <div class="fam-field"><label for="s-middle" data-en="Middle name (optional)" data-es="Segundo nombre (opcional)">Middle</label><input id="s-middle" maxlength="60" /></div>
+        <div class="fam-field"><label for="s-last" data-en="Legal last name" data-es="Apellido legal">Last</label><input id="s-last" required maxlength="60" /></div>
+        <div class="fam-field"><label for="s-suffix" data-en="Suffix (optional)" data-es="Sufijo (opcional)">Suffix</label><input id="s-suffix" maxlength="10" data-en-placeholder="Jr., III" data-es-placeholder="Jr., III" /></div>
+        <div class="fam-field"><label for="s-dob" data-en="Date of birth" data-es="Fecha de nacimiento">Date of birth</label><input id="s-dob" type="date" required /></div>
+        <div class="fam-field"><label for="s-sex" data-en="Sex (printed on the DEE-964 certificate)" data-es="Sexo (aparece en el certificado DEE-964)">Sex</label>
+          <select id="s-sex" required><option value="" data-en="Choose…" data-es="Elige…"></option><option value="F" data-en="Female" data-es="Femenino"></option><option value="M" data-en="Male" data-es="Masculino"></option></select></div>
+        <div class="fam-field full"><label for="s-a1" data-en="Mailing address" data-es="Dirección postal">Mailing address</label><input id="s-a1" required maxlength="120" autocomplete="address-line1" /></div>
+        <div class="fam-field full"><label for="s-a2" data-en="Apartment, unit (optional)" data-es="Apartamento, unidad (opcional)">Apt</label><input id="s-a2" maxlength="120" autocomplete="address-line2" /></div>
+        <div class="fam-field"><label for="s-city" data-en="City" data-es="Ciudad">City</label><input id="s-city" required maxlength="60" /></div>
+        <div class="fam-field"><label for="s-state" data-en="State" data-es="Estado">State</label><input id="s-state" required maxlength="2" value="TX" /></div>
+        <div class="fam-field"><label for="s-zip" data-en="ZIP code" data-es="Código postal">ZIP</label><input id="s-zip" required maxlength="10" inputmode="numeric" /></div>
+        <div class="fam-field"><label for="s-phone" data-en="Student phone" data-es="Teléfono del estudiante">Phone</label><input id="s-phone" required maxlength="20" type="tel" /></div>
+        <div class="fam-field"><label for="s-email" data-en="Student email (optional)" data-es="Correo del estudiante (opcional)">Email</label><input id="s-email" maxlength="120" type="email" /></div>
+        <div class="fam-field"><label for="p-phone" data-en="Your phone (optional)" data-es="Tu teléfono (opcional)">Your phone</label><input id="p-phone" maxlength="20" type="tel" /></div>
+      </div>
+      <div class="fam-actions">
+        <button class="btn btn-secondary" type="button" id="back2" data-en="← Back" data-es="← Atrás">← Back</button>
+        <button class="btn btn-primary" type="submit" data-en="Save and review the contract →" data-es="Guardar y revisar el contrato →">Save →</button>
+      </div>
+      <p class="fam-err" id="e2" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- STEP 3: contract -->
+  <section class="fam-card" id="step3" hidden>
+    <h2 data-en="Enrollment contract" data-es="Contrato de inscripción">Enrollment contract</h2>
+    <p class="fam-sub" data-en="Read the whole contract. Texas requires it to be signed before any payment. You will get a copy by email and can print it any time."
+       data-es="Lee todo el contrato. Texas exige firmarlo antes de cualquier pago. Recibirás una copia por correo y puedes imprimirla cuando quieras."></p>
+    <div class="contract-text" id="ctext" tabindex="0" aria-label="Contract"></div>
+    <form id="f3" novalidate>
+      <div class="fam-field" style="margin-top:16px;"><label for="sig-name" data-en="Type your full legal name to sign" data-es="Escribe tu nombre legal completo para firmar">Type your full legal name</label><input id="sig-name" required maxlength="130" autocomplete="name" /></div>
+      <label class="fam-check"><input type="checkbox" id="sig-consent" />
+        <span data-en="I have read this contract, I agree to it, and I agree to sign it electronically. My typed name is my signature."
+              data-es="He leído este contrato, lo acepto y acepto firmarlo electrónicamente. Mi nombre escrito es mi firma."></span></label>
+      <div class="fam-actions">
+        <button class="btn btn-secondary" type="button" id="back3" data-en="← Edit details" data-es="← Editar datos">← Edit details</button>
+        <button class="btn btn-primary" type="submit" id="signBtn" data-en="Sign the contract" data-es="Firmar el contrato">Sign the contract</button>
+      </div>
+      <p class="fam-err" id="e3" role="alert"></p>
+    </form>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var T = GLF.T, api = GLF.api, esc = GLF.esc;
+  var state = { me: null, fam: null, terms: null, enrollmentId: null, contract: null };
+  var $ = function (id) { return document.getElementById(id); };
+
+  function show(step) {
+    [1, 2, 3].forEach(function (n) { $('step' + n).hidden = n !== step; });
+    $('steps').hidden = false;
+    [1, 2, 3, 4].forEach(function (n) {
+      var li = $('st' + n);
+      li.className = n < step ? 'done' : '';
+      if (n === step) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+
+  function renderAttest() {
+    var l = GLF.lang();
+    function rows(list, name) {
+      return list.map(function (a) {
+        return '<label class="fam-check"><input type="checkbox" name="' + name + '" value="' + esc(a.key) + '" />' +
+          '<span>' + esc(l === 'es' ? a.es : a.en) + '<small>' + esc(a.source) + '</small></span></label>';
+      }).join('');
+    }
+    $('attest').innerHTML = rows(state.terms.attestations, 'att');
+    $('attestDesignee').innerHTML = rows(state.terms.designee_attestations, 'att');
+    $('i-rel').innerHTML = state.terms.relationships.map(function (r) {
+      return '<option value="' + esc(r.key) + '">' + esc(l === 'es' ? r.es : r.en) + '</option>';
+    }).join('');
+  }
+
+  function relChanged() {
+    var v = $('i-rel').value;
+    $('attestDesignee').hidden = v !== 'designee';
+    $('relWarn').hidden = state.terms.contract_signer_relationships.indexOf(v) !== -1;
+  }
+
+  function fillProfile(p) {
+    $('i-first').value = p.legal_first; $('i-last').value = p.legal_last; $('i-rel').value = p.relationship;
+    $('i-dl').value = p.dl_number; $('i-dlstate').value = p.dl_state; $('i-pt').value = p.pt_designation_number || '';
+    relChanged();
+  }
+
+  function fillStudent(e) {
+    var map = { 's-first': 'student_legal_first', 's-middle': 'student_legal_middle', 's-last': 'student_legal_last',
+      's-suffix': 'student_suffix', 's-dob': 'student_dob', 's-sex': 'student_sex', 's-a1': 'student_address_line1',
+      's-a2': 'student_address_line2', 's-city': 'student_city', 's-state': 'student_state', 's-zip': 'student_zip',
+      's-phone': 'student_phone', 's-email': 'student_email' };
+    Object.keys(map).forEach(function (id) { $(id).value = e[map[id]] || ''; });
+  }
+
+  function opt(id) { var v = $(id).value.trim(); return v || null; }
+
+  $('i-rel').addEventListener('change', relChanged);
+
+  $('f1').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('e1').textContent = '';
+    var atts = {};
+    document.querySelectorAll('input[name="att"]').forEach(function (c) {
+      if (!c.closest('[hidden]')) atts[c.value] = c.checked;
+    });
+    try {
+      await api('POST', '/api/family/instructor', {
+        legal_first: $('i-first').value.trim(), legal_last: $('i-last').value.trim(),
+        relationship: $('i-rel').value, dl_number: $('i-dl').value.trim(), dl_state: $('i-dlstate').value.trim(),
+        pt_designation_number: opt('i-pt'), attestations: atts,
+      });
+      if (state.terms.contract_signer_relationships.indexOf($('i-rel').value) === -1) {
+        $('e1').textContent = GLF.errMsg({ code: 'signer_must_be_parent_or_guardian' });
+        return;
+      }
+      show(2);
+    } catch (e) { $('e1').textContent = GLF.errMsg(e); }
+  });
+
+  $('back2').addEventListener('click', function () { show(1); });
+  $('back3').addEventListener('click', function () { show(2); });
+
+  $('f2').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('e2').textContent = '';
+    var body = {
+      student_legal_first: $('s-first').value.trim(), student_legal_middle: opt('s-middle'),
+      student_legal_last: $('s-last').value.trim(), student_suffix: opt('s-suffix'),
+      student_dob: $('s-dob').value, student_sex: opt('s-sex'),
+      student_address_line1: $('s-a1').value.trim(), student_address_line2: opt('s-a2'),
+      student_city: $('s-city').value.trim(), student_state: $('s-state').value.trim().toUpperCase(),
+      student_zip: $('s-zip').value.trim(), student_phone: $('s-phone').value.trim(),
+      student_email: opt('s-email'), parent_phone: opt('p-phone'),
+    };
+    try {
+      if (state.enrollmentId) await api('PUT', '/api/family/enrollments/' + state.enrollmentId, body);
+      else state.enrollmentId = (await api('POST', '/api/family/enrollments', body)).id;
+      history.replaceState(null, '', 'enroll.html?id=' + state.enrollmentId);
+      await loadContract();
+      show(3);
+    } catch (e) { $('e2').textContent = GLF.errMsg(e); }
+  });
+
+  async function loadContract() {
+    state.contract = await api('GET', '/api/family/enrollments/' + state.enrollmentId + '/contract?lang=' + GLF.lang());
+    $('ctext').textContent = state.contract.text;
+  }
+
+  $('f3').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('e3').textContent = '';
+    if (!$('sig-consent').checked) { $('e3').textContent = GLF.errMsg({ code: 'consent_required' }); return; }
+    $('signBtn').disabled = true;
+    try {
+      await api('POST', '/api/family/enrollments/' + state.enrollmentId + '/sign', {
+        typed_name: $('sig-name').value, consent: true,
+        contract_sha256: state.contract.sha256, language: state.contract.language,
+      });
+      location.href = 'checkout.html?enrollment=' + state.enrollmentId;
+    } catch (e) {
+      $('e3').textContent = GLF.errMsg(e);
+      if (e.code === 'contract_changed') { try { await loadContract(); } catch (x) {} }
+      $('signBtn').disabled = false;
+    }
+  });
+
+  async function init() {
+    GLF.applyLang();
+    try { state.me = await api('GET', '/api/me'); }
+    catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/enroll.html'); return; }
+    if (state.me.user.role === 'teen') { $('teenNote').hidden = false; GLF.applyLang($('teenNote')); return; }
+    var prov = await api('GET', '/api/provider');
+    if (!prov.enrollment_open) { $('closed').hidden = false; return; }
+    state.terms = await api('GET', '/api/family/eligibility');
+    state.fam = await api('GET', '/api/family/me');
+    renderAttest(); relChanged();
+    if (state.fam.email_verified === false) $('verifyNote').hidden = false;
+
+    var qid = parseInt(new URLSearchParams(location.search).get('id') || '', 10);
+    var list = state.fam.enrollments || [];
+    var draft = list.find(function (e) { return e.id === qid && e.status === 'draft'; }) ||
+                (qid ? null : list.find(function (e) { return e.status === 'draft'; }));
+    var signed = list.find(function (e) { return e.status === 'signed'; });
+    if (!draft && signed && !qid) { location.href = 'checkout.html?enrollment=' + signed.id; return; }
+    if (!draft && qid) {
+      var other = list.find(function (e) { return e.id === qid; });
+      if (other) { location.href = other.status === 'signed' ? 'checkout.html?enrollment=' + qid : 'parent.html'; return; }
+    }
+    if (state.fam.profile) fillProfile(state.fam.profile);
+    if (draft) { state.enrollmentId = draft.id; fillStudent(draft); }
+    if (!state.fam.profile) return show(1);
+    if (state.terms.contract_signer_relationships.indexOf(state.fam.profile.relationship) === -1) return show(1);
+    if (!draft) return show(2);
+    try { await loadContract(); show(3); } catch (e) { show(2); $('e2').textContent = GLF.errMsg(e); }
+  }
+  init();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

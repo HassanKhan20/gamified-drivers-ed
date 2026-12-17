@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="referrer" content="no-referrer" />
+<title data-en="Goodlane — Choose a new password" data-es="Goodlane — Elige una contraseña nueva">Goodlane — Choose a new password</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
+</head>
+<body class="gl-auth">
+  <main class="auth-frame fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+
+    <div class="auth-eyebrow" data-en="Account recovery" data-es="Recuperar cuenta">Account recovery</div>
+    <h1 data-en="Choose a new password" data-es="Elige una contraseña nueva">Choose a new password</h1>
+    <p class="sub" data-en="Saving it signs you out on every device. Then sign in with the new password."
+       data-es="Al guardarla se cerrará tu sesión en todos los dispositivos. Luego inicia sesión con la contraseña nueva.">
+      Saving it signs you out on every device. Then sign in with the new password.</p>
+
+    <div id="note" class="gl-note" role="status" aria-live="polite"></div>
+
+    <form id="resetForm" hidden novalidate>
+      <div class="field">
+        <label for="pw" data-en="New password" data-es="Contraseña nueva">New password</label>
+        <input type="password" id="pw" autocomplete="new-password" minlength="10" required />
+        <p class="help" data-en="At least 10 characters, mixing letters and numbers or symbols."
+           data-es="Mínimo 10 caracteres, combinando letras y números o símbolos.">At least 10 characters, mixing letters and numbers or symbols.</p>
+      </div>
+      <div class="field">
+        <label for="pw2" data-en="Confirm new password" data-es="Confirma la contraseña">Confirm new password</label>
+        <input type="password" id="pw2" autocomplete="new-password" minlength="10" required />
+      </div>
+      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-en="Save new password →" data-es="Guardar contraseña →">Save new password →</button>
+      <div id="err" class="gl-note" role="alert"></div>
+    </form>
+
+    <p class="alt-link" id="againLink" hidden><a href="forgot.html" data-en="Request a new link →" data-es="Solicitar un enlace nuevo →">Request a new link →</a></p>
+    <p class="alt-link"><a href="login.html" data-en="← Back to sign in" data-es="← Volver a iniciar sesión">← Back to sign in</a></p>
+    <footer class="gl-foot"></footer>
+  </main>
+
+  <script>
+  (async function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    // The token travels in the URL fragment (never sent to the server with
+    // the page request). Take it, then wipe it from the address bar.
+    // Kept in sessionStorage (this tab only) so a language switch, which
+    // reloads the page, doesn't lose it.
+    let token = new URLSearchParams(location.hash.replace(/^#/, '')).get('token') || '';
+    try {
+      if (token) sessionStorage.setItem('gl_reset_token', token);
+      else token = sessionStorage.getItem('gl_reset_token') || '';
+    } catch (_) {}
+    if (location.hash) history.replaceState(null, '', location.pathname);
+
+    function dead() {
+      GLA.say('note', 'err', 'This link has expired or was already used. Request a new one.',
+                             'Este enlace venció o ya se usó. Solicita uno nuevo.');
+      document.getElementById('againLink').hidden = false;
+    }
+    if (!token) return dead();
+    try {
+      const r = await GLA.postJSON('/api/auth/password/reset/check', { token });
+      if (!r.valid) return dead();
+    } catch (e) {
+      return GLA.say('note', 'err', GLA.detailText(e));
+    }
+    document.getElementById('resetForm').hidden = false;
+    document.getElementById('pw').focus();
+
+    document.getElementById('resetForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      GLA.hide('err');
+      const pw = document.getElementById('pw').value, pw2 = document.getElementById('pw2').value;
+      if (pw.length < 10) return GLA.say('err', 'err', 'Password must be at least 10 characters.', 'La contraseña debe tener al menos 10 caracteres.');
+      if (pw !== pw2) return GLA.say('err', 'err', 'The passwords don\'t match.', 'Las contraseñas no coinciden.');
+      const btn = document.getElementById('submitBtn');
+      btn.disabled = true;
+      try {
+        await GLA.postJSON('/api/auth/password/reset', { token, new_password: pw });
+        try { localStorage.removeItem('apex_state_v1'); sessionStorage.removeItem('gl_reset_token'); } catch (_) {}
+        location.href = 'login.html?reset=1';
+      } catch (err) {
+        btn.disabled = false;
+        if (err.message === 'reset_link_invalid') { document.getElementById('resetForm').hidden = true; return dead(); }
+        GLA.say('err', 'err', GLA.detailText(err));
+      }
+    });
+  })();
+  </script>
+<script src="scripts/i18n.js"></script>
+<script src="scripts/lang-toggle.js"></script>
+</body>
+</html>

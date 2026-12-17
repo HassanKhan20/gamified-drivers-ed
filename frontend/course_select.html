@@ -3,11 +3,11 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Pick your course</title>
+<title data-en="Goodlane — Courses" data-es="Goodlane — Cursos">Goodlane — Courses</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); padding: 0; }
   .wrap { max-width: 980px; margin: 0 auto; padding: 28px 18px 100px; }
@@ -23,95 +23,81 @@
 
   .course {
     position: relative; display: flex; flex-direction: column;
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 18px;
-    padding: 24px; min-height: 230px;
+    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: var(--radius-card);
+    padding: 24px; min-height: 210px;
     text-decoration: none; color: inherit;
     transition: all 0.18s; overflow: hidden;
   }
-  .course:hover { transform: translateY(-2px); box-shadow: 0 18px 36px -16px rgba(14,40,26,0.18); }
-  .course::before {
-    content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 6px;
-    background: transparent; display: none;
-  }
-  .course .eyebrow { font-family: var(--font-body); font-size: 10.5px; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; margin-bottom: 8px; }
+  a.course:hover { transform: translateY(-2px); box-shadow: var(--shadow); }
+  .course .eyebrow { font-family: var(--font-body); font-size: 10.5px; font-weight: 700; letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 8px; color: var(--signal-deep); }
   .course h2{ font-family: var(--font-display); font-size: 22px; font-weight: 800;  letter-spacing: -0.02em; margin: 0 0 8px; color: var(--ink-50); }
   .course p { color: var(--ink-500); font-size: 14px; line-height: 1.5; margin: 0; }
-  .course .pills { display: flex; gap: 6px; flex-wrap: wrap; margin-top: 16px; }
-  .course .pill {
-    padding: 4px 9px; border-radius: 999px;
-    background: var(--bg-3); border: 1px solid var(--hairline);
-    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
-    letter-spacing: 0.10em; color: var(--ink-300);
-  }
   .course .cta {
-    margin-top: auto; padding-top: 18px; display: flex; align-items: center; justify-content: space-between;
+    margin-top: auto; padding-top: 18px; display: flex; align-items: center; justify-content: flex-end;
   }
   .course .cta .arrow {
     font-family: var(--font-body); font-size: 11px; font-weight: 700;
-    letter-spacing: 0.18em; color: var(--ink-50);
+    letter-spacing: 0.16em; text-transform: uppercase; color: var(--ink-50);
   }
-
-  /* Per-course accents */
-  .course.teen      .eyebrow { color: var(--signal-deep); }
-  .course.adult     .eyebrow { color: var(--signal-soft); }
-  .course.defensive .eyebrow { color: var(--warn); }
-  .course.parent    .eyebrow { color: var(--lp-glow-strong); }
-  .course.teen      { border-color: var(--hairline); }
-  .course.adult     { border-color: var(--hairline); }
-  .course.defensive { border-color: #f3d7b1; }
-  .course.parent    { border-color: var(--hairline); background: linear-gradient(135deg, var(--lp-pine-900), var(--lp-pine-700)); color: var(--lp-on-dark); }
-  .course.parent .eyebrow { color: var(--lp-glow-strong); }
+  .course.soon { background: var(--bg-3); }
+  .course.soon .eyebrow { color: var(--ink-500); }
+  .course.parent { background: linear-gradient(135deg, var(--lp-pine-900), var(--lp-pine-700)); color: var(--lp-on-dark); }
+  .course.parent .eyebrow, .course.parent .cta .arrow { color: var(--lp-glow-strong); }
   .course.parent h2 { color: var(--lp-on-dark); }
-  .course.parent p { color: rgba(250,246,236,0.78); }
-  .course.parent .pill { background: rgba(250,246,236,0.10); border-color: rgba(250,246,236,0.20); color: var(--lp-on-dark); }
-  .course.parent .cta .arrow { color: var(--lp-glow-strong); }
+  .course.parent p { color: color-mix(in srgb, var(--lp-on-dark) 80%, transparent); }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="wrap">
   <a class="back" href="dashboard.html">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    <span>Dashboard</span>
+    <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
+    <span data-en="Dashboard" data-es="Panel">Dashboard</span>
   </a>
 
-  <h1>Pick your course.</h1>
-  <p class="lede">Four TDLR-aligned tracks under one roof. Whichever you pick, your engagement minutes count toward the legal hour requirement and we issue the certificate the day you finish.</p>
+  <h1 data-en="Courses" data-es="Cursos">Courses</h1>
+  <p class="lede" data-en="Goodlane offers one course today: Texas parent-taught teen driver education. TDLR approval pending; enrollment opens after approval. The other courses below are not available yet." data-es="Goodlane ofrece hoy un solo curso: educación vial de Texas para adolescentes enseñada por los padres. Aprobación de TDLR pendiente; la inscripción abre después de la aprobación. Los otros cursos de abajo todavía no están disponibles.">Goodlane offers one course today: Texas parent-taught teen driver education. TDLR approval pending; enrollment opens after approval. The other courses below are not available yet.</p>
 
   <div class="grid">
-    <a href="roadmap.html" class="course teen">
-      <div class="eyebrow">TEEN · 32 HOURS · TDLR-APPROVED</div>
-      <h2>Teen Driver Education</h2>
-      <p>The full TX teen course. 42 connected topics, behind-the-wheel logbook, parent co-sign, road-test simulator, and the DPS permit-test path. Ages 14–17.</p>
-      <div class="pills"><span class="pill">42 TOPICS</span><span class="pill">SIM + BTW</span><span class="pill">~32 HRS</span></div>
-      <div class="cta"><span></span><span class="arrow">START →</span></div>
-    </a>
-
-    <a href="adult_learn.html" class="course adult">
-      <div class="eyebrow">ADULT · 6 HOURS · TDLR-APPROVED</div>
-      <h2>Adult Driver Education</h2>
-      <p>For first-time license applicants 18–24 who skipped teen ed. 10 topics, no simulator, no logbook — just the law and the habits you need to pass the DPS test.</p>
-      <div class="pills"><span class="pill">10 TOPICS</span><span class="pill">SHORTS-FIRST</span><span class="pill">~6 HRS</span></div>
-      <div class="cta"><span></span><span class="arrow">START →</span></div>
-    </a>
-
-    <a href="defensive_learn.html" class="course defensive">
-      <div class="eyebrow">DEFENSIVE · 6 HOURS · COURT-APPROVED</div>
-      <h2>Defensive Driving (DDC)</h2>
-      <p>Dismiss one moving violation per 12 months — or qualify for a 10% TX auto-insurance discount for 3 years. 8 topics, no simulator, fully self-paced.</p>
-      <div class="pills"><span class="pill">8 TOPICS</span><span class="pill">DISMISS / DISCOUNT</span><span class="pill">~6 HRS</span></div>
-      <div class="cta"><span></span><span class="arrow">START →</span></div>
+    <a href="roadmap.html" class="course">
+      <div class="eyebrow" data-en="Teen · Parent-taught" data-es="Adolescentes · Enseñado por los padres">Teen · Parent-taught</div>
+      <h2 data-en="Teen driver education" data-es="Educación vial para adolescentes">Teen driver education</h2>
+      <p data-en="The Texas parent-taught classroom course, longer than the state’s 24-hour minimum, plus the driving log for the 44 in-car hours with your parent. Ages 14–17." data-es="El curso de clase de Texas enseñado por los padres, más largo que el mínimo estatal de 24 horas, y la bitácora para las 44 horas en el carro con tu padre o madre. De 14 a 17 años.">The Texas parent-taught classroom course, longer than the state’s 24-hour minimum, plus the driving log for the 44 in-car hours with your parent. Ages 14–17.</p>
+      <div class="cta"><span class="arrow" data-en="Open →" data-es="Abrir →">Open →</span></div>
     </a>
 
     <a href="parent_learn.html" class="course parent">
-      <div class="eyebrow">PARENT TRACK · 50 MIN · NO CERT</div>
-      <h2>Parent Supervisor Track</h2>
-      <p>Free crash-course for parents supervising a teen's BTW practice. GDL rules, road-test grading, insurance, when to revoke keys, crash protocol. Optional but strongly recommended.</p>
-      <div class="pills"><span class="pill">8 TOPICS</span><span class="pill">SHORTS-ONLY</span><span class="pill">~50 MIN</span></div>
-      <div class="cta"><span></span><span class="arrow">OPEN →</span></div>
+      <div class="eyebrow" data-en="For the parent instructor" data-es="Para el padre instructor">For the parent instructor</div>
+      <h2 data-en="Parent track" data-es="Módulo para padres">Parent track</h2>
+      <p data-en="Short lessons for the parent who teaches the in-car part: what counts toward the 44 hours, how to log them, and what to expect at the road test. Included with the enrollment." data-es="Lecciones cortas para el padre que enseña la parte en el carro: qué cuenta para las 44 horas, cómo registrarlas y qué esperar en el examen de manejo. Incluido con la inscripción.">Short lessons for the parent who teaches the in-car part: what counts toward the 44 hours, how to log them, and what to expect at the road test. Included with the enrollment.</p>
+      <div class="cta"><span class="arrow" data-en="Open →" data-es="Abrir →">Open →</span></div>
     </a>
+
+    <div class="course soon">
+      <div class="eyebrow" data-en="Coming soon" data-es="Próximamente">Coming soon</div>
+      <h2 data-en="Adult driver education" data-es="Educación vial para adultos">Adult driver education</h2>
+      <p data-en="For first-time license applicants aged 18–24. Not available yet and not yet approved by TDLR." data-es="Para quienes sacan su primera licencia entre los 18 y los 24 años. Todavía no está disponible ni aprobado por TDLR.">For first-time license applicants aged 18–24. Not available yet and not yet approved by TDLR.</p>
+    </div>
+
+    <div class="course soon">
+      <div class="eyebrow" data-en="Coming soon" data-es="Próximamente">Coming soon</div>
+      <h2 data-en="Defensive driving" data-es="Manejo defensivo">Defensive driving</h2>
+      <p data-en="Not available yet and not yet approved by TDLR." data-es="Todavía no está disponible ni aprobado por TDLR.">Not available yet and not yet approved by TDLR.</p>
+    </div>
   </div>
 </div>
+<script>
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  document.documentElement.lang = lang;
+  if (lang === 'es') document.querySelectorAll('[data-en]').forEach(function (el) {
+    var v = el.getAttribute('data-es'); if (v != null) el.innerHTML = v;
+  });
+})();
+</script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

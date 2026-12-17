@@ -9,7 +9,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="icon" type="image/png" href="img/favicon.png" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <!-- Icons: Lucide (lucide.dev, ISC license), inlined. Photos: CC0, see img/CREDITS.md -->
 <style>
   *, *::before, *::after { box-sizing: border-box; }
@@ -70,6 +70,8 @@
   .hero h1 .price { color: var(--lp-emerald); }
   .hero-cta { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; }
   .hero .btn-text { color: var(--lp-on-dark); }
+  .hero-note { margin: 22px 0 0; font-size: 16px; font-weight: 600; color: var(--lp-on-dark); }
+  .price-note { margin: 18px 0 0; font-size: 16px; font-weight: 600; color: var(--lp-pine-ink); }
 
   /* ---------- shared ---------- */
   .section { padding: 120px 0; }
@@ -242,11 +244,12 @@
       </h1>
       <div class="hero-cta">
         <a href="signup.html" class="btn-go">
-          <span data-en="Start the course" data-es="Empieza el curso">Start the course</span>
+          <span data-provider-if="enrollment_open" style="display:none" data-en="Start the course" data-es="Empieza el curso">Start the course</span><span data-provider-if-not="enrollment_open" data-en="Create an account" data-es="Crea una cuenta">Create an account</span>
           <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
         </a>
         <a href="#how" class="btn-text" data-en="How it works" data-es="Cómo funciona">How it works</a>
       </div>
+      <p class="hero-note" data-provider-if-not="enrollment_open" data-en="TDLR approval pending; enrollment opens after approval." data-es="Aprobación de TDLR pendiente; la inscripción abre después de la aprobación.">TDLR approval pending; enrollment opens after approval.</p>
     </div>
   </div>
 </section>
@@ -259,9 +262,10 @@
       <h2 class="h2" data-en="One course.<br>One price." data-es="Un curso.<br>Un precio.">One course.<br>One price.</h2>
       <div class="big-price"><b>$29</b><span data-en="one time" data-es="un solo pago">one time</span></div>
       <a href="signup.html" class="btn-go">
-        <span data-en="Start the course" data-es="Empieza el curso">Start the course</span>
+        <span data-provider-if="enrollment_open" style="display:none" data-en="Start the course" data-es="Empieza el curso">Start the course</span><span data-provider-if-not="enrollment_open" data-en="Create an account" data-es="Crea una cuenta">Create an account</span>
         <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
       </a>
+      <p class="price-note" data-provider-if-not="enrollment_open" data-en="TDLR approval pending; enrollment opens after approval." data-es="Aprobación de TDLR pendiente; la inscripción abre después de la aprobación.">TDLR approval pending; enrollment opens after approval.</p>
     </div>
     <div>
       <h3 class="includes-title" data-en="What you get" data-es="Lo que incluye">What you get</h3>
@@ -291,7 +295,7 @@
           <div class="step-num">01</div>
         </div>
         <h3 data-en="Sign up" data-es="Regístrate">Sign up</h3>
-        <p data-en="Make an account and pay $29. It takes about a minute." data-es="Crea una cuenta y paga $29. Toma como un minuto.">Make an account and pay $29. It takes about a minute.</p>
+        <p data-en="Your parent makes an account, signs the enrollment contract and pays $29. Then you join with your own account." data-es="Tu papá o mamá crea una cuenta, firma el contrato de inscripción y paga $29. Luego tú te unes con tu propia cuenta.">Your parent makes an account, signs the enrollment contract and pays $29. Then you join with your own account.</p>
       </div>
       <div class="step">
         <div class="step-top">
@@ -350,7 +354,7 @@
     <div class="faq">
       <details class="qa">
         <summary><span data-en="Is this course approved by TDLR?" data-es="¿Este curso está aprobado por TDLR?">Is this course approved by TDLR?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-        <p data-en="Approval is in progress. The course is built to the TDLR program of instruction and the state’s minimums. Completion certificates are issued only after approval is final." data-es="La aprobación está en proceso. El curso sigue el programa de instrucción de TDLR y los mínimos del estado. Los certificados se emiten solo cuando la aprobación sea final.">Approval is in progress. The course is built to the TDLR program of instruction and the state’s minimums. Completion certificates are issued only after approval is final.</p>
+        <div data-provider-if-not="enrollment_open"><p data-en="Not yet. TDLR approval pending; enrollment opens after approval. The course is built to the TDLR program of instruction and the state’s minimums, and no one can enroll, pay or get a certificate until TDLR licenses it." data-es="Todavía no. Aprobación de TDLR pendiente; la inscripción abre después de la aprobación. El curso sigue el programa de instrucción de TDLR y los mínimos del estado, y nadie puede inscribirse, pagar ni recibir un certificado hasta que TDLR otorgue la licencia.">Not yet. TDLR approval pending; enrollment opens after approval. The course is built to the TDLR program of instruction and the state’s minimums, and no one can enroll, pay or get a certificate until TDLR licenses it.</p></div><div data-provider-if="enrollment_open" style="display:none"><p data-en="Yes. Goodlane is licensed by TDLR as a driver education provider. The license number is shown at the bottom of every page." data-es="Sí. Goodlane tiene licencia de TDLR como proveedor de educación vial. El número de licencia aparece al final de cada página.">Yes. Goodlane is licensed by TDLR as a driver education provider. The license number is shown at the bottom of every page.</p></div>
       </details>
       <details class="qa">
         <summary><span data-en="What does parent-taught mean?" data-es="¿Qué significa enseñado por los padres?">What does parent-taught mean?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -358,7 +362,7 @@
       </details>
       <details class="qa">
         <summary><span data-en="How long does it take?" data-es="¿Cuánto tiempo toma?">How long does it take?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-        <p data-en="About 34 hours of classroom work, which is more than the 24 hours Texas requires. Most teens finish it in a few weeks of evenings. The in-car part is 44 hours with your parent, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS." data-es="Unas 34 horas de clase, más de las 24 horas que Texas exige. La mayoría termina en unas semanas por las tardes. La parte en el carro son 44 horas con tu papá o mamá, incluidas 10 de noche. Antes del examen de manejo también tomas Impact Texas Teen Drivers, un programa gratuito de 2 horas del DPS.">About 34 hours of classroom work, which is more than the 24 hours Texas requires. Most teens finish it in a few weeks of evenings. The in-car part is 44 hours with your parent, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS.</p>
+        <p data-en="The classroom part is longer than the 24 hours Texas requires, and you can do it at your own pace. The in-car part is 44 hours with your parent: 7 hours of behind-the-wheel instruction, 7 hours of observation and 30 hours of practice, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS." data-es="La parte de clase dura más que las 24 horas que Texas exige, y la haces a tu ritmo. La parte en el carro son 44 horas con tu papá o mamá: 7 horas de instrucción al volante, 7 de observación y 30 de práctica, incluidas 10 de noche. Antes del examen de manejo también tomas Impact Texas Teen Drivers, un programa gratuito de 2 horas del DPS.">The classroom part is longer than the 24 hours Texas requires, and you can do it at your own pace. The in-car part is 44 hours with your parent: 7 hours of behind-the-wheel instruction, 7 hours of observation and 30 hours of practice, including 10 at night. Before your road test you also take Impact Texas Teen Drivers, a free 2-hour program from DPS.</p>
       </details>
       <details class="qa">
         <summary><span data-en="Are there other fees?" data-es="¿Hay otros costos?">Are there other fees?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
@@ -378,7 +382,7 @@
       </details>
       <details class="qa">
         <summary><span data-en="Can I get a refund?" data-es="¿Me pueden devolver el dinero?">Can I get a refund?</span><svg class="ic" aria-hidden="true"><use href="#i-plus"/></svg></summary>
-        <p data-en="Yes, a full refund if you haven’t started the course. After you start, refunds follow the Texas rules for driver education schools." data-es="Sí, te devolvemos todo si no has empezado el curso. Después de empezar, los reembolsos siguen las reglas de Texas para escuelas de manejo.">Yes, a full refund if you haven’t started the course. After you start, refunds follow the Texas rules for driver education schools.</p>
+        <p data-en="Yes. Cancel before midnight of the third business day after signing the enrollment contract for a full refund. Within 14 days of enrollment you get a full refund if the course isn’t finished; after that, a pro rata refund for the classroom hours not completed. Refunds are paid within 30 days. Read the <a href='refunds.html'>refund policy</a>." data-es="Sí. Cancela antes de la medianoche del tercer día hábil después de firmar el contrato de inscripción y te devolvemos todo. Dentro de los 14 días posteriores a la inscripción te devolvemos todo si el curso no está terminado; después, un reembolso proporcional por las horas de clase no completadas. Los reembolsos se pagan dentro de 30 días. Lee la <a href='refunds.html'>política de reembolso</a>.">Yes. Cancel before midnight of the third business day after signing the enrollment contract for a full refund. Within 14 days of enrollment you get a full refund if the course isn’t finished; after that, a pro rata refund for the classroom hours not completed. Refunds are paid within 30 days. Read the <a href="refunds.html">refund policy</a>.</p>
       </details>
     </div>
   </div>
@@ -390,9 +394,10 @@
     <div class="banner">
       <img src="img/keys.jpg" width="960" height="640" alt="" />
       <div class="banner-copy">
-        <h2 data-en="Start your Texas driver’s ed today." data-es="Empieza hoy tu curso de manejo de Texas.">Start your Texas driver’s ed today.</h2>
+        <h2 data-provider-if="enrollment_open" style="display:none" data-en="Start your Texas driver’s ed today." data-es="Empieza hoy tu curso de manejo de Texas.">Start your Texas driver’s ed today.</h2>
+        <h2 data-provider-if-not="enrollment_open" data-en="Enrollment opens after TDLR approval." data-es="La inscripción abre después de la aprobación de TDLR.">Enrollment opens after TDLR approval.</h2>
         <a href="signup.html" class="btn-go">
-          <span data-en="Start for $29" data-es="Empieza por $29">Start for $29</span>
+          <span data-provider-if="enrollment_open" style="display:none" data-en="Start for $29" data-es="Empieza por $29">Start for $29</span><span data-provider-if-not="enrollment_open" data-en="Create an account" data-es="Crea una cuenta">Create an account</span>
           <span class="arrow" aria-hidden="true"><svg class="ic"><use href="#i-arrow"/></svg></span>
         </a>
       </div>
@@ -412,10 +417,13 @@
         <a href="login.html" data-en="Sign in" data-es="Iniciar sesión">Sign in</a>
         <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
         <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
-        <a href="mailto:hello@goodlane.example" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+        <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+        <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+        <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
       </div>
     </div>
-    <div class="foot-legal" data-en="© 2026 Goodlane · Texas parent-taught driver education · TDLR approval in progress" data-es="© 2026 Goodlane · Educación vial de Texas enseñada por los padres · Aprobación de TDLR en proceso">© 2026 Goodlane · Texas parent-taught driver education · TDLR approval in progress</div>
+    <div class="foot-legal" data-en="© 2026 Goodlane · Texas parent-taught driver education" data-es="© 2026 Goodlane · Educación vial de Texas enseñada por los padres">© 2026 Goodlane · Texas parent-taught driver education</div>
   </div>
 </footer>
 
@@ -472,5 +480,6 @@
     drift();
   })();
 </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

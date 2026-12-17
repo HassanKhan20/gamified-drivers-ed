@@ -3,189 +3,136 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Sign up</title>
+<title data-en="Goodlane — Create account" data-es="Goodlane — Crear cuenta">Goodlane — Create account</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { min-height: 100vh; display: flex; align-items: center; justify-content: center; padding: 20px; }
-  .auth-frame {
-    position: relative; max-width: 460px; width: 100%;
-    background: var(--bg-2); border: 1px solid var(--hairline);
-    border-radius: 20px; padding: 36px;
-    box-shadow: var(--shadow-lg);
-  }
-
-  .role-card {
-    padding: 14px; border: 1px solid var(--hairline); border-radius: 16px;
-    cursor: pointer; transition: all 0.15s;
-    display: flex; gap: 14px; align-items: flex-start; background: var(--bg-2);
-  }
-  .role-card:hover { border-color: rgba(46,125,91,0.30); }
-  .role-card.selected { border-color: var(--signal); background: var(--signal-bg); }
-  .role-icon {
-    width: 40px; height: 40px; border-radius: 12px;
-    background: var(--bg-3); color: var(--ink-300); border: 1px solid var(--hairline);
-    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
-  }
-  .role-card.selected .role-icon { background: var(--signal); color: var(--on-signal); border-color: var(--signal); }
-  .role-title { font-family: var(--font-body); font-size: 15px; font-weight: 700; color: var(--ink-50); }
-  .role-desc { font-size: 12.5px; color: var(--ink-500); margin-top: 2px; }
-
-  label { display: block; font-family: var(--font-body); font-size: 10.5px; font-weight: 600; margin-bottom: 6px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; }
-  input[type=text], input[type=email], input[type=password] { width: 100%; padding: 11px 13px; border-radius: 12px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-100); font-size: 14.5px; font-family: inherit; }
-  input:focus { outline: none; border-color: var(--signal); box-shadow: 0 0 0 3px rgba(46,125,91,0.15); }
-
-  .auth-eyebrow { font-family: var(--font-body); font-size: 11px; font-weight: 700; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; margin-bottom: 14px; }
-  h1{ font-family: var(--font-display); font-size: 28px; font-weight: 800; margin: 0 0 6px; letter-spacing: -0.025em; color: var(--ink-50); }
-  .sub { color: var(--ink-500); font-size: 13.5px; margin: 0 0 24px; }
-  .err { display: none; margin-top: 12px; padding: 10px 12px; border-radius: 12px; background: var(--ember-50); border: 1px solid var(--hairline); color: var(--danger); font-family: var(--font-body); font-size: 12px; letter-spacing: 0.05em; }
-  .alt-link { font-size: 13px; color: var(--ink-500); text-align: center; margin-top: 20px; }
-  .alt-link a { color: var(--signal); }
-</style>
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
 </head>
-<body>
-  <div class="auth-frame auth-corners fade-in">
-    <i></i>
-    <a href="index.html" style="display: inline-flex; align-items: center; gap: 10px; margin-bottom: 22px;">
-      <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
-    </a>
+<body class="gl-auth">
+  <main class="auth-frame wide fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
 
-    <div class="auth-eyebrow">/ Create account</div>
-    <h1><span data-i18n="auth.get_first_chapter">Get your first chapter.</span></h1>
-    <p class="sub"><span data-i18n="auth.signup_sub">Sign up once. Streaks, XP, and TDLR engagement minutes sync to your account.</span></p>
+    <div class="auth-eyebrow" data-en="Create account" data-es="Crear cuenta">Create account</div>
+    <h1 data-en="Who's signing up?" data-es="¿Quién se registra?">Who's signing up?</h1>
+    <p class="sub" data-en="Parent-taught driver ed has two accounts: the parent enrolls, signs and pays; the student joins with the parent's invite link."
+       data-es="La educación vial impartida por padres usa dos cuentas: el padre o la madre inscribe, firma y paga; el estudiante se une con el enlace de invitación.">
+      Parent-taught driver ed has two accounts: the parent enrolls, signs and pays; the student joins with the parent's invite link.</p>
 
-    <form id="signupForm" onsubmit="handleSubmit(event)">
-      <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 12px; margin-bottom: 14px;">
-        <div>
-          <label>Name</label>
-          <input type="text" id="name" placeholder="First name" required autofocus />
-        </div>
-        <div>
-          <label>I am a</label>
-          <div style="display: flex; gap: 4px; padding: 3px; border-radius: 9px; border: 1px solid var(--hairline); background: var(--bg-3);">
-            <button type="button" data-role="teen" class="role-pill active" onclick="pickRole('teen')" style="flex:1; background: var(--signal-bg); color: var(--signal); border:0; padding:8px; border-radius: 6px; font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.10em; cursor: pointer;">TEEN</button>
-            <button type="button" data-role="parent" class="role-pill" onclick="pickRole('parent')" style="flex:1; background: transparent; color: var(--ink-500); border:0; padding:8px; border-radius: 6px; font-family: var(--font-body); font-size: 11px; font-weight: 700; letter-spacing: 0.10em; cursor: pointer;">PARENT</button>
-          </div>
-        </div>
+    <form id="signupForm" novalidate>
+      <fieldset class="gl-role">
+        <legend class="lbl" data-en="I am the" data-es="Soy">I am the</legend>
+        <label class="gl-role-card">
+          <input type="radio" name="role" value="parent" id="roleParent" />
+          <span>
+            <span class="gl-role-title" data-en="Parent or guardian" data-es="Padre, madre o tutor">Parent or guardian</span>
+            <span class="gl-role-desc" data-en="You're the instructor. You enroll your teen, sign the enrollment contract and pay. Then you send your teen an invite link."
+                  data-es="Tú eres el instructor. Inscribes a tu adolescente, firmas el contrato de inscripción y pagas. Luego le envías un enlace de invitación.">You're the instructor. You enroll your teen, sign the enrollment contract and pay. Then you send your teen an invite link.</span>
+          </span>
+        </label>
+        <label class="gl-role-card">
+          <input type="radio" name="role" value="teen" id="roleTeen" />
+          <span>
+            <span class="gl-role-title" data-en="Student (14–17)" data-es="Estudiante (14 a 17 años)">Student (14–17)</span>
+            <span class="gl-role-desc" data-en="You take the course. Your parent enrolls you first and sends you an invite link; open it to join."
+                  data-es="Tú tomas el curso. Tu padre o madre te inscribe primero y te envía un enlace de invitación; ábrelo para unirte.">You take the course. Your parent enrolls you first and sends you an invite link; open it to join.</span>
+          </span>
+        </label>
+      </fieldset>
+
+      <div id="googleArea" hidden></div>
+
+      <div class="field">
+        <label for="name" data-en="First name" data-es="Nombre">First name</label>
+        <input type="text" id="name" maxlength="80" autocomplete="given-name" required />
+      </div>
+      <div class="field">
+        <label for="dob" data-en="Date of birth" data-es="Fecha de nacimiento">Date of birth</label>
+        <input type="date" id="dob" autocomplete="bday" required />
+        <p class="help" data-en="Texas requires it: students must be at least 14, parents 18. We never show or sell it."
+           data-es="Texas lo exige: los estudiantes deben tener al menos 14 años y los padres 18. Nunca lo mostramos ni lo vendemos.">Texas requires it: students must be at least 14, parents 18. We never show or sell it.</p>
+      </div>
+      <div class="field">
+        <label for="email" data-en="Email" data-es="Correo">Email</label>
+        <input type="email" id="email" autocomplete="email" required />
+        <p class="help" data-en="We'll send a link to confirm it." data-es="Te enviaremos un enlace para confirmarlo.">We'll send a link to confirm it.</p>
+      </div>
+      <div class="field">
+        <label for="password" data-en="Password" data-es="Contraseña">Password</label>
+        <input type="password" id="password" autocomplete="new-password" minlength="10" required />
+        <p class="help" data-en="At least 10 characters, mixing letters and numbers or symbols."
+           data-es="Mínimo 10 caracteres, combinando letras y números o símbolos.">At least 10 characters, mixing letters and numbers or symbols.</p>
       </div>
 
-      <div style="margin-bottom: 14px;">
-        <label>Date of birth</label>
-        <input type="date" id="dob" required />
-        <div style="font-size: 11.5px; color: var(--ink-500); margin-top: 4px; line-height: 1.4;">
-          Required by Texas. Teen driver ed starts at 14. We never display or sell this.
-        </div>
-      </div>
-
-      <div style="margin-bottom: 14px;">
-        <label>Email</label>
-        <input type="email" id="email" placeholder="you@example.com" required />
-      </div>
-
-      <div style="margin-bottom: 18px;">
-        <label>Password</label>
-        <input type="password" id="password" placeholder="At least 10 characters" required minlength="10" />
-      </div>
-
-      <label style="display: flex; gap: 10px; align-items: flex-start; margin-bottom: 18px; font-family: var(--font-body); font-size: 13px; line-height: 1.5; color: var(--ink-300); text-transform: none; letter-spacing: 0; font-weight: 400; cursor: pointer;">
-        <input type="checkbox" id="agreeChk" required style="margin-top: 3px; flex-shrink: 0;" />
-        <span>
-          I agree to the
-          <a href="terms.html" target="_blank" style="color: var(--signal-deep); font-weight: 600;">User Agreement</a>
-          and
-          <a href="privacy.html" target="_blank" style="color: var(--signal-deep); font-weight: 600;">Privacy Policy</a>.
-          If I'm under 18, my parent/guardian has consented.
-        </span>
+      <label class="check" for="agreeChk">
+        <input type="checkbox" id="agreeChk" required />
+        <span data-html data-en='I agree to the &lt;a href="terms.html" target="_blank" rel="noopener"&gt;Terms of Use&lt;/a&gt; and the &lt;a href="privacy.html" target="_blank" rel="noopener"&gt;Privacy Policy&lt;/a&gt;.'
+              data-es='Acepto los &lt;a href="terms.html" target="_blank" rel="noopener"&gt;Términos de uso&lt;/a&gt; y el &lt;a href="privacy.html" target="_blank" rel="noopener"&gt;Aviso de privacidad&lt;/a&gt;.'>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a> and the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
       </label>
 
-      <div style="margin-bottom: 16px;">
-        <label>Course (you can switch later)</label>
-        <select id="courseMode" style="width: 100%; padding: 11px 13px; border-radius: 9px; border: 1px solid var(--hairline); background: var(--bg-2); color: var(--ink-100); font-size: 14px; font-family: inherit;">
-          <option value="teen">Parent-Taught Teen Driver Ed — full Texas course (24+ hours)</option>
-          <option value="adult" disabled>Adult Driver Ed (ages 18–24) — coming soon</option>
-          <option value="defensive" disabled>Defensive Driving — coming soon</option>
-          <option value="parent">Parent Supervisor Track — 50 min, no certificate</option>
-        </select>
-      </div>
-
-      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block"><span data-i18n="auth.create_account">Create account →</span></button>
-      <div id="err" class="err"></div>
+      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-en="Create account →" data-es="Crear cuenta →">Create account →</button>
+      <div id="err" class="gl-note" role="alert"></div>
     </form>
 
-    <p class="alt-link"><span data-i18n="auth.have_account">Already have an account?</span> <a href="login.html">Sign in →</a></p>
-    <p style="font-size: 11px; color: var(--ink-700); text-align: center; margin-top: 12px; font-family: var(--font-body); letter-spacing: 0.10em;"><span data-i18n="auth.secure_footer">SECURE SIGN-UP · ONE-TIME ENROLLMENT · NO SUBSCRIPTIONS</span></p>
-  </div>
+    <p class="alt-link"><span data-en="Already have an account?" data-es="¿Ya tienes una cuenta?">Already have an account?</span>
+      <a href="login.html" id="loginLink" data-en="Sign in →" data-es="Inicia sesión →">Sign in →</a></p>
+
+    <footer class="gl-foot"></footer>
+  </main>
 
   <script src="scripts/api.js"></script>
   <script src="scripts/app.js"></script>
   <script>
-    let role = 'teen';
-    function pickRole(r) {
-      role = r;
-      document.querySelectorAll('.role-pill').forEach(b => {
-        const on = b.dataset.role === r;
-        b.style.background = on ? 'var(--signal-bg)' : 'transparent';
-        b.style.color = on ? 'var(--signal)' : 'var(--ink-500)';
-      });
-    }
-    async function handleSubmit(e) {
+  (async function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    const next = GLA.nextParam();
+    if (next) document.getElementById('loginLink').href = 'login.html?next=' + encodeURIComponent(next);
+    // An invite link (FAMILY's /join.html?code=…) means a student is signing up.
+    const params = new URLSearchParams(location.search);
+    const preRole = params.get('role') === 'parent' ? 'parent'
+                  : (params.get('role') === 'teen' || (next && next.indexOf('/join.html') === 0)) ? 'teen' : null;
+    if (preRole) document.getElementById(preRole === 'parent' ? 'roleParent' : 'roleTeen').checked = true;
+
+    // Google sign-up asks for role, name, birth date and Terms on the next
+    // page (finish-account.html), so the button doesn't depend on the form.
+    GLA.renderGoogle('googleArea', { next: next, label: T('Sign up with Google', 'Registrarse con Google') });
+
+    const termsVersion = await GLA.legalVersion();
+
+    document.getElementById('signupForm').addEventListener('submit', async function (e) {
       e.preventDefault();
+      GLA.hide('err');
       const btn = document.getElementById('submitBtn');
-      const errEl = document.getElementById('err');
+      const roleEl = document.querySelector('input[name=role]:checked');
       const name = document.getElementById('name').value.trim();
+      const dob = document.getElementById('dob').value;
       const email = document.getElementById('email').value.trim();
       const password = document.getElementById('password').value;
-      const dob = document.getElementById('dob').value;  // YYYY-MM-DD or ''
-      const agreed = document.getElementById('agreeChk').checked;
-      if (!agreed) {
-        errEl.textContent = '▸ YOU MUST ACCEPT THE USER AGREEMENT TO CONTINUE.';
-        errEl.style.display = 'block';
-        return;
-      }
-      if (!dob) {
-        errEl.textContent = '▸ DATE OF BIRTH IS REQUIRED.';
-        errEl.style.display = 'block';
-        return;
-      }
+      if (!roleEl) return GLA.say('err', 'err', 'Choose parent or student.', 'Elige padre/madre o estudiante.');
+      if (!name) return GLA.say('err', 'err', 'Please enter your first name.', 'Escribe tu nombre.');
+      if (!dob) return GLA.say('err', 'err', 'Date of birth is required.', 'La fecha de nacimiento es obligatoria.');
+      if (!email) return GLA.say('err', 'err', 'Email is required.', 'El correo es obligatorio.');
+      if (password.length < 10) return GLA.say('err', 'err', 'Password must be at least 10 characters.', 'La contraseña debe tener al menos 10 caracteres.');
+      if (!document.getElementById('agreeChk').checked) return GLA.say('err', 'err', 'Please accept the Terms of Use and Privacy Policy.', 'Acepta los Términos de uso y el Aviso de privacidad.');
+      if (!termsVersion) return GLA.say('err', 'err', 'Can\'t reach Goodlane. Check your connection and reload.', 'No podemos conectar con Goodlane. Revisa tu conexión y recarga.');
 
-      const courseMode = document.getElementById('courseMode').value || 'teen';
-      // Map the course choice to a per-track landing page.
-      const landing = {
-        teen:      'dashboard.html',
-        adult:     'adult_learn.html',
-        defensive: 'defensive_learn.html',
-        parent:    'parent_learn.html',
-      }[courseMode] || 'dashboard.html';
-      try { localStorage.setItem('apex_course_mode', courseMode); } catch (e) {}
-
-      btn.disabled = true; btn.textContent = 'Creating…'; errEl.style.display = 'none';
+      btn.disabled = true; btn.textContent = T('Creating…', 'Creando…');
       try {
-        // Backend's role enum is just 'teen' or 'parent'. Map adult+defensive
-        // onto 'teen' for backend purposes; the localStorage flag carries the
-        // actual track choice.
-        const backendRole = (courseMode === 'parent') ? 'parent' : (role === 'parent' ? 'parent' : 'teen');
-        await APEX.signup({ email, password, name, role: backendRole, language: 'en', date_of_birth: dob });
-        // New flow: account created → checkout (grants the PTDE entitlement) →
-        // identity-setup → dashboard. checkout.html bounces already-entitled users
-        // straight to their dashboard.
-        location.href = 'checkout.html';
+        await APEX_API.signup({
+          email, password, name, role: roleEl.value, language: GLA.lang(), date_of_birth: dob,
+          accept_terms: true, terms_version: termsVersion,
+        });
+        await GLA.afterSignIn(next);
       } catch (err) {
-        // Backend offline / not running — fall back to local-only mode.
-        if (!err || err.message === 'Failed to fetch' || (err.message || '').includes('API unavailable')) {
-          APEX.set({ user: name, email, role });
-          // Route through identity-setup first so the TDLR personal-validation
-        // questions are seeded before any lesson begins. identity-setup reads
-        // apex_course_mode from localStorage and redirects to the right landing.
-        location.href = (courseMode === 'parent') ? landing : 'identity-setup.html';
-          return;
-        }
-        errEl.textContent = '▸ ' + (err.message || 'Something went wrong').toUpperCase();
-        errEl.style.display = 'block';
-        btn.disabled = false; btn.textContent = '<span data-i18n="auth.create_account">Create account →</span>';
+        GLA.say('err', 'err', GLA.detailText(err));
+        btn.disabled = false; btn.textContent = T('Create account →', 'Crear cuenta →');
       }
-    }
+    });
+  })();
   </script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>

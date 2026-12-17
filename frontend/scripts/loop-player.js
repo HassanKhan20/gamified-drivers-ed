@@ -1,6 +1,11 @@
-// APEX Loop Player — renders any chapter (reading / scenario / checkpoint) as a
-// sequence of one-idea "beats" with interleaved checks, instant feedback, a
+// APEX Loop Player — renders a reading or scenario chapter as a sequence of
+// one-idea "beats" with interleaved knowledge checks, instant feedback, a
 // worked example, a branching mini-scenario, and a recap.
+//
+// Knowledge checks are formative (feedback allowed; 70 % gates the chapter on
+// the server). Checkpoint chapters are NOT rendered here any more: their old
+// client-side exam[] is retired, and lesson.html renders the checkpoint as the
+// entry point to the server-graded module assessment (assessment.html).
 //
 // LANGUAGE: the player renders its OWN chrome from a lang-keyed LABELS table and
 // marks its mount with data-no-i18n so the global DOM-walking translator leaves
@@ -16,28 +21,18 @@
 
   var LABELS = {
     en: {
-      learn: 'LEARN', quickCheck: 'QUICK CHECK', worked: 'WORKED EXAMPLE', theRule: 'THE RULE',
+      learn: 'LEARN', quickCheck: 'KNOWLEDGE CHECK', worked: 'WORKED EXAMPLE', theRule: 'THE RULE',
       recap: 'RECAP', youDecide: 'YOU DECIDE', checkpoint: 'CHECKPOINT', result: 'RESULT',
       cont: 'Continue →', back: '← Back', finish: 'Finish ✓', start: 'Start →',
       hintRead: 'Read, then continue', hintPick: 'Pick an answer', hintDefensive: 'Pick the defensive move',
       lockThese: 'Lock these in:', setup: 'Setup.', correctMark: '✓ Correct',
-      examIntro: function (n, pct) { return 'This checkpoint has <strong>' + n + ' questions</strong>. You need <strong>' + pct + '%</strong> to pass. You\'ll see the answer after each one.'; },
-      examScore: function (c, t) { return c + ' of ' + t + ' correct'; },
-      passed: 'You passed this checkpoint.',
-      failed: function (pct) { return 'You need ' + pct + '% to pass. Review and try again.'; },
-      retry: 'Retry checkpoint',
     },
     es: {
-      learn: 'APRENDE', quickCheck: 'REPASO RÁPIDO', worked: 'EJEMPLO RESUELTO', theRule: 'LA REGLA',
+      learn: 'APRENDE', quickCheck: 'COMPROBACIÓN DE CONOCIMIENTOS', worked: 'EJEMPLO RESUELTO', theRule: 'LA REGLA',
       recap: 'RESUMEN', youDecide: 'TÚ DECIDES', checkpoint: 'PUNTO DE CONTROL', result: 'RESULTADO',
       cont: 'Continuar →', back: '← Atrás', finish: 'Terminar ✓', start: 'Comenzar →',
       hintRead: 'Lee y continúa', hintPick: 'Elige una respuesta', hintDefensive: 'Elige la decisión defensiva',
       lockThese: 'Memorízalos:', setup: 'Situación.', correctMark: '✓ Correcto',
-      examIntro: function (n, pct) { return 'Este punto de control tiene <strong>' + n + ' preguntas</strong>. Necesitas <strong>' + pct + '%</strong> para aprobar. Verás la respuesta después de cada una.'; },
-      examScore: function (c, t) { return c + ' de ' + t + ' correctas'; },
-      passed: 'Aprobaste este punto de control.',
-      failed: function (pct) { return 'Necesitas ' + pct + '% para aprobar. Repasa e intenta de nuevo.'; },
-      retry: 'Repetir el examen',
     },
   };
 
@@ -61,12 +56,8 @@
       if (ch.rule) beats.push({ kind: 'rule', rule: ch.rule });
       (ch.quiz || []).forEach(function (q, i) { beats.push({ kind: 'check', q: q, key: ch.id + ':' + i }); });
       beats.push({ kind: 'recap', kp: ch.keyPoints || [] });
-    } else if (ch.type === 'checkpoint') {
-      var exam = ch.exam || [];
-      beats.push({ kind: 'examIntro', count: exam.length });
-      exam.forEach(function (q, i) { beats.push({ kind: 'exam', q: q, key: ch.id + ':e' + i, idx: i, total: exam.length }); });
-      beats.push({ kind: 'examResult' });
     }
+    // ch.type === 'checkpoint': no beats. Its exam[] is never graded or shown.
     return beats;
   }
 
@@ -77,7 +68,7 @@
     var mastery = opts.masteryThreshold || 0.70;
     var L = LABELS[opts.lang === 'es' ? 'es' : 'en'];
     var beats = buildBeats(chapter);
-    var idx = 0, answered = {}, examCorrect = 0, examTotal = 0;
+    var idx = 0, answered = {};
 
     injectStyles();
     mount.setAttribute('data-no-i18n', '1'); // keep the global DOM translator out of the player
@@ -101,7 +92,7 @@
     nextB.onclick = function () { go(1); };
     prevB.onclick = function () { go(-1); };
     function setNext(on, label) { nextB.disabled = !on; if (label) nextB.textContent = label; }
-    function needsAnswer(b) { return b && (b.kind === 'check' || b.kind === 'mini' || b.kind === 'decision' || b.kind === 'exam'); }
+    function needsAnswer(b) { return b && (b.kind === 'check' || b.kind === 'mini' || b.kind === 'decision'); }
 
     function go(d) {
       var b = beats[idx];
@@ -126,9 +117,6 @@
       else if (b.kind === 'decision') renderDecision(b);
       else if (b.kind === 'rule') renderRule(b);
       else if (b.kind === 'recap') renderRecap(b);
-      else if (b.kind === 'examIntro') renderExamIntro(b);
-      else if (b.kind === 'exam') renderExam(b);
-      else if (b.kind === 'examResult') renderExamResult(b);
     }
 
     function renderTeach(b) {
@@ -183,7 +171,7 @@
     }
 
     function recordGraded(key, choice) {
-      if (key && /:e?\d+$/.test(key) && window.APEX_API && APEX_API.recordAnswer) APEX_API.recordAnswer(key, choice);
+      if (key && /:\d+$/.test(key) && window.APEX_API && APEX_API.recordAnswer) APEX_API.recordAnswer(key, choice);
     }
 
     function renderChoiceQuestion(q, options, correct, whyFor, kickerLabel, kickerClass, key) {
@@ -207,48 +195,6 @@
         };
       });
       setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintPick : '';
-    }
-
-    function renderExamIntro(b) {
-      kicker.className = 'lp-kicker check'; kicker.textContent = L.checkpoint;
-      examCorrect = 0; examTotal = 0;
-      card.innerHTML = '<div class="lp-teach">' + L.examIntro(b.count, Math.round(mastery * 100)) + '</div>';
-      setNext(true, L.start);
-    }
-    function renderExam(b) {
-      kicker.className = 'lp-kicker check'; kicker.textContent = L.checkpoint + ' · ' + (b.idx + 1) + ' / ' + b.total;
-      var prior = answered[idx];
-      card.innerHTML = '<p class="lp-q">' + esc(b.q.q) + '</p>' +
-        '<div id="lpOpts">' + b.q.options.map(function (o, i) { return '<button class="lp-opt" data-i="' + i + '">' + esc(o) + '</button>'; }).join('') + '</div>' +
-        '<div class="lp-fb" id="lpFb"></div>';
-      var buttons = Array.prototype.slice.call(card.querySelectorAll('.lp-opt'));
-      buttons.forEach(function (btn) {
-        btn.onclick = function () {
-          if (answered[idx] !== undefined) return;
-          var i = parseInt(btn.dataset.i, 10); answered[idx] = i;
-          var right = i === b.q.correct; examTotal++; if (right) examCorrect++;
-          buttons.forEach(function (x) { x.disabled = true; });
-          btn.classList.add(right ? 'right' : 'wrong');
-          if (!right) buttons[b.q.correct].classList.add('right');
-          var fb = card.querySelector('#lpFb'); fb.className = 'lp-fb show ' + (right ? 'good' : 'bad');
-          fb.innerHTML = right ? L.correctMark : ('✗ ' + esc(b.q.why || ''));
-          onAttempt(b.key, right); recordGraded(b.key, i); setNext(true);
-        };
-      });
-      setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintPick : '';
-    }
-    function renderExamResult() {
-      var pct = examTotal ? examCorrect / examTotal : 0, passed = pct >= mastery;
-      kicker.className = 'lp-kicker recap'; kicker.textContent = L.result;
-      card.innerHTML = '<div style="text-align:center;padding:10px;">' +
-        '<div style="font-size:42px;font-weight:800;color:' + (passed ? '#0e7c5d' : '#b45309') + ';">' + Math.round(pct * 100) + '%</div>' +
-        '<p style="font-weight:600;margin:8px 0;">' + L.examScore(examCorrect, examTotal) + '</p>' +
-        '<p style="color:var(--ink-500,#5d6776);">' + (passed ? esc(L.passed) : esc(L.failed(Math.round(mastery * 100)))) + '</p>' +
-        (passed ? '' : '<button class="btn btn-secondary" id="lpRetry" style="margin-top:10px;">' + esc(L.retry) + '</button>') + '</div>';
-      if (!passed) {
-        card.querySelector('#lpRetry').onclick = function () { for (var k in answered) delete answered[k]; idx = beats.map(function (x) { return x.kind; }).indexOf('examIntro'); render(); };
-        setNext(false);
-      } else { setNext(true, L.finish); }
     }
 
     render();

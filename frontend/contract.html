@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Enrollment contract · Goodlane" data-es="Contrato de inscripción · Goodlane">Enrollment contract · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="parent.html" data-en="Family" data-es="Familia">Family</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <div class="fam-actions no-print" style="margin-top:0;margin-bottom:18px;">
+    <a class="btn btn-secondary" href="parent.html" data-en="← Back" data-es="← Atrás">← Back</a>
+    <button class="btn btn-primary" type="button" id="printBtn" data-en="Print or save as PDF" data-es="Imprimir o guardar como PDF">Print</button>
+  </div>
+  <section class="fam-card">
+    <p class="fam-eyebrow" id="status"></p>
+    <div class="contract-text print-full" id="ctext"></div>
+    <div class="contract-text print-full" id="sig" hidden></div>
+    <p class="fam-sub no-print" id="hashNote" hidden></p>
+    <p class="fam-err" id="err" role="alert"></p>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var T = GLF.T, $ = function (id) { return document.getElementById(id); };
+  $('printBtn').addEventListener('click', function () { window.print(); });
+  async function init() {
+    GLF.applyLang();
+    var id = parseInt(new URLSearchParams(location.search).get('id') || '', 10);
+    if (!id) {
+      try {
+        var f = await GLF.api('GET', '/api/family/me');
+        id = f.enrollment ? f.enrollment.id : ((f.enrollments || []).find(function (e) { return e.signed_at; }) || {}).id;
+      } catch (e) {}
+    }
+    if (!id) { $('err').textContent = T('No contract found.', 'No se encontró ningún contrato.'); return; }
+    try {
+      var k = await GLF.api('GET', '/api/family/enrollments/' + id + '/contract?lang=' + GLF.lang());
+      $('ctext').textContent = k.text;
+      $('status').textContent = k.signed
+        ? T('Signed copy · version ', 'Copia firmada · versión ') + k.version
+        : T('Not signed yet · preview', 'Aún sin firmar · vista previa');
+      if (k.signed) {
+        $('sig').textContent = k.signature_block.trim();
+        $('sig').hidden = false;
+        $('hashNote').textContent = T(
+          'The SHA-256 fingerprint above identifies the exact text you signed. If any character changed, the fingerprint would change.',
+          'La huella SHA-256 identifica el texto exacto que firmaste. Si cambiara cualquier carácter, la huella cambiaría.');
+        $('hashNote').hidden = false;
+      }
+    } catch (e) { $('err').textContent = GLF.errMsg(e); }
+  }
+  init();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

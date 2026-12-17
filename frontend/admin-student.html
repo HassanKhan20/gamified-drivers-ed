@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Student files · Goodlane Admin" data-es="Expedientes · Administración de Goodlane">Student files · Goodlane Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<style>
+  .search { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+  .search .fam-field { flex: 1 1 260px; }
+  .sec { margin-top: 18px; }
+  .sec summary { cursor: pointer; font-weight: 700; color: var(--ink-50); padding: 8px 0; }
+  .sec .count { color: var(--ink-500); font-weight: 600; margin-left: 6px; }
+  .kv-json { white-space: pre-wrap; word-break: break-word; font-size: 12.5px; background: var(--bg-3); border-radius: 12px; padding: 12px; color: var(--ink-100); }
+  .pick { background: none; border: 0; padding: 0; color: var(--signal); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="admin-student.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Admin">
+      <a href="admin-student.html" aria-current="page" data-en="Student files" data-es="Expedientes">Student files</a>
+      <a href="admin-certificates.html" data-en="Certificates" data-es="Certificados">Certificates</a>
+      <a href="admin-lockouts.html" data-en="Lockouts" data-es="Bloqueos">Lockouts</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Admin · 16 TAC §84.81" data-es="Administración · 16 TAC §84.81">Admin · 16 TAC §84.81</p>
+  <h1 class="fam-h1" data-en="Student files" data-es="Expedientes de estudiantes">Student files</h1>
+  <p class="fam-lead" data-en="Everything TDLR can ask for about one student. Every view is recorded in the audit log. Release records only to TDLR, a peace officer, a court order, or with written consent (§84.81(h))."
+     data-es="Todo lo que TDLR puede pedir sobre un estudiante. Cada consulta queda en el registro de auditoría. Entrega registros solo a TDLR, a un agente del orden, por orden judicial o con consentimiento por escrito (§84.81(h))."></p>
+
+  <section class="fam-card">
+    <form class="search" id="searchForm">
+      <div class="fam-field"><label for="q" data-en="Email, name or ID" data-es="Correo, nombre o ID">Email, name or ID</label><input id="q" maxlength="80" /></div>
+      <button class="btn btn-primary" type="submit" data-en="Search" data-es="Buscar">Search</button>
+    </form>
+    <div class="fam-table-wrap"><table class="fam-table" id="results"></table></div>
+    <p class="fam-err" id="searchErr" role="alert"></p>
+  </section>
+
+  <section class="fam-card" id="fileCard" hidden>
+    <h2 id="fileTitle"></h2>
+    <div class="fam-actions">
+      <a class="btn btn-secondary" id="dlJson" data-en="Download JSON" data-es="Descargar JSON">Download JSON</a>
+      <a class="btn btn-secondary" id="dlHtml" target="_blank" rel="noopener" data-en="Printable file" data-es="Expediente imprimible">Printable file</a>
+    </div>
+    <div id="sections"></div>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var G = window.GLF, T = G.T, esc = G.esc;
+  function $(id) { return document.getElementById(id); }
+  var TITLES = {
+    provider: ['Provider', 'Proveedor'], student: ['Student', 'Estudiante'], enrollment: ['Enrollment', 'Inscripción'],
+    contract: ['Contract and signatures', 'Contrato y firmas'], instructor: ['Parent-instructor', 'Padre o madre instructor'],
+    payments: ['Payments', 'Pagos'], refunds: ['Refunds', 'Reembolsos'], entitlements: ['Entitlements', 'Accesos'],
+    legal_acceptances: ['Terms and consents', 'Términos y consentimientos'],
+    classroom: ['Classroom time per chapter', 'Tiempo de clase por capítulo'], daily_attendance: ['Daily attendance', 'Asistencia diaria'],
+    knowledge_checks: ['Knowledge-check answers', 'Respuestas de repaso'], assessments: ['Module tests and final exam', 'Exámenes de módulo y final'],
+    identity_validation: ['Identity validation', 'Validación de identidad'], lockouts: ['Lockouts and unlocks', 'Bloqueos y desbloqueos'],
+    multimedia_checks: ['Multimedia checks', 'Verificaciones multimedia'], driving_log: ['Driving log', 'Bitácora de manejo'],
+    course_completions: ['Course completion records', 'Registros de finalización'], certificates: ['Certificates (DEE-964)', 'Certificados (DEE-964)'],
+    certificate_signatures: ['Certificate signatures', 'Firmas de certificados'], certificate_holds: ['Certificate holds', 'Retenciones de certificados'],
+    audit_events: ['Audit events', 'Eventos de auditoría'],
+  };
+  function count(v) {
+    if (Array.isArray(v)) return v.length;
+    if (v && typeof v === 'object') return Object.keys(v).length;
+    return '';
+  }
+
+  async function search(ev) {
+    if (ev) ev.preventDefault();
+    $('searchErr').textContent = '';
+    try {
+      var rows = await G.api('GET', '/api/admin/students?q=' + encodeURIComponent($('q').value));
+      $('results').innerHTML = '<thead><tr><th>ID</th><th>' + esc(T('Email', 'Correo')) + '</th><th>' + esc(T('Legal name', 'Nombre legal')) +
+        '</th><th>' + esc(T('Enrollment', 'Inscripción')) + '</th></tr></thead><tbody>' +
+        (rows.length ? rows.map(function (r) {
+          return '<tr><td><button class="pick" type="button" data-id="' + esc(r.id) + '">' + esc(r.id) + '</button></td><td>' + esc(r.email) +
+                 '</td><td>' + esc([r.student_legal_first, r.student_legal_last].filter(Boolean).join(' ')) + '</td><td>' +
+                 esc(r.enrollment_status ? G.statusLabel(r.enrollment_status) : '') + '</td></tr>';
+        }).join('') : '<tr><td colspan="4">' + esc(T('No matches.', 'Sin resultados.')) + '</td></tr>') + '</tbody>';
+      $('results').querySelectorAll('.pick').forEach(function (b) { b.addEventListener('click', function () { open(b.dataset.id); }); });
+    } catch (e) {
+      $('searchErr').textContent = e.status === 403 || e.status === 401 ? T('Admin access required.', 'Se requiere acceso de administrador.') : G.errMsg(e);
+    }
+  }
+
+  async function open(id) {
+    try {
+      var f = await G.api('GET', '/api/admin/students/' + encodeURIComponent(id) + '/file');
+      $('fileCard').hidden = false;
+      var acct = f.student.account || {};
+      $('fileTitle').textContent = T('Student file', 'Expediente') + ' #' + id + ' · ' + (acct.email || '');
+      $('dlJson').href = '/api/admin/students/' + encodeURIComponent(id) + '/file?download=1';
+      $('dlHtml').href = '/api/admin/students/' + encodeURIComponent(id) + '/file.html';
+      $('sections').innerHTML = Object.keys(TITLES).filter(function (k) { return k in f; }).map(function (k) {
+        var t = TITLES[k];
+        return '<details class="sec"><summary>' + esc(T(t[0], t[1])) + '<span class="count">' + esc(count(f[k])) + '</span></summary>' +
+               '<pre class="kv-json">' + esc(JSON.stringify(f[k], null, 2)) + '</pre></details>';
+      }).join('');
+    } catch (e) { $('searchErr').textContent = G.errMsg(e); }
+  }
+
+  $('searchForm').addEventListener('submit', search);
+  G.applyLang();
+  search();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

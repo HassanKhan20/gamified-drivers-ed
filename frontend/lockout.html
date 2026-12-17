@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Account paused · Goodlane</title>
-  <link rel="stylesheet" href="styles/app.css?v=20261216">
+  <link rel="stylesheet" href="styles/app.css?v=20261218">
 </head>
 <body>
   <main style="max-width:520px;margin:0 auto;padding:80px 20px;text-align:center;">
@@ -15,7 +15,7 @@
       we verify your identity. This is a Texas regulatory requirement, not a punishment.
     </p>
     <p id="body2" style="margin:18px 0;">
-      Please email <a href="mailto:support@apex.example">support@apex.example</a> with your name and we'll get you back in.
+      Please email <a data-provider="support_email" href="contact.html">support</a> with your name and we'll get you back in.<span data-provider-if="support_hours"> Support hours: <span data-provider="support_hours"></span>.</span>
     </p>
     <p id="info" style="color:var(--ink-500);margin-top:24px;font-size:14px;"></p>
     <p style="margin-top:32px;">
@@ -31,10 +31,11 @@
       'Conforme a la regla <strong>16 TAC §84.501</strong>, tu acceso al curso está pausado temporalmente mientras verificamos tu identidad. Es un requisito regulatorio de Texas, no un castigo.'
     );
     document.getElementById('body2').innerHTML = T(
-      'Please email <a href="mailto:support@apex.example">support@apex.example</a> with your name and we\'ll get you back in.',
-      'Envía un correo a <a href="mailto:support@apex.example">support@apex.example</a> con tu nombre y te reactivamos.'
+      'Please email <a data-provider="support_email" href="contact.html">support</a> with your name and we\'ll get you back in.<span data-provider-if="support_hours"> Support hours: <span data-provider="support_hours"></span>.</span>',
+      'Envía un correo a <a data-provider="support_email" href="contact.html">soporte</a> con tu nombre y te reactivamos.<span data-provider-if="support_hours"> Horario de soporte: <span data-provider="support_hours"></span>.</span>'
     );
     document.getElementById('signout').textContent = T('Sign out', 'Cerrar sesión');
+    if (window.GoodlaneProvider) window.GoodlaneProvider.render();
     fetch('/api/compliance/lockouts/me', { credentials: 'include' })
       .then(r => r.json())
       .then(d => {
@@ -46,5 +47,6 @@
       })
       .catch(() => {});
   </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

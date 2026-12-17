@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Join your family's course · Goodlane" data-es="Únete al curso de tu familia · Goodlane">Join · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+  </div>
+</header>
+
+<main class="fam-wrap narrow">
+  <section class="fam-card">
+    <p class="fam-eyebrow" data-en="Student" data-es="Estudiante">Student</p>
+    <h1 class="fam-h1" data-en="Join your family's course" data-es="Únete al curso de tu familia">Join your family's course</h1>
+    <p class="fam-sub" id="intro" data-en="Enter the invite code your parent gave you. Your date of birth must match the one on the enrollment."
+       data-es="Escribe el código de invitación que te dio tu padre o madre. Tu fecha de nacimiento debe coincidir con la de la inscripción."></p>
+    <p class="fam-warn" id="parentNote" hidden data-en="You are signed in with a parent account. Invite codes are for the student's own account: sign out, then open this link on the student's device."
+       data-es="Iniciaste sesión con una cuenta de padre. Los códigos son para la cuenta del estudiante: cierra sesión y abre este enlace en el dispositivo del estudiante."></p>
+    <form id="f" novalidate>
+      <div class="fam-field"><label for="code" data-en="Invite code" data-es="Código de invitación">Invite code</label>
+        <input id="code" required maxlength="24" autocomplete="off" autocapitalize="characters" spellcheck="false" data-en-placeholder="ABCDE-FGHJK" data-es-placeholder="ABCDE-FGHJK" /></div>
+      <div class="fam-actions">
+        <button class="btn btn-primary" type="submit" id="go" data-en="Link my account" data-es="Vincular mi cuenta">Link my account</button>
+      </div>
+      <p class="fam-err" id="err" role="alert"></p>
+      <p class="fam-ok" id="ok" hidden></p>
+    </form>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var T = GLF.T, $ = function (id) { return document.getElementById(id); };
+  var code = (new URLSearchParams(location.search).get('code') || '').trim();
+
+  async function init() {
+    GLF.applyLang();
+    if (code) $('code').value = code;
+    var me = null;
+    try { me = await GLF.api('GET', '/api/me'); } catch (e) {}
+    if (!me || !me.user) {
+      var back = '/join.html' + (code ? '?code=' + encodeURIComponent(code) : '');
+      location.href = '/signup.html?next=' + encodeURIComponent(back);
+      return;
+    }
+    if (me.user.role !== 'teen') { $('parentNote').hidden = false; $('f').hidden = true; }
+  }
+
+  $('f').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('err').textContent = ''; $('go').disabled = true;
+    try {
+      var r = await GLF.api('POST', '/api/family/join', { code: $('code').value });
+      $('ok').textContent = r.status === 'active'
+        ? T('Linked. Opening your course…', 'Vinculado. Abriendo tu curso…')
+        : T('Linked. Your course opens when your parent completes payment.', 'Vinculado. Tu curso se abre cuando tu padre o madre complete el pago.');
+      $('ok').hidden = false;
+      if (r.status === 'active') setTimeout(function () { location.href = 'dashboard.html'; }, 900);
+    } catch (e) {
+      $('err').textContent = GLF.errMsg(e);
+      $('go').disabled = false;
+    }
+  });
+  init();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

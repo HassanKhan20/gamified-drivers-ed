@@ -1,0 +1,767 @@
+{
+ "module": 6,
+ "title_en": "Fixture module 6",
+ "title_es": "Módulo de prueba 6",
+ "questions": [
+  {
+   "id": "FX06-001",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 1?",
+    "options": [
+     "M6 Q1 option A",
+     "M6 Q1 option B",
+     "M6 Q1 option C",
+     "M6 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 6?",
+    "options": [
+     "M6 P1 opción A",
+     "M6 P1 opción B",
+     "M6 P1 opción C",
+     "M6 P1 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-1.",
+   "explanation_es": "Explicación de prueba 6-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-002",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 2?",
+    "options": [
+     "M6 Q2 option A",
+     "M6 Q2 option B",
+     "M6 Q2 option C",
+     "M6 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 6?",
+    "options": [
+     "M6 P2 opción A",
+     "M6 P2 opción B",
+     "M6 P2 opción C",
+     "M6 P2 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-2.",
+   "explanation_es": "Explicación de prueba 6-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-003",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 3?",
+    "options": [
+     "M6 Q3 option A",
+     "M6 Q3 option B",
+     "M6 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 6?",
+    "options": [
+     "M6 P3 opción A",
+     "M6 P3 opción B",
+     "M6 P3 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-3.",
+   "explanation_es": "Explicación de prueba 6-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-004",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 4?",
+    "options": [
+     "M6 Q4 option A",
+     "M6 Q4 option B",
+     "M6 Q4 option C",
+     "M6 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 6?",
+    "options": [
+     "M6 P4 opción A",
+     "M6 P4 opción B",
+     "M6 P4 opción C",
+     "M6 P4 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 6-4.",
+   "explanation_es": "Explicación de prueba 6-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-005",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 5?",
+    "options": [
+     "M6 Q5 option A",
+     "M6 Q5 option B",
+     "M6 Q5 option C",
+     "M6 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 6?",
+    "options": [
+     "M6 P5 opción A",
+     "M6 P5 opción B",
+     "M6 P5 opción C",
+     "M6 P5 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-5.",
+   "explanation_es": "Explicación de prueba 6-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-006",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 6?",
+    "options": [
+     "M6 Q6 option A",
+     "M6 Q6 option B",
+     "M6 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 6?",
+    "options": [
+     "M6 P6 opción A",
+     "M6 P6 opción B",
+     "M6 P6 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-6.",
+   "explanation_es": "Explicación de prueba 6-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-007",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 7?",
+    "options": [
+     "M6 Q7 option A",
+     "M6 Q7 option B",
+     "M6 Q7 option C",
+     "M6 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 6?",
+    "options": [
+     "M6 P7 opción A",
+     "M6 P7 opción B",
+     "M6 P7 opción C",
+     "M6 P7 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 6-7.",
+   "explanation_es": "Explicación de prueba 6-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-008",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 8?",
+    "options": [
+     "M6 Q8 option A",
+     "M6 Q8 option B",
+     "M6 Q8 option C",
+     "M6 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 6?",
+    "options": [
+     "M6 P8 opción A",
+     "M6 P8 opción B",
+     "M6 P8 opción C",
+     "M6 P8 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 6-8.",
+   "explanation_es": "Explicación de prueba 6-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-009",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 9?",
+    "options": [
+     "M6 Q9 option A",
+     "M6 Q9 option B",
+     "M6 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 6?",
+    "options": [
+     "M6 P9 opción A",
+     "M6 P9 opción B",
+     "M6 P9 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-9.",
+   "explanation_es": "Explicación de prueba 6-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-010",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 10?",
+    "options": [
+     "M6 Q10 option A",
+     "M6 Q10 option B",
+     "M6 Q10 option C",
+     "M6 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 6?",
+    "options": [
+     "M6 P10 opción A",
+     "M6 P10 opción B",
+     "M6 P10 opción C",
+     "M6 P10 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-10.",
+   "explanation_es": "Explicación de prueba 6-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-011",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 11?",
+    "options": [
+     "M6 Q11 option A",
+     "M6 Q11 option B",
+     "M6 Q11 option C",
+     "M6 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 6?",
+    "options": [
+     "M6 P11 opción A",
+     "M6 P11 opción B",
+     "M6 P11 opción C",
+     "M6 P11 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 6-11.",
+   "explanation_es": "Explicación de prueba 6-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-012",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 12?",
+    "options": [
+     "M6 Q12 option A",
+     "M6 Q12 option B",
+     "M6 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 6?",
+    "options": [
+     "M6 P12 opción A",
+     "M6 P12 opción B",
+     "M6 P12 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-12.",
+   "explanation_es": "Explicación de prueba 6-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-013",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 13?",
+    "options": [
+     "M6 Q13 option A",
+     "M6 Q13 option B",
+     "M6 Q13 option C",
+     "M6 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 6?",
+    "options": [
+     "M6 P13 opción A",
+     "M6 P13 opción B",
+     "M6 P13 opción C",
+     "M6 P13 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-13.",
+   "explanation_es": "Explicación de prueba 6-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-014",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 14?",
+    "options": [
+     "M6 Q14 option A",
+     "M6 Q14 option B",
+     "M6 Q14 option C",
+     "M6 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 6?",
+    "options": [
+     "M6 P14 opción A",
+     "M6 P14 opción B",
+     "M6 P14 opción C",
+     "M6 P14 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-14.",
+   "explanation_es": "Explicación de prueba 6-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-015",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 15?",
+    "options": [
+     "M6 Q15 option A",
+     "M6 Q15 option B",
+     "M6 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 6?",
+    "options": [
+     "M6 P15 opción A",
+     "M6 P15 opción B",
+     "M6 P15 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-15.",
+   "explanation_es": "Explicación de prueba 6-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-016",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 16?",
+    "options": [
+     "M6 Q16 option A",
+     "M6 Q16 option B",
+     "M6 Q16 option C",
+     "M6 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 6?",
+    "options": [
+     "M6 P16 opción A",
+     "M6 P16 opción B",
+     "M6 P16 opción C",
+     "M6 P16 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 6-16.",
+   "explanation_es": "Explicación de prueba 6-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-017",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 17?",
+    "options": [
+     "M6 Q17 option A",
+     "M6 Q17 option B",
+     "M6 Q17 option C",
+     "M6 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 6?",
+    "options": [
+     "M6 P17 opción A",
+     "M6 P17 opción B",
+     "M6 P17 opción C",
+     "M6 P17 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-17.",
+   "explanation_es": "Explicación de prueba 6-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-018",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 18?",
+    "options": [
+     "M6 Q18 option A",
+     "M6 Q18 option B",
+     "M6 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 6?",
+    "options": [
+     "M6 P18 opción A",
+     "M6 P18 opción B",
+     "M6 P18 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-18.",
+   "explanation_es": "Explicación de prueba 6-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-019",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 19?",
+    "options": [
+     "M6 Q19 option A",
+     "M6 Q19 option B",
+     "M6 Q19 option C",
+     "M6 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 6?",
+    "options": [
+     "M6 P19 opción A",
+     "M6 P19 opción B",
+     "M6 P19 opción C",
+     "M6 P19 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 6-19.",
+   "explanation_es": "Explicación de prueba 6-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-020",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 20?",
+    "options": [
+     "M6 Q20 option A",
+     "M6 Q20 option B",
+     "M6 Q20 option C",
+     "M6 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 6?",
+    "options": [
+     "M6 P20 opción A",
+     "M6 P20 opción B",
+     "M6 P20 opción C",
+     "M6 P20 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 6-20.",
+   "explanation_es": "Explicación de prueba 6-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-021",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 21?",
+    "options": [
+     "M6 Q21 option A",
+     "M6 Q21 option B",
+     "M6 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 6?",
+    "options": [
+     "M6 P21 opción A",
+     "M6 P21 opción B",
+     "M6 P21 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-21.",
+   "explanation_es": "Explicación de prueba 6-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-022",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 22?",
+    "options": [
+     "M6 Q22 option A",
+     "M6 Q22 option B",
+     "M6 Q22 option C",
+     "M6 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 6?",
+    "options": [
+     "M6 P22 opción A",
+     "M6 P22 opción B",
+     "M6 P22 opción C",
+     "M6 P22 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-22.",
+   "explanation_es": "Explicación de prueba 6-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-023",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 23?",
+    "options": [
+     "M6 Q23 option A",
+     "M6 Q23 option B",
+     "M6 Q23 option C",
+     "M6 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 6?",
+    "options": [
+     "M6 P23 opción A",
+     "M6 P23 opción B",
+     "M6 P23 opción C",
+     "M6 P23 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 6-23.",
+   "explanation_es": "Explicación de prueba 6-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-024",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 24?",
+    "options": [
+     "M6 Q24 option A",
+     "M6 Q24 option B",
+     "M6 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 6?",
+    "options": [
+     "M6 P24 opción A",
+     "M6 P24 opción B",
+     "M6 P24 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-24.",
+   "explanation_es": "Explicación de prueba 6-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-025",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 25?",
+    "options": [
+     "M6 Q25 option A",
+     "M6 Q25 option B",
+     "M6 Q25 option C",
+     "M6 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 6?",
+    "options": [
+     "M6 P25 opción A",
+     "M6 P25 opción B",
+     "M6 P25 opción C",
+     "M6 P25 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-25.",
+   "explanation_es": "Explicación de prueba 6-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-026",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 26?",
+    "options": [
+     "M6 Q26 option A",
+     "M6 Q26 option B",
+     "M6 Q26 option C",
+     "M6 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 6?",
+    "options": [
+     "M6 P26 opción A",
+     "M6 P26 opción B",
+     "M6 P26 opción C",
+     "M6 P26 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-26.",
+   "explanation_es": "Explicación de prueba 6-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-027",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 27?",
+    "options": [
+     "M6 Q27 option A",
+     "M6 Q27 option B",
+     "M6 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 6?",
+    "options": [
+     "M6 P27 opción A",
+     "M6 P27 opción B",
+     "M6 P27 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-27.",
+   "explanation_es": "Explicación de prueba 6-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-028",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 28?",
+    "options": [
+     "M6 Q28 option A",
+     "M6 Q28 option B",
+     "M6 Q28 option C",
+     "M6 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 6?",
+    "options": [
+     "M6 P28 opción A",
+     "M6 P28 opción B",
+     "M6 P28 opción C",
+     "M6 P28 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 6-28.",
+   "explanation_es": "Explicación de prueba 6-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-029",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 29?",
+    "options": [
+     "M6 Q29 option A",
+     "M6 Q29 option B",
+     "M6 Q29 option C",
+     "M6 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 6?",
+    "options": [
+     "M6 P29 opción A",
+     "M6 P29 opción B",
+     "M6 P29 opción C",
+     "M6 P29 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 6-29.",
+   "explanation_es": "Explicación de prueba 6-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX06-030",
+   "chapter": "6.1",
+   "en": {
+    "q": "Fixture module 6 question 30?",
+    "options": [
+     "M6 Q30 option A",
+     "M6 Q30 option B",
+     "M6 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 6?",
+    "options": [
+     "M6 P30 opción A",
+     "M6 P30 opción B",
+     "M6 P30 opción C"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 6-30.",
+   "explanation_es": "Explicación de prueba 6-30.",
+   "source": "test fixture"
+  }
+ ]
+}

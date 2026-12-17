@@ -70,3 +70,23 @@ def test_export_and_soft_delete_keep_records(signed_up_client):
         assert c.execute("SELECT COUNT(*) n FROM chapter_seconds").fetchone()["n"] == 1
         from backend.compliance.audit import verify_chain
         assert verify_chain(c)["ok"] is True
+
+
+def test_parent_taught_purchase_flow_end_to_end(client, monkeypatch):
+    """Parent attests eligibility → enrols the student → signs the contract →
+    pays → invites; the teen signs up, redeems, studies; the parent sees it."""
+    from backend.tests.conftest import (credit_time, enroll, invite, make_parent, signup_teen)
+    parent = make_parent(client, monkeypatch)
+    eid = enroll(parent)
+    code = invite(parent, eid)
+    signup_teen(client)
+    assert client.post("/api/progress/lesson", json={"lesson_id": "1.1"}).status_code == 402
+    assert client.post("/api/family/join", json={"code": code}).status_code == 200
+    assert credit_time(client, "1.1", 600) >= 600
+    view = parent.get("/api/family/me").json()["enrollments"][0]
+    assert view["status"] == "active" and view["teen"]["credited_minutes"] >= 10
+    assert view["refund_quote"]["basis"] == "three_business_day"
+    import backend.main as m
+    with m.db() as c:
+        from backend.compliance.audit import verify_chain
+        assert verify_chain(c)["ok"] is True

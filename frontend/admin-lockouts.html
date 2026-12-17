@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Lockouts · Goodlane Admin</title>
-  <link rel="stylesheet" href="styles/app.css?v=20261216">
+  <link rel="stylesheet" href="styles/app.css?v=20261218">
   <style>
     .wrap { max-width: 880px; margin: 0 auto; padding: 40px 20px; }
     table { width: 100%; border-collapse: collapse; margin-top: 18px; background: var(--bg-2); }
@@ -30,7 +30,7 @@
       const r = await fetch('/api/admin/lockouts', { credentials: 'include' });
       if (r.status === 403) {
         document.getElementById('container').innerHTML =
-          '<p class="empty">Admin access required. Promote your account with <code>python -m backend.promote_admin &lt;email&gt;</code>.</p>';
+          '<p class="empty">Admin access required. Promote your account with <code>python -m backend.promote_admin &lt;email&gt; --reason &quot;why&quot;</code>.</p>';
         return;
       }
       const rows = await r.json();
@@ -68,5 +68,6 @@
     }
     load();
   </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

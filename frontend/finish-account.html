@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Goodlane — Finish creating your account" data-es="Goodlane — Termina de crear tu cuenta">Goodlane — Finish creating your account</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/auth-ui.js"></script>
+<script src="scripts/icons.js"></script>
+<script src="scripts/provider.js"></script>
+</head>
+<body class="gl-auth">
+  <main class="auth-frame wide fade-in">
+    <a href="index.html" class="brand-link"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+
+    <div class="auth-eyebrow" data-en="Create account" data-es="Crear cuenta">Create account</div>
+    <h1 data-en="One more step" data-es="Un paso más">One more step</h1>
+    <p class="sub" id="who" hidden></p>
+
+    <div id="note" class="gl-note" role="status" aria-live="polite"></div>
+
+    <form id="finishForm" hidden novalidate>
+      <fieldset class="gl-role">
+        <legend class="lbl" data-en="I am the" data-es="Soy">I am the</legend>
+        <label class="gl-role-card">
+          <input type="radio" name="role" value="parent" id="roleParent" />
+          <span>
+            <span class="gl-role-title" data-en="Parent or guardian" data-es="Padre, madre o tutor">Parent or guardian</span>
+            <span class="gl-role-desc" data-en="You're the instructor. You enroll your teen, sign the enrollment contract and pay. Then you send your teen an invite link."
+                  data-es="Tú eres el instructor. Inscribes a tu adolescente, firmas el contrato de inscripción y pagas. Luego le envías un enlace de invitación.">You're the instructor. You enroll your teen, sign the enrollment contract and pay. Then you send your teen an invite link.</span>
+          </span>
+        </label>
+        <label class="gl-role-card">
+          <input type="radio" name="role" value="teen" id="roleTeen" />
+          <span>
+            <span class="gl-role-title" data-en="Student (14–17)" data-es="Estudiante (14 a 17 años)">Student (14–17)</span>
+            <span class="gl-role-desc" data-en="You take the course. Your parent enrolls you first and sends you an invite link; open it to join."
+                  data-es="Tú tomas el curso. Tu padre o madre te inscribe primero y te envía un enlace de invitación; ábrelo para unirte.">You take the course. Your parent enrolls you first and sends you an invite link; open it to join.</span>
+          </span>
+        </label>
+      </fieldset>
+      <div class="field">
+        <label for="name" data-en="First name" data-es="Nombre">First name</label>
+        <input type="text" id="name" maxlength="80" autocomplete="given-name" required />
+      </div>
+      <div class="field">
+        <label for="dob" data-en="Date of birth" data-es="Fecha de nacimiento">Date of birth</label>
+        <input type="date" id="dob" autocomplete="bday" required />
+        <p class="help" data-en="Texas requires it: students must be at least 14, parents 18. We never show or sell it."
+           data-es="Texas lo exige: los estudiantes deben tener al menos 14 años y los padres 18. Nunca lo mostramos ni lo vendemos.">Texas requires it: students must be at least 14, parents 18. We never show or sell it.</p>
+      </div>
+      <label class="check" for="agreeChk">
+        <input type="checkbox" id="agreeChk" required />
+        <span data-html data-en='I agree to the &lt;a href="terms.html" target="_blank" rel="noopener"&gt;Terms of Use&lt;/a&gt; and the &lt;a href="privacy.html" target="_blank" rel="noopener"&gt;Privacy Policy&lt;/a&gt;.'
+              data-es='Acepto los &lt;a href="terms.html" target="_blank" rel="noopener"&gt;Términos de uso&lt;/a&gt; y el &lt;a href="privacy.html" target="_blank" rel="noopener"&gt;Aviso de privacidad&lt;/a&gt;.'>I agree to the <a href="terms.html" target="_blank" rel="noopener">Terms of Use</a> and the <a href="privacy.html" target="_blank" rel="noopener">Privacy Policy</a>.</span>
+      </label>
+      <button type="submit" id="submitBtn" class="btn btn-primary btn-lg btn-block" data-en="Create account →" data-es="Crear cuenta →">Create account →</button>
+      <div id="err" class="gl-note" role="alert"></div>
+    </form>
+
+    <p class="alt-link"><a href="login.html" id="backLink" data-en="← Back to sign in" data-es="← Volver a iniciar sesión">← Back to sign in</a></p>
+    <footer class="gl-foot"></footer>
+  </main>
+
+  <script src="scripts/api.js"></script>
+  <script src="scripts/app.js"></script>
+  <script>
+  (async function () {
+    GLA.applyLang();
+    const T = GLA.T;
+    let pending;
+    try {
+      const r = await fetch('/api/auth/google/pending', { credentials: 'same-origin' });
+      if (!r.ok) throw new Error('none');
+      pending = await r.json();
+    } catch (e) {
+      return GLA.say('note', 'err', 'This sign-up step expired. Start again with Google.', 'Este paso del registro venció. Empieza de nuevo con Google.');
+    }
+    const who = document.getElementById('who');
+    who.textContent = T('Signed in with Google as ', 'Conectado con Google como ') + pending.email + '. ' +
+      T('Tell us who you are to finish.', 'Dinos quién eres para terminar.');
+    who.hidden = false;
+    if (pending.given_name) document.getElementById('name').value = pending.given_name;
+    document.getElementById('finishForm').hidden = false;
+    const termsVersion = await GLA.legalVersion();
+
+    document.getElementById('finishForm').addEventListener('submit', async function (e) {
+      e.preventDefault();
+      GLA.hide('err');
+      const roleEl = document.querySelector('input[name=role]:checked');
+      const name = document.getElementById('name').value.trim();
+      const dob = document.getElementById('dob').value;
+      if (!roleEl) return GLA.say('err', 'err', 'Choose parent or student.', 'Elige padre/madre o estudiante.');
+      if (!name) return GLA.say('err', 'err', 'Please enter your first name.', 'Escribe tu nombre.');
+      if (!dob) return GLA.say('err', 'err', 'Date of birth is required.', 'La fecha de nacimiento es obligatoria.');
+      if (!document.getElementById('agreeChk').checked) return GLA.say('err', 'err', 'Please accept the Terms of Use and Privacy Policy.', 'Acepta los Términos de uso y el Aviso de privacidad.');
+      const btn = document.getElementById('submitBtn');
+      btn.disabled = true; btn.textContent = T('Creating…', 'Creando…');
+      try {
+        const out = await GLA.postJSON('/api/auth/google/finish', {
+          role: roleEl.value, name, date_of_birth: dob, language: GLA.lang(),
+          accept_terms: true, terms_version: termsVersion,
+        });
+        await GLA.afterSignIn(out && out.next);
+      } catch (err) {
+        btn.disabled = false; btn.textContent = T('Create account →', 'Crear cuenta →');
+        if (err.message === 'google_signup_expired') {
+          document.getElementById('finishForm').hidden = true;
+          return GLA.say('note', 'err', 'This sign-up step expired. Start again with Google.', 'Este paso del registro venció. Empieza de nuevo con Google.');
+        }
+        GLA.say('err', 'err', GLA.detailText(err));
+      }
+    });
+  })();
+  </script>
+<script src="scripts/i18n.js"></script>
+<script src="scripts/lang-toggle.js"></script>
+</body>
+</html>

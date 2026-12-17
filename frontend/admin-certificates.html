@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Certificates · Goodlane Admin" data-es="Certificados · Administración de Goodlane">Certificates · Goodlane Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<style>
+  .err-list { margin: 6px 0 0; padding-left: 18px; color: var(--danger); font-size: 13px; }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="admin-student.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Admin">
+      <a href="admin-student.html" data-en="Student files" data-es="Expedientes">Student files</a>
+      <a href="admin-certificates.html" aria-current="page" data-en="Certificates" data-es="Certificados">Certificates</a>
+      <a href="admin-lockouts.html" data-en="Lockouts" data-es="Bloqueos">Lockouts</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Admin · DEE-964 · 16 TAC §84.43" data-es="Administración · DEE-964 · 16 TAC §84.43">Admin · DEE-964</p>
+  <h1 class="fam-h1" data-en="Certificates" data-es="Certificados">Certificates</h1>
+  <p class="fam-err" id="authErr" role="alert"></p>
+
+  <section class="fam-card">
+    <h2 data-en="Number inventory" data-es="Inventario de números">Number inventory</h2>
+    <div class="fam-kpis" id="kpis"></div>
+    <p class="fam-sub" id="recon"></p>
+    <h3 data-en="Import a purchased range" data-es="Importar un rango comprado">Import a purchased range</h3>
+    <form class="fam-grid" id="importForm">
+      <div class="fam-field"><label for="i-first" data-en="First number" data-es="Primer número">First number</label><input id="i-first" inputmode="numeric" maxlength="8" required /></div>
+      <div class="fam-field"><label for="i-last" data-en="Last number" data-es="Último número">Last number</label><input id="i-last" inputmode="numeric" maxlength="8" required /></div>
+      <div class="fam-field"><label for="i-date" data-en="Purchased on" data-es="Fecha de compra">Purchased on</label><input id="i-date" type="date" /></div>
+      <div class="fam-field"><label for="i-ref" data-en="TDLR order reference" data-es="Referencia del pedido a TDLR">TDLR order reference</label><input id="i-ref" maxlength="80" /></div>
+      <div class="fam-actions full"><button class="btn btn-primary" type="submit" data-en="Import" data-es="Importar">Import</button></div>
+    </form>
+    <h3 data-en="Void an unissued number (NI)" data-es="Anular un número no emitido (NI)">Void an unissued number (NI)</h3>
+    <form class="fam-grid" id="voidForm">
+      <div class="fam-field"><label for="v-num" data-en="Number" data-es="Número">Number</label><input id="v-num" inputmode="numeric" maxlength="8" required /></div>
+      <div class="fam-field"><label for="v-reason" data-en="Reason" data-es="Motivo">Reason</label><input id="v-reason" maxlength="300" required /></div>
+      <div class="fam-actions full"><button class="btn btn-secondary" type="submit" data-en="Void number" data-es="Anular número">Void number</button></div>
+    </form>
+    <p class="fam-err" id="invErr" role="alert"></p>
+  </section>
+
+  <section class="fam-card">
+    <h2 data-en="Report to TDLR (Versa upload)" data-es="Reportar a TDLR (carga en Versa)">Report to TDLR (Versa upload)</h2>
+    <p class="fam-sub" data-en="Each half must be reported within 15 calendar days of issue (16 TAC §84.81(g)). Learner (FLLO) and driver-licence (FDLO) records go in separate files. Rows Versa would reject are left out and listed so the rest can be uploaded. After Versa accepts a file, mark it uploaded."
+       data-es="Cada mitad debe reportarse dentro de 15 días naturales de su emisión (16 TAC §84.81(g)). Los registros de permiso (FLLO) y de licencia (FDLO) van en archivos separados. Las filas que Versa rechazaría se omiten y se listan para poder cargar el resto. Cuando Versa acepte un archivo, márcalo como cargado."></p>
+    <div id="overdue"></div>
+    <form class="fam-grid" id="exportForm">
+      <div class="fam-field"><label for="x-type" data-en="Record type" data-es="Tipo de registro">Record type</label>
+        <select id="x-type"><option value="FLLO">FLLO</option><option value="FDLO">FDLO</option></select></div>
+      <div class="fam-field"><label for="x-start" data-en="Issued from" data-es="Emitidos desde">Issued from</label><input id="x-start" type="date" /></div>
+      <div class="fam-field"><label for="x-end" data-en="Issued to" data-es="Emitidos hasta">Issued to</label><input id="x-end" type="date" /></div>
+      <div class="fam-actions full"><button class="btn btn-primary" type="submit" data-en="Create upload file" data-es="Crear archivo de carga">Create upload file</button></div>
+    </form>
+    <div id="exportResult"></div>
+    <div class="fam-table-wrap"><table class="fam-table" id="exports"></table></div>
+    <p class="fam-err" id="expErr" role="alert"></p>
+  </section>
+
+  <section class="fam-card">
+    <h2 data-en="Withhold a certificate" data-es="Retener un certificado">Withhold a certificate</h2>
+    <p class="fam-sub" data-en="Allowed only for an unpaid obligation (Texas Education Code §1001.355)." data-es="Solo se permite por una deuda pendiente (Código de Educación de Texas §1001.355)."></p>
+    <form class="fam-grid" id="holdForm">
+      <div class="fam-field"><label for="h-teen" data-en="Student ID" data-es="ID del estudiante">Student ID</label><input id="h-teen" inputmode="numeric" required /></div>
+      <div class="fam-field"><label for="h-note" data-en="Amount owed and why" data-es="Monto adeudado y motivo">Amount owed and why</label><input id="h-note" maxlength="300" required /></div>
+      <div class="fam-actions full"><button class="btn btn-secondary" type="submit" data-en="Place hold" data-es="Retener">Place hold</button></div>
+    </form>
+    <p class="fam-ok" id="holdOk" hidden data-en="Hold placed." data-es="Retención aplicada."></p>
+    <p class="fam-err" id="holdErr" role="alert"></p>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var G = window.GLF, T = G.T, esc = G.esc;
+  function $(id) { return document.getElementById(id); }
+  function errText(e) {
+    if (e && (e.status === 401 || e.status === 403)) return T('Admin access required.', 'Se requiere acceso de administrador.');
+    return (e && e.detail && e.detail.error && typeof e.detail.error === 'string' && e.detail.error.indexOf(' ') > 0) ? e.detail.error : G.errMsg(e);
+  }
+  function kpi(lbl, val) { return '<div class="fam-kpi"><div class="lbl">' + esc(lbl) + '</div><div class="val">' + esc(val) + '</div></div>'; }
+
+  async function loadInventory() {
+    try {
+      var r = await G.api('GET', '/api/admin/certificates/inventory');
+      $('kpis').innerHTML = kpi(T('Purchased', 'Comprados'), r.purchased) + kpi(T('Issued', 'Emitidos'), r.issued) +
+        kpi(T('Unissued', 'Sin emitir'), r.unissued) + kpi(T('Void', 'Anulados'), r.void) +
+        kpi(T('Next number', 'Siguiente número'), r.next_number || '—');
+      var rc = r.reconciliation;
+      $('recon').textContent = rc.ok ? T('Reconciliation: every number is accounted for.', 'Conciliación: todos los números están justificados.')
+        : T('Reconciliation problem: ', 'Problema de conciliación: ') + JSON.stringify(rc) +
+          T(' Unaccounted certificates must be reported to TDLR within 15 working days (16 TAC §84.43(a)(2)(J)).', ' Los certificados no justificados deben reportarse a TDLR dentro de 15 días hábiles (16 TAC §84.43(a)(2)(J)).');
+      var od = r.unreported_overdue;
+      $('overdue').innerHTML = od.length
+        ? '<p class="fam-warn">' + esc(T(od.length + ' item(s) are past the 15-day reporting deadline:', od.length + ' registro(s) pasaron el plazo de 15 días:')) + ' ' +
+          od.map(function (x) { return esc(x.record_type + ' ' + x.control_number + ' (' + x.days + ' d)'); }).join(', ') + '</p>'
+        : '<p class="fam-ok">' + esc(T('Nothing is past the 15-day deadline.', 'Nada ha pasado el plazo de 15 días.')) + '</p>';
+    } catch (e) { $('authErr').textContent = errText(e); }
+  }
+
+  async function loadExports() {
+    try {
+      var rows = await G.api('GET', '/api/admin/certificates/versa/exports');
+      $('exports').innerHTML = rows.length ? '<thead><tr><th>' + esc(T('File', 'Archivo')) + '</th><th>' + esc(T('Rows', 'Filas')) +
+        '</th><th>' + esc(T('Created', 'Creado')) + '</th><th>' + esc(T('Uploaded to Versa', 'Cargado en Versa')) + '</th></tr></thead><tbody>' +
+        rows.map(function (x) {
+          return '<tr><td><a href="/api/admin/certificates/versa/' + esc(x.id) + '/download">' + esc(x.file_name) + '</a></td><td>' + esc(x.row_count) +
+            '</td><td>' + esc(x.generated_at) + '</td><td>' + (x.uploaded_at ? esc(x.uploaded_at)
+              : '<button class="btn btn-secondary btn-small" type="button" data-up="' + esc(x.id) + '">' + esc(T('Mark uploaded', 'Marcar cargado')) + '</button>') + '</td></tr>';
+        }).join('') + '</tbody>' : '';
+      $('exports').querySelectorAll('[data-up]').forEach(function (b) {
+        b.addEventListener('click', async function () {
+          try { await G.api('POST', '/api/admin/certificates/versa/' + b.dataset.up + '/uploaded'); loadExports(); loadInventory(); }
+          catch (e) { $('expErr').textContent = errText(e); }
+        });
+      });
+    } catch (e) { $('expErr').textContent = errText(e); }
+  }
+
+  $('importForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('invErr').textContent = '';
+    try {
+      await G.api('POST', '/api/admin/certificates/inventory/import', { first: $('i-first').value.trim(), last: $('i-last').value.trim(),
+        purchased_on: $('i-date').value || null, reference: $('i-ref').value || null });
+      loadInventory();
+    } catch (e) { $('invErr').textContent = errText(e); }
+  });
+  $('voidForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('invErr').textContent = '';
+    try {
+      await G.api('POST', '/api/admin/certificates/numbers/' + encodeURIComponent($('v-num').value.trim()) + '/void', { code: 'NI', reason: $('v-reason').value });
+      loadInventory();
+    } catch (e) { $('invErr').textContent = errText(e); }
+  });
+  $('exportForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('expErr').textContent = '';
+    try {
+      var r = await G.api('POST', '/api/admin/certificates/versa/export', { record_type: $('x-type').value,
+        start: $('x-start').value || null, end: $('x-end').value || null });
+      var html = r.file_name
+        ? '<p class="fam-ok">' + esc(T('Created ', 'Creado ')) + '<a href="/api/admin/certificates/versa/' + esc(r.export_id) + '/download">' + esc(r.file_name) + '</a> · ' + esc(r.row_count) + '</p>'
+        : '<p class="fam-note">' + esc(T('Nothing to report in that range.', 'Nada que reportar en ese rango.')) + '</p>';
+      if (r.rejected.length) html += '<p class="fam-warn">' + esc(T('Left out (fix, then export again):', 'Omitidos (corrige y vuelve a exportar):')) + '</p><ul class="err-list">' +
+        r.rejected.map(function (x) { return '<li>' + esc(x.CertNo + ': ' + x.errors.join('; ')) + '</li>'; }).join('') + '</ul>';
+      $('exportResult').innerHTML = html;
+      loadExports();
+    } catch (e) { $('expErr').textContent = errText(e); }
+  });
+  $('holdForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('holdErr').textContent = ''; $('holdOk').hidden = true;
+    try {
+      await G.api('POST', '/api/admin/certificates/holds', { teen_user_id: Number($('h-teen').value), note: $('h-note').value });
+      $('holdOk').hidden = false;
+    } catch (e) { $('holdErr').textContent = errText(e); }
+  });
+
+  G.applyLang();
+  loadInventory();
+  loadExports();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

@@ -1,0 +1,839 @@
+{
+  "module": 4,
+  "title_en": "Performing Basic Maneuvers",
+  "title_es": "Maniobras básicas",
+  "questions": [
+    {
+      "id": "M04-001",
+      "chapter": "4.1",
+      "en": {
+        "q": "At a four-way stop, you come to a complete stop first. A moment later a car stops on the cross street to your left. Who goes first?",
+        "options": [
+          "You, because you stopped first",
+          "The car on your left, since it will be closer to the center",
+          "Whichever car is larger, since it needs more room",
+          "Neither, until one driver waves the other on"
+        ]
+      },
+      "es": {
+        "q": "En un alto de cuatro vías, tú te paras por completo primero. Un momento después se para un carro en la calle transversal a tu izquierda. ¿Quién pasa primero?",
+        "options": [
+          "Tú, porque te paraste primero",
+          "El carro de tu izquierda, porque va a quedar más cerca del centro",
+          "El carro más grande, porque necesita más espacio",
+          "Ninguno, hasta que un conductor le haga señas al otro"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "At an all-way stop, vehicles proceed in the order they arrived. Yield-to-the-right applies only when two arrive at the same time.",
+      "explanation_es": "En un alto de todas las vías se pasa en el orden de llegada. Ceder a la derecha aplica solo cuando dos llegan al mismo tiempo.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (all-way stop plaque); Transp. Code §545.151"
+    },
+    {
+      "id": "M04-002",
+      "chapter": "4.1",
+      "en": {
+        "q": "You and an oncoming car stop at a four-way stop at the same moment. You are going straight; the other driver signals a left turn. Who goes first?",
+        "options": [
+          "The other driver, because turning drivers have priority at stop signs",
+          "Whoever honks first to show they are going",
+          "The other driver, because it signaled before you moved",
+          "You, because the left-turning driver yields to straight traffic"
+        ]
+      },
+      "es": {
+        "q": "Tú y un carro que viene de frente se paran en un alto de cuatro vías al mismo tiempo. Tú vas derecho; el otro pone la direccional para dar vuelta a la izquierda. ¿Quién pasa primero?",
+        "options": [
+          "El otro conductor, porque quien da vuelta tiene prioridad en los altos",
+          "El que toque el claxon primero para avisar que va",
+          "El otro conductor, porque puso la direccional antes de que te movieras",
+          "Tú, porque quien da vuelta a la izquierda cede al que va derecho"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A driver turning left must yield to vehicles coming straight through from the opposite direction.",
+      "explanation_es": "El conductor que da vuelta a la izquierda debe ceder el paso a los vehículos que vienen derecho en sentido contrario.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (turning left); Transp. Code §545.152"
+    },
+    {
+      "id": "M04-003",
+      "chapter": "4.1",
+      "en": {
+        "q": "You reach the end of a street that forms a T with a through street. There are no signs. What must you do?",
+        "options": [
+          "Go first, because you arrived at the intersection",
+          "Yield only to traffic coming from your right",
+          "Stop and yield to traffic on the through street",
+          "Proceed, since there is no stop sign"
+        ]
+      },
+      "es": {
+        "q": "Llegas al final de una calle que forma una T con una calle que sigue de largo. No hay señales. ¿Qué debes hacer?",
+        "options": [
+          "Pasar primero, porque llegaste a la intersección",
+          "Ceder el paso solo al tráfico que viene por tu derecha",
+          "Pararte y ceder el paso al tráfico de la calle que sigue de largo",
+          "Seguir, porque no hay señal de alto"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "At a T-intersection, traffic on the road that ends yields to vehicles on the through street.",
+      "explanation_es": "En una intersección en T, el tráfico de la calle que termina cede el paso a los vehículos de la calle que sigue de largo.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (T-intersection)"
+    },
+    {
+      "id": "M04-004",
+      "chapter": "4.1",
+      "en": {
+        "q": "You are leaving a shopping center driveway to turn onto a city street. A sidewalk crosses the driveway. What must you do?",
+        "options": [
+          "Stop only at the edge of the street, where you can see the traffic",
+          "Stop before the sidewalk, yield to anyone on it, then yield to traffic",
+          "Roll slowly across the sidewalk without stopping if no one is close",
+          "Honk and pull out, since vehicles leaving a lot have the right-of-way"
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo por la entrada de un centro comercial para meterte a una calle de la ciudad. Una banqueta cruza la salida. ¿Qué debes hacer?",
+        "options": [
+          "Pararte solo en la orilla de la calle, donde ya ves el tráfico",
+          "Pararte antes de la banqueta, ceder a quien vaya por ella y luego al tráfico",
+          "Cruzar despacio la banqueta sin pararte si no hay nadie cerca",
+          "Tocar el claxon y salir, porque quien sale de un estacionamiento tiene el paso"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A driver emerging from a driveway or alley must stop before the sidewalk, yield to pedestrians and sidewalk users, and then yield to approaching vehicles.",
+      "explanation_es": "Al salir de una entrada o callejón, debes pararte antes de la banqueta, ceder el paso a peatones y usuarios de la banqueta, y luego ceder a los vehículos que vienen.",
+      "source": "Transp. Code §545.256 (amended 2025); Texas Driver Handbook DL-7 ch. 4 (private roads and driveways)"
+    },
+    {
+      "id": "M04-005",
+      "chapter": "4.1",
+      "en": {
+        "q": "You are driving on a dirt county road that meets a paved road. There are no signs. Who has the right-of-way?",
+        "options": [
+          "Vehicles on the paved road",
+          "You, because you are on the right",
+          "Whoever is going faster",
+          "You, because dirt roads are harder to stop on"
+        ]
+      },
+      "es": {
+        "q": "Vas por un camino de terracería del condado que llega a un camino pavimentado. No hay señales. ¿Quién tiene el derecho de paso?",
+        "options": [
+          "Los vehículos del camino pavimentado",
+          "Tú, porque vas por la derecha",
+          "El que vaya más rápido",
+          "Tú, porque en la terracería es más difícil frenar"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A driver on an unpaved road must yield to vehicles on the paved road it intersects.",
+      "explanation_es": "El conductor de un camino sin pavimentar debe ceder el paso a los vehículos del camino pavimentado.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (unpaved road intersecting a paved road)"
+    },
+    {
+      "id": "M04-006",
+      "chapter": "4.1",
+      "en": {
+        "q": "You approach an intersection where the traffic light is flashing red in your direction. What must you do?",
+        "options": [
+          "Slow down and go through with caution without stopping",
+          "Stay stopped until the light turns green again",
+          "Stop only if you see cross traffic approaching",
+          "Stop completely, then go when safe, as at a stop sign"
+        ]
+      },
+      "es": {
+        "q": "Te acercas a una intersección donde el semáforo parpadea en rojo en tu dirección. ¿Qué debes hacer?",
+        "options": [
+          "Bajar la velocidad y pasar con precaución sin pararte",
+          "Quedarte parado hasta que se ponga en verde otra vez",
+          "Pararte solo si ves que viene tráfico cruzando",
+          "Pararte por completo y avanzar cuando sea seguro, como en un alto"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A flashing red light means stop completely, then proceed when safe. Cross traffic may not have to stop.",
+      "explanation_es": "Una luz roja intermitente significa pararte por completo y avanzar cuando sea seguro. El tráfico que cruza tal vez no tenga que pararse.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (signals)"
+    },
+    {
+      "id": "M04-007",
+      "chapter": "4.1",
+      "en": {
+        "q": "Your left-turn signal shows a flashing yellow arrow. What does it mean?",
+        "options": [
+          "You have a protected turn because oncoming traffic is stopped",
+          "You must stop and wait until a green arrow appears",
+          "You may turn, but must yield to oncoming traffic and pedestrians",
+          "The signal is malfunctioning, so treat it as a four-way stop"
+        ]
+      },
+      "es": {
+        "q": "Tu semáforo de vuelta a la izquierda muestra una flecha amarilla intermitente. ¿Qué significa?",
+        "options": [
+          "Tienes vuelta protegida porque el tráfico de frente está parado",
+          "Debes pararte y esperar a que salga la flecha verde",
+          "Puedes dar vuelta, pero debes ceder al tráfico de frente y a los peatones",
+          "El semáforo está fallando, así que trátalo como alto de cuatro vías"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A flashing yellow arrow permits the turn only after yielding to oncoming traffic and pedestrians.",
+      "explanation_es": "La flecha amarilla intermitente permite la vuelta solo después de ceder el paso al tráfico de frente y a los peatones.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (flashing yellow arrow)"
+    },
+    {
+      "id": "M04-008",
+      "chapter": "4.1",
+      "en": {
+        "q": "On a four-lane street, the car in the lane next to you stops at a crosswalk with no signal. You cannot see why. What must you do?",
+        "options": [
+          "Pass carefully, since your own lane is clear of pedestrians",
+          "Stop too; you may not pass a car stopped for someone crossing",
+          "Honk to find out why the car stopped, then pass if no one appears",
+          "Change lanes behind it and continue at a reduced speed"
+        ]
+      },
+      "es": {
+        "q": "En una calle de cuatro carriles, el carro del carril de al lado se para en un cruce peatonal sin semáforo. No ves por qué. ¿Qué debes hacer?",
+        "options": [
+          "Rebasar con cuidado, porque tu carril está libre de peatones",
+          "Pararte también; no puedes rebasar a un carro parado por alguien que cruza",
+          "Tocar el claxon para saber por qué se paró y rebasar si no aparece nadie",
+          "Cambiarte detrás de él y seguir a menor velocidad"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas law forbids passing a vehicle stopped at a crosswalk to let a pedestrian or sidewalk user cross. The person may be hidden from your view.",
+      "explanation_es": "La ley de Texas prohíbe rebasar a un vehículo parado en un cruce peatonal para dejar pasar a un peatón o usuario de banqueta. La persona puede estar oculta de tu vista.",
+      "source": "Transp. Code §552.003 / §552.0035 (2025); Texas Driver Handbook DL-7 ch. 4"
+    },
+    {
+      "id": "M04-009",
+      "chapter": "4.1",
+      "en": {
+        "q": "Your light turns green, but a pedestrian who started crossing earlier is still in the crosswalk in front of you. What must you do?",
+        "options": [
+          "Stay stopped and yield until the pedestrian clears your path",
+          "Go, because the green light now gives you the right-of-way",
+          "Creep forward slowly to signal the pedestrian to hurry up",
+          "Honk so the pedestrian knows your light has changed"
+        ]
+      },
+      "es": {
+        "q": "Tu semáforo se pone en verde, pero un peatón que empezó a cruzar antes sigue en el cruce frente a ti. ¿Qué debes hacer?",
+        "options": [
+          "Seguir parado y cederle el paso hasta que despeje tu camino",
+          "Avanzar, porque la luz verde ahora te da el derecho de paso",
+          "Avanzar despacito para indicarle al peatón que se apure",
+          "Tocar el claxon para que sepa que ya cambió tu luz"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A driver facing green must stop and yield to pedestrians lawfully in the intersection or adjacent crosswalk, including one who started before the light changed.",
+      "explanation_es": "Con luz verde debes pararte y ceder el paso a los peatones que están legalmente en la intersección o en el cruce, incluido el que empezó antes del cambio de luz.",
+      "source": "Transp. Code §544.007(b) (amended 2025); Texas Driver Handbook DL-7 ch. 4 (pedestrians)"
+    },
+    {
+      "id": "M04-010",
+      "chapter": "4.1",
+      "en": {
+        "q": "You are already inside a roundabout when you hear a siren and see an ambulance approaching. What should you do?",
+        "options": [
+          "Stop right where you are inside the circle and wait",
+          "Speed up and go around the circle again until it passes",
+          "Back up to the entrance you used to get out of its way",
+          "Continue to your exit, leave the circle, then pull over"
+        ]
+      },
+      "es": {
+        "q": "Ya vas dentro de una glorieta cuando oyes una sirena y ves que se acerca una ambulancia. ¿Qué debes hacer?",
+        "options": [
+          "Pararte ahí mismo dentro del círculo y esperar",
+          "Acelerar y dar otra vuelta hasta que pase",
+          "Echarte de reversa a la entrada para quitarte de su camino",
+          "Seguir a tu salida, salir de la glorieta y luego orillarte"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The handbook says not to stop for emergency vehicles inside the circle: clear the circle first, then pull over.",
+      "explanation_es": "El manual dice que no te pares por vehículos de emergencia dentro del círculo: primero sal de la glorieta y luego oríllate.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (roundabouts)"
+    },
+    {
+      "id": "M04-011",
+      "chapter": "4.1",
+      "en": {
+        "q": "Entering a roundabout, you face a red-and-white triangle sign with one point facing down. What does it require?",
+        "options": [
+          "Come to a full stop every time before entering the circle",
+          "Traffic already in the circle must yield to you as you enter",
+          "Slow down and yield to traffic in the circle, stopping if needed",
+          "Enter quickly without needing to look to your left"
+        ]
+      },
+      "es": {
+        "q": "Al entrar a una glorieta, ves una señal triangular roja y blanca con una punta hacia abajo. ¿Qué te exige?",
+        "options": [
+          "Hacer alto total siempre antes de entrar al círculo",
+          "El tráfico que ya va en el círculo debe cederte el paso al entrar",
+          "Bajar la velocidad y ceder al tráfico del círculo, parando si hace falta",
+          "Entrar rápido sin necesidad de mirar a la izquierda"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The downward triangle is used only for yield signs. At a roundabout you yield to circulating traffic and enter on a safe gap.",
+      "explanation_es": "El triángulo con punta hacia abajo se usa solo para la señal de ceda el paso. En una glorieta cedes al tráfico que circula y entras cuando haya un espacio seguro.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (signs by shape) and ch. 9 (roundabouts)"
+    },
+    {
+      "id": "M04-012",
+      "chapter": "4.2",
+      "en": {
+        "q": "When you finish parallel parking along a curb, how far from the curb may your curb-side wheels be?",
+        "options": [
+          "No more than 36 inches",
+          "No more than 18 inches",
+          "Exactly 3 inches",
+          "Any distance, as long as you are inside the space"
+        ]
+      },
+      "es": {
+        "q": "Cuando terminas de estacionarte en paralelo junto a la banqueta, ¿a qué distancia de la orilla pueden quedar tus llantas de ese lado?",
+        "options": [
+          "No más de 36 pulgadas",
+          "No más de 18 pulgadas",
+          "Exactamente 3 pulgadas",
+          "A cualquier distancia, mientras quedes dentro del espacio"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The handbook says about six inches from the curb is ideal and no more than 18 inches is allowed.",
+      "explanation_es": "El manual dice que lo ideal es como seis pulgadas de la banqueta y que no se permiten más de 18 pulgadas.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (parallel parking); Transp. Code §545.303"
+    },
+    {
+      "id": "M04-013",
+      "chapter": "4.2",
+      "en": {
+        "q": "You spot a parallel space on a busy street. What should you do before you reach it?",
+        "options": [
+          "Signal before you pass the space so drivers behind know you'll stop",
+          "Stop suddenly once you are beside the space so no one takes it",
+          "Pass the space, then back up without signaling",
+          "Wait until you are inside the space to turn on your signal"
+        ]
+      },
+      "es": {
+        "q": "Ves un espacio para estacionarte en paralelo en una calle transitada. ¿Qué debes hacer antes de llegar a él?",
+        "options": [
+          "Poner la direccional antes de pasar el espacio para que sepan que te vas a parar",
+          "Frenar de golpe al quedar junto al espacio para que nadie lo gane",
+          "Pasar el espacio y echarte de reversa sin direccional",
+          "Esperar a estar dentro del espacio para poner la direccional"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Signaling early warns following drivers so they don't pull up too close to let you back in.",
+      "explanation_es": "Poner la direccional a tiempo avisa a los que vienen detrás para que no se peguen y te dejen echarte de reversa.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (parallel parking)"
+    },
+    {
+      "id": "M04-014",
+      "chapter": "4.2",
+      "en": {
+        "q": "Partway into a parallel-parking maneuver, your rear tire bumps the curb. What is the best move?",
+        "options": [
+          "Keep backing; the tire will climb over the curb on its own",
+          "Turn the wheel the other way while still backing hard",
+          "Leave the car where it is, partly up on the curb",
+          "Stop, pull forward, and reposition"
+        ]
+      },
+      "es": {
+        "q": "A medio camino de estacionarte en paralelo, tu llanta trasera pega con la banqueta. ¿Cuál es la mejor jugada?",
+        "options": [
+          "Seguir de reversa; la llanta se sube sola a la banqueta",
+          "Girar el volante al otro lado sin dejar de echarte de reversa con fuerza",
+          "Dejar el carro donde está, medio arriba de la banqueta",
+          "Pararte, avanzar un poco y acomodarte de nuevo"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Touching the curb means your angle was off. Pulling forward to correct is normal and safe; forcing it can damage the tire or wheel.",
+      "explanation_es": "Tocar la banqueta significa que tu ángulo estaba mal. Avanzar para corregir es normal y seguro; forzarlo puede dañar la llanta o el rin.",
+      "source": "Goodlane ch. 4.2"
+    },
+    {
+      "id": "M04-015",
+      "chapter": "4.2",
+      "en": {
+        "q": "You have parallel parked on a busy street. Before opening your door, what should you do?",
+        "options": [
+          "Open the door quickly so you are in the way for less time",
+          "Open the door a little and wait for traffic to steer around it",
+          "Check your mirror and look back for cyclists and cars",
+          "Honk once so drivers know you are about to get out"
+        ]
+      },
+      "es": {
+        "q": "Te estacionaste en paralelo en una calle transitada. Antes de abrir la puerta, ¿qué debes hacer?",
+        "options": [
+          "Abrir la puerta rápido para estorbar menos tiempo",
+          "Abrir un poco la puerta y esperar a que el tráfico la esquive",
+          "Revisar el espejo y voltear por si vienen ciclistas o carros",
+          "Tocar el claxon una vez para avisar que te vas a bajar"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Texas law prohibits opening a door on the traffic side unless it is reasonably safe. A cyclist can hit a suddenly opened door.",
+      "explanation_es": "La ley de Texas prohíbe abrir una puerta del lado del tráfico a menos que sea razonablemente seguro. Un ciclista puede chocar contra una puerta abierta de repente.",
+      "source": "Texas Driver Handbook DL-7 ch. 7; Transp. Code §545.418"
+    },
+    {
+      "id": "M04-016",
+      "chapter": "4.2",
+      "en": {
+        "q": "You park facing downhill next to a curb. Which way should you turn your front wheels?",
+        "options": [
+          "Away from the curb",
+          "Toward the curb",
+          "Straight ahead",
+          "It does not matter if the parking brake is set"
+        ]
+      },
+      "es": {
+        "q": "Te estacionas de bajada junto a una banqueta. ¿Hacia dónde debes girar tus llantas delanteras?",
+        "options": [
+          "Lejos de la banqueta",
+          "Hacia la banqueta",
+          "Derechas",
+          "No importa si pusiste el freno de mano"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Turned toward the curb, the wheels will catch it if the car starts to roll. Facing uphill with a curb, turn them away so the back of the tire rests against the curb.",
+      "explanation_es": "Giradas hacia la banqueta, las llantas la topan si el carro empieza a rodar. De subida con banqueta, gíralas al lado contrario para que la parte de atrás de la llanta quede contra la banqueta.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (parking on hills)"
+    },
+    {
+      "id": "M04-017",
+      "chapter": "4.2",
+      "en": {
+        "q": "You are ready to pull out of a parallel parking space on the right side of the street. What should you do?",
+        "options": [
+          "Signal left, check mirrors and your left shoulder, and wait for a gap",
+          "Pull out quickly before any approaching traffic arrives",
+          "Signal right, since the curb is on your right side",
+          "Pull out first, then signal once you are in the lane"
+        ]
+      },
+      "es": {
+        "q": "Estás listo para salir de un espacio en paralelo del lado derecho de la calle. ¿Qué debes hacer?",
+        "options": [
+          "Poner direccional izquierda, revisar espejos y el hombro izquierdo, y esperar un espacio",
+          "Salir rápido antes de que llegue el tráfico que se acerca",
+          "Poner direccional derecha, porque la banqueta está a tu derecha",
+          "Salir primero y poner la direccional ya en el carril"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas requires a signal when starting from a parked position, and you must yield to traffic already in the lane.",
+      "explanation_es": "Texas exige poner la direccional al arrancar desde estacionado, y debes ceder el paso al tráfico que ya va en el carril.",
+      "source": "Texas Driver Handbook DL-7 ch. 6 (signals); Transp. Code §545.104"
+    },
+    {
+      "id": "M04-018",
+      "chapter": "4.3",
+      "en": {
+        "q": "You see a white sign with a black U-shaped arrow inside a red circle with a red slash. What does it mean?",
+        "options": [
+          "U-turn lane ahead",
+          "Road curves sharply ahead",
+          "Dead end; turn around ahead",
+          "No U-turns allowed here"
+        ]
+      },
+      "es": {
+        "q": "Ves una señal blanca con una flecha negra en forma de U dentro de un círculo rojo con una raya roja. ¿Qué significa?",
+        "options": [
+          "Que adelante hay un carril para vueltas en U",
+          "Que el camino tiene una curva cerrada adelante",
+          "Que es calle cerrada y debes dar la vuelta más adelante",
+          "Que aquí no se permiten vueltas en U"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A red circle with a slash means the pictured movement is prohibited.",
+      "explanation_es": "Un círculo rojo con una raya significa que el movimiento dibujado está prohibido.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (regulatory signs)"
+    },
+    {
+      "id": "M04-019",
+      "chapter": "4.3",
+      "en": {
+        "q": "On a divided highway with a grass median, where may you cross the median to turn around?",
+        "options": [
+          "Anywhere the grass looks firm and dry enough to drive on",
+          "Anywhere along the median, as long as no traffic is coming",
+          "Only at an opening or crossover built for it",
+          "Only at night, when traffic on the highway is light"
+        ]
+      },
+      "es": {
+        "q": "En una carretera dividida con camellón de pasto, ¿dónde puedes cruzar el camellón para dar la vuelta?",
+        "options": [
+          "Donde el pasto se vea firme y seco para pasar",
+          "En cualquier parte del camellón, mientras no venga tráfico",
+          "Solo en una abertura o cruce hecho para eso",
+          "Solo de noche, cuando hay poco tráfico"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Texas law bars driving over or across a dividing space or barrier except at an opening or crossover intended for it.",
+      "explanation_es": "La ley de Texas prohíbe cruzar el espacio o barrera divisoria excepto en una abertura o cruce destinado para eso.",
+      "source": "Transp. Code §545.102; Texas Driver Handbook DL-7 ch. 5"
+    },
+    {
+      "id": "M04-020",
+      "chapter": "4.3",
+      "en": {
+        "q": "Before starting a three-point turn on a residential street, what should you confirm?",
+        "options": [
+          "Your hazard lights are flashing for the whole maneuver",
+          "The road is clear both ways and others can see you from a distance",
+          "A passenger is standing outside to guide you",
+          "You can finish all three movements in under five seconds"
+        ]
+      },
+      "es": {
+        "q": "Antes de empezar una vuelta en tres puntos en una calle residencial, ¿qué debes confirmar?",
+        "options": [
+          "Que tus intermitentes estén prendidas toda la maniobra",
+          "Que el camino esté libre en ambos sentidos y que te puedan ver de lejos",
+          "Que un pasajero esté afuera para guiarte",
+          "Que puedas hacer los tres movimientos en menos de cinco segundos"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A three-point turn blocks the road for a short time, so it needs clear traffic and enough sight distance for others to see you.",
+      "explanation_es": "La vuelta en tres puntos bloquea el camino por un momento, así que necesitas tráfico despejado y suficiente visibilidad para que te vean.",
+      "source": "Goodlane ch. 4.3"
+    },
+    {
+      "id": "M04-021",
+      "chapter": "4.3",
+      "en": {
+        "q": "During the backing part of a three-point turn, where should your eyes mainly be?",
+        "options": [
+          "Out the rear window, in the direction you are moving",
+          "On the steering wheel, to count how many turns you make",
+          "Straight ahead through the windshield, at the far curb",
+          "On the backup camera screen, which shows everything behind you"
+        ]
+      },
+      "es": {
+        "q": "Durante la parte de reversa de una vuelta en tres puntos, ¿a dónde debe ir principalmente tu mirada?",
+        "options": [
+          "Por el vidrio trasero, hacia donde te mueves",
+          "Al volante, para contar cuántas vueltas le das",
+          "De frente por el parabrisas, a la banqueta de enfrente",
+          "A la pantalla de la cámara, que muestra todo lo de atrás"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Always look where the car is going. When reversing, that means turning to look out the back.",
+      "explanation_es": "Siempre mira hacia donde va el carro. En reversa, eso significa voltear a ver hacia atrás.",
+      "source": "Goodlane ch. 4.3"
+    },
+    {
+      "id": "M04-022",
+      "chapter": "4.3",
+      "en": {
+        "q": "Before backing out of your home driveway, what is the best first step?",
+        "options": [
+          "Start the engine and wait for the backup camera to warm up",
+          "Honk twice to warn anyone nearby, then back out",
+          "Back out quickly so you spend less time blocking the street",
+          "Walk around the car to check for children, pets, or objects"
+        ]
+      },
+      "es": {
+        "q": "Antes de echarte de reversa para salir de la entrada de tu casa, ¿cuál es el mejor primer paso?",
+        "options": [
+          "Prender el motor y esperar a que se caliente la cámara de reversa",
+          "Tocar el claxon dos veces para avisar y salir de reversa",
+          "Salir de reversa rápido para estorbar menos tiempo en la calle",
+          "Darle la vuelta al carro para ver si hay niños, mascotas u objetos"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Small children and objects can be below the view of mirrors and cameras. A walk-around shows you what is there.",
+      "explanation_es": "Los niños pequeños y los objetos pueden quedar abajo de lo que muestran los espejos y la cámara. Darle la vuelta al carro te muestra lo que hay.",
+      "source": "Goodlane ch. 4.3; NHTSA backover prevention"
+    },
+    {
+      "id": "M04-023",
+      "chapter": "4.3",
+      "en": {
+        "q": "While backing up, you want the rear of the car to move to the right. Which way do you turn the steering wheel?",
+        "options": [
+          "To the left",
+          "Keep it straight and use the brakes",
+          "To the right",
+          "It depends on the car's drive wheels"
+        ]
+      },
+      "es": {
+        "q": "Mientras vas en reversa, quieres que la parte de atrás del carro se vaya hacia la derecha. ¿Hacia dónde giras el volante?",
+        "options": [
+          "A la izquierda",
+          "Lo dejas derecho y usas los frenos",
+          "A la derecha",
+          "Depende de cuáles sean las llantas motrices"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "In reverse, turn the top of the wheel in the direction you want the rear of the car to go.",
+      "explanation_es": "En reversa, gira la parte de arriba del volante hacia donde quieres que vaya la parte de atrás del carro.",
+      "source": "Goodlane ch. 4.3"
+    },
+    {
+      "id": "M04-024",
+      "chapter": "4.3",
+      "en": {
+        "q": "You are backing out of a space in a busy H-E-B parking lot when a shopping cart rolls behind your car. Why is backing slowly with the brake covered so important here?",
+        "options": [
+          "Backing slowly keeps the backup camera from fogging up",
+          "At idle speed you can stop the instant something appears",
+          "Parking lots have a legal speed limit of 5 mph in reverse",
+          "Backing slowly makes other drivers yield the lane to you"
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo de reversa de un lugar en un estacionamiento lleno de H-E-B cuando un carrito de súper rueda detrás de tu carro. ¿Por qué es tan importante ir despacio con el pie listo sobre el freno?",
+        "options": [
+          "Ir despacio evita que se empañe la cámara de reversa",
+          "A velocidad mínima te puedes parar al instante si aparece algo",
+          "Los estacionamientos tienen un límite legal de 5 mph en reversa",
+          "Ir despacio hace que los demás te cedan el carril"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Reverse gives you the worst view. Creeping with the brake covered turns surprises into harmless stops.",
+      "explanation_es": "En reversa tienes la peor visibilidad. Ir despacio con el pie sobre el freno convierte las sorpresas en paradas sin daño.",
+      "source": "Goodlane ch. 4.3"
+    },
+    {
+      "id": "M04-025",
+      "chapter": "4.4",
+      "en": {
+        "q": "You are on a freeway entrance ramp. Who has the right-of-way?",
+        "options": [
+          "Traffic already on the freeway",
+          "You, because the entrance ramp is about to end",
+          "Whichever driver is traveling faster at that moment",
+          "You, as soon as your turn signal is on"
+        ]
+      },
+      "es": {
+        "q": "Vas en la rampa de entrada a una autopista. ¿Quién tiene el derecho de paso?",
+        "options": [
+          "El tráfico que ya va en la autopista",
+          "Tú, porque la rampa de entrada está por terminarse",
+          "El conductor que vaya más rápido en ese momento",
+          "Tú, en cuanto prendes la direccional"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Entering drivers must yield to vehicles already on the highway, using the acceleration lane to match speed and find a gap.",
+      "explanation_es": "Quien entra debe ceder el paso a los vehículos que ya van en la carretera, usando el carril de aceleración para igualar la velocidad y encontrar un espacio.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (entering the highway)"
+    },
+    {
+      "id": "M04-026",
+      "chapter": "4.4",
+      "en": {
+        "q": "You realize you have just passed your freeway exit. What should you do?",
+        "options": [
+          "Stop on the shoulder and back up to the exit",
+          "Cross the gore area (the painted triangle) to make the exit",
+          "Stop in your lane and wait for a gap to back up",
+          "Continue to the next exit and find your way back"
+        ]
+      },
+      "es": {
+        "q": "Te das cuenta de que acabas de pasarte tu salida de la autopista. ¿Qué debes hacer?",
+        "options": [
+          "Pararte en el acotamiento y echarte de reversa hasta la salida",
+          "Cruzar la zona pintada en forma de triángulo para alcanzar la salida",
+          "Pararte en tu carril y esperar un espacio para echarte de reversa",
+          "Seguir hasta la siguiente salida y regresar desde ahí"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Backing on a controlled-access highway or its shoulder is illegal, and last-second moves across the gore cause serious crashes.",
+      "explanation_es": "Echarse de reversa en una autopista de acceso controlado o en su acotamiento es ilegal, y los movimientos de último segundo sobre la zona pintada causan choques graves.",
+      "source": "Transp. Code §545.415; Texas Driver Handbook DL-7 ch. 9"
+    },
+    {
+      "id": "M04-027",
+      "chapter": "4.4",
+      "en": {
+        "q": "You are driving on a one-way frontage road. Ahead, a car is coming down the exit ramp from the freeway onto your frontage road. Who must yield?",
+        "options": [
+          "The car leaving the freeway must yield to you",
+          "Whichever driver is in the right-hand lane",
+          "You yield to the car entering from the freeway",
+          "Neither driver; you both keep your speed"
+        ]
+      },
+      "es": {
+        "q": "Vas por una lateral de un solo sentido. Adelante, un carro va bajando por la rampa de salida de la autopista hacia tu lateral. ¿Quién debe ceder el paso?",
+        "options": [
+          "El carro que sale de la autopista debe cederte el paso",
+          "El conductor que vaya en el carril derecho",
+          "Tú le cedes el paso al carro que entra desde la autopista",
+          "Ninguno; los dos mantienen su velocidad"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Texas rule: a frontage-road driver yields to vehicles entering the frontage road from the highway and to those leaving it to enter the highway.",
+      "explanation_es": "Regla de Texas: quien va por la lateral cede el paso a los vehículos que entran a la lateral desde la carretera y a los que salen de ella para entrar a la carretera.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (enter or leave controlled-access highway)"
+    },
+    {
+      "id": "M04-028",
+      "chapter": "4.4",
+      "en": {
+        "q": "You are driving a little below the normal flow of traffic on a three-lane freeway. Which lane should you use?",
+        "options": [
+          "The left lane",
+          "The right lane",
+          "The center lane",
+          "Any lane, as long as you are at or under the limit"
+        ]
+      },
+      "es": {
+        "q": "Vas un poco más lento que el flujo normal del tráfico en una autopista de tres carriles. ¿Qué carril debes usar?",
+        "options": [
+          "El carril izquierdo",
+          "El carril derecho",
+          "El carril del centro",
+          "Cualquiera, mientras vayas al límite o abajo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Slower traffic keeps right. The left and center lanes are for faster traffic and passing.",
+      "explanation_es": "El tráfico más lento va por la derecha. Los carriles izquierdo y central son para tráfico más rápido y para rebasar.",
+      "source": "Transp. Code §545.051(b); Texas Driver Handbook DL-7 ch. 9 (choose the proper lane)"
+    },
+    {
+      "id": "M04-029",
+      "chapter": "4.4",
+      "en": {
+        "q": "When should you start slowing down to leave a freeway?",
+        "options": [
+          "Once you are in the exit lane or on the ramp",
+          "In the main lane, well before you reach the exit",
+          "Only once you reach the stop at the end of the ramp",
+          "As soon as you see the first sign for your exit"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo debes empezar a bajar la velocidad para salir de una autopista?",
+        "options": [
+          "Ya que estás en el carril de salida o en la rampa",
+          "En el carril principal, mucho antes de la salida",
+          "Solo al llegar al alto al final de la rampa",
+          "En cuanto ves el primer letrero de tu salida"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Slowing in the main lanes surprises the traffic behind you. Move into the exit lane early, then slow on the ramp.",
+      "explanation_es": "Frenar en los carriles principales sorprende a los de atrás. Pásate temprano al carril de salida y baja la velocidad en la rampa.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (leaving the highway)"
+    },
+    {
+      "id": "M04-030",
+      "chapter": "4.4",
+      "en": {
+        "q": "The posted limit on a rural highway is 70 mph, but heavy fog has cut visibility to about 200 feet. You keep driving 70. What is true?",
+        "options": [
+          "You are legal as long as you do not go over 70 mph",
+          "The limit automatically drops to 55 mph whenever there is fog",
+          "Once your hazard lights are on, 70 mph is legal in fog",
+          "You can be cited; speed must be reasonable for conditions"
+        ]
+      },
+      "es": {
+        "q": "El límite en una carretera rural es de 70 mph, pero una neblina espesa bajó la visibilidad a unos 200 pies. Sigues a 70. ¿Qué es cierto?",
+        "options": [
+          "Vas legal mientras no pases de 70 mph",
+          "El límite baja automáticamente a 55 mph cuando hay neblina",
+          "Con las intermitentes prendidas, 70 mph es legal en neblina",
+          "Te pueden multar; la velocidad debe ser razonable para las condiciones"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas speed limits are prima facie: you must also drive at a speed that is reasonable and prudent, so you can stop within the distance you can see.",
+      "explanation_es": "Los límites de velocidad en Texas son prima facie: además debes manejar a una velocidad razonable y prudente, para poder parar dentro de la distancia que alcanzas a ver.",
+      "source": "Transp. Code §545.351–.352; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M04-031",
+      "chapter": "4.4",
+      "en": {
+        "q": "Merging onto a road, you see a yellow diamond sign showing two roads joining side by side with a new lane added. What does it mean for you?",
+        "options": [
+          "You must stop and yield before you merge into traffic",
+          "The lane you are in will end immediately after the sign",
+          "You are not required to merge, but watch the lane beside you",
+          "Drivers in the other lane must stop and let you in"
+        ]
+      },
+      "es": {
+        "q": "Al incorporarte a un camino, ves una señal amarilla de rombo que muestra dos caminos que se juntan lado a lado y se agrega un carril. ¿Qué significa para ti?",
+        "options": [
+          "Debes pararte y ceder el paso antes de incorporarte",
+          "Tu carril se termina justo después de la señal",
+          "No tienes que incorporarte, pero vigila el carril de al lado",
+          "Los del otro carril deben pararse y dejarte entrar"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "An added-lane sign means two roads come together and a lane begins, so you are not required to merge. Watch the traffic in the new lane next to you.",
+      "explanation_es": "La señal de carril adicional significa que dos caminos se juntan y empieza un carril, así que no tienes que incorporarte. Vigila el tráfico del carril de al lado.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (warning signs: added lane)"
+    },
+    {
+      "id": "M04-032",
+      "chapter": "4.4",
+      "en": {
+        "q": "You need to take an exit in one mile and you are in the far left lane of a busy freeway. What is the best plan?",
+        "options": [
+          "Stay left until you see the exit sign, then cut across all the lanes",
+          "Start moving right now, one lane at a time",
+          "Slow down in the left lane until a gap opens on your right",
+          "Skip signaling so you can merge across faster"
+        ]
+      },
+      "es": {
+        "q": "Tienes que tomar una salida en una milla y vas en el carril de la extrema izquierda de una autopista transitada. ¿Cuál es el mejor plan?",
+        "options": [
+          "Quedarte a la izquierda hasta ver el letrero y luego cruzar todos los carriles",
+          "Empezar a cambiarte a la derecha desde ahora, un carril a la vez",
+          "Bajar la velocidad en el carril izquierdo hasta que se abra un espacio",
+          "No poner direccional para cruzar más rápido"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Pick your exit lane early. Last-second weaving across lanes at freeway speed is a major cause of crashes.",
+      "explanation_es": "Escoge tu carril de salida con tiempo. Cruzar carriles de último momento a velocidad de autopista causa muchos choques.",
+      "source": "Goodlane ch. 4.4"
+    }
+  ]
+}

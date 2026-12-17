@@ -88,6 +88,7 @@ async function syncStatus() {
 function localTick() {
   if (!_state) return;
   if (document.hidden) return;
+  if (window.APEX_TIMER_HOLD) return;  // required break / daily cap: nothing is credited
   if (Date.now() - _state.lastInputAt > 60_000) return;  // mirror idle pause
   _state.localActive += 1;
   paint();
@@ -153,7 +154,8 @@ function setButtonsEnabled(enabled) {
       b.setAttribute('disabled', 'disabled');
       b.style.opacity = '0.55';
       b.style.cursor = 'not-allowed';
-      b.title = 'Texas rule §84.501 — minimum time not yet met for this chapter.';
+      b.title = pick('Texas rule §84.501: minimum time not yet met for this chapter.',
+                     'Regla de Texas §84.501: aún no se cumple el tiempo mínimo de este capítulo.');
     }
   });
 }
@@ -175,7 +177,7 @@ function renderBar() {
   bar.innerHTML = `
     <div style="display: flex; align-items: center; gap: 16px; max-width: 880px; margin: 0 auto;">
       <div style="display: flex; align-items: center; gap: 8px; font-weight: 700; font-size: 14px; color: var(--signal-deep);">
-        <span style="font-size: 18px;">⏱</span>
+        <span data-icon="clock" style="font-size: 18px;" aria-hidden="true"></span>
         <span>TX §84.501</span>
       </div>
       <div style="flex: 1; min-width: 0;">
@@ -199,6 +201,7 @@ function renderBar() {
   `;
   // Pin to document body so it's always visible regardless of parent overflow.
   document.body.appendChild(bar);
+  if (window.GLIcons && window.GLIcons.hydrate) { try { window.GLIcons.hydrate(bar); } catch (_) {} }
   // Push page content down so the fixed bar doesn't cover it.
   document.body.style.paddingTop = (bar.offsetHeight + 8) + 'px';
   return bar;

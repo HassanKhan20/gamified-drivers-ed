@@ -17,8 +17,8 @@ window.APEX_ADULT_TOPICS = [
       {
         title_en: 'Texas requires 6 hours. We respect your time.',
         title_es: 'Texas requiere 6 horas. Respetamos tu tiempo.',
-        body_en: 'You\'re here because Texas Education Code §1001 requires adult license applicants 18–24 to complete a TDLR-approved 6-hour course before the road test. APEX uses real engagement minutes (not slide-timers) so you finish at YOUR pace and the clock still hits the legal 6 hours when you\'re actually engaged.',
-        body_es: 'Estás aquí porque el Código §1001 requiere a solicitantes de 18-24 años un curso TDLR de 6 horas antes del examen práctico. APEX usa minutos de participación real, no temporizadores de diapositivas.',
+        body_en: 'You\'re here because Texas Education Code §1001 requires adult license applicants 18–24 to complete a TDLR-approved 6-hour course before the road test. This preview is not that course yet: it is not approved by TDLR and does not count toward the 6 hours.',
+        body_es: 'Estás aquí porque el Código §1001 requiere a solicitantes de 18-24 años un curso TDLR de 6 horas antes del examen práctico. Esta vista previa todavía no es ese curso: no está aprobada por TDLR y no cuenta para las 6 horas.',
         visual: 'p-checklist',
       },
       {
@@ -347,8 +347,8 @@ window.APEX_ADULT_TOPICS = [
       {
         title_en: 'Bring everything. They will ask for everything.',
         title_es: 'Trae todo. Te van a pedir todo.',
-        body_en: 'At the DPS: your learner permit (if applicable), proof of identity, proof of insurance for the vehicle, vehicle registration, current vehicle inspection, your APEX completion certificate, and the test fee. Missing any one = come back another day.',
-        body_es: 'En el DPS: permiso (si aplica), identificación, seguro del vehículo, registro, inspección vigente, certificado APEX, costo del examen. Falta uno = regresar otro día.',
+        body_en: 'At the DPS: your learner permit (if applicable), proof of identity, proof of insurance for the vehicle, vehicle registration, current vehicle inspection, your adult driver education completion certificate, and the test fee. Missing any one = come back another day.',
+        body_es: 'En el DPS: permiso (si aplica), identificación, seguro del vehículo, registro, inspección vigente, certificado de educación vial para adultos, costo del examen. Falta uno = regresar otro día.',
         visual: 'p-checklist',
       },
       {

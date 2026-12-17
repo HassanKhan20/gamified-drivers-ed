@@ -3,235 +3,237 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Privacy Policy</title>
+<title data-en="Goodlane — Privacy policy" data-es="Goodlane — Política de privacidad">Goodlane — Privacy policy</title>
+<meta name="description" content="What the Goodlane Texas parent-taught driver education course collects, why, who sees it, and how long it is kept." />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  body { background: var(--bg-1); padding: 0; }
-  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 100px; line-height: 1.65; color: var(--ink-300); }
-  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
-  .back:hover { background: var(--bg-3); color: var(--ink-50); }
-  h1{ font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); margin: 18px 0 6px; }
-  h2{ font-family: var(--font-display); font-size: 19px; font-weight: 700; letter-spacing: -0.01em; color: var(--ink-50); margin: 32px 0 8px; }
-  p, li { font-size: 14.5px; }
-  ul { padding-left: 20px; }
-  .crumb { font-family: var(--font-body); font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.20em; text-transform: uppercase; font-weight: 700; }
-  .legal-meta { font-family: var(--font-body); font-size: 11.5px; color: var(--ink-700); margin: 6px 0 24px; }
-  .lang-switch { font-size: 12px; color: var(--ink-500); margin-bottom: 18px; }
-  .lang-switch a { color: var(--signal-deep); cursor: pointer; }
-  .lang-switch a.active { font-weight: 700; }
-  .callout { background: var(--bg-2); border: 1px solid var(--hairline); border-left: 3px solid var(--signal); padding: 14px 16px; border-radius: 8px; margin: 14px 0; font-size: 14px; }
-  table { border-collapse: collapse; width: 100%; margin: 12px 0; font-size: 13.5px; }
-  th, td { text-align: left; padding: 9px 12px; border: 1px solid var(--hairline); vertical-align: top; }
-  th { background: var(--bg-3); font-family: var(--font-body); font-weight: 700; color: var(--ink-50); }
-  [data-lang]:not(.active) { display: none; }
-</style>
+<link rel="icon" type="image/png" href="img/favicon.png" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<script src="scripts/icons.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="javascript:history.back()">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-    <span>Back</span>
-  </a>
 
-  <div class="lang-switch">
-    <a id="btnEn" class="active" onclick="showLang('en')">English</a> · <a id="btnEs" onclick="showLang('es')">Español</a>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="index.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <button class="lang-pill" id="langBtn" type="button">Español</button>
+    </nav>
   </div>
+</header>
+
+<main class="pub">
 
   <!-- ENGLISH -->
-  <section data-lang="en" class="active">
-    <div class="crumb">/ Privacy</div>
-    <h1>Privacy at Goodlane</h1>
-    <p class="legal-meta">Last updated: 2026-05-31 · Operator: Goodlane (working name) · Contact: privacy@goodlane.example</p>
+  <section data-lang="en">
+    <p class="pub-eyebrow">Privacy</p>
+    <h1>Goodlane privacy policy</h1>
+    <p class="pub-meta">Version 2026-12-16 · Last updated December 16, 2026</p>
 
-    <p>This page explains, in plain English, what data we collect from you, why we collect it, and what control you have over it. We try to collect as little as we need to run a legitimate Texas driver-education course — nothing more.</p>
+    <p>This policy explains what the Goodlane Texas parent-taught driver education course collects, why, who can see it, how long we keep it, and what you can do about it. Goodlane is operated by <strong data-provider="licensed_name"></strong>. Questions and requests go to <a data-provider="privacy_email" href="contact.html">our privacy contact</a>.</p>
 
-    <div class="callout">
-      <strong>Short version.</strong> We collect your name, email, course progress, and time-on-task. We keep it because TDLR makes us. You can download it or delete your account anytime from Settings.
-    </div>
+    <div class="pub-callout"><strong>In short:</strong> we collect what Texas requires for a driver education course and what we need to run it. We don’t sell data, show ads, or use advertising or analytics trackers. Camera practice video stays on your device. Texas requires us to keep student records for 3 years, so some records can’t be deleted on request.</div>
 
-    <h2>1. What we collect</h2>
+    <h2>1. What we collect and why</h2>
     <table>
-      <tr><th>Category</th><th>Examples</th><th>Why</th></tr>
-      <tr><td>Account</td><td>Email, password (hashed), name, role (teen/parent), preferred language.</td><td>Identify you and let you sign back in.</td></tr>
-      <tr><td>Course progress</td><td>Chapters completed, minutes spent on each chapter, quiz answers, game scores, drive scores, shorts watched.</td><td>Required by TDLR (16 TAC §84.501) to prove you actually took the course.</td></tr>
-      <tr><td>Identity validation</td><td>Five personal-question answers you pick at signup; pass/fail of each challenge.</td><td>Required by §84.501 to confirm the person doing the course is the person who signed up.</td></tr>
-      <tr><td>Behind-the-wheel log</td><td>Date, duration, miles, weather, optional GPS coordinates, parent name + license number.</td><td>Required for the DE-964 export to TDLR.</td></tr>
-      <tr><td>Audit events</td><td>Logins, tab switches during a lesson, pauses, timeouts, lockout triggers, payment events.</td><td>TDLR audit trail. Retained 3 years.</td></tr>
-      <tr><td>Technical</td><td>IP address on auth events, session cookie, browser-reported language.</td><td>Spot abuse, rate-limit brute-force, keep you signed in.</td></tr>
+      <tr><th>What</th><th>Details</th><th>Why</th></tr>
+      <tr><td>Account</td><td>Name, email, role (student or parent), language, date of birth, and a salted hash of your password (no password if you use Google sign-in).</td><td>To let you sign in, and to refuse accounts from anyone under 13.</td></tr>
+      <tr><td>Google sign-in (if you use it)</td><td>The name, email and Google account ID that Google sends us.</td><td>To sign you in.</td></tr>
+      <tr><td>Enrollment contract</td><td>The student’s legal name, date of birth, address and phone; the parent’s name, relationship to the student and electronic signature; dates of the contract.</td><td>Texas requires a signed enrollment contract with these details (16 TAC §84.82), and the student’s name and date of birth go on the certificate.</td></tr>
+      <tr><td>Parent instructor</td><td>The parent’s driver license number and state, and the parent’s confirmation that they are eligible to teach.</td><td>The parent’s license number goes on the certificate and on the driving log.</td></tr>
+      <tr><td>Identity checks</td><td>The personal questions the student picks and the answers (stored as written, not hashed, so TDLR can audit them), each check asked, the answer given, how long it took and whether it was right.</td><td>To confirm the person taking the course is the student, as Texas rules for online courses expect.</td></tr>
+      <tr><td>Course activity and time</td><td>Chapters opened and completed, active time credited to each chapter, pauses (for example when you switch tabs or stop interacting), and when each happened.</td><td>To prove the student completed the required classroom time.</td></tr>
+      <tr><td>Knowledge checks, tests and exams</td><td>Every answer given, including changed answers, scores, and the history of each attempt.</td><td>Texas requires records of student work and grades.</td></tr>
+      <tr><td>Driving log</td><td>For each in-car session: date, start and end time, length, type (instruction, observation or practice), whether it was at night, conditions and notes, and the parent’s certification. Start and end location only if you choose to record them.</td><td>To record the 44 in-car hours Texas requires and issue the certificate.</td></tr>
+      <tr><td>Payments</td><td>Amount, date and status of payment and refunds. We never receive your full card number.</td><td>To keep the financial records the enrollment contract and refund rules require.</td></tr>
+      <tr><td>Messages</td><td>What you send through the contact form or by email, and our replies.</td><td>To answer you, and to keep a record of refund requests and complaints.</td></tr>
+      <tr><td>Practice tools</td><td>Scores, points and cars unlocked in the simulator and games, and camera practice results (numbers only, see section 2).</td><td>To show your progress. Practice earns no classroom time.</td></tr>
+      <tr><td>Security records</td><td>Your IP address when you sign up or sign in, a session cookie, and a log of record-changing events.</td><td>To keep accounts secure, limit repeated sign-in attempts, and show that course records have not been altered.</td></tr>
     </table>
 
-    <p>We do <strong>not</strong> collect: contacts, photos, location outside the optional BTW GPS points, microphone, camera, advertising IDs, or any third-party analytics tracker. There are no ad-tech pixels on this site.</p>
-
-    <h2>2. Why we keep it</h2>
+    <h2>2. Camera practice</h2>
+    <p>The optional camera practice asks to use your webcam to check hand position, mirror checks, shoulder checks and signals.</p>
     <ul>
-      <li><strong>Run the course</strong> — show you what you've done and what's next.</li>
-      <li><strong>Comply with Texas</strong> — TDLR requires us to keep proof you took the course for 3 years after completion.</li>
-      <li><strong>Pay the right people</strong> — your purchase records prove you bought the course.</li>
-      <li><strong>Stop abuse</strong> — IP and session data lets us block brute-force login attempts.</li>
+      <li><strong>Video stays on your device.</strong> The analysis runs inside your browser. No frame, image or body-position data is uploaded, recorded or stored by us.</li>
+      <li><strong>What is saved:</strong> the drill, how long it took, how many moves were clean, the score, whether the camera or the keyboard was used, and which checks were passed, missed or not measured.</li>
+      <li><strong>Downloads:</strong> to run the analysis, your browser downloads the MediaPipe software from jsDelivr and its model files from Google. Those servers receive an ordinary download request, not your video.</li>
+      <li><strong>It is optional.</strong> You can say no, turn the camera off at any time and keep going with the keyboard. The camera stops when you turn it off or leave the page. The course never requires it.</li>
     </ul>
 
-    <h2>3. Who can see it</h2>
+    <h2>3. Who can see your information</h2>
     <ul>
-      <li><strong>You</strong> — anytime, from your dashboard or via Settings → Download my data.</li>
-      <li><strong>TDLR auditors</strong> — only if Texas asks, and only the records §84.501 requires.</li>
-      <li><strong>Our payment processor</strong> — when you check out. They get name, email, amount; they do not get your course progress.</li>
-      <li><strong>Nobody else.</strong> We don't sell, rent, or share your data. There are no ad partners. There is no "data broker."</li>
+      <li><strong>You, and the linked parent.</strong> The parent on the enrollment can see the student’s course progress, test results and driving log.</li>
+      <li><strong>Our staff</strong>, when needed to support you, verify identity or keep the records Texas requires.</li>
+      <li><strong>TDLR.</strong> We report certificate data to TDLR and show student records to TDLR when it asks, as Texas rules require.</li>
+      <li><strong>Service providers that process data for us:</strong> Render (hosts the website and database), Cloudflare R2 (stores encrypted backups), Resend (sends our emails, so it handles your email address and the message) and Google (only if you use Google sign-in). Pages also load fonts from Google Fonts, which receives your IP address as part of the request.</li>
+      <li><strong>Others only when the law requires it</strong>, for example a court order.</li>
+    </ul>
+    <p>We do not sell or rent personal information, we don’t show ads, and we don’t use advertising or analytics trackers.</p>
+
+    <h2>4. Children and teens</h2>
+    <p>We refuse accounts from anyone under 13: sign-up asks for a date of birth and blocks anyone younger. Students aged 14 to 17 use an account linked to their parent’s enrollment; the parent signs the contract, consents to the student’s use, and can see the student’s records. A parent can make any request in section 6 for their child.</p>
+
+    <h2>5. How long we keep it</h2>
+    <ul>
+      <li><strong>Student records</strong> (contract, classroom time, identity checks, answers and grades, driving log, certificates, payments and refunds) are kept for at least <strong>3 years</strong>, as 16 TAC §84.81 requires.</li>
+      <li><strong>Contact messages</strong> are kept for 3 years.</li>
+      <li><strong>If you close your account</strong>, you can no longer sign in and we remove what we are not required to keep. Records Texas requires us to keep stay until their 3 years are over, then they are deleted.</li>
     </ul>
 
-    <h2>4. How long we keep it</h2>
+    <h2>6. Your choices and rights</h2>
     <ul>
-      <li><strong>Active account</strong> — for as long as you have one.</li>
-      <li><strong>Course completion records</strong> — 3 years after you finish, because TDLR requires it. We keep the minimum: name, email, completion date, time-on-task, identity-validation outcomes.</li>
-      <li><strong>Audit events</strong> — 3 years from when the event happened.</li>
-      <li><strong>Deleted accounts</strong> — your data is removed within 30 days of deletion, except for the small TDLR-required completion record above.</li>
+      <li><strong>See and download:</strong> Settings → Download my data gives you a copy of your account data.</li>
+      <li><strong>Correct:</strong> change your name, email, language and password in Settings. To correct a legal name, date of birth or address on an enrollment or certificate, contact us.</li>
+      <li><strong>Delete:</strong> Settings → Delete my account, or ask us. Records Texas requires us to keep can’t be deleted until their retention period ends.</li>
+      <li><strong>Ask us anything:</strong> email <a data-provider="privacy_email" href="contact.html">our privacy contact</a>. We answer within 30 days.</li>
     </ul>
 
-    <h2>5. How we protect it</h2>
+    <h2>7. How we protect it</h2>
     <ul>
-      <li>Passwords are stored as <strong>PBKDF2-SHA256</strong> hashes with a per-user salt and 200,000 iterations. We never see your plaintext password.</li>
-      <li>Login is rate-limited (10 attempts per minute per IP). Repeated failures don't reveal whether the email is real.</li>
-      <li>Session cookies are <code>HttpOnly</code> and <code>SameSite=Lax</code>; we set <code>Secure</code> in production.</li>
-      <li>We send <code>Content-Security-Policy</code>, <code>X-Frame-Options: DENY</code>, <code>X-Content-Type-Options: nosniff</code>, and <code>Permissions-Policy</code> to lock down what the browser can do on our pages.</li>
-      <li>You can change your password and "sign out everywhere" from Settings if you think your account was touched by someone else.</li>
+      <li>Passwords are stored only as salted PBKDF2-SHA256 hashes. Session tokens are stored only as hashes.</li>
+      <li>Sign-up, sign-in and password changes are limited to 10 attempts per minute from one IP address.</li>
+      <li>The session cookie is HttpOnly and SameSite=Lax, and is sent only over HTTPS in production.</li>
+      <li>Pages send security headers (Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Permissions-Policy) that limit what the browser may do on our site.</li>
+      <li>Record-changing events are written to a hash-chained audit log, so an alteration can be detected.</li>
+      <li>Backups are encrypted.</li>
     </ul>
 
-    <h2>6. Your rights</h2>
-    <ul>
-      <li><strong>See it</strong> — Settings → Download my data → JSON export of everything we have on you.</li>
-      <li><strong>Fix it</strong> — Settings → Account → change name, email, language, password.</li>
-      <li><strong>Delete it</strong> — Settings → Delete my account → confirm with your password and the word DELETE.</li>
-      <li><strong>Email us</strong> — privacy@goodlane.example. We answer within 30 days.</li>
-    </ul>
+    <h2>8. Cookies and browser storage</h2>
+    <p>We use one cookie, <code>apex_sess</code>, which keeps you signed in for up to 30 days. Your browser’s local storage keeps your language choice and a copy of your progress for faster loading. We use no advertising or analytics cookies.</p>
 
-    <h2>7. Students under 13 (COPPA)</h2>
-    <p>Goodlane is not aimed at children under 13. Texas driver education starts at 14. If you're under 13, please don't create an account. If you're a parent and your child under 13 has one, email us and we'll delete it.</p>
+    <h2>9. Changes</h2>
+    <p>If we change this policy, we publish a new version with a new date and ask you to accept it the next time you sign in.</p>
 
-    <h2>8. Camera use in the practice sim</h2>
-    <p>The practice sim (Beta features &rarr; Practice Sim) asks for your webcam so it can tell whether you checked your mirror, looked over your shoulder, and kept your hands on the wheel. Three things are true about it, and we mean them literally:</p>
-    <ul>
-      <li><strong>No video ever leaves your device.</strong> The analysis runs inside your browser. We do not upload, record, store, or transmit any frame, image, still, or body-position data — and neither we nor anyone else can see your camera feed. There is no server that receives it.</li>
-      <li><strong>Only the score is saved.</strong> What reaches your account is the rubric result: which checks you passed, which you missed, and your points. Numbers, nothing more.</li>
-      <li><strong>It is optional and reversible.</strong> You can decline the camera, turn it off mid-drill, or never open the drill at all. The course does not require it, and checks we cannot see are marked "not measured" rather than counted against you.</li>
-    </ul>
-    <p>Your browser asks for camera permission separately and you can revoke it at any time in your browser settings. When you leave the page, the camera stream is stopped.</p>
-
-    <h2>9. Cookies</h2>
-    <p>One cookie: <code>apex_sess</code>. It holds a random session token, lives 30 days, and is HttpOnly. We use no advertising or analytics cookies.</p>
-
-    <h2>10. Changes to this page</h2>
-    <p>If we change something material, we'll post a notice on your dashboard the next time you sign in. The "Last updated" date at the top always reflects the current version.</p>
-
-    <h2>11. Contact</h2>
-    <p>Questions, requests, or complaints: <strong>privacy@goodlane.example</strong>. We answer.</p>
+    <h2>10. Contact and complaints</h2>
+    <p>Email <a data-provider="privacy_email" href="contact.html">our privacy contact</a><span data-provider-if="address">, or write to <span data-provider="address"></span></span>. You can also file a complaint with the Texas Department of Licensing and Regulation: P.O. Box 12157, Austin, Texas 78711 · 1-800-803-9202 · <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a>.</p>
   </section>
 
-  <!-- SPANISH -->
-  <section data-lang="es">
-    <div class="crumb">/ Privacidad</div>
-    <h1>Privacidad en Goodlane</h1>
-    <p class="legal-meta">Última actualización: 2026-05-31 · Operador: Goodlane (nombre de trabajo) · Contacto: privacy@goodlane.example</p>
+  <!-- ESPAÑOL -->
+  <section data-lang="es" hidden>
+    <p class="pub-eyebrow">Privacidad</p>
+    <h1>Política de privacidad de Goodlane</h1>
+    <p class="pub-meta">Versión 2026-12-16 · Última actualización: 16 de diciembre de 2026</p>
 
-    <p>Esta página explica, en español sencillo, qué datos guardamos de ti, por qué los guardamos y qué control tienes sobre ellos. Tratamos de pedir lo mínimo para operar un curso legítimo de manejo en Texas — nada más.</p>
+    <p>Esta política explica qué recopila el curso de educación vial de Texas enseñado por los padres de Goodlane, por qué, quién lo puede ver, cuánto tiempo lo guardamos y qué puedes hacer al respecto. Goodlane es operado por <strong data-provider="licensed_name"></strong>. Envía preguntas y solicitudes a <a data-provider="privacy_email" href="contact.html">nuestro contacto de privacidad</a>.</p>
 
-    <div class="callout">
-      <strong>Resumen.</strong> Guardamos tu nombre, correo, progreso del curso y tiempo activo. Lo guardamos porque TDLR lo exige. Puedes descargarlo o borrar tu cuenta cuando quieras desde Ajustes.
-    </div>
+    <div class="pub-callout"><strong>En resumen:</strong> recopilamos lo que Texas exige para un curso de educación vial y lo que necesitamos para operarlo. No vendemos datos, no mostramos anuncios y no usamos rastreadores de publicidad ni de analítica. El video de la práctica con cámara se queda en tu dispositivo. Texas nos exige guardar los registros del estudiante por 3 años, así que algunos registros no se pueden borrar cuando lo pides.</div>
 
-    <h2>1. Qué guardamos</h2>
+    <h2>1. Qué recopilamos y por qué</h2>
     <table>
-      <tr><th>Categoría</th><th>Ejemplos</th><th>Razón</th></tr>
-      <tr><td>Cuenta</td><td>Correo, contraseña (en hash), nombre, rol (adolescente/padre), idioma.</td><td>Identificarte y poder volver a iniciar sesión.</td></tr>
-      <tr><td>Progreso</td><td>Capítulos completados, minutos por capítulo, respuestas, puntajes de juegos y manejo, clips vistos.</td><td>Requerido por TDLR (16 TAC §84.501) para comprobar que tomaste el curso.</td></tr>
-      <tr><td>Validación de identidad</td><td>Cinco respuestas personales que eliges al registrarte; resultado de cada reto.</td><td>Requerido por §84.501 para confirmar que la persona que toma el curso es la registrada.</td></tr>
-      <tr><td>Bitácora detrás del volante</td><td>Fecha, duración, millas, clima, coordenadas GPS opcionales, nombre + licencia del padre.</td><td>Requerido para la exportación DE-964 a TDLR.</td></tr>
-      <tr><td>Eventos de auditoría</td><td>Inicios de sesión, cambios de pestaña en una lección, pausas, expiraciones, bloqueos, eventos de pago.</td><td>Rastro de auditoría para TDLR. Se guarda 3 años.</td></tr>
-      <tr><td>Técnico</td><td>IP en eventos de autenticación, cookie de sesión, idioma del navegador.</td><td>Detectar abuso, limitar intentos, mantener tu sesión.</td></tr>
+      <tr><th>Qué</th><th>Detalles</th><th>Por qué</th></tr>
+      <tr><td>Cuenta</td><td>Nombre, correo, rol (estudiante o padre), idioma, fecha de nacimiento y un hash con sal de tu contraseña (sin contraseña si usas Google).</td><td>Para que entres a tu cuenta y para rechazar cuentas de menores de 13 años.</td></tr>
+      <tr><td>Inicio de sesión con Google (si lo usas)</td><td>El nombre, el correo y el ID de cuenta que Google nos envía.</td><td>Para que entres a tu cuenta.</td></tr>
+      <tr><td>Contrato de inscripción</td><td>Nombre legal, fecha de nacimiento, dirección y teléfono del estudiante; nombre del padre, su parentesco con el estudiante y su firma electrónica; fechas del contrato.</td><td>Texas exige un contrato de inscripción firmado con estos datos (16 TAC §84.82), y el nombre y la fecha de nacimiento del estudiante van en el certificado.</td></tr>
+      <tr><td>Padre instructor</td><td>El número y estado de la licencia de manejo del padre, y su confirmación de que cumple los requisitos para enseñar.</td><td>El número de licencia del padre va en el certificado y en la bitácora de manejo.</td></tr>
+      <tr><td>Verificación de identidad</td><td>Las preguntas personales que elige el estudiante y sus respuestas (guardadas tal como se escriben, sin hash, para que TDLR las pueda auditar), cada pregunta hecha, la respuesta, cuánto tardó y si fue correcta.</td><td>Para confirmar que quien toma el curso es el estudiante, como esperan las reglas de Texas para cursos en línea.</td></tr>
+      <tr><td>Actividad y tiempo del curso</td><td>Capítulos abiertos y completados, tiempo activo acreditado en cada capítulo, pausas (por ejemplo, al cambiar de pestaña o dejar de interactuar) y cuándo ocurrió cada cosa.</td><td>Para comprobar que el estudiante completó el tiempo de clase requerido.</td></tr>
+      <tr><td>Repasos, exámenes y examen final</td><td>Cada respuesta, incluidas las respuestas cambiadas, las calificaciones y el historial de cada intento.</td><td>Texas exige registros del trabajo y las calificaciones del estudiante.</td></tr>
+      <tr><td>Bitácora de manejo</td><td>Por cada sesión en el carro: fecha, hora de inicio y fin, duración, tipo (instrucción, observación o práctica), si fue de noche, condiciones y notas, y la certificación del padre. Ubicación de inicio y fin solo si decides registrarla.</td><td>Para registrar las 44 horas en el carro que exige Texas y emitir el certificado.</td></tr>
+      <tr><td>Pagos</td><td>Monto, fecha y estado del pago y de los reembolsos. Nunca recibimos el número completo de tu tarjeta.</td><td>Para llevar los registros financieros que exigen el contrato y las reglas de reembolso.</td></tr>
+      <tr><td>Mensajes</td><td>Lo que nos envías por el formulario de contacto o por correo, y nuestras respuestas.</td><td>Para responderte y guardar constancia de solicitudes de reembolso y quejas.</td></tr>
+      <tr><td>Herramientas de práctica</td><td>Puntajes, puntos y carros desbloqueados en el simulador y los juegos, y resultados de la práctica con cámara (solo números, ver la sección 2).</td><td>Para mostrar tu progreso. La práctica no suma tiempo de clase.</td></tr>
+      <tr><td>Registros de seguridad</td><td>Tu dirección IP al registrarte o entrar, una cookie de sesión y un registro de los eventos que cambian registros.</td><td>Para proteger las cuentas, limitar intentos repetidos de acceso y demostrar que los registros del curso no se alteraron.</td></tr>
     </table>
 
-    <p>Lo que <strong>no</strong> guardamos: tus contactos, fotos, ubicación fuera de los puntos GPS opcionales de la bitácora, micrófono, cámara, IDs de publicidad o cualquier rastreador externo. No hay píxeles publicitarios en este sitio.</p>
-
-    <h2>2. Por qué lo guardamos</h2>
+    <h2>2. Práctica con cámara</h2>
+    <p>La práctica opcional con cámara pide usar tu cámara web para revisar la posición de las manos, los espejos, los giros de hombro y las direccionales.</p>
     <ul>
-      <li><strong>Operar el curso</strong> — mostrarte qué llevas y qué sigue.</li>
-      <li><strong>Cumplir con Texas</strong> — TDLR exige guardar prueba de que tomaste el curso por 3 años después de terminarlo.</li>
-      <li><strong>Cobrar correctamente</strong> — los registros de compra prueban que pagaste por el curso.</li>
-      <li><strong>Frenar abuso</strong> — la IP y la sesión nos dejan bloquear ataques de fuerza bruta.</li>
+      <li><strong>El video se queda en tu dispositivo.</strong> El análisis ocurre dentro de tu navegador. No subimos, grabamos ni guardamos ningún fotograma, imagen ni dato de posición del cuerpo.</li>
+      <li><strong>Lo que se guarda:</strong> el ejercicio, cuánto duró, cuántas maniobras fueron limpias, el puntaje, si se usó la cámara o el teclado, y qué revisiones se aprobaron, se fallaron o no se midieron.</li>
+      <li><strong>Descargas:</strong> para hacer el análisis, tu navegador descarga el software MediaPipe desde jsDelivr y sus archivos de modelo desde Google. Esos servidores reciben una solicitud de descarga normal, no tu video.</li>
+      <li><strong>Es opcional.</strong> Puedes decir que no, apagar la cámara en cualquier momento y seguir con el teclado. La cámara se apaga cuando la desactivas o sales de la página. El curso nunca la exige.</li>
     </ul>
 
-    <h2>3. Quién puede verlo</h2>
+    <h2>3. Quién puede ver tu información</h2>
     <ul>
-      <li><strong>Tú</strong> — en cualquier momento, desde Ajustes → Descargar mis datos.</li>
-      <li><strong>Auditores de TDLR</strong> — solo si Texas lo pide, y solo los registros que §84.501 exige.</li>
-      <li><strong>Nuestro procesador de pagos</strong> — cuando pagas. Recibe nombre, correo y monto; no recibe tu progreso del curso.</li>
-      <li><strong>Nadie más.</strong> No vendemos ni rentamos tus datos. No hay socios publicitarios. No hay "intermediario de datos."</li>
+      <li><strong>Tú y el padre vinculado.</strong> El padre de la inscripción puede ver el progreso del estudiante, los resultados de sus exámenes y la bitácora de manejo.</li>
+      <li><strong>Nuestro personal</strong>, cuando es necesario para ayudarte, verificar identidad o guardar los registros que exige Texas.</li>
+      <li><strong>TDLR.</strong> Reportamos los datos de los certificados a TDLR y le mostramos los registros del estudiante cuando los pide, como exigen las reglas de Texas.</li>
+      <li><strong>Proveedores que procesan datos para nosotros:</strong> Render (aloja el sitio web y la base de datos), Cloudflare R2 (guarda copias de seguridad cifradas), Resend (envía nuestros correos, así que maneja tu correo y el mensaje) y Google (solo si usas el inicio de sesión con Google). Las páginas también cargan tipografías desde Google Fonts, que recibe tu dirección IP como parte de la solicitud.</li>
+      <li><strong>Otros, solo cuando la ley lo exige</strong>, por ejemplo una orden judicial.</li>
+    </ul>
+    <p>No vendemos ni rentamos información personal, no mostramos anuncios y no usamos rastreadores de publicidad ni de analítica.</p>
+
+    <h2>4. Niños y adolescentes</h2>
+    <p>Rechazamos cuentas de menores de 13 años: el registro pide la fecha de nacimiento y bloquea a cualquier persona menor. Los estudiantes de 14 a 17 años usan una cuenta vinculada a la inscripción de su padre o madre; el padre firma el contrato, da su consentimiento para que el estudiante use el curso y puede ver sus registros. Un padre puede hacer cualquiera de las solicitudes de la sección 6 por su hijo.</p>
+
+    <h2>5. Cuánto tiempo lo guardamos</h2>
+    <ul>
+      <li><strong>Los registros del estudiante</strong> (contrato, tiempo de clase, verificaciones de identidad, respuestas y calificaciones, bitácora de manejo, certificados, pagos y reembolsos) se guardan por lo menos <strong>3 años</strong>, como exige 16 TAC §84.81.</li>
+      <li><strong>Los mensajes de contacto</strong> se guardan 3 años.</li>
+      <li><strong>Si cierras tu cuenta</strong>, ya no puedes entrar y eliminamos lo que no estamos obligados a guardar. Los registros que Texas nos exige guardar se quedan hasta que se cumplan sus 3 años, y después se borran.</li>
     </ul>
 
-    <h2>4. Cuánto tiempo lo guardamos</h2>
+    <h2>6. Tus opciones y derechos</h2>
     <ul>
-      <li><strong>Cuenta activa</strong> — mientras tengas cuenta.</li>
-      <li><strong>Registro de finalización</strong> — 3 años después de terminar, porque TDLR lo exige. Solo lo mínimo: nombre, correo, fecha de finalización, tiempo activo, resultados de validación de identidad.</li>
-      <li><strong>Eventos de auditoría</strong> — 3 años desde que ocurrió el evento.</li>
-      <li><strong>Cuentas borradas</strong> — eliminamos tus datos dentro de 30 días después del borrado, excepto el pequeño registro de finalización que TDLR exige.</li>
+      <li><strong>Ver y descargar:</strong> Ajustes → Descargar mis datos te da una copia de los datos de tu cuenta.</li>
+      <li><strong>Corregir:</strong> cambia tu nombre, correo, idioma y contraseña en Ajustes. Para corregir el nombre legal, la fecha de nacimiento o la dirección de una inscripción o un certificado, contáctanos.</li>
+      <li><strong>Borrar:</strong> Ajustes → Borrar mi cuenta, o pídenoslo. Los registros que Texas nos exige guardar no se pueden borrar hasta que termine su periodo de conservación.</li>
+      <li><strong>Pregúntanos lo que sea:</strong> escribe a <a data-provider="privacy_email" href="contact.html">nuestro contacto de privacidad</a>. Respondemos en un máximo de 30 días.</li>
     </ul>
 
-    <h2>5. Cómo lo protegemos</h2>
+    <h2>7. Cómo lo protegemos</h2>
     <ul>
-      <li>Contraseñas guardadas como hashes <strong>PBKDF2-SHA256</strong> con salt por usuario y 200,000 iteraciones. Nunca vemos tu contraseña en texto claro.</li>
-      <li>Inicio de sesión limitado a 10 intentos por minuto por IP. Los fallos no revelan si el correo existe.</li>
-      <li>Cookies de sesión son <code>HttpOnly</code> y <code>SameSite=Lax</code>; activamos <code>Secure</code> en producción.</li>
-      <li>Mandamos <code>Content-Security-Policy</code>, <code>X-Frame-Options: DENY</code>, <code>X-Content-Type-Options: nosniff</code> y <code>Permissions-Policy</code> para limitar lo que el navegador puede hacer en nuestras páginas.</li>
-      <li>Puedes cambiar tu contraseña y "cerrar sesión en todos lados" desde Ajustes si crees que alguien más tocó tu cuenta.</li>
+      <li>Las contraseñas se guardan solo como hashes PBKDF2-SHA256 con sal. Los tokens de sesión se guardan solo como hashes.</li>
+      <li>El registro, el inicio de sesión y el cambio de contraseña están limitados a 10 intentos por minuto desde una misma dirección IP.</li>
+      <li>La cookie de sesión es HttpOnly y SameSite=Lax, y en producción solo se envía por HTTPS.</li>
+      <li>Las páginas envían encabezados de seguridad (Content-Security-Policy, X-Frame-Options, X-Content-Type-Options, Permissions-Policy) que limitan lo que el navegador puede hacer en nuestro sitio.</li>
+      <li>Los eventos que cambian registros se escriben en un registro de auditoría encadenado con hashes, así que una alteración se puede detectar.</li>
+      <li>Las copias de seguridad están cifradas.</li>
     </ul>
 
-    <h2>6. Tus derechos</h2>
-    <ul>
-      <li><strong>Verlo</strong> — Ajustes → Descargar mis datos → JSON con todo lo que tenemos de ti.</li>
-      <li><strong>Corregirlo</strong> — Ajustes → Cuenta → cambia nombre, correo, idioma, contraseña.</li>
-      <li><strong>Borrarlo</strong> — Ajustes → Borrar mi cuenta → confirma con tu contraseña y la palabra DELETE.</li>
-      <li><strong>Escríbenos</strong> — privacy@goodlane.example. Respondemos en 30 días.</li>
-    </ul>
+    <h2>8. Cookies y almacenamiento del navegador</h2>
+    <p>Usamos una sola cookie, <code>apex_sess</code>, que mantiene tu sesión abierta hasta 30 días. El almacenamiento local de tu navegador guarda tu idioma y una copia de tu progreso para cargar más rápido. No usamos cookies de publicidad ni de analítica.</p>
 
-    <h2>7. Estudiantes menores de 13 (COPPA)</h2>
-    <p>Goodlane no es para menores de 13. La educación vial en Texas empieza a los 14. Si tienes menos de 13, por favor no crees cuenta. Si eres padre y tu hijo menor de 13 ya tiene una, escríbenos y la borramos.</p>
+    <h2>9. Cambios</h2>
+    <p>Si cambiamos esta política, publicamos una nueva versión con nueva fecha y te pedimos que la aceptes la próxima vez que entres.</p>
 
-    <h2>8. Uso de la cámara en el simulador de práctica</h2>
-    <p>El simulador de práctica (Funciones beta &rarr; Simulador de práctica) pide tu cámara para saber si revisaste el espejo, miraste por encima del hombro y mantuviste las manos en el volante. Tres cosas son ciertas, y las decimos literalmente:</p>
-    <ul>
-      <li><strong>Ningún video sale de tu dispositivo.</strong> El análisis ocurre dentro de tu navegador. No subimos, grabamos, guardamos ni transmitimos ningún fotograma, imagen ni dato de posición corporal — ni nosotros ni nadie más puede ver tu cámara. No hay servidor que lo reciba.</li>
-      <li><strong>Solo se guarda el puntaje.</strong> Lo que llega a tu cuenta es el resultado de la rúbrica: qué revisiones aprobaste, cuáles fallaste y tus puntos. Números, nada más.</li>
-      <li><strong>Es opcional y reversible.</strong> Puedes rechazar la cámara, apagarla a mitad del ejercicio, o nunca abrir el ejercicio. El curso no lo requiere, y las revisiones que no podemos ver se marcan como "no medido" en vez de contar en tu contra.</li>
-    </ul>
-    <p>Tu navegador pide el permiso de cámara por separado y puedes revocarlo cuando quieras en la configuración de tu navegador. Al salir de la página, la transmisión de la cámara se detiene.</p>
-
-    <h2>9. Cookies</h2>
-    <p>Una cookie: <code>apex_sess</code>. Guarda un token de sesión aleatorio, vive 30 días, y es HttpOnly. No usamos cookies publicitarias ni analíticas.</p>
-
-    <h2>10. Cambios a esta página</h2>
-    <p>Si cambiamos algo importante, lo avisamos en tu panel la próxima vez que inicies sesión. La fecha de "Última actualización" arriba siempre refleja la versión vigente.</p>
-
-    <h2>11. Contacto</h2>
-    <p>Preguntas, solicitudes o quejas: <strong>privacy@goodlane.example</strong>. Respondemos.</p>
+    <h2>10. Contacto y quejas</h2>
+    <p>Escribe a <a data-provider="privacy_email" href="contact.html">nuestro contacto de privacidad</a><span data-provider-if="address">, o por correo postal a <span data-provider="address"></span></span>. También puedes presentar una queja ante el Departamento de Licencias y Regulación de Texas: P.O. Box 12157, Austin, Texas 78711 · 1-800-803-9202 · <a href="https://www.tdlr.texas.gov/help/" target="_blank" rel="noopener">tdlr.texas.gov/help</a>.</p>
   </section>
-</div>
+
+</main>
+
+<footer class="pub-footer">
+  <div class="pub-footer-inner">
+    <span>© 2026 Goodlane</span>
+    <nav aria-label="Legal">
+      <a href="about.html" data-en="About" data-es="Nosotros">About</a>
+      <a href="contact.html" data-en="Contact" data-es="Contacto">Contact</a>
+      <a href="refunds.html" data-en="Refunds" data-es="Reembolsos">Refunds</a>
+      <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+      <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+      <a href="accessibility.html" data-en="Accessibility" data-es="Accesibilidad">Accessibility</a>
+      <a href="compliance.html" data-en="Compliance" data-es="Cumplimiento">Compliance</a>
+    </nav>
+  </div>
+</footer>
 
 <script>
-  function showLang(lang) {
-    document.querySelectorAll('[data-lang]').forEach(s => {
-      s.classList.toggle('active', s.dataset.lang === lang);
-    });
-    document.getElementById('btnEn').classList.toggle('active', lang === 'en');
-    document.getElementById('btnEs').classList.toggle('active', lang === 'es');
+(function () {
+  var lang = 'en';
+  try { lang = localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) {}
+  var btn = document.getElementById('langBtn');
+  function apply() {
     document.documentElement.lang = lang;
-    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    document.querySelectorAll('[data-en]').forEach(function (el) {
+      var v = el.getAttribute('data-' + lang); if (v != null) el.innerHTML = v;
+    });
+    document.querySelectorAll('[data-lang]').forEach(function (el) { el.hidden = el.getAttribute('data-lang') !== lang; });
+    btn.textContent = lang === 'es' ? 'English' : 'Español';
+    btn.lang = lang === 'es' ? 'en' : 'es';
   }
-  // Honor stored language preference if user has set one
-  try {
-    var saved = localStorage.getItem('apex_lang');
-    if (saved === 'es') showLang('es');
-  } catch (e) {}
+  btn.addEventListener('click', function () {
+    lang = lang === 'es' ? 'en' : 'es';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    apply();
+  });
+  apply();
+})();
 </script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

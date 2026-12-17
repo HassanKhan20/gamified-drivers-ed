@@ -73,10 +73,17 @@ def test_practice_requires_the_ptde_entitlement(unpaid_client):
     assert r.json()["detail"]["required_track"] == "teen"
 
 
-def test_practice_available_after_checkout(unpaid_client):
-    unpaid_client.post("/api/checkout", json={"sku": "ptde"})
-    r = unpaid_client.post("/api/practice/sessions", json=_payload())
+def test_practice_available_once_linked_to_an_active_enrollment(signed_up_client):
+    # signed_up_client = teen linked to the parent's signed + paid enrolment.
+    r = signed_up_client.post("/api/practice/sessions", json=_payload())
     assert r.status_code == 200, r.text
+
+
+def test_practice_closed_again_after_enrollment_cancelled(signed_up_client):
+    p, eid = signed_up_client.parent, signed_up_client.enrollment_id
+    assert p.post(f"/api/family/enrollments/{eid}/cancel", json={"confirm": "CANCEL"}).status_code == 200
+    r = signed_up_client.post("/api/practice/sessions", json=_payload())
+    assert r.status_code == 402, r.text
 
 
 # ---------- validation ----------

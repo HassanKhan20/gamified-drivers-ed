@@ -268,11 +268,11 @@ window.APEX_TOPBAR = function (title, subtitle) {
       </div>
       <div class="user-stats">
         <div class="stat-pill streak" title="${T('Daily streak', 'Racha diaria')}">
-          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 0.67c0 0 2.43 2.84 2.43 5.59 0 2.62-1.72 4.74-4.34 4.74-2.63 0-4.61-2.12-4.61-4.74l.04-.45c-2.55 3.04-4.04 6.67-4.04 10.45 0 4.97 4.03 9 9 9s9-4.03 9-9C21.02 8.65 17.5 4.07 13.5.67z"/></svg>
+          <span data-icon="fire" aria-hidden="true"></span>
           ${safeStreak}${T('-day streak', ' días de racha')}
         </div>
         <div class="stat-pill xp" title="${T('Total XP', 'XP total')}">
-          <svg viewBox="0 0 24 24" fill="currentColor"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span data-icon="high-voltage" aria-hidden="true"></span>
           ${safeXp} XP · ${T('Lvl', 'Nvl')} ${safeLevel}
         </div>
         <div class="profile-chip" title="${userName}">${initial}</div>

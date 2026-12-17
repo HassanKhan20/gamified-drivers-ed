@@ -7,3 +7,9 @@ All photos below are CC0 / public domain (no attribution required); listed for o
 - `study-laptop.jpg` — stocksnap, CC0: https://stocksnap.io/photo/laptop-apple-DT4AR42MPF
 - `keys.jpg` — stocksnap, CC0: https://stocksnap.io/photo/guy-man-F2QIF4C8DI
 - `drive-sim.jpg` — screenshot of Goodlane's own 3D drive simulator.
+
+# Icons
+- `icons/*.svg` — Microsoft Fluent Emoji, Flat style. MIT License, (c) Microsoft Corporation:
+  https://github.com/microsoft/fluentui-emoji
+- `scripts/icons.js` UI glyphs (arrows, chevrons, ticks) — Phosphor Icons, fill weight. MIT License:
+  https://github.com/phosphor-icons/core

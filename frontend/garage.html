@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   .garage-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-top: 24px; }
   @media (min-width: 720px) { .garage-grid { grid-template-columns: 1fr 1fr; } }
@@ -61,9 +61,11 @@
   .level-bar .lvl-num{ font-family: var(--font-display); font-weight: 800; font-size: 24px; color: var(--signal); letter-spacing: -0.02em; }
   .level-bar .lvl-meta { font-family: var(--font-body); font-size: 11px; color: var(--ink-500); letter-spacing: 0.10em; }
   .level-bar .next-unlock { font-size: 13px; color: var(--ink-300); margin-top: 2px; }
+  .lock-overlay .lock .gl-i { margin-right: 6px; }
   .lock-overlay .lock svg { width: 12px; height: 12px; vertical-align: -1px; margin-right: 6px; }
   .garage-error { margin-top: 14px; padding: 12px 16px; border-radius: 10px; background: var(--bg-2); border: 1px solid var(--danger); color: var(--danger); font-size: 14px; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="app-layout">
@@ -73,14 +75,14 @@
       <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
     </a>
     <div class="nav-section-label" data-en="Learn" data-es="Aprende">Learn</div>
-    <a class="nav-item" href="dashboard.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2h-4v-7H10v7H6a2 2 0 0 1-2-2V9z"/></svg><span data-i18n="nav.dashboard">Dashboard</span></a>
-    <a class="nav-item" href="roadmap.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l-6 6 6 6M9 5h6a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H9"/></svg><span data-i18n="nav.your_path">Your Path</span></a>
-    <a class="nav-item" href="shorts.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="6" y="2" width="12" height="20" rx="2.5"/><line x1="11" y1="6" x2="13" y2="6"/></svg><span data-i18n="nav.shorts">Shorts</span></a>
-    <a class="nav-item" href="drive.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="17" r="2"/><circle cx="18" cy="17" r="2"/><path d="M3 17V9l2-5h14l2 5v8h-3M16 17H8"/></svg><span data-i18n="nav.free_drive">Free Drive</span></a>
-    <a class="nav-item active" href="garage.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21V8l9-5 9 5v13"/><path d="M3 13h18"/><circle cx="8" cy="17" r="1"/><circle cx="16" cy="17" r="1"/></svg><span data-i18n="nav.garage">Garage</span></a>
+    <a class="nav-item" href="dashboard.html"><span data-icon="house" aria-hidden="true"></span><span data-i18n="nav.dashboard">Dashboard</span></a>
+    <a class="nav-item" href="roadmap.html"><span data-icon="world-map" aria-hidden="true"></span><span data-i18n="nav.your_path">Your Path</span></a>
+    <a class="nav-item" href="shorts.html"><span data-icon="mobile-phone" aria-hidden="true"></span><span data-i18n="nav.shorts">Shorts</span></a>
+    <a class="nav-item" href="drive.html"><span data-icon="automobile" aria-hidden="true"></span><span data-i18n="nav.free_drive">Free Drive</span></a>
+    <a class="nav-item active" href="garage.html"><span data-icon="racing-car" aria-hidden="true"></span><span data-i18n="nav.garage">Garage</span></a>
     <div class="nav-section-label" data-en="Trust" data-es="Confianza">Trust</div>
-    <a class="nav-item" href="compliance.html"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg><span data-i18n="nav.compliance">Compliance</span></a>
-    <button class="signout" onclick="signOut()"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg><span data-i18n="nav.signout">Sign out</span></button>
+    <a class="nav-item" href="compliance.html"><span data-icon="shield" aria-hidden="true"></span><span data-i18n="nav.compliance">Compliance</span></a>
+    <button class="signout" onclick="signOut()"><span data-icon="door" style="font-size:18px" aria-hidden="true"></span><span data-i18n="nav.signout">Sign out</span></button>
   </aside>
 
   <main class="main">
@@ -120,7 +122,7 @@
   document.documentElement.lang = LANG;
   document.querySelectorAll('[data-en]').forEach(el => { el.textContent = T(el.getAttribute('data-en'), el.getAttribute('data-es') || el.getAttribute('data-en')); });
   const esc = v => String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-  const LOCK_SVG = '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>';
+  const LOCK_SVG = '<span data-icon="locked" aria-hidden="true"></span>';
 
   let currentLevel = 1;
 
@@ -301,5 +303,6 @@
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

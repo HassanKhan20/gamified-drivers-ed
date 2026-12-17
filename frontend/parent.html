@@ -3,348 +3,431 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Parent Companion · BTW Logbook</title>
+<title data-en="Family · Goodlane" data-es="Familia · Goodlane">Family · Goodlane</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
-<style>
-  .kpi-grid { display: grid; grid-template-columns: 1fr; gap: 14px; margin-bottom: 24px; }
-  @media (min-width: 720px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
-  .kpi { padding: 22px; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; box-shadow: var(--shadow-sm); }
-  .kpi .lbl { font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.16em; color: var(--ink-700); text-transform: uppercase; }
-  .kpi .val{ font-family: var(--font-display); font-weight: 800; font-size: 32px; letter-spacing: -0.025em; color: var(--ink-50); margin-top: 6px; line-height: 1; }
-  .kpi .val .small { font-size: 16px; color: var(--ink-500); font-weight: 600; }
-  .kpi .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 8px; }
-  .kpi.signal .val { color: var(--signal-deep); }
-
-  .pbar { margin-top: 10px; height: 6px; background: var(--bg-3); border-radius: 999px; overflow: hidden; border: 1px solid var(--hairline); }
-  .pbar > div { height: 100%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 999px; transition: width 0.6s ease; }
-
-  .add-card { padding: 24px; background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; box-shadow: var(--shadow-sm); margin-bottom: 24px; }
-  .form-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
-  @media (max-width: 600px) { .form-grid { grid-template-columns: 1fr; } }
-  .form-grid label { display: block; font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-500); margin-bottom: 4px; }
-  .form-grid input, .form-grid select, .form-grid textarea { width: 100%; }
-  textarea { min-height: 70px; resize: vertical; }
-  .gps-status { font-family: var(--font-body); font-size: 11px; letter-spacing: 0.12em; padding: 8px 12px; border-radius: 8px; margin-top: 10px; display: inline-flex; align-items: center; gap: 8px; }
-  .gps-status.idle { background: var(--bg-3); color: var(--ink-500); border: 1px solid var(--hairline); }
-  .gps-status.ok   { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid rgba(46,125,91,0.3); }
-  .gps-status.err  { background: #fce8e8; color: var(--danger); border: 1px solid #f5c6c6; }
-
-  .drive-list { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; box-shadow: var(--shadow-sm); overflow: hidden; }
-  .drive-row {
-    display: grid; grid-template-columns: 110px 1fr 80px 90px 110px 90px 36px; gap: 12px; align-items: center;
-    padding: 14px 16px; border-bottom: 1px solid var(--hairline); font-size: 13.5px;
-  }
-  .drive-row:last-child { border-bottom: 0; }
-  .drive-row.head { background: var(--bg-3); font-family: var(--font-body); font-size: 10.5px; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink-700); }
-  .drive-row .verified { font-family: var(--font-body); font-size: 10.5px; padding: 3px 8px; border-radius: 5px; letter-spacing: 0.10em; }
-  .verified.yes { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid rgba(46,125,91,0.3); }
-  .verified.no  { background: var(--bg-3); color: var(--ink-700); border: 1px solid var(--hairline); }
-  .drive-row .del-btn { background: transparent; border: 0; color: var(--ink-700); cursor: pointer; padding: 4px; border-radius: 6px; }
-  .drive-row .del-btn:hover { color: var(--danger); background: #fce8e8; }
-  @media (max-width: 720px) {
-    .drive-row { grid-template-columns: 1fr 1fr; gap: 6px; }
-    .drive-row.head { display: none; }
-  }
-
-  .empty { text-align: center; padding: 48px 24px; color: var(--ink-500); }
-</style>
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<script src="scripts/icons.js"></script>
 </head>
 <body>
-<div class="app-layout">
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="dashboard.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main" id="nav">
+      <a href="parent.html" aria-current="page" data-en="Family" data-es="Familia">Family</a>
+      <a href="parent_learn.html" class="parent-only" hidden data-en="Parent track" data-es="Módulo para padres">Parent track</a>
+      <a href="dashboard.html" class="teen-only" hidden data-en="My course" data-es="Mi curso">My course</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
+  </div>
+</header>
 
-  <aside class="sidebar">
-    <a href="dashboard.html" class="sidebar-logo">
-      <img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" />
-    </a>
-    <div class="nav-section-label">Family</div>
-    <a class="nav-item" href="dashboard.html">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2h-4v-7H10v7H6a2 2 0 0 1-2-2V9z"/></svg>
-      <span data-i18n="nav.dashboard">Dashboard</span>
-    </a>
-    <a class="nav-item active" href="parent.html">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 17a2 2 0 1 0 0 4 2 2 0 0 0 0-4zm14 0a2 2 0 1 0 0 4 2 2 0 0 0 0-4z"/><path d="M3 17V9l2-5h14l2 5v8h-3M16 17H8"/></svg>
-      <span data-i18n="nav.btw_logbook">BTW Logbook</span>
-    </a>
-    <a class="nav-item" href="roadmap.html">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5l-6 6 6 6M9 5h6a4 4 0 0 1 4 4v8a4 4 0 0 1-4 4H9"/></svg>
-      <span data-i18n="nav.teen_path">Teen's path</span>
-    </a>
-    <a class="nav-item" href="dmv-test.html">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9H4a2 2 0 0 1-2-2V6a1 1 0 0 1 1-1h3M18 9h2a2 2 0 0 0 2-2V6a1 1 0 0 0-1-1h-3M6 9V3h12v6a6 6 0 0 1-12 0zM9 21h6M12 17v4"/></svg>
-      <span data-i18n="nav.dmv_sim">DPS Day Sim</span>
-    </a>
-    <div class="nav-section-label">Trust</div>
-    <a class="nav-item" href="compliance.html">
-      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-      <span data-i18n="nav.compliance">Compliance</span>
-    </a>
-    <button class="signout" onclick="signOut()">
-      <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4M16 17l5-5-5-5M21 12H9"/></svg>
-      <span data-i18n="nav.signout">Sign out</span>
-    </button>
-  </aside>
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Parent-taught · Texas" data-es="Impartido por los padres · Texas">Parent-taught · Texas</p>
+  <h1 class="fam-h1" id="h1" data-en="Family" data-es="Familia">Family</h1>
+  <p class="fam-ok" id="paidMsg" hidden data-en="Payment received. The course is open. Invite your teen below." data-es="Pago recibido. El curso está abierto. Invita a tu adolescente abajo."></p>
+  <div class="fam-field no-print" id="pickWrap" hidden style="max-width:360px;margin-bottom:16px;">
+    <label for="pick" data-en="Enrollment" data-es="Inscripción">Enrollment</label><select id="pick"></select>
+  </div>
 
-  <main class="main">
-    <div id="topbar"></div>
-
-    <div class="topbar" style="margin-bottom: 4px;">
-      <div>
-        <h1><span data-i18n="btw.title">Behind-the-wheel logbook</span></h1>
-        <p data-i18n="btw.subtitle">Parent-Taught requires 44 in-car hours: 7 hours of behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of supervised practice (at least 10 at night). This log tracks the 30 practice hours. Goodlane records GPS at the start and end of each drive and exports the log as a CSV.</p>
-      </div>
-      <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-        <a href="parent_learn.html" class="btn btn-primary"><span data-i18n="btw.parent_track">📘 Parent track →</span></a>
-        <button class="btn btn-secondary" onclick="downloadDE964()"><span data-i18n="btw.export">⬇ Export driving log (CSV)</span></button>
-      </div>
+  <!-- ENROLLMENT (parent) -->
+  <section class="fam-card parent-only" id="enrCard" hidden>
+    <h2 data-en="Enrollment" data-es="Inscripción">Enrollment</h2>
+    <dl class="fam-kv" id="enrKv"></dl>
+    <div class="fam-actions no-print" id="enrActions"></div>
+    <div id="inviteBox" hidden>
+      <h3 data-en="Invite code for your teen" data-es="Código de invitación para tu adolescente">Invite code</h3>
+      <p class="fam-sub" data-en="Single use, valid for 7 days. Your teen opens the link (or enters the code) on their own account; their date of birth must match the enrollment."
+         data-es="Un solo uso, válido 7 días. Tu adolescente abre el enlace (o escribe el código) en su propia cuenta; su fecha de nacimiento debe coincidir con la inscripción."></p>
+      <div class="fam-code" id="inviteCode"></div>
+      <p class="fam-sub" id="inviteLink"></p>
     </div>
+    <p class="fam-err" id="enrErr" role="alert"></p>
+    <div id="money"></div>
+  </section>
 
-    <a href="parent_learn.html" class="card card-hover" style="margin-bottom: 22px; display: flex; gap: 16px; align-items: center; padding: 18px 20px; background: linear-gradient(135deg, var(--lp-pine-900) 0%, var(--lp-pine-700) 100%); border-color: var(--lp-pine-700); color: var(--lp-on-dark); text-decoration: none; position: relative; overflow: hidden;">
-      <span style="position: absolute; top: 0; bottom: 0; left: 0; width: 6px; background: transparent; display: none;"></span>
-      <div style="width: 48px; height: 48px; border-radius: 10px; background: var(--lp-dark-card); color: var(--lp-glow-strong); display: flex; align-items: center; justify-content: center; flex-shrink: 0;">
-        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-      </div>
-      <div style="flex: 1; min-width: 0;">
-        <div style="font-family: var(--font-body); font-size: 10.5px; color: var(--lp-glow-strong); letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; margin-bottom: 4px;" data-i18n="btw.parent_track_eyebrow">PARENT TRACK · 8 TOPICS · ~50 MIN</div>
-        <h3 style="font-family: var(--font-body); font-size: 18px; font-weight: 800;  margin: 0 0 4px;" data-i18n="btw.parent_track_h">Everything you need to supervise.</h3>
-        <p style="margin: 0; color: rgba(250,246,236,0.72); font-size: 13.5px;" data-i18n="btw.parent_track_b">Quick visual cards. No quizzes. GDL rules · DPS road test · insurance · crash protocol.</p>
-      </div>
-      <div style="font-family: var(--font-body); font-size: 11px; color: var(--lp-glow-strong); letter-spacing: 0.16em; font-weight: 700;">OPEN →</div>
-    </a>
+  <!-- CERTIFICATES (RECORDS owns certificate.html) -->
+  <section class="fam-card parent-only no-print" id="certCard" hidden>
+    <h2 data-en="Certificates" data-es="Certificados">Certificates</h2>
+    <p class="fam-sub" data-en="Status of both halves of the DEE-964 (Module One / learner licence, and the licence half), and the instructor certification you sign. The licence half also needs the 30-hour practice log with every entry certified by you."
+       data-es="Estado de las dos partes del DEE-964 (Módulo Uno / licencia de aprendiz, y la parte de licencia) y la certificación del instructor que firmas. La parte de licencia también requiere la bitácora de práctica de 30 horas con cada entrada certificada por ti."></p>
+    <div class="fam-actions"><a class="btn btn-primary" id="certLink" href="/certificate.html" data-en="Open certificates →" data-es="Abrir certificados →">Open certificates →</a></div>
+  </section>
 
-    <div class="kpi-grid">
-      <div class="kpi signal">
-        <div class="lbl"><span data-i18n="btw.total_hours">Total hours</span></div>
-        <div class="val" id="kpiHours">0.0<span class="small"> / 30</span></div>
-        <div class="pbar"><div id="kpiHoursBar" style="width: 0%;"></div></div>
-        <div class="sub" id="kpiHoursLeft">30 hours remaining</div>
-      </div>
-      <div class="kpi">
-        <div class="lbl"><span data-i18n="btw.night_hours">Night hours</span></div>
-        <div class="val" id="kpiNight">0.0<span class="small"> / 10</span></div>
-        <div class="pbar"><div id="kpiNightBar" style="width: 0%;"></div></div>
-        <div class="sub" id="kpiNightLeft">10 night hours remaining</div>
-      </div>
-      <div class="kpi">
-        <div class="lbl"><span data-i18n="btw.drives_logged">Drives logged</span></div>
-        <div class="val" id="kpiDrives">0</div>
-        <div class="sub" id="kpiVerified">0 GPS-verified</div>
-      </div>
-      <div class="kpi">
-        <div class="lbl"><span data-i18n="btw.miles_driven">Miles driven</span></div>
-        <div class="val" id="kpiMiles">0</div>
-        <div class="sub">Across all logged drives</div>
-      </div>
-    </div>
+  <!-- TEEN PROGRESS (parent, read-only) -->
+  <section class="fam-card parent-only" id="progCard" hidden>
+    <h2 data-en="Your teen's classroom progress" data-es="Avance de clases de tu adolescente">Your teen's classroom progress</h2>
+    <p class="fam-sub" data-en="Read-only. Only time the server credited counts toward the 24-hour (1,440-minute) requirement."
+       data-es="Solo lectura. Solo cuenta el tiempo acreditado por el servidor para el requisito de 24 horas (1,440 minutos)."></p>
+    <div class="fam-kpis" id="progKpis"></div>
+  </section>
 
-    <div class="add-card">
-      <div style="display: flex; justify-content: space-between; align-items: center; gap: 16px; flex-wrap: wrap; margin-bottom: 12px;">
-        <h2 class="font-display" style="font-size: 18px; font-weight: 700; margin: 0;"><span data-i18n="btw.log_new">Log a new drive</span></h2>
-        <button class="btn btn-primary" id="captureGpsBtn" onclick="captureGPS()"><span data-i18n="btw.capture_gps">📍 Capture GPS now</span></button>
-      </div>
-      <div class="gps-status idle" id="gpsStatus">▸ GPS NOT CAPTURED — TAP "CAPTURE GPS" WHEN YOU START &amp; AGAIN WHEN YOU END</div>
-      <form id="driveForm" onsubmit="saveDrive(event)" style="margin-top: 14px;">
-        <div class="form-grid">
-          <div><label>Date</label><input type="date" id="f-date" required /></div>
-          <div><label>Duration (minutes)</label><input type="number" id="f-duration" min="1" max="600" required placeholder="45" /></div>
-          <div><label>Start time</label><input type="time" id="f-start" /></div>
-          <div><label>End time</label><input type="time" id="f-end" /></div>
-          <div><label>Miles driven</label><input type="number" id="f-miles" min="0" max="500" step="0.1" placeholder="12.5" /></div>
-          <div><label>Day or night?</label>
-            <select id="f-night">
-              <option value="0">Day</option>
-              <option value="1">Night</option>
-            </select>
-          </div>
-          <div><label>Weather</label>
-            <select id="f-weather">
-              <option>Clear</option><option>Cloudy</option><option>Rain</option>
-              <option>Heavy rain</option><option>Fog</option><option>Wind</option><option>Other</option>
-            </select>
-          </div>
-          <div><label>Road type</label>
-            <select id="f-road">
-              <option>Residential</option><option>Urban</option><option>Highway</option>
-              <option>Mixed</option><option>Parking lot</option>
-            </select>
-          </div>
-          <div><label>Parent / instructor name</label><input type="text" id="f-pname" placeholder="Diego Martinez" /></div>
-          <div><label>Parent / instructor TX license #</label><input type="text" id="f-plic" placeholder="12345678" /></div>
-          <div style="grid-column: 1 / -1;"><label>Notes</label><textarea id="f-notes" placeholder="Drove the loop down Lamar to Mopac. Practiced merging."></textarea></div>
+  <!-- TEEN: own enrollment -->
+  <section class="fam-card teen-only" id="teenCard" hidden>
+    <h2 data-en="Your enrollment" data-es="Tu inscripción">Your enrollment</h2>
+    <dl class="fam-kv" id="teenKv"></dl>
+    <div class="fam-actions"><a class="btn btn-secondary" id="teenContract" href="contract.html" data-en="View contract" data-es="Ver contrato">View contract</a></div>
+  </section>
+
+  <!-- DRIVING LOG -->
+  <section class="fam-card" id="logCard" hidden>
+    <h2 data-en="In-car driving log" data-es="Bitácora de manejo">In-car driving log</h2>
+    <p class="fam-sub" data-en="Texas parent-taught requires 44 in-car hours: 7 hours of behind-the-wheel instruction and 7 hours of in-car observation with you, plus 30 hours of supervised practice (at least 10 at night). Only 2 hours a day of instruction, and 2 of practice, count. You log and certify every entry; your teen can see the log but not change it. Corrections keep the earlier version; entries are voided, never deleted."
+       data-es="El curso impartido por los padres exige 44 horas en el carro: 7 horas de instrucción al volante y 7 de observación contigo, más 30 horas de práctica supervisada (al menos 10 de noche). Solo cuentan 2 horas al día de instrucción y 2 de práctica. Tú registras y certificas cada entrada; tu adolescente puede ver la bitácora pero no cambiarla. Las correcciones guardan la versión anterior; las entradas se anulan, nunca se borran."></p>
+    <div class="fam-kpis" id="logKpis"></div>
+
+    <form id="entryForm" class="no-print" hidden novalidate>
+      <h3 id="formTitle" data-en="Log a drive" data-es="Registrar una práctica">Log a drive</h3>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="e-cat" data-en="Type" data-es="Tipo">Type</label>
+          <select id="e-cat">
+            <option value="practice" data-en="Supervised practice (30 h)" data-es="Práctica supervisada (30 h)"></option>
+            <option value="instruction" data-en="Behind-the-wheel instruction (7 h)" data-es="Instrucción al volante (7 h)"></option>
+            <option value="observation" data-en="In-car observation (7 h)" data-es="Observación en el carro (7 h)"></option>
+          </select></div>
+        <div class="fam-field"><label for="e-date" data-en="Date" data-es="Fecha">Date</label><input id="e-date" type="date" required /></div>
+        <div class="fam-field"><label for="e-start" data-en="Start time" data-es="Hora de inicio">Start</label><input id="e-start" type="time" required /></div>
+        <div class="fam-field"><label for="e-end" data-en="End time" data-es="Hora de fin">End</label><input id="e-end" type="time" required /></div>
+        <label class="fam-check full"><input type="checkbox" id="e-night" />
+          <span data-en="At night (counts toward the 10 night hours of practice)" data-es="De noche (cuenta para las 10 horas de práctica nocturna)"></span></label>
+        <div class="full">
+          <span class="fam-label" data-en="Skills practiced (DES150N sessions)" data-es="Destrezas practicadas (sesiones del DES150N)">Skills</span>
+          <div class="fam-skills" id="skills"></div>
         </div>
-        <div style="margin-top: 16px; display: flex; gap: 10px; align-items: center;">
-          <button type="submit" class="btn btn-primary"><span data-i18n="btw.save_drive">Save drive</span></button>
-          <span style="font-size: 12.5px; color: var(--ink-500);">Saved drives are added to your driving log export.</span>
+        <div class="fam-field full"><label for="e-notes" data-en="Notes (optional)" data-es="Notas (opcional)">Notes</label><textarea id="e-notes" maxlength="500" rows="2"></textarea></div>
+        <div class="full" id="supBox">
+          <div class="fam-grid">
+            <div class="fam-field"><label for="e-sup" data-en="Supervising adult" data-es="Adulto que supervisa">Supervising adult</label><input id="e-sup" maxlength="80" /></div>
+            <div class="fam-field"><label for="e-supdl" data-en="Their driver licence #" data-es="N.º de licencia del adulto">DL #</label><input id="e-supdl" maxlength="20" /></div>
+          </div>
+          <label class="fam-check"><input type="checkbox" id="e-sup21" />
+            <span data-en="The supervising adult is at least 21 years old." data-es="El adulto que supervisa tiene al menos 21 años."></span></label>
+          <label class="fam-check"><input type="checkbox" id="e-sup1y" />
+            <span data-en="The supervising adult has held a valid driver licence for at least one year." data-es="El adulto que supervisa tiene licencia de conducir válida desde hace al menos un año."></span></label>
         </div>
-      </form>
-    </div>
-
-    <div class="drive-list" id="driveList">
-      <div class="drive-row head">
-        <div>Date</div><div>Duration</div><div>Miles</div><div>Day/Night</div><div>Weather</div><div>GPS</div><div></div>
+        <div class="fam-field full" id="reasonBox" hidden><label for="e-reason" data-en="Reason for the correction" data-es="Motivo de la corrección">Reason</label><input id="e-reason" maxlength="300" /></div>
       </div>
-      <div class="empty">No drives logged yet. Add your first one above.</div>
-    </div>
-  </main>
-</div>
+      <div class="fam-actions">
+        <button class="btn btn-primary" type="submit" id="saveBtn" data-en="Save entry" data-es="Guardar entrada">Save entry</button>
+        <button class="btn btn-secondary" type="button" id="cancelEdit" hidden data-en="Cancel correction" data-es="Cancelar corrección">Cancel</button>
+      </div>
+      <p class="fam-err" id="formErr" role="alert"></p>
+    </form>
 
-<script src="scripts/api.js"></script>
-<script src="scripts/app.js"></script>
+    <h3 data-en="Entries" data-es="Entradas">Entries</h3>
+    <div class="fam-table-wrap"><table class="fam-table" id="logTable"></table></div>
+
+    <div id="certifyBox" class="no-print" hidden>
+      <h3 data-en="Certify the log" data-es="Certificar la bitácora">Certify the log</h3>
+      <p class="fam-sub" data-en="I certify and endorse that the entries I am certifying are true and correct." data-es="Certifico y avalo que las entradas que certifico son verdaderas y correctas."></p>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="c-name" data-en="Type your full legal name" data-es="Escribe tu nombre legal completo">Name</label><input id="c-name" maxlength="130" /></div>
+      </div>
+      <label class="fam-check"><input type="checkbox" id="c-consent" /><span data-en="I agree to sign electronically." data-es="Acepto firmar electrónicamente."></span></label>
+      <div class="fam-actions"><button class="btn btn-primary" type="button" id="certifyBtn"></button></div>
+      <p class="fam-err" id="certErr" role="alert"></p>
+    </div>
+
+    <div class="fam-actions no-print">
+      <a class="btn btn-secondary" id="expPractice" data-en="Download 30-hour practice log (DES150N format, CSV)" data-es="Descargar bitácora de práctica de 30 horas (formato DES150N, CSV)">Practice log</a>
+      <a class="btn btn-secondary" id="expFull" data-en="Download full in-car log (CSV)" data-es="Descargar bitácora completa (CSV)">Full log</a>
+      <button class="btn btn-secondary" type="button" id="printLog" data-en="Print" data-es="Imprimir">Print</button>
+    </div>
+    <div id="legacy"></div>
+  </section>
+</main>
+
+<dialog class="fam-dialog" id="cancelDlg">
+  <h2 data-en="Cancel enrollment?" data-es="¿Cancelar la inscripción?">Cancel enrollment?</h2>
+  <p class="fam-sub" id="cancelQuote"></p>
+  <p class="fam-sub" data-en="Cancelling ends course access for your teen. Refunds go to the original payment method within 30 days." data-es="Al cancelar termina el acceso de tu adolescente al curso. Los reembolsos se hacen al método de pago original dentro de 30 días."></p>
+  <div class="fam-field"><label for="cancelReason" data-en="Reason (optional)" data-es="Motivo (opcional)">Reason</label><input id="cancelReason" maxlength="500" /></div>
+  <div class="fam-actions">
+    <button class="btn btn-secondary" type="button" id="cancelNo" data-en="Keep enrollment" data-es="Mantener inscripción">Keep</button>
+    <button class="btn btn-primary" type="button" id="cancelYes" data-en="Cancel enrollment" data-es="Cancelar inscripción">Cancel enrollment</button>
+  </div>
+  <p class="fam-err" id="cancelErr" role="alert"></p>
+</dialog>
+
+<dialog class="fam-dialog" id="voidDlg">
+  <h2 data-en="Void this entry?" data-es="¿Anular esta entrada?">Void this entry?</h2>
+  <p class="fam-sub" data-en="The entry stays in the record, marked void, and stops counting toward the hours." data-es="La entrada queda en el registro, marcada como anulada, y deja de contar para las horas."></p>
+  <div class="fam-field"><label for="voidReason" data-en="Reason" data-es="Motivo">Reason</label><input id="voidReason" maxlength="300" /></div>
+  <div class="fam-actions">
+    <button class="btn btn-secondary" type="button" id="voidNo" data-en="Keep" data-es="Mantener">Keep</button>
+    <button class="btn btn-primary" type="button" id="voidYes" data-en="Void entry" data-es="Anular entrada">Void</button>
+  </div>
+  <p class="fam-err" id="voidErr" role="alert"></p>
+</dialog>
+
+<dialog class="fam-dialog" id="revDlg">
+  <h2 data-en="History" data-es="Historial">History</h2>
+  <div id="revBody"></div>
+  <div class="fam-actions"><button class="btn btn-secondary" type="button" id="revClose" data-en="Close" data-es="Cerrar">Close</button></div>
+</dialog>
+
+<script src="scripts/family.js?v=20261216"></script>
 <script>
-  let pendingGPSStart = null, pendingGPSEnd = null;
+(function () {
+  var T = GLF.T, api = GLF.api, esc = GLF.esc, $ = function (id) { return document.getElementById(id); };
+  var S = { me: null, fam: null, enr: null, log: null, skills: [], editing: null, voiding: null };
+  var CAT = { instruction: ['Instruction', 'Instrucción'], observation: ['Observation', 'Observación'], practice: ['Practice', 'Práctica'] };
 
-  (async () => {
-    try { if (window.APEX_API) await APEX.refresh(); } catch (e) {}
-    init();
-  })();
-
-  function init() {
-    const s = APEX.guard(); if (!s) return;
-    document.getElementById('topbar').innerHTML = APEX_TOPBAR(
-      'Parent companion · ' + (s.user || ''),
-      'Track every supervised drive · GPS-verified · driving log export'
-    );
-    document.getElementById('f-date').value = new Date().toISOString().slice(0, 10);
-    refresh();
+  function show(sel, on) { document.querySelectorAll(sel).forEach(function (el) { el.hidden = !on; }); }
+  function kv(rows) { return rows.filter(function (r) { return r[1]; }).map(function (r) {
+    return '<dt>' + esc(r[0]) + '</dt><dd>' + r[1] + '</dd>'; }).join(''); }
+  function kpi(label, val, req, extra) {
+    var pct = req ? Math.min(100, (val / req) * 100) : 0;
+    return '<div class="fam-kpi"><div class="lbl">' + esc(label) + '</div><div class="val">' + GLF.hours(val) +
+      (req ? '<small> / ' + GLF.hours(req) + ' h</small>' : '') + '</div>' +
+      (req ? '<div class="fam-bar"><div style="width:' + pct.toFixed(0) + '%"></div></div>' : '') +
+      (extra ? '<p class="fam-sub" style="margin:8px 0 0;">' + esc(extra) + '</p>' : '') + '</div>';
   }
 
-  function captureGPS() {
-    const btn = document.getElementById('captureGpsBtn');
-    const status = document.getElementById('gpsStatus');
-    if (!navigator.geolocation) {
-      status.className = 'gps-status err';
-      status.textContent = '✕ GEOLOCATION NOT SUPPORTED IN THIS BROWSER';
-      return;
+  // ---------- enrollment (parent) ----------
+  function renderEnrollment() {
+    var e = S.enr;
+    var name = [e.student_legal_first, e.student_legal_middle, e.student_legal_last, e.student_suffix].filter(Boolean).join(' ');
+    var chip = '<span class="fam-chip ' + (e.status === 'active' ? 'ok' : (e.status === 'failed' ? 'bad' : '')) + '">' + esc(GLF.statusLabel(e.status)) + '</span>';
+    $('enrKv').innerHTML = kv([
+      [T('Student', 'Estudiante'), esc(name)],
+      [T('Status', 'Estado'), chip],
+      [T('Teen account', 'Cuenta del adolescente'), e.teen ? esc(e.teen.name || e.teen.email || T('Linked', 'Vinculada')) : esc(T('Not linked yet', 'Aún sin vincular'))],
+      [T('Course started', 'Inicio del curso'), esc(GLF.mdy(e.start_date))],
+      [T('Complete everything by', 'Completar todo antes del'), esc(GLF.mdy(e.end_date))],
+      [T('Contract', 'Contrato'), e.signed_at ? '<a href="contract.html?id=' + e.id + '">' + esc(T('View / print signed copy', 'Ver / imprimir copia firmada')) + '</a>' : ''],
+    ]);
+    var a = [];
+    if (e.status === 'draft') a.push('<a class="btn btn-primary" href="enroll.html?id=' + e.id + '">' + esc(T('Continue enrollment →', 'Continuar inscripción →')) + '</a>');
+    if (e.status === 'signed') a.push('<a class="btn btn-primary" href="checkout.html?enrollment=' + e.id + '">' + esc(T('Pay to open the course →', 'Pagar para abrir el curso →')) + '</a>');
+    if ((e.status === 'signed' || e.status === 'active') && !e.teen_user_id) a.push('<button class="btn btn-primary" type="button" data-act="invite">' + esc(T('Create invite code', 'Crear código de invitación')) + '</button>');
+    if (e.can_extend) a.push('<button class="btn btn-secondary" type="button" data-act="extend">' + esc(T('Request 1-year extension', 'Pedir prórroga de 1 año')) + '</button>');
+    if (['draft', 'signed', 'active', 'failed'].indexOf(e.status) !== -1) a.push('<button class="btn btn-secondary" type="button" data-act="cancel">' + esc(T('Cancel enrollment', 'Cancelar inscripción')) + '</button>');
+    $('enrActions').innerHTML = a.join('');
+    $('inviteBox').hidden = true;
+
+    var m = '';
+    if ((e.payments || []).length) {
+      m += '<h3>' + esc(T('Payments', 'Pagos')) + '</h3><table class="fam-table"><tr><th>' + esc(T('Date', 'Fecha')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Reference', 'Referencia')) + '</th></tr>' +
+        e.payments.map(function (p) { return '<tr><td>' + esc(GLF.mdy(p.created_at)) + '</td><td>' + esc(GLF.money(p.amount_cents)) + '</td><td>' + esc(p.status) + '</td><td>' + esc(p.provider_ref || '') + '</td></tr>'; }).join('') + '</table>';
     }
-    btn.disabled = true; btn.textContent = '📍 Capturing…';
-    navigator.geolocation.getCurrentPosition(
-      (pos) => {
-        const { latitude, longitude } = pos.coords;
-        if (!pendingGPSStart) {
-          pendingGPSStart = { lat: latitude, lng: longitude };
-          status.className = 'gps-status ok';
-          status.textContent = `▸ START CAPTURED · ${latitude.toFixed(4)}, ${longitude.toFixed(4)} — DRIVE, THEN CAPTURE END`;
-          btn.disabled = false; btn.textContent = '📍 Capture GPS end';
-        } else {
-          pendingGPSEnd = { lat: latitude, lng: longitude };
-          status.className = 'gps-status ok';
-          status.textContent = `▸ END CAPTURED — DRIVE GPS-VERIFIED. SAVE DRIVE BELOW.`;
-          btn.disabled = false; btn.textContent = '📍 GPS captured ✓';
-        }
-      },
-      (err) => {
-        btn.disabled = false; btn.textContent = '<span data-i18n="btw.capture_gps">📍 Capture GPS now</span>';
-        status.className = 'gps-status err';
-        status.textContent = '✕ ' + (err.message || 'Geolocation denied').toUpperCase();
-      },
-      { enableHighAccuracy: true, timeout: 10000 }
-    );
+    if ((e.refunds || []).length) {
+      var BASIS = { three_business_day: ['3-business-day cancellation', 'Cancelación en 3 días hábiles'], fourteen_day: ['Within 14 days', 'Dentro de 14 días'],
+        pro_rata: ['Classroom time not completed', 'Tiempo de clase no completado'], course_completed: ['Course completed', 'Curso terminado'], nothing_paid: ['Nothing paid', 'Nada pagado'] };
+      var RST = { pending: ['Pending', 'Pendiente'], paid: ['Paid', 'Pagado'], not_due: ['No refund due', 'Sin reembolso'] };
+      m += '<h3>' + esc(T('Refunds', 'Reembolsos')) + '</h3><table class="fam-table"><tr><th>' + esc(T('Requested', 'Solicitado')) + '</th><th>' + esc(T('Basis', 'Base')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Due by', 'Fecha límite')) + '</th></tr>' +
+        e.refunds.map(function (r) { var b = BASIS[r.basis] || [r.basis, r.basis], s = RST[r.status] || [r.status, r.status];
+          return '<tr><td>' + esc(GLF.mdy(r.requested_at)) + '</td><td>' + esc(T(b[0], b[1])) + '</td><td>' + esc(GLF.money(r.refund_cents)) + '</td><td>' + esc(T(s[0], s[1])) + (r.paid_at ? ' · ' + esc(GLF.mdy(r.paid_at)) : '') + '</td><td>' + esc(GLF.mdy(r.due_by)) + '</td></tr>'; }).join('') + '</table>';
+    }
+    $('money').innerHTML = m;
+    show('#enrCard', true);
+
+    show('#certCard', ['active', 'completed'].indexOf(e.status) !== -1 && !!e.teen_user_id);
+    var t = e.teen;
+    if (t) {
+      var k = kpi(T('Credited classroom time', 'Tiempo de clase acreditado'), t.credited_minutes, t.required_minutes) +
+        '<div class="fam-kpi"><div class="lbl">' + esc(T('Chapters complete', 'Capítulos completos')) + '</div><div class="val">' + t.chapters_completed + '<small> / ' + t.chapters_total + '</small></div></div>';
+      if (typeof t.modules_passed === 'number') k += '<div class="fam-kpi"><div class="lbl">' + esc(T('Module tests passed', 'Exámenes de módulo aprobados')) + '</div><div class="val">' + t.modules_passed + '<small> / 12</small></div></div>';
+      if (t.final_exam) k += '<div class="fam-kpi"><div class="lbl">' + esc(T('Final exam', 'Examen final')) + '</div><div class="val">' + esc(t.final_exam.passed ? T('Passed', 'Aprobado') : T('Not yet', 'Aún no')) + '</div></div>';
+      $('progKpis').innerHTML = k;
+      show('#progCard', true);
+    } else show('#progCard', false);
   }
 
-  async function saveDrive(e) {
-    e.preventDefault();
-    const payload = {
-      date: document.getElementById('f-date').value,
-      start_time: document.getElementById('f-start').value || null,
-      end_time: document.getElementById('f-end').value || null,
-      duration_min: parseInt(document.getElementById('f-duration').value, 10),
-      miles: parseFloat(document.getElementById('f-miles').value || 0),
-      is_night: document.getElementById('f-night').value === '1',
-      weather: document.getElementById('f-weather').value,
-      road_type: document.getElementById('f-road').value,
-      gps_start_lat: pendingGPSStart && pendingGPSStart.lat,
-      gps_start_lng: pendingGPSStart && pendingGPSStart.lng,
-      gps_end_lat: pendingGPSEnd && pendingGPSEnd.lat,
-      gps_end_lng: pendingGPSEnd && pendingGPSEnd.lng,
-      parent_name: document.getElementById('f-pname').value || null,
-      parent_license: document.getElementById('f-plic').value || null,
-      notes: document.getElementById('f-notes').value || null,
+  $('enrActions').addEventListener('click', async function (ev) {
+    var b = ev.target.closest('button[data-act]'); if (!b) return;
+    var act = b.getAttribute('data-act'); $('enrErr').textContent = '';
+    try {
+      if (act === 'invite') {
+        var r = await api('POST', '/api/family/enrollments/' + S.enr.id + '/invite');
+        $('inviteCode').textContent = r.code;
+        var link = location.origin + '/join.html?code=' + encodeURIComponent(r.code);
+        $('inviteLink').innerHTML = esc(T('Link: ', 'Enlace: ')) + '<a href="' + esc(link) + '">' + esc(link) + '</a> · ' + esc(T('Expires ', 'Vence ')) + esc(GLF.mdy(r.expires_at));
+        $('inviteBox').hidden = false;
+      } else if (act === 'extend') {
+        await api('POST', '/api/family/enrollments/' + S.enr.id + '/extend'); await load();
+      } else if (act === 'cancel') {
+        $('cancelErr').textContent = '';
+        var q = null; try { q = await api('GET', '/api/family/enrollments/' + S.enr.id + '/refund-quote'); } catch (x) {}
+        $('cancelQuote').textContent = q ? T('If you cancel today, your refund is ', 'Si cancelas hoy, tu reembolso es de ') + GLF.money(q.refund_cents) +
+          T(' of ', ' de ') + GLF.money(q.amount_paid_cents) + T(' paid.', ' pagados.') : '';
+        $('cancelDlg').showModal();
+      }
+    } catch (e) { $('enrErr').textContent = GLF.errMsg(e); }
+  });
+  $('cancelNo').addEventListener('click', function () { $('cancelDlg').close(); });
+  $('cancelYes').addEventListener('click', async function () {
+    try {
+      await api('POST', '/api/family/enrollments/' + S.enr.id + '/cancel', { confirm: 'CANCEL', reason: $('cancelReason').value || null });
+      $('cancelDlg').close(); await load();
+    } catch (e) { $('cancelErr').textContent = GLF.errMsg(e); }
+  });
+
+  // ---------- driving log ----------
+  function renderLog() {
+    var L = S.log, t = L.totals;
+    $('logKpis').innerHTML =
+      kpi(T('BTW instruction', 'Instrucción al volante'), t.instruction.credited_min, t.instruction.required_min) +
+      kpi(T('Observation', 'Observación'), t.observation.credited_min, t.observation.required_min) +
+      kpi(T('Practice', 'Práctica'), t.practice.credited_min, t.practice.required_min,
+          t.practice.logged_min > t.practice.credited_min ? T('Logged ', 'Registradas ') + GLF.hours(t.practice.logged_min) + T(' h; 2 h/day count', ' h; cuentan 2 h/día') : '') +
+      kpi(T('Night practice', 'Práctica nocturna'), t.practice.night_credited_min, t.practice.night_required_min);
+    var l = GLF.lang();
+    var head = '<tr><th>' + esc(T('Date', 'Fecha')) + '</th><th>' + esc(T('Type', 'Tipo')) + '</th><th>' + esc(T('Time', 'Hora')) + '</th><th>' + esc(T('Minutes', 'Minutos')) + '</th><th>' + esc(T('Supervisor', 'Supervisor')) + '</th><th>' + esc(T('Certified', 'Certificada')) + '</th><th></th></tr>';
+    var rows = L.entries.map(function (e) {
+      var voided = e.status === 'voided';
+      var skills = (e.skills || []).map(function (k) { var s = S.skills.find(function (x) { return x.key === k; }); return s ? (l === 'es' ? s.es : s.en) : k; }).join('; ');
+      var acts = '<button class="btn btn-secondary btn-small" type="button" data-rev="' + e.id + '">' + esc(T('History', 'Historial')) + '</button>';
+      if (L.can_edit && !voided) acts = '<button class="btn btn-secondary btn-small" type="button" data-edit="' + e.id + '">' + esc(T('Correct', 'Corregir')) + '</button> ' +
+        '<button class="btn btn-secondary btn-small" type="button" data-void="' + e.id + '">' + esc(T('Void', 'Anular')) + '</button> ' + acts;
+      return '<tr class="' + (voided ? 'voided' : '') + '"><td>' + esc(GLF.mdy(e.drive_date)) + '</td><td>' + esc(T(CAT[e.category][0], CAT[e.category][1])) + (e.is_night ? ' · ' + esc(T('night', 'noche')) : '') +
+        (skills ? '<br><small>' + esc(skills) + '</small>' : '') + (e.notes ? '<br><small>' + esc(e.notes) + '</small>' : '') + '</td>' +
+        '<td>' + esc((e.start_time || '') + '–' + (e.end_time || '')) + '</td><td>' + e.minutes + '</td><td>' + esc(e.supervisor_name || '') + '</td>' +
+        '<td class="keep">' + (voided ? esc(T('Void: ', 'Anulada: ')) + esc(e.void_reason || '') : (e.certified_at ? esc(GLF.mdy(e.certified_at)) : esc(T('No', 'No')))) + '</td><td class="keep no-print">' + acts + '</td></tr>';
+    }).join('');
+    $('logTable').innerHTML = head + (rows || '<tr><td colspan="7">' + esc(T('No entries yet.', 'Aún no hay entradas.')) + '</td></tr>');
+    var unc = L.entries.filter(function (e) { return e.status === 'active' && !e.certified_at; }).length;
+    $('certifyBox').hidden = !(L.can_edit && unc);
+    $('certifyBtn').textContent = T('Certify ' + unc + ' uncertified entr' + (unc === 1 ? 'y' : 'ies'), 'Certificar ' + unc + (unc === 1 ? ' entrada sin certificar' : ' entradas sin certificar'));
+    $('entryForm').hidden = !L.can_edit;
+    var q = '?enrollment_id=' + L.enrollment_id;
+    $('expPractice').href = '/api/drivelog/export/practice.csv' + q;
+    $('expFull').href = '/api/drivelog/export/full.csv' + q;
+    $('legacy').innerHTML = (L.legacy_entries || []).length ? '<p class="fam-sub">' + esc(T(L.legacy_entries.length + ' drives logged before enrollment are kept in your record but do not count toward this enrollment.',
+      L.legacy_entries.length + ' prácticas registradas antes de la inscripción se guardan en tu expediente pero no cuentan para esta inscripción.')) + '</p>' : '';
+    show('#logCard', true);
+    catChanged();
+  }
+
+  function catChanged() { $('supBox').hidden = $('e-cat').value !== 'practice'; }
+  $('e-cat').addEventListener('change', catChanged);
+
+  function resetForm() {
+    S.editing = null; $('entryForm').reset(); $('e-date').value = new Date().toISOString().slice(0, 10);
+    $('reasonBox').hidden = true; $('cancelEdit').hidden = true; $('formErr').textContent = '';
+    $('formTitle').textContent = T('Log a drive', 'Registrar una práctica');
+    if (S.fam && S.fam.profile) $('e-sup').value = S.fam.profile.legal_name;
+    catChanged();
+  }
+  $('cancelEdit').addEventListener('click', resetForm);
+
+  $('entryForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('formErr').textContent = '';
+    var body = {
+      category: $('e-cat').value, drive_date: $('e-date').value, start_time: $('e-start').value, end_time: $('e-end').value,
+      is_night: $('e-night').checked, notes: $('e-notes').value || null,
+      skills: Array.prototype.map.call(document.querySelectorAll('#skills input:checked'), function (c) { return c.value; }),
     };
+    if (body.category === 'practice') {
+      body.supervisor_name = $('e-sup').value; body.supervisor_dl_number = $('e-supdl').value || null;
+      body.supervisor_attest_21 = $('e-sup21').checked; body.supervisor_attest_licensed_1yr = $('e-sup1y').checked;
+    }
     try {
-      const r = await fetch('/api/btw_drives', {
-        method: 'POST', credentials: 'include',
-        headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify(payload)
-      });
-      if (!r.ok) throw new Error('save failed');
-      document.getElementById('driveForm').reset();
-      document.getElementById('f-date').value = new Date().toISOString().slice(0, 10);
-      pendingGPSStart = pendingGPSEnd = null;
-      const status = document.getElementById('gpsStatus');
-      status.className = 'gps-status idle';
-      status.textContent = '▸ GPS NOT CAPTURED — TAP "CAPTURE GPS" WHEN YOU START & AGAIN WHEN YOU END';
-      document.getElementById('captureGpsBtn').textContent = '<span data-i18n="btw.capture_gps">📍 Capture GPS now</span>';
-      await refresh();
-      window.scrollTo({ top: document.getElementById('driveList').offsetTop - 24, behavior: 'smooth' });
+      if (S.editing) { body.reason = $('e-reason').value; await api('PUT', '/api/drivelog/' + S.editing, body); }
+      else { body.enrollment_id = S.log.enrollment_id; await api('POST', '/api/drivelog', body); }
+      resetForm(); await loadLog();
     } catch (e) {
-      alert('Could not save the drive. Make sure you are signed in.');
+      $('formErr').textContent = (e.status === 422 && S.editing && !$('e-reason').value)
+        ? T('Give a reason for the correction.', 'Indica el motivo de la corrección.') : GLF.errMsg(e);
     }
-  }
-  window.saveDrive = saveDrive;
-  window.captureGPS = captureGPS;
+  });
 
-  async function refresh() {
-    let data = null;
-    try {
-      const r = await fetch('/api/btw_drives', { credentials: 'include' });
-      if (r.ok) data = await r.json();
-    } catch (e) {}
-    if (!data) return;
-    const totalH = data.total_hours, nightH = data.night_hours;
-    document.getElementById('kpiHours').innerHTML = totalH.toFixed(1) + '<span class="small"> / 30</span>';
-    document.getElementById('kpiHoursBar').style.width = Math.min(100, (totalH / 30) * 100) + '%';
-    document.getElementById('kpiHoursLeft').textContent = Math.max(0, (30 - totalH)).toFixed(1) + ' hours remaining';
-    document.getElementById('kpiNight').innerHTML = nightH.toFixed(1) + '<span class="small"> / 10</span>';
-    document.getElementById('kpiNightBar').style.width = Math.min(100, (nightH / 10) * 100) + '%';
-    document.getElementById('kpiNightLeft').textContent = Math.max(0, (10 - nightH)).toFixed(1) + ' night hours remaining';
-    document.getElementById('kpiDrives').textContent = data.drives.length;
-    document.getElementById('kpiVerified').textContent = data.verified_count + ' GPS-verified';
-    document.getElementById('kpiMiles').textContent = data.miles.toFixed(0);
-
-    const list = document.getElementById('driveList');
-    if (!data.drives.length) {
-      list.innerHTML = `
-        <div class="drive-row head"><div>Date</div><div>Duration</div><div>Miles</div><div>Day/Night</div><div>Weather</div><div>GPS</div><div></div></div>
-        <div class="empty">No drives logged yet. Add your first one above.</div>`;
-      return;
+  $('logTable').addEventListener('click', async function (ev) {
+    var b = ev.target.closest('button'); if (!b) return;
+    var id = +(b.getAttribute('data-edit') || b.getAttribute('data-void') || b.getAttribute('data-rev'));
+    var e = S.log.entries.find(function (x) { return x.id === id; });
+    if (b.hasAttribute('data-edit')) {
+      S.editing = id;
+      $('e-cat').value = e.category; $('e-date').value = e.drive_date; $('e-start').value = e.start_time || '';
+      $('e-end').value = e.end_time || ''; $('e-night').checked = e.is_night; $('e-notes').value = e.notes || '';
+      $('e-sup').value = e.supervisor_name || ''; $('e-supdl').value = e.supervisor_dl_number || '';
+      $('e-sup21').checked = e.supervisor_attest_21; $('e-sup1y').checked = e.supervisor_attest_licensed_1yr;
+      document.querySelectorAll('#skills input').forEach(function (c) { c.checked = (e.skills || []).indexOf(c.value) !== -1; });
+      $('reasonBox').hidden = false; $('cancelEdit').hidden = false;
+      $('formTitle').textContent = T('Correct entry', 'Corregir entrada');
+      catChanged(); $('entryForm').scrollIntoView({ behavior: 'smooth' });
+    } else if (b.hasAttribute('data-void')) {
+      S.voiding = id; $('voidReason').value = ''; $('voidErr').textContent = ''; $('voidDlg').showModal();
+    } else {
+      var r = await api('GET', '/api/drivelog/' + id + '/revisions');
+      var ACT = { create: ['Created', 'Creada'], edit: ['Corrected', 'Corregida'], void: ['Voided', 'Anulada'], certify: ['Certified', 'Certificada'] };
+      $('revBody').innerHTML = '<table class="fam-table"><tr><th>#</th><th>' + esc(T('Change', 'Cambio')) + '</th><th>' + esc(T('When (UTC)', 'Cuándo (UTC)')) + '</th><th>' + esc(T('Minutes', 'Minutos')) + '</th><th>' + esc(T('Reason', 'Motivo')) + '</th></tr>' +
+        r.revisions.map(function (v) { var a = ACT[v.action] || [v.action, v.action];
+          return '<tr><td>' + v.revision + '</td><td>' + esc(T(a[0], a[1])) + '</td><td>' + esc(v.changed_at.replace('T', ' ')) + '</td><td>' + v.snapshot.minutes + '</td><td>' + esc(v.reason || '') + '</td></tr>'; }).join('') + '</table>';
+      $('revDlg').showModal();
     }
-    list.innerHTML = `
-      <div class="drive-row head"><div>Date</div><div>Duration</div><div>Miles</div><div>Day/Night</div><div>Weather</div><div>GPS</div><div></div></div>
-      ${data.drives.map(d => `
-        <div class="drive-row">
-          <div>${escape(d.date)}</div>
-          <div>${(d.duration_min || 0)} min · <span style="color: var(--ink-500); font-size: 12px;">${((d.duration_min||0)/60).toFixed(1)} hr</span></div>
-          <div>${(d.miles || 0).toFixed(1)}</div>
-          <div>${d.is_night ? '🌙 Night' : '☀ Day'}</div>
-          <div>${escape(d.weather || '—')}</div>
-          <div><span class="verified ${d.gps_verified ? 'yes' : 'no'}">${d.gps_verified ? 'GPS ✓' : 'NO GPS'}</span></div>
-          <div><button class="del-btn" onclick="deleteDrive(${d.id})" title="Delete">✕</button></div>
-        </div>
-      `).join('')}
-    `;
+  });
+  $('revClose').addEventListener('click', function () { $('revDlg').close(); });
+  $('voidNo').addEventListener('click', function () { $('voidDlg').close(); });
+  $('voidYes').addEventListener('click', async function () {
+    try { await api('POST', '/api/drivelog/' + S.voiding + '/void', { reason: $('voidReason').value }); $('voidDlg').close(); await loadLog(); }
+    catch (e) { $('voidErr').textContent = e.status === 422 ? T('Give a reason (at least 3 characters).', 'Indica un motivo (al menos 3 caracteres).') : GLF.errMsg(e); }
+  });
+  $('certifyBtn').addEventListener('click', async function () {
+    $('certErr').textContent = '';
+    if (!$('c-consent').checked) { $('certErr').textContent = GLF.errMsg({ code: 'consent_required' }); return; }
+    try { await api('POST', '/api/drivelog/certify', { enrollment_id: S.log.enrollment_id, typed_name: $('c-name').value, consent: true }); await loadLog(); }
+    catch (e) { $('certErr').textContent = GLF.errMsg(e); }
+  });
+  $('printLog').addEventListener('click', function () { window.print(); });
+
+  async function loadLog() {
+    var q = S.enr ? '?enrollment_id=' + S.enr.id : '';
+    S.log = await api('GET', '/api/drivelog' + q);
+    if (S.log.enrollment_id) renderLog(); else show('#logCard', false);
   }
 
-  async function deleteDrive(id) {
-    if (!confirm('Delete this drive entry?')) return;
-    try {
-      await fetch('/api/btw_drives/' + id, { method: 'DELETE', credentials: 'include' });
-      await refresh();
-    } catch (e) {}
+  async function load() {
+    S.fam = await api('GET', '/api/family/me');
+    if (S.me.user.role === 'teen') {
+      if (!S.fam.linked) { location.href = 'join.html'; return; }
+      var te = S.fam.enrollment;
+      $('teenKv').innerHTML = kv([[T('Status', 'Estado'), esc(GLF.statusLabel(te.status))],
+        [T('Instructor', 'Instructor'), esc(te.instructor_name || '')],
+        [T('Course started', 'Inicio del curso'), esc(GLF.mdy(te.start_date))],
+        [T('Complete everything by', 'Completar todo antes del'), esc(GLF.mdy(te.end_date))]]);
+      $('teenContract').href = 'contract.html?id=' + te.id;
+      show('#teenCard', true);
+      await loadLog(); return;
+    }
+    var list = S.fam.enrollments || [];
+    if (!list.length) { location.href = 'enroll.html'; return; }
+    var keep = S.enr && list.find(function (e) { return e.id === S.enr.id; });
+    S.enr = keep || list.find(function (e) { return e.status === 'active'; }) || list[0];
+    $('pickWrap').hidden = list.length < 2;
+    $('pick').innerHTML = list.map(function (e) {
+      return '<option value="' + e.id + '"' + (e.id === S.enr.id ? ' selected' : '') + '>' + esc(e.student_legal_first + ' ' + e.student_legal_last + ' · ' + GLF.statusLabel(e.status)) + '</option>'; }).join('');
+    renderEnrollment();
+    if (['active', 'completed', 'cancelled', 'refunded', 'failed'].indexOf(S.enr.status) !== -1) await loadLog(); else show('#logCard', false);
   }
-  window.deleteDrive = deleteDrive;
+  $('pick').addEventListener('change', async function () {
+    S.enr = S.fam.enrollments.find(function (e) { return e.id === +$('pick').value; }); renderEnrollment();
+    if (S.enr.status !== 'draft' && S.enr.status !== 'signed') await loadLog(); else show('#logCard', false);
+  });
 
-  function downloadDE964() { location.href = '/api/btw_drives/export'; }
-  window.downloadDE964 = downloadDE964;
-
-  function escape(s) { return String(s || '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
-  async function signOut() { try { await APEX.logout(); } catch (e) {} location.href = 'index.html'; }
-  window.signOut = signOut;
+  async function init() {
+    GLF.applyLang();
+    try { S.me = await api('GET', '/api/me'); }
+    catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/parent.html'); return; }
+    var isTeen = S.me.user.role === 'teen';
+    show('.parent-only', false); show('.teen-only', false);
+    document.querySelectorAll('#nav .parent-only').forEach(function (a) { a.hidden = isTeen; });
+    document.querySelectorAll('#nav .teen-only').forEach(function (a) { a.hidden = !isTeen; });
+    $('h1').textContent = isTeen ? T('Driving log', 'Bitácora de manejo') : T('Family', 'Familia');
+    if (new URLSearchParams(location.search).get('paid')) $('paidMsg').hidden = false;
+    try { S.skills = (await api('GET', '/api/drivelog/skills')).skills; } catch (e) {}
+    var l = GLF.lang();
+    $('skills').innerHTML = S.skills.map(function (s) {
+      return '<label><input type="checkbox" value="' + esc(s.key) + '" />' + esc(l === 'es' ? s.es : s.en) + '</label>'; }).join('');
+    try { await load(); } catch (e) { $('enrErr').textContent = GLF.errMsg(e); show('#enrCard', true); }
+    resetForm();
+  }
+  init();
+})();
 </script>
-<script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
-<script type="module" src="scripts/compliance/bootstrap.js"></script>
-<script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("parent");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

@@ -1,0 +1,1527 @@
+{
+ "module": 1,
+ "title_en": "Fixture module 1",
+ "title_es": "Módulo de prueba 1",
+ "questions": [
+  {
+   "id": "FX01-001",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 1?",
+    "options": [
+     "M1 Q1 option A",
+     "M1 Q1 option B",
+     "M1 Q1 option C",
+     "M1 Q1 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 1 del módulo 1?",
+    "options": [
+     "M1 P1 opción A",
+     "M1 P1 opción B",
+     "M1 P1 opción C",
+     "M1 P1 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-1.",
+   "explanation_es": "Explicación de prueba 1-1.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-002",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 2?",
+    "options": [
+     "M1 Q2 option A",
+     "M1 Q2 option B",
+     "M1 Q2 option C",
+     "M1 Q2 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 2 del módulo 1?",
+    "options": [
+     "M1 P2 opción A",
+     "M1 P2 opción B",
+     "M1 P2 opción C",
+     "M1 P2 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-2.",
+   "explanation_es": "Explicación de prueba 1-2.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-003",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 3?",
+    "options": [
+     "M1 Q3 option A",
+     "M1 Q3 option B",
+     "M1 Q3 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 3 del módulo 1?",
+    "options": [
+     "M1 P3 opción A",
+     "M1 P3 opción B",
+     "M1 P3 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-3.",
+   "explanation_es": "Explicación de prueba 1-3.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-004",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 4?",
+    "options": [
+     "M1 Q4 option A",
+     "M1 Q4 option B",
+     "M1 Q4 option C",
+     "M1 Q4 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 4 del módulo 1?",
+    "options": [
+     "M1 P4 opción A",
+     "M1 P4 opción B",
+     "M1 P4 opción C",
+     "M1 P4 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-4.",
+   "explanation_es": "Explicación de prueba 1-4.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-005",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 5?",
+    "options": [
+     "M1 Q5 option A",
+     "M1 Q5 option B",
+     "M1 Q5 option C",
+     "M1 Q5 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 5 del módulo 1?",
+    "options": [
+     "M1 P5 opción A",
+     "M1 P5 opción B",
+     "M1 P5 opción C",
+     "M1 P5 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-5.",
+   "explanation_es": "Explicación de prueba 1-5.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-006",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 6?",
+    "options": [
+     "M1 Q6 option A",
+     "M1 Q6 option B",
+     "M1 Q6 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 6 del módulo 1?",
+    "options": [
+     "M1 P6 opción A",
+     "M1 P6 opción B",
+     "M1 P6 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-6.",
+   "explanation_es": "Explicación de prueba 1-6.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-007",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 7?",
+    "options": [
+     "M1 Q7 option A",
+     "M1 Q7 option B",
+     "M1 Q7 option C",
+     "M1 Q7 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 7 del módulo 1?",
+    "options": [
+     "M1 P7 opción A",
+     "M1 P7 opción B",
+     "M1 P7 opción C",
+     "M1 P7 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-7.",
+   "explanation_es": "Explicación de prueba 1-7.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-008",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 8?",
+    "options": [
+     "M1 Q8 option A",
+     "M1 Q8 option B",
+     "M1 Q8 option C",
+     "M1 Q8 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 8 del módulo 1?",
+    "options": [
+     "M1 P8 opción A",
+     "M1 P8 opción B",
+     "M1 P8 opción C",
+     "M1 P8 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-8.",
+   "explanation_es": "Explicación de prueba 1-8.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-009",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 9?",
+    "options": [
+     "M1 Q9 option A",
+     "M1 Q9 option B",
+     "M1 Q9 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 9 del módulo 1?",
+    "options": [
+     "M1 P9 opción A",
+     "M1 P9 opción B",
+     "M1 P9 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-9.",
+   "explanation_es": "Explicación de prueba 1-9.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-010",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 10?",
+    "options": [
+     "M1 Q10 option A",
+     "M1 Q10 option B",
+     "M1 Q10 option C",
+     "M1 Q10 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 10 del módulo 1?",
+    "options": [
+     "M1 P10 opción A",
+     "M1 P10 opción B",
+     "M1 P10 opción C",
+     "M1 P10 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-10.",
+   "explanation_es": "Explicación de prueba 1-10.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-011",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 11?",
+    "options": [
+     "M1 Q11 option A",
+     "M1 Q11 option B",
+     "M1 Q11 option C",
+     "M1 Q11 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 11 del módulo 1?",
+    "options": [
+     "M1 P11 opción A",
+     "M1 P11 opción B",
+     "M1 P11 opción C",
+     "M1 P11 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-11.",
+   "explanation_es": "Explicación de prueba 1-11.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-012",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 12?",
+    "options": [
+     "M1 Q12 option A",
+     "M1 Q12 option B",
+     "M1 Q12 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 12 del módulo 1?",
+    "options": [
+     "M1 P12 opción A",
+     "M1 P12 opción B",
+     "M1 P12 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-12.",
+   "explanation_es": "Explicación de prueba 1-12.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-013",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 13?",
+    "options": [
+     "M1 Q13 option A",
+     "M1 Q13 option B",
+     "M1 Q13 option C",
+     "M1 Q13 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 13 del módulo 1?",
+    "options": [
+     "M1 P13 opción A",
+     "M1 P13 opción B",
+     "M1 P13 opción C",
+     "M1 P13 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-13.",
+   "explanation_es": "Explicación de prueba 1-13.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-014",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 14?",
+    "options": [
+     "M1 Q14 option A",
+     "M1 Q14 option B",
+     "M1 Q14 option C",
+     "M1 Q14 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 14 del módulo 1?",
+    "options": [
+     "M1 P14 opción A",
+     "M1 P14 opción B",
+     "M1 P14 opción C",
+     "M1 P14 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-14.",
+   "explanation_es": "Explicación de prueba 1-14.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-015",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 15?",
+    "options": [
+     "M1 Q15 option A",
+     "M1 Q15 option B",
+     "M1 Q15 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 15 del módulo 1?",
+    "options": [
+     "M1 P15 opción A",
+     "M1 P15 opción B",
+     "M1 P15 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-15.",
+   "explanation_es": "Explicación de prueba 1-15.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-016",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 16?",
+    "options": [
+     "M1 Q16 option A",
+     "M1 Q16 option B",
+     "M1 Q16 option C",
+     "M1 Q16 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 16 del módulo 1?",
+    "options": [
+     "M1 P16 opción A",
+     "M1 P16 opción B",
+     "M1 P16 opción C",
+     "M1 P16 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-16.",
+   "explanation_es": "Explicación de prueba 1-16.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-017",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 17?",
+    "options": [
+     "M1 Q17 option A",
+     "M1 Q17 option B",
+     "M1 Q17 option C",
+     "M1 Q17 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 17 del módulo 1?",
+    "options": [
+     "M1 P17 opción A",
+     "M1 P17 opción B",
+     "M1 P17 opción C",
+     "M1 P17 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-17.",
+   "explanation_es": "Explicación de prueba 1-17.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-018",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 18?",
+    "options": [
+     "M1 Q18 option A",
+     "M1 Q18 option B",
+     "M1 Q18 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 18 del módulo 1?",
+    "options": [
+     "M1 P18 opción A",
+     "M1 P18 opción B",
+     "M1 P18 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-18.",
+   "explanation_es": "Explicación de prueba 1-18.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-019",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 19?",
+    "options": [
+     "M1 Q19 option A",
+     "M1 Q19 option B",
+     "M1 Q19 option C",
+     "M1 Q19 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 19 del módulo 1?",
+    "options": [
+     "M1 P19 opción A",
+     "M1 P19 opción B",
+     "M1 P19 opción C",
+     "M1 P19 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-19.",
+   "explanation_es": "Explicación de prueba 1-19.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-020",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 20?",
+    "options": [
+     "M1 Q20 option A",
+     "M1 Q20 option B",
+     "M1 Q20 option C",
+     "M1 Q20 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 20 del módulo 1?",
+    "options": [
+     "M1 P20 opción A",
+     "M1 P20 opción B",
+     "M1 P20 opción C",
+     "M1 P20 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-20.",
+   "explanation_es": "Explicación de prueba 1-20.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-021",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 21?",
+    "options": [
+     "M1 Q21 option A",
+     "M1 Q21 option B",
+     "M1 Q21 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 21 del módulo 1?",
+    "options": [
+     "M1 P21 opción A",
+     "M1 P21 opción B",
+     "M1 P21 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-21.",
+   "explanation_es": "Explicación de prueba 1-21.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-022",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 22?",
+    "options": [
+     "M1 Q22 option A",
+     "M1 Q22 option B",
+     "M1 Q22 option C",
+     "M1 Q22 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 22 del módulo 1?",
+    "options": [
+     "M1 P22 opción A",
+     "M1 P22 opción B",
+     "M1 P22 opción C",
+     "M1 P22 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-22.",
+   "explanation_es": "Explicación de prueba 1-22.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-023",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 23?",
+    "options": [
+     "M1 Q23 option A",
+     "M1 Q23 option B",
+     "M1 Q23 option C",
+     "M1 Q23 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 23 del módulo 1?",
+    "options": [
+     "M1 P23 opción A",
+     "M1 P23 opción B",
+     "M1 P23 opción C",
+     "M1 P23 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-23.",
+   "explanation_es": "Explicación de prueba 1-23.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-024",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 24?",
+    "options": [
+     "M1 Q24 option A",
+     "M1 Q24 option B",
+     "M1 Q24 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 24 del módulo 1?",
+    "options": [
+     "M1 P24 opción A",
+     "M1 P24 opción B",
+     "M1 P24 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-24.",
+   "explanation_es": "Explicación de prueba 1-24.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-025",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 25?",
+    "options": [
+     "M1 Q25 option A",
+     "M1 Q25 option B",
+     "M1 Q25 option C",
+     "M1 Q25 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 25 del módulo 1?",
+    "options": [
+     "M1 P25 opción A",
+     "M1 P25 opción B",
+     "M1 P25 opción C",
+     "M1 P25 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-25.",
+   "explanation_es": "Explicación de prueba 1-25.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-026",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 26?",
+    "options": [
+     "M1 Q26 option A",
+     "M1 Q26 option B",
+     "M1 Q26 option C",
+     "M1 Q26 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 26 del módulo 1?",
+    "options": [
+     "M1 P26 opción A",
+     "M1 P26 opción B",
+     "M1 P26 opción C",
+     "M1 P26 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-26.",
+   "explanation_es": "Explicación de prueba 1-26.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-027",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 27?",
+    "options": [
+     "M1 Q27 option A",
+     "M1 Q27 option B",
+     "M1 Q27 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 27 del módulo 1?",
+    "options": [
+     "M1 P27 opción A",
+     "M1 P27 opción B",
+     "M1 P27 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-27.",
+   "explanation_es": "Explicación de prueba 1-27.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-028",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 28?",
+    "options": [
+     "M1 Q28 option A",
+     "M1 Q28 option B",
+     "M1 Q28 option C",
+     "M1 Q28 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 28 del módulo 1?",
+    "options": [
+     "M1 P28 opción A",
+     "M1 P28 opción B",
+     "M1 P28 opción C",
+     "M1 P28 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-28.",
+   "explanation_es": "Explicación de prueba 1-28.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-029",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 29?",
+    "options": [
+     "M1 Q29 option A",
+     "M1 Q29 option B",
+     "M1 Q29 option C",
+     "M1 Q29 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 29 del módulo 1?",
+    "options": [
+     "M1 P29 opción A",
+     "M1 P29 opción B",
+     "M1 P29 opción C",
+     "M1 P29 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-29.",
+   "explanation_es": "Explicación de prueba 1-29.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-030",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 30?",
+    "options": [
+     "M1 Q30 option A",
+     "M1 Q30 option B",
+     "M1 Q30 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 30 del módulo 1?",
+    "options": [
+     "M1 P30 opción A",
+     "M1 P30 opción B",
+     "M1 P30 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-30.",
+   "explanation_es": "Explicación de prueba 1-30.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-031",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 31?",
+    "options": [
+     "M1 Q31 option A",
+     "M1 Q31 option B",
+     "M1 Q31 option C",
+     "M1 Q31 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 31 del módulo 1?",
+    "options": [
+     "M1 P31 opción A",
+     "M1 P31 opción B",
+     "M1 P31 opción C",
+     "M1 P31 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-31.",
+   "explanation_es": "Explicación de prueba 1-31.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-032",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 32?",
+    "options": [
+     "M1 Q32 option A",
+     "M1 Q32 option B",
+     "M1 Q32 option C",
+     "M1 Q32 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 32 del módulo 1?",
+    "options": [
+     "M1 P32 opción A",
+     "M1 P32 opción B",
+     "M1 P32 opción C",
+     "M1 P32 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-32.",
+   "explanation_es": "Explicación de prueba 1-32.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-033",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 33?",
+    "options": [
+     "M1 Q33 option A",
+     "M1 Q33 option B",
+     "M1 Q33 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 33 del módulo 1?",
+    "options": [
+     "M1 P33 opción A",
+     "M1 P33 opción B",
+     "M1 P33 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-33.",
+   "explanation_es": "Explicación de prueba 1-33.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-034",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 34?",
+    "options": [
+     "M1 Q34 option A",
+     "M1 Q34 option B",
+     "M1 Q34 option C",
+     "M1 Q34 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 34 del módulo 1?",
+    "options": [
+     "M1 P34 opción A",
+     "M1 P34 opción B",
+     "M1 P34 opción C",
+     "M1 P34 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-34.",
+   "explanation_es": "Explicación de prueba 1-34.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-035",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 35?",
+    "options": [
+     "M1 Q35 option A",
+     "M1 Q35 option B",
+     "M1 Q35 option C",
+     "M1 Q35 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 35 del módulo 1?",
+    "options": [
+     "M1 P35 opción A",
+     "M1 P35 opción B",
+     "M1 P35 opción C",
+     "M1 P35 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-35.",
+   "explanation_es": "Explicación de prueba 1-35.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-036",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 36?",
+    "options": [
+     "M1 Q36 option A",
+     "M1 Q36 option B",
+     "M1 Q36 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 36 del módulo 1?",
+    "options": [
+     "M1 P36 opción A",
+     "M1 P36 opción B",
+     "M1 P36 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-36.",
+   "explanation_es": "Explicación de prueba 1-36.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-037",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 37?",
+    "options": [
+     "M1 Q37 option A",
+     "M1 Q37 option B",
+     "M1 Q37 option C",
+     "M1 Q37 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 37 del módulo 1?",
+    "options": [
+     "M1 P37 opción A",
+     "M1 P37 opción B",
+     "M1 P37 opción C",
+     "M1 P37 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-37.",
+   "explanation_es": "Explicación de prueba 1-37.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-038",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 38?",
+    "options": [
+     "M1 Q38 option A",
+     "M1 Q38 option B",
+     "M1 Q38 option C",
+     "M1 Q38 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 38 del módulo 1?",
+    "options": [
+     "M1 P38 opción A",
+     "M1 P38 opción B",
+     "M1 P38 opción C",
+     "M1 P38 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-38.",
+   "explanation_es": "Explicación de prueba 1-38.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-039",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 39?",
+    "options": [
+     "M1 Q39 option A",
+     "M1 Q39 option B",
+     "M1 Q39 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 39 del módulo 1?",
+    "options": [
+     "M1 P39 opción A",
+     "M1 P39 opción B",
+     "M1 P39 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-39.",
+   "explanation_es": "Explicación de prueba 1-39.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-040",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 40?",
+    "options": [
+     "M1 Q40 option A",
+     "M1 Q40 option B",
+     "M1 Q40 option C",
+     "M1 Q40 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 40 del módulo 1?",
+    "options": [
+     "M1 P40 opción A",
+     "M1 P40 opción B",
+     "M1 P40 opción C",
+     "M1 P40 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-40.",
+   "explanation_es": "Explicación de prueba 1-40.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-041",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 41?",
+    "options": [
+     "M1 Q41 option A",
+     "M1 Q41 option B",
+     "M1 Q41 option C",
+     "M1 Q41 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 41 del módulo 1?",
+    "options": [
+     "M1 P41 opción A",
+     "M1 P41 opción B",
+     "M1 P41 opción C",
+     "M1 P41 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-41.",
+   "explanation_es": "Explicación de prueba 1-41.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-042",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 42?",
+    "options": [
+     "M1 Q42 option A",
+     "M1 Q42 option B",
+     "M1 Q42 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 42 del módulo 1?",
+    "options": [
+     "M1 P42 opción A",
+     "M1 P42 opción B",
+     "M1 P42 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-42.",
+   "explanation_es": "Explicación de prueba 1-42.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-043",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 43?",
+    "options": [
+     "M1 Q43 option A",
+     "M1 Q43 option B",
+     "M1 Q43 option C",
+     "M1 Q43 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 43 del módulo 1?",
+    "options": [
+     "M1 P43 opción A",
+     "M1 P43 opción B",
+     "M1 P43 opción C",
+     "M1 P43 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-43.",
+   "explanation_es": "Explicación de prueba 1-43.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-044",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 44?",
+    "options": [
+     "M1 Q44 option A",
+     "M1 Q44 option B",
+     "M1 Q44 option C",
+     "M1 Q44 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 44 del módulo 1?",
+    "options": [
+     "M1 P44 opción A",
+     "M1 P44 opción B",
+     "M1 P44 opción C",
+     "M1 P44 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-44.",
+   "explanation_es": "Explicación de prueba 1-44.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-045",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 45?",
+    "options": [
+     "M1 Q45 option A",
+     "M1 Q45 option B",
+     "M1 Q45 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 45 del módulo 1?",
+    "options": [
+     "M1 P45 opción A",
+     "M1 P45 opción B",
+     "M1 P45 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-45.",
+   "explanation_es": "Explicación de prueba 1-45.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-046",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 46?",
+    "options": [
+     "M1 Q46 option A",
+     "M1 Q46 option B",
+     "M1 Q46 option C",
+     "M1 Q46 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 46 del módulo 1?",
+    "options": [
+     "M1 P46 opción A",
+     "M1 P46 opción B",
+     "M1 P46 opción C",
+     "M1 P46 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-46.",
+   "explanation_es": "Explicación de prueba 1-46.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-047",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 47?",
+    "options": [
+     "M1 Q47 option A",
+     "M1 Q47 option B",
+     "M1 Q47 option C",
+     "M1 Q47 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 47 del módulo 1?",
+    "options": [
+     "M1 P47 opción A",
+     "M1 P47 opción B",
+     "M1 P47 opción C",
+     "M1 P47 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-47.",
+   "explanation_es": "Explicación de prueba 1-47.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-048",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 48?",
+    "options": [
+     "M1 Q48 option A",
+     "M1 Q48 option B",
+     "M1 Q48 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 48 del módulo 1?",
+    "options": [
+     "M1 P48 opción A",
+     "M1 P48 opción B",
+     "M1 P48 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-48.",
+   "explanation_es": "Explicación de prueba 1-48.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-049",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 49?",
+    "options": [
+     "M1 Q49 option A",
+     "M1 Q49 option B",
+     "M1 Q49 option C",
+     "M1 Q49 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 49 del módulo 1?",
+    "options": [
+     "M1 P49 opción A",
+     "M1 P49 opción B",
+     "M1 P49 opción C",
+     "M1 P49 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-49.",
+   "explanation_es": "Explicación de prueba 1-49.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-050",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 50?",
+    "options": [
+     "M1 Q50 option A",
+     "M1 Q50 option B",
+     "M1 Q50 option C",
+     "M1 Q50 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 50 del módulo 1?",
+    "options": [
+     "M1 P50 opción A",
+     "M1 P50 opción B",
+     "M1 P50 opción C",
+     "M1 P50 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-50.",
+   "explanation_es": "Explicación de prueba 1-50.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-051",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 51?",
+    "options": [
+     "M1 Q51 option A",
+     "M1 Q51 option B",
+     "M1 Q51 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 51 del módulo 1?",
+    "options": [
+     "M1 P51 opción A",
+     "M1 P51 opción B",
+     "M1 P51 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-51.",
+   "explanation_es": "Explicación de prueba 1-51.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-052",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 52?",
+    "options": [
+     "M1 Q52 option A",
+     "M1 Q52 option B",
+     "M1 Q52 option C",
+     "M1 Q52 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 52 del módulo 1?",
+    "options": [
+     "M1 P52 opción A",
+     "M1 P52 opción B",
+     "M1 P52 opción C",
+     "M1 P52 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-52.",
+   "explanation_es": "Explicación de prueba 1-52.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-053",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 53?",
+    "options": [
+     "M1 Q53 option A",
+     "M1 Q53 option B",
+     "M1 Q53 option C",
+     "M1 Q53 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 53 del módulo 1?",
+    "options": [
+     "M1 P53 opción A",
+     "M1 P53 opción B",
+     "M1 P53 opción C",
+     "M1 P53 opción D"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture explanation 1-53.",
+   "explanation_es": "Explicación de prueba 1-53.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-054",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 54?",
+    "options": [
+     "M1 Q54 option A",
+     "M1 Q54 option B",
+     "M1 Q54 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 54 del módulo 1?",
+    "options": [
+     "M1 P54 opción A",
+     "M1 P54 opción B",
+     "M1 P54 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-54.",
+   "explanation_es": "Explicación de prueba 1-54.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-055",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 55?",
+    "options": [
+     "M1 Q55 option A",
+     "M1 Q55 option B",
+     "M1 Q55 option C",
+     "M1 Q55 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 55 del módulo 1?",
+    "options": [
+     "M1 P55 opción A",
+     "M1 P55 opción B",
+     "M1 P55 opción C",
+     "M1 P55 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-55.",
+   "explanation_es": "Explicación de prueba 1-55.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-056",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 56?",
+    "options": [
+     "M1 Q56 option A",
+     "M1 Q56 option B",
+     "M1 Q56 option C",
+     "M1 Q56 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 56 del módulo 1?",
+    "options": [
+     "M1 P56 opción A",
+     "M1 P56 opción B",
+     "M1 P56 opción C",
+     "M1 P56 opción D"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-56.",
+   "explanation_es": "Explicación de prueba 1-56.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-057",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 57?",
+    "options": [
+     "M1 Q57 option A",
+     "M1 Q57 option B",
+     "M1 Q57 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 57 del módulo 1?",
+    "options": [
+     "M1 P57 opción A",
+     "M1 P57 opción B",
+     "M1 P57 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-57.",
+   "explanation_es": "Explicación de prueba 1-57.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-058",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 58?",
+    "options": [
+     "M1 Q58 option A",
+     "M1 Q58 option B",
+     "M1 Q58 option C",
+     "M1 Q58 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 58 del módulo 1?",
+    "options": [
+     "M1 P58 opción A",
+     "M1 P58 opción B",
+     "M1 P58 opción C",
+     "M1 P58 opción D"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture explanation 1-58.",
+   "explanation_es": "Explicación de prueba 1-58.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-059",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 59?",
+    "options": [
+     "M1 Q59 option A",
+     "M1 Q59 option B",
+     "M1 Q59 option C",
+     "M1 Q59 option D"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 59 del módulo 1?",
+    "options": [
+     "M1 P59 opción A",
+     "M1 P59 opción B",
+     "M1 P59 opción C",
+     "M1 P59 opción D"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture explanation 1-59.",
+   "explanation_es": "Explicación de prueba 1-59.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FX01-060",
+   "chapter": "1.1",
+   "en": {
+    "q": "Fixture module 1 question 60?",
+    "options": [
+     "M1 Q60 option A",
+     "M1 Q60 option B",
+     "M1 Q60 option C"
+    ]
+   },
+   "es": {
+    "q": "¿Pregunta de prueba 60 del módulo 1?",
+    "options": [
+     "M1 P60 opción A",
+     "M1 P60 opción B",
+     "M1 P60 opción C"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture explanation 1-60.",
+   "explanation_es": "Explicación de prueba 1-60.",
+   "source": "test fixture"
+  }
+ ]
+}

@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { background: var(--bg-1); padding: 0; }
   .wrap { max-width: 760px; margin: 0 auto; padding: 24px 18px 90px; }
@@ -161,11 +161,12 @@
     line-height: 1.5;
   }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="wrap">
   <a href="roadmap.html" class="back" data-i18n="back_to_path">
-    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+    <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
     <span data-i18n="back_to_path_label">Back to your path</span>
   </a>
 
@@ -190,7 +191,7 @@
 
   <div id="completeBanner" style="display: none;" class="complete-banner">
     <div class="dot">
-      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+      <span data-icon="check" style="font-size:22px" aria-hidden="true"></span>
     </div>
     <div>
       <div style="font-family: var(--font-body); font-weight: 700; font-size: 16px; color: var(--ink-50);" data-i18n="topic_complete_h">Topic complete.</div>
@@ -262,8 +263,8 @@
   const metaRow = document.getElementById('metaRow');
   metaRow.innerHTML = `
     <span class="meta-pill">⏱ ${mins} ${Tr('min', 'min')}</span>
-    <span class="meta-pill xp">⭐ ${xpReward} XP</span>
-    ${!unlocked ? '<span class="meta-pill locked">🔒 ' + Tr('Locked', 'Bloqueado') + '</span>' : ''}
+    <span class="meta-pill xp">${GLIcon('star')} ${xpReward} XP</span>
+    ${!unlocked ? '<span class="meta-pill locked">' + GLIcon('locked') + ' ' + Tr('Locked', 'Bloqueado') + '</span>' : ''}
   `;
 
   // ---------- STEPS ----------
@@ -335,7 +336,7 @@
     const div = document.createElement('div');
     div.className = 'step ' + cls;
     div.innerHTML = `
-      <div class="step-num">${isDone ? '✓' : (i + 1)}</div>
+      <div class="step-num">${isDone ? GLIcon('check-mark-button') : (i + 1)}</div>
       <div class="step-body">
         <div class="ttl">${esc(title)}</div>
         <div class="sub">${esc(sub)}</div>
@@ -450,5 +451,6 @@
 </script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

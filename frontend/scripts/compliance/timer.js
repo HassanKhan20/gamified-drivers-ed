@@ -1,7 +1,12 @@
 // Active-time accumulator. Pauses on tab-blur, document-hidden, or no input >Ns.
 // Posts /api/compliance/timer/tick every TICK_POST_INTERVAL_MS.
 // One instance per page; start with `startTimer(lessonId)`.
+//
+// The server also enforces the daily cap and the hourly 5-minute break
+// (backend/compliance/timer.py). When a tick says a break is due or the day's
+// cap is reached, this stops accruing and shows a notice (limits-notice.js).
 import { loadComplianceConfig } from './config.js';
+import { showBreak, showDailyCap, clearLimits } from './limits-notice.js';
 
 const TICK_POST_INTERVAL_MS = 30_000;
 const TICK_LOCAL_INTERVAL_MS = 1_000;
@@ -34,6 +39,9 @@ export async function startTimer(lessonId) {
 
   _state.tickIv = setInterval(localTick, TICK_LOCAL_INTERVAL_MS);
   _state.postIv = setInterval(flush, TICK_POST_INTERVAL_MS);
+  // A fresh page is active: clear any server-side pause left by a closed tab.
+  postEvent('time_resume', { reason: 'start' });
+  syncLimits(lessonId);
   _state.cleanup = () => {
     inputEvents.forEach(ev => window.removeEventListener(ev, onInput));
     document.removeEventListener('visibilitychange', onVisibilityChange);
@@ -58,6 +66,7 @@ export function stopTimer() {
 function localTick() {
   if (!_state) return;
   if (document.hidden || _state.paused) return;
+  if (window.APEX_TIMER_HOLD) return;  // required break or daily cap: nothing is credited
   if (Date.now() - _state.lastInputAt > _state.idleThresholdMs) {
     pause('idle');
     return;
@@ -114,12 +123,38 @@ async function flush() {
       if (r.status === 429 || r.status >= 500) _state.pendingSeconds += seconds;
     } else {
       const body = await r.json().catch(() => null);
-      if (body) document.dispatchEvent(new CustomEvent('apex:timer-credited', { detail: body }));
+      if (body) {
+        applyLimits(body);
+        document.dispatchEvent(new CustomEvent('apex:timer-credited', { detail: body }));
+      }
     }
   } catch (_) {
     // Network drop; carry the seconds forward for retry next interval.
     _state.pendingSeconds += seconds;
   }
+}
+
+function applyLimits(body) {
+  if (body.break_required) {
+    if (_state) _state.pendingSeconds = 0;
+    if (window.APEX_TIMER_HOLD !== 'break') {
+      showBreak(body.break_remaining_seconds || 300, () => {
+        if (_state) _state.lastInputAt = Date.now();
+      });
+    }
+  } else if (body.daily_cap_reached || (body.daily && body.daily.cap_reached)) {
+    if (_state) _state.pendingSeconds = 0;
+    showDailyCap(body.daily);
+  } else if (window.APEX_TIMER_HOLD === 'cap') {
+    clearLimits();  // a new Texas day started
+  }
+}
+
+async function syncLimits(lessonId) {
+  try {
+    const r = await fetch(`/api/compliance/timer/status?lesson_id=${encodeURIComponent(lessonId)}`, { credentials: 'include' });
+    if (r.ok) applyLimits(await r.json());
+  } catch (_) { /* best effort */ }
 }
 
 async function postEvent(event_type, payload) {

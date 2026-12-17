@@ -7,7 +7,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles/app.css?v=20261216" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
 <style>
   body { padding: 0; background: var(--bg-1); position: relative; min-height: 100vh; overflow-x: hidden; }
 
@@ -98,6 +98,7 @@
   .end-stat .num{ font-family: var(--font-display); font-weight: 800; font-size: 24px; color: var(--signal); }
   .end-stat .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); letter-spacing: 0.14em; text-transform: uppercase; margin-top: 6px; }
 </style>
+<script src="scripts/icons.js"></script>
 </head>
 <body>
 <div class="road-strip"></div>
@@ -105,7 +106,7 @@
 
   <div class="top">
     <a href="roadmap.html" class="back">
-      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
+      <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
       Back to path
     </a>
     <div class="hud-row">
@@ -132,7 +133,7 @@
   <!-- END -->
   <div class="end-screen" id="endScreen">
     <div class="end-circle">
-      <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#050507" stroke-width="3" stroke-linecap="round"><polyline points="20 6 9 17 4 12"/></svg>
+      <span data-icon="check" style="font-size:40px;color:#050507" aria-hidden="true"></span>
     </div>
     <h2 class="font-display" style="font-size: 26px; font-weight: 800; margin: 0 0 6px; color: var(--ink-50);">Round complete.</h2>
     <p style="color: var(--ink-500); margin: 0;" id="endBlurb">Score logged.</p>
@@ -297,5 +298,6 @@
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script>if(window.APEX&&APEX.requireTrack)APEX.requireTrack("teen");</script>
+<script src="scripts/provider.js"></script>
 </body>
 </html>

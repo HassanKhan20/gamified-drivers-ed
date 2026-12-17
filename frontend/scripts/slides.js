@@ -438,7 +438,7 @@
           <h1>${esc(s.title)}</h1>
           <p>${esc(s.lede)}</p>
           <div class="ring">
-            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="6 4 20 12 6 20"/></svg>
+            <span data-icon="play-button" style="font-size:40px" aria-hidden="true"></span>
           </div>
         </div>`;
     }
@@ -525,7 +525,7 @@
       return `
         <div class="as-hook">
           <div class="icon">
-            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12l2 2 4-4"/><circle cx="12" cy="12" r="10"/></svg>
+            <span data-icon="check-mark-button" style="font-size:36px" aria-hidden="true"></span>
           </div>
           <h2>${esc(s.title)}</h2>
           <p>${esc(s.body)}</p>

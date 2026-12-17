@@ -1,0 +1,839 @@
+{
+  "module": 9,
+  "title_en": "Texas-Specific Laws",
+  "title_es": "Leyes específicas de Texas",
+  "questions": [
+    {
+      "id": "M09-001",
+      "chapter": "9.1",
+      "en": {
+        "q": "Sunset today is at 6:10 p.m. By what time does Texas law require your headlights to be on?",
+        "options": [
+          "6:10 p.m.",
+          "6:25 p.m.",
+          "6:40 p.m.",
+          "7:10 p.m."
+        ]
+      },
+      "es": {
+        "q": "Hoy el sol se mete a las 6:10 p.m. ¿A qué hora exige la ley de Texas que tengas los faros prendidos?",
+        "options": [
+          "6:10 p.m.",
+          "6:25 p.m.",
+          "6:40 p.m.",
+          "7:10 p.m."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Headlights are required from 30 minutes after sunset to 30 minutes before sunrise: 6:10 + 30 minutes = 6:40 p.m. Turning them on earlier is smart.",
+      "explanation_es": "Los faros se requieren desde 30 minutos después de que se mete el sol hasta 30 minutos antes de que salga: 6:10 + 30 minutos = 6:40 p.m. Prenderlos antes es buena idea.",
+      "source": "Tex. Transp. Code §§541.401, 547.302; curriculum 9.1"
+    },
+    {
+      "id": "M09-002",
+      "chapter": "9.1",
+      "en": {
+        "q": "At noon, dense fog means you cannot see a vehicle 800 feet ahead. Are headlights legally required?",
+        "options": [
+          "Yes, because visibility under 1,000 feet requires headlights at any time of day.",
+          "No, because it is daytime.",
+          "Only on highways with a speed limit over 55 mph.",
+          "No, daytime running lights are always enough."
+        ]
+      },
+      "es": {
+        "q": "Al mediodía, una neblina espesa no te deja ver un vehículo a 800 pies. ¿Se requieren los faros por ley?",
+        "options": [
+          "Sí, porque con visibilidad de menos de 1,000 pies se requieren los faros a cualquier hora del día.",
+          "No, porque es de día.",
+          "Solo en carreteras con límite de más de 55 mph.",
+          "No, las luces de circulación diurna siempre bastan."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas has two headlight triggers: the nighttime window and any time you cannot clearly see persons or vehicles 1,000 feet ahead.",
+      "explanation_es": "Texas tiene dos motivos para exigir faros: el horario de noche y cualquier momento en que no puedas ver con claridad personas o vehículos a 1,000 pies.",
+      "source": "Tex. Transp. Code §547.302; curriculum 9.1"
+    },
+    {
+      "id": "M09-003",
+      "chapter": "9.1",
+      "en": {
+        "q": "You are driving at night with your high beams on. When must you switch to low beams?",
+        "options": [
+          "Within 1,000 feet of an oncoming vehicle, or 500 feet behind a vehicle you are following",
+          "Within 500 feet of an oncoming vehicle, or 300 feet behind a vehicle you are following",
+          "Only when an oncoming driver flashes their lights at you",
+          "Only inside city limits"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando de noche con las luces altas. ¿Cuándo debes cambiar a luces bajas?",
+        "options": [
+          "A menos de 1,000 pies de un vehículo que viene de frente, o a 500 pies detrás de un vehículo que vas siguiendo",
+          "A menos de 500 pies de un vehículo que viene de frente, o a 300 pies detrás de un vehículo que vas siguiendo",
+          "Solo cuando un conductor que viene de frente te echa las luces",
+          "Solo dentro de los límites de la ciudad"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas requires dimming within 500 feet of an oncoming vehicle and within 300 feet when following another vehicle, so you do not blind other drivers.",
+      "explanation_es": "Texas exige bajar las luces a menos de 500 pies de un vehículo que viene de frente y a menos de 300 pies cuando vas siguiendo a otro vehículo, para no deslumbrar a otros conductores.",
+      "source": "Tex. Transp. Code §547.333"
+    },
+    {
+      "id": "M09-004",
+      "chapter": "9.1",
+      "en": {
+        "q": "Your 18-year-old friend rides in your front seat without a seat belt and you are stopped. Who receives the seat-belt citation?",
+        "options": [
+          "You, because the driver is responsible for every passenger.",
+          "Nobody, because seat belts are optional for adults.",
+          "You and your friend split one citation.",
+          "Your friend, because passengers 17 and older are responsible for their own belts."
+        ]
+      },
+      "es": {
+        "q": "Tu amigo de 18 años va en el asiento de adelante sin cinturón y te detienen. ¿Quién recibe la multa por el cinturón?",
+        "options": [
+          "Tú, porque el conductor es responsable de todos los pasajeros.",
+          "Nadie, porque el cinturón es opcional para los adultos.",
+          "Tú y tu amigo comparten una sola multa.",
+          "Tu amigo, porque los pasajeros de 17 años o más son responsables de su propio cinturón."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The driver is cited for unbelted passengers under 17. Older passengers are cited themselves, but the driver should still insist everyone buckles up.",
+      "explanation_es": "Al conductor lo multan por pasajeros sin cinturón menores de 17. A los pasajeros mayores los multan a ellos mismos, pero el conductor de todos modos debe insistir en que todos se lo pongan.",
+      "source": "Tex. Transp. Code §545.413; curriculum 9.1"
+    },
+    {
+      "id": "M09-005",
+      "chapter": "9.1",
+      "en": {
+        "q": "You are pulling out of a parking garage onto a downtown street, and the exit crosses a sidewalk. What does Texas law require?",
+        "options": [
+          "Stop before reaching the sidewalk area and yield to pedestrians, then yield to traffic on the street.",
+          "Slow down and honk so pedestrians clear the way.",
+          "Stop only at the edge of the street, not at the sidewalk.",
+          "Nothing special; cars leaving garages have the right-of-way."
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo de un estacionamiento de varios pisos hacia una calle del centro, y la salida cruza una banqueta. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Pararte antes de llegar al área de la banqueta y cederles el paso a los peatones, y luego ceder el paso al tráfico de la calle.",
+          "Bajar la velocidad y tocar el claxon para que los peatones se quiten.",
+          "Pararte solo en la orilla de la calle, no en la banqueta.",
+          "Nada especial; los carros que salen de estacionamientos tienen el derecho de paso."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A driver emerging from an alley, driveway or building in a business or residence district must stop before the sidewalk and yield to pedestrians.",
+      "explanation_es": "Un conductor que sale de un callejón, una entrada o un edificio en un distrito comercial o residencial debe pararse antes de la banqueta y cederles el paso a los peatones.",
+      "source": "Tex. Transp. Code §545.256"
+    },
+    {
+      "id": "M09-006",
+      "chapter": "9.1",
+      "en": {
+        "q": "At 70 mph on dry pavement, you count only about one second behind the truck ahead. What should you do?",
+        "options": [
+          "Ease off the gas until you have at least a 3-second gap.",
+          "Stay there; trucks block the wind.",
+          "Flash your lights so the truck speeds up.",
+          "Brake hard to open the gap immediately."
+        ]
+      },
+      "es": {
+        "q": "A 70 mph en pavimento seco, cuentas solo como un segundo detrás del tráiler de adelante. ¿Qué debes hacer?",
+        "options": [
+          "Soltar el acelerador hasta tener un espacio de por lo menos 3 segundos.",
+          "Quedarte ahí; los tráileres cortan el viento.",
+          "Echarle las luces para que el tráiler acelere.",
+          "Frenar fuerte para abrir el espacio de inmediato."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Three seconds is the minimum in good conditions. Ease off smoothly; braking hard can cause a rear-end crash behind you.",
+      "explanation_es": "Tres segundos es el mínimo en buenas condiciones. Suelta el acelerador con suavidad; frenar fuerte puede causar que te choquen por detrás.",
+      "source": "Tex. Transp. Code §545.062; curriculum 9.1"
+    },
+    {
+      "id": "M09-007",
+      "chapter": "9.1",
+      "en": {
+        "q": "You are pulling out of a private driveway onto a two-lane road. A car is approaching from your left. Who has the right-of-way?",
+        "options": [
+          "You, because you were there first.",
+          "You, if you signal before pulling out.",
+          "Whoever is going faster.",
+          "The approaching car; a driver entering from a private road or driveway must yield to vehicles on the road."
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo de una entrada privada hacia un camino de dos carriles. Viene un carro por tu izquierda. ¿Quién tiene el derecho de paso?",
+        "options": [
+          "Tú, porque estabas ahí primero.",
+          "Tú, si pones la direccional antes de salir.",
+          "El que vaya más rápido.",
+          "El carro que viene; un conductor que entra desde un camino privado o una entrada de casa debe ceder el paso a los vehículos del camino."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "§545.155 requires a driver entering a highway from a private road or driveway to yield to vehicles approaching on the highway.",
+      "explanation_es": "El §545.155 exige que un conductor que entra a una vía desde un camino privado o una entrada ceda el paso a los vehículos que vienen por la vía.",
+      "source": "Tex. Transp. Code §545.155"
+    },
+    {
+      "id": "M09-008",
+      "chapter": "9.1",
+      "en": {
+        "q": "If you double your speed from 30 mph to 60 mph, your braking distance becomes roughly:",
+        "options": [
+          "The same",
+          "Twice as long",
+          "Four times as long",
+          "Eight times as long"
+        ]
+      },
+      "es": {
+        "q": "Si duplicas tu velocidad de 30 mph a 60 mph, tu distancia de frenado se vuelve más o menos:",
+        "options": [
+          "Igual",
+          "El doble",
+          "Cuatro veces mayor",
+          "Ocho veces mayor"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Braking distance grows with the square of speed. Twice the speed means about four times the braking distance.",
+      "explanation_es": "La distancia de frenado crece con el cuadrado de la velocidad. El doble de velocidad significa más o menos cuatro veces la distancia de frenado.",
+      "source": "Curriculum 9.1; Texas Driver Handbook (DL-7)"
+    },
+    {
+      "id": "M09-009",
+      "chapter": "9.2",
+      "en": {
+        "q": "A 25-year-old is reading a text while driving and crashes into a cyclist, causing serious bodily injury. What can the texting offense become?",
+        "options": [
+          "It stays a $25 to $99 fine.",
+          "It becomes a $100 to $200 fine.",
+          "A Class A misdemeanor, with a fine up to $4,000 and up to a year in jail.",
+          "Nothing changes, because the crash is a separate matter."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 25 años va leyendo un texto mientras maneja y choca a un ciclista, causándole lesiones graves. ¿En qué se puede convertir la infracción por textear?",
+        "options": [
+          "Se queda en una multa de $25 a $99.",
+          "Se convierte en una multa de $100 a $200.",
+          "En un delito menor Clase A, con multa de hasta $4,000 y hasta un año de cárcel.",
+          "No cambia nada, porque el choque es un asunto aparte."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "§545.4251 makes the offense a Class A misdemeanor if the texting driver caused death or serious bodily injury.",
+      "explanation_es": "El §545.4251 convierte la infracción en un delito menor Clase A si el conductor que texteaba causó la muerte o lesiones graves.",
+      "source": "Tex. Transp. Code §545.4251"
+    },
+    {
+      "id": "M09-010",
+      "chapter": "9.2",
+      "en": {
+        "q": "For an adult driver (18 or older), which phone use while driving is allowed under the Texas texting law?",
+        "options": [
+          "Reading a group chat while moving at 30 mph.",
+          "Typing a quick reply in slow traffic.",
+          "Scrolling social media in stop-and-go traffic.",
+          "Following directions on a GPS navigation app."
+        ]
+      },
+      "es": {
+        "q": "Para un conductor adulto (de 18 años o más), ¿qué uso del teléfono mientras maneja está permitido bajo la ley de Texas sobre textear?",
+        "options": [
+          "Leer un chat de grupo mientras vas a 30 mph.",
+          "Escribir una respuesta rápida en tráfico lento.",
+          "Ver redes sociales en tráfico de avanzar y parar.",
+          "Seguir indicaciones en una aplicación de navegación GPS."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The law bans reading, writing or sending electronic messages while driving, with exceptions such as navigation. Drivers under 18 may not use a wireless device at all.",
+      "explanation_es": "La ley prohíbe leer, escribir o enviar mensajes electrónicos mientras manejas, con excepciones como la navegación. Los conductores menores de 18 no pueden usar ningún dispositivo inalámbrico.",
+      "source": "Tex. Transp. Code §§545.4251, 545.424"
+    },
+    {
+      "id": "M09-011",
+      "chapter": "9.2",
+      "en": {
+        "q": "A police car is stopped on the shoulder with its lights flashing on a two-lane road (one lane each way) posted at 50 mph. You cannot move over. What is the most you may drive as you pass?",
+        "options": [
+          "45 mph",
+          "40 mph",
+          "30 mph",
+          "20 mph"
+        ]
+      },
+      "es": {
+        "q": "Una patrulla está parada en el acotamiento con las luces prendidas en un camino de dos carriles (uno en cada sentido) con límite de 50 mph. No te puedes cambiar de carril. ¿Cuál es lo más rápido que puedes ir al pasar?",
+        "options": [
+          "45 mph",
+          "40 mph",
+          "30 mph",
+          "20 mph"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "If you cannot vacate the lane, you must slow to 20 mph below the posted limit: 50 − 20 = 30 mph.",
+      "explanation_es": "Si no puedes dejar libre el carril, debes bajar a 20 mph por debajo del límite: 50 − 20 = 30 mph.",
+      "source": "Tex. Transp. Code §545.157(b); curriculum 9.2"
+    },
+    {
+      "id": "M09-012",
+      "chapter": "9.2",
+      "en": {
+        "q": "Which stopped vehicle on the shoulder triggers the Texas move-over-or-slow-down duty?",
+        "options": [
+          "A tow truck with its warning lights flashing while it loads a car.",
+          "A parked car with no lights on.",
+          "A car pulled into a gas station.",
+          "A delivery van parked in a driveway."
+        ]
+      },
+      "es": {
+        "q": "¿Qué vehículo parado en el acotamiento activa la obligación de Texas de cambiarte de carril o bajar la velocidad?",
+        "options": [
+          "Una grúa con sus luces de advertencia prendidas mientras sube un carro.",
+          "Un carro estacionado sin luces.",
+          "Un carro que entró a una gasolinera.",
+          "Una camioneta de reparto estacionada en una entrada de casa."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The law covers stopped emergency vehicles, tow trucks, TxDOT and highway maintenance vehicles, utility and solid-waste trucks and certain other vehicles using their warning lights.",
+      "explanation_es": "La ley cubre vehículos de emergencia parados, grúas, vehículos del TxDOT y de mantenimiento de carreteras, camiones de servicios y de basura, y otros vehículos que usan sus luces de advertencia.",
+      "source": "Tex. Transp. Code §545.157(a); TxDOT Move Over or Slow Down"
+    },
+    {
+      "id": "M09-013",
+      "chapter": "9.2",
+      "en": {
+        "q": "You are turning right on a green light. A pedestrian is stepping into the crosswalk on the street you are turning onto. Under the Lisa Torry Smith Act, what must you do?",
+        "options": [
+          "Slow down and steer around the pedestrian.",
+          "Stop and stay stopped until the pedestrian has crossed out of your path.",
+          "Honk so the pedestrian waits for you.",
+          "Continue, because your light is green."
+        ]
+      },
+      "es": {
+        "q": "Vas a dar vuelta a la derecha con luz verde. Un peatón está entrando al cruce peatonal de la calle a la que vas a dar vuelta. Bajo la Ley Lisa Torry Smith, ¿qué debes hacer?",
+        "options": [
+          "Bajar la velocidad y rodear al peatón.",
+          "Pararte y quedarte parado hasta que el peatón haya salido de tu camino.",
+          "Tocar el claxon para que el peatón te espere.",
+          "Seguir, porque tienes la luz verde."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The 2021 Lisa Torry Smith Act changed the duty from \"yield\" to \"stop and yield\" for pedestrians lawfully in a crosswalk.",
+      "explanation_es": "La Ley Lisa Torry Smith de 2021 cambió la obligación de \"ceder el paso\" a \"pararse y ceder el paso\" a los peatones que están legalmente en un cruce peatonal.",
+      "source": "SB 1055 (87th Leg., 2021), Lisa Torry Smith Act; Tex. Transp. Code §544.007"
+    },
+    {
+      "id": "M09-014",
+      "chapter": "9.2",
+      "en": {
+        "q": "A driver fails to stop for a pedestrian in a crosswalk and causes bodily injury that is not serious. Under the Lisa Torry Smith Act this is:",
+        "options": [
+          "Only a Class C traffic fine.",
+          "A first-degree felony.",
+          "A Class A misdemeanor.",
+          "Not an offense if the light was green."
+        ]
+      },
+      "es": {
+        "q": "Un conductor no se para por un peatón en un cruce peatonal y le causa lesiones que no son graves. Bajo la Ley Lisa Torry Smith esto es:",
+        "options": [
+          "Solo una multa de tránsito Clase C.",
+          "Un delito grave de primer grado.",
+          "Un delito menor Clase A.",
+          "No es delito si la luz estaba en verde."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The Act made causing bodily injury a Class A misdemeanor and causing serious bodily injury a state jail felony.",
+      "explanation_es": "La ley hizo que causar lesiones fuera un delito menor Clase A y causar lesiones graves un delito grave de cárcel estatal.",
+      "source": "SB 1055 (87th Leg., 2021), Lisa Torry Smith Act; curriculum 9.2"
+    },
+    {
+      "id": "M09-015",
+      "chapter": "9.2",
+      "en": {
+        "q": "At a residential intersection with no painted lines, a parent and child step off the corner to cross in front of you. What is the law?",
+        "options": [
+          "With no paint there is no crosswalk, so you have the right-of-way.",
+          "You only need to stop if there is a stop sign.",
+          "You may continue if you honk first.",
+          "They are in an unmarked crosswalk, so you must stop and let them cross."
+        ]
+      },
+      "es": {
+        "q": "En una intersección residencial sin líneas pintadas, una mamá y su niño bajan de la esquina para cruzar frente a ti. ¿Qué dice la ley?",
+        "options": [
+          "Sin pintura no hay cruce peatonal, así que tú tienes el derecho de paso.",
+          "Solo tienes que pararte si hay un alto.",
+          "Puedes seguir si tocas el claxon primero.",
+          "Están en un cruce peatonal sin marcar, así que debes pararte y dejarlos cruzar."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "At an intersection, a crosswalk exists along the lines of the sidewalks whether or not it is painted.",
+      "explanation_es": "En una intersección, hay un cruce peatonal en la línea de las banquetas, esté pintado o no.",
+      "source": "Tex. Transp. Code §§541.302, 552.003; curriculum 9.2"
+    },
+    {
+      "id": "M09-016",
+      "chapter": "9.2",
+      "en": {
+        "q": "A 17-year-old driver sees a serious crash happen ahead. When may she use her phone?",
+        "options": [
+          "To call for help in an emergency, ideally after pulling over safely.",
+          "Never; the under-18 ban has no exceptions.",
+          "Only to text a parent.",
+          "Only to take photos for the police."
+        ]
+      },
+      "es": {
+        "q": "Una conductora de 17 años ve que pasa un choque grave adelante de ella. ¿Cuándo puede usar su teléfono?",
+        "options": [
+          "Para pedir ayuda en una emergencia, de preferencia después de orillarse de forma segura.",
+          "Nunca; la prohibición para menores de 18 no tiene excepciones.",
+          "Solo para mandarle un texto a su papá o mamá.",
+          "Solo para tomar fotos para la policía."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The under-18 wireless ban has an emergency exception. Pulling over first keeps her from becoming part of the crash.",
+      "explanation_es": "La prohibición de dispositivos para menores de 18 tiene una excepción para emergencias. Orillarse primero evita que ella termine siendo parte del choque.",
+      "source": "Tex. Transp. Code §545.424"
+    },
+    {
+      "id": "M09-017",
+      "chapter": "9.3",
+      "en": {
+        "q": "Which person can legally supervise a Texas learner license holder?",
+        "options": [
+          "Your 19-year-old cousin, licensed for 3 years, in the front seat.",
+          "Your 45-year-old aunt, licensed for 20 years, riding in the front passenger seat.",
+          "A 30-year-old neighbor who got his license 4 months ago, in the front seat.",
+          "Your mother, licensed for 25 years, riding in the back seat."
+        ]
+      },
+      "es": {
+        "q": "¿Qué persona puede supervisar legalmente a alguien con permiso de aprendizaje en Texas?",
+        "options": [
+          "Tu primo de 19 años, con licencia desde hace 3 años, en el asiento de adelante.",
+          "Tu tía de 45 años, con licencia desde hace 20 años, sentada en el asiento del pasajero de adelante.",
+          "Un vecino de 30 años que sacó su licencia hace 4 meses, en el asiento de adelante.",
+          "Tu mamá, con licencia desde hace 25 años, sentada en el asiento de atrás."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The supervisor must be at least 21, licensed for at least one year, and in the front passenger seat.",
+      "explanation_es": "El supervisor debe tener por lo menos 21 años, licencia desde hace por lo menos un año, e ir en el asiento del pasajero de adelante.",
+      "source": "Tex. Transp. Code §521.222; curriculum 9.3"
+    },
+    {
+      "id": "M09-018",
+      "chapter": "9.3",
+      "en": {
+        "q": "You get your learner license at age 15 and a half. What is the earliest age at which you can take the road test for a provisional license?",
+        "options": [
+          "15 and 3/4",
+          "16",
+          "16 and 1/2",
+          "17"
+        ]
+      },
+      "es": {
+        "q": "Sacas tu permiso de aprendizaje a los 15 años y medio. ¿A qué edad es lo más pronto que puedes presentar el examen de manejo para la licencia provisional?",
+        "options": [
+          "15 y 3/4",
+          "16",
+          "16 y 1/2",
+          "17"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Both conditions must be met: hold the learner license for six months and be at least 16. At 15½ plus six months, both happen at 16.",
+      "explanation_es": "Se tienen que cumplir las dos condiciones: tener el permiso por seis meses y tener por lo menos 16 años. A los 15½ más seis meses, las dos se cumplen a los 16.",
+      "source": "Tex. Transp. Code §521.204; curriculum 9.3"
+    },
+    {
+      "id": "M09-019",
+      "chapter": "9.3",
+      "en": {
+        "q": "When must you complete Impact Texas Teen Drivers (ITTD)?",
+        "options": [
+          "Before you can get a learner license.",
+          "Within one year after you get your provisional license.",
+          "Within 90 days before your road test.",
+          "Any time before you turn 21."
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo debes completar el programa Impact Texas Teen Drivers (ITTD)?",
+        "options": [
+          "Antes de poder sacar el permiso de aprendizaje.",
+          "Dentro del año después de sacar tu licencia provisional.",
+          "Dentro de los 90 días antes de tu examen de manejo.",
+          "En cualquier momento antes de cumplir 21."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "ITTD is a free, roughly two-hour DPS program. The certificate must be completed within 90 days before the driving test.",
+      "explanation_es": "El ITTD es un programa gratis del DPS de unas dos horas. El certificado debe completarse dentro de los 90 días antes del examen de manejo.",
+      "source": "TX DPS teen driver requirements; curriculum 9.3"
+    },
+    {
+      "id": "M09-020",
+      "chapter": "9.3",
+      "en": {
+        "q": "You are 16 and have a provisional license. Your school band bus returns from a competition at midnight, and you drive yourself home at 12:30 a.m. Is this allowed?",
+        "options": [
+          "No; there are no exceptions to the curfew.",
+          "Only if a parent rides with you.",
+          "Only if you are home before 1 a.m.",
+          "Yes; driving for a school-related activity is an exception to the midnight-to-5 a.m. restriction."
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y licencia provisional. El camión de la banda de tu escuela regresa de una competencia a medianoche, y tú manejas a tu casa a las 12:30 a.m. ¿Está permitido?",
+        "options": [
+          "No; el toque de queda no tiene excepciones.",
+          "Solo si va tu papá o tu mamá contigo.",
+          "Solo si llegas a tu casa antes de la 1 a.m.",
+          "Sí; manejar por una actividad relacionada con la escuela es una excepción a la restricción de medianoche a 5 a.m."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The curfew exceptions are work, a school-related activity and a medical emergency. Being careful about fatigue still matters at that hour.",
+      "explanation_es": "Las excepciones al toque de queda son el trabajo, una actividad relacionada con la escuela y una emergencia médica. A esa hora todavía importa cuidarse del cansancio.",
+      "source": "Tex. Transp. Code §545.424(c); curriculum 9.3"
+    },
+    {
+      "id": "M09-021",
+      "chapter": "9.3",
+      "en": {
+        "q": "You are 16 and have a provisional license. At 12:30 a.m. you want to drive home from a friend's birthday party. Is this allowed?",
+        "options": [
+          "No; a social event is not one of the exceptions to the midnight-to-5 a.m. restriction.",
+          "Yes, because you are driving home.",
+          "Yes, if a friend under 21 rides with you.",
+          "Yes, on weekends only."
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y licencia provisional. A las 12:30 a.m. quieres manejar a casa desde la fiesta de cumpleaños de un amigo. ¿Está permitido?",
+        "options": [
+          "No; un evento social no es una de las excepciones a la restricción de medianoche a 5 a.m.",
+          "Sí, porque vas a tu casa.",
+          "Sí, si te acompaña un amigo menor de 21.",
+          "Sí, solo los fines de semana."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "For drivers under 18, the exceptions are work, a school-related activity or a medical emergency. A party is none of these.",
+      "explanation_es": "Para conductores menores de 18, las excepciones son el trabajo, una actividad relacionada con la escuela o una emergencia médica. Una fiesta no es ninguna de estas.",
+      "source": "Tex. Transp. Code §545.424; curriculum 9.3"
+    },
+    {
+      "id": "M09-022",
+      "chapter": "9.3",
+      "en": {
+        "q": "You got your provisional license at 16 and are now 17, with more than a year of clean driving. Can you drive three friends, all 17 and not family, to a football game?",
+        "options": [
+          "Yes; the passenger limit ends 12 months after the license is issued.",
+          "No; the limit of one non-family passenger under 21 applies to every driver under 18, however long you have had the license.",
+          "Yes, because you have a clean driving record.",
+          "Yes, if all of the passengers wear seat belts."
+        ]
+      },
+      "es": {
+        "q": "Sacaste tu licencia provisional a los 16 y ahora tienes 17, con más de un año manejando sin problemas. ¿Puedes llevar a tres amigos, todos de 17 años y que no son de tu familia, a un partido de fútbol americano?",
+        "options": [
+          "Sí; el límite de pasajeros termina 12 meses después de que te dan la licencia.",
+          "No; el límite de un pasajero menor de 21 que no sea de la familia aplica a todo conductor menor de 18, sin importar cuánto tiempo tengas la licencia.",
+          "Sí, porque tienes un historial de manejo limpio.",
+          "Sí, si todos los pasajeros usan cinturón."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Since 2013, §545.424(a-1) applies the midnight-to-5 a.m. and passenger restrictions to all drivers under 18, not only during the first 12 months.",
+      "explanation_es": "Desde 2013, el §545.424(a-1) aplica las restricciones de medianoche a 5 a.m. y de pasajeros a todos los conductores menores de 18, no solo durante los primeros 12 meses.",
+      "source": "Tex. Transp. Code §545.424(a-1) (as amended by HB 3483, 83rd Leg., 2013); TX DPS provisional license page"
+    },
+    {
+      "id": "M09-023",
+      "chapter": "9.3",
+      "en": {
+        "q": "You are 16 with a provisional license and drive your two younger siblings and one 16-year-old friend to school. Is this legal?",
+        "options": [
+          "No; you may carry only one passenger of any kind.",
+          "No; siblings count toward the limit.",
+          "Yes; family members do not count, and you have only one non-family passenger under 21.",
+          "Only if an adult rides along."
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y licencia provisional, y llevas a la escuela a tus dos hermanos menores y a un amigo de 16 años. ¿Es legal?",
+        "options": [
+          "No; solo puedes llevar a un pasajero de cualquier tipo.",
+          "No; los hermanos cuentan para el límite.",
+          "Sí; los familiares no cuentan, y solo llevas a un pasajero menor de 21 que no es de la familia.",
+          "Solo si va un adulto contigo."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The limit is no more than one passenger under 21 who is not a family member. Siblings are family.",
+      "explanation_es": "El límite es no más de un pasajero menor de 21 que no sea de la familia. Los hermanos son familia.",
+      "source": "Tex. Transp. Code §545.424; curriculum 9.3"
+    },
+    {
+      "id": "M09-024",
+      "chapter": "9.3",
+      "en": {
+        "q": "A 15-year-old learner wants to call her mom on a hands-free speaker while her supervising aunt rides along. Is it allowed?",
+        "options": [
+          "Yes, because hands-free is always allowed.",
+          "Yes, because an adult supervisor is present.",
+          "Yes, as long as the call is under one minute.",
+          "No; drivers under 18 may not use a wireless device while driving, hands-free included, except in an emergency."
+        ]
+      },
+      "es": {
+        "q": "Una joven de 15 años con permiso de aprendizaje quiere llamar a su mamá en altavoz mientras su tía la supervisa. ¿Está permitido?",
+        "options": [
+          "Sí, porque el manos libres siempre está permitido.",
+          "Sí, porque va un adulto supervisando.",
+          "Sí, siempre que la llamada dure menos de un minuto.",
+          "No; los conductores menores de 18 no pueden usar un dispositivo inalámbrico mientras manejan, ni siquiera con manos libres, salvo en una emergencia."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "§545.424 applies to all drivers under 18, including learners. A supervisor in the car does not change the rule.",
+      "explanation_es": "El §545.424 aplica a todos los conductores menores de 18, incluyendo a los que tienen permiso de aprendizaje. Que vaya un supervisor no cambia la regla.",
+      "source": "Tex. Transp. Code §545.424; curriculum 9.3"
+    },
+    {
+      "id": "M09-025",
+      "chapter": "9.3",
+      "en": {
+        "q": "You get your provisional license at 17 and a half. When do the curfew and passenger limits end for you?",
+        "options": [
+          "On your 18th birthday.",
+          "Twelve months after the license was issued, at 18 and a half.",
+          "On your 21st birthday.",
+          "Immediately, because you are over 17."
+        ]
+      },
+      "es": {
+        "q": "Sacas tu licencia provisional a los 17 años y medio. ¿Cuándo terminan para ti el toque de queda y el límite de pasajeros?",
+        "options": [
+          "Cuando cumples 18.",
+          "Doce meses después de que te dieron la licencia, a los 18 y medio.",
+          "Cuando cumples 21.",
+          "De inmediato, porque tienes más de 17."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Under §545.424, the curfew and passenger limits apply to every driver under 18, so they end on your 18th birthday.",
+      "explanation_es": "Según el §545.424, el toque de queda y el límite de pasajeros aplican a todo conductor menor de 18, así que terminan el día que cumples 18.",
+      "source": "Tex. Transp. Code §545.424; curriculum 9.3"
+    },
+    {
+      "id": "M09-026",
+      "chapter": "9.3",
+      "en": {
+        "q": "Why does the Texas GDL system limit night driving, phone use and teen passengers?",
+        "options": [
+          "To reduce traffic congestion at night.",
+          "Each targets a leading cause of crashes for new drivers.",
+          "To raise money from fines.",
+          "Because insurance companies require it in every state."
+        ]
+      },
+      "es": {
+        "q": "¿Por qué el sistema GDL de Texas limita el manejo de noche, el uso del teléfono y los pasajeros adolescentes?",
+        "options": [
+          "Para reducir el tráfico de noche.",
+          "Cada una de estas limitaciones ataca una de las causas principales de choques entre conductores nuevos.",
+          "Para recaudar dinero de multas.",
+          "Porque las aseguradoras lo exigen en todos los estados."
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Night driving, distraction and peer passengers are proven risk multipliers for inexperienced drivers.",
+      "explanation_es": "Manejar de noche, las distracciones y los pasajeros de tu edad son factores comprobados que multiplican el riesgo para conductores sin experiencia.",
+      "source": "Curriculum 9.3"
+    },
+    {
+      "id": "M09-027",
+      "chapter": "9.4",
+      "en": {
+        "q": "You are driving through an alley behind a strip mall. There is no speed sign. What is the prima facie speed limit?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "30 mph"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando por un callejón detrás de una plaza comercial. No hay letrero de velocidad. ¿Cuál es el límite de velocidad prima facie?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "30 mph"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The statutory default for an alley in an urban district is 15 mph.",
+      "explanation_es": "El límite por ley para un callejón en un distrito urbano es de 15 mph.",
+      "source": "Tex. Transp. Code §545.352(b); curriculum 9.4"
+    },
+    {
+      "id": "M09-028",
+      "chapter": "9.4",
+      "en": {
+        "q": "Outside any city, you are on a U.S.-numbered highway and see no speed-limit sign. What is the statutory default limit?",
+        "options": [
+          "55 mph",
+          "60 mph",
+          "65 mph",
+          "70 mph"
+        ]
+      },
+      "es": {
+        "q": "Fuera de cualquier ciudad, vas por una carretera con número de EE. UU. y no ves ningún letrero de límite de velocidad. ¿Cuál es el límite por ley?",
+        "options": [
+          "55 mph",
+          "60 mph",
+          "65 mph",
+          "70 mph"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "On a highway numbered by Texas or the United States outside an urban district, the prima facie limit is 70 mph unless a different limit is posted.",
+      "explanation_es": "En una carretera numerada por Texas o por Estados Unidos fuera de un distrito urbano, el límite prima facie es de 70 mph a menos que haya otro límite puesto.",
+      "source": "Tex. Transp. Code §545.352(b)"
+    },
+    {
+      "id": "M09-029",
+      "chapter": "9.4",
+      "en": {
+        "q": "A stadium is letting out. The road is posted 40 mph, but crowds are crossing between cars and visibility is poor. You drive exactly 40. Can you be cited?",
+        "options": [
+          "No; driving at the posted limit is always legal.",
+          "Only if you hit someone.",
+          "Yes; you must drive at a speed that is reasonable and prudent for the conditions, which can be below the posted limit.",
+          "Only if you are over 40 mph."
+        ]
+      },
+      "es": {
+        "q": "Está saliendo la gente de un estadio. El límite puesto es de 40 mph, pero hay multitudes cruzando entre los carros y poca visibilidad. Vas exactamente a 40. ¿Te pueden multar?",
+        "options": [
+          "No; manejar al límite puesto siempre es legal.",
+          "Solo si atropellas a alguien.",
+          "Sí; debes manejar a una velocidad razonable y prudente para las condiciones, que puede ser menor que el límite puesto.",
+          "Solo si vas a más de 40 mph."
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "§545.351(b) requires a speed that is reasonable and prudent for actual conditions, including pedestrians and visibility.",
+      "explanation_es": "El §545.351(b) exige una velocidad razonable y prudente para las condiciones reales, incluyendo peatones y visibilidad.",
+      "source": "Tex. Transp. Code §545.351(b); curriculum 9.4"
+    },
+    {
+      "id": "M09-030",
+      "chapter": "9.4",
+      "en": {
+        "q": "You are driving on a public beach on the Texas coast, and no speed limit is posted. What is the prima facie speed limit?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "25 mph",
+          "30 mph"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando en una playa pública de la costa de Texas, y no hay límite de velocidad puesto. ¿Cuál es el límite de velocidad prima facie?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "25 mph",
+          "30 mph"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The statutory default on a beach is 15 mph, because people, children and vehicles share the same sand.",
+      "explanation_es": "El límite por ley en una playa es de 15 mph, porque la gente, los niños y los vehículos comparten la misma arena.",
+      "source": "Tex. Transp. Code §545.352(b)"
+    },
+    {
+      "id": "M09-031",
+      "chapter": "9.4",
+      "en": {
+        "q": "What does it mean that Texas speed limits are \"prima facie\" limits?",
+        "options": [
+          "They are suggestions with no legal effect.",
+          "They apply only when a police officer is present.",
+          "They apply only on roads without signs.",
+          "Exceeding the limit is evidence that your speed was unsafe, and the posted speed is presumed safe only in normal conditions."
+        ]
+      },
+      "es": {
+        "q": "¿Qué significa que los límites de velocidad de Texas sean límites \"prima facie\"?",
+        "options": [
+          "Son sugerencias sin efecto legal.",
+          "Solo aplican cuando hay un policía presente.",
+          "Solo aplican en calles sin letreros.",
+          "Pasarse del límite es evidencia de que tu velocidad era insegura, y la velocidad puesta se presume segura solo en condiciones normales."
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A prima facie limit is presumed safe. Going faster is evidence of unsafe speed, and conditions can make even the posted speed unsafe.",
+      "explanation_es": "Un límite prima facie se presume seguro. Ir más rápido es evidencia de velocidad insegura, y las condiciones pueden hacer que aun la velocidad puesta sea insegura.",
+      "source": "Tex. Transp. Code §545.351; curriculum 9.4"
+    },
+    {
+      "id": "M09-032",
+      "chapter": "9.5",
+      "en": {
+        "q": "A 16-year-old provisional driver is on a highway at dusk when he sees a tow truck with flashing lights on the shoulder. Which set of actions follows Texas law?",
+        "options": [
+          "Headlights on, phone untouched, and move over a lane or slow to 20 below the limit.",
+          "Headlights optional, quick text allowed, keep speed.",
+          "Hands-free call allowed, move over only if it is a police car.",
+          "Hazard lights on and stop behind the tow truck."
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 16 años con licencia provisional va por una carretera al anochecer y ve una grúa con luces intermitentes en el acotamiento. ¿Qué conjunto de acciones cumple con la ley de Texas?",
+        "options": [
+          "Faros prendidos, el teléfono sin tocar, y cambiarse de carril o bajar a 20 por debajo del límite.",
+          "Faros opcionales, se permite un texto rápido, mantener la velocidad.",
+          "Se permite una llamada con manos libres, y cambiarse de carril solo si es una patrulla.",
+          "Prender las intermitentes y pararse detrás de la grúa."
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Several Texas rules apply at once: headlights after dusk, no wireless device under 18, and move over or slow down for a tow truck with lights.",
+      "explanation_es": "Varias reglas de Texas aplican a la vez: faros al anochecer, ningún dispositivo inalámbrico para menores de 18, y cambiarse de carril o bajar la velocidad por una grúa con luces.",
+      "source": "Tex. Transp. Code §§547.302, 545.424, 545.157"
+    }
+  ]
+}

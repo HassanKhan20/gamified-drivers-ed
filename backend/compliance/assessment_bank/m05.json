@@ -1,0 +1,969 @@
+{
+  "module": 5,
+  "title_en": "Sharing the Roadway",
+  "title_es": "Compartir el camino",
+  "questions": [
+    {
+      "id": "M05-001",
+      "chapter": "5.1",
+      "en": {
+        "q": "How much following distance does the Texas Driver Handbook recommend when you are behind a motorcycle?",
+        "options": [
+          "1 to 2 seconds",
+          "2 to 3 seconds",
+          "At least 4 to 6 seconds",
+          "At least 10 seconds"
+        ]
+      },
+      "es": {
+        "q": "¿Cuánta distancia de seguimiento recomienda el Manual del Conductor de Texas cuando vas detrás de una motocicleta?",
+        "options": [
+          "1 a 2 segundos",
+          "2 a 3 segundos",
+          "Al menos 4 a 6 segundos",
+          "Al menos 10 segundos"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Motorcycles can stop quickly and riders may need room to avoid hazards, so the handbook recommends at least four to six seconds.",
+      "explanation_es": "Las motos pueden frenar rápido y el motociclista puede necesitar espacio para esquivar peligros, por eso el manual recomienda al menos cuatro a seis segundos.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (share the road with motorcycles)"
+    },
+    {
+      "id": "M05-002",
+      "chapter": "5.1",
+      "en": {
+        "q": "You are waiting to pull out, and an approaching motorcycle has its right turn signal blinking. What should you do?",
+        "options": [
+          "Pull out right away, since the rider has signaled a turn",
+          "Wait until you are sure it is actually turning",
+          "Flash your headlights to tell the rider to go ahead and turn",
+          "Pull out halfway so the rider knows you plan to go"
+        ]
+      },
+      "es": {
+        "q": "Estás esperando para salir y una motocicleta que se acerca trae la direccional derecha prendida. ¿Qué debes hacer?",
+        "options": [
+          "Salir de inmediato, porque el motociclista ya señaló la vuelta",
+          "Esperar hasta estar seguro de que de verdad va a dar vuelta",
+          "Echarle las luces para decirle que dé la vuelta",
+          "Salir a medias para que sepa que piensas pasar"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Motorcycle signals often do not cancel themselves, and riders may forget them. Confirm the turn before you move.",
+      "explanation_es": "Las direccionales de las motos muchas veces no se apagan solas y el motociclista puede olvidarlas. Confirma que va a dar vuelta antes de moverte.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (signal your intentions)"
+    },
+    {
+      "id": "M05-003",
+      "chapter": "5.1",
+      "en": {
+        "q": "You want to turn right at the next corner, and a cyclist is riding along the right edge of your lane just ahead. What is the safe way to turn?",
+        "options": [
+          "Speed up, pass the cyclist, and turn right in front of them",
+          "Turn right beside the cyclist, since bikes must stop for cars",
+          "Honk so the cyclist moves up onto the sidewalk",
+          "Slow down and turn behind the cyclist, not across their path"
+        ]
+      },
+      "es": {
+        "q": "Quieres dar vuelta a la derecha en la siguiente esquina, y un ciclista va por la orilla derecha de tu carril un poco adelante. ¿Cuál es la forma segura de dar la vuelta?",
+        "options": [
+          "Acelerar, rebasar al ciclista y dar vuelta a la derecha enfrente de él",
+          "Dar vuelta junto al ciclista, porque las bicis deben pararse por los carros",
+          "Tocar el claxon para que el ciclista se suba a la banqueta",
+          "Bajar la velocidad y dar vuelta detrás del ciclista, no cruzando su camino"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Turning right across a cyclist's path is one of the most common car-bike crashes. Merge behind the bicycle traffic before turning.",
+      "explanation_es": "Dar vuelta a la derecha cruzando el camino de un ciclista es uno de los choques más comunes entre carro y bicicleta. Ponte detrás de la bicicleta antes de dar vuelta.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (share the road with bicycles)"
+    },
+    {
+      "id": "M05-004",
+      "chapter": "5.1",
+      "en": {
+        "q": "A cyclist is riding in the middle of a narrow lane that is too tight for a car and a bike side by side. What should you do?",
+        "options": [
+          "Squeeze past in the same lane, since bikes must keep to the right",
+          "Honk until the cyclist moves over to the edge of the road",
+          "Stay behind and pass only by moving fully into another lane",
+          "Follow closely so the cyclist knows to speed up"
+        ]
+      },
+      "es": {
+        "q": "Un ciclista va por el centro de un carril angosto donde no caben un carro y una bicicleta lado a lado. ¿Qué debes hacer?",
+        "options": [
+          "Pasar apretado en el mismo carril, porque las bicis deben ir a la derecha",
+          "Tocar el claxon hasta que el ciclista se haga a la orilla",
+          "Quedarte atrás y rebasar solo pasándote por completo a otro carril",
+          "Seguirlo de cerca para que sepa que debe ir más rápido"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "When a lane is too narrow to share, the cyclist may take the full lane. Pass at a safe distance, using another lane.",
+      "explanation_es": "Cuando un carril es demasiado angosto para compartir, el ciclista puede usar todo el carril. Rebásalo a una distancia segura, usando otro carril.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (rules for motorists and bicyclists)"
+    },
+    {
+      "id": "M05-005",
+      "chapter": "5.1",
+      "en": {
+        "q": "A cyclist is waiting in the left-turn lane at a light, signaling to turn left. How should you treat the cyclist?",
+        "options": [
+          "As a pedestrian who should be using the crosswalk instead",
+          "Like any other vehicle in that lane",
+          "As an obstacle you may pass within the same lane",
+          "As a rider breaking the law by leaving the right edge"
+        ]
+      },
+      "es": {
+        "q": "Un ciclista espera en el carril de vuelta a la izquierda en un semáforo, señalando que va a dar vuelta. ¿Cómo debes tratarlo?",
+        "options": [
+          "Como a un peatón que debería usar el cruce peatonal",
+          "Como a cualquier otro vehículo en ese carril",
+          "Como un obstáculo que puedes rebasar en el mismo carril",
+          "Como alguien que viola la ley al dejar la orilla derecha"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A bicycle is a vehicle. Cyclists may leave the right edge to prepare for a left turn, just as a car would.",
+      "explanation_es": "La bicicleta es un vehículo. El ciclista puede dejar la orilla derecha para prepararse a dar vuelta a la izquierda, igual que un carro.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (share the road with bicycles)"
+    },
+    {
+      "id": "M05-006",
+      "chapter": "5.1",
+      "en": {
+        "q": "A motorcycle is riding in the left part of your lane ahead of you, leaving space on the right. Can you pull up beside it in the same lane?",
+        "options": [
+          "No; it is entitled to the full lane",
+          "Yes, if there is enough room for your car beside it",
+          "Yes, but only on multi-lane highways",
+          "Yes, as long as you tap the horn first"
+        ]
+      },
+      "es": {
+        "q": "Una motocicleta va por la parte izquierda de tu carril adelante de ti, dejando espacio a la derecha. ¿Puedes ponerte a su lado en el mismo carril?",
+        "options": [
+          "No; tiene derecho a todo el carril",
+          "Sí, si cabe tu carro a su lado",
+          "Sí, pero solo en carreteras de varios carriles",
+          "Sí, siempre que toques el claxon antes"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A motorcyclist may need the whole lane to maneuver. Never share a lane with a motorcycle.",
+      "explanation_es": "El motociclista puede necesitar todo el carril para maniobrar. Nunca compartas un carril con una moto.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (respect a motorcycle)"
+    },
+    {
+      "id": "M05-007",
+      "chapter": "5.1",
+      "en": {
+        "q": "On a windy day you are about to pass a motorcyclist on a two-lane highway. What should you keep in mind?",
+        "options": [
+          "Wind doesn't affect motorcycles much because they ride low to the ground",
+          "Pass as close as possible so you spend less time beside the rider",
+          "Honk as you pass so the rider holds a steady line in the lane",
+          "A gust can push the motorcycle across its lane, so leave extra room"
+        ]
+      },
+      "es": {
+        "q": "En un día con mucho viento estás por rebasar a un motociclista en una carretera de dos carriles. ¿Qué debes tener en cuenta?",
+        "options": [
+          "El viento casi no afecta a las motos porque van bajitas",
+          "Pasa lo más cerca posible para estar menos tiempo junto a él",
+          "Toca el claxon al pasar para que se mantenga firme en su carril",
+          "Una ráfaga puede empujar la moto a lo ancho de su carril, así que deja más espacio"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The handbook warns that a gust can move a motorcycle across an entire lane. Give the rider space.",
+      "explanation_es": "El manual advierte que una ráfaga puede mover una moto a lo ancho de todo el carril. Dale espacio al motociclista.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (strong winds)"
+    },
+    {
+      "id": "M05-008",
+      "chapter": "5.1",
+      "en": {
+        "q": "You are about to turn left across oncoming traffic. You looked and saw no cars. What extra step most reduces the risk of hitting a motorcycle or bicycle?",
+        "options": [
+          "Turn faster so you are crossing the lanes for less time",
+          "Listen for engine noise, since you'll hear a motorcycle coming",
+          "Take a second look specifically for motorcycles, bikes, and people",
+          "Flash your headlights before turning so others will wait"
+        ]
+      },
+      "es": {
+        "q": "Estás por dar vuelta a la izquierda cruzando el tráfico de frente. Miraste y no viste carros. ¿Qué paso extra reduce más el riesgo de chocar con una moto o una bicicleta?",
+        "options": [
+          "Dar la vuelta más rápido para cruzar menos tiempo los carriles",
+          "Escuchar el motor, porque una moto se oye venir",
+          "Dar un segundo vistazo buscando motos, bicis y personas",
+          "Echar las luces antes de dar vuelta para que los demás esperen"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Your brain scans for car-shaped objects and can filter out smaller ones. A separate look for two-wheelers counters this.",
+      "explanation_es": "Tu cerebro busca formas de carro y puede ignorar las más pequeñas. Un vistazo aparte buscando vehículos de dos ruedas lo contrarresta.",
+      "source": "Goodlane ch. 5.1; Texas Driver Handbook DL-7 ch. 9 (motorcycle awareness)"
+    },
+    {
+      "id": "M05-009",
+      "chapter": "5.2",
+      "en": {
+        "q": "You have just passed an 18-wheeler on the highway. When is it safe to move back into its lane in front of it?",
+        "options": [
+          "As soon as your rear bumper has cleared its front bumper",
+          "When you can see the whole front of the truck in your rearview mirror",
+          "When the truck driver honks to let you back in",
+          "After you count two seconds past the truck's cab"
+        ]
+      },
+      "es": {
+        "q": "Acabas de rebasar a un tráiler en la carretera. ¿Cuándo es seguro regresar a su carril enfrente de él?",
+        "options": [
+          "En cuanto tu defensa trasera pase su defensa delantera",
+          "Cuando veas todo el frente del tráiler en tu espejo retrovisor",
+          "Cuando el trailero toque el claxon para dejarte entrar",
+          "Después de contar dos segundos pasando la cabina"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Seeing the whole front of the truck in your mirror means you are out of its front blind spot and have left it room to stop.",
+      "explanation_es": "Ver todo el frente del tráiler en tu espejo significa que saliste de su punto ciego delantero y le dejaste espacio para frenar.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (passing a truck)"
+    },
+    {
+      "id": "M05-010",
+      "chapter": "5.2",
+      "en": {
+        "q": "As you finish passing a truck at night, the truck driver briefly flashes the headlights. What does that usually mean?",
+        "options": [
+          "It is clear for you to move back in",
+          "You are driving too slowly for the lane you are in",
+          "You must pull onto the shoulder and let the truck by",
+          "Your own headlights are off and need to be turned on"
+        ]
+      },
+      "es": {
+        "q": "Al terminar de rebasar un tráiler de noche, el trailero te echa las luces brevemente. ¿Qué significa normalmente?",
+        "options": [
+          "Que ya puedes regresar al carril",
+          "Que vas demasiado lento para el carril en que vas",
+          "Que debes orillarte y dejar pasar al tráiler",
+          "Que tus faros están apagados y debes prenderlos"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The handbook notes truck drivers may flash their lights to signal that it is clear to move back in. Still confirm with your mirror.",
+      "explanation_es": "El manual dice que los traileros pueden echar las luces para indicar que ya puedes regresar. Aun así, confírmalo con tu espejo.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (passing a truck)"
+    },
+    {
+      "id": "M05-011",
+      "chapter": "5.2",
+      "en": {
+        "q": "A large truck is passing you on a highway. How can you help?",
+        "options": [
+          "Speed up so the truck cannot get in front of you",
+          "Move closer to the truck so the driver knows you see it",
+          "Brake hard so the truck can finish passing faster",
+          "Keep to the far side of your lane and ease off slightly"
+        ]
+      },
+      "es": {
+        "q": "Un camión grande te va rebasando en la carretera. ¿Cómo puedes ayudar?",
+        "options": [
+          "Acelerar para que el camión no se te ponga enfrente",
+          "Acercarte al camión para que el chofer sepa que lo ves",
+          "Frenar fuerte para que el camión termine de rebasar más rápido",
+          "Mantenerte del lado opuesto de tu carril y bajar un poco la velocidad"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Keeping to the far side and slowing slightly shortens the pass. Never speed up while a truck is passing you.",
+      "explanation_es": "Mantenerte del lado opuesto y bajar un poco la velocidad acorta el rebase. Nunca aceleres mientras un camión te rebasa.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (when a truck passes you)"
+    },
+    {
+      "id": "M05-012",
+      "chapter": "5.2",
+      "en": {
+        "q": "You are stopped behind a tractor-trailer at a light on an uphill grade. Where should you stop?",
+        "options": [
+          "As close as possible to its bumper so other cars cannot cut in",
+          "Directly behind the center of the trailer, where you are protected",
+          "Well back, in case it rolls back, and to the left so the driver sees you",
+          "Beside the trailer, so you can go around it when the light changes"
+        ]
+      },
+      "es": {
+        "q": "Estás parado detrás de un tráiler en un semáforo en una subida. ¿Dónde debes pararte?",
+        "options": [
+          "Lo más cerca posible de su defensa para que no se metan otros carros",
+          "Justo detrás del centro del remolque, donde vas protegido",
+          "Bastante atrás por si se va para atrás, y a la izquierda para que el chofer te vea",
+          "Al lado del remolque, para rodearlo cuando cambie la luz"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A truck may drift back when starting on a hill, and staying left in your lane helps the driver see you in the mirror.",
+      "explanation_es": "Un tráiler puede irse para atrás al arrancar en subida, y quedarte a la izquierda de tu carril ayuda a que el chofer te vea por el espejo.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (following a truck)"
+    },
+    {
+      "id": "M05-013",
+      "chapter": "5.2",
+      "en": {
+        "q": "You are following a large truck at night. What should you do with your headlights?",
+        "options": [
+          "Use high beams so you can see past the side of the trailer",
+          "Use low beams, because high beams glare off its mirrors",
+          "Turn them off and drive with only your parking lights",
+          "Flash them now and then so the driver knows you are there"
+        ]
+      },
+      "es": {
+        "q": "Vas detrás de un camión grande de noche. ¿Qué debes hacer con tus faros?",
+        "options": [
+          "Usar luces altas para ver más allá del costado del remolque",
+          "Usar luces bajas, porque las altas deslumbran en sus espejos",
+          "Apagarlas y manejar solo con las luces de estacionamiento",
+          "Echarlas de vez en cuando para que el chofer sepa que estás ahí"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Bright lights behind a truck bounce off its side mirrors into the driver's eyes. Always dim when following a truck.",
+      "explanation_es": "Las luces altas detrás de un camión rebotan en sus espejos laterales y le dan en los ojos al chofer. Siempre baja las luces al seguir a un camión.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (following a truck at night)"
+    },
+    {
+      "id": "M05-014",
+      "chapter": "5.2",
+      "en": {
+        "q": "A truck is stopped across the road, preparing to back into a loading dock. What should you do?",
+        "options": [
+          "Wait until the truck finishes backing",
+          "Drive behind the truck quickly before it starts moving",
+          "Honk so the driver lets you through first",
+          "Go around in front of the cab using the shoulder"
+        ]
+      },
+      "es": {
+        "q": "Un camión está parado atravesado en la calle, preparándose para echarse de reversa a un andén de carga. ¿Qué debes hacer?",
+        "options": [
+          "Esperar a que el camión termine de echarse de reversa",
+          "Pasar rápido por detrás antes de que se mueva",
+          "Tocar el claxon para que el chofer te deje pasar primero",
+          "Rodear por enfrente de la cabina usando el acotamiento"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Passing behind a backing truck puts you in its blind spot. Wait for the maneuver to finish.",
+      "explanation_es": "Pasar por detrás de un camión que se echa de reversa te pone en su punto ciego. Espera a que termine la maniobra.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (backing crashes)"
+    },
+    {
+      "id": "M05-015",
+      "chapter": "5.2",
+      "en": {
+        "q": "You are waiting to cross a highway and see a tractor-trailer approaching. Why should you be extra careful judging the gap?",
+        "options": [
+          "Trucks are required to speed up when approaching intersections",
+          "Trucks must stop for any vehicle waiting to cross the highway",
+          "A truck's high headlights make it look closer than it really is",
+          "Its size makes it look slower and farther away than it is"
+        ]
+      },
+      "es": {
+        "q": "Estás esperando para cruzar una carretera y ves que se acerca un tráiler. ¿Por qué debes tener mucho cuidado al calcular el espacio?",
+        "options": [
+          "Los tráileres deben acelerar al acercarse a las intersecciones",
+          "Los tráileres deben pararse por cualquier vehículo que espere cruzar",
+          "Los faros altos del tráiler lo hacen ver más cerca de lo que está",
+          "Su tamaño lo hace ver más lento y más lejos de lo que está"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The handbook warns that many car-truck crashes at intersections happen because drivers underestimate how fast a truck is approaching.",
+      "explanation_es": "El manual advierte que muchos choques entre carro y tráiler en intersecciones pasan porque los conductores calculan mal qué tan rápido se acerca.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (size and speed of a tractor-trailer)"
+    },
+    {
+      "id": "M05-016",
+      "chapter": "5.2",
+      "en": {
+        "q": "Traffic is about to squeeze into one lane at a construction zone, and a truck is next to you. What should you do?",
+        "options": [
+          "Speed up to get in front of the truck before your lane ends",
+          "Stay beside the truck until the very last cone",
+          "Let the truck go ahead, or stay behind it",
+          "Cut in front and brake so the truck keeps a longer gap"
+        ]
+      },
+      "es": {
+        "q": "El tráfico está por pasar a un solo carril en una zona de construcción y un camión va a tu lado. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para meterte enfrente antes de que se acabe tu carril",
+          "Quedarte al lado del camión hasta el último cono",
+          "Dejar que el camión pase primero, o quedarte detrás",
+          "Meterte enfrente y frenar para que el camión deje más espacio"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Racing a truck to a single-lane zone takes away its stopping cushion. The handbook says slow down or stay behind.",
+      "explanation_es": "Ganarle a un camión para entrar a una zona de un carril le quita su espacio para frenar. El manual dice que bajes la velocidad o te quedes detrás.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (cutting off a vehicle)"
+    },
+    {
+      "id": "M05-017",
+      "chapter": "5.3",
+      "en": {
+        "q": "On a highway with two lanes in your direction, a city garbage truck is stopped on the shoulder with its lights flashing. What does Texas law require?",
+        "options": [
+          "Nothing, because a garbage truck is not an emergency vehicle",
+          "Move out of the lane next to it, or slow to 20 below the limit",
+          "Stop behind the truck and wait until it pulls away",
+          "Honk to let the crew know that you are passing"
+        ]
+      },
+      "es": {
+        "q": "En una carretera con dos carriles en tu dirección, un camión de basura de la ciudad está parado en el acotamiento con las luces intermitentes prendidas. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Nada, porque un camión de basura no es vehículo de emergencia",
+          "Salirte del carril junto a él, o bajar a 20 menos del límite",
+          "Pararte detrás del camión y esperar a que se vaya",
+          "Tocar el claxon para avisar a los trabajadores que vas pasando"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The Move Over or Slow Down law also covers stationary solid-waste and recycling trucks, utility, TxDOT and highway-maintenance, tow, and (since 2025) animal-control and parking-enforcement vehicles using their lights.",
+      "explanation_es": "La ley Muévete o Reduce la Velocidad también cubre camiones de basura y reciclaje parados, vehículos de servicios públicos, de TxDOT y mantenimiento de carreteras, grúas y (desde 2025) de control de animales y de estacionamiento con las luces prendidas.",
+      "source": "Transp. Code §545.157 (as amended 2025); TxDOT Move Over or Slow Down"
+    },
+    {
+      "id": "M05-018",
+      "chapter": "5.3",
+      "en": {
+        "q": "On a residential street posted at 20 mph, a police car is stopped at the curb with its lights flashing. If you can't change lanes, what is the most you may drive as you pass?",
+        "options": [
+          "5 mph",
+          "10 mph",
+          "15 mph",
+          "20 mph"
+        ]
+      },
+      "es": {
+        "q": "En una calle residencial con límite de 20 mph, una patrulla está parada junto a la banqueta con las luces prendidas. Si no puedes cambiarte de carril, ¿cuál es la velocidad máxima a la que puedes pasar?",
+        "options": [
+          "5 mph",
+          "10 mph",
+          "15 mph",
+          "20 mph"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "When the posted limit is under 25 mph, the slow-down option is 5 mph. At 25 mph or more it is 20 mph below the limit.",
+      "explanation_es": "Cuando el límite es menor de 25 mph, la opción de bajar la velocidad es 5 mph. Con 25 mph o más, es 20 mph menos del límite.",
+      "source": "Transp. Code §545.157(b); TxDOT Move Over or Slow Down"
+    },
+    {
+      "id": "M05-019",
+      "chapter": "5.3",
+      "en": {
+        "q": "On a two-lane country road (one lane each way), a tow truck is working on the shoulder with its lights on. The posted limit is 60 mph. What must you do?",
+        "options": [
+          "Slow to 40 mph or less",
+          "Cross the center line into the oncoming lane to give it room",
+          "Keep 60 mph, because the law applies only on multi-lane highways",
+          "Stop and wait in your lane until the tow truck leaves"
+        ]
+      },
+      "es": {
+        "q": "En un camino rural de dos carriles (uno en cada sentido), una grúa está trabajando en el acotamiento con las luces prendidas. El límite es de 60 mph. ¿Qué debes hacer?",
+        "options": [
+          "Bajar a 40 mph o menos",
+          "Cruzar la línea central al carril contrario para darle espacio",
+          "Seguir a 60 mph, porque la ley solo aplica en carreteras de varios carriles",
+          "Pararte en tu carril hasta que se vaya la grúa"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Vacating the lane applies when there are two or more lanes in your direction. Otherwise you slow to 20 mph below the limit.",
+      "explanation_es": "Salirte del carril aplica cuando hay dos o más carriles en tu dirección. Si no, bajas a 20 mph menos del límite.",
+      "source": "Transp. Code §545.157(b)"
+    },
+    {
+      "id": "M05-020",
+      "chapter": "5.3",
+      "en": {
+        "q": "An ambulance with its siren on is coming up behind you on a city street. What must you do?",
+        "options": [
+          "Speed up so you stay ahead of it and out of its way",
+          "Stop right where you are in your lane",
+          "Pull to the left so it can pass on your right side",
+          "Pull to the right edge and stop, clear of any intersection"
+        ]
+      },
+      "es": {
+        "q": "Una ambulancia con la sirena prendida viene detrás de ti en una calle de la ciudad. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para mantenerte adelante y fuera de su camino",
+          "Pararte ahí mismo en tu carril",
+          "Hacerte a la izquierda para que pase por tu derecha",
+          "Orillarte a la derecha y pararte, fuera de cualquier intersección"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Yield to emergency vehicles using sirens or lights by pulling to the right edge and stopping. If you can't pull right, slow down and leave a clear path.",
+      "explanation_es": "Cede el paso a los vehículos de emergencia con sirena o luces orillándote a la derecha y parándote. Si no puedes, baja la velocidad y deja el camino libre.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (yield to emergency vehicles); Transp. Code §545.156"
+    },
+    {
+      "id": "M05-021",
+      "chapter": "5.3",
+      "en": {
+        "q": "A fire truck answering an alarm passes you with its lights flashing, going the same way you are. How closely may you follow it?",
+        "options": [
+          "No closer than 100 feet",
+          "No closer than 50 feet",
+          "No closer than 500 feet",
+          "As close as traffic allows"
+        ]
+      },
+      "es": {
+        "q": "Un camión de bomberos que va a una emergencia te rebasa con las luces prendidas, en tu misma dirección. ¿Qué tan cerca lo puedes seguir?",
+        "options": [
+          "No a menos de 100 pies",
+          "No a menos de 50 pies",
+          "No a menos de 500 pies",
+          "Tan cerca como lo permita el tráfico"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "You may not follow within 500 feet of a fire truck answering an alarm or an ambulance with its flashing red lights on.",
+      "explanation_es": "No puedes seguir a menos de 500 pies a un camión de bomberos que va a una emergencia ni a una ambulancia con las luces rojas prendidas.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (yield to emergency vehicles)"
+    },
+    {
+      "id": "M05-022",
+      "chapter": "5.3",
+      "en": {
+        "q": "You approach a crash scene where a stopped patrol car has its lights on. An officer in the road waves you to continue in the lane next to the patrol car. What should you do?",
+        "options": [
+          "Stop and wait, since the Move Over law bans using that lane",
+          "Follow the officer's direction and pass carefully",
+          "Make a U-turn so you avoid the crash scene entirely",
+          "Speed up so you clear the crash scene quickly"
+        ]
+      },
+      "es": {
+        "q": "Te acercas a un choque donde hay una patrulla parada con las luces prendidas. Un oficial en el camino te hace señas para que sigas por el carril junto a la patrulla. ¿Qué debes hacer?",
+        "options": [
+          "Pararte y esperar, porque la ley Move Over prohíbe usar ese carril",
+          "Seguir la indicación del oficial y pasar con cuidado",
+          "Dar vuelta en U para evitar la escena por completo",
+          "Acelerar para salir rápido de la escena del choque"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The Move Over rule applies unless a police officer directs you otherwise. An officer's directions take priority.",
+      "explanation_es": "La regla Move Over aplica a menos que un oficial de policía te indique otra cosa. Las indicaciones del oficial tienen prioridad.",
+      "source": "Transp. Code §545.157(b)"
+    },
+    {
+      "id": "M05-023",
+      "chapter": "5.3",
+      "en": {
+        "q": "A driver ignores the Move Over law and injures a TxDOT worker on the shoulder. How does Texas treat that offense?",
+        "options": [
+          "As a more serious crime that can bring jail time",
+          "The same as any first offense, with only a fine",
+          "As a warning if it is the driver's first violation",
+          "As a civil matter only, with no criminal charge filed"
+        ]
+      },
+      "es": {
+        "q": "Un conductor ignora la ley Move Over y lesiona a un trabajador de TxDOT en el acotamiento. ¿Cómo trata Texas ese delito?",
+        "options": [
+          "Como un delito más grave que puede llevar cárcel",
+          "Igual que cualquier primera infracción, solo con multa",
+          "Como advertencia si es la primera infracción del conductor",
+          "Solo como asunto civil, sin presentar cargos penales"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Causing bodily injury raises a Move Over violation to a Class A misdemeanor, punishable by jail and a fine of up to $4,000.",
+      "explanation_es": "Causar lesiones convierte una violación de Move Over en un delito menor Clase A, que puede castigarse con cárcel y una multa de hasta $4,000.",
+      "source": "Transp. Code §545.157(c); TxDOT Move Over or Slow Down"
+    },
+    {
+      "id": "M05-024",
+      "chapter": "5.4",
+      "en": {
+        "q": "A school bus ahead of you turns on flashing amber (yellow) lights. What does that tell you?",
+        "options": [
+          "It is pulling away from a stop, so you may now pass it",
+          "You may pass it if you do so before the red lights come on",
+          "It has broken down and will stay parked on the roadside",
+          "It is about to stop, so slow down and be ready to stop"
+        ]
+      },
+      "es": {
+        "q": "Un autobús escolar adelante de ti prende las luces ámbar (amarillas) intermitentes. ¿Qué te indica?",
+        "options": [
+          "Que va arrancando de una parada, así que ya puedes rebasarlo",
+          "Que puedes rebasarlo si lo haces antes de que se prendan las rojas",
+          "Que se descompuso y se va a quedar a un lado del camino",
+          "Que está por pararse, así que baja la velocidad y prepárate para parar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Amber lights are the warning before the red lights and stop arm. Slow down instead of trying to beat the bus.",
+      "explanation_es": "Las luces ámbar son el aviso antes de las luces rojas y el brazo de alto. Baja la velocidad en vez de tratar de ganarle al autobús.",
+      "source": "Goodlane ch. 5.4; Texas Driver Handbook DL-7 ch. 4"
+    },
+    {
+      "id": "M05-025",
+      "chapter": "5.4",
+      "en": {
+        "q": "You are stopped for a school bus with flashing red lights. Which of these allows you to go?",
+        "options": [
+          "The last child you can see has reached the sidewalk",
+          "You have waited at least 30 seconds with no children in sight",
+          "The bus driver signals you to proceed",
+          "You are in the lane farthest from the bus"
+        ]
+      },
+      "es": {
+        "q": "Estás parado por un autobús escolar con luces rojas intermitentes. ¿Cuál de estas cosas te permite seguir?",
+        "options": [
+          "Que el último niño que ves llegó a la banqueta",
+          "Que esperaste al menos 30 segundos sin ver niños",
+          "Que el chofer del autobús te haga señas para avanzar",
+          "Que vas en el carril más lejano al autobús"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Do not pass until the bus resumes motion, the driver signals you to proceed, or the red lights stop flashing.",
+      "explanation_es": "No rebases hasta que el autobús vuelva a moverse, el chofer te haga señas para avanzar o las luces rojas dejen de parpadear.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (yield right-of-way to school buses); Transp. Code §545.066"
+    },
+    {
+      "id": "M05-026",
+      "chapter": "5.4",
+      "en": {
+        "q": "On a five-lane road with a painted center turn lane and no median, a school bus stops on the other side with red lights flashing. You are heading the opposite way. What must you do?",
+        "options": [
+          "Keep going, because you are on the opposite side of the road",
+          "Stop, because a turn lane is not a physical barrier",
+          "Slow to 20 mph and pass carefully while watching for children",
+          "Move to the far lane and keep going at normal speed"
+        ]
+      },
+      "es": {
+        "q": "En un camino de cinco carriles con un carril central para dar vuelta pintado y sin camellón, un autobús escolar se para del otro lado con las luces rojas prendidas. Tú vas en sentido contrario. ¿Qué debes hacer?",
+        "options": [
+          "Seguir, porque vas del lado contrario del camino",
+          "Pararte, porque un carril de vuelta no es una barrera física",
+          "Bajar a 20 mph y pasar con cuidado vigilando a los niños",
+          "Pasarte al carril más lejano y seguir a velocidad normal"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Only a real divider separating the roadways excuses oncoming traffic. Paint and turn lanes do not stop a child, so everyone stops.",
+      "explanation_es": "Solo un divisor real que separa los caminos exime al tráfico contrario. La pintura y los carriles de vuelta no detienen a un niño, así que todos se paran.",
+      "source": "Goodlane ch. 5.4; Transp. Code §545.066"
+    },
+    {
+      "id": "M05-027",
+      "chapter": "5.4",
+      "en": {
+        "q": "A school zone sign shows a 20 mph limit 'when flashing,' but the yellow lights are not flashing. What speed limit applies?",
+        "options": [
+          "The regular posted limit for that road",
+          "20 mph at all hours, whether flashing or not",
+          "10 mph below the regular limit for that road",
+          "Whatever speed feels safe for the area"
+        ]
+      },
+      "es": {
+        "q": "Una señal de zona escolar marca 20 mph 'cuando parpadee', pero las luces amarillas no están parpadeando. ¿Qué límite de velocidad aplica?",
+        "options": [
+          "El límite normal de ese camino",
+          "20 mph a toda hora, parpadee o no",
+          "10 mph menos del límite normal de ese camino",
+          "La velocidad que se sienta segura para la zona"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The school-zone limit is in effect when the yellow light is flashing or during the times posted. Otherwise the normal limit applies, but stay alert for children.",
+      "explanation_es": "El límite de zona escolar aplica cuando la luz amarilla parpadea o en el horario indicado. Si no, aplica el límite normal, pero ponte atento a los niños.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (school zone sign)"
+    },
+    {
+      "id": "M05-028",
+      "chapter": "5.4",
+      "en": {
+        "q": "What does a five-sided (pentagon-shaped) sign warn you about?",
+        "options": [
+          "A railroad crossing ahead",
+          "The start of a no-passing zone",
+          "A hospital or emergency entrance ahead",
+          "A school zone or school crossing"
+        ]
+      },
+      "es": {
+        "q": "¿De qué te avisa una señal de cinco lados (en forma de pentágono)?",
+        "options": [
+          "Un cruce de tren adelante",
+          "El inicio de una zona donde no se puede rebasar",
+          "Un hospital o una entrada de emergencias adelante",
+          "Una zona escolar o un cruce escolar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The pentagon shape is reserved for school advance and school crossing signs.",
+      "explanation_es": "La forma de pentágono se usa solo para señales de aviso de escuela y cruce escolar.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (signs by shape)"
+    },
+    {
+      "id": "M05-029",
+      "chapter": "5.4",
+      "en": {
+        "q": "You are 17 and driving through an active school zone. Your phone is connected hands-free. What does Texas law say?",
+        "options": [
+          "Hands-free calls are legal in school zones for drivers of every age",
+          "You may use it if you stay under the school-zone speed limit",
+          "You may not use it at all while driving, except in an emergency",
+          "You may use it, but only to send text messages by voice"
+        ]
+      },
+      "es": {
+        "q": "Tienes 17 años y vas manejando por una zona escolar activa. Tu teléfono está conectado en manos libres. ¿Qué dice la ley de Texas?",
+        "options": [
+          "Las llamadas con manos libres son legales en zonas escolares a cualquier edad",
+          "Puedes usarlo si vas abajo del límite de la zona escolar",
+          "No puedes usarlo para nada al manejar, salvo en una emergencia",
+          "Puedes usarlo, pero solo para mandar mensajes por voz"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The school-zone rule (§545.425) allows hands-free use for adults, but §545.424 bans all wireless use by drivers under 18, except in an emergency.",
+      "explanation_es": "La regla de zona escolar (§545.425) permite manos libres a los adultos, pero el §545.424 prohíbe todo uso de inalámbricos a conductores menores de 18, salvo en emergencia.",
+      "source": "Transp. Code §545.424 and §545.425"
+    },
+    {
+      "id": "M05-030",
+      "chapter": "5.4",
+      "en": {
+        "q": "Your parent is driving you through an active school crossing zone and picks up the phone to read a map. Under Texas law, this is:",
+        "options": [
+          "Legal, because reading a map is not the same as texting",
+          "Illegal, unless the car is stopped",
+          "Legal, as long as the car is going under 20 mph",
+          "Illegal only when a police officer is in the school zone"
+        ]
+      },
+      "es": {
+        "q": "Tu papá o tu mamá te lleva manejando por una zona escolar activa y agarra el teléfono para ver el mapa. Según la ley de Texas, esto es:",
+        "options": [
+          "Legal, porque ver un mapa no es lo mismo que textear",
+          "Ilegal, a menos que el carro esté parado",
+          "Legal, siempre que el carro vaya a menos de 20 mph",
+          "Ilegal solo cuando hay un policía en la zona escolar"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "§545.425 bans using a wireless device in an active school crossing zone unless the vehicle is stopped or the device is used hands-free.",
+      "explanation_es": "El §545.425 prohíbe usar un dispositivo inalámbrico en una zona escolar activa a menos que el vehículo esté parado o se use con manos libres.",
+      "source": "Transp. Code §545.425"
+    },
+    {
+      "id": "M05-031",
+      "chapter": "5.4",
+      "en": {
+        "q": "A driver is convicted a second time within five years of illegally passing a stopped school bus. Besides a higher fine, what can happen?",
+        "options": [
+          "License suspension of up to six months",
+          "Nothing more than what applied to the first offense",
+          "A warning letter from DPS, with no other penalty",
+          "The vehicle must be sold within 30 days"
+        ]
+      },
+      "es": {
+        "q": "Un conductor es condenado por segunda vez en cinco años por rebasar ilegalmente un autobús escolar parado. Además de una multa mayor, ¿qué puede pasar?",
+        "options": [
+          "Suspensión de la licencia hasta por seis meses",
+          "Nada más de lo que aplicó en la primera infracción",
+          "Una carta de advertencia del DPS, sin otra sanción",
+          "Tiene que vender el vehículo en 30 días"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A second conviction within five years carries a $1,000–$2,000 fine and possible license suspension of up to six months.",
+      "explanation_es": "Una segunda condena en cinco años trae una multa de $1,000 a $2,000 y posible suspensión de la licencia hasta por seis meses.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (Table: penalties for failure to yield to school bus)"
+    },
+    {
+      "id": "M05-032",
+      "chapter": "5.6",
+      "en": {
+        "q": "You see a round yellow sign with a black X and the letters R R. What does it mean?",
+        "options": [
+          "You must come to a full stop at this sign every time",
+          "A rest area is ahead on the right",
+          "The road ahead is closed for repairs",
+          "A railroad crossing is ahead"
+        ]
+      },
+      "es": {
+        "q": "Ves un letrero amarillo redondo con una X negra y las letras R R. ¿Qué significa?",
+        "options": [
+          "Que debes hacer alto total en este letrero siempre",
+          "Que adelante a la derecha hay un área de descanso",
+          "Que el camino de adelante está cerrado por reparaciones",
+          "Que adelante hay un cruce de ferrocarril"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The round shape is used for railroad advance warning signs. It gives you time to slow and check for trains.",
+      "explanation_es": "La forma redonda se usa para el aviso anticipado de ferrocarril. Te da tiempo de bajar la velocidad y revisar si viene tren.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (signs by shape); Goodlane ch. 5.6"
+    },
+    {
+      "id": "M05-033",
+      "chapter": "5.6",
+      "en": {
+        "q": "Under the crossbuck at a crossing, a small sign reads 2 TRACKS. What should this tell you?",
+        "options": [
+          "Trains use this crossing only twice a day",
+          "You may wait between the two tracks if traffic backs up",
+          "A second train may come on the other track",
+          "Only two vehicles at a time may cross the tracks"
+        ]
+      },
+      "es": {
+        "q": "Debajo de la cruz de San Andrés en un cruce, un letrero pequeño dice 2 TRACKS. ¿Qué debe decirte esto?",
+        "options": [
+          "Que los trenes pasan por este cruce solo dos veces al día",
+          "Que puedes esperar entre las dos vías si hay tráfico",
+          "Que puede venir un segundo tren por la otra vía",
+          "Que solo dos vehículos a la vez pueden cruzar las vías"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "One train can hide another on a second track. Wait until signals stop and you can see both tracks are clear.",
+      "explanation_es": "Un tren puede ocultar a otro en una segunda vía. Espera a que se apaguen las señales y veas que las dos vías están libres.",
+      "source": "Goodlane ch. 5.6; Texas Driver Handbook DL-7 ch. 4 (railroad crossings)"
+    },
+    {
+      "id": "M05-034",
+      "chapter": "5.6",
+      "en": {
+        "q": "You approach a crossing marked only with a crossbuck (no lights or gates) and see a train coming close, sounding its horn. What must you do?",
+        "options": [
+          "Speed up and cross before the train reaches the crossing",
+          "Stop 15 to 50 feet from the nearest rail until it passes",
+          "Slow down and cross carefully, since there are no gates",
+          "Stop with your front bumper right at the first rail"
+        ]
+      },
+      "es": {
+        "q": "Te acercas a un cruce marcado solo con una cruz de San Andrés (sin luces ni barreras) y ves que viene un tren cerca tocando el silbato. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar y cruzar antes de que el tren llegue al cruce",
+          "Detenerte a entre 15 y 50 pies del riel más cercano hasta que pase",
+          "Bajar la velocidad y cruzar con cuidado, porque no hay barreras",
+          "Detenerte con la defensa justo en el primer riel"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A train that is plainly visible and close requires you to stop in the 15-to-50-foot zone. Trains always have the right-of-way.",
+      "explanation_es": "Un tren visible y cercano te obliga a detenerte en la zona de 15 a 50 pies. Los trenes siempre tienen el derecho de paso.",
+      "source": "Transp. Code §545.251; Texas Driver Handbook DL-7 ch. 4"
+    },
+    {
+      "id": "M05-035",
+      "chapter": "5.6",
+      "en": {
+        "q": "Why is it unsafe to stop with your bumper right next to the first rail, even if your tires are off the track?",
+        "options": [
+          "The train overhangs the rails by at least three feet",
+          "The rails carry an electric current that can damage your car",
+          "The gate arm will come down on your windshield",
+          "Your car's vibration can set off the crossing signals"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué no es seguro detenerte con la defensa justo junto al primer riel, aunque tus llantas no estén sobre la vía?",
+        "options": [
+          "El tren sobresale de los rieles por lo menos tres pies",
+          "Los rieles llevan corriente eléctrica que puede dañar tu carro",
+          "La barrera va a bajar sobre tu parabrisas",
+          "La vibración de tu carro puede activar las señales del cruce"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The train's overhang is why Texas law requires you to stop at least 15 feet from the nearest rail.",
+      "explanation_es": "Lo que sobresale el tren es la razón por la que la ley de Texas exige detenerte por lo menos a 15 pies del riel más cercano.",
+      "source": "Goodlane ch. 5.6"
+    },
+    {
+      "id": "M05-036",
+      "chapter": "5.6",
+      "en": {
+        "q": "You come to a railroad crossing that has a regular STOP sign posted at it. No train is in sight and there are no lights or gates. What must you do?",
+        "options": [
+          "Slow down and cross without stopping if no train is in sight",
+          "Stop only if lights are flashing or gates are down",
+          "Stop right at the first rail so you can see down the tracks",
+          "Stop 15 to 50 feet from the nearest rail, then proceed carefully when it is safe"
+        ]
+      },
+      "es": {
+        "q": "Llegas a un cruce de ferrocarril que tiene una señal de ALTO normal. No se ve ningún tren y no hay luces ni barreras. ¿Qué debes hacer?",
+        "options": [
+          "Bajar la velocidad y cruzar sin detenerte si no se ve tren",
+          "Detenerte solo si las luces parpadean o las barreras están abajo",
+          "Detenerte justo en el primer riel para ver a lo largo de las vías",
+          "Detenerte a entre 15 y 50 pies del riel más cercano y avanzar con cuidado cuando sea seguro"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Where a stop sign is posted at a crossing, you must stop within 15 to 50 feet of the nearest rail every time, then proceed only when you can do so safely.",
+      "explanation_es": "Donde hay una señal de alto en un cruce, siempre debes detenerte a entre 15 y 50 pies del riel más cercano y avanzar solo cuando sea seguro.",
+      "source": "Transp. Code §545.252; Goodlane ch. 5.6"
+    },
+    {
+      "id": "M05-037",
+      "chapter": "5.6",
+      "en": {
+        "q": "You are driving near a light-rail line in downtown Dallas. Why do you need to be especially alert?",
+        "options": [
+          "Light-rail trains always stop for cars at street crossings",
+          "Light rail mostly runs at night, when it is harder to see",
+          "Light rail is very quiet and frequent, so you may not hear it",
+          "You may drive along the tracks whenever no train is in sight"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando cerca de una línea de tren ligero en el centro de Dallas. ¿Por qué debes estar muy atento?",
+        "options": [
+          "El tren ligero siempre se detiene por los carros en los cruces",
+          "El tren ligero pasa sobre todo de noche, cuando cuesta más verlo",
+          "El tren ligero es muy silencioso y frecuente, y tal vez no lo oigas",
+          "Puedes manejar sobre las vías cuando no se ve tren"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Light rail is quieter than most buses and cars. Obey all signals and gates and never stop or drive on the tracks.",
+      "explanation_es": "El tren ligero es más silencioso que la mayoría de los autobuses y carros. Obedece todas las señales y barreras y nunca te detengas ni manejes sobre las vías.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (share the road with light rail)"
+    }
+  ]
+}

@@ -1,0 +1,2555 @@
+{
+  "module": 1,
+  "title_en": "Driver Education & the Highway Transportation System",
+  "title_es": "Educación vial y el sistema de transporte vial",
+  "questions": [
+    {
+      "id": "M01-001",
+      "chapter": "1.1",
+      "en": {
+        "q": "Which state agency regulates driver education courses, including this Parent-Taught course?",
+        "options": [
+          "The Texas Department of Licensing and Regulation (TDLR)",
+          "The Texas Department of Public Safety (DPS)",
+          "The Texas Department of Transportation (TxDOT)",
+          "The Texas Education Agency (TEA)"
+        ]
+      },
+      "es": {
+        "q": "¿Qué agencia estatal regula los cursos de educación vial, incluido este curso impartido por los padres?",
+        "options": [
+          "El Departamento de Licencias y Regulación de Texas (TDLR)",
+          "El Departamento de Seguridad Pública de Texas (DPS)",
+          "El Departamento de Transporte de Texas (TxDOT)",
+          "La Agencia de Educación de Texas (TEA)"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "TDLR regulates driver education providers and courses. DPS issues licenses and gives the exams.",
+      "explanation_es": "El TDLR regula a los proveedores y cursos de educación vial. El DPS expide las licencias y aplica los exámenes.",
+      "source": "Goodlane ch. 1.1; TDLR driver education program"
+    },
+    {
+      "id": "M01-002",
+      "chapter": "1.1",
+      "en": {
+        "q": "Which agency issues Texas driver licenses and gives the knowledge and driving exams?",
+        "options": [
+          "The Texas Department of Licensing and Regulation (TDLR)",
+          "Your county tax assessor-collector's office",
+          "The driver education course provider",
+          "The Texas Department of Public Safety (DPS)"
+        ]
+      },
+      "es": {
+        "q": "¿Qué agencia expide las licencias de manejo de Texas y aplica los exámenes de conocimientos y de manejo?",
+        "options": [
+          "El Departamento de Licencias y Regulación de Texas (TDLR)",
+          "La oficina del recaudador de impuestos de tu condado",
+          "El proveedor del curso de educación vial",
+          "El Departamento de Seguridad Pública de Texas (DPS)"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "DPS licenses drivers and administers the exams. The course provider issues the DE-964 completion certificate.",
+      "explanation_es": "El DPS otorga las licencias y aplica los exámenes. El proveedor del curso expide el certificado de finalización DE-964.",
+      "source": "Goodlane ch. 1.1; Texas Driver Handbook DL-7 ch. 1"
+    },
+    {
+      "id": "M01-003",
+      "chapter": "1.1",
+      "en": {
+        "q": "In Texas, who writes the traffic laws that drivers must follow?",
+        "options": [
+          "The Texas Legislature",
+          "The Texas Department of Public Safety",
+          "Each driver education course provider",
+          "The Texas Department of Licensing and Regulation"
+        ]
+      },
+      "es": {
+        "q": "En Texas, ¿quién escribe las leyes de tránsito que deben seguir los conductores?",
+        "options": [
+          "La Legislatura de Texas",
+          "El Departamento de Seguridad Pública de Texas",
+          "Cada proveedor de cursos de educación vial",
+          "El Departamento de Licencias y Regulación de Texas"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The Legislature writes the laws (mainly in the Transportation Code); DPS licenses drivers; TDLR regulates courses; officers enforce the law.",
+      "explanation_es": "La Legislatura escribe las leyes (sobre todo en el Código de Transporte); el DPS otorga licencias; el TDLR regula los cursos; los oficiales hacen cumplir la ley.",
+      "source": "Goodlane ch. 1.1"
+    },
+    {
+      "id": "M01-004",
+      "chapter": "1.1",
+      "en": {
+        "q": "A distracted driver with bald tires takes a hidden curve too fast on a wet road and crashes. In terms of the highway transportation system, what went wrong?",
+        "options": [
+          "Only the roadway, because the curve was hidden",
+          "Only the vehicle, because the tires were bald",
+          "Nothing in the system; it was simply bad luck",
+          "Problems in all three parts: the person, the vehicle, and the roadway"
+        ]
+      },
+      "es": {
+        "q": "Un conductor distraído, con llantas lisas, toma muy rápido una curva escondida en un camino mojado y choca. En términos del sistema de transporte vial, ¿qué falló?",
+        "options": [
+          "Solo el camino, porque la curva estaba escondida",
+          "Solo el vehículo, porque las llantas estaban lisas",
+          "Nada del sistema; fue pura mala suerte",
+          "Hubo problemas en las tres partes: la persona, el vehículo y el camino"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Crashes usually happen when one or more parts of the system (people, vehicles, roadways) fail and the others can't make up for it.",
+      "explanation_es": "Los choques suelen pasar cuando falla una o más partes del sistema (personas, vehículos, caminos) y las demás no lo pueden compensar.",
+      "source": "Goodlane ch. 1.1 (highway transportation system)"
+    },
+    {
+      "id": "M01-005",
+      "chapter": "1.1",
+      "en": {
+        "q": "You have finished Module One of this course. What is your next step toward a learner license?",
+        "options": [
+          "Get the DE-964 first part from the provider and take it to DPS",
+          "Wait for TDLR to mail your learner license to your home address",
+          "Finish the entire course before you can apply for anything at DPS",
+          "Schedule your driving test with a DPS examiner"
+        ]
+      },
+      "es": {
+        "q": "Ya terminaste el Módulo Uno de este curso. ¿Cuál es tu siguiente paso hacia el permiso de aprendizaje?",
+        "options": [
+          "Obtener la primera parte del DE-964 del proveedor y llevarla al DPS",
+          "Esperar a que el TDLR te mande por correo tu permiso de aprendizaje a tu casa",
+          "Terminar todo el curso antes de poder solicitar cualquier cosa en el DPS",
+          "Programar tu examen de manejo con un examinador del DPS"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "After Module One, the provider issues the first part of the DE-964. You bring it to DPS and pass the vision and knowledge exams for a learner license.",
+      "explanation_es": "Después del Módulo Uno, el proveedor expide la primera parte del DE-964. La llevas al DPS y pasas los exámenes de la vista y de conocimientos para el permiso.",
+      "source": "Goodlane ch. 1.1; TDLR / DPS DE-964"
+    },
+    {
+      "id": "M01-006",
+      "chapter": "1.1",
+      "en": {
+        "q": "Why does this online course ask you personal validation questions while you work?",
+        "options": [
+          "To collect information for car insurance companies",
+          "To test how fast you can type your answers",
+          "To decide which chapters you are allowed to skip",
+          "To confirm the enrolled student is the one taking the course"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué este curso en línea te hace preguntas de validación personal mientras trabajas?",
+        "options": [
+          "Para juntar información para las aseguradoras de carros",
+          "Para medir qué tan rápido escribes tus respuestas",
+          "Para decidir qué capítulos te puedes saltar",
+          "Para confirmar que el estudiante inscrito es quien toma el curso"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas rules for online driver education require identity checks so the certificate reflects the student's own work.",
+      "explanation_es": "Las reglas de Texas para la educación vial en línea exigen verificar la identidad para que el certificado refleje el trabajo del propio estudiante.",
+      "source": "Goodlane ch. 1.1; 16 TAC §84.501 (identity validation)"
+    },
+    {
+      "id": "M01-007",
+      "chapter": "1.1",
+      "en": {
+        "q": "Your parent-instructor and you disagree about whether you are ready to practice on the freeway. Under the Parent-Taught program, whose call is it?",
+        "options": [
+          "The DPS examiner at the driving test",
+          "The student, once the classroom part is finished",
+          "The parent-instructor",
+          "TDLR, based on the student's quiz scores"
+        ]
+      },
+      "es": {
+        "q": "Tú y tu padre o madre instructor no están de acuerdo en si ya estás listo para practicar en la autopista. En el programa impartido por los padres, ¿quién decide?",
+        "options": [
+          "El examinador del DPS en el examen de manejo",
+          "El estudiante, en cuanto termina la parte del aula",
+          "El padre o la madre que es instructor",
+          "El TDLR, según las calificaciones de los exámenes cortos"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The parent-instructor teaches the in-car lessons, keeps the log, and judges readiness for more difficult conditions.",
+      "explanation_es": "El padre o madre instructor enseña las lecciones en el carro, lleva la bitácora y juzga cuándo el estudiante está listo para condiciones más difíciles.",
+      "source": "Goodlane ch. 1.1"
+    },
+    {
+      "id": "M01-008",
+      "chapter": "1.1",
+      "en": {
+        "q": "Besides the behind-the-wheel lessons, the Parent-Taught in-car phase includes time spent watching from the passenger seat. How many hours of that observation are required?",
+        "options": [
+          "3 hours",
+          "7 hours",
+          "14 hours",
+          "30 hours"
+        ]
+      },
+      "es": {
+        "q": "Además de las lecciones al volante, la fase en el carro del programa impartido por los padres incluye tiempo observando desde el asiento del pasajero. ¿Cuántas horas de esa observación se requieren?",
+        "options": [
+          "3 horas",
+          "7 horas",
+          "14 horas",
+          "30 horas"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The in-car phase is 7 hours of behind-the-wheel instruction plus 7 hours of observation, along with 30 hours of supervised practice (10 at night).",
+      "explanation_es": "La fase en el carro es de 7 horas de instrucción al volante más 7 horas de observación, además de 30 horas de práctica supervisada (10 de noche).",
+      "source": "Goodlane ch. 1.1; TDLR Parent-Taught behind-the-wheel requirements"
+    },
+    {
+      "id": "M01-009",
+      "chapter": "1.2",
+      "en": {
+        "q": "You hold a learner license. Your licensed 25-year-old aunt wants to ride in the back seat next to the baby while you drive. Is that allowed?",
+        "options": [
+          "No; the supervisor must sit in the seat beside you",
+          "Yes, as long as she is somewhere inside the car with you",
+          "Yes, if she has held her license for at least five years",
+          "Yes, but only during daylight hours"
+        ]
+      },
+      "es": {
+        "q": "Tienes permiso de aprendizaje. Tu tía de 25 años, con licencia, quiere ir en el asiento de atrás junto al bebé mientras tú manejas. ¿Se permite?",
+        "options": [
+          "No; quien supervisa debe ir en el asiento junto a ti",
+          "Sí, siempre que vaya en alguna parte dentro del carro contigo",
+          "Sí, si tiene licencia desde hace al menos cinco años",
+          "Sí, pero solo de día"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The supervising licensed driver (21 or older, licensed at least one year) must occupy the seat beside the driver.",
+      "explanation_es": "El conductor con licencia que supervisa (21 años o más, con licencia de al menos un año) debe ir en el asiento junto al conductor.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (learner license); Transp. Code §521.222"
+    },
+    {
+      "id": "M01-010",
+      "chapter": "1.2",
+      "en": {
+        "q": "Your cousin is 20 and has had a driver license since age 17. Can he supervise your practice driving on a learner license?",
+        "options": [
+          "No; the supervisor must be at least 21",
+          "Yes, because he has been licensed for more than a year",
+          "Yes, if your parent gives written permission",
+          "Yes, but only on weekends"
+        ]
+      },
+      "es": {
+        "q": "Tu primo tiene 20 años y licencia desde los 17. ¿Puede supervisar tu práctica de manejo con permiso de aprendizaje?",
+        "options": [
+          "No; quien supervisa debe tener al menos 21 años",
+          "Sí, porque tiene licencia desde hace más de un año",
+          "Sí, si tu papá o mamá da permiso por escrito",
+          "Sí, pero solo los fines de semana"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The supervising driver must be at least 21 and have at least one year of driving experience.",
+      "explanation_es": "Quien supervisa debe tener al menos 21 años y al menos un año de experiencia manejando.",
+      "source": "Transp. Code §521.222; Texas Driver Handbook DL-7 ch. 1"
+    },
+    {
+      "id": "M01-011",
+      "chapter": "1.2",
+      "en": {
+        "q": "Your learner license is suspended for 30 days. What happens to the six months you must hold it before a provisional license?",
+        "options": [
+          "The six-month clock starts over from zero",
+          "Nothing changes; the suspension doesn't count",
+          "You can skip the waiting period by passing the road test",
+          "The six-month period is extended by the 30 days"
+        ]
+      },
+      "es": {
+        "q": "Te suspenden el permiso de aprendizaje por 30 días. ¿Qué pasa con los seis meses que debes tenerlo antes de la licencia provisional?",
+        "options": [
+          "El conteo de seis meses vuelve a empezar desde cero",
+          "No cambia nada; la suspensión no cuenta",
+          "Te puedes saltar la espera si pasas el examen de manejo",
+          "El periodo de seis meses se alarga 30 días"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The license is invalid during a suspension, so the six-month period is extended by the number of days suspended.",
+      "explanation_es": "El permiso no es válido durante la suspensión, así que el periodo de seis meses se alarga por los días de la suspensión.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (GDL Phase One)"
+    },
+    {
+      "id": "M01-012",
+      "chapter": "1.2",
+      "en": {
+        "q": "Sam got a learner license on February 1 and turns 16 on May 1. Assuming everything else is complete, what is the earliest date Sam can get a provisional license?",
+        "options": [
+          "May 1",
+          "February 1 of the next year",
+          "August 1",
+          "Sam's 17th birthday"
+        ]
+      },
+      "es": {
+        "q": "Sam sacó el permiso de aprendizaje el 1 de febrero y cumple 16 el 1 de mayo. Si todo lo demás está completo, ¿cuál es la fecha más temprana en que puede obtener la licencia provisional?",
+        "options": [
+          "El 1 de mayo",
+          "El 1 de febrero del año siguiente",
+          "El 1 de agosto",
+          "Cuando cumpla 17 años"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Sam must be at least 16 and must have held the learner license for six months. Six months from February 1 is August 1.",
+      "explanation_es": "Sam debe tener al menos 16 años y haber tenido el permiso por seis meses. Seis meses desde el 1 de febrero es el 1 de agosto.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (provisional license)"
+    },
+    {
+      "id": "M01-013",
+      "chapter": "1.2",
+      "en": {
+        "q": "You are 16 with a provisional license. Which of these trips is allowed at 12:30 a.m.?",
+        "options": [
+          "Driving home from a friend's birthday party",
+          "Driving home from your shift at work",
+          "Driving to get late-night food with a friend",
+          "Driving around because you can't sleep"
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y licencia provisional. ¿Cuál de estos viajes está permitido a las 12:30 a.m.?",
+        "options": [
+          "Regresar a casa de la fiesta de cumpleaños de un amigo",
+          "Regresar a casa de tu turno en el trabajo",
+          "Ir por comida en la noche con un amigo",
+          "Dar vueltas en el carro porque no puedes dormir"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Drivers under 18 may not drive between midnight and 5 a.m. unless it is for work, a school-related activity, or a medical emergency.",
+      "explanation_es": "Los conductores menores de 18 no pueden manejar entre la medianoche y las 5 a.m., salvo por trabajo, una actividad escolar o una emergencia médica.",
+      "source": "Transp. Code §545.424; Texas Driver Handbook DL-7 ch. 1 (GDL Phase Two)"
+    },
+    {
+      "id": "M01-014",
+      "chapter": "1.2",
+      "en": {
+        "q": "You are 16 with a provisional license. Your passengers are a 22-year-old coworker and a 17-year-old friend. Is this legal?",
+        "options": [
+          "Yes; only one passenger is under 21 and not family",
+          "No; you may not carry any passengers who are not family",
+          "No; two non-family passengers is one too many",
+          "Yes, but only if the coworker is also licensed"
+        ]
+      },
+      "es": {
+        "q": "Tienes 16 años y licencia provisional. Tus pasajeros son un compañero de trabajo de 22 años y un amigo de 17. ¿Es legal?",
+        "options": [
+          "Sí; solo un pasajero es menor de 21 y no es familiar",
+          "No; no puedes llevar pasajeros que no sean familiares",
+          "No; dos pasajeros que no son familia es uno de más",
+          "Sí, pero solo si el compañero también tiene licencia"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The limit is no more than one passenger under 21 who is not a family member. A 22-year-old doesn't count toward that limit.",
+      "explanation_es": "El límite es no más de un pasajero menor de 21 que no sea familiar. Uno de 22 años no cuenta para ese límite.",
+      "source": "Transp. Code §545.424; Texas Driver Handbook DL-7 ch. 1 (GDL Phase Two)"
+    },
+    {
+      "id": "M01-015",
+      "chapter": "1.2",
+      "en": {
+        "q": "Does the ban on wireless device use by drivers under 18 apply to learner license holders?",
+        "options": [
+          "No; it begins only with the provisional license",
+          "Only when no supervising adult is in the car",
+          "Only on highways with speed limits over 55 mph",
+          "Yes; it applies to every driver under 18"
+        ]
+      },
+      "es": {
+        "q": "¿La prohibición de usar dispositivos inalámbricos para conductores menores de 18 aplica a quienes tienen permiso de aprendizaje?",
+        "options": [
+          "No; empieza hasta tener la licencia provisional",
+          "Solo cuando no va un adulto supervisando",
+          "Solo en carreteras con límite de más de 55 mph",
+          "Sí; aplica a todo conductor menor de 18"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The rule is based on age: no driver under 18 may use a wireless device while driving, except in an emergency.",
+      "explanation_es": "La regla depende de la edad: ningún conductor menor de 18 puede usar un dispositivo inalámbrico al manejar, salvo en emergencia.",
+      "source": "Transp. Code §545.424; Texas Driver Handbook DL-7 ch. 1"
+    },
+    {
+      "id": "M01-016",
+      "chapter": "1.2",
+      "en": {
+        "q": "You completed Impact Texas Teen Drivers in January, and your driving test is scheduled for June. What do you need to do?",
+        "options": [
+          "Nothing; an ITTD certificate is good until you turn 18",
+          "Bring your learner license instead of the ITTD certificate",
+          "Take ITTD again so it is within 90 days of the test",
+          "Ask your parent-instructor to sign the old certificate again"
+        ]
+      },
+      "es": {
+        "q": "Completaste Impact Texas Teen Drivers en enero y tu examen de manejo es en junio. ¿Qué tienes que hacer?",
+        "options": [
+          "Nada; el certificado del ITTD vale hasta que cumplas 18",
+          "Llevar tu permiso de aprendizaje en lugar del certificado del ITTD",
+          "Volver a tomar el ITTD para que quede dentro de los 90 días antes del examen",
+          "Pedirle a tu padre o madre instructor que vuelva a firmar el certificado viejo"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "ITTD must be completed no more than 90 days before the driving test. January to June is more than 90 days.",
+      "explanation_es": "El ITTD se debe completar no más de 90 días antes del examen de manejo. De enero a junio son más de 90 días.",
+      "source": "Goodlane ch. 1.2; DPS Impact Texas Drivers"
+    },
+    {
+      "id": "M01-017",
+      "chapter": "1.3",
+      "en": {
+        "q": "You are passing a city bus that has stopped at a bus stop on your right. What hazard should you expect?",
+        "options": [
+          "The bus suddenly backing up into your lane",
+          "A passenger stepping out in front of the bus",
+          "Nothing, since buses stop only at marked stops",
+          "The bus driver waving you through a red light"
+        ]
+      },
+      "es": {
+        "q": "Vas pasando junto a un autobús de la ciudad que se paró en una parada a tu derecha. ¿Qué peligro debes esperar?",
+        "options": [
+          "Que el autobús se eche de reversa a tu carril",
+          "Un pasajero que salga caminando por delante del autobús",
+          "Nada, porque los autobuses solo se paran en paradas marcadas",
+          "Que el chofer te haga señas para pasarte un rojo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A stopped bus blocks your view of people who just got off. Slow down and cover the brake as you pass.",
+      "explanation_es": "Un autobús parado tapa la vista de la gente que se acaba de bajar. Baja la velocidad y cubre el freno al pasar.",
+      "source": "Goodlane ch. 1.3; Texas Driver Handbook DL-7 ch. 12 (pedestrian safety)"
+    },
+    {
+      "id": "M01-018",
+      "chapter": "1.3",
+      "en": {
+        "q": "You are driving down a parking-lot aisle lined with tall SUVs and pickups. What is the safest approach?",
+        "options": [
+          "Creep along, cover the brake, and watch the gaps between vehicles",
+          "Drive at normal speed, since parking lots are private property and traffic laws don't apply",
+          "Honk continuously so everyone knows you are there",
+          "Watch only for cars backing out, since pedestrians use sidewalks"
+        ]
+      },
+      "es": {
+        "q": "Vas por un pasillo de un estacionamiento lleno de SUV y pickups altas. ¿Cuál es la forma más segura de avanzar?",
+        "options": [
+          "Avanzar despacio, cubrir el freno y vigilar los huecos entre vehículos",
+          "Ir a velocidad normal, porque el estacionamiento es propiedad privada y no aplican las leyes de tránsito",
+          "Tocar el claxon todo el tiempo para que sepan que vas pasando",
+          "Fijarte solo en carros que salen de reversa, porque los peatones usan la banqueta"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Tall vehicles hide children and shoppers. Low speed with your foot over the brake gives you time to stop.",
+      "explanation_es": "Los vehículos altos esconden a niños y compradores. Ir despacio con el pie sobre el freno te da tiempo para parar.",
+      "source": "Goodlane ch. 1.3"
+    },
+    {
+      "id": "M01-019",
+      "chapter": "1.3",
+      "en": {
+        "q": "At a neighborhood intersection with no signs, a tall hedge blocks your view of the cross street. What should you do?",
+        "options": [
+          "Keep your speed, since the hedge means no one can see you either",
+          "Speed up to get through before anyone comes",
+          "Honk and drive through at your normal speed",
+          "Slow down, be ready to stop, and creep forward until you can see"
+        ]
+      },
+      "es": {
+        "q": "En una intersección del vecindario sin señales, un seto alto tapa la vista de la calle transversal. ¿Qué debes hacer?",
+        "options": [
+          "Mantener tu velocidad, porque nadie te ve a ti tampoco",
+          "Acelerar para pasar antes de que venga alguien",
+          "Tocar el claxon y pasar a tu velocidad normal",
+          "Bajar la velocidad, estar listo para parar y avanzar poco a poco hasta ver"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "When you can't see, act as if something is there. Reduce speed until your view opens up enough to cross safely.",
+      "explanation_es": "Cuando no puedes ver, actúa como si hubiera algo. Baja la velocidad hasta que tengas suficiente vista para cruzar con seguridad.",
+      "source": "Goodlane ch. 1.3"
+    },
+    {
+      "id": "M01-020",
+      "chapter": "1.3",
+      "en": {
+        "q": "How does covering the brake help in a sudden emergency?",
+        "options": [
+          "It makes the brakes grip the road harder",
+          "It shortens the braking distance on wet roads",
+          "It cuts the time before braking begins",
+          "It turns on the brake lights to warn others"
+        ]
+      },
+      "es": {
+        "q": "¿Cómo ayuda cubrir el freno en una emergencia repentina?",
+        "options": [
+          "Hace que los frenos agarren más fuerte el camino",
+          "Acorta la distancia de frenado en caminos mojados",
+          "Reduce el tiempo antes de que empiece el frenado",
+          "Prende las luces de freno para avisar a los demás"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "With your foot already over the pedal, you skip the time it takes to move it from the gas, so braking starts sooner.",
+      "explanation_es": "Con el pie ya sobre el pedal, te ahorras el tiempo de moverlo desde el acelerador, así que el frenado empieza antes.",
+      "source": "Goodlane ch. 1.3"
+    },
+    {
+      "id": "M01-021",
+      "chapter": "1.3",
+      "en": {
+        "q": "At 30 mph your car travels about 44 feet per second. About how far do you go during a typical 1.5-second reaction time?",
+        "options": [
+          "About 22 feet",
+          "About 66 feet",
+          "About 132 feet",
+          "About 200 feet"
+        ]
+      },
+      "es": {
+        "q": "A 30 mph tu carro avanza unos 44 pies por segundo. ¿Más o menos cuánto avanzas durante un tiempo de reacción típico de 1.5 segundos?",
+        "options": [
+          "Como 22 pies",
+          "Como 66 pies",
+          "Como 132 pies",
+          "Como 200 pies"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "44 feet per second × 1.5 seconds ≈ 66 feet traveled before your foot even reaches the brake.",
+      "explanation_es": "44 pies por segundo × 1.5 segundos ≈ 66 pies recorridos antes de que tu pie llegue al freno.",
+      "source": "Goodlane ch. 1.3; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M01-022",
+      "chapter": "1.3",
+      "en": {
+        "q": "Why are pedestrians especially hard to see at dusk?",
+        "options": [
+          "Pedestrians are not allowed to walk after sunset",
+          "Fading light and dark clothing hide them against the background",
+          "Headlights are not required until it is fully dark",
+          "Drivers' eyes see better at dusk than at noon"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué es especialmente difícil ver a los peatones al atardecer?",
+        "options": [
+          "Los peatones no pueden caminar después de que se mete el sol",
+          "La luz que se va y la ropa oscura los esconden contra el fondo",
+          "Los faros no son obligatorios hasta que oscurece por completo",
+          "Los ojos de los conductores ven mejor al atardecer que al mediodía"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Low light makes people blend into the background. Turn on your headlights early and slow down near places people walk.",
+      "explanation_es": "Con poca luz, las personas se confunden con el fondo. Prende los faros temprano y baja la velocidad donde camina la gente.",
+      "source": "Goodlane ch. 1.3; Texas Driver Handbook DL-7 ch. 12"
+    },
+    {
+      "id": "M01-023",
+      "chapter": "1.3",
+      "en": {
+        "q": "Your light is green, but a stopped delivery truck in the next lane blocks your view of the crosswalk ahead. What is the best move?",
+        "options": [
+          "Ease off the gas, cover the brake, and scan for anyone stepping out",
+          "Keep your speed, since the green light means anyone crossing must wait for you",
+          "Change into the truck's lane to see around it",
+          "Speed up to get through before the light changes"
+        ]
+      },
+      "es": {
+        "q": "Tu luz está en verde, pero un camión de reparto parado en el carril de al lado tapa tu vista del cruce peatonal de adelante. ¿Cuál es la mejor jugada?",
+        "options": [
+          "Soltar el acelerador, cubrir el freno y buscar a alguien que salga",
+          "Mantener la velocidad, porque con luz verde cualquiera que cruce debe esperarte",
+          "Cambiarte al carril del camión para ver alrededor",
+          "Acelerar para pasar antes de que cambie la luz"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A green light gives no protection from a pedestrian hidden by the truck. Buy time before you need it.",
+      "explanation_es": "La luz verde no te protege de un peatón escondido detrás del camión. Gana tiempo antes de necesitarlo.",
+      "source": "Goodlane ch. 1.3"
+    },
+    {
+      "id": "M01-024",
+      "chapter": "1.4",
+      "en": {
+        "q": "You are 25 feet from the stop line at 40 mph when the light turns yellow. A truck is close behind you. What does the Texas Driver Handbook say to do?",
+        "options": [
+          "Brake as hard as possible to stop before the line",
+          "Stop in the middle of the intersection",
+          "Speed up as much as possible to beat the red",
+          "Continue carefully through the intersection"
+        ]
+      },
+      "es": {
+        "q": "Estás a 25 pies de la línea de alto a 40 mph cuando la luz cambia a amarillo. Un camión viene muy cerca detrás de ti. ¿Qué dice el Manual del Conductor de Texas que hagas?",
+        "options": [
+          "Frenar con toda la fuerza para parar antes de la línea",
+          "Pararte en medio de la intersección",
+          "Acelerar lo más posible para ganarle al rojo",
+          "Seguir con cuidado por la intersección"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "You must stop on yellow if you can do so safely. If a safe stop isn't possible, you may proceed cautiously before the light turns red.",
+      "explanation_es": "Debes pararte con la amarilla si lo puedes hacer con seguridad. Si no es posible parar con seguridad, puedes seguir con precaución antes de que cambie a rojo.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady yellow light)"
+    },
+    {
+      "id": "M01-025",
+      "chapter": "1.4",
+      "en": {
+        "q": "You are about 250 feet from an intersection at 35 mph on a dry road when the light turns yellow. What should you do?",
+        "options": [
+          "Speed up, since you have plenty of time to clear it",
+          "Keep your speed and decide once you reach the line",
+          "Stop before the crosswalk",
+          "Slow down slightly and roll through on the red"
+        ]
+      },
+      "es": {
+        "q": "Estás a unos 250 pies de una intersección a 35 mph en camino seco cuando la luz cambia a amarillo. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar, porque tienes tiempo de sobra para cruzar",
+          "Mantener tu velocidad y decidir al llegar a la línea",
+          "Pararte antes del cruce peatonal",
+          "Bajar un poco la velocidad y pasar con el rojo"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "At 35 mph on dry pavement you need far less than 250 feet to stop, so a safe stop is possible and required.",
+      "explanation_es": "A 35 mph en pavimento seco necesitas mucho menos de 250 pies para parar, así que puedes y debes pararte.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady yellow light)"
+    },
+    {
+      "id": "M01-026",
+      "chapter": "1.4",
+      "en": {
+        "q": "You are first in line when your light turns green. What should you do before entering the intersection?",
+        "options": [
+          "Go immediately so you don't hold up the drivers lined up behind you",
+          "Look left, right, and left again for anyone still crossing",
+          "Honk to warn cross traffic that your light is green",
+          "Wait until the car behind you honks before going"
+        ]
+      },
+      "es": {
+        "q": "Eres el primero en la fila cuando tu luz cambia a verde. ¿Qué debes hacer antes de entrar a la intersección?",
+        "options": [
+          "Arrancar de inmediato para no detener a los conductores formados detrás de ti",
+          "Mirar a la izquierda, a la derecha y otra vez a la izquierda por si alguien sigue cruzando",
+          "Tocar el claxon para avisar al tráfico cruzado que tienes verde",
+          "Esperar a que el de atrás toque el claxon para arrancar"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A green light means go if it is safe. Watch for drivers racing through to beat the red and for pedestrians still in the crosswalk.",
+      "explanation_es": "La luz verde significa avanzar si es seguro. Fíjate en conductores que aceleran para ganarle al rojo y en peatones que siguen en el cruce.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady green light)"
+    },
+    {
+      "id": "M01-027",
+      "chapter": "1.4",
+      "en": {
+        "q": "You are approaching a green light that has been green for a long time. What is the smart way to prepare?",
+        "options": [
+          "Expect it to change, check your mirror, and ease off the gas",
+          "Speed up so you get through before it changes",
+          "Keep your speed and decide only when it turns yellow",
+          "Move into the left lane, where yellows last longer"
+        ]
+      },
+      "es": {
+        "q": "Te acercas a una luz verde que lleva mucho tiempo en verde. ¿Cuál es la forma inteligente de prepararte?",
+        "options": [
+          "Esperar que cambie, revisar tu espejo y soltar un poco el acelerador",
+          "Acelerar para pasar antes de que cambie",
+          "Mantener tu velocidad y decidir solo cuando se ponga amarilla",
+          "Pasarte al carril izquierdo, donde la amarilla dura más"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A 'stale' green is likely to change. Knowing what is behind you and having your speed under control makes the stop-or-go decision easy.",
+      "explanation_es": "Una verde que lleva rato probablemente va a cambiar. Saber qué viene detrás y tener controlada tu velocidad hace fácil decidir si parar o seguir.",
+      "source": "Goodlane ch. 1.4"
+    },
+    {
+      "id": "M01-028",
+      "chapter": "1.4",
+      "en": {
+        "q": "On a rainy day, how does a yellow light change your stop-or-go decision?",
+        "options": [
+          "Yellow lights are timed to last twice as long whenever it is raining",
+          "You should never stop for a yellow light on wet pavement",
+          "Wet pavement shortens your stopping distance",
+          "You need more room to stop, so begin braking for yellows sooner"
+        ]
+      },
+      "es": {
+        "q": "En un día de lluvia, ¿cómo cambia una luz amarilla tu decisión de parar o seguir?",
+        "options": [
+          "Las luces amarillas están programadas para durar el doble cada vez que llueve",
+          "Nunca debes pararte con amarilla en pavimento mojado",
+          "El pavimento mojado acorta tu distancia de frenado",
+          "Necesitas más espacio para parar, así que empieza a frenar antes con las amarillas"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Wet pavement lengthens braking distance, so the point where you can still stop safely moves farther back. Slow down approaching signals in rain.",
+      "explanation_es": "El pavimento mojado alarga la distancia de frenado, así que el punto donde todavía puedes parar con seguridad queda más atrás. Baja la velocidad al acercarte a semáforos con lluvia.",
+      "source": "Goodlane ch. 1.4; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M01-029",
+      "chapter": "1.4",
+      "en": {
+        "q": "You are following a large box truck toward an intersection and can't see the traffic light past it. What should you do?",
+        "options": [
+          "Stay close so you make it through on the same light",
+          "Change lanes into oncoming traffic to see the light",
+          "Drop back so you can see the signal and have room to stop",
+          "Assume the light is green as long as the truck keeps going"
+        ]
+      },
+      "es": {
+        "q": "Vas detrás de un camión de caja grande hacia una intersección y no alcanzas a ver el semáforo. ¿Qué debes hacer?",
+        "options": [
+          "Pegarte para pasar con la misma luz que el camión",
+          "Meterte al carril contrario para ver la luz",
+          "Quedarte más atrás para ver el semáforo y tener espacio para parar",
+          "Suponer que está en verde mientras el camión siga avanzando"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A truck can clear a yellow that turns red by the time you arrive. More following distance lets you see the signal and decide for yourself.",
+      "explanation_es": "El camión puede pasar con una amarilla que ya estará en rojo cuando tú llegues. Más distancia te deja ver el semáforo y decidir por ti mismo.",
+      "source": "Goodlane ch. 1.4"
+    },
+    {
+      "id": "M01-030",
+      "chapter": "1.4",
+      "en": {
+        "q": "Approaching a green light, you notice the pedestrian countdown for the crosswalk beside you is at 3 and dropping. What does that suggest?",
+        "options": [
+          "Your green will last at least another 30 seconds",
+          "Your green light may be about to change, so be ready to stop",
+          "Pedestrians must now yield to you",
+          "You must stop immediately, even if you are close to the line"
+        ]
+      },
+      "es": {
+        "q": "Al acercarte a una luz verde, ves que la cuenta regresiva del cruce peatonal junto a ti va en 3 y bajando. ¿Qué te indica?",
+        "options": [
+          "Que tu verde va a durar al menos otros 30 segundos",
+          "Que tu luz verde puede estar por cambiar, así que prepárate para parar",
+          "Que ahora los peatones deben cederte el paso",
+          "Que debes pararte de inmediato, aunque estés cerca de la línea"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A countdown near zero is a clue that the signal phase is ending. Use it to plan your stop-or-go decision early.",
+      "explanation_es": "Una cuenta regresiva cerca de cero es una pista de que la fase del semáforo está terminando. Úsala para decidir con tiempo si paras o sigues.",
+      "source": "Goodlane ch. 1.4"
+    },
+    {
+      "id": "M01-031",
+      "chapter": "1.6",
+      "en": {
+        "q": "Who must sign the driver license application of a teen under 18?",
+        "options": [
+          "A parent or guardian with custody, under oath",
+          "The driver education instructor only",
+          "Any adult over 21 who rides with the teen",
+          "No one; teens sign for themselves"
+        ]
+      },
+      "es": {
+        "q": "¿Quién debe firmar la solicitud de licencia de manejo de un adolescente menor de 18?",
+        "options": [
+          "El padre, la madre o el tutor que tiene la custodia, bajo juramento",
+          "Solo el instructor de educación vial",
+          "Cualquier adulto mayor de 21 que maneje con el adolescente",
+          "Nadie; los adolescentes firman por sí mismos"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A minor's application must be signed under oath by the parent or guardian with custody, who may later ask DPS in writing to cancel the license.",
+      "explanation_es": "La solicitud de un menor la debe firmar bajo juramento el padre, la madre o el tutor con la custodia, quien después puede pedir por escrito al DPS que cancele la licencia.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (minors)"
+    },
+    {
+      "id": "M01-032",
+      "chapter": "1.6",
+      "en": {
+        "q": "A provisional driver gets a ticket for breaking the passenger limit. What is a realistic consequence?",
+        "options": [
+          "Nothing, because the graduated license rules are only recommendations for families",
+          "The ticket is erased automatically when the driver turns 18",
+          "Only the passengers are fined, not the driver",
+          "It goes on the driving record and can raise insurance costs"
+        ]
+      },
+      "es": {
+        "q": "Un conductor con licencia provisional recibe una multa por pasarse del límite de pasajeros. ¿Cuál es una consecuencia realista?",
+        "options": [
+          "Nada, porque las reglas de la licencia graduada son solo recomendaciones para las familias",
+          "La multa se borra sola cuando el conductor cumple 18",
+          "Solo multan a los pasajeros, no al conductor",
+          "Queda en su historial de manejo y puede subir el costo del seguro"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "GDL restrictions are enforceable law. Convictions go on the driving record and often raise insurance premiums.",
+      "explanation_es": "Las restricciones de la licencia graduada son ley y se hacen cumplir. Las condenas quedan en el historial y muchas veces suben el seguro.",
+      "source": "Goodlane ch. 1.2"
+    },
+    {
+      "id": "M01-033",
+      "chapter": "1.6",
+      "en": {
+        "q": "Your 17-year-old sister has a Class C license and wants to ride a motorcycle on public streets. Which license class does she need?",
+        "options": [
+          "Class C is enough",
+          "Class A",
+          "Class M",
+          "Class B"
+        ]
+      },
+      "es": {
+        "q": "Tu hermana de 17 años tiene licencia Clase C y quiere manejar una motocicleta en la calle. ¿Qué clase de licencia necesita?",
+        "options": [
+          "Con la Clase C basta",
+          "Clase A",
+          "Clase M",
+          "Clase B"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Class C covers ordinary cars and light trucks. Operating a motorcycle requires a Class M license.",
+      "explanation_es": "La Clase C cubre carros comunes y camionetas ligeras. Para manejar una motocicleta se necesita licencia Clase M.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (license classes)"
+    },
+    {
+      "id": "M01-034",
+      "chapter": "1.6",
+      "en": {
+        "q": "A learner license usually carries restriction code B. What does that restriction require?",
+        "options": [
+          "The driver must wear glasses or contact lenses",
+          "A licensed driver age 21 or older must ride in the front seat",
+          "The driver may drive only during daylight hours",
+          "The vehicle must have an automatic transmission"
+        ]
+      },
+      "es": {
+        "q": "El permiso de aprendizaje normalmente lleva la restricción B. ¿Qué exige esa restricción?",
+        "options": [
+          "Que el conductor use lentes o lentes de contacto",
+          "Que vaya en el asiento de adelante un conductor con licencia de 21 años o más",
+          "Que el conductor maneje solo de día",
+          "Que el vehículo tenga transmisión automática"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Code B means a licensed driver 21 or older must occupy the front seat. Code A is the corrective-lenses restriction.",
+      "explanation_es": "El código B significa que debe ir en el asiento de adelante un conductor con licencia de 21 años o más. El código A es el de lentes correctivos.",
+      "source": "Texas Driver Handbook DL-7 Appendix E (restriction codes)"
+    },
+    {
+      "id": "M01-035",
+      "chapter": "1.6",
+      "en": {
+        "q": "A parent who signed a 16-year-old's license application asks DPS in writing to withdraw that permission. What action does DPS take on the teen's license?",
+        "options": [
+          "Cancellation",
+          "Suspension for 90 days",
+          "Revocation for one year",
+          "A warning letter only"
+        ]
+      },
+      "es": {
+        "q": "El padre que firmó la solicitud de licencia de un joven de 16 años le pide por escrito al DPS retirar su permiso. ¿Qué acción toma el DPS sobre la licencia?",
+        "options": [
+          "Cancelación",
+          "Suspensión por 90 días",
+          "Revocación por un año",
+          "Solo una carta de advertencia"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "DL-7 lists 'parental authorization withdrawn' for drivers under 18 as a cause for cancellation: the person is no longer qualified to hold the license.",
+      "explanation_es": "El DL-7 incluye el 'retiro de la autorización de los padres' para menores de 18 como causa de cancelación: la persona ya no reúne los requisitos para tener la licencia.",
+      "source": "Texas Driver Handbook DL-7 ch. 1 (Cancellations)"
+    },
+    {
+      "id": "M01-036",
+      "chapter": "1.6",
+      "en": {
+        "q": "You drive to practice and realize you left your license at home. An officer stops you for a burned-out taillight. What is true?",
+        "options": [
+          "It does not matter, since your license shows up in the officer's computer",
+          "You are fine as long as a parent brings it to the officer within 24 hours",
+          "A school ID can be shown in its place",
+          "You must carry your license whenever you drive, so you can be cited"
+        ]
+      },
+      "es": {
+        "q": "Manejas al entrenamiento y te das cuenta de que dejaste la licencia en casa. Un oficial te para por una calavera fundida. ¿Qué es cierto?",
+        "options": [
+          "No importa, porque tu licencia aparece en la computadora del oficial",
+          "No hay problema si tu papá o mamá se la lleva al oficial dentro de 24 horas",
+          "Puedes mostrar tu credencial de la escuela en su lugar",
+          "Debes traer tu licencia siempre que manejes, así que te pueden multar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas requires you to have your license in your possession while driving and to show it to an officer on request.",
+      "explanation_es": "Texas exige que traigas tu licencia contigo al manejar y que se la muestres a un oficial cuando te la pida.",
+      "source": "Transp. Code §521.025; Texas Driver Handbook DL-7 ch. 1"
+    },
+    {
+      "id": "M01-037",
+      "chapter": "1.7",
+      "en": {
+        "q": "Your family's policy has the Texas minimum liability limits of 30/60/25. You cause a crash that injures three people, each with $25,000 in medical bills. What is the most the policy pays for those injuries?",
+        "options": [
+          "$25,000",
+          "$30,000",
+          "$60,000",
+          "$75,000"
+        ]
+      },
+      "es": {
+        "q": "La póliza de tu familia tiene los límites mínimos de responsabilidad civil de Texas, 30/60/25. Causas un choque que lesiona a tres personas, cada una con $25,000 en gastos médicos. ¿Cuánto es lo máximo que paga la póliza por esas lesiones?",
+        "options": [
+          "$25,000",
+          "$30,000",
+          "$60,000",
+          "$75,000"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Each person is under the $30,000 per-person limit, but the policy pays no more than $60,000 for all injuries in one crash. The other $15,000 could fall on you.",
+      "explanation_es": "Cada persona queda bajo el límite de $30,000 por persona, pero la póliza no paga más de $60,000 por todas las lesiones de un choque. Los otros $15,000 te podrían tocar a ti.",
+      "source": "Goodlane ch. 1.7; Transp. Code §601.072"
+    },
+    {
+      "id": "M01-038",
+      "chapter": "1.7",
+      "en": {
+        "q": "You cause a crash and your own car is damaged. Your family carries only liability insurance. Which coverage would have paid to fix your car?",
+        "options": [
+          "Liability coverage",
+          "Uninsured motorist coverage",
+          "Collision coverage",
+          "Personal injury protection"
+        ]
+      },
+      "es": {
+        "q": "Causas un choque y tu propio carro sale dañado. Tu familia solo tiene seguro de responsabilidad civil. ¿Qué cobertura habría pagado el arreglo de tu carro?",
+        "options": [
+          "Cobertura de responsabilidad civil",
+          "Cobertura de conductor sin seguro",
+          "Cobertura de choque (collision)",
+          "Protección contra lesiones personales (PIP)"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Liability pays for harm you cause to others. Damage to your own car in a crash you caused is covered by optional collision coverage.",
+      "explanation_es": "La responsabilidad civil paga el daño que causas a otros. El daño a tu propio carro en un choque que causaste lo cubre la cobertura opcional de choque.",
+      "source": "Goodlane ch. 1.7"
+    },
+    {
+      "id": "M01-039",
+      "chapter": "1.7",
+      "en": {
+        "q": "Your family registers a car in one of the Texas counties that still requires emissions testing. Under the rules in effect since January 1, 2025, what is needed before registration?",
+        "options": [
+          "Both a safety inspection and an emissions test",
+          "An emissions test, but no separate safety inspection",
+          "Only a safety inspection",
+          "Nothing, since all inspections were eliminated"
+        ]
+      },
+      "es": {
+        "q": "Tu familia registra un carro en uno de los condados de Texas que todavía exigen la prueba de emisiones. Con las reglas vigentes desde el 1 de enero de 2025, ¿qué se necesita antes del registro?",
+        "options": [
+          "La inspección de seguridad y la prueba de emisiones",
+          "La prueba de emisiones, pero no una inspección de seguridad aparte",
+          "Solo la inspección de seguridad",
+          "Nada, porque se eliminaron todas las inspecciones"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "HB 3297 ended the annual safety inspection for most non-commercial vehicles starting in 2025, but emissions testing continues in designated counties.",
+      "explanation_es": "La HB 3297 eliminó la inspección anual de seguridad para la mayoría de los vehículos no comerciales a partir de 2025, pero la prueba de emisiones sigue en los condados designados.",
+      "source": "Transp. Code ch. 548 as amended by HB 3297 (eff. 1/1/2025); DPS"
+    },
+    {
+      "id": "M01-040",
+      "chapter": "1.7",
+      "en": {
+        "q": "Your car no longer needs a yearly safety inspection, and one headlight has burned out. What is true?",
+        "options": [
+          "You must still fix it; equipment laws still apply",
+          "It can wait, since no one checks vehicle equipment anymore after 2025",
+          "It is legal as long as your high beams still work",
+          "Only commercial vehicles need working headlights"
+        ]
+      },
+      "es": {
+        "q": "Tu carro ya no necesita inspección anual de seguridad y se le fundió un faro. ¿Qué es cierto?",
+        "options": [
+          "Todavía lo debes arreglar; las leyes de equipo siguen vigentes",
+          "Puede esperar, porque desde 2025 ya nadie revisa el equipo de los vehículos",
+          "Es legal mientras funcionen tus luces altas",
+          "Solo los vehículos comerciales necesitan faros que funcionen"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Ending the safety inspection did not end the equipment requirements. Lights, brakes, horn, wipers, mirrors, and tires must still work.",
+      "explanation_es": "Quitar la inspección de seguridad no quitó los requisitos de equipo. Las luces, frenos, claxon, limpiaparabrisas, espejos y llantas deben seguir funcionando.",
+      "source": "Goodlane ch. 1.7; Transp. Code ch. 547"
+    },
+    {
+      "id": "M01-041",
+      "chapter": "1.7",
+      "en": {
+        "q": "The front license plate on your family's sedan fell off and got lost. Can you keep driving without it?",
+        "options": [
+          "Yes; only the rear plate is required on passenger cars in Texas",
+          "Yes, as long as the registration sticker is current",
+          "Yes, but only inside your home county",
+          "No; most passenger cars need plates on the front and rear"
+        ]
+      },
+      "es": {
+        "q": "Se cayó y se perdió la placa de adelante del sedán de tu familia. ¿Puedes seguir manejando sin ella?",
+        "options": [
+          "Sí; en Texas solo se exige la placa de atrás en los carros de pasajeros",
+          "Sí, mientras la calcomanía de registro esté vigente",
+          "Sí, pero solo dentro de tu condado",
+          "No; la mayoría de los carros de pasajeros necesitan placa adelante y atrás"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas requires two plates, front and rear, on most passenger vehicles. Replace a lost plate through your county tax office.",
+      "explanation_es": "Texas exige dos placas, adelante y atrás, en la mayoría de los vehículos de pasajeros. Reemplaza una placa perdida en la oficina de impuestos de tu condado.",
+      "source": "Goodlane ch. 1.7; Transp. Code §504.943"
+    },
+    {
+      "id": "M01-042",
+      "chapter": "1.7",
+      "en": {
+        "q": "A driver is convicted a second time of having no liability coverage. Besides a larger fine, what can follow?",
+        "options": [
+          "Nothing; every conviction carries the same small fine",
+          "A lower fine, since you have paid one before",
+          "License suspension and possible impoundment of the vehicle",
+          "A defensive driving course in place of any fine"
+        ]
+      },
+      "es": {
+        "q": "Un conductor es condenado por segunda vez por no tener cobertura de responsabilidad civil. Además de una multa mayor, ¿qué puede seguir?",
+        "options": [
+          "Nada; cada condena tiene la misma multa pequeña",
+          "Una multa menor, porque ya pagaste una antes",
+          "Suspensión de la licencia y posible incautación del vehículo",
+          "Un curso de manejo defensivo en lugar de cualquier multa"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A first conviction carries a $175–$350 fine. Later convictions bring higher fines and can add license suspension and vehicle impoundment.",
+      "explanation_es": "La primera condena tiene una multa de $175 a $350. Las siguientes traen multas más altas y pueden sumar suspensión de la licencia e incautación del vehículo.",
+      "source": "Goodlane ch. 1.7; Transp. Code §601.191, §601.231"
+    },
+    {
+      "id": "M01-043",
+      "chapter": "1.7",
+      "en": {
+        "q": "Before you take the family car to school, which three things must all be in place?",
+        "options": [
+          "A valid license, a full tank of gas, and a recent oil change",
+          "A valid license, a registered vehicle, and proof of financial responsibility",
+          "A registered vehicle, a signed parent permission slip, and a toll tag on the windshield",
+          "Proof of insurance, a spare tire, and a passed safety inspection"
+        ]
+      },
+      "es": {
+        "q": "Antes de llevar el carro de la familia a la escuela, ¿qué tres cosas deben estar en orden?",
+        "options": [
+          "Una licencia válida, el tanque lleno y un cambio de aceite reciente",
+          "Una licencia válida, un vehículo registrado y prueba de responsabilidad financiera",
+          "Un vehículo registrado, un permiso firmado por tus papás y una etiqueta de peaje en el parabrisas",
+          "Prueba de seguro, una llanta de refacción y una inspección de seguridad aprobada"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Every trip needs a licensed driver, a registered vehicle, and proof of financial responsibility (usually liability insurance).",
+      "explanation_es": "Todo viaje necesita un conductor con licencia, un vehículo registrado y prueba de responsabilidad financiera (normalmente seguro de responsabilidad civil).",
+      "source": "Goodlane ch. 1.7"
+    },
+    {
+      "id": "M01-044",
+      "chapter": "1.8",
+      "en": {
+        "q": "No signal controls the crossing ahead. A man has stepped into the marked crosswalk on the opposite side of the street and is walking quickly toward your half. What must you do?",
+        "options": [
+          "Stop and yield until he has crossed your half",
+          "Keep going, since he has not yet reached your lane",
+          "Honk so he waits on the center line",
+          "Speed up to pass before he reaches your lane"
+        ]
+      },
+      "es": {
+        "q": "Ningún semáforo controla el cruce de adelante. Un hombre ya entró al cruce peatonal marcado del lado opuesto de la calle y camina rápido hacia tu mitad. ¿Qué debes hacer?",
+        "options": [
+          "Pararte y cederle el paso hasta que cruce tu mitad",
+          "Seguir, porque todavía no llega a tu carril",
+          "Tocar el claxon para que espere en la línea central",
+          "Acelerar para pasar antes de que llegue a tu carril"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Without a signal, you must yield to a pedestrian in the crosswalk on your half of the road or approaching so closely from the other half as to be in danger.",
+      "explanation_es": "Sin semáforo, debes ceder el paso al peatón en el cruce que esté en tu mitad del camino o que venga tan cerca de la otra mitad que esté en peligro.",
+      "source": "Transp. Code §552.003; Texas Driver Handbook DL-7 ch. 4"
+    },
+    {
+      "id": "M01-045",
+      "chapter": "1.8",
+      "en": {
+        "q": "You are turning right on a green light. A pedestrian with a WALK signal is crossing the street you are turning onto. What must you do?",
+        "options": [
+          "Turn first, since your green light came on first",
+          "Turn quickly behind the pedestrian's back",
+          "Honk to let the pedestrian know you are turning",
+          "Stop and wait for the pedestrian to cross"
+        ]
+      },
+      "es": {
+        "q": "Vas a dar vuelta a la derecha con luz verde. Un peatón con la señal de WALK (camine) va cruzando la calle a la que vas a entrar. ¿Qué debes hacer?",
+        "options": [
+          "Dar la vuelta primero, porque tu luz verde salió primero",
+          "Dar la vuelta rápido por detrás del peatón",
+          "Tocar el claxon para avisarle que vas a dar vuelta",
+          "Pararte y esperar a que el peatón cruce"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A pedestrian facing a WALK signal has the right-of-way, and the driver must stop and yield.",
+      "explanation_es": "Un peatón con la señal de WALK tiene el derecho de paso, y el conductor debe pararse y cederle el paso.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (pedestrians); Transp. Code §552.002"
+    },
+    {
+      "id": "M01-046",
+      "chapter": "1.8",
+      "en": {
+        "q": "At an all-way stop, a car on your left came to a full stop a moment before you did. Who should go first?",
+        "options": [
+          "You, because you are on the right",
+          "Whichever car is larger",
+          "The car on your left, because it stopped first",
+          "Whoever is going straight"
+        ]
+      },
+      "es": {
+        "q": "En un alto de cuatro sentidos, un carro a tu izquierda hizo alto total un momento antes que tú. ¿Quién debe avanzar primero?",
+        "options": [
+          "Tú, porque estás a la derecha",
+          "El carro más grande",
+          "El carro de tu izquierda, porque se paró primero",
+          "El que vaya derecho"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "At an all-way stop, the first vehicle to stop goes first. The yield-to-the-right rule applies only when drivers stop at the same time.",
+      "explanation_es": "En un alto de cuatro sentidos, avanza primero el que se paró primero. La regla de ceder al de la derecha solo aplica cuando se paran al mismo tiempo.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (all-way stop)"
+    },
+    {
+      "id": "M01-047",
+      "chapter": "1.8",
+      "en": {
+        "q": "Your street ends where it meets a through street, forming a T. There are no signs. Who must yield?",
+        "options": [
+          "Traffic on the through street",
+          "You, the driver on the street that ends",
+          "Whoever is turning right",
+          "Whoever reaches the intersection last"
+        ]
+      },
+      "es": {
+        "q": "Tu calle termina donde se junta con una calle que sigue, formando una T. No hay señales. ¿Quién debe ceder el paso?",
+        "options": [
+          "El tráfico de la calle que sigue",
+          "Tú, el conductor de la calle que termina",
+          "El que va a dar vuelta a la derecha",
+          "El que llegue al último a la intersección"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "When your road ends at a T, yield to vehicles and pedestrians on the through street.",
+      "explanation_es": "Cuando tu calle termina en una T, cede el paso a los vehículos y peatones de la calle que sigue.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (T-intersection)"
+    },
+    {
+      "id": "M01-048",
+      "chapter": "1.8",
+      "en": {
+        "q": "You have the right-of-way at an intersection, but a driver on the cross street rolls through the stop sign in front of you. What should you do?",
+        "options": [
+          "Slow or stop; right-of-way is given, not taken",
+          "Keep going; the other driver will be at fault",
+          "Speed up so you clear the intersection first",
+          "Honk and hold your speed so the driver learns a lesson"
+        ]
+      },
+      "es": {
+        "q": "Tienes el derecho de paso en una intersección, pero un conductor de la calle transversal se pasa el alto frente a ti. ¿Qué debes hacer?",
+        "options": [
+          "Bajar la velocidad o pararte; el derecho de paso se cede, no se toma",
+          "Seguir; la culpa será del otro conductor",
+          "Acelerar para salir primero de la intersección",
+          "Tocar el claxon y mantener tu velocidad para que aprenda"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The law says who must yield; it never gives anyone the right to crash. Do whatever you safely can to avoid a collision.",
+      "explanation_es": "La ley dice quién debe ceder el paso; nunca le da a nadie el derecho de chocar. Haz lo que puedas con seguridad para evitar el choque.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (right-of-way)"
+    },
+    {
+      "id": "M01-049",
+      "chapter": "1.8",
+      "en": {
+        "q": "You are approaching a modern roundabout with a yield sign at the entry. Cars are already circling inside. What must you do?",
+        "options": [
+          "Enter right away; vehicles inside must make room for you",
+          "Stop and wait until the roundabout is completely empty",
+          "Enter going left, against the flow, if that exit is closer",
+          "Yield to cars already circling, then enter at a gap"
+        ]
+      },
+      "es": {
+        "q": "Te acercas a una glorieta moderna con señal de ceda el paso en la entrada. Ya hay carros circulando adentro. ¿Qué debes hacer?",
+        "options": [
+          "Entrar de inmediato; los de adentro deben hacerte lugar",
+          "Pararte y esperar a que la glorieta esté completamente vacía",
+          "Entrar hacia la izquierda, contra el flujo, si esa salida está más cerca",
+          "Ceder el paso a los que ya circulan y entrar cuando haya espacio"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Roundabouts are one-way and counterclockwise. Entering drivers yield to traffic already circulating.",
+      "explanation_es": "Las glorietas son de un solo sentido, en contra de las manecillas del reloj. Quien entra cede el paso al tráfico que ya circula.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (modern roundabouts)"
+    },
+    {
+      "id": "M01-050",
+      "chapter": "1.8",
+      "en": {
+        "q": "Your light is green, but a fire truck with its siren on is approaching the intersection from the cross street. What should you do?",
+        "options": [
+          "Go through, since your green light gives you the right-of-way",
+          "Stop in the middle of the intersection so the truck sees you",
+          "Yield: pull to the right and stop, staying out of the intersection",
+          "Speed up to clear the intersection before the truck arrives"
+        ]
+      },
+      "es": {
+        "q": "Tu luz está en verde, pero un camión de bomberos con la sirena prendida se acerca a la intersección por la calle transversal. ¿Qué debes hacer?",
+        "options": [
+          "Pasar, porque tu luz verde te da el derecho de paso",
+          "Pararte en medio de la intersección para que el camión te vea",
+          "Ceder el paso: orillarte a la derecha y pararte, sin entrar a la intersección",
+          "Acelerar para salir de la intersección antes de que llegue el camión"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "An emergency vehicle using its siren and lights has the right-of-way even against your green light.",
+      "explanation_es": "Un vehículo de emergencia con sirena y luces tiene el derecho de paso aunque tú tengas luz verde.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (emergency vehicles); Transp. Code §545.156"
+    },
+    {
+      "id": "M01-051",
+      "chapter": "1.9",
+      "en": {
+        "q": "A sign standing in the middle of the road at a crosswalk shows a pedestrian symbol and the words 'State Law: Yield to Pedestrians.' What does it remind you to do?",
+        "options": [
+          "Stop at the sign even when no one is crossing",
+          "Yield to people in the crosswalk",
+          "Pedestrians must wait for all traffic to pass",
+          "The speed limit drops to 15 mph"
+        ]
+      },
+      "es": {
+        "q": "Una señal parada en medio del camino en un cruce peatonal muestra un peatón y dice 'State Law: Yield to Pedestrians' (por ley estatal, ceda el paso a los peatones). ¿Qué te recuerda?",
+        "options": [
+          "Pararte en la señal aunque nadie esté cruzando",
+          "Ceder el paso a las personas en el cruce",
+          "Que los peatones deben esperar a que pase todo el tráfico",
+          "Que el límite de velocidad baja a 15 mph"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "In-street pedestrian crossing signs remind drivers of the law requiring them to yield to pedestrians at crosswalks without signals.",
+      "explanation_es": "Las señales peatonales en medio del camino recuerdan a los conductores la ley que les exige ceder el paso a los peatones en cruces sin semáforo.",
+      "source": "Texas Driver Handbook DL-7 ch. 4 (in-street pedestrian crossing signs)"
+    },
+    {
+      "id": "M01-052",
+      "chapter": "1.9",
+      "en": {
+        "q": "You see a yellow diamond sign that reads 'BE PREPARED TO STOP' with flashing yellow lights on top. What does it tell you?",
+        "options": [
+          "The light ahead may be red when you arrive",
+          "You must come to a full stop at the sign itself",
+          "There is a school zone ahead",
+          "The road ahead is closed"
+        ]
+      },
+      "es": {
+        "q": "Ves una señal amarilla de rombo que dice 'BE PREPARED TO STOP' (prepárese para parar) con luces amarillas intermitentes arriba. ¿Qué te indica?",
+        "options": [
+          "Que el semáforo de adelante puede estar en rojo cuando llegues",
+          "Que debes hacer alto total en la misma señal",
+          "Que adelante hay una zona escolar",
+          "Que el camino de adelante está cerrado"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Advance warning beacons flash when the signal ahead is about to turn red or traffic is stopped, giving you extra room to stop.",
+      "explanation_es": "Las luces de advertencia anticipada parpadean cuando el semáforo de adelante está por cambiar a rojo o el tráfico está parado, para darte más espacio para frenar.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (warning signs)"
+    },
+    {
+      "id": "M01-053",
+      "chapter": "1.9",
+      "en": {
+        "q": "A red-and-white sign shaped like a triangle pointing down stands at your entrance to a busy road. What must you do?",
+        "options": [
+          "Stop fully every time, even when the road is empty",
+          "Merge at full speed; traffic on the busy road must make room",
+          "Nothing; it only marks the end of a construction zone",
+          "Slow down, give way to cross traffic, and stop if needed"
+        ]
+      },
+      "es": {
+        "q": "Una señal roja y blanca en forma de triángulo con la punta hacia abajo está en tu entrada a un camino transitado. ¿Qué debes hacer?",
+        "options": [
+          "Hacer alto total siempre, aunque el camino esté vacío",
+          "Incorporarte a toda velocidad; el tráfico del camino debe hacerte lugar",
+          "Nada; solo marca el fin de una zona de construcción",
+          "Bajar la velocidad, ceder el paso al tráfico cruzado y pararte si hace falta"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The downward triangle is used only for YIELD signs: slow down and yield, stopping only if necessary.",
+      "explanation_es": "El triángulo hacia abajo solo se usa para la señal de CEDA EL PASO: baja la velocidad y cede el paso, y párate solo si es necesario.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (sign shapes)"
+    },
+    {
+      "id": "M01-054",
+      "chapter": "1.9",
+      "en": {
+        "q": "You see a fluorescent yellow-green diamond sign with a bicycle symbol. What should you expect?",
+        "options": [
+          "A bicycle shop or rental station ahead",
+          "A road where bicycles are prohibited",
+          "Bicyclists crossing or sharing the road ahead",
+          "The end of a bike lane, so cyclists must leave the road"
+        ]
+      },
+      "es": {
+        "q": "Ves una señal de rombo color amarillo verdoso fluorescente con el dibujo de una bicicleta. ¿Qué debes esperar?",
+        "options": [
+          "Una tienda o renta de bicicletas adelante",
+          "Un camino donde se prohíben las bicicletas",
+          "Ciclistas que cruzan o comparten el camino adelante",
+          "El fin de un carril de bicicletas, así que los ciclistas deben salirse del camino"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Fluorescent yellow-green is used for warnings about schools, pedestrians, and bicycles.",
+      "explanation_es": "El amarillo verdoso fluorescente se usa para advertencias de escuelas, peatones y bicicletas.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (sign colors)"
+    },
+    {
+      "id": "M01-055",
+      "chapter": "1.9",
+      "en": {
+        "q": "On a highway you pass a brown sign. What kind of information does it give?",
+        "options": [
+          "Gas, food, lodging, and hospital services",
+          "Directions to parks, recreation, or cultural sites",
+          "A construction zone ahead",
+          "A regulation such as the speed limit"
+        ]
+      },
+      "es": {
+        "q": "En la carretera pasas una señal café. ¿Qué tipo de información da?",
+        "options": [
+          "Servicios de gasolina, comida, hospedaje y hospital",
+          "Indicaciones a parques, lugares de recreo o sitios culturales",
+          "Una zona de construcción adelante",
+          "Una regla como el límite de velocidad"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Brown guide signs point to recreational and cultural interest areas. Blue signs show motorist services; orange signs mark work zones.",
+      "explanation_es": "Las señales cafés indican áreas de recreo y de interés cultural. Las azules muestran servicios para automovilistas; las anaranjadas marcan zonas de trabajo.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (guide signs)"
+    },
+    {
+      "id": "M01-056",
+      "chapter": "1.9",
+      "en": {
+        "q": "Signs such as SPEED LIMIT 45 are white rectangles with black letters. What does that sign type tell you?",
+        "options": [
+          "A rule you are required by law to obey",
+          "A suggestion about a safe speed",
+          "Directions to a nearby city",
+          "A hazard that may be ahead"
+        ]
+      },
+      "es": {
+        "q": "Señales como SPEED LIMIT 45 (límite de velocidad 45) son rectángulos blancos con letras negras. ¿Qué te dice ese tipo de señal?",
+        "options": [
+          "Una regla que la ley te obliga a obedecer",
+          "Una sugerencia sobre una velocidad segura",
+          "Indicaciones hacia una ciudad cercana",
+          "Un peligro que puede haber adelante"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "White rectangular signs with black (or red) lettering are regulatory: they state the law. Advisory speeds appear on yellow plaques.",
+      "explanation_es": "Las señales rectangulares blancas con letras negras (o rojas) son reglamentarias: dicen la ley. Las velocidades recomendadas aparecen en placas amarillas.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (regulatory signs)"
+    },
+    {
+      "id": "M01-057",
+      "chapter": "1.9",
+      "en": {
+        "q": "What does a green sign with white letters usually tell you?",
+        "options": [
+          "A hazard such as a sharp curve ahead",
+          "Gas, food, and lodging services",
+          "A law you must obey, such as no U-turns",
+          "Destinations, directions, and distances"
+        ]
+      },
+      "es": {
+        "q": "¿Qué te indica normalmente una señal verde con letras blancas?",
+        "options": [
+          "Un peligro como una curva cerrada adelante",
+          "Servicios de gasolina, comida y hospedaje",
+          "Una ley que debes obedecer, como no dar vuelta en U",
+          "Destinos, direcciones y distancias"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Green guide signs show destinations, directions, and distances. Blue shows services; yellow warns; white rectangles regulate.",
+      "explanation_es": "Las señales verdes de guía muestran destinos, direcciones y distancias. Las azules muestran servicios; las amarillas advierten; los rectángulos blancos regulan.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (guide signs)"
+    },
+    {
+      "id": "M01-058",
+      "chapter": "1.10",
+      "en": {
+        "q": "You are on a one-way street, stopped at a red light, and want to turn left onto another one-way street. What is allowed?",
+        "options": [
+          "Turn only after the light turns green",
+          "Turn left without stopping, since both streets are one-way",
+          "Turn left after a full stop and yielding, unless a sign forbids it",
+          "Turn only if a police officer waves you through"
+        ]
+      },
+      "es": {
+        "q": "Vas por una calle de un solo sentido, parado en un rojo, y quieres dar vuelta a la izquierda hacia otra calle de un solo sentido. ¿Qué se permite?",
+        "options": [
+          "Dar vuelta solo cuando la luz se ponga en verde",
+          "Dar vuelta sin pararte, porque las dos calles son de un solo sentido",
+          "Dar vuelta a la izquierda después de un alto total y de ceder el paso, salvo que una señal lo prohíba",
+          "Dar vuelta solo si un policía te hace señas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A left turn on red is allowed from a one-way street onto another one-way street after stopping and yielding, unless prohibited.",
+      "explanation_es": "La vuelta a la izquierda en rojo se permite de una calle de un solo sentido a otra de un solo sentido, después de parar y ceder el paso, salvo que esté prohibida.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady red light); Transp. Code §544.007(d)"
+    },
+    {
+      "id": "M01-059",
+      "chapter": "1.10",
+      "en": {
+        "q": "The signal shows a red light and a green arrow pointing left. What may you do?",
+        "options": [
+          "Go straight, since one of the lights is green",
+          "Turn left, yielding to anyone already in the intersection",
+          "Turn left only after coming to a complete stop first",
+          "Nothing; the red light always overrides the arrow"
+        ]
+      },
+      "es": {
+        "q": "El semáforo muestra luz roja y una flecha verde hacia la izquierda. ¿Qué puedes hacer?",
+        "options": [
+          "Seguir derecho, porque una de las luces está en verde",
+          "Dar vuelta a la izquierda, cediendo el paso a quien ya esté en la intersección",
+          "Dar vuelta a la izquierda solo después de hacer alto total primero",
+          "Nada; la luz roja siempre manda sobre la flecha"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A green arrow shown with a red light lets you move only in the arrow's direction, after yielding to traffic and pedestrians in the intersection.",
+      "explanation_es": "Una flecha verde junto con la luz roja te deja moverte solo hacia donde apunta la flecha, después de ceder el paso al tráfico y a los peatones en la intersección.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (green arrow with red light)"
+    },
+    {
+      "id": "M01-060",
+      "chapter": "1.10",
+      "en": {
+        "q": "Your light turns red. The pavement has no painted stop bar, but there is a marked crosswalk on your side. Where do you bring the car to rest?",
+        "options": [
+          "Before the crosswalk",
+          "With your front bumper even with the traffic signal pole",
+          "Anywhere, as long as you are not blocking cross traffic",
+          "In the middle of the crosswalk, so you can see better"
+        ]
+      },
+      "es": {
+        "q": "Tu luz se pone en rojo. El pavimento no tiene línea de alto pintada, pero sí hay un cruce peatonal marcado de tu lado. ¿Dónde detienes el carro?",
+        "options": [
+          "Antes del cruce peatonal",
+          "Con la defensa delantera al nivel del poste del semáforo",
+          "Donde sea, mientras no bloquees el tráfico cruzado",
+          "En medio del cruce peatonal, para ver mejor"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Stop at a marked stop line; without one, stop before the near-side crosswalk; without a crosswalk, before entering the intersection.",
+      "explanation_es": "Párate en la línea de alto; si no hay, antes del cruce peatonal; si tampoco hay cruce, antes de entrar a la intersección.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady red light); Transp. Code §544.007(d)"
+    },
+    {
+      "id": "M01-061",
+      "chapter": "1.10",
+      "en": {
+        "q": "The overhead lane-control signal above you changes from a green downward arrow to a steady yellow X. What does it tell you?",
+        "options": [
+          "Keep driving in the lane; yellow means it is open",
+          "Stop under the signal and wait for green",
+          "Speed up because the lane is about to end",
+          "Prepare to move safely out of that lane"
+        ]
+      },
+      "es": {
+        "q": "La señal de control de carril sobre ti cambia de una flecha verde hacia abajo a una X amarilla fija. ¿Qué te indica?",
+        "options": [
+          "Seguir en el carril; el amarillo indica que está abierto",
+          "Pararte debajo de la señal y esperar el verde",
+          "Acelerar porque el carril está por terminar",
+          "Prepararte para salir con seguridad de ese carril"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A steady yellow X means the lane is about to close, so move out of it safely. A red X means do not drive in the lane.",
+      "explanation_es": "Una X amarilla fija significa que el carril se va a cerrar, así que sal de él con seguridad. Una X roja significa no manejar en ese carril.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (lane-use control signals)"
+    },
+    {
+      "id": "M01-062",
+      "chapter": "1.10",
+      "en": {
+        "q": "A broken white line separates your lane from the lane beside you. What does it mean?",
+        "options": [
+          "Traffic in the other lane is coming toward you",
+          "You may not change lanes anywhere along this stretch of road",
+          "Both lanes go your way; you may change lanes when safe",
+          "The lane beside you is for bicycles only"
+        ]
+      },
+      "es": {
+        "q": "Una línea blanca discontinua separa tu carril del carril de al lado. ¿Qué significa?",
+        "options": [
+          "El tráfico del otro carril viene hacia ti",
+          "No puedes cambiarte de carril en ninguna parte de este tramo del camino",
+          "Los dos carriles van en tu dirección; puedes cambiarte cuando sea seguro",
+          "El carril de al lado es solo para bicicletas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "White lines separate traffic moving in the same direction. Broken lines may be crossed when safe; solid lines discourage or prohibit crossing.",
+      "explanation_es": "Las líneas blancas separan tráfico que va en la misma dirección. Las discontinuas se pueden cruzar con seguridad; las continuas desalientan o prohíben cruzarlas.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (pavement markings)"
+    },
+    {
+      "id": "M01-063",
+      "chapter": "1.10",
+      "en": {
+        "q": "You are stopped at a red light in the right lane. A sign says NO TURN ON RED. No cars or pedestrians are coming. What may you do?",
+        "options": [
+          "Turn right after a full stop, since the way is clear",
+          "Wait for the green light before turning",
+          "Turn right without stopping",
+          "Turn right if you honk first"
+        ]
+      },
+      "es": {
+        "q": "Estás parado en un rojo en el carril derecho. Una señal dice NO TURN ON RED (prohibida la vuelta con rojo). No vienen carros ni peatones. ¿Qué puedes hacer?",
+        "options": [
+          "Dar vuelta a la derecha después de un alto total, porque está libre",
+          "Esperar la luz verde para dar vuelta",
+          "Dar vuelta a la derecha sin pararte",
+          "Dar vuelta a la derecha si tocas el claxon primero"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Right on red is allowed after a stop only when no sign prohibits it. A NO TURN ON RED sign means you wait for the green.",
+      "explanation_es": "La vuelta a la derecha con rojo se permite después de parar solo si ninguna señal la prohíbe. Con NO TURN ON RED debes esperar el verde.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (steady red light); Transp. Code §544.007"
+    },
+    {
+      "id": "M01-064",
+      "chapter": "1.10",
+      "en": {
+        "q": "Double solid white lines separate your lane from the lane next to you, which goes the same direction. What do they mean?",
+        "options": [
+          "Crossing them is prohibited",
+          "You may cross them when the other lane is clear",
+          "Traffic in the next lane is coming toward you",
+          "You may cross them only to pass a slow vehicle"
+        ]
+      },
+      "es": {
+        "q": "Una doble línea blanca continua separa tu carril del de al lado, que va en la misma dirección. ¿Qué significa?",
+        "options": [
+          "Que está prohibido cruzarla",
+          "Que la puedes cruzar cuando el otro carril esté libre",
+          "Que el tráfico del carril de al lado viene hacia ti",
+          "Que la puedes cruzar solo para rebasar a un vehículo lento"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Crossing is prohibited where there are double solid white lines, such as at the edge of some managed or HOV lanes.",
+      "explanation_es": "Se prohíbe cruzar donde hay doble línea blanca continua, como en la orilla de algunos carriles administrados o HOV.",
+      "source": "Texas Driver Handbook DL-7 ch. 5 (pavement markings)"
+    },
+    {
+      "id": "M01-065",
+      "chapter": "1.11",
+      "en": {
+        "q": "Your brake lights have failed and you need to slow down. Which hand signal shows that you are stopping or slowing?",
+        "options": [
+          "Left arm extended out and bent upward",
+          "Left arm held straight out",
+          "Right arm waved out the passenger window",
+          "Left arm extended out and bent downward"
+        ]
+      },
+      "es": {
+        "q": "Se descompusieron tus luces de freno y necesitas bajar la velocidad. ¿Qué señal con la mano indica que te vas a parar o a frenar?",
+        "options": [
+          "El brazo izquierdo extendido y doblado hacia arriba",
+          "El brazo izquierdo extendido derecho",
+          "El brazo derecho agitándose por la ventana del pasajero",
+          "El brazo izquierdo extendido y doblado hacia abajo"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Arm down means stop or slow; arm up means right turn; arm straight out means left turn.",
+      "explanation_es": "Brazo hacia abajo significa parar o frenar; hacia arriba, vuelta a la derecha; extendido derecho, vuelta a la izquierda.",
+      "source": "Texas Driver Handbook DL-7 ch. 6 (hand signals)"
+    },
+    {
+      "id": "M01-066",
+      "chapter": "1.11",
+      "en": {
+        "q": "On a two-lane road you are behind a slow tractor as you near the top of a hill. The center line is broken. What should you do?",
+        "options": [
+          "Pass now, since the broken line allows passing",
+          "Pass on the right shoulder instead",
+          "Stay behind until you can see far enough ahead to pass safely",
+          "Honk until the tractor pulls off the road"
+        ]
+      },
+      "es": {
+        "q": "En un camino de dos carriles vas detrás de un tractor lento al acercarte a la cima de una loma. La línea central es discontinua. ¿Qué debes hacer?",
+        "options": [
+          "Rebasar ya, porque la línea discontinua lo permite",
+          "Rebasar por el acotamiento derecho",
+          "Quedarte atrás hasta que veas lo suficiente adelante para rebasar con seguridad",
+          "Tocar el claxon hasta que el tractor se salga del camino"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Do not pass when approaching the crest of a hill or a curve where your view of oncoming traffic is blocked, whatever the markings show.",
+      "explanation_es": "No rebases al acercarte a la cima de una loma o a una curva donde no ves el tráfico de frente, sin importar las marcas.",
+      "source": "Texas Driver Handbook DL-7 ch. 6 (passing); Transp. Code §545.055"
+    },
+    {
+      "id": "M01-067",
+      "chapter": "1.11",
+      "en": {
+        "q": "You pull out to pass on a two-lane road and realize an oncoming car is much closer than you thought. What is the safest move?",
+        "options": [
+          "Floor it and squeeze back in ahead of the vehicle",
+          "Ease off the gas and drop back into your lane behind the vehicle",
+          "Stay in the passing lane and flash your lights",
+          "Pull onto the left shoulder"
+        ]
+      },
+      "es": {
+        "q": "Te sales para rebasar en un camino de dos carriles y te das cuenta de que un carro de frente está mucho más cerca de lo que pensabas. ¿Cuál es la jugada más segura?",
+        "options": [
+          "Acelerar a fondo y meterte adelante del vehículo",
+          "Soltar el acelerador y regresar a tu carril detrás del vehículo",
+          "Quedarte en el carril de rebase y echar las luces",
+          "Orillarte al acotamiento izquierdo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "If a pass is not working, abandon it early. Dropping back is almost always safer than racing an oncoming car.",
+      "explanation_es": "Si el rebase no está saliendo, abandónalo a tiempo. Regresarte casi siempre es más seguro que competir contra un carro de frente.",
+      "source": "Texas Driver Handbook DL-7 ch. 6 (passing)"
+    },
+    {
+      "id": "M01-068",
+      "chapter": "1.11",
+      "en": {
+        "q": "You want to park along the curb on the approach to a stop sign. How close to the stop sign may you park?",
+        "options": [
+          "No closer than 15 feet",
+          "No closer than 30 feet",
+          "No closer than 50 feet",
+          "Right up to the sign"
+        ]
+      },
+      "es": {
+        "q": "Buscas lugar junto a la banqueta, antes de llegar a una señal de alto. ¿A qué distancia mínima de la señal puedes dejar el carro?",
+        "options": [
+          "No más cerca de 15 pies",
+          "No más cerca de 30 pies",
+          "No más cerca de 50 pies",
+          "Justo hasta la señal"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "You may not park within 30 feet on the approach to a stop sign, yield sign, flashing signal, or traffic signal at the side of the road.",
+      "explanation_es": "No te puedes estacionar a menos de 30 pies antes de una señal de alto, de ceda el paso, de una luz intermitente o de un semáforo al lado del camino.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (parking); Transp. Code §545.302"
+    },
+    {
+      "id": "M01-069",
+      "chapter": "1.11",
+      "en": {
+        "q": "You need a parking spot on a street that crosses railroad tracks. What is the minimum distance you must leave between your car and the nearest rail?",
+        "options": [
+          "No closer than 15 feet",
+          "No closer than 20 feet",
+          "No closer than 30 feet",
+          "No closer than 50 feet"
+        ]
+      },
+      "es": {
+        "q": "Necesitas estacionarte en una calle que cruza unas vías del tren. ¿Cuál es la distancia mínima que debes dejar entre tu carro y el riel más cercano?",
+        "options": [
+          "No más cerca de 15 pies",
+          "No más cerca de 20 pies",
+          "No más cerca de 30 pies",
+          "No más cerca de 50 pies"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Parking is prohibited within 50 feet of the nearest rail of a railroad crossing.",
+      "explanation_es": "Se prohíbe estacionarse a menos de 50 pies del riel más cercano de un cruce de tren.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (parking); Transp. Code §545.302"
+    },
+    {
+      "id": "M01-070",
+      "chapter": "1.11",
+      "en": {
+        "q": "To save gas on a long downhill, a friend shifts into neutral and coasts. What is wrong with that?",
+        "options": [
+          "It is illegal and reduces your control of the car",
+          "Nothing; it is a smart way to save fuel",
+          "It is legal on highways but not on city streets",
+          "It is only a problem with a manual transmission"
+        ]
+      },
+      "es": {
+        "q": "Para ahorrar gasolina en una bajada larga, un amigo pone el carro en neutral y se deja ir. ¿Qué tiene de malo?",
+        "options": [
+          "Es ilegal y reduce tu control del carro",
+          "Nada; es una forma inteligente de ahorrar gasolina",
+          "Es legal en carreteras pero no en calles de la ciudad",
+          "Solo es problema con transmisión manual"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas law prohibits coasting downhill in neutral. Use a lower gear on steep grades to help control speed.",
+      "explanation_es": "La ley de Texas prohíbe bajar en neutral. En pendientes fuertes usa una velocidad baja para ayudar a controlar la velocidad.",
+      "source": "Texas Driver Handbook DL-7 ch. 7 (coasting)"
+    },
+    {
+      "id": "M01-071",
+      "chapter": "1.11",
+      "en": {
+        "q": "You want to drop off a friend, and every curb space is taken. Can you stop in the travel lane beside a parked car while your friend gets out?",
+        "options": [
+          "Yes, as long as you turn on your hazard lights first",
+          "Yes, for up to five minutes",
+          "Yes, if no traffic is behind you right now",
+          "No; double parking beside a parked car is illegal"
+        ]
+      },
+      "es": {
+        "q": "Quieres dejar a un amigo y todos los lugares junto a la banqueta están ocupados. ¿Puedes pararte en el carril de circulación al lado de un carro estacionado mientras se baja tu amigo?",
+        "options": [
+          "Sí, siempre que prendas primero las intermitentes",
+          "Sí, hasta por cinco minutos",
+          "Sí, si en este momento no viene tráfico detrás",
+          "No; estacionarte en doble fila junto a un carro estacionado es ilegal"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas prohibits stopping, standing, or parking on the roadway side of a vehicle stopped or parked at the curb. Find a legal spot.",
+      "explanation_es": "Texas prohíbe detenerse, pararse o estacionarse del lado del camino de un vehículo parado o estacionado en la orilla. Busca un lugar legal.",
+      "source": "Transp. Code §545.302(a)(1); Texas Driver Handbook DL-7 ch. 7"
+    },
+    {
+      "id": "M01-072",
+      "chapter": "1.12",
+      "en": {
+        "q": "The posted limit is 65 mph, but thick fog has cut visibility to a few hundred feet. You are driving 65. Can you get a speeding ticket?",
+        "options": [
+          "No; you are driving exactly at the posted limit on the sign",
+          "No; fog only matters for trucks",
+          "Yes; your speed must be reasonable for conditions",
+          "Only if you are going over 70 mph"
+        ]
+      },
+      "es": {
+        "q": "El límite marcado es de 65 mph, pero una neblina espesa redujo la visibilidad a unos cientos de pies. Vas a 65. ¿Te pueden multar por exceso de velocidad?",
+        "options": [
+          "No; vas exactamente al límite marcado en el letrero",
+          "No; la neblina solo importa para los camiones",
+          "Sí; tu velocidad debe ser razonable para las condiciones",
+          "Solo si vas a más de 70 mph"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Under the basic speed law, the posted limit is a maximum for ideal conditions. A speed that is unsafe for the conditions is illegal.",
+      "explanation_es": "Según la ley básica de velocidad, el límite marcado es el máximo para condiciones ideales. Una velocidad insegura para las condiciones es ilegal.",
+      "source": "Transp. Code §545.351; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M01-073",
+      "chapter": "1.12",
+      "en": {
+        "q": "You are driving through an alley with no posted speed limit. What is the legal maximum?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "30 mph"
+        ]
+      },
+      "es": {
+        "q": "Vas manejando por un callejón sin límite de velocidad marcado. ¿Cuál es el máximo legal?",
+        "options": [
+          "10 mph",
+          "15 mph",
+          "20 mph",
+          "30 mph"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The prima facie limit in an alley is 15 mph unless otherwise posted.",
+      "explanation_es": "El límite prima facie en un callejón es de 15 mph, salvo que se marque otro.",
+      "source": "Transp. Code §545.352; Texas Driver Handbook DL-7 ch. 8 (speed limits)"
+    },
+    {
+      "id": "M01-074",
+      "chapter": "1.12",
+      "en": {
+        "q": "According to the DPS handbook's stopping-distance table, how does going from 30 mph to 60 mph change your total stopping distance on dry pavement?",
+        "options": [
+          "It stays about the same",
+          "It about doubles",
+          "It nearly triples",
+          "It increases about tenfold"
+        ]
+      },
+      "es": {
+        "q": "Según la tabla de distancias de frenado del manual del DPS, ¿cómo cambia tu distancia total de frenado en pavimento seco si pasas de 30 a 60 mph?",
+        "options": [
+          "Queda más o menos igual",
+          "Se duplica más o menos",
+          "Casi se triplica",
+          "Aumenta unas diez veces"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The table lists about 109 feet at 30 mph and about 303 feet at 60 mph. Doubling your speed nearly triples the distance you need to stop.",
+      "explanation_es": "La tabla da unos 109 pies a 30 mph y unos 303 pies a 60 mph. Duplicar la velocidad casi triplica la distancia que necesitas para parar.",
+      "source": "Texas Driver Handbook DL-7 ch. 8 (stopping distances)"
+    },
+    {
+      "id": "M01-075",
+      "chapter": "1.12",
+      "en": {
+        "q": "Late at night on an empty two-lane road you have your brights on, and you close to about 250 feet behind another car going your way. What does Texas law require?",
+        "options": [
+          "Keep the high beams on so you can see past the car",
+          "Switch to low beams",
+          "Flash your high beams to get the driver to move over",
+          "Turn your headlights off and use parking lights"
+        ]
+      },
+      "es": {
+        "q": "Tarde en la noche, en un camino vacío de dos carriles, llevas las luces altas y te acercas a unos 250 pies detrás de otro carro que va en tu dirección. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Dejar las luces altas para ver más allá del carro",
+          "Cambiar a luces bajas",
+          "Echarle las luces altas para que se haga a un lado",
+          "Apagar los faros y usar las luces de estacionamiento"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Dim your high beams within 300 feet of a vehicle you are following and within 500 feet of oncoming traffic.",
+      "explanation_es": "Baja las luces altas a menos de 300 pies del vehículo que sigues y a menos de 500 pies del tráfico de frente.",
+      "source": "Transp. Code §547.333; Texas Driver Handbook DL-7 ch. 9 (headlights)"
+    },
+    {
+      "id": "M01-076",
+      "chapter": "1.12",
+      "en": {
+        "q": "Your freeway exit is a mile ahead and you are in the far-left lane. What is the best way to exit?",
+        "options": [
+          "Signal and move right one lane at a time, then slow on the ramp",
+          "Wait until the exit, then cut across all lanes at once",
+          "Slow down in the left lane so the drivers on your right will let you over",
+          "Skip signaling so you don't confuse other drivers"
+        ]
+      },
+      "es": {
+        "q": "Tu salida de la autopista está a una milla y vas en el carril de la extrema izquierda. ¿Cuál es la mejor forma de salir?",
+        "options": [
+          "Poner la direccional y pasarte a la derecha un carril a la vez, y frenar en la rampa",
+          "Esperar a la salida y cruzar todos los carriles de una vez",
+          "Bajar la velocidad en el carril izquierdo para que los conductores de tu derecha te dejen pasar",
+          "No poner la direccional para no confundir a los demás"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Move into the exit lane early, one lane at a time with signals, and do most of your slowing on the exit ramp, not on the freeway.",
+      "explanation_es": "Pásate con tiempo al carril de salida, un carril a la vez y con direccional, y frena sobre todo en la rampa de salida, no en la autopista.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (freeway exits)"
+    },
+    {
+      "id": "M01-077",
+      "chapter": "1.12",
+      "en": {
+        "q": "Your family is driving from Houston to El Paso, about 750 miles. What does the DPS handbook recommend to stay alert?",
+        "options": [
+          "Drive straight through with the windows down",
+          "Drink coffee and stop only for gas",
+          "Turn up the radio whenever you feel tired",
+          "Stop at least every two hours or 100 miles"
+        ]
+      },
+      "es": {
+        "q": "Tu familia va a manejar de Houston a El Paso, unas 750 millas. ¿Qué recomienda el manual del DPS para mantenerse alerta?",
+        "options": [
+          "Manejar de corrido con las ventanas abiertas",
+          "Tomar café y parar solo para cargar gasolina",
+          "Subirle al radio cada vez que te sientas cansado",
+          "Parar al menos cada dos horas o cada 100 millas"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Stopping every two hours or 100 miles fights fatigue and highway hypnosis. Share the driving and avoid more than about 8 hours a day.",
+      "explanation_es": "Parar cada dos horas o cada 100 millas combate el cansancio y la hipnosis de carretera. Turnen el manejo y eviten más de unas 8 horas al día.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (fatigue)"
+    },
+    {
+      "id": "M01-078",
+      "chapter": "1.12",
+      "en": {
+        "q": "You are nervous on the freeway and drive 35 mph in the left lane while traffic flows at 65. What is the problem?",
+        "options": [
+          "Nothing; slower is always safer",
+          "It is only a problem at night",
+          "Driving so slowly that you block traffic is illegal",
+          "It is fine as long as your hazard lights are flashing the whole time"
+        ]
+      },
+      "es": {
+        "q": "Te pone nervioso la autopista y vas a 35 mph en el carril izquierdo mientras el tráfico va a 65. ¿Cuál es el problema?",
+        "options": [
+          "Ninguno; más lento siempre es más seguro",
+          "Solo es problema de noche",
+          "Manejar tan lento que estorbas el tráfico es ilegal",
+          "No pasa nada si llevas las intermitentes prendidas todo el tiempo"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Texas prohibits driving so slowly that you impede the normal and reasonable movement of traffic. Big speed differences cause crashes.",
+      "explanation_es": "Texas prohíbe manejar tan lento que estorbes el movimiento normal y razonable del tráfico. Las grandes diferencias de velocidad causan choques.",
+      "source": "Transp. Code §545.363; Texas Driver Handbook DL-7 ch. 8"
+    },
+    {
+      "id": "M01-079",
+      "chapter": "1.13",
+      "en": {
+        "q": "Your 20-year-old friend had one beer two hours ago and says he feels completely fine. Can he legally drive?",
+        "options": [
+          "Yes, because one beer puts him well under the 0.08 legal limit",
+          "No; under 21, any detectable alcohol is an offense",
+          "Yes, if he waits another 30 minutes",
+          "Yes, as long as he passes a field sobriety test"
+        ]
+      },
+      "es": {
+        "q": "Tu amigo de 20 años se tomó una cerveza hace dos horas y dice que se siente perfectamente. ¿Puede manejar legalmente?",
+        "options": [
+          "Sí, porque una cerveza lo deja muy por debajo del límite legal de 0.08",
+          "No; para menores de 21, cualquier cantidad detectable de alcohol es delito",
+          "Sí, si espera otros 30 minutos",
+          "Sí, mientras pase una prueba de sobriedad en el camino"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas has zero tolerance for drivers under 21. Feeling fine is not the test; any detectable alcohol is a violation.",
+      "explanation_es": "Texas tiene tolerancia cero para conductores menores de 21. Sentirse bien no es la prueba; cualquier cantidad detectable de alcohol es una infracción.",
+      "source": "Alcoholic Beverage Code §106.041; Texas Driver Handbook DL-7 ch. 10"
+    },
+    {
+      "id": "M01-080",
+      "chapter": "1.13",
+      "en": {
+        "q": "Your car is parked on a city street. An adult passenger has an opened can of beer in the cupholder. Is that an offense?",
+        "options": [
+          "Yes, even though the car is parked",
+          "No, because the car is not moving",
+          "No, because the passenger is over 21",
+          "Only if the driver has been drinking"
+        ]
+      },
+      "es": {
+        "q": "Tu carro está estacionado en una calle de la ciudad. Un pasajero adulto tiene una lata de cerveza abierta en el portavasos. ¿Es delito?",
+        "options": [
+          "Sí, aunque el carro esté estacionado",
+          "No, porque el carro no está en movimiento",
+          "No, porque el pasajero es mayor de 21",
+          "Solo si el conductor ha estado tomando"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The open container law covers the passenger area of a vehicle on a public highway whether it is moving, stopped, or parked.",
+      "explanation_es": "La ley de envases abiertos cubre el área de pasajeros de un vehículo en un camino público, ya sea en movimiento, parado o estacionado.",
+      "source": "Penal Code §49.031; Texas Driver Handbook DL-7 ch. 10 (open container)"
+    },
+    {
+      "id": "M01-081",
+      "chapter": "1.13",
+      "en": {
+        "q": "Your parents are bringing home a half-finished bottle of wine from a restaurant. Where may it legally ride?",
+        "options": [
+          "In the front passenger's lap",
+          "In the cupholder, if the cork is back in",
+          "Under the driver's seat",
+          "In the trunk"
+        ]
+      },
+      "es": {
+        "q": "Tus papás traen a casa de un restaurante una botella de vino a medio terminar. ¿Dónde puede ir legalmente?",
+        "options": [
+          "En las piernas del pasajero de adelante",
+          "En el portavasos, si le vuelven a poner el corcho",
+          "Debajo del asiento del conductor",
+          "En la cajuela"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "An opened container is allowed in a locked glove compartment, the trunk, or, in a vehicle without a trunk, behind the last upright seat.",
+      "explanation_es": "Un envase abierto se permite en una guantera con llave, en la cajuela o, si el vehículo no tiene cajuela, detrás del último asiento vertical.",
+      "source": "Penal Code §49.031(c)"
+    },
+    {
+      "id": "M01-082",
+      "chapter": "1.13",
+      "en": {
+        "q": "An adult arrested for DWI refuses a breath test. He refused a test once before. How long can his license be suspended?",
+        "options": [
+          "90 days",
+          "180 days",
+          "Up to 2 years",
+          "It cannot be suspended for a refusal"
+        ]
+      },
+      "es": {
+        "q": "Un adulto arrestado por manejar intoxicado se niega a la prueba de aliento. Ya se había negado una vez antes. ¿Por cuánto tiempo le pueden suspender la licencia?",
+        "options": [
+          "90 días",
+          "180 días",
+          "Hasta 2 años",
+          "No se puede suspender por negarse"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A first refusal brings a 180-day suspension; a later refusal can bring up to 730 days (2 years).",
+      "explanation_es": "La primera negativa trae una suspensión de 180 días; una negativa posterior puede traer hasta 730 días (2 años).",
+      "source": "Texas Driver Handbook DL-7 ch. 10 (implied consent); Transp. Code §724.035"
+    },
+    {
+      "id": "M01-083",
+      "chapter": "1.13",
+      "en": {
+        "q": "A driver with a BAC of 0.12 runs a red light and seriously injures a pedestrian, who survives. What is the likely charge?",
+        "options": [
+          "Public intoxication, a Class C misdemeanor",
+          "Open container, a fine-only offense",
+          "Intoxication assault, a felony",
+          "Reckless driving, a misdemeanor"
+        ]
+      },
+      "es": {
+        "q": "Un conductor con 0.12 de alcohol en la sangre se pasa un rojo y lesiona gravemente a un peatón, que sobrevive. ¿Cuál es el cargo probable?",
+        "options": [
+          "Intoxicación pública, un delito menor clase C",
+          "Envase abierto, un delito que solo lleva multa",
+          "Agresión por intoxicación (intoxication assault), un delito grave",
+          "Manejo imprudente, un delito menor"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Causing serious bodily injury while intoxicated is intoxication assault, a third-degree felony. Causing a death is intoxication manslaughter.",
+      "explanation_es": "Causar lesiones corporales graves estando intoxicado es intoxication assault, un delito grave de tercer grado. Causar una muerte es intoxication manslaughter.",
+      "source": "Penal Code §49.07; Texas Driver Handbook DL-7 ch. 10"
+    },
+    {
+      "id": "M01-084",
+      "chapter": "1.13",
+      "en": {
+        "q": "After a single drink, which ability does alcohol usually affect first?",
+        "options": [
+          "Muscle strength",
+          "Judgment",
+          "Hearing",
+          "Night vision only"
+        ]
+      },
+      "es": {
+        "q": "Después de una sola bebida, ¿qué capacidad suele afectar primero el alcohol?",
+        "options": [
+          "La fuerza muscular",
+          "El juicio",
+          "El oído",
+          "Solo la vista de noche"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Alcohol affects judgment first, so a drinker is the worst judge of whether they are fit to drive.",
+      "explanation_es": "El alcohol afecta primero el juicio, por eso quien ha tomado es el peor juez de si puede manejar.",
+      "source": "Texas Driver Handbook DL-7 ch. 10 (effects of alcohol)"
+    },
+    {
+      "id": "M01-085",
+      "chapter": "1.13",
+      "en": {
+        "q": "Your prescription pain medicine has a label warning that it may cause drowsiness. Can you be charged with DWI if it impairs your driving?",
+        "options": [
+          "Yes; impairment from a legal drug can still be DWI",
+          "No; it is always legal to drive on medicine a doctor prescribed for you",
+          "No; DWI applies only to alcohol",
+          "Only if you took more than the prescribed dose"
+        ]
+      },
+      "es": {
+        "q": "Tu medicina recetada para el dolor tiene una etiqueta que advierte que puede causar sueño. ¿Te pueden acusar de manejar intoxicado si afecta tu manejo?",
+        "options": [
+          "Sí; el deterioro por una droga legal también puede ser DWI",
+          "No; siempre es legal manejar con medicina que te recetó un doctor",
+          "No; manejar intoxicado solo aplica al alcohol",
+          "Solo si tomaste más de la dosis recetada"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas defines intoxication as not having normal use of mental or physical faculties because of alcohol, a drug, or any other substance, or a BAC of 0.08 or more.",
+      "explanation_es": "Texas define la intoxicación como no tener el uso normal de las facultades mentales o físicas por alcohol, una droga u otra sustancia, o una concentración de alcohol de 0.08 o más.",
+      "source": "Penal Code §49.01; Texas Driver Handbook DL-7 ch. 10"
+    },
+    {
+      "id": "M01-086",
+      "chapter": "1.14",
+      "en": {
+        "q": "At a light rail crossing, a train has just passed but the gates are still down and the lights are still flashing. What should you do?",
+        "options": [
+          "Drive around the gates, since the train is gone",
+          "Honk so the operator raises the gates",
+          "Back up and cross at the next intersection without looking",
+          "Wait; another train may be coming from the other direction"
+        ]
+      },
+      "es": {
+        "q": "En un cruce del tren ligero, un tren acaba de pasar pero las plumas siguen abajo y las luces siguen parpadeando. ¿Qué debes hacer?",
+        "options": [
+          "Rodear las plumas, porque el tren ya pasó",
+          "Tocar el claxon para que suban las plumas",
+          "Echarte de reversa y cruzar en la siguiente intersección sin fijarte",
+          "Esperar; puede venir otro tren del otro lado"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Trains travel in both directions and light rail is very quiet. Never go around lowered gates.",
+      "explanation_es": "Los trenes van en ambas direcciones y el tren ligero es muy silencioso. Nunca rodees las plumas bajadas.",
+      "source": "Texas Driver Handbook DL-7 ch. 9 (light rail)"
+    },
+    {
+      "id": "M01-087",
+      "chapter": "1.14",
+      "en": {
+        "q": "You are about to turn right, and a cyclist is riding in the bike lane beside you going straight. What should you do?",
+        "options": [
+          "Speed up and turn in front of the cyclist",
+          "Turn now; cyclists must yield to cars",
+          "Let the cyclist pass, then turn behind them",
+          "Honk so the cyclist stops for you"
+        ]
+      },
+      "es": {
+        "q": "Vas a dar vuelta a la derecha y un ciclista va derecho en el carril de bicicletas a tu lado. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar y dar vuelta delante del ciclista",
+          "Dar vuelta ya; los ciclistas deben ceder el paso a los carros",
+          "Dejar pasar al ciclista y luego dar vuelta detrás de él",
+          "Tocar el claxon para que el ciclista se pare"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Never turn across a cyclist's path. A bicycle is a vehicle going straight, and you are the one turning.",
+      "explanation_es": "Nunca des vuelta atravesándote en el camino de un ciclista. La bicicleta es un vehículo que va derecho y tú eres el que da vuelta.",
+      "source": "Goodlane ch. 1.14; Texas Driver Handbook DL-7 ch. 13 (bicycles)"
+    },
+    {
+      "id": "M01-088",
+      "chapter": "1.14",
+      "en": {
+        "q": "On a residential street, a ball suddenly bounces into the road between parked cars. What should you expect?",
+        "options": [
+          "Nothing; just steer around the ball",
+          "A child may run out after it, so slow down and be ready to stop",
+          "The ball's owner will wait on the sidewalk",
+          "You should speed up to get past before anyone comes"
+        ]
+      },
+      "es": {
+        "q": "En una calle residencial, de repente sale una pelota rebotando al camino entre carros estacionados. ¿Qué debes esperar?",
+        "options": [
+          "Nada; solo esquiva la pelota",
+          "Que un niño salga corriendo tras ella, así que baja la velocidad y prepárate para parar",
+          "Que el dueño de la pelota espere en la banqueta",
+          "Que conviene acelerar para pasar antes de que salga alguien"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A ball, toy, or pet in the street is a warning that a child may follow. Children often do not look before running out.",
+      "explanation_es": "Una pelota, juguete o mascota en la calle avisa que puede seguirle un niño. Los niños muchas veces no se fijan antes de salir corriendo.",
+      "source": "Goodlane ch. 1.14"
+    },
+    {
+      "id": "M01-089",
+      "chapter": "1.14",
+      "en": {
+        "q": "On a narrow city street, a cyclist rides in the middle of your lane instead of at the edge. What should you do?",
+        "options": [
+          "Stay back and pass only when you can safely use the next lane",
+          "Honk until the cyclist moves to the gutter",
+          "Squeeze past within the same lane",
+          "Tailgate so the cyclist speeds up"
+        ]
+      },
+      "es": {
+        "q": "En una calle angosta de la ciudad, un ciclista va en medio de tu carril en vez de a la orilla. ¿Qué debes hacer?",
+        "options": [
+          "Quedarte atrás y rebasar solo cuando puedas usar con seguridad el otro carril",
+          "Tocar el claxon hasta que se haga a la orilla",
+          "Pasarle apretado dentro del mismo carril",
+          "Pegarte para que acelere"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A cyclist may use the full lane when it is too narrow to share safely with a car. Treat the bicycle as a vehicle and pass only when safe.",
+      "explanation_es": "Un ciclista puede usar todo el carril cuando es muy angosto para compartirlo con un carro. Trata a la bicicleta como vehículo y rebasa solo cuando sea seguro.",
+      "source": "Transp. Code §551.103; Texas Driver Handbook DL-7 ch. 13"
+    },
+    {
+      "id": "M01-090",
+      "chapter": "1.14",
+      "en": {
+        "q": "On a road with no sidewalk, a group of children is walking along the edge in the same direction you are driving. What should you do?",
+        "options": [
+          "Honk so they step off the road",
+          "Keep your speed; they can see your headlights",
+          "Pass as close to the edge as possible to stay in your lane",
+          "Slow down and give them as much room as you safely can"
+        ]
+      },
+      "es": {
+        "q": "En un camino sin banqueta, un grupo de niños camina por la orilla en la misma dirección en la que vas. ¿Qué debes hacer?",
+        "options": [
+          "Tocar el claxon para que se salgan del camino",
+          "Mantener tu velocidad; ellos ven tus faros",
+          "Pasar lo más pegado a la orilla para quedarte en tu carril",
+          "Bajar la velocidad y darles todo el espacio que puedas con seguridad"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Pedestrians with their backs to you can't see you coming, and children may move unpredictably. Slow down and leave a wide margin.",
+      "explanation_es": "Los peatones de espaldas no te ven venir, y los niños se pueden mover sin aviso. Baja la velocidad y deja un margen amplio.",
+      "source": "Goodlane ch. 1.14; Texas Driver Handbook DL-7 ch. 12"
+    },
+    {
+      "id": "M01-091",
+      "chapter": "1.14",
+      "en": {
+        "q": "After dark you come up behind a cyclist. Which equipment is that rider legally required to have?",
+        "options": [
+          "No lights; bicycles may not be ridden at night",
+          "Only a flashing light on the rider's helmet",
+          "A white front lamp visible from 500 feet and a red rear reflector",
+          "Hazard lights on both sides of the frame"
+        ]
+      },
+      "es": {
+        "q": "Ya oscureció y te acercas por detrás a un ciclista. ¿Qué equipo está obligado por ley a llevar?",
+        "options": [
+          "Ninguna; no se puede andar en bicicleta de noche",
+          "Solo una luz intermitente en el casco del ciclista",
+          "Una lámpara blanca adelante visible a 500 pies y un reflector rojo atrás",
+          "Luces intermitentes en ambos lados del cuadro"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A bicycle at night needs a white front lamp visible from 500 feet and a red rear reflector (a red rear lamp may be used too). Expect cyclists to be hard to see anyway.",
+      "explanation_es": "Una bicicleta de noche necesita una lámpara blanca adelante visible a 500 pies y un reflector rojo atrás (también se puede usar una luz roja). Aun así, espera que los ciclistas sean difíciles de ver.",
+      "source": "Transp. Code §551.104; Texas Driver Handbook DL-7 ch. 13"
+    },
+    {
+      "id": "M01-092",
+      "chapter": "1.15",
+      "en": {
+        "q": "Your 7-year-old cousin is 4 feet 10 inches tall. What does Texas law require when she rides with you?",
+        "options": [
+          "She must ride in a child safety seat until her 8th birthday",
+          "She may use a properly fitted seat belt instead of a child safety seat",
+          "She must ride in a booster seat until age 12",
+          "She may ride without a belt in the back seat"
+        ]
+      },
+      "es": {
+        "q": "Tu prima de 7 años mide 4 pies 10 pulgadas. ¿Qué exige la ley de Texas cuando va contigo?",
+        "options": [
+          "Que vaya en un asiento de seguridad infantil hasta cumplir 8 años",
+          "Que use un cinturón de seguridad bien ajustado en lugar de un asiento de seguridad infantil",
+          "Que vaya en un asiento elevador hasta los 12 años",
+          "Que puede ir sin cinturón en el asiento de atrás"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Children under 8 must use a child safety seat unless they are taller than 4 feet 9 inches. Everyone must still be belted.",
+      "explanation_es": "Los niños menores de 8 deben usar asiento de seguridad infantil, salvo que midan más de 4 pies 9 pulgadas. Todos deben ir con cinturón.",
+      "source": "Transp. Code §545.412"
+    },
+    {
+      "id": "M01-093",
+      "chapter": "1.15",
+      "en": {
+        "q": "A friend wants to tow a disabled car home with a chain 20 feet long between the two vehicles. What is the problem?",
+        "options": [
+          "The connection may be no longer than 15 feet",
+          "Nothing; any length is legal if the chain is strong",
+          "Towing is legal only with a rope, never a chain",
+          "The chain must be at least 30 feet long"
+        ]
+      },
+      "es": {
+        "q": "Un amigo quiere remolcar un carro descompuesto hasta su casa con una cadena de 20 pies entre los dos vehículos. ¿Cuál es el problema?",
+        "options": [
+          "La conexión no puede medir más de 15 pies",
+          "Ninguno; cualquier largo es legal si la cadena es fuerte",
+          "Solo es legal remolcar con cuerda, nunca con cadena",
+          "La cadena debe medir al menos 30 pies"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The drawbar or other connection between two vehicles may not be longer than 15 feet.",
+      "explanation_es": "La barra de tiro u otra conexión entre dos vehículos no puede medir más de 15 pies.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (towing); Transp. Code §545.410"
+    },
+    {
+      "id": "M01-094",
+      "chapter": "1.15",
+      "en": {
+        "q": "You are hauling loose yard clippings in the bed of a pickup to the dump. What must you do?",
+        "options": [
+          "Nothing, as long as you stay under 45 mph",
+          "Drive only on the shoulder",
+          "Turn on your hazard lights for the whole trip",
+          "Cover or secure the load so nothing blows or spills onto the road"
+        ]
+      },
+      "es": {
+        "q": "Vas a llevar ramas y pasto suelto en la caja de una pickup al basurero. ¿Qué debes hacer?",
+        "options": [
+          "Nada, mientras vayas a menos de 45 mph",
+          "Manejar solo por el acotamiento",
+          "Llevar las intermitentes prendidas todo el viaje",
+          "Cubrir o asegurar la carga para que nada vuele ni se caiga al camino"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Loose loads must be covered or secured so they cannot blow, spill, or fall onto the road and hit other drivers.",
+      "explanation_es": "Las cargas sueltas se deben cubrir o asegurar para que no vuelen, se derramen ni caigan al camino y golpeen a otros conductores.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (loads); Transp. Code §725.021"
+    },
+    {
+      "id": "M01-095",
+      "chapter": "1.15",
+      "en": {
+        "q": "On a cold morning, someone suggests warming up the car with the engine running inside the closed garage. Why is that dangerous?",
+        "options": [
+          "The engine could overheat in the cold",
+          "It wastes a small amount of gas",
+          "Odorless carbon monoxide can build up and kill",
+          "It is only dangerous with an electric car"
+        ]
+      },
+      "es": {
+        "q": "En una mañana fría, alguien sugiere calentar el carro con el motor prendido dentro de la cochera cerrada. ¿Por qué es peligroso?",
+        "options": [
+          "El motor se podría sobrecalentar con el frío",
+          "Se desperdicia un poco de gasolina",
+          "Se puede acumular monóxido de carbono, que no tiene olor y mata",
+          "Solo es peligroso con un carro eléctrico"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Carbon monoxide has no color or smell. Never run an engine in a closed space.",
+      "explanation_es": "El monóxido de carbono no tiene color ni olor. Nunca dejes un motor prendido en un lugar cerrado.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (carbon monoxide)"
+    },
+    {
+      "id": "M01-096",
+      "chapter": "1.15",
+      "en": {
+        "q": "While parking, you dent an empty parked car and can't find its owner. What does Texas law require?",
+        "options": [
+          "Leave, since no one saw it happen",
+          "Leave a written note on the car with your name, address, and what happened",
+          "Wait at the car for up to 24 hours",
+          "Call your insurance company and let them decide"
+        ]
+      },
+      "es": {
+        "q": "Al estacionarte le abollas un carro estacionado vacío y no encuentras al dueño. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Irte, porque nadie lo vio",
+          "Dejar en el carro una nota por escrito con tu nombre, tu dirección y lo que pasó",
+          "Esperar junto al carro hasta 24 horas",
+          "Llamar a tu aseguradora y que ella decida"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "You must stop and either find the owner or securely attach a visible written notice with your name, address, and a statement of the circumstances.",
+      "explanation_es": "Debes parar y encontrar al dueño o dejar bien pegada y a la vista una nota escrita con tu nombre, dirección y una explicación de lo que pasó.",
+      "source": "Texas Driver Handbook DL-7 ch. 11 (crash involving an unattended vehicle); Transp. Code §550.024"
+    },
+    {
+      "id": "M01-097",
+      "chapter": "1.15",
+      "en": {
+        "q": "On the freeway you have a minor fender-bender. No one is hurt and both cars can still be driven safely. What should you do?",
+        "options": [
+          "Move the cars out of the travel lanes, then trade information",
+          "Leave the cars exactly where they stopped until the police arrive at the scene",
+          "Drive away, since the damage is minor",
+          "Stand in the lane and wave traffic around the cars"
+        ]
+      },
+      "es": {
+        "q": "En la autopista tienes un choque leve. Nadie salió herido y los dos carros todavía se pueden manejar con seguridad. ¿Qué debes hacer?",
+        "options": [
+          "Sacar los carros de los carriles y luego intercambiar datos",
+          "Dejar los carros exactamente donde quedaron hasta que llegue la policía al lugar",
+          "Irte, porque el daño es menor",
+          "Pararte en el carril y hacer señas para que el tráfico rodee los carros"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "When no one is injured and the vehicles can be driven, Texas law requires moving them out of the main lanes so they don't cause another crash.",
+      "explanation_es": "Cuando no hay heridos y los vehículos se pueden manejar, la ley de Texas exige sacarlos de los carriles principales para que no causen otro choque.",
+      "source": "Transp. Code §550.022"
+    },
+    {
+      "id": "M01-098",
+      "chapter": "1.15",
+      "en": {
+        "q": "You are crossing a narrow bridge with no shoulder when police lights come on behind you. What should you do?",
+        "options": [
+          "Stop immediately in your lane on the bridge",
+          "Speed up so you can find a parking lot quickly",
+          "Ignore the lights and keep driving until the officer also turns on the siren",
+          "Signal, slow, and pull over at the first safe spot past the bridge"
+        ]
+      },
+      "es": {
+        "q": "Vas cruzando un puente angosto sin acotamiento cuando se prenden luces de policía detrás de ti. ¿Qué debes hacer?",
+        "options": [
+          "Pararte de inmediato en tu carril sobre el puente",
+          "Acelerar para encontrar rápido un estacionamiento",
+          "Ignorar las luces y seguir manejando hasta que el oficial también prenda la sirena",
+          "Poner la direccional, bajar la velocidad y orillarte en el primer lugar seguro después del puente"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Acknowledge the officer by signaling and slowing, then stop at the first safe place, completely off the roadway if possible.",
+      "explanation_es": "Hazle saber al oficial que lo viste poniendo la direccional y bajando la velocidad, y párate en el primer lugar seguro, fuera del camino si se puede.",
+      "source": "Texas Driver Handbook DL-7 ch. 14 (traffic stops)"
+    }
+  ]
+}
