@@ -389,6 +389,12 @@
   // linked, active enrolment is told how to link (checkout.html explains).
   if (me.role === 'parent') { location.href = 'parent.html'; return; }
   if (me.role === 'teen' && !(me.allowedTracks || []).includes('teen')) { location.href = 'checkout.html'; return; }
+  // Identity questions (16 TAC §84.501(c)) and the graded tests (module
+  // assessments + final exam, backend/compliance/assessments.py).
+  const getJSON = u => fetch(u, { credentials: 'include' }).then(r => r.ok ? r.json() : null).catch(() => null);
+  const [idStatus, tests] = await Promise.all([getJSON('/api/compliance/identity/status'), getJSON('/api/assessments/status')]);
+  const needsIdentity = !!(idStatus && idStatus.required && !idStatus.seeded);
+  const SETUP_HREF = 'identity-setup.html?next=%2Fdashboard.html';
 
   // ---------- Language ----------
   function getLang() { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (e) {} return 'en'; }
@@ -525,14 +531,53 @@
         return (isDone || isCur)
           ? '<li><a class="ch ' + cls + '" href="' + chapterHref(ch) + '">' + inner + '</a></li>'
           : '<li><div class="ch ' + cls + '" aria-disabled="true">' + inner + '</div></li>';
-      }).join('');
+      }).join('') + testRow(tests && tests.modules && tests.modules[m.num - 1],
+                            'assessment.html?module=' + m.num,
+                            T('Module ' + m.num + ' test', 'Prueba del módulo ' + m.num));
       return '<section class="k-card unit ' + col + (all ? ' complete' : '') + '" id="mod-' + m.num + '" aria-labelledby="mod-h-' + m.num + '">' +
         '<div class="unit-h"><span class="ico-tile lg">' + I(icon) + '</span>' +
         '<div class="unit-t"><div class="unit-k">' + T('Module ', 'Módulo ') + m.num + '</div><h3 id="mod-h-' + m.num + '">' + escHtml(modTitle(m)) + '</h3><p>' + escHtml(modBlurb(m)) + '</p></div>' +
         '<div class="unit-s"><span class="sqs">' + squares(m) + '</span><span class="u-meta">' +
         escHtml(T(d + ' of ' + m.chapters.length + ' chapters · ' + minsIn(m) + ' min', d + ' de ' + m.chapters.length + ' capítulos · ' + minsIn(m) + ' min')) +
         '</span></div></div><ul class="ch-grid">' + rows + '</ul></section>';
-    }).join('');
+    }).join('') + (tests && tests.final
+      ? '<section class="k-card unit c-green" id="final-exam" aria-labelledby="final-h"><div class="unit-h">' +
+        '<span class="ico-tile lg">' + I('graduation-cap') + '</span><div class="unit-t"><div class="unit-k">' +
+        escHtml(T('Course', 'Curso')) + '</div><h3 id="final-h">' + escHtml(T('Final exam', 'Examen final')) + '</h3><p>' +
+        escHtml(T('30 questions from all 12 modules. Opens after every chapter and all 12 module tests are passed.',
+                  '30 preguntas de los 12 módulos. Se abre cuando terminas todos los capítulos y apruebas las 12 pruebas de módulo.')) +
+        '</p></div></div><ul class="ch-grid">' + testRow(tests.final, 'assessment.html?kind=final', T('Final exam', 'Examen final')) + '</ul></section>'
+      : '');
+  }
+
+  // A graded test as a row in the course map: passed / open / locked.
+  function testRow(st, href, name) {
+    if (!st) return '';
+    const open = !st.passed && (st.can_start || st.open_attempt);
+    const cls = st.passed ? 'done' : open ? 'current' : 'locked';
+    const icon = st.passed ? I('check-mark-button') : open ? I('play-button') : I('locked');
+    const status = st.passed ? T('Passed', 'Aprobada') + (st.score_pct != null ? ' · ' + st.score_pct + '%' : '')
+      : open ? T('Open', 'Abierta') : T('Locked', 'Bloqueada');
+    const inner = '<span class="ch-st" aria-hidden="true">' + icon + '</span><span class="ch-m"><span class="ch-t">' + escHtml(name) +
+      '</span><span class="ch-sub">' + I('memo') + escHtml(T('Graded test', 'Prueba calificada') + ' · ' + status) + '</span></span>' +
+      (open ? '<span class="ch-go">' + escHtml(T('Take test', 'Presentar')) + '</span>' : '');
+    return (st.passed || open)
+      ? '<li><a class="ch ' + cls + '" href="' + href + '">' + inner + '</a></li>'
+      : '<li><div class="ch ' + cls + '" aria-disabled="true">' + inner + '</div></li>';
+  }
+
+  // The graded test that should come next, if one is open now.
+  function nextTest() {
+    if (!tests) return null;
+    const mods = tests.modules || [];
+    for (let i = 0; i < mods.length; i++) {
+      const st = mods[i];
+      if (st && !st.passed && (st.can_start || st.open_attempt) && (!nxt || nxt.moduleNum > i + 1))
+        return { href: 'assessment.html?module=' + (i + 1), name: T('Module ' + (i + 1) + ' test', 'Prueba del módulo ' + (i + 1)), mod: i + 1 };
+    }
+    const f = tests.final;
+    if (!nxt && f && !f.passed && (f.can_start || f.open_attempt)) return { href: 'assessment.html?kind=final', name: T('Final exam', 'Examen final') };
+    return null;
   }
 
   // ---------- Streak week ----------
@@ -558,7 +603,7 @@
     const steps = [
       { ok: m1Done, icon: 'identification-card', t: T('Finish Module 1', 'Termina el Módulo 1'),
         d: T('Then you can apply for your learner license at DPS.', 'Después puedes solicitar tu permiso de aprendizaje en el DPS.') },
-      { ok: !nxt, icon: 'books', t: T('Finish all 54 chapters', 'Termina los 54 capítulos'),
+      { ok: !nxt, icon: 'books', t: T('Finish all ' + totalCh + ' chapters', 'Termina los ' + totalCh + ' capítulos'),
         d: T(completed.length + ' of ' + totalCh + ' done', completed.length + ' de ' + totalCh + ' completos'), bar: pct(completed.length, totalCh) },
       { ok: driveH >= 30, icon: 'oncoming-automobile', t: T('Log 30 practice hours', 'Registra 30 horas de práctica'),
         d: T(driveH.toFixed(1) + ' h logged with your parent (10 at night)', driveH.toFixed(1) + ' h registradas con tu padre o madre (10 de noche)'), bar: pct(driveH, 30) },
@@ -579,9 +624,26 @@
     const btn = document.getElementById('continueBtn');
     const label = document.getElementById('continueBtnLabel');
     const eyebrow = document.getElementById('continueEyebrow');
+    if (needsIdentity) {
+      eyebrow.innerHTML = I('identification-card') + escHtml(T('Before your first chapter', 'Antes de tu primer capítulo'));
+      document.getElementById('continueTitle').textContent = T('Set up your identity questions', 'Configura tus preguntas de identidad');
+      document.getElementById('continueChips').innerHTML = '<span class="cc-chip">' + I('stopwatch') + '2 min</span>';
+      label.textContent = T('Set up now', 'Configurar ahora');
+      btn.href = SETUP_HREF;
+      return;
+    }
+    const test = nextTest();
+    if (test) {
+      eyebrow.innerHTML = I('memo') + escHtml(T('Up next · graded test', 'Sigue · prueba calificada'));
+      document.getElementById('continueTitle').textContent = test.name;
+      document.getElementById('continueChips').innerHTML = '';
+      label.textContent = T('Go to the test', 'Ir a la prueba');
+      btn.href = test.href;
+      return;
+    }
     if (!nxt) {
       eyebrow.innerHTML = I('trophy') + escHtml(T('Course complete', 'Curso completo'));
-      document.getElementById('continueTitle').textContent = T('All 54 chapters done.', 'Los 54 capítulos completos.');
+      document.getElementById('continueTitle').textContent = T('All ' + totalCh + ' chapters done.', 'Los ' + totalCh + ' capítulos completos.');
       document.getElementById('continueChips').innerHTML = '<span class="cc-chip">' + I('check-mark-button') + escHtml(T('Classroom part finished', 'Parte de aula terminada')) + '</span>';
       label.textContent = T('Review a chapter', 'Revisar un capítulo');
       btn.href = 'read.html?id=1.1';
@@ -615,9 +677,16 @@
   function renderBanner() {
     const slot = document.getElementById('bannerSlot');
     slot.innerHTML = '';
+    if (needsIdentity) {
+      slot.innerHTML = '<div class="done-banner" role="alert">' + I('identification-card') + '<span>' +
+        escHtml(T('Set up your identity questions before you start. Texas requires them, and you can\'t finish Module 1 without them.',
+                  'Configura tus preguntas de identidad antes de empezar. Texas las exige y no puedes terminar el Módulo 1 sin ellas.')) +
+        ' <a href="' + SETUP_HREF + '">' + escHtml(T('Set up now', 'Configurar ahora')) + '</a></span></div>';
+      return;
+    }
     if (new URLSearchParams(location.search).get('done') === '1' && !nxt) {
       slot.innerHTML = '<div class="done-banner" role="status">' + I('trophy') +
-        escHtml(T('You finished all 54 chapters. Well done.', 'Terminaste los 54 capítulos. Buen trabajo.')) + '</div>';
+        escHtml(T('You finished all ' + totalCh + ' chapters. Well done.', 'Terminaste los ' + totalCh + ' capítulos. Buen trabajo.')) + '</div>';
     }
   }
 
@@ -654,7 +723,7 @@
   });
 
   // ---------- First-run orientation ----------
-  const startHref = nxt ? chapterHref(nxt) : 'dashboard.html';
+  const startHref = needsIdentity ? SETUP_HREF : nxt ? chapterHref(nxt) : 'dashboard.html';
   if (window.GoodlaneOnboarding && !GoodlaneOnboarding.seen() && completed.length === 0) GoodlaneOnboarding.open({ startHref });
   document.getElementById('replayIntro').addEventListener('click', () => { if (window.GoodlaneOnboarding) GoodlaneOnboarding.open({ startHref }); });
 

@@ -162,10 +162,16 @@ def _csrf_origin_ok(request: Request) -> bool:
     return o in _trusted_origins()
 
 
+# Server-to-server webhooks: no browser, no session cookie; they authenticate
+# by their own signature (payments_stripe.verify_signature).
+_CSRF_EXEMPT_PATHS = {"/api/payments/stripe/webhook"}
+
+
 @app.middleware("http")
 async def csrf_origin_guard(request: Request, call_next):
     if (request.method not in _CSRF_SAFE_METHODS
             and request.url.path.startswith("/api/")
+            and request.url.path not in _CSRF_EXEMPT_PATHS
             and not _csrf_origin_ok(request)):
         return JSONResponse(status_code=403, content={"detail": "cross_site_request_blocked"})
     return await call_next(request)
@@ -253,7 +259,9 @@ async def security_and_cache_headers(request: Request, call_next):
     response.headers.setdefault(
         "Content-Security-Policy",
         "default-src 'self'; "
-        "script-src 'self' 'unsafe-inline' https://unpkg.com; "
+        # www.youtube.com: the YouTube IFrame API (iframe_api + widget script)
+        # that reports required-video play progress (read.html).
+        "script-src 'self' 'unsafe-inline' https://unpkg.com https://www.youtube.com; "
         "style-src  'self' 'unsafe-inline' https://fonts.googleapis.com; "
         "font-src   'self' https://fonts.gstatic.com data:; "
         "img-src    'self' data:; "
@@ -539,6 +547,8 @@ def init_db() -> None:
         from backend.drivelog import init_drivelog_schema
         init_family_schema(c)
         init_drivelog_schema(c)   # also migrates legacy btw_drives rows (category 'practice')
+        from backend.payments_stripe import init_stripe_schema
+        init_stripe_schema(c)
         from backend.contact import init_contact_schema
         init_contact_schema(c)
         _init_auth_schema(c)  # AUTH: users auth columns, session-hash migration, auth tables
@@ -575,6 +585,8 @@ def _init_auth_schema(c: sqlite3.Connection) -> None:
     init_legal_schema(c)
     init_auth_recovery_schema(c)
     init_auth_google_schema(c)
+    from backend.admin_mfa import init_admin_mfa_schema
+    init_admin_mfa_schema(c)  # sessions.mfa_verified_at + admin TOTP tables
 
 
 init_db()
@@ -687,13 +699,28 @@ _DUMMY_HASH = None  # set lazily below once hash_password exists
 def session_user(token: Optional[str]) -> Optional[sqlite3.Row]:
     if not token or len(token) > 256:
         return None
+    # Admin 2FA (backend/admin_mfa.py): an admin whose session has not passed
+    # TOTP yet ("mfa_pending") is reported with role 'admin_mfa_pending', so
+    # every `role == "admin"` check in the app fails closed until it does.
+    # The computed `role` column comes FIRST: sqlite3.Row returns the first
+    # column of a given name, so row["role"] (and dict(row)) see it, not u.role.
+    # `account_role` is the stored role; `session_mfa_verified_at` the session's.
     with db() as c:
         row = c.execute(
-            "SELECT u.* FROM users u JOIN sessions s ON s.user_id = u.id "
+            "SELECT CASE WHEN u.role = 'admin' AND s.mfa_verified_at IS NULL AND ? "
+            "THEN 'admin_mfa_pending' ELSE u.role END AS role, u.*, "
+            "u.role AS account_role, s.mfa_verified_at AS session_mfa_verified_at "
+            "FROM users u JOIN sessions s ON s.user_id = u.id "
             "WHERE s.token = ? AND s.expires_at > ? AND u.deleted_at IS NULL",
-            (hash_session_token(token), datetime.utcnow().isoformat()),
+            (1 if ADMIN_MFA_REQUIRED else 0, hash_session_token(token), datetime.utcnow().isoformat()),
         ).fetchone()
     return row
+
+
+# Admins must pass TOTP each session before any admin power applies. There is
+# deliberately no env var for this: only the test suite flips it (conftest.py)
+# so tests of other features can act as an admin without enrolling.
+ADMIN_MFA_REQUIRED = True
 
 
 def require_user(apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE)) -> sqlite3.Row:
@@ -705,8 +732,10 @@ def require_user(apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_C
 
 def require_admin(apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_COOKIE)) -> sqlite3.Row:
     user = session_user(apex_sess)
-    if not user or user["role"] != "admin":
+    if not user or user["account_role"] != "admin":
         raise HTTPException(status_code=403, detail="Admin only")
+    if user["role"] != "admin":  # admin account, but TOTP not enrolled + verified this session
+        raise HTTPException(status_code=403, detail="admin_2fa_required")
     return user
 
 
@@ -1209,7 +1238,17 @@ def me(user: sqlite3.Row = Depends(require_user)):
             "hasPassword": password_is_usable(user["password_hash"]),
             "googleLinked": bool(user["google_sub"]),
         },
+        # Admin accounts only: TOTP state (role reads 'admin_mfa_pending' until verified).
+        "adminMfa": _admin_mfa_status(user),
     }
+
+
+def _admin_mfa_status(user: sqlite3.Row) -> Optional[dict[str, Any]]:
+    if user["account_role"] != "admin":
+        return None
+    from backend.admin_mfa import status_for
+    with db() as c:
+        return status_for(c, user)
 
 
 # ---------- Progress routes ----------
@@ -1244,7 +1283,7 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
     # Identity (16 TAC §84.501(c)): no completing while a check is unanswered,
     # and a module's last chapter can't be completed until the student has
     # answered at least one personal-validation question in that module.
-    from backend.compliance.identity import has_pending_challenge, module_validated
+    from backend.compliance.identity import has_pending_challenge, is_seeded, module_validated
     from backend.compliance.timer import chapter_order
     module = payload.lesson_id.split(".", 1)[0]
     module_ids = [cid for cid in chapter_order() if cid.split(".", 1)[0] == module]
@@ -1252,10 +1291,21 @@ def complete_lesson(payload: CompleteLessonIn, user: sqlite3.Row = Depends(requi
         pending = has_pending_challenge(c, user["id"])
         needs_validation = (module_ids and module_ids[-1] == payload.lesson_id
                             and not module_validated(c, user["id"], module))
+        seeded = is_seeded(c, user["id"])
     if pending:
         raise HTTPException(status_code=409, detail={"error": "identity_check_pending"})
     if needs_validation:
-        raise HTTPException(status_code=409, detail={"error": "identity_check_required"})
+        # A student who never set up their questions can't be asked one; tell
+        # the UI to send them to identity-setup.html (then a check is served).
+        raise HTTPException(status_code=409, detail={
+            "error": "identity_check_required" if seeded else "identity_setup_required"})
+    # Required videos (Educ. Code §1001.109, POI-DE 11.1.5(A)): watched first.
+    from backend.compliance.multimedia import missing_required_media
+    with db() as c:
+        missing_media = missing_required_media(c, user["id"], payload.lesson_id)
+    if missing_media:
+        raise HTTPException(status_code=409, detail={
+            "error": "required_video_not_watched", "media": missing_media})
     have_seconds = int(row["seconds"]) if row else 0
     if have_seconds < floor_min * 60:
         raise HTTPException(
@@ -1801,11 +1851,15 @@ from backend.contact import router as contact_router
 app.include_router(contact_router)
 from backend import legal as _legal_mod, auth_recovery as _auth_recovery, auth_google as _auth_google
 app.include_router(_legal_mod.router); app.include_router(_auth_recovery.router); app.include_router(_auth_google.router)
+from backend import admin_mfa as _admin_mfa
+app.include_router(_admin_mfa.router)  # /api/admin/2fa/*
 # RECORDS: certificates (DEE-964 + Versa), student file, retention purge.
 from backend import certificates as _certificates, records as _records, retention as _retention
 app.include_router(_certificates.build_router(require_user, require_admin, db, _client_ip))
 app.include_router(_records.build_router(require_admin, db))
 app.include_router(_retention.build_router(require_admin, db)); _retention.install(app, db)
+from backend import payments_stripe as _payments_stripe   # Stripe webhook (inactive without env vars)
+app.include_router(_payments_stripe.build_router(db))
 
 # Debug / test-only routers — never expose in production. They accept authed
 # writes that would let a normal user manufacture audit events, force-close

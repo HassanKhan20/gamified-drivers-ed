@@ -56,13 +56,22 @@ def test_pro_rata_after_14_days():
     assert _refund(requested_on=date(2026, 6, 1), credited_minutes=0)["refund_cents"] == 2900
 
 
-def test_failed_course_gets_pro_rata_not_full_even_early():
-    r = _refund(course_failed=True, credited_minutes=720)
-    assert r == {"basis": "pro_rata", "refund_cents": 1450}
+def test_failed_course_keeps_three_day_and_fourteen_day_refunds():
+    """refunds.html §4: a failed course is refunded under §§1-3. The statutory
+    3-business-day right always applies, and a failed course is not finished,
+    so the 14-day full refund applies too; pro rata only after 14 days."""
+    assert _refund(course_failed=True, credited_minutes=720) == {
+        "basis": "three_business_day", "refund_cents": 2900}
+    assert _refund(course_failed=True, credited_minutes=720, requested_on=date(2026, 3, 16)) == {
+        "basis": "fourteen_day", "refund_cents": 2900}
+    assert _refund(course_failed=True, credited_minutes=720, requested_on=date(2026, 3, 17)) == {
+        "basis": "pro_rata", "refund_cents": 1450}
 
 
-def test_completed_course_no_refund():
-    assert _refund(course_completed=True)["refund_cents"] == 0
+def test_completed_course_no_refund_after_three_day_window():
+    assert _refund(course_completed=True, requested_on=date(2026, 3, 10))["refund_cents"] == 0
+    # The statutory cancellation right applies regardless of completion.
+    assert _refund(course_completed=True)["basis"] == "three_business_day"
 
 
 # ---------- endpoints ----------

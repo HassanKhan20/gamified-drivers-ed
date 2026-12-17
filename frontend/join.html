@@ -64,7 +64,8 @@
         ? T('Linked. Opening your course…', 'Vinculado. Abriendo tu curso…')
         : T('Linked. Your course opens when your parent completes payment.', 'Vinculado. Tu curso se abre cuando tu padre o madre complete el pago.');
       $('ok').hidden = false;
-      if (r.status === 'active') setTimeout(function () { location.href = 'dashboard.html'; }, 900);
+      // Next stop: identity questions (required before the first chapter).
+      if (r.status === 'active') setTimeout(function () { location.href = 'identity-setup.html?next=%2Fdashboard.html'; }, 900);
     } catch (e) {
       $('err').textContent = GLF.errMsg(e);
       $('go').disabled = false;

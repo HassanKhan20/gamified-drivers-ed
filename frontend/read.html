@@ -208,6 +208,8 @@
 .chapter-media figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-500); }
 .chapter-media figcaption .tag { font-weight: 700; color: var(--signal); letter-spacing: .04em; font-size: 12px; }
 .chapter-media figcaption a { color: var(--signal); font-weight: 600; }
+.rm-status { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-300); }
+.rm-status .rm-msg { margin: 0; flex: 1 1 240px; }
 </style>
 <script src="scripts/icons.js"></script>
 </head>
@@ -326,8 +328,12 @@
       if (!id) return;
       const mins = m.durationSec ? Math.round(m.durationSec / 60) : null;
       parts.push('<figure class="chapter-media">');
+      // Required videos get the IFrame API (enablejsapi) so viewing is tracked
+      // (scripts/compliance/required-media.js, backend multimedia.py).
+      const req = m.required ? '&enablejsapi=1&origin=' + encodeURIComponent(location.origin) : '';
       parts.push('<div class="chapter-media-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + id[1] +
-        '?rel=0" title="' + escapeHtml(m.title || '') + '" loading="lazy" ' +
+        '?rel=0' + req + '"' + (m.required ? ' data-required-media="' + id[1] + '" data-duration-sec="' + (+m.durationSec || 0) + '"' : '') +
+        ' title="' + escapeHtml(m.title || '') + '" loading="lazy" ' +
         'allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>');
       parts.push('<figcaption><span class="tag">' + (m.required ? T('REQUIRED VIDEO', 'VIDEO OBLIGATORIO') : T('VIDEO', 'VIDEO')) + '</span> ' +
         escapeHtml(m.title || '') + (m.provider ? ' · ' + escapeHtml(m.provider) : '') +
@@ -394,6 +400,7 @@
 
     document.getElementById('reader').innerHTML = parts.join('');
     wireQuiz(quiz, next);
+    document.dispatchEvent(new CustomEvent('apex:reader-rendered', { detail: { lessonId: chapter.id } }));
   }
 
   // ---------- Quiz behavior ----------
@@ -459,7 +466,14 @@
       return T('The course was failed. Course content is closed.', 'El curso se reprobó. El contenido del curso está cerrado.');
     if (err === 'chapter_locked') return T('Finish the previous chapter first.', 'Termina primero el capítulo anterior.');
     if (err === 'identity_check_pending' || err === 'identity_check_required')
-      return T('Answer your identity check first.', 'Primero responde tu verificación de identidad.');
+      return T('Answer your identity check first. Reload this page to get it.', 'Primero responde tu verificación de identidad. Recarga esta página para recibirla.');
+    if (err === 'identity_setup_required') {
+      location.href = 'identity-setup.html?next=' + encodeURIComponent(location.pathname + location.search);
+      return T('Set up your identity questions first.', 'Primero configura tus preguntas de identidad.');
+    }
+    if (err === 'required_video_not_watched')
+      return T('Watch the required video, then press "I watched the whole video" under it.',
+               'Mira el video obligatorio y luego presiona "Vi el video completo" debajo de él.');
     return T('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.');
   }
 
@@ -523,6 +537,7 @@
 
   function isPaused() {
     // APEX_TIMER_HOLD: required break or daily cap (scripts/compliance/limits-notice.js).
+    if (!document.hidden && window.APEX_MEDIA && APEX_MEDIA.isWatching()) lastInputAt = Date.now();
     return document.hidden || !!window.APEX_TIMER_HOLD || (Date.now() - lastInputAt > IDLE_MS);
   }
 
@@ -639,6 +654,7 @@
     window.__apexFlushTimer = flushNow;
   }
 </script>
+<script type="module" src="scripts/compliance/required-media.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script src="scripts/provider.js"></script>
 </body>

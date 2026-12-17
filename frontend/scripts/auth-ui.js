@@ -64,8 +64,19 @@
     // and links to join.html.
     var tracks = Array.isArray(s.allowedTracks) ? s.allowedTracks : [];
     if (s.role === 'parent') location.href = '/parent.html';
-    else if (s.role === 'admin' || tracks.indexOf('teen') !== -1) location.href = '/dashboard.html';
+    else if (s.role === 'admin') location.href = '/dashboard.html';
+    else if (tracks.indexOf('teen') !== -1) location.href = await teenHome();
     else location.href = '/checkout.html';
+  }
+
+  // A teen with course access sets up identity questions before the first
+  // chapter (16 TAC §84.501(c)); identity-setup.html then continues to the course.
+  async function teenHome() {
+    try {
+      var r = await fetch('/api/compliance/identity/status', { credentials: 'same-origin' });
+      if (r.ok) { var st = await r.json(); if (st.required && !st.seeded) return '/identity-setup.html?next=%2Fdashboard.html'; }
+    } catch (e) {}
+    return '/dashboard.html';
   }
 
   function say(el, kind, en, es) {
@@ -256,7 +267,7 @@
 
   window.GLA = {
     lang: lang, T: T, applyLang: applyLang, safeNext: safeNext, nextParam: nextParam,
-    afterSignIn: afterSignIn, say: say, hide: hide, renderGoogle: renderGoogle, providers: providers,
+    afterSignIn: afterSignIn, teenHome: teenHome, say: say, hide: hide, renderGoogle: renderGoogle, providers: providers,
     errorText: errorText, detailText: detailText, legalVersion: legalVersion, postJSON: postJSON,
   };
 })();

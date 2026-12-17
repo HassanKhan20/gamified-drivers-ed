@@ -163,10 +163,12 @@ def _load_curriculum_minutes() -> dict[str, int]:
 
 
 def chapter_order() -> list[str]:
-    """Chapter ids from the floor manifest in course order ("1.1" < "1.2" < "2.1" < "10.1")."""
-    def key(cid: str):
-        return tuple(int(p) if p.isdigit() else p for p in cid.split("."))
-    return sorted(_load_curriculum_minutes().keys(), key=key)
+    """Chapter ids in COURSE order: the order of frontend/scripts/curriculum.js
+    (the course map), not numeric order — 2.5 comes before the 2.4 checkpoint.
+    scripts/sync_curriculum_minutes.py writes curriculum_minutes.json in
+    curriculum order and json.loads keeps it; test_chapter_order.py checks
+    this against curriculum.js."""
+    return list(_load_curriculum_minutes().keys())
 
 
 def previous_chapter(chapter_id: str) -> Optional[str]:

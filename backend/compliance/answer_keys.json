@@ -855,6 +855,30 @@
   "2.1:7": {
    "correct": 2,
    "options": 4
+  },
+  "2.1:8": {
+   "correct": 3,
+   "options": 4
+  },
+  "2.1:9": {
+   "correct": 0,
+   "options": 4
+  },
+  "2.1:10": {
+   "correct": 3,
+   "options": 4
+  },
+  "2.1:11": {
+   "correct": 1,
+   "options": 4
+  },
+  "2.1:12": {
+   "correct": 0,
+   "options": 4
+  },
+  "2.1:13": {
+   "correct": 2,
+   "options": 4
   }
  },
  "2.2": {
@@ -1667,6 +1691,22 @@
   "7.1:7": {
    "correct": 1,
    "options": 3
+  },
+  "7.1:8": {
+   "correct": 1,
+   "options": 4
+  },
+  "7.1:9": {
+   "correct": 3,
+   "options": 4
+  },
+  "7.1:10": {
+   "correct": 0,
+   "options": 4
+  },
+  "7.1:11": {
+   "correct": 2,
+   "options": 4
   }
  },
  "7.2": {
@@ -1701,6 +1741,26 @@
   "7.2:7": {
    "correct": 1,
    "options": 3
+  },
+  "7.2:8": {
+   "correct": 2,
+   "options": 4
+  },
+  "7.2:9": {
+   "correct": 0,
+   "options": 4
+  },
+  "7.2:10": {
+   "correct": 3,
+   "options": 4
+  },
+  "7.2:11": {
+   "correct": 1,
+   "options": 4
+  },
+  "7.2:12": {
+   "correct": 2,
+   "options": 4
   }
  },
  "7.3": {
@@ -1795,6 +1855,34 @@
   "8.1:7": {
    "correct": 1,
    "options": 3
+  },
+  "8.1:8": {
+   "correct": 3,
+   "options": 4
+  },
+  "8.1:9": {
+   "correct": 0,
+   "options": 4
+  },
+  "8.1:10": {
+   "correct": 1,
+   "options": 4
+  },
+  "8.1:11": {
+   "correct": 2,
+   "options": 4
+  },
+  "8.1:12": {
+   "correct": 2,
+   "options": 4
+  },
+  "8.1:13": {
+   "correct": 2,
+   "options": 4
+  },
+  "8.1:14": {
+   "correct": 0,
+   "options": 4
   }
  },
  "8.2": {
@@ -1855,6 +1943,38 @@
   "8.3:7": {
    "correct": 1,
    "options": 3
+  },
+  "8.3:8": {
+   "correct": 3,
+   "options": 4
+  },
+  "8.3:9": {
+   "correct": 1,
+   "options": 4
+  },
+  "8.3:10": {
+   "correct": 0,
+   "options": 4
+  },
+  "8.3:11": {
+   "correct": 2,
+   "options": 4
+  },
+  "8.3:12": {
+   "correct": 1,
+   "options": 4
+  },
+  "8.3:13": {
+   "correct": 1,
+   "options": 4
+  },
+  "8.3:14": {
+   "correct": 2,
+   "options": 4
+  },
+  "8.3:15": {
+   "correct": 2,
+   "options": 4
   }
  },
  "8.4": {
@@ -2094,6 +2214,38 @@
   },
   "10.1:5": {
    "correct": 1,
+   "options": 4
+  },
+  "10.1:6": {
+   "correct": 1,
+   "options": 4
+  },
+  "10.1:7": {
+   "correct": 3,
+   "options": 4
+  },
+  "10.1:8": {
+   "correct": 0,
+   "options": 4
+  },
+  "10.1:9": {
+   "correct": 2,
+   "options": 4
+  },
+  "10.1:10": {
+   "correct": 1,
+   "options": 4
+  },
+  "10.1:11": {
+   "correct": 2,
+   "options": 4
+  },
+  "10.1:12": {
+   "correct": 1,
+   "options": 4
+  },
+  "10.1:13": {
+   "correct": 3,
    "options": 4
   }
  },
@@ -2462,6 +2614,144 @@
   },
   "12.2:5": {
    "correct": 1,
+   "options": 4
+  },
+  "12.2:6": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.2:7": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.2:8": {
+   "correct": 1,
+   "options": 4
+  }
+ },
+ "12.4": {
+  "12.4:0": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.4:1": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.4:2": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.4:3": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.4:4": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.4:5": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.4:6": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.4:7": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.4:8": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.4:9": {
+   "correct": 1,
+   "options": 4
+  }
+ },
+ "12.5": {
+  "12.5:0": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.5:1": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.5:2": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.5:3": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.5:4": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.5:5": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.5:6": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.5:7": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.5:8": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.5:9": {
+   "correct": 1,
+   "options": 4
+  }
+ },
+ "12.6": {
+  "12.6:0": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.6:1": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.6:2": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.6:3": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.6:4": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.6:5": {
+   "correct": 0,
+   "options": 4
+  },
+  "12.6:6": {
+   "correct": 1,
+   "options": 4
+  },
+  "12.6:7": {
+   "correct": 2,
+   "options": 4
+  },
+  "12.6:8": {
+   "correct": 3,
+   "options": 4
+  },
+  "12.6:9": {
+   "correct": 0,
    "options": 4
   }
  },

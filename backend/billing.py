@@ -144,8 +144,10 @@ def allowed_tracks(db: sqlite3.Connection, user_id: int) -> set[str]:
 
 
 def record_payment(db: sqlite3.Connection, *, enrollment_id: int, payer_user_id: int, sku: str,
-                   amount_cents: int, provider: str, provider_ref: Optional[str]) -> int:
-    """Store a confirmed payment and activate the (signed) enrolment."""
+                   amount_cents: int, provider: str, provider_ref: Optional[str],
+                   activate: bool = True) -> int:
+    """Store a confirmed payment and (unless activate=False) activate the
+    signed enrolment. activate=False only records the money received."""
     from backend.compliance.audit import log_event
     from backend.family import set_enrollment_status
     now = datetime.utcnow().replace(microsecond=0)
@@ -155,11 +157,12 @@ def record_payment(db: sqlite3.Connection, *, enrollment_id: int, payer_user_id:
         (enrollment_id, payer_user_id, sku, amount_cents, provider, provider_ref, now.isoformat(),
          (now + timedelta(days=RETENTION_DAYS)).isoformat()),
     )
-    db.execute("UPDATE enrollments SET activated_at = ? WHERE id = ?", (now.isoformat(), enrollment_id))
     log_event(db, payer_user_id, "payment_recorded",
               None, {"enrollment_id": enrollment_id, "payment_id": cur.lastrowid, "amount_cents": amount_cents,
                      "provider": provider, "provider_ref": provider_ref})
-    set_enrollment_status(db, enrollment_id, "active", f"payment {cur.lastrowid} received")
+    if activate:
+        db.execute("UPDATE enrollments SET activated_at = ? WHERE id = ?", (now.isoformat(), enrollment_id))
+        set_enrollment_status(db, enrollment_id, "active", f"payment {cur.lastrowid} received")
     return cur.lastrowid
 
 
@@ -192,7 +195,24 @@ class SimulatedProvider(PaymentProvider):
         return {"ok": True, "provider": self.name, "payment_id": pid, "provider_ref": ref}
 
 
+class StripeProvider(PaymentProvider):
+    """Real payments (backend/payments_stripe.py). checkout() returns a Stripe
+    Checkout redirect URL and grants nothing; the signed webhook activates."""
+    name = "stripe"
+
+    def checkout(self, db: sqlite3.Connection, user_id: int, sku: str, enrollment_id: int) -> dict:
+        from backend import payments_stripe
+        return payments_stripe.create_checkout(db, user_id, sku, enrollment_id)
+
+
 PROVIDER: PaymentProvider = SimulatedProvider()
+
+
+def get_provider() -> PaymentProvider:
+    """Stripe when STRIPE_SECRET_KEY + STRIPE_WEBHOOK_SECRET are set; otherwise
+    the simulated provider (development only, 503 in production)."""
+    from backend import payments_stripe
+    return StripeProvider() if payments_stripe.configured() else PROVIDER
 
 
 # ---------- Schemas + routes ----------
@@ -246,7 +266,7 @@ def bind_routes(require_user, db_factory):
             # TAC §84.82(a): the contract is executed before any money changes hands.
             if enr["status"] != "signed":
                 raise HTTPException(status_code=409, detail={"error": "signed_enrollment_required"})
-            result = PROVIDER.checkout(c, user["id"], payload.sku, enr["id"])
+            result = get_provider().checkout(c, user["id"], payload.sku, enr["id"])
             skus = active_skus(c, user["id"])
             tracks = sorted(allowed_tracks(c, user["id"]))
         return {"ok": True, "result": result, "enrollment_id": payload.enrollment_id,

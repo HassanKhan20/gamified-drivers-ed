@@ -39,12 +39,13 @@ LP.play(reading, mount, { lang: 'en', onFinish() {}, onAttempt() {} });
 const kickerEn = mount.querySelector('#lpKicker').textContent;
 assert("EN reading kicker contains 'LEARN' (got: '" + kickerEn + "')", /LEARN/.test(kickerEn));
 
-// Checkpoint in Spanish — examIntro kicker should be Spanish.
+// Checkpoints are no longer played by the loop player: their client-side
+// exam[] is retired and lesson.html renders them as the entry to the secure,
+// server-served module test. play() must refuse them without throwing.
 const cp = C.byId('1.5');
 mount = fakeEl();
-LP.play(cp, mount, { lang: 'es', onFinish() {}, onAttempt() {} });
-const cpKicker = mount.querySelector('#lpKicker').textContent;
-assert("ES checkpoint kicker is not English 'CHECKPOINT' (got: '" + cpKicker + "')", !/CHECKPOINT/.test(cpKicker) && cpKicker.length > 0);
+const played = LP.play(cp, mount, { lang: 'es', onFinish() {}, onAttempt() {} });
+assert("checkpoint is not played by the loop player (returned " + played + ")", played === false);
 
 console.log(`\n${pass} passed, ${fail} failed`);
 process.exit(fail ? 1 : 0);

@@ -46,7 +46,7 @@ RETENTION_DAYS = 3 * 365 + 1          # 16 TAC §84.81: keep student records 3 y
 REQUIRED_CLASSROOM_MINUTES = 1440     # 24 h classroom floor (TDLR PT pages; DE-005-1)
 STATUSES = ("draft", "signed", "active", "cancelled", "refunded", "failed", "completed")
 
-CONTRACT_VERSION = "PTDE-2026-12-16.1"
+CONTRACT_VERSION = "PTDE-2026-12-16.2"
 ELIGIBILITY_VERSION = "PT-ELIG-2026-12-16.1"
 
 # Course timeline stated in the contract (16 TAC §84.82(b)(12)). The rules set
@@ -187,19 +187,23 @@ def compute_refund(*, amount_paid_cents: int, signed_on: date, enrolled_on: date
                    course_completed: bool, course_failed: bool) -> dict:
     """Pure refund rule (contract §7). Dates are Texas calendar dates.
 
-    1. Statutory 3-business-day cancellation → full (not if the course was
-       completed or the course exam failed; EC §1001.401(1)).
-    2. Within 14 days of enrolment and the course not finished → full.
+    Matches frontend/refunds.html (the published policy):
+    1. Statutory 3-business-day cancellation (EC §1001.401) → full, always,
+       whether the student has started, finished or failed the course.
+    2. Within 14 days of enrolment and the course not finished → full. A
+       course that ended in failure (3 failed attempts) is not finished.
     3. Otherwise pro rata by classroom minutes not completed, out of 1,440,
        no admin fee (EC §1001.402(b)(3) allows ≤ $50; we keep none).
+    `course_failed` no longer changes the result; it is kept in the signature
+    so callers and records stay explicit about the state.
     """
     if amount_paid_cents <= 0:
         return {"basis": "nothing_paid", "refund_cents": 0}
+    if requested_on <= three_day_cancel_last_day(signed_on):
+        return {"basis": "three_business_day", "refund_cents": amount_paid_cents}
     if course_completed:
         return {"basis": "course_completed", "refund_cents": 0}
-    if not course_failed and requested_on <= three_day_cancel_last_day(signed_on):
-        return {"basis": "three_business_day", "refund_cents": amount_paid_cents}
-    if not course_failed and (requested_on - enrolled_on).days <= FULL_REFUND_DAYS:
+    if (requested_on - enrolled_on).days <= FULL_REFUND_DAYS:
         return {"basis": "fourteen_day", "refund_cents": amount_paid_cents}
     done = max(0, min(int(credited_minutes), REQUIRED_CLASSROOM_MINUTES))
     cents = (amount_paid_cents * (REQUIRED_CLASSROOM_MINUTES - done) + REQUIRED_CLASSROOM_MINUTES // 2) \
@@ -660,12 +664,12 @@ def _contract_en(x) -> list[str]:
         "7. CANCELLATION AND REFUND POLICY",
         "(a) Cancellation within three business days (Tex. Educ. Code §1001.401). A full refund of all money paid "
         "is given if the contract is cancelled before midnight (Central Time) of the third day, other than a "
-        "Saturday, Sunday or legal holiday, after the day it is signed. This does not apply if the student has "
-        "successfully completed the course or received a failing grade on the course examination.",
+        "Saturday, Sunday or legal holiday, after the day it is signed, whether or not the student has started, finished or failed the course.",
         "(b) Misrepresentation. A full refund of all money paid is given if enrollment was due to misrepresentation "
         "in the provider's advertising or promotional materials, or made by an owner or employee of the provider.",
         f"(c) {FULL_REFUND_DAYS}-day refund. A full refund is given on request within {FULL_REFUND_DAYS} days of "
-        "enrollment if the course is not finished.",
+        "enrollment if the course is not finished. A course that ended because the student failed a test three "
+        "times is not finished.",
         f"(d) After {FULL_REFUND_DAYS} days. If the student does not enter the course, withdraws, or is terminated "
         "(including after failing a test three times) before completion, refunds are based on the period of "
         "enrollment, calculated on course time in clock hours: the provider refunds the part of the tuition for the "
@@ -798,13 +802,14 @@ def _contract_es(x) -> list[str]:
         "7. POLÍTICA DE CANCELACIÓN Y REEMBOLSO",
         "(a) Cancelación dentro de tres días hábiles (Código de Educación de Texas §1001.401). Se reembolsa todo el "
         "dinero pagado si el contrato se cancela antes de la medianoche (hora del centro) del tercer día, sin contar "
-        "sábados, domingos ni días feriados oficiales, después del día en que se firmó. No aplica si el estudiante "
-        "terminó el curso con éxito o reprobó el examen del curso.",
+        "sábados, domingos ni días feriados oficiales, después del día en que se firmó, haya o no empezado, terminado o reprobado el "
+        "estudiante el curso.",
         "(b) Información engañosa. Se reembolsa todo el dinero pagado si la inscripción se debió a información "
         "engañosa en la publicidad o materiales promocionales del proveedor, o dada por un dueño o empleado del "
         "proveedor.",
         f"(c) Reembolso de {FULL_REFUND_DAYS} días. Se reembolsa todo si se pide dentro de los {FULL_REFUND_DAYS} "
-        "días de la inscripción y el curso no está terminado.",
+        "días de la inscripción y el curso no está terminado. Un curso que terminó porque el estudiante reprobó "
+        "un examen tres veces no está terminado.",
         f"(d) Después de {FULL_REFUND_DAYS} días. Si el estudiante no empieza el curso, se retira o se le da de "
         "baja (incluso tras reprobar un examen tres veces) antes de terminar, el reembolso se basa en el periodo de "
         "inscripción, calculado en horas reloj: el proveedor reembolsa la parte de la matrícula del tiempo de clase "
@@ -943,7 +948,9 @@ class CancelIn(BaseModel):
 
 
 class RefundPaidIn(BaseModel):
-    proof_ref: str = Field(min_length=3, max_length=120)
+    # Required for manual refunds; omitted for Stripe payments, where the
+    # Stripe refund id becomes the proof (backend/payments_stripe.py).
+    proof_ref: Optional[str] = Field(default=None, min_length=3, max_length=120)
 
 
 # ---------- invites ----------
@@ -1390,9 +1397,30 @@ def bind_routes(require_user, require_admin, db_factory, client_ip: Callable[[Re
                 raise HTTPException(status_code=404, detail="Refund not found")
             if r["status"] != "pending":
                 raise HTTPException(status_code=409, detail={"error": "refund_not_pending"})
+            proof_ref = payload.proof_ref
+            pay = None
+            if r["payment_id"]:
+                try:
+                    pay = c.execute("SELECT provider, provider_ref FROM payments WHERE id = ?",
+                                    (r["payment_id"],)).fetchone()
+                except sqlite3.OperationalError:
+                    pay = None
+            if pay is not None and pay["provider"] == "stripe":
+                # Paid through Stripe: refund the same way; the Stripe refund id is the proof.
+                from backend import payments_stripe
+                try:
+                    proof_ref = payments_stripe.issue_refund(
+                        refund_id=refund_id, enrollment_id=r["enrollment_id"],
+                        payment_intent=pay["provider_ref"], amount_cents=r["refund_cents"])
+                except payments_stripe.StripeError as e:
+                    raise HTTPException(status_code=502, detail={"error": "stripe_refund_failed", "message": str(e)})
+            elif not proof_ref:
+                raise HTTPException(status_code=422, detail={"error": "proof_ref_required"})
             now = _iso(_now())
-            c.execute("UPDATE refunds SET status = 'paid', paid_at = ?, proof_ref = ?, paid_by = ? WHERE id = ?",
-                      (now, payload.proof_ref, user["id"], refund_id))
+            cur = c.execute("UPDATE refunds SET status = 'paid', paid_at = ?, proof_ref = ?, paid_by = ? "
+                            "WHERE id = ? AND status = 'pending'", (now, proof_ref, user["id"], refund_id))
+            if cur.rowcount == 0:   # the charge.refunded webhook settled it first
+                return {"ok": True, "paid_at": now, "proof_ref": proof_ref}
             if r["payment_id"]:
                 try:
                     c.execute("UPDATE payments SET status = CASE WHEN ? >= amount_cents THEN 'refunded' "
@@ -1400,6 +1428,6 @@ def bind_routes(require_user, require_admin, db_factory, client_ip: Callable[[Re
                 except sqlite3.OperationalError:
                     pass
             _audit(c, user["id"], "refund_paid", {"refund_id": refund_id, "enrollment_id": r["enrollment_id"],
-                                                 "refund_cents": r["refund_cents"], "proof_ref": payload.proof_ref})
+                                                 "refund_cents": r["refund_cents"], "proof_ref": proof_ref})
             set_enrollment_status(c, r["enrollment_id"], "refunded", f"refund {refund_id} paid")
-        return {"ok": True, "paid_at": now}
+        return {"ok": True, "paid_at": now, "proof_ref": proof_ref}

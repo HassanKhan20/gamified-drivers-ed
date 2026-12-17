@@ -7,7 +7,7 @@
 window.APEX_CURRICULUM = {
   "state": "TX",
   "audience": "teen",
-  "totalHours": 32,
+  "totalHours": 40,
   "modules": [
     {
       "id": "M1",
@@ -3006,10 +3006,21 @@ window.APEX_CURRICULUM = {
             "Set up that way, your three mirrors hand off coverage to each other with almost no overlap and almost no gap — a car passing you slides from your rearview, into your side mirror, and then into your direct peripheral vision as it pulls alongside. That smooth handoff is the whole point. But hear this clearly: BGE shrinks your blind spots, it does not delete them. There is still a slice of space beside and slightly behind you that no mirror catches, which is why a head-check before changing lanes is non-negotiable, every single time, mirrors or not.",
             "The seatbelt is next, and how you wear it decides whether it saves you or hurts you. The shoulder belt must cross your collarbone and the center of your chest — never tucked behind your back, never riding across your neck. The lap belt must sit low and snug across the tops of your hipbones, not up across your soft belly. The reason is simple: bone can take crash forces that soft tissue cannot. A belt routed across hard points spreads a violent stop across your strongest structure; a belt across your stomach in the same crash can cause severe internal injuries. Snug, flat, no twists.",
             "Quick word on head restraints, because almost nobody adjusts them. The head restraint (the 'headrest') isn't for napping — it's there to stop your head from snapping backward in a rear-end collision, which is what causes whiplash. Set the top of it to at least the level of the top of your ears, and as close to the back of your head as comfortable. A head restraint left down at neck height does roughly nothing in a crash. Thirty seconds now, a neck you can still turn later.",
-            "Finally, the phone, and this one isn't a suggestion. Before you start the engine, the phone goes somewhere you can't reach it while driving — the glove box, a bag in the back seat, anywhere but your hand or your lap. If you're under 18 in Texas, any wireless-device use behind the wheel is flat-out illegal, and statewide it's illegal for anyone to text and drive under §545.4251. Beyond the law, the reason is physics: at 55 mph, the two seconds you spend glancing at a text is about 160 feet traveled essentially blind. The rest of this entire course is built on one assumption — that your phone is put away before the car moves. Make that true and the rest works."
+            "Finally, the phone, and this one isn't a suggestion. Before you start the engine, the phone goes somewhere you can't reach it while driving — the glove box, a bag in the back seat, anywhere but your hand or your lap. If you're under 18 in Texas, any wireless-device use behind the wheel is flat-out illegal, and statewide it's illegal for anyone to text and drive under §545.4251. Beyond the law, the reason is physics: at 55 mph, the two seconds you spend glancing at a text is about 160 feet traveled essentially blind. The rest of this entire course is built on one assumption — that your phone is put away before the car moves. Make that true and the rest works.",
+            "Before you even open the door, walk around the car. This is part of what the Texas program calls starting tasks, and it takes about 15 seconds. Look at the tires for obvious low pressure or damage, look under and behind the car for children, pets, toys, bikes, or anything else in the path, check that the windows, mirrors, and lights are clean and not cracked, and notice which way the front wheels are pointed. The walk-around matters most for whatever sits low and close to the car, because the moment you sit down, those things disappear from view.",
+            "That disappearing act has a name. Your vehicle operating space is the space all around your car: the front, the rear, the left and right sides, and the four corners. Some of it you can see from the driver's seat and some of it is hidden. The hidden parts are bigger than most new drivers think. There is a stretch of ground in front of the bumper that you cannot see over the hood, and behind the car the hidden area can be long enough to hide a small child or a bicycle, especially in a pickup or SUV. The left-rear and right-rear corners are your blind spots, which your mirrors and a head-check cover. The low area right around the bumpers is covered by nothing except the walk-around you did before you got in, plus cameras and sensors if the car has them.",
+            "Starting the engine is a short procedure, and the order matters. With your foot firmly on the brake, check that the gear selector is in Park (or in Neutral with the clutch pressed in a manual car). Turn the key or press the start button. Then look at the instrument panel: most warning lights flash on for a moment as a bulb check and should go out within a few seconds. A red light that stays on, such as the oil-pressure, brake-system, or engine-temperature light, means do not drive until it is checked. Fasten your belt if you have not already, turn on your headlights if it is dark, raining, or hard to see (many drivers keep them on in daylight too, because it makes the car easier to see), and let the engine settle for a moment instead of revving it.",
+            "Moving off is the first time your operating space really matters. Before you shift into Drive, release the parking brake, signal your direction, check your mirrors, and turn your head to look over your shoulder at the blind spot on the side you are pulling into, because a car or cyclist coming up the lane will be exactly where your mirror cannot see. Then pull out only into a gap big enough that nobody has to brake for you. If you are backing out of a driveway or parking space, the hidden area behind the car is the biggest risk of the whole trip, so back slowly with your head turned and your foot covering the brake.",
+            "The trip is not over when you stop. Post-drive tasks are the starting routine in reverse. Stop fully, keep your foot on the brake, shift to Park, and set the parking brake before you take your foot off the pedal, every time, not just on hills. Turn off the headlights, accessories, and engine, and close the windows. Before you open your door, check the side mirror and look over your shoulder for bicycles and passing cars, because a door opened into traffic can kill a cyclist. Then look in the back seat for children, pets, and anything valuable, take the key, and lock the car. Every Texas summer, the back-seat check is the step that saves lives.",
+            "Every car does these tasks a little differently. One car has a key and another a push button; one has a foot-operated parking brake and another an electronic switch; one shifts with a lever and another with a dial; and warning-light symbols vary by maker. Before you drive any unfamiliar vehicle, spend a few minutes with the owner's manual, or have the owner show you where the headlights, wipers, defroster, hazard lights, and parking brake are and what the dashboard symbols mean. Learning a control on the shoulder of a freeway in the rain is far worse than learning it in the driveway."
           ],
           "keyPoints": [
             "Seat: hips back, slight knee bend with the brake pressed fully to the floor",
+            "Walk around the car before you get in: tires, lights, glass, and anything low in front of or behind it",
+            "Operating space = front, rear, both sides, and four corners; some is visible from the seat and some is hidden",
+            "Start: foot on the brake, in Park, start, then check that the warning lights go out",
+            "Post-drive: stop, Park, parking brake, engine off, check for bikes before opening the door, check the back seat, lock",
+            "Controls vary by vehicle; use the owner's manual before you drive an unfamiliar car",
             "Hands at 9-and-3, never 10-and-2 — keeps hands out of the airbag's blast path",
             "BGE mirror method minimizes blind spots, but never replaces the head-check",
             "Shoulder belt across collarbone/chest; lap belt low on the hipbones, not the belly",
@@ -3103,6 +3114,72 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 2,
               "why": "55 mph is about 80 feet per second, so two seconds is roughly 160 feet covered without your eyes on the road."
+            },
+            {
+              "q": "Your vehicle operating space includes:",
+              "options": [
+                "Only the space directly ahead of your bumper",
+                "The lanes to your left and right, but not behind you",
+                "Whatever shows in your rearview mirror",
+                "The front, rear, both sides, and all four corners, both visible and hidden"
+              ],
+              "correct": 3,
+              "why": "Operating space surrounds the whole car. Some of it you can see from the seat; some (low areas near the bumpers, the blind-spot corners) is hidden."
+            },
+            {
+              "q": "Why walk around the car before you get in?",
+              "options": [
+                "Low objects and small children close to the car are hidden once you sit down",
+                "DPS requires it before every trip",
+                "It gives the engine time to warm up",
+                "It lets the tire pressure settle"
+              ],
+              "correct": 0,
+              "why": "From the driver's seat you cannot see the ground right around the bumpers. The walk-around is the only check that covers it."
+            },
+            {
+              "q": "After you start the engine, a red oil-pressure or brake-system warning light stays on. You should:",
+              "options": [
+                "Drive gently to your destination",
+                "Wait a few minutes of driving for it to go out",
+                "Turn up the radio and ignore it",
+                "Not drive until the problem is checked"
+              ],
+              "correct": 3,
+              "why": "Warning lights should go out a few seconds after starting. A red light that stays on signals a problem that can make the car unsafe."
+            },
+            {
+              "q": "When you park, when should you set the parking brake?",
+              "options": [
+                "Only on steep hills",
+                "Every time, after shifting to Park and before you release the brake pedal",
+                "Only in manual-transmission cars",
+                "Never, because it wears out the rear brakes"
+              ],
+              "correct": 1,
+              "why": "Setting the parking brake every time, before you let off the pedal, keeps the car from rolling if Park slips or fails."
+            },
+            {
+              "q": "Before opening your door after parking on a street, you should:",
+              "options": [
+                "Check the mirror and look over your shoulder for bicycles and passing cars",
+                "Honk to warn traffic",
+                "Open it quickly so it is in the lane for less time",
+                "Turn on the wipers"
+              ],
+              "correct": 0,
+              "why": "A door opened into traffic can strike a cyclist or be hit by a passing car. Look first, then open."
+            },
+            {
+              "q": "You are about to drive a friend's car for the first time. The best way to handle unfamiliar controls is to:",
+              "options": [
+                "Figure them out once you are moving",
+                "Assume they work like your family car",
+                "Learn the lights, wipers, defroster, hazards, and parking brake from the owner's manual or the owner before you drive",
+                "Avoid using any control you do not recognize"
+              ],
+              "correct": 2,
+              "why": "Controls and warning symbols vary from car to car. Learning them while parked keeps you from fumbling for them in traffic."
             }
           ],
           "worked": {
@@ -3252,12 +3329,116 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 2,
               "why": "It stays in peripheral awareness — you don't need to fixate on it, and doing so blinds you to the larger scene."
+            },
+            {
+              "q": "In the Texas SEE iT space management system, the three steps are:",
+              "options": [
+                "Signal, Enter, Exit",
+                "Search, Evaluate, Execute",
+                "Stop, Evaluate, Escape",
+                "See, Explain, Exit"
+              ],
+              "correct": 1,
+              "why": "SEE iT stands for Search, Evaluate, Execute in Texas: find the information, decide what it means, then act on it."
+            },
+            {
+              "q": "A car in the next lane is closing in fast from behind and will be beside you in a few seconds. That space is best described as:",
+              "options": [
+                "Open",
+                "Closed",
+                "Changing",
+                "Hidden"
+              ],
+              "correct": 2,
+              "why": "It is open right now but about to close. Changing spaces like this one cause most surprises, so they deserve most of your attention."
+            },
+            {
+              "q": "Which part of your vision is best at noticing movement at the edges of the scene?",
+              "options": [
+                "Peripheral vision",
+                "Central vision",
+                "Night vision",
+                "Depth perception"
+              ],
+              "correct": 0,
+              "why": "Peripheral vision is poor at detail but very good at detecting movement, so it alerts you to look at something with your central vision."
+            },
+            {
+              "q": "Your line of sight is:",
+              "options": [
+                "The lane line you steer along",
+                "The angle of your rearview mirror",
+                "The center line of the road",
+                "How far you can actually see along your path before a hill, curve, or vehicle blocks the view"
+              ],
+              "correct": 3,
+              "why": "Line of sight is the distance you can see ahead along your path. When it is short, slow down and treat the hidden road as if something is there."
+            },
+            {
+              "q": "In the Execute step of SEE iT, your three tools are:",
+              "options": [
+                "Horn, high beams, and hazard lights",
+                "Gas, brake, and radio",
+                "Mirrors, signals, and seat",
+                "Changing speed, changing position, and communicating"
+              ],
+              "correct": 3,
+              "why": "You can adjust speed, adjust position in or between lanes, and communicate with signals, lights, horn, and eye contact."
+            },
+            {
+              "q": "How often should you check your mirrors in normal driving?",
+              "options": [
+                "About every 5 to 8 seconds",
+                "Only before lane changes",
+                "About once a minute",
+                "Only when someone honks"
+              ],
+              "correct": 0,
+              "why": "Regular mirror checks every 5 to 8 seconds keep your picture of the space behind and beside you current."
+            },
+            {
+              "q": "Commentary driving means:",
+              "options": [
+                "Talking on a hands-free phone while driving",
+                "Describing aloud what you see, what it means, and what you plan to do",
+                "Letting a passenger tell you when to turn",
+                "Listening to traffic reports on the radio"
+              ],
+              "correct": 1,
+              "why": "Narrating the drive makes you search actively and lets your instructor hear which hazards you notice and which you miss."
+            },
+            {
+              "q": "You are approaching a hilltop and cannot see the road beyond the crest. Using SEE iT, you should:",
+              "options": [
+                "Speed up to get over it quickly",
+                "Move into the left lane for a better view",
+                "Treat the hidden road as if something is there: slow down and be ready to stop",
+                "Turn on your high beams in daylight"
+              ],
+              "correct": 2,
+              "why": "A short line of sight means less time to react. Slowing gives you room to handle a stopped car or a pedestrian just over the crest."
             }
           ],
           "body": [
             "Where you point your eyes is the single biggest thing separating a calm experienced driver from a jumpy new one, and the difference isn't reflexes — it's focal distance. New drivers tend to lock onto the bumper of the car right in front of them, because that's the nearest threat and it feels responsible to watch it. It's actually the opposite. Staring at the car ahead means you only learn about a problem after that driver reacts to it, by which point you're too close to do anything but react in a panic.",
             "The fix is the first Smith System rule: aim high in steering. At highway speed, your eyes should spend most of their time roughly 12 to 15 seconds down the road — about a quarter mile at 55+ mph. That's far enough ahead to see the brake-light chain reaction starting three cars up, the lane closure with the orange cones, the stalled car on the shoulder, all while you still have room to ease off the gas and respond smoothly instead of stomping the brake. The car directly in front of you doesn't vanish from awareness; it stays in your peripheral vision, where it belongs. You're managing the whole scene, not babysitting one bumper.",
-            "Aiming high doesn't mean staring at one far-off point and zoning out. It means a constant, deliberate scan: eyes far ahead most of the time, with quick checks of your mirrors and the immediate scene woven in. And those checks have to be brief — NHTSA's research is blunt that glances away from the road of two seconds or more roughly double your crash risk, which is why the professional standard treats a half-second as the most any single glance should last. At 55 mph even that half-second is about 40 feet traveled blind. The skill isn't never looking away; it's looking away in tiny, disciplined slices and always returning your eyes far down the road."
+            "Aiming high doesn't mean staring at one far-off point and zoning out. It means a constant, deliberate scan: eyes far ahead most of the time, with quick checks of your mirrors and the immediate scene woven in. And those checks have to be brief — NHTSA's research is blunt that glances away from the road of two seconds or more roughly double your crash risk, which is why the professional standard treats a half-second as the most any single glance should last. At 55 mph even that half-second is about 40 feet traveled blind. The skill isn't never looking away; it's looking away in tiny, disciplined slices and always returning your eyes far down the road.",
+            "Looking far ahead is the first step of a bigger process. The Texas driver education program calls that process space management and names a system for it: SEE iT, which stands for Search, Evaluate, Execute in Texas. Space management means continually keeping enough open space around your car that, when something goes wrong, you have the time and room to deal with it. SEE iT is the three-step loop you run over and over, every few seconds, on every drive. Experienced drivers run the same loop without thinking about it. You are going to run it on purpose until it becomes automatic.",
+            "Search means actively hunting for information, not just pointing your eyes forward. Aim your eyes at a target area far down your path, about 12 to 15 seconds ahead, then sweep the whole scene: the road ahead, both sides of the road, driveways and side streets, your mirrors about every 5 to 8 seconds, and your gauges in quick glances. You are searching for three things in particular. Your path of travel is the space your car will move through in the next several seconds. Your line of sight is how far you can actually see along that path before a hill, a curve, a truck, or a building blocks the view. And you are looking for anything that could move into your path: a car nosing out of a driveway, a child next to a parked car, brake lights two or three cars ahead.",
+            "Your eyes do two different jobs while you search. Central vision is a narrow cone, only a few degrees wide, where you see sharp detail. You use it to read a sign or to tell whether a car's wheels are starting to turn. Peripheral (side) vision covers everything else, out to roughly 180 degrees. It is poor at detail but excellent at noticing movement and color. Good searching uses both: central vision jumps from target to target, while peripheral vision works as an alarm that pulls your eyes toward anything moving at the edges. As speed rises, drivers notice less at the edges of the scene, which is one more reason faster driving means looking farther ahead and scanning more deliberately. Your other senses help too. You can hear a siren or a horn, smell hot brakes or leaking coolant, and feel through the seat and the wheel when a tire goes soft or the car starts to slide.",
+            "Evaluate means deciding what the information means. For each thing you found, ask: what could it do, how likely is that, and what would it do to my space? Driver educators describe each area around your car as open, closed, or changing. An open space is clear and you could move into it: an empty lane beside you, a full four-second gap ahead. A closed space is not available: a car beside you, a curb, a vehicle too close in front. A changing space is open now but about to close, or closed now but about to open: a car gaining on you in the next lane, a cyclist you are about to overtake, a traffic light that has been green for a long time. Changing spaces are where most surprises come from, so they get most of your attention. And when your line of sight is short, such as at a hilltop or a sharp curve, treat the part of the road you cannot see as if something is there.",
+            "Execute means acting on your decision, and you have only three tools. You can change your speed (slow down, speed up, or stop), change your position (move within your lane or change lanes), and communicate (signals, brake lights, headlights, horn, eye contact). Usually the best execution is small and early: easing off the accelerator, moving a little left in your lane to give a parked car's door room, tapping the brake so your brake lights warn the driver behind you. Then the loop starts again with a new search. If you keep finding yourself making big, sudden moves, that is a sign you searched too close or evaluated too late.",
+            "The best way to practice SEE iT is commentary driving: saying out loud what you see, what it means, and what you will do, while it is happening. For example: 'Green light ahead, and it's been green a while, so it could change. Pickup waiting to turn left across my lane. Kid on a bike on the right sidewalk. Easing off the gas and covering the brake.' Talking forces you to search actively instead of just staring, and it lets your parent-instructor hear what you notice and what you miss. Driving instructors use it with new and experienced drivers alike because it builds the habit of spotting hazards early, which is the skill that most separates experienced drivers from beginners.",
+            "You can start commentary driving before you ever hold the wheel. Ride as a passenger with your parent-instructor and narrate the drive in short phrases, then switch roles and listen to your parent narrate. Practice with simulated situations too: watch a dash-camera video or a drive in this course's practice simulator, pause every 10 to 15 seconds, and say what you would search for, whether each space around the car is open, closed, or changing, and what you would do. Once you are driving, keep the commentary short and calm, and go quiet in complex situations if talking starts to pull attention away from the road. The goal is not a speech. It is a habit of seeing early and acting early."
+          ],
+          "keyPoints": [
+            "Aim your eyes 12–15 seconds ahead; no single glance away should last more than about half a second",
+            "SEE iT = Search, Evaluate, Execute in Texas, the space management system named in the Texas program",
+            "Search your path of travel, your line of sight, and anything that could enter your path; check mirrors every 5–8 seconds",
+            "Central vision reads detail; peripheral vision detects movement; at higher speeds you notice less at the edges",
+            "Evaluate each space as open, closed, or changing; changing spaces cause most surprises",
+            "Execute with speed, position, and communication: small and early beats big and late",
+            "Commentary driving: say what you see, what it means, and what you will do"
           ]
         },
         {
@@ -4836,13 +5017,84 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "The statewide safe-passing bill was vetoed in 2009; only local ordinances set a fixed distance, but you're still required to pass at a safe distance and are liable if you don't."
+            },
+            {
+              "q": "In Texas driver education, SEE iT stands for:",
+              "options": [
+                "Stop, Enter, Exit in Turns",
+                "Search, Evaluate, Execute in Texas",
+                "See, Expect, Escape in Traffic",
+                "Signal, Evaluate, Enter in Texas"
+              ],
+              "correct": 1,
+              "why": "SEE iT is the Texas space management system: Search for risks, Evaluate them, and Execute a safe response."
+            },
+            {
+              "q": "Waiting to turn left, you see a single headlight approaching. What is the best response?",
+              "options": [
+                "Assume it is a car with a broken headlight far away",
+                "Turn quickly before it arrives",
+                "Flash your high beams at it",
+                "Treat it as a motorcycle, judge the gap generously, and wait if unsure"
+              ],
+              "correct": 3,
+              "why": "A single light is often a motorcycle. Narrow vehicles look farther and slower than they are, so give extra margin."
+            },
+            {
+              "q": "A cyclist is riding near the edge of your lane and a car is coming the other way. You should:",
+              "options": [
+                "Pass close and quickly",
+                "Honk so the cyclist moves onto the shoulder",
+                "Slow down and stay behind until you can pass with plenty of room",
+                "Pass on the cyclist's right"
+              ],
+              "correct": 2,
+              "why": "Never squeeze past a cyclist because of oncoming traffic. Wait, then pass with as much room as you safely can."
+            },
+            {
+              "q": "Under the Lisa Torry Smith Act, failing to yield to a pedestrian in a crosswalk and causing bodily injury is:",
+              "options": [
+                "A Class A misdemeanor, or a state jail felony if the injury is serious",
+                "Only a warning",
+                "A $25 fine",
+                "Not an offense if your light was green"
+              ],
+              "correct": 0,
+              "why": "The 2021 law made injuring a pedestrian in a crosswalk through failure to yield a criminal offense."
+            },
+            {
+              "q": "Why should you leave at least 4 seconds behind a motorcycle?",
+              "options": [
+                "Motorcycles always travel slower than cars",
+                "A rider can slow quickly, sometimes without a brake light, and can stop in a shorter distance",
+                "It is only needed at night",
+                "Motorcycles cannot brake hard"
+              ],
+              "correct": 1,
+              "why": "Riders often slow by rolling off the throttle or downshifting, and a bike can stop shorter than your car."
+            },
+            {
+              "q": "The Execute step of SEE iT means:",
+              "options": [
+                "Looking far ahead for hazards",
+                "Guessing what other drivers will do",
+                "Writing down hazards after the drive",
+                "Acting: adjusting speed, lane position and space, and communicating"
+              ],
+              "correct": 3,
+              "why": "Execute is the action step: speed, position, following interval and communication."
             }
           ],
           "body": [
             "Here is the crash that catches more new drivers than almost any other, and it never feels like your fault while it's happening. You pull up to turn left. You look at the oncoming lane. You see no cars. You go. And a motorcycle you swear was not there a second ago slams into your driver's door. You weren't lying when you said you looked. You did look. Your brain just didn't register what your eyes saw.",
             "This is called the \"looked but didn't see\" effect, and it's not carelessness — it's how human perception actually works. When you scan for traffic, your brain isn't recording a video. It's pattern-matching against what it expects to find, and on a road it expects car-shaped blobs. A motorcycle, a bicycle, or a person on foot has a smaller, thinner visual signature. When your brain is busy hunting for cars, that small signature gets filtered out before it ever reaches your conscious attention. You looked right at the bike and your brain quietly deleted it.",
             "The reason this matters so much for you specifically: motorcycles and bikes don't get the benefit of the doubt your brain gives to big objects. A two-wheeler is also harder to judge for speed and distance because it's narrow — there's no width changing as it gets closer to give your eyes a clear cue. So a bike that's actually coming fast can look slow and far away, and you pull out in front of it. The fix isn't \"look harder.\" You already looked. The fix is to add a second, separate scan where you consciously think \"any two-wheelers? any pedestrians?\" — naming the thing forces your brain to actually search for it. That's the decision the scenario below is testing.",
-            "Texas law is also blunter than people expect here. A motorcycle is entitled to the full use of a traffic lane under §545.060(d) — you cannot squeeze past one in the same lane or treat it as half a vehicle. And while Texas does NOT have a statewide three-foot passing law for bicycles (a safe-passing bill was famously vetoed in 2009, so the only such rules are city ordinances in places like Austin and San Antonio), you are still required to pass a cyclist at a safe distance and you remain liable when you don't. Treat every two-wheeler as a full road user with a name and a family, because legally and morally, that's exactly what they are."
+            "Texas law is also blunter than people expect here. A motorcycle is entitled to the full use of a traffic lane under §545.060(d) — you cannot squeeze past one in the same lane or treat it as half a vehicle. And while Texas does NOT have a statewide three-foot passing law for bicycles (a safe-passing bill was famously vetoed in 2009, so the only such rules are city ordinances in places like Austin and San Antonio), you are still required to pass a cyclist at a safe distance and you remain liable when you don't. Treat every two-wheeler as a full road user with a name and a family, because legally and morally, that's exactly what they are.",
+            "Texas driver education gives you a name for the habit that prevents this crash: SEE iT, short for Search, Evaluate, Execute in Texas. Search means scanning far ahead, to the sides and behind, including a deliberate search for two-wheelers and people on foot. Evaluate means predicting what those road users might do and judging how much space and time you have. Execute means acting on it: adjusting speed, lane position and following interval, and communicating with signals, lights and eye contact. Run it all the time, not only when something already looks wrong.",
+            "At a left turn, SEE iT looks like this. Search: look through the intersection to the far side, check the oncoming lanes twice, once for cars and once for motorcycles and bicycles, and check the crosswalk you are about to turn across. Evaluate: a single headlight, or one that weaves slightly, is probably a motorcycle; judge its gap generously, because narrow vehicles look farther away and slower than they really are. Execute: if you are not sure, wait. A few seconds of patience costs you nothing. Turning across a motorcycle can cost someone their life.",
+            "Cyclists need the same care. Expect a rider to move left to avoid debris, a storm drain or an opening car door, and expect them to take the full lane when it is too narrow to share. When you pass, slow down and move over as far as you safely can, ideally a full lane change. If a car is coming the other way, stay behind the cyclist until you can pass with room. After passing, do not cut back in or turn right across the rider's path. At night, look for small reflectors and lights; a bicycle may show only a single small taillight.",
+            "Pedestrians are the most vulnerable of all, and Texas raised the stakes in 2021 with the Lisa Torry Smith Act. A driver who fails to stop and yield to a pedestrian in a crosswalk, or to a person on a bicycle or scooter there, and causes bodily injury commits a Class A misdemeanor; if the injury is serious, it is a state jail felony. Turning drivers are the main danger: when you turn right on red or left on green, people crossing the street you are turning into have the right-of-way, so look for them before you look for a gap in traffic.",
+            "Give motorcycles a full lane and extra following distance: at least four seconds, more at night or in rain. A rider can slow quickly by rolling off the throttle or downshifting without showing a brake light, and a motorcycle can stop in a shorter distance than your car. Check your mirrors and blind spot twice before a lane change, because a motorcycle fits easily in a blind spot. A rider in a crash has no seat belt, no airbag and no steel frame, which is why the driver of the larger vehicle carries the greater duty of care."
           ]
         },
         {
@@ -5119,12 +5371,72 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Causing bodily injury makes it a Class A misdemeanor (up to a year in jail and a $4,000 fine); a repeat injury offense is a state jail felony."
+            },
+            {
+              "q": "An ambulance with siren and flashing lights is coming up behind you on a city street. You should:",
+              "options": [
+                "Speed up to stay ahead of it",
+                "Stop immediately in your lane",
+                "Pull to the right edge, clear of the intersection, and stop until it passes",
+                "Follow it closely to get through traffic"
+              ],
+              "correct": 2,
+              "why": "Yield to an approaching emergency vehicle: move to the right edge, clear of intersections, and stop until it passes."
+            },
+            {
+              "q": "You are halfway through an intersection when you hear a siren behind you. What should you do?",
+              "options": [
+                "Continue through the intersection, then pull to the right and stop",
+                "Stop in the middle of the intersection",
+                "Back up out of the intersection",
+                "Turn left immediately"
+              ],
+              "correct": 0,
+              "why": "Never stop inside an intersection. Clear it first, then pull over."
+            },
+            {
+              "q": "How close may you follow a fire truck that is answering an alarm?",
+              "options": [
+                "50 feet",
+                "No closer than 500 feet",
+                "Any distance if you are careful",
+                "100 feet"
+              ],
+              "correct": 1,
+              "why": "The DPS handbook forbids following within 500 feet of a fire truck answering an alarm."
+            },
+            {
+              "q": "The posted limit is 20 mph and a tow truck with flashing lights is stopped beside your only lane. Move Over requires you to slow to:",
+              "options": [
+                "15 mph",
+                "10 mph",
+                "You need not slow down",
+                "5 mph"
+              ],
+              "correct": 3,
+              "why": "When the posted limit is less than 25 mph, you must slow to 5 mph if you cannot vacate the lane."
+            },
+            {
+              "q": "After an emergency vehicle passes you, before pulling back into traffic you should:",
+              "options": [
+                "Pull out right away to follow it",
+                "Check for a second emergency vehicle, then signal and merge",
+                "Honk to let others know you are moving",
+                "Wait for a police officer's permission"
+              ],
+              "correct": 1,
+              "why": "Emergency vehicles often travel in groups. Check before you re-enter traffic."
             }
           ],
           "body": [
             "Picture the person on that shoulder. A trooper leaning into a stopped car's window. A tow operator hooking up a wreck. A TxDOT worker setting out cones. They are standing a few feet from a lane where traffic is moving at 65, 70, sometimes 80 miles an hour, and a car at that speed covers about 100 feet every second. If your mirror clips them, they're gone. That is the entire reason the Move Over law exists, and Texas wrote it after burying dozens of its own troopers killed on roadside stops.",
             "The rule lives in Texas Transportation Code §545.157, and it's simpler than people make it. When you approach a stationary vehicle with its lights flashing on the shoulder — police, fire, EMS, a tow truck, OR a TxDOT vehicle — you owe it ONE of two things. Either you change lanes away from it (the move-over), or, if you genuinely can't change lanes safely, you slow down to 20 mph below the posted limit. On a 65 zone that means dropping to 45. You don't get to pick 'maintain speed because they're not in my lane' — being on the shoulder is exactly the situation the law covers.",
-            "The cost of getting this wrong runs two ways. Legally, a first offense is a fine of $500 to $1,250, a repeat within five years is $1,000 to $2,000, and if you cause bodily injury it becomes a Class A misdemeanor with up to a year in jail and a $4,000 fine. But the real cost is the worker, because at highway speed there is no second chance — a mirror at 65 mph hits like a baseball bat. The scenario below puts you in the right lane approaching exactly this situation, and your job is to pick the move that the law and the human on the shoulder both need from you."
+            "The cost of getting this wrong runs two ways. Legally, a first offense is a fine of $500 to $1,250, a repeat within five years is $1,000 to $2,000, and if you cause bodily injury it becomes a Class A misdemeanor with up to a year in jail and a $4,000 fine. But the real cost is the worker, because at highway speed there is no second chance — a mirror at 65 mph hits like a baseball bat. The scenario below puts you in the right lane approaching exactly this situation, and your job is to pick the move that the law and the human on the shoulder both need from you.",
+            "Move Over covers vehicles that are stopped. A separate rule covers emergency vehicles that are moving toward you. When a police car, fire truck, ambulance or other authorized emergency vehicle approaches using its siren or flashing lights, you must yield the right-of-way. If traffic allows, pull to the right edge of the road, clear of any intersection, and stop until it has passed, unless a police officer directs you to do something else. If you cannot pull to the right, slow down and leave a clear path.",
+            "Doing it well is a sequence, not a reflex. Hear it early: keep your music low enough to hear a siren, and check your mirrors to see where the vehicle is coming from. Signal, slow smoothly and move right; don't slam the brakes in a lane where people are behind you. If you are already in an intersection, keep going through it and pull over on the other side. If you are stopped at a red light, stay put unless you can safely move aside. After the vehicle passes, check for a second one, because they often travel in groups, then signal and merge back.",
+            "There are also places you may not be. The DPS handbook says you may not follow within 500 feet of a fire truck answering an alarm, or an ambulance with its flashing red lights on. Do not drive or park on the street where a fire truck has answered an alarm, and never park where you would block an ambulance arriving or leaving. Curiosity has no place at an emergency scene; every extra car is one more obstacle for the people trying to save a life.",
+            "The exact Move Over numbers are worth memorizing. On a road with two or more lanes in your direction, vacate the lane closest to the stopped vehicle. If you cannot, or if there is only one lane, slow to 20 mph below the posted limit. If the posted limit is less than 25 mph, slow to 5 mph. The DPS handbook adds a sensible habit for mail, delivery and trash trucks that stop often in the roadway: proceed with caution and change lanes before passing them when you can.",
+            "Use SEE iT here too. Search far ahead for flashing lights on the shoulder, because at 65 mph you need a long runway to change lanes calmly. Evaluate whether the lane to your left is open and whether traffic behind you is slowing. Execute early: signal, check your blind spot and move over, or begin slowing well before you reach the vehicle. A late, sudden lane change in front of a fast car can cause the very crash the law is trying to prevent."
           ]
         },
         {
@@ -6236,9 +6548,18 @@ window.APEX_CURRICULUM = {
             "The penalties for an under-21 DUI in Texas are built to interrupt your life, not just your weekend. A first offense brings a 60-day license suspension, a fine up to $500, a mandatory alcohol-awareness course, and possible community service. A second offense pushes the suspension toward 120-180 days, and the numbers climb from there.",
             "The suspension is the part teens underestimate. Sixty days with no license is two months of someone else driving you to school, work, and practice — or you not getting there. And because you are a minor, Texas can also require an occupational license process and parental involvement just to get limited driving privileges back.",
             "The money doesn't stop at the $500 fine either. Court costs, attorney fees, the awareness class, and license reinstatement fees stack up fast, but the real bleed is insurance. A DUI on your record can double or triple your premium for three to five years — that is thousands of dollars charged slowly, long after the night you forgot about.",
+            "Why do teens drink at all when the law is this clear? Researchers point to the same handful of factors again and again. Peer pressure is the biggest: sometimes it is open ('come on, just one'), but more often it is quiet, the feeling that everyone else is drinking and you will stand out if you don't. Other factors include how easy alcohol is to get at home or from older friends, family attitudes and family history, stress, boredom, wanting to feel older, advertising and social media that make drinking look normal and fun, and a teenage brain whose judgment and impulse-control areas are still developing until the mid-20s. Knowing these pressures in advance makes them easier to spot when they show up.",
+            "A useful reality check: most teens overestimate how many of their peers drink. When you believe 'everyone does it', the pressure feels bigger than it is. Many people at a party are holding a drink they aren't drinking, or a cup with soda in it. You are not the only one who doesn't want to drink, and you are rarely the only one looking for a way out.",
+            "The legal consequences go beyond driving. Under the Alcoholic Beverage Code, anyone under 21 who possesses, consumes, buys, or tries to buy alcohol, or uses a fake ID, commits a minor-in-possession type offense, even if no car is involved. As Module 1 explained, a first conviction brings a fine of up to $500, 8 to 12 hours of community service, an alcohol awareness course, and a 30-day license suspension, and the penalties climb with each repeat. School discipline, removal from sports or clubs, lost scholarships and jobs, and a record that shows up on applications can follow. An adult who furnishes alcohol to a minor faces up to a year in jail and a $4,000 fine.",
+            "There is one exception you should know about because it can save a life. Texas law protects a minor from a possession or consumption charge when that minor calls 911 for someone who may have alcohol poisoning, is the first to call, stays on the scene until help arrives, and cooperates with medical and police personnel. Signs of alcohol poisoning include confusion, vomiting, slow or irregular breathing, pale or bluish skin, and not waking up. Never leave a friend to 'sleep it off'. Call.",
+            "Saying no works best when you plan it before you need it. Keep it short and repeat it: 'No thanks, I'm driving.' Give a reason that ends the conversation: 'I've got a game tomorrow' or 'My parents will test me.' Suggest something else to do, hold your own drink so no one keeps offering, or leave with a friend who feels the same way. Agree on a code text with your parent that means 'come get me, no questions tonight'. And never get in a car with a driver who has been drinking; ride with someone sober or call for a ride.",
             "The clean takeaway: for you, the only safe BAC is exactly zero, and that is also the legal one. There is no quantity of alcohol that is both legal for you to drive on and undetectable on a test. The math, the law, and your reaction time all point at the same answer, so you never have to do the calculation in the moment — the answer is always zero."
           ],
           "keyPoints": [
+            "Factors in underage drinking: peer pressure, easy access, family attitudes, stress, advertising and social media, a still-developing brain",
+            "Minor in possession (any age under 21, no car needed): up to $500, community service, alcohol class, 30-day license suspension on a first conviction",
+            "Calling 911 for a friend with alcohol poisoning protects the first caller who stays and cooperates",
+            "Refusal plan: short no, a reason, an alternative, a code text to a parent, never ride with a drinking driver",
             "21+: 0.08 is the per-se DWI limit (TX Penal Code §49.01)",
             "Under 21: ZERO tolerance — any detectable alcohol = DUI (Alcoholic Beverage Code §106.041)",
             "One beer can put a small teen at ~0.03 — triple the under-21 threshold",
@@ -6326,6 +6647,50 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Zero tolerance makes zero the legal limit, and zero is also the only impairment-free level."
+            },
+            {
+              "q": "Which factor is most often named as the biggest influence on underage drinking?",
+              "options": [
+                "The price of alcohol",
+                "Peer pressure, including the quiet feeling that everyone else is drinking",
+                "The weather",
+                "The type of car a teen drives"
+              ],
+              "correct": 1,
+              "why": "Peer pressure, open or unspoken, is the most common factor. Access, family attitudes, stress, advertising and a still-developing brain also play a part."
+            },
+            {
+              "q": "A 17-year-old is holding a beer at a party but never drives. Under Texas law:",
+              "options": [
+                "Nothing applies because no car is involved",
+                "Only the host can be charged",
+                "It is legal with a parent's permission anywhere",
+                "Possession by a minor is an offense that can bring a fine, community service, an alcohol class and a license suspension"
+              ],
+              "correct": 3,
+              "why": "The minor-in-possession offense doesn't require driving. A first conviction can bring up to $500, community service, an alcohol awareness course and a 30-day license suspension."
+            },
+            {
+              "q": "Your friend drank heavily, is vomiting and won't wake up. You are 16. What should you do?",
+              "options": [
+                "Call 911, stay with your friend and cooperate; Texas protects the first caller from a minor's alcohol charge",
+                "Let them sleep it off so no one gets in trouble",
+                "Drive them home yourself",
+                "Leave before police arrive"
+              ],
+              "correct": 0,
+              "why": "These are signs of alcohol poisoning. A minor who is first to call 911, stays and cooperates is protected from a possession or consumption charge."
+            },
+            {
+              "q": "Which refusal strategy is the strongest?",
+              "options": [
+                "Agree to one drink so people stop asking",
+                "Argue about the law until they give up",
+                "A short, repeated 'No thanks, I'm driving', plus a pre-arranged code text to a parent if you need a ride",
+                "Pretend to drink, then drive home"
+              ],
+              "correct": 2,
+              "why": "A short, repeated no with a reason works best, and a pre-planned way out (code text, sober friend) means you never have to ride with a drinking driver."
             }
           ],
           "worked": {
@@ -6371,6 +6736,11 @@ window.APEX_CURRICULUM = {
             "Diphenhydramine — the antihistamine in Benadryl and in most nighttime cold and allergy meds like NyQuil — is the headline example. Studies have found that the drowsiness from a normal dose can impair driving as much as a BAC around 0.05. You can be stone-cold sober by alcohol standards and still be chemically impaired by something you bought at a gas station.",
             "This is why the label warning matters. When a box says 'do not operate heavy machinery' or 'may cause drowsiness,' a car is the heavy machinery — it's 3,000 pounds moving at 70 mph. The warning isn't legal boilerplate to ignore; it's the manufacturer telling you the drug affects the exact systems driving depends on.",
             "The trickiest cases are combinations and timing. Two substances that each feel mild — a single drink plus a drowsy allergy pill, or THC plus a prescription — can stack into serious impairment, and 'each one alone was fine' is not how your brain or the law works. Same with timing: a sleep aid taken at 11 PM can still be in your system, fogging you, on the morning drive.",
+            "How much alcohol is actually in a drink? You can calculate it. Multiply the number of ounces by the alcohol percentage (ABV) printed on the label. A 12-ounce beer at 5 percent contains 12 × 0.05 = 0.6 ounces of pure alcohol. A 5-ounce glass of wine at 12 percent contains 5 × 0.12 = 0.6 ounces. A 1.5-ounce shot of 80-proof liquor (proof is double the percentage, so 40 percent) contains 1.5 × 0.40 = 0.6 ounces. That 0.6 ounces is one standard drink, and it is why the DPS handbook treats a beer, a glass of wine and a shot as equal.",
+            "The math matters because real drinks are rarely standard. A 16-ounce craft beer at 8 percent holds 1.28 ounces of alcohol, a little more than two standard drinks. A 24-ounce can of an 8 percent malt beverage holds about 1.9 ounces, more than three drinks in a single can. A party cup mixed by a friend can easily contain three ounces of liquor: two drinks that look like one. Because the body removes only about one standard drink per hour, someone who 'only had one' of these may be carrying two or three hours' worth of alcohol.",
+            "Young drivers are over-represented in impaired-driving crashes, in Texas and across the country. Per mile driven, drivers aged 16 to 19 are already nearly three times as likely as drivers 20 and older to be in a fatal crash, because they have less experience spotting hazards and controlling the car. Add alcohol or another drug and the two weaknesses multiply: at the same BAC, a young, inexperienced driver is more likely to crash than an older, experienced one. That is the reason the legal limit for you is zero, not 0.08.",
+            "Drugs also change how you see, and most driving decisions start with your eyes. Alcohol narrows your field of view toward tunnel vision, slows how quickly your eyes refocus between near and far, and makes headlight glare last longer. Cannabis slows how quickly you notice and track movement at the edges of your vision and disturbs depth and distance judgment. Stimulants such as cocaine, methamphetamine or misused ADHD medication widen the pupils, which makes night glare worse, and as they wear off they can leave the driver suddenly exhausted. Sedatives and opioids can cause blurred or double vision and heavy eyelids.",
+            "Zero tolerance works best as a lifelong decision, not a one-night rule. Decide now what you will do, and you will not have to decide under pressure. Learn the warning signs of a problem in yourself or a friend: drinking or using to cope with stress, needing more to feel the same effect, hiding it, or grades, sports and relationships slipping. Help is confidential: a parent, a school counselor, a doctor, or the free SAMHSA National Helpline at 1-800-662-4357, open 24 hours a day.",
             "The clean rule cuts through all of it: if a substance changes how your brain or body works, you don't drive on it — legal, prescribed, or otherwise. Don't ask 'is this allowed?' Ask 'does this change how I think or move?' If the honest answer is yes, the keys wait. That single question covers cannabis, your allergy meds, your prescription, and anything else, without you needing to memorize a list."
           ],
           "keyPoints": [
@@ -6379,7 +6749,10 @@ window.APEX_CURRICULUM = {
             "A medical cannabis card gives zero protection against a DWI for impaired driving",
             "'I drive better high' is a documented myth — slower speed doesn't offset the deficit",
             "OTC sedatives like diphenhydramine (Benadryl/NyQuil) can impair like ~0.05 BAC",
-            "The rule: if a substance changes how your brain or body works, don't drive on it"
+            "The rule: if a substance changes how your brain or body works, don't drive on it",
+            "One standard drink = 0.6 oz of pure alcohol; ounces × ABV shows how many drinks a glass really holds",
+            "Drivers 16–19 are nearly 3x as likely per mile to be in a fatal crash; alcohol or drugs multiply that risk",
+            "Alcohol and drugs change vision: tunnel vision, slower refocusing, longer glare recovery"
           ],
           "quiz": [
             {
@@ -6461,6 +6834,61 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Legality isn't the test — impairment is. If it changes how you think or move, you don't drive on it."
+            },
+            {
+              "q": "A 16-ounce craft beer is 8% alcohol. About how many standard drinks does it contain?",
+              "options": [
+                "Less than one",
+                "Exactly one",
+                "A little more than two",
+                "Five"
+              ],
+              "correct": 2,
+              "why": "16 × 0.08 = 1.28 ounces of alcohol. One standard drink is 0.6 ounces, so this beer is about 2.1 drinks."
+            },
+            {
+              "q": "Which formula gives the ounces of pure alcohol in a drink?",
+              "options": [
+                "Ounces × alcohol percentage (ABV)",
+                "Ounces ÷ proof",
+                "Calories ÷ 100",
+                "Price × ounces"
+              ],
+              "correct": 0,
+              "why": "Multiply the size in ounces by the ABV. A 12-ounce, 5% beer: 12 × 0.05 = 0.6 ounces, one standard drink."
+            },
+            {
+              "q": "Why are young drivers over-represented in alcohol-related crashes?",
+              "options": [
+                "They drive older cars",
+                "Police only test young drivers",
+                "They drive fewer miles",
+                "Inexperience and alcohol multiply each other, so young drivers crash more at the same BAC"
+              ],
+              "correct": 3,
+              "why": "New drivers already crash more per mile. Alcohol adds impairment on top of inexperience, which is why the limit for under-21 drivers is zero."
+            },
+            {
+              "q": "Stimulants such as cocaine or misused ADHD medication can affect night driving by:",
+              "options": [
+                "Improving night vision",
+                "Widening the pupils, which increases glare, then leaving the driver exhausted as they wear off",
+                "Having no effect on the eyes",
+                "Only affecting hearing"
+              ],
+              "correct": 1,
+              "why": "Dilated pupils let in more light, so oncoming headlights dazzle longer, and the crash after the drug wears off brings sudden fatigue."
+            },
+            {
+              "q": "Which is an effect of alcohol on a driver's vision?",
+              "options": [
+                "Wider side vision",
+                "Faster recovery from glare",
+                "A narrowed field of view and slower refocusing",
+                "Sharper depth perception"
+              ],
+              "correct": 2,
+              "why": "Alcohol produces tunnel vision, slows focusing and lengthens glare recovery, so hazards at the edges are missed."
             }
           ],
           "worked": {
@@ -6717,7 +7145,15 @@ window.APEX_CURRICULUM = {
             "One coverage almost everyone should add is Uninsured/Underinsured Motorist, or UM/UIM. It's optional in Texas, usually cheap, and it covers YOUR injuries and damage when the other driver is at fault but has no insurance — or not enough of it. It's the mirror image of liability: liability protects others from you, UM/UIM protects you from the other guy's empty pockets.",
             "And those empty pockets are common here. Texas has one of the higher uninsured-driver rates in the country — roughly 1 in 7 drivers on the road carries no insurance at all. So the scenario UM/UIM covers isn't rare bad luck; it's a routine Tuesday. If an uninsured driver totals your car and breaks your arm, without UM/UIM you're paying for both yourself.",
             "Insurance companies are legally required to OFFER you UM/UIM coverage in Texas, and you have to reject it in writing if you don't want it. That rule exists precisely because so many people would otherwise skip it and get wiped out by an uninsured driver. When you see that line on the form, the default smart answer for a young driver is to keep it.",
-            "Put it together and you can read your own policy like an adult. Liability (required, 30/60/25 minimum) handles what you owe others. Collision and comprehensive (optional) handle your own car, and only make sense while the car is worth enough to bother. UM/UIM (optional but cheap) handles the at-fault driver who can't pay. Knowing which bucket does what is the difference between buying insurance and just hoping you bought the right kind."
+            "Put it together and you can read your own policy like an adult. Liability (required, 30/60/25 minimum) handles what you owe others. Collision and comprehensive (optional) handle your own car, and only make sense while the car is worth enough to bother. UM/UIM (optional but cheap) handles the at-fault driver who can't pay. Knowing which bucket does what is the difference between buying insurance and just hoping you bought the right kind.",
+            "The Texas Department of Insurance (TDI), the state agency that regulates insurance companies, describes eight basic types of auto coverage. You have met five already: liability, collision, comprehensive, UM/UIM, and personal injury protection (PIP). The other three are medical payments, towing and labor, and rental reimbursement. Only liability is required by law. Every other coverage is a choice, and a policy is simply the set of choices you made, each with its own limit or deductible.",
+            "Personal injury protection (PIP) pays medical bills for you and your passengers after a crash, no matter who caused it. It also pays part of the income you lose while you can't work and other costs, such as paying someone to do household tasks you can't do while injured. Texas insurers must include PIP in every auto policy, with at least $2,500 per person, unless you reject it in writing. Because PIP pays quickly and doesn't wait for anyone to decide fault, it is often the first money available after a crash.",
+            "Medical payments coverage, often called MedPay, is a narrower cousin of PIP. It pays medical and funeral bills for you and your passengers, including when you are hurt riding in someone else's car or are hit while walking or biking. Unlike PIP, it does not replace lost income. Some families carry both; others choose one. Either way, the point is the same: liability protects other people, while PIP and MedPay protect the people in your own car.",
+            "Towing and labor coverage pays to tow your car when it can't be driven, and pays for roadside labor such as changing a flat tire or jump-starting a dead battery. Rental reimbursement pays a set daily amount, up to a limit, for a rental car while your car is being repaired after a covered loss or after it is stolen; some policies also pay for a taxi or ride-share. Both are cheap add-ons, and both matter most to a driver who has no backup car and still has to get to school or work.",
+            "Know how deductibles work before you need one. A deductible is the part of a claim you pay yourself. You pay it on collision, comprehensive, and UM/UIM claims on your own policy. You do not pay a deductible when the other driver's insurance company is paying your claim because that driver was at fault. A higher deductible lowers your premium, but pick one you could actually pay tomorrow, because a $1,000 deductible you can't afford leaves your car sitting in the shop.",
+            "Why does insurance cost so much for a teen? Insurers set rates based on risk, and TDI lists the main factors: your driving record and claims history, where the car is kept (cities cost more, and rates can change by ZIP code), the type of car (sports cars, luxury cars, and cars that are expensive to repair cost more), how the car is used (commuting costs more than occasional driving), and, with some companies, credit history. New drivers have no record yet, and drivers under 25 crash more often, so they start high. When you begin driving, your family must tell its insurance company. A company that finds out later can bill the missed premium, deny a claim, or refuse to renew the policy.",
+            "You can bring that cost down. TDI lists discounts for completing a driver education or defensive driving course, for safety features such as airbags, anti-lock brakes, and anti-theft devices, for insuring more than one car or buying other policies from the same company, and for a clean record with no claims. Many insurers also offer a good-student discount, usually for a B average or better, and usage-based (telematics) programs that track your braking, speed, phone use, and late-night miles through an app or plug-in device and reward safe habits. Discounts aren't automatic: ask for them, and send your Goodlane certificate and report card to your family's agent.",
+            "Insurance can also be denied, canceled, or not renewed, and the reasons are worth knowing because most are in your control. In the first 60 days of a policy, a company can cancel for almost any lawful reason. After that, Texas limits cancellation to a few causes: not paying the premium, filing a fraudulent claim, or a suspended or revoked driver license or registration, including the license of anyone in your household who drives the car. A company may also refuse to renew a policy when it ends, for example after serious violations such as a DWI conviction or several at-fault crashes, but it can't refuse to renew because of your age. Companies must give written notice before canceling, and Texas law now requires them to tell you in writing why they declined, canceled, or didn't renew your policy. A driver who loses coverage may have to file an SR-22, proof of future financial responsibility, to keep a license."
           ],
           "keyPoints": [
             "TX requires liability insurance — financial responsibility law, Transportation Code Ch. 601",
@@ -6725,7 +7161,13 @@ window.APEX_CURRICULUM = {
             "Liability covers OTHERS, not you — your own car and injuries aren't covered by it",
             "Collision + comprehensive = informal 'full coverage' for your own car",
             "UM/UIM is optional but cheap, and ~1 in 7 TX drivers is uninsured",
-            "Liability-only is rational once a car is worth less than full coverage costs to carry"
+            "Liability-only is rational once a car is worth less than full coverage costs to carry",
+            "TDI's eight coverages: liability, collision, comprehensive, UM/UIM, PIP, medical payments, towing and labor, rental reimbursement",
+            "PIP (at least $2,500 per person) pays medical bills and lost income regardless of fault; it's included unless you reject it in writing",
+            "MedPay pays medical and funeral bills but not lost income; towing/labor and rental reimbursement are cheap add-ons",
+            "You pay a deductible on your own collision, comprehensive, and UM/UIM claims, not on claims against the at-fault driver's insurer",
+            "Discounts: driver ed or defensive driving course, good student, telematics, safety features, multi-car, clean record; ask for them",
+            "After 60 days, a policy can be canceled only for nonpayment, fraud, or a suspended/revoked license or registration"
           ],
           "quiz": [
             {
@@ -6807,6 +7249,83 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Collision/comprehensive only pays up to the car's value, so on a cheap car the premium can exceed any payout."
+            },
+            {
+              "q": "Which coverage pays your own medical bills AND part of your lost income after a crash, no matter who caused it?",
+              "options": [
+                "Property damage liability",
+                "Comprehensive",
+                "Rental reimbursement",
+                "Personal injury protection (PIP)"
+              ],
+              "correct": 3,
+              "why": "PIP pays medical bills and part of lost income for you and your passengers regardless of fault. Texas insurers include it (at least $2,500 per person) unless you reject it in writing."
+            },
+            {
+              "q": "How is medical payments coverage (MedPay) different from PIP?",
+              "options": [
+                "MedPay pays medical and funeral bills but does not replace lost income",
+                "MedPay only pays the other driver's bills",
+                "MedPay is required by Texas law and PIP is not",
+                "MedPay only applies if you were not wearing a seat belt"
+              ],
+              "correct": 0,
+              "why": "Both pay medical bills for you and your passengers regardless of fault, but only PIP also pays part of lost income and other nonmedical costs."
+            },
+            {
+              "q": "Your car won't start in a school parking lot and needs a jump-start and a tow. Which coverage pays?",
+              "options": [
+                "Liability",
+                "Towing and labor",
+                "Uninsured motorist",
+                "Collision"
+              ],
+              "correct": 1,
+              "why": "Towing and labor pays to tow a car that can't be driven and for roadside labor such as a jump-start or a tire change."
+            },
+            {
+              "q": "Another driver runs a red light and hits you, and their insurer accepts fault. Do you pay your collision deductible?",
+              "options": [
+                "Yes, always",
+                "Only if the damage is over $1,000",
+                "No — you pay no deductible on a claim the at-fault driver's insurer pays",
+                "Only if you were under 18"
+              ],
+              "correct": 2,
+              "why": "Deductibles apply to claims on your own collision, comprehensive, and UM/UIM coverage. When the at-fault driver's liability insurer pays, you owe no deductible."
+            },
+            {
+              "q": "Which of these is a common way for a teen driver to lower the family's insurance premium?",
+              "options": [
+                "Not telling the insurer that a new driver lives in the house",
+                "Choosing a sports car",
+                "Keeping a B average or better and completing a driver education course",
+                "Driving mostly late at night when roads are empty"
+              ],
+              "correct": 2,
+              "why": "Many insurers give good-student and driver-education discounts. Hiding a new driver can lead to back-billed premiums, denied claims, or nonrenewal."
+            },
+            {
+              "q": "Your family's policy has been in force for a year. Which is a lawful reason for the insurer to cancel it mid-term in Texas?",
+              "options": [
+                "You turned 16",
+                "A hailstorm damaged the car",
+                "The premium wasn't paid",
+                "You asked a question about your coverage"
+              ],
+              "correct": 2,
+              "why": "After the first 60 days, a Texas insurer may cancel only for nonpayment, a fraudulent claim, or a suspended or revoked license or registration. Age is never a lawful reason for nonrenewal."
+            },
+            {
+              "q": "A usage-based (telematics) insurance program rewards you for:",
+              "options": [
+                "Smooth braking, legal speeds, no phone use, and few late-night miles",
+                "Driving as many miles as possible",
+                "Turning off the app during long trips",
+                "Owning more than one phone"
+              ],
+              "correct": 0,
+              "why": "Telematics programs track driving habits through an app or plug-in device and lower the premium for safe, predictable driving."
             }
           ],
           "worked": {
@@ -6928,7 +7447,7 @@ window.APEX_CURRICULUM = {
         },
         {
           "id": "8.3",
-          "title": "Tire pressure, fluids, and the warning lights you can't ignore",
+          "title": "Maintenance, warning lights, and trip planning",
           "minutes": 45,
           "type": "reading",
           "body": [
@@ -6941,7 +7460,20 @@ window.APEX_CURRICULUM = {
             "Beyond oil, learn where the other reservoirs live and roughly what 'normal' looks like: coolant (keeps the engine from overheating — never open a hot one), brake fluid, and windshield washer fluid. You don't need to be a mechanic; you need to recognize when one is low or the color looks wrong, because catching it early is the difference between a $20 top-up and a towed car.",
             "Now the dashboard, where color is the whole language. A SOLID amber light (check engine, ABS, traction) means 'something needs attention soon, drive gently and get it looked at' — it's a problem, not an emergency. You can usually finish your drive and book the shop, but don't ignore it for weeks.",
             "A FLASHING amber check-engine light is a different animal: it means active engine misfiring that can destroy your catalytic converter — an expensive part — in a short drive. Flashing amber means reduce speed, stop driving as soon as it's safe, and get it diagnosed before you drive it again. The flash is the car upgrading 'soon' to 'now.'",
-            "A RED light is the one rule you can never bend: red means stop the car safely as soon as you possibly can. Red oil-pressure, temperature, and brake warnings signal that something is failing RIGHT NOW. A red oil-pressure light with the engine running can mean the engine is losing lubrication, and continuing to drive even 30 seconds can turn a sensor problem into a $4,000 seized engine. Amber asks; red demands."
+            "A RED light is the one rule you can never bend: red means stop the car safely as soon as you possibly can. Red oil-pressure, temperature, and brake warnings signal that something is failing RIGHT NOW. A red oil-pressure light with the engine running can mean the engine is losing lubrication, and continuing to drive even 30 seconds can turn a sensor problem into a $4,000 seized engine. Amber asks; red demands.",
+            "Your owner's manual is the most useful maintenance tool you own, and almost nobody reads it. It explains every warning light on your specific dashboard, lists the right oil type and tire pressure, and contains the maintenance schedule: what to replace or inspect, and at what mileage or time. Most manuals have two schedules, a normal one and a 'severe service' one. Severe service includes a lot of ordinary Texas driving: long stretches over 90°F, stop-and-go city traffic, many short trips, dusty roads, and towing. If that describes how the car is used, follow the severe schedule. If you can't find the paper manual, most automakers post it free on their websites.",
+            "Maintenance comes in two kinds. Scheduled maintenance is planned in advance from the manual: oil and filter changes, tire rotations (often every 5,000 to 7,500 miles so the tires wear evenly), engine and cabin air filters, brake inspections, and fluid changes at set mileages. Unscheduled maintenance is a repair you didn't plan because something wore out or broke: a dead battery, a worn brake pad, a nail in a tire, a leaking hose. Keeping up with the first kind makes the second kind rarer and cheaper. Keep every receipt in a folder or a note on your phone; a complete record helps a mechanic find problems and raises the car's value when you sell it.",
+            "Tires need more than air. Texas law requires at least 2/32 of an inch of tread, and you can check it with a penny: put it in the tread groove with Lincoln's head upside down and facing you. If you can see the top of his head, the tread is at or below 2/32 and the tire must be replaced. Most tires also have small raised wear bars across the grooves; when the tread is flush with them, the tire is worn out. Look for bulges, cuts, or cracks in the sidewall, and for uneven wear, which can mean bad alignment or wrong pressure. And check the spare, which goes flat in the trunk just like any other tire.",
+            "Brakes usually warn you before they fail. A high-pitched squeal when you brake often comes from a small metal tab built into the pad to tell you it's getting thin. Grinding means the pad may be gone and metal is rubbing metal, which ruins rotors fast. Other signs: the car pulls to one side when braking, the pedal feels soft or sinks lower than usual, or the steering wheel or pedal vibrates. Any of these means a brake inspection now, not at the next oil change.",
+            "Heat is hard on cars, and Texas has plenty of it. Batteries often last only three to five years here, and summer heat shortens that. Warning signs are a slow, labored crank when you start the car, dim lights at idle, and white or blue crust on the battery terminals. The sun also bakes wiper blades until they streak; replace them about once or twice a year and keep the washer reservoir full. Walk around the car every week or so to check that the headlights, taillights, brake lights, and turn signals all work. A friend can stand behind the car while you press the brake.",
+            "Use your senses. A sweet, syrupy smell often means leaking coolant. A burning smell can mean oil dripping on a hot engine or brakes that are dragging. Puddles under the car tell a story by color: green, orange, or pink is usually coolant; red is often transmission or power-steering fluid; brown or black is usually engine oil. Clear water dripping near the front passenger side on a hot day is normal; it's condensation from the air conditioner. New noises, vibrations, or smells are the car asking for attention while the fix is still cheap.",
+            "Finally, check for recalls. When a manufacturer or the National Highway Traffic Safety Administration (NHTSA) finds a safety defect, such as faulty airbags or a fuel leak, the manufacturer issues a recall and a dealer must fix the problem free. Enter your 17-character VIN at nhtsa.gov/recalls to see whether your car has an open recall. Do this when you buy any used car and about twice a year after that, because recall notices are mailed to the registered owner and may never reach you.",
+            "Maintenance also matters before any long drive, which brings us to trip planning. Trip planning means deciding, before you leave, where you are going, how you will get there, when you will drive, and what you and the car need for the trip. Its purpose is to reduce risk. A driver with a plan makes fewer last-second lane changes, isn't rushed, isn't surprised by a closed road, and can concentrate on driving instead of navigating. For a short trip across town the plan takes one minute. For a long trip it deserves an evening.",
+            "Start with the route. Look at the whole trip on a map before you leave, and pick a main route and a backup. Check DriveTexas.org, TxDOT's road-conditions site, for construction, maintenance work, closures, and flooding along the way. Work zones mean lane shifts, sudden stops, and lower speed limits, and fines double when workers are present, so plan extra time for them or a route around them. Notice toll roads too: many Texas toll roads have no cash booths and bill the vehicle's owner by mail or through a toll tag. Enter the destination in your navigation before the car moves. Remember that drivers under 18 may not use a phone at all while driving, not even for navigation, so let a passenger navigate or pull over and park to change the route.",
+            "Next, choose when to drive. Avoid rush hour when you can, check the weather forecast, and drive in daylight when you have the choice, especially on unfamiliar roads. If thunderstorms or flooding are forecast, delay the trip; no destination is worth driving into a flooded road. If you are under 18, plan around the midnight-to-5 a.m. curfew. Then add a time cushion. Being late pushes drivers to speed, follow too closely, and take risks; leaving 15 minutes early removes the temptation.",
+            "Plan for fatigue on long trips. Texas is big: Houston to El Paso is about 750 miles, more than a full day of driving. Get a full night's sleep before you leave, and follow the handbook's advice to stop at least every two hours or 100 miles and drive no more than eight hours in a day. Plan where you will stop, such as TxDOT safety rest areas, travel information centers, or towns with gas stations. Know the warning signs of drowsiness: yawning, heavy eyelids, drifting out of the lane, missing an exit, or not remembering the last few miles. If you notice them, pull off somewhere safe. A 15- to 20-minute nap helps; caffeine takes about 30 minutes to work and does not replace sleep. If another licensed driver is with you, take turns, as long as the switch keeps you within your license restrictions.",
+            "Prepare the car the day before. Check the tire pressure cold, including the spare, and look at the tread. Check the oil and coolant, test all the lights, and make sure the wipers and washer fluid work. Fill the tank before you leave the city, and in remote areas such as West Texas, where gas stations can be 50 miles or more apart, refill whenever the tank drops to about a quarter. Pack a basic emergency kit: drinking water, a phone charger, a flashlight, a first aid kit, jumper cables, reflective triangles, a blanket, and some snacks. Make sure the registration and proof of insurance are in the car. Load luggage so it doesn't block your view, put heavy items low, and never carry more weight than the limit printed on the door-jamb sticker.",
+            "Last, share your plan. Tell a parent or friend your route, when you're leaving, and when you expect to arrive, and check in when you stop or arrive. If your plans change or you break down, someone knows where to start looking. A good trip plan makes the drive calmer and safer for everyone in the car."
           ],
           "keyPoints": [
             "Check tire pressure monthly with a gauge while tires are COLD",
@@ -6949,7 +7481,13 @@ window.APEX_CURRICULUM = {
             "Cold drops pressure ~1 PSI per 10°F; TPMS (2008+) only warns when already ~25% low",
             "Check engine oil monthly: level car, engine off, wipe-reinsert-reread the dipstick",
             "Dashboard color: solid amber = caution, flashing amber = stop soon, RED = stop NOW",
-            "A red oil-pressure light + 30 seconds of driving can mean a $4,000 engine"
+            "A red oil-pressure light + 30 seconds of driving can mean a $4,000 engine",
+            "Owner's manual: warning lights, fluids, and the maintenance schedule; Texas heat and city traffic often call for the 'severe service' schedule",
+            "Scheduled maintenance is planned (oil, rotations, filters); unscheduled maintenance is a repair after something wears out or breaks",
+            "Tread must be at least 2/32 inch — penny test: if you see the top of Lincoln's head, replace the tire",
+            "Squealing, grinding, pulling, or a soft pedal = brake inspection now; check open recalls with your VIN at nhtsa.gov/recalls",
+            "Trip planning: route plus backup, DriveTexas.org for work zones and closures, weather, time cushion, navigation set before moving",
+            "Long trips: stop every 2 hours or 100 miles, max 8 hours a day; prep the car, pack an emergency kit, share your route and arrival time"
           ],
           "quiz": [
             {
@@ -7031,6 +7569,94 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Red = stop NOW; continuing even ~30 seconds can seize the engine into a ~$4,000 repair."
+            },
+            {
+              "q": "You put a penny upside down in a tire's tread groove and can see the top of Lincoln's head. What does that tell you?",
+              "options": [
+                "The tire is over-inflated",
+                "The tread is fine for another year",
+                "The tire needs rotating, nothing more",
+                "The tread is at or below 2/32 inch and the tire must be replaced"
+              ],
+              "correct": 3,
+              "why": "Texas requires at least 2/32 inch of tread. Seeing the top of Lincoln's head means the tread is at or below that limit."
+            },
+            {
+              "q": "Which is an example of UNSCHEDULED maintenance?",
+              "options": [
+                "An oil change at the mileage in the owner's manual",
+                "Replacing a battery that died on a cold morning",
+                "A tire rotation every 6,000 miles",
+                "Replacing the cabin air filter on schedule"
+              ],
+              "correct": 1,
+              "why": "Scheduled maintenance is planned from the manual. Unscheduled maintenance is a repair after something wears out or fails, like a dead battery."
+            },
+            {
+              "q": "Your brakes have started to make a grinding noise. What should you do?",
+              "options": [
+                "Get the brakes inspected right away — the pads may be worn down to metal",
+                "Wait for the next scheduled oil change",
+                "Turn up the radio; brake noise is normal",
+                "Brake harder so the noise goes away"
+              ],
+              "correct": 0,
+              "why": "Squealing is an early warning; grinding often means metal on metal. Worn brakes lengthen stopping distance and ruin rotors quickly."
+            },
+            {
+              "q": "Where can you check whether your car has an open safety recall?",
+              "options": [
+                "Only by waiting for a letter in the mail",
+                "On the tire sidewall",
+                "By entering the VIN at nhtsa.gov/recalls",
+                "At the county tax office"
+              ],
+              "correct": 2,
+              "why": "NHTSA's recall lookup shows any open recall for your VIN. Recall repairs are free at a dealer."
+            },
+            {
+              "q": "According to the driver handbook, on a long trip you should stop at least every:",
+              "options": [
+                "30 minutes or 25 miles",
+                "Two hours or 100 miles",
+                "Five hours or 300 miles",
+                "Time you need gas, and no other time"
+              ],
+              "correct": 1,
+              "why": "Stop at least every two hours or 100 miles and drive no more than eight hours a day. Regular breaks fight fatigue and highway hypnosis."
+            },
+            {
+              "q": "Before a road trip, which website shows TxDOT's information on construction, closures, and flooding on Texas highways?",
+              "options": [
+                "TxDMV.gov",
+                "DriveTexas.org",
+                "nhtsa.gov/recalls",
+                "TexasSure"
+              ],
+              "correct": 1,
+              "why": "DriveTexas.org is TxDOT's road-conditions site. Checking it lets you plan around work zones and closures before you leave."
+            },
+            {
+              "q": "You're 17 and driving to a cousin's house in another city. Who should handle navigation changes during the drive?",
+              "options": [
+                "You, using voice commands",
+                "You, but only at red lights",
+                "A passenger, or you after pulling over and parking",
+                "Nobody — just guess the way"
+              ],
+              "correct": 2,
+              "why": "Drivers under 18 may not use a wireless device while driving, hands-free included. Set navigation before you move; after that a passenger navigates or you park first."
+            },
+            {
+              "q": "On a drive across West Texas, when should you refill the gas tank?",
+              "options": [
+                "When the low-fuel light comes on",
+                "Only when it's completely empty",
+                "Whenever it drops to about a quarter tank, since stations can be far apart",
+                "Once a day, no matter the level"
+              ],
+              "correct": 2,
+              "why": "Gas stations can be 50 miles or more apart in remote areas. Refilling at about a quarter tank keeps you from running out between towns."
             }
           ],
           "worked": {
@@ -7936,12 +8562,110 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Steer toward an open shoulder or uphill grade where you can bleed off the remaining speed safely, hazards on."
+            },
+            {
+              "q": "Your car's rear end starts sliding to the right on a wet curve. What should you do?",
+              "options": [
+                "Slam the brakes to stop the slide",
+                "Ease off the gas, look where you want to go, and steer smoothly in that direction",
+                "Turn the wheel hard to the left and hold it there",
+                "Accelerate hard to pull the car straight"
+              ],
+              "correct": 1,
+              "why": "In a rear-wheel skid, ease off the pedals, keep your eyes on your intended path, and steer there with small, smooth corrections. Overcorrecting starts a fishtail the other way."
+            },
+            {
+              "q": "You must stop hard in a car with anti-lock brakes (ABS). The pedal pulses and grinds under your foot. What do you do?",
+              "options": [
+                "Pump the pedal quickly",
+                "Lift off the pedal — the brakes are failing",
+                "Shift into park",
+                "Keep firm, steady pressure on the pedal and steer around the hazard"
+              ],
+              "correct": 3,
+              "why": "With ABS, press firmly and hold. The pulsing is the system working, and it lets you steer while braking. Pumping is for brakes without ABS or for a pedal that has lost pressure."
+            },
+            {
+              "q": "Your right wheels drop off the pavement onto a soft shoulder at 50 mph. What's the safest recovery?",
+              "options": [
+                "Grip the wheel, ease off the gas, slow down while straddling the edge, then steer back gently when it's clear",
+                "Jerk the wheel left immediately to get back on the road",
+                "Brake as hard as you can",
+                "Speed up so the car climbs back onto the pavement"
+              ],
+              "correct": 0,
+              "why": "Jerking the wheel at speed can send the car across the road or into a rollover. Slow down first, check traffic, then steer back with a small, smooth turn."
+            },
+            {
+              "q": "A front tire blows out on the highway. What's the right first response?",
+              "options": [
+                "Brake hard right away",
+                "Steer sharply toward the shoulder",
+                "Hold the wheel firmly, keep the car straight, and ease off the gas",
+                "Turn off the engine"
+              ],
+              "correct": 2,
+              "why": "A blowout pulls the car toward the flat tire. Hold the wheel firmly, steer straight, let the car slow, then brake gently and pull off once it's under control."
+            },
+            {
+              "q": "Your accelerator sticks and the car keeps speeding up. What should you do first?",
+              "options": [
+                "Reach down and pull the pedal up with your hand",
+                "Shift to neutral, brake firmly, and steer to a safe place",
+                "Turn the key to lock the steering",
+                "Pump the gas pedal"
+              ],
+              "correct": 1,
+              "why": "Neutral disconnects engine power from the wheels, and the brakes can then stop the car. Turn off the engine only once you're stopped, so you don't lose power steering and brake assist."
+            },
+            {
+              "q": "The hood suddenly flies up and blocks your view at highway speed. What do you do?",
+              "options": [
+                "Stop in your lane immediately",
+                "Keep going until the next exit",
+                "Look through the gap under the hood or out the side window, slow down, turn on the hazards, and pull off",
+                "Get out and close it while the car is rolling"
+              ],
+              "correct": 2,
+              "why": "Most hoods leave a gap at the bottom or a view out the side window. Use it to keep your lane while you slow down and get off the road."
+            },
+            {
+              "q": "You see smoke coming from under the hood. After pulling over and turning off the engine, what's next?",
+              "options": [
+                "Open the hood to see what's burning",
+                "Get everyone out and at least 100 feet away, then call 911",
+                "Stay in the car with the windows up",
+                "Drive to the nearest gas station"
+              ],
+              "correct": 1,
+              "why": "Opening the hood feeds a fire with air. Get everyone out, move well away from the car and traffic, and let firefighters handle it."
+            },
+            {
+              "q": "Your car breaks down and you can't get it off a busy freeway lane. What's safest?",
+              "options": [
+                "Stand behind the car to warn traffic",
+                "Stay inside with your seat belt off",
+                "Try to push the car by yourself",
+                "Turn on the hazards, get everyone out on the side away from traffic, and move well away from the car before calling for help"
+              ],
+              "correct": 3,
+              "why": "A car stuck in a live lane can be hit. Get everyone out on the side away from traffic and move well away. Standing beside or behind a disabled car is one of the most dangerous places to be."
             }
           ],
           "body": [
             "Mechanical failures feel like the scariest thing that can happen behind the wheel, but the survivable ones share a pattern: panic kills more people than the failure itself does. A skid or a dead brake pedal is a problem with a procedure, and the driver who has rehearsed the procedure in their head buys themselves the two or three seconds that make the difference. This chapter is about loading those procedures now, before you ever need them.",
             "Total brake failure — the pedal sinking to the floor with no resistance — is rare in a maintained car, because modern vehicles use a split (dual) hydraulic system specifically so that one leak still leaves you some braking. But rare is not never, and when it happens at speed your instinct will scream 'stomp harder,' which does nothing. The trained response is a sequence, and the order matters as much as the steps: you're trying to shed speed using everything EXCEPT the failed hydraulic brakes.",
-            "Here's the sequence to burn in: pump the pedal first, because in many failures pressure partially returns after a few quick pumps. If that fails, downshift to let the engine drag your speed down — in an automatic that means easing the selector toward lower gears (D to 2 to 1), in a manual you step down through the gears. THEN, only once you've scrubbed speed, apply the parking brake gradually — a smooth steady pull, never a yank, because slamming it locks the rear wheels and spins you. All the while, keep steering toward an open shoulder or an uphill escape, hazards on. The one thing you must NOT do is switch off the engine: that kills your power steering and any remaining brake assist, turning a bad situation into an unsteerable one. Read the scenario below and pick the sequence you'd run."
+            "Here's the sequence to burn in: pump the pedal first, because in many failures pressure partially returns after a few quick pumps. If that fails, downshift to let the engine drag your speed down — in an automatic that means easing the selector toward lower gears (D to 2 to 1), in a manual you step down through the gears. THEN, only once you've scrubbed speed, apply the parking brake gradually — a smooth steady pull, never a yank, because slamming it locks the rear wheels and spins you. All the while, keep steering toward an open shoulder or an uphill escape, hazards on. The one thing you must NOT do is switch off the engine: that kills your power steering and any remaining brake assist, turning a bad situation into an unsteerable one.",
+            "Skids are the other emergency in this chapter's title. A skid happens when the tires lose their grip, usually because the driver asked for too much on a slippery surface: too much speed for the curve, too much braking, too much steering, or too much gas. Every car's weight shifts as you drive. Braking pitches weight forward, accelerating pitches it back, and turning rolls it to the outside, while yaw is the car rotating around its center, which is what a spin is. Sudden, jerky inputs throw the weight around and make a skid more likely, which is why smooth steering, braking, and acceleration matter most on wet or icy roads.",
+            "In a rear-wheel skid, the back of the car slides sideways, sometimes called fishtailing or oversteer. Ease off the gas and the brake, look where you want the car to go, and steer smoothly in that direction. As the car straightens, the back may swing the other way; be ready to steer back with smaller and smaller corrections. The most common mistake is overcorrecting, a big jerk of the wheel that sends the car into a spin the other way. In a front-wheel skid, or understeer, the car keeps plowing straight even though the wheels are turned. Ease off the gas, don't add more steering, and wait a moment for the front tires to grip again; then steer gently where you want to go.",
+            "Braking hard is different with and without anti-lock brakes (ABS), and the owner's manual tells you which your car has. With ABS, press the pedal firmly and keep pressing. You will feel pulsing and may hear a grinding noise; that is the system rapidly releasing and reapplying the brakes so the wheels don't lock, which lets you steer around a hazard while you brake. Don't pump ABS brakes. Without ABS, use threshold braking: press firmly to just short of the point where the wheels lock. If they lock and the car starts to slide, ease off just enough for the wheels to roll, then squeeze again. Electronic stability control (ESC) and traction control help by braking individual wheels and cutting engine power, but no system can create grip that isn't there. Slow down before the curve or the wet patch.",
+            "Running off the pavement is a common cause of single-vehicle crashes, and the instinct to jerk the wheel back is what turns it deadly. If your right wheels drop onto the shoulder, grip the wheel firmly, ease off the gas, and brake gently if needed. Keep the car straddling the pavement edge while you slow down. When your speed is low and traffic is clear, turn the wheel back about a quarter turn to climb onto the pavement, then straighten as soon as the front tires are back on the road.",
+            "A tire blowout sounds like a bang and then the car pulls hard toward the side of the flat tire. Hold the wheel firmly with both hands, keep the car pointed straight, and ease off the gas gradually. Don't brake hard, because braking while the car is pulling can spin it. Let the car slow down, then brake gently and steer onto the shoulder once it's under control. Change the tire only if you are well away from traffic; otherwise call for help.",
+            "A stuck accelerator is frightening because the car keeps speeding up. First check whether a floor mat is jamming the pedal; if you can hook it free with your toe quickly, do so. Otherwise, shift to neutral, which disconnects the engine from the wheels, then brake firmly and steer to a safe place. The engine may race loudly; that's fine. Once you are stopped, turn off the engine. In a car with a push-button start, you usually have to hold the button for about three seconds or press it several times while moving, so learn your car's method from the manual before you need it.",
+            "If the engine dies while you are driving, the car doesn't stop working all at once, but the steering and brakes lose their power assist and become much heavier. Shift to neutral and try to restart the engine. If it won't start, steer firmly toward the shoulder, pushing harder on the wheel and the brake pedal than usual, and use the car's momentum to get off the road. If the steering itself fails, turn on the hazard lights, ease off the gas, and brake gently and gradually to a stop. Running out of gas works like an engine failure, except it is preventable: watch the gauge, and if the engine starts to sputter, signal and get to the shoulder while you still have speed.",
+            "Losing your forward view is its own emergency. If the hood flies up, look through the gap under it or out the driver's side window, slow down, turn on the hazard lights, and pull off the road. If your wipers fail in heavy rain, slow down, use the hazards, and get off the road as soon as you can do it safely. If your headlights go out at night, try the headlight switch, the high beams, and the parking lights, turn on the hazards, and pull off. After driving through deep water, test your brakes gently; wet brakes can be weak until you dry them by pressing the pedal lightly for a short distance.",
+            "Fire is rare, but you should know the steps. If you see smoke or flames or smell burning plastic or fuel, signal, pull off the road, and turn off the engine. Get everyone out and move at least 100 feet away from the car, away from traffic, and call 911. Don't open the hood, because the rush of air can feed the fire, and never go back for belongings.",
+            "Whatever the malfunction, the goal is the same: get the car off the road safely. Turn on your hazard lights, signal, check the mirrors, and use the car's momentum to steer as far onto the right shoulder as you can, past the white line and ideally onto a wide, flat spot or an exit ramp. At night, turn on the interior lights. Raise the hood or tie a white cloth to the door handle to show you need help, and set out reflective triangles if it's safe to walk there. If the car is well off the road, it's usually safest to stay inside with your seat belt on while you call for help. If the car is stuck in a travel lane or you smell fuel, get everyone out on the side away from traffic and move well away. Never stand between a disabled car and moving traffic. Read the scenario below and pick the brake-failure sequence you'd run."
           ]
         },
         {
@@ -7960,7 +8684,14 @@ window.APEX_CURRICULUM = {
             "There's a behavioral rule that isn't in the statute but matters just as much: at the scene, stick to facts and do NOT admit fault. 'I'm so sorry, I totally didn't see you' feels human, but it's an admission that insurers and lawyers will use, and you genuinely may not know who's at fault in the chaos of the moment. Exchange information, describe what happened factually to the police, photograph everything, and let the investigation and the insurers assign blame.",
             "Documentation is your friend, so build the habit before you need it. Photograph all vehicles, the positions before anything is moved if it's safe, the damage, the license plates, the road and signs, and any visible injuries. Get names and numbers of witnesses. Note the time, location, and weather. The driver with twenty time-stamped photos and a witness contact is in a vastly stronger position than the one relying on memory of a thirty-second adrenaline blur.",
             "A note on impairment and crashes, because the two intersect badly: if a crash involves any suspicion of drugs or alcohol, leaving the scene to 'sober up' or avoid a test compounds the charges enormously. The smart, lawful move — always — is to stop, call it in, cooperate with the basic exchange of information, and not flee. There is no version of running that improves your legal position; there are only versions that make it catastrophically worse.",
-            "Boil Chapter 550 down to a sentence you can recite under stress: stop, check for injuries and call 911, exchange information, document everything, stay calm, and never admit fault or drive away. Those duties cost you a few minutes and possibly an awkward conversation. Skipping them — especially the duty to stop — can cost you years of your life. In the worst sixty seconds you'll ever spend in a car, the law has already written your to-do list; your only job is to follow it."
+            "Boil Chapter 550 down to a sentence you can recite under stress: stop, check for injuries and call 911, exchange information, document everything, stay calm, and never admit fault or drive away. Those duties cost you a few minutes and possibly an awkward conversation. Skipping them — especially the duty to stop — can cost you years of your life. In the worst sixty seconds you'll ever spend in a car, the law has already written your to-do list; your only job is to follow it.",
+            "The best crash is the one that never happens, and the second best is the one you made less severe. In the last two or three seconds before a collision, a trained driver still has choices. At higher speeds, steering around an obstacle often takes less distance than stopping for it, so brake firmly and look for an open path at the same time; with anti-lock brakes you can steer while braking hard. If a crash can't be avoided, choose the least harmful target: a glancing blow is better than a head-on hit, and something that gives, like bushes or a fence, is better than something that doesn't, like a tree, a pole, or a bridge pillar.",
+            "Each direction of threat has its own response. If a car drifts into your lane head-on, slow down, sound the horn, and steer right, toward the shoulder or even off the road; never swerve left into the oncoming lane, because the other driver may correct back into it at the same moment. If a car is closing fast from behind, flash your brake lights with a few taps, and if you have room, move forward or to the side. If a rear-end hit is coming anyway, hold the brake firmly so you aren't pushed into an intersection, and press your head back against the head restraint, which should be adjusted so its top is about level with the top of your head. If a car is about to strike your side, brake or speed up so the impact lands behind or ahead of the passenger compartment, and use the horn.",
+            "Your seat belt and airbags only work if you set yourself up for them. Wear the lap belt low across your hips and the shoulder belt across your chest, never under your arm. Sit at least 10 inches from the steering-wheel airbag and hold the wheel at about the 9 and 3 o'clock positions so a deploying airbag doesn't throw your hands into your face. Children under 13 ride in the back seat. These habits take a few seconds before you drive and decide how badly you're hurt if everything else fails.",
+            "Many of the deadliest crashes involve only one vehicle: a car that leaves the road, hits a tree or a pole, or rolls over. The same few causes show up again and again: speed too high for the curve or conditions, drowsiness, alcohol or drugs, distraction, and an unbelted driver. The prevention list is just as short. Slow down before curves and in bad weather, don't drive tired, never drive impaired or ride with an impaired driver, keep the phone out of reach, buckle up, and if your wheels leave the pavement, slow down before you steer back.",
+            "After the crash comes the insurance claim, and it goes faster when you know the steps. The Texas Department of Insurance (TDI) lists them. At the scene, get the other driver's name, address, phone number, plate number, insurance company, and policy number, and give yours. Get contact information from witnesses. Call the police if anyone is hurt, if the other driver leaves, or if they won't share insurance information. Write down the time, date, location, weather, and road conditions, and take photos. Then report the crash to your insurance company as soon as possible, even if it wasn't your fault; most policies require prompt notice. Send the company the police report number and the officer's name and badge number, and, if you were hurt, your medical reports and bills.",
+            "There are two ways to be paid. A first-party claim is one you file with your own insurer under your own coverage, such as collision, PIP, or UM/UIM; you pay your deductible, and your company may later try to recover it from the at-fault driver's insurer. A third-party claim is one you file against the at-fault driver's liability insurance; you pay no deductible, but that company decides whether its driver was at fault, which can take longer. Either way, an adjuster will look at the damage and estimate the repair. You choose where the car is repaired; Texas law does not let an insurer require you to use a particular shop. If the repair would cost more than the car is worth, the insurer may declare it a total loss and pay its actual cash value, minus any deductible.",
+            "Texas also sets deadlines for your own insurance company. It must acknowledge your claim within 15 days after you report it, accept or reject it within 15 business days after it has all the information it needs (or explain why it needs up to 45 days), and pay within five business days after agreeing to pay. These deadlines don't apply to a claim against another driver's insurer, though that company must still act in good faith. Keep a log of every call, the name of each person you speak to, and copies of every document. If a company treats you unfairly, you can file a complaint with TDI at tdi.texas.gov."
           ],
           "keyPoints": [
             "Chapter 550 duties: STOP, render reasonable aid, exchange information — in that order",
@@ -7968,7 +8699,13 @@ window.APEX_CURRICULUM = {
             "Exchange name, address, plate, license, and insurance; leave a note for an unattended/parked car",
             "Leaving the scene (§550.021): serious bodily injury = 3rd-degree felony (2–10 yrs); death = 2nd-degree felony (2–20 yrs); other injury = up to 5 yrs prison or 1 yr jail and $5,000",
             "Injury, death, or a car that can't be driven safely: call police immediately (§550.026); the officer files the CR-3 — drivers no longer file a CR-2 (SB 312, 2017)",
-            "Stick to facts — never admit fault at the scene; photograph and document everything"
+            "Stick to facts — never admit fault at the scene; photograph and document everything",
+            "Reduce an unavoidable crash: brake and steer, take a glancing blow over a head-on hit, hit something soft over something rigid",
+            "Head-on threat: slow, horn, steer RIGHT; rear threat: flash brake lights, hold the brake, head against the restraint",
+            "Sit 10+ inches from the airbag, hands at 9 and 3, belt low on the hips — set up before every drive",
+            "Claim steps (TDI): exchange info, witnesses, photos, report to your insurer promptly, send the police report and medical bills",
+            "First-party claim = your own coverage (you pay the deductible); third-party = the at-fault driver's liability (no deductible); you choose the repair shop",
+            "Your insurer must acknowledge a claim within 15 days, decide within 15 business days of getting all information, and pay within 5 business days"
           ],
           "quiz": [
             {
@@ -8036,6 +8773,72 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "An on-scene admission can be used against you and you may not even know who's at fault. Exchange info, state facts, and let the investigation assign blame."
+            },
+            {
+              "q": "An oncoming car drifts into your lane on a two-lane road. Which way should you steer?",
+              "options": [
+                "Left, into the oncoming lane",
+                "Right, toward the shoulder, while slowing and sounding the horn",
+                "Straight ahead without slowing",
+                "Whichever way the other car is going"
+              ],
+              "correct": 1,
+              "why": "Steer right, toward the shoulder or off the road. Swerving left is dangerous because the other driver may correct back into their own lane at the same moment."
+            },
+            {
+              "q": "A crash is unavoidable. Which is the least harmful thing to hit?",
+              "options": [
+                "A bridge pillar",
+                "An oncoming car, head-on",
+                "A row of bushes or a fence, at a glancing angle",
+                "A utility pole"
+              ],
+              "correct": 2,
+              "why": "Something that gives absorbs energy over a longer time, and a glancing blow transfers less force than a head-on hit."
+            },
+            {
+              "q": "You're stopped at a light and see in your mirror that a car behind you isn't slowing. What helps most?",
+              "options": [
+                "Release the brake so the car rolls forward",
+                "Turn around to look at the driver",
+                "Turn off your headlights",
+                "Tap your brake lights, then hold the brake firmly with your head against the head restraint"
+              ],
+              "correct": 3,
+              "why": "Flashing brake lights may get the other driver's attention. Holding the brake keeps you from being pushed into the intersection, and the head restraint limits whiplash."
+            },
+            {
+              "q": "How far should you sit from the steering-wheel airbag?",
+              "options": [
+                "At least 10 inches",
+                "About 2 inches",
+                "As close as you can",
+                "Distance doesn't matter"
+              ],
+              "correct": 0,
+              "why": "An airbag inflates with great force. Sitting at least 10 inches away, with hands at about 9 and 3, keeps it from injuring you."
+            },
+            {
+              "q": "The other driver was at fault, and you file a claim with THEIR liability insurer. What is this called, and do you pay a deductible?",
+              "options": [
+                "A first-party claim; yes, you pay your deductible",
+                "A third-party claim; no deductible",
+                "A PIP claim; double the deductible",
+                "A CR-2 claim; no deductible"
+              ],
+              "correct": 1,
+              "why": "A claim against another driver's liability insurance is a third-party claim, and you pay no deductible. A claim on your own coverage is first-party, and your deductible applies."
+            },
+            {
+              "q": "After reporting a claim to your own insurer, within how many days must the company acknowledge it under Texas rules?",
+              "options": [
+                "24 hours",
+                "60 days",
+                "15 days",
+                "There is no deadline"
+              ],
+              "correct": 2,
+              "why": "Texas requires your insurer to acknowledge a claim within 15 days, decide within 15 business days after it has all needed information, and pay within 5 business days after agreeing to pay."
             }
           ],
           "worked": {
@@ -8156,7 +8959,7 @@ window.APEX_CURRICULUM = {
         },
         {
           "id": "10.4",
-          "title": "Final exam",
+          "title": "Module 10 checkpoint",
           "minutes": 60,
           "type": "checkpoint",
           "exam": [
@@ -9229,8 +10032,518 @@ window.APEX_CURRICULUM = {
               ],
               "correct": 1,
               "why": "Letting the officer know early prevents a misunderstanding, like a passenger not responding to a spoken command, from looking like refusal."
+            },
+            {
+              "q": "A driver who has a qualifying condition wants an officer to know about it BEFORE walking up to the car. Which step does that?",
+              "options": [
+                "Putting a sticker on the rear window",
+                "Telling the insurance company",
+                "Filing the TxDMV form so the disclosure is attached to the vehicle registration and shows up in TLETS when the plate is run",
+                "Carrying the DL-101 form in the glove box"
+              ],
+              "correct": 2,
+              "why": "The registration disclosure (VTR-216 or VTR-215) appears on the officer's computer when the plate is run, before the approach. The license indicator is seen only when the license is handed over."
+            },
+            {
+              "q": "You have autism and keep a card in your sun visor that explains how you communicate. When an officer reaches your window, what is the safest way to use it?",
+              "options": [
+                "Tell the officer where the card is and ask before reaching for it",
+                "Grab it quickly before the officer arrives",
+                "Hold it against the window and stay silent",
+                "Leave it in the visor; the card is only for passengers"
+              ],
+              "correct": 0,
+              "why": "Any sudden reach can alarm an officer. Saying where the card is, or pointing, and waiting for an okay keeps the stop calm."
+            },
+            {
+              "q": "Which statement about the Texas Driving with Disability Program is accurate?",
+              "options": [
+                "Joining it limits where and when you may drive",
+                "It gives officers information so they can adjust how they communicate, and it puts no restrictions on your driving",
+                "It is available only to drivers who are deaf",
+                "Officers must end the stop without a ticket if they see the indicator"
+              ],
+              "correct": 1,
+              "why": "The program is about communication, not restriction. Officers still enforce the law, but they can slow down, write things down, and allow extra time to respond."
             }
-          ]
+          ],
+          "worked": {
+            "setup": "Jordan, 17, is deaf. Jordan's mother has already had the 'Deaf/Hard of Hearing' indicator added to Jordan's provisional license. One night a patrol car's lights come on behind Jordan on a two-lane road.",
+            "walkthrough": "Jordan signals, pulls onto the shoulder, puts the car in park, turns on the dome light, and places both hands on the wheel. Jordan cannot hear the officer's commands, so when the officer reaches the window Jordan points to an ear and shakes their head, then points to the visor where a printed card says 'I am deaf. Please write or gesture. My license is in my wallet in my right pocket.' The officer nods, and Jordan reaches for the wallet slowly. The indicator on the front of the license confirms what Jordan showed. The officer writes on a notepad that a taillight is out, writes a warning, and gestures that Jordan may go. What made it work: Jordan stayed calm, kept hands visible, explained early, and moved only after the officer understood. A family can go one step further and file form VTR-216 or VTR-215 with TxDMV, so the next officer sees the alert before leaving the patrol car."
+          },
+          "miniScenario": {
+            "prompt": "You're driving your cousin, who has a severe stutter and PTSD, home from practice. You get pulled over for rolling a stop sign, and your cousin starts breathing fast as the flashlight hits the window. What do you do?",
+            "options": [
+              "Tell your cousin to answer for both of you so you can find your license.",
+              "Keep your hands on the wheel, tell the officer calmly that your passenger has a condition that makes speaking hard and that loud noises and lights can startle them, then follow the officer's directions.",
+              "Get out of the car to explain to the officer away from your cousin."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "This puts pressure on the person least able to communicate right now, and searching for papers before you're asked can alarm the officer."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. A short, calm explanation gives the officer what they need to adjust: speak slowly, lower the light, and give your cousin time. You stay in control of the driver's part of the stop."
+              },
+              "2": {
+                "good": false,
+                "body": "Getting out without being told to can look like a threat. Stay in the car with your hands visible and explain from your seat."
+              }
+            }
+          }
+        },
+        {
+          "id": "12.4",
+          "title": "Your license and your insurance — documents, discounts, and staying insurable",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "Finishing this course gets you close to a provisional license, but the license is only half of being legal on the road. The other half is staying licensed and staying insurable, and both depend on what you do after the DPS office hands you the card. Texas expects every new driver to understand that the highway transportation system is a privilege that comes with risk, obligations, and consequences. This chapter pulls together the documents you need for the license, how car insurance works for a new driver, how to earn the discounts that lower the price, how to file a claim, and what can cause an insurer to refuse or drop you.",
+            "Getting the provisional license takes paperwork, so gather it before your appointment. Plan to bring proof of identity, Social Security number, Texas residency, and U.S. citizenship or lawful presence if DPS doesn't already have them on file; the license part of your DEE-964 driver education certificate; a current Verification of Enrollment and Attendance (VOE) from your school, or a diploma or GED; your Impact Texas Teen Drivers certificate, dated within 90 days of your driving test; your learner license; and proof that the car you will test in is registered and insured. Because you are under 18, a parent or guardian signs your application. Check the DPS website before you go, because appointment rules and document lists change, and one missing paper means a second trip.",
+            "Most teens are insured by being added as a driver on a parent's or guardian's policy. Call the insurer when you get your learner license and ask how it handles learners; companies differ, and some add learners at no extra charge until they are licensed. When you get your provisional license, the insurer must be told, and the premium will rise, because young drivers have the highest crash rates and insurance prices follow risk. Never drive a car that isn't insured, and never assume that a friend's policy covers you. Leaving a licensed teen off the policy to save money is a misrepresentation that can lead to a denied claim.",
+            "A Texas auto policy is built from up to eight kinds of coverage. Liability, for bodily injury and property damage, pays for harm you cause other people and is the only coverage the law requires, at 30/60/25. Personal injury protection (PIP) pays medical bills and part of lost income for you and your passengers no matter who caused the crash. Medical payments coverage (MedPay) is similar but pays only medical and funeral costs. Uninsured/underinsured motorist coverage (UM/UIM) protects you when the at-fault driver can't pay. Collision repairs your own car after a crash. Comprehensive covers theft, hail, flood, fire, vandalism, and hitting an animal. Towing and labor pays to tow the car or fix it at the roadside, such as a jump-start or a tire change. Rental reimbursement pays for a rental car while yours is being repaired after a covered claim.",
+            "Insurers set your premium from risk factors. The biggest for you are age and experience, but they also look at your driving record (tickets and at-fault crashes), the car itself (powerful, expensive, or often-stolen cars cost more to insure), where the car is parked at night, how many miles it is driven, and the coverages and deductibles chosen. A deductible is the amount you pay out of pocket before collision or comprehensive coverage pays the rest. A higher deductible lowers the premium, but you must be able to pay it the day you need a repair.",
+            "You can bring the price down, and Texas driver education is one of the tools. Common discounts include a good-student discount, often for a B average, a 3.0 grade point average, or ranking in the top 20 percent of your class; a driver education discount for completing a course like this one; a discount for a TDLR-approved driving safety (defensive driving) course; a student-away-at-school discount when you attend school far from home without a car; multi-car and multi-policy discounts; discounts for safety and anti-theft equipment; and usage-based or telematics programs that track speed, hard braking, late-night driving, and phone handling through an app or a plug-in device. Not every insurer offers every discount, and amounts vary.",
+            "The procedure for a discount is simple, and most families skip it. Ask the agent, by phone or through the insurer's app, which discounts apply to a new teen driver. Send the documents they ask for: usually a copy of your driver education certificate, a recent report card or a letter from the school for the good-student discount, and the completion certificate for any driving safety course. Then check the next bill to confirm that each discount appears, and ask again at every renewal, because a good-student discount often has to be renewed with a new report card.",
+            "The most valuable discount is not on any list: a clean record. A single speeding ticket can raise a family's premium for several years, and an at-fault crash can raise it more. A conviction for driving while intoxicated can make it hard to buy standard insurance at all, and the state may require an SR-22 filing to prove that you carry coverage. Every safe habit in this course — sober, belted, phone away, within the speed limit — is also the cheapest insurance strategy there is.",
+            "If you are in a crash, a claim starts at the scene. Make sure everyone is safe, call 911 if anyone is hurt, and move to a safe place if the cars can be driven. Exchange names, driver license numbers, insurance information, and plate numbers with the other driver. Take photos of both vehicles, the scene, and any injuries, get the names and phone numbers of witnesses, and write down the police report number. Don't argue about fault. Then report the crash to your insurer promptly, because most policies require prompt notice. The insurer opens a claim and assigns an adjuster, who inspects the damage, decides what the policy covers, and pays the repair shop or you, minus any deductible. If another driver hit you, you can file with that driver's insurer or with your own if you carry the coverage.",
+            "Insurers can refuse to sell a policy or decline to renew one, and losing coverage can take you off the road. Common reasons are a poor driving record, a suspended or revoked license, a DWI conviction, several at-fault crashes or claims in a short time, unpaid premiums, and false information on an application, such as not listing a teen who lives in the home and drives. In Texas, once a policy has been in effect for 60 days, an insurer generally may cancel it before the term ends only for specific reasons, such as nonpayment, fraud, or the suspension or revocation of a driver's license. A driver who loses coverage may have to buy from a high-risk insurer at a much higher price, and driving uninsured brings the fines and suspensions you learned in Module 1."
+          ],
+          "keyPoints": [
+            "For the provisional license: ID documents, DEE-964 license part, VOE or diploma, ITTD certificate (within 90 days), learner license, and an insured, registered car",
+            "Tell the insurer when you get a learner license and again when you are licensed; never leave a licensed teen off the policy",
+            "Eight coverages: liability, PIP, MedPay, UM/UIM, collision, comprehensive, towing and labor, rental reimbursement",
+            "Rates depend on age, record, the car, location, miles, coverages, and deductibles",
+            "Ask for discounts: good student, driver education, driving safety course, away at school, multi-car, safety equipment, telematics",
+            "Send the documents (certificate, report card) and check the bill for each discount",
+            "A clean record is the biggest long-term discount",
+            "After a crash: safety first, exchange information, photos, police report number, then notify the insurer promptly",
+            "Coverage can be refused or dropped for a bad record, suspension, DWI, unpaid premiums, or false information"
+          ],
+          "quiz": [
+            {
+              "q": "Which is the only kind of auto insurance coverage Texas law requires every driver to carry?",
+              "options": [
+                "Collision",
+                "Comprehensive",
+                "Rental reimbursement",
+                "Liability, at least 30/60/25"
+              ],
+              "correct": 3,
+              "why": "Liability is the required financial responsibility coverage. The other coverages are optional, though PIP and UM/UIM must be offered and can only be rejected in writing."
+            },
+            {
+              "q": "Hail smashes the windshield of your parked car. Which coverage pays for it?",
+              "options": [
+                "Comprehensive",
+                "Liability",
+                "Collision",
+                "Towing and labor"
+              ],
+              "correct": 0,
+              "why": "Comprehensive covers non-crash damage such as hail, theft, flood, fire, vandalism, and hitting an animal."
+            },
+            {
+              "q": "Your battery dies in a parking lot and the policy sends a truck to jump-start it. Which coverage is that?",
+              "options": [
+                "Medical payments",
+                "Towing and labor",
+                "Uninsured motorist",
+                "Rental reimbursement"
+              ],
+              "correct": 1,
+              "why": "Towing and labor pays for a tow or for roadside work such as a jump-start, lockout help, or a tire change."
+            },
+            {
+              "q": "What is the difference between PIP and MedPay?",
+              "options": [
+                "PIP covers only the other driver; MedPay covers only you",
+                "There is no difference; they are two names for liability",
+                "Both pay medical bills regardless of fault, but PIP can also pay part of lost income while MedPay pays only medical and funeral costs",
+                "MedPay is required by law and PIP is not"
+              ],
+              "correct": 2,
+              "why": "PIP is broader: it adds lost income and some other costs. MedPay is limited to medical and funeral expenses. Both pay no matter who caused the crash."
+            },
+            {
+              "q": "You have a B average and just finished driver education. What is the correct way to get the discounts?",
+              "options": [
+                "Ask the insurer which discounts apply, send a copy of your driver education certificate and report card, and check the next bill",
+                "Wait; the discounts are applied automatically by DPS",
+                "Mail your report card to TDLR",
+                "Discounts are only for drivers over 25"
+              ],
+              "correct": 0,
+              "why": "Insurers don't learn about your grades or course on their own. You ask, send the proof, and confirm the discount shows up. Ask again at each renewal."
+            },
+            {
+              "q": "Raising your collision deductible from $500 to $1,000 will usually:",
+              "options": [
+                "Raise your premium and lower what you pay after a crash",
+                "Make collision coverage illegal",
+                "Lower your premium but mean you pay more out of pocket after a crash",
+                "Have no effect"
+              ],
+              "correct": 2,
+              "why": "A higher deductible shifts more of a repair's cost to you, so the insurer charges less. Pick a deductible you could actually pay tomorrow."
+            },
+            {
+              "q": "A family leaves their newly licensed 16-year-old off the policy to keep the premium down. What is the risk?",
+              "options": [
+                "None; teens are covered automatically",
+                "It's a misrepresentation that can lead the insurer to deny a claim or cancel the policy",
+                "Only a small late fee",
+                "DPS will suspend the parent's license"
+              ],
+              "correct": 1,
+              "why": "Insurers rate a policy on who drives the cars. Hiding a household driver is false information, which is a reason to deny claims or cancel coverage."
+            },
+            {
+              "q": "Right after a minor crash where no one is hurt, which step comes FIRST?",
+              "options": [
+                "Call your insurer before checking on anyone",
+                "Argue about fault while it's fresh",
+                "Drive home and report it later",
+                "Make sure everyone is safe and move out of traffic if the cars can be driven, then exchange information and document the scene"
+              ],
+              "correct": 3,
+              "why": "Safety first, then information and photos, then prompt notice to the insurer. Arguing about fault helps no one; the adjusters and police reports sort that out."
+            },
+            {
+              "q": "Which of these is a common reason an insurer refuses to renew a driver's policy?",
+              "options": [
+                "Several at-fault crashes and a DWI conviction",
+                "Driving a car with good safety ratings",
+                "Completing a driving safety course",
+                "Paying the premium early"
+              ],
+              "correct": 0,
+              "why": "A poor driving record, DWI, suspension, unpaid premiums, and false applications are the usual reasons for refusal or nonrenewal."
+            },
+            {
+              "q": "Which document do you need from Impact Texas Teen Drivers to take your driving test?",
+              "options": [
+                "No document; ITTD is optional",
+                "A certificate dated no more than 90 days before your driving test",
+                "A certificate from any time in the past year",
+                "A letter from your insurer"
+              ],
+              "correct": 1,
+              "why": "The ITTD certificate must be dated within 90 days of the driving test. If you don't pass within that window, you must complete ITTD again."
+            }
+          ],
+          "worked": {
+            "setup": "Ava just got her provisional license. Her dad's insurer says adding her will raise the family premium by about $140 a month. The family drives a 12-year-old sedan worth about $4,000 and a newer SUV.",
+            "walkthrough": "Step one: list Ava on the policy now; driving uninsured, or hiding a household driver, is never the answer. Step two: ask the agent which teen discounts the company offers. Ava has a 3.4 grade point average, so she sends a report card for the good-student discount, and she sends a copy of her DEE-964 certificate for the driver education discount. Step three: assign Ava to the older sedan if the insurer rates by car, and consider whether collision coverage on a $4,000 car is worth its cost with a $1,000 deductible. Step four: ask about the insurer's telematics app; smooth braking, no phone handling, and no late-night trips can earn more off. Step five: put a calendar reminder at renewal to send the next report card. The family ends up paying noticeably less than the first quote, and Ava knows the rule that keeps it that way: one speeding ticket could erase every discount she just earned."
+          }
+        },
+        {
+          "id": "12.5",
+          "title": "Lifelong learning — ITTD, defensive driving, motorcycles, and CDLs",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "Texas driver education is designed as a launch, not a finish line. It gives you and your parent-instructor the knowledge, skills, and supervised experience to start driving, and then expects both of you to keep learning. Crash risk is highest in the first months of driving alone and drops with experience, but only if that experience is good practice. The best new drivers treat their first year as an extension of training: they keep driving with a parent in conditions they haven't mastered yet, ask for feedback, and add new challenges one at a time.",
+            "Keep a plan for that first year. With your parent or another experienced adult, practice the situations a 44-hour log rarely covers well: heavy rain, freeway merging at rush hour, downtown one-way streets, rural two-lane roads at night, parking garages, and long trips that require planning fuel and rest stops. Many families write a parent-teen driving agreement that lists the rules (no phone, no friends in the car until you're ready, curfew earlier than the law requires) and the privileges you earn by following them. Your parent stays your coach after you're licensed; ride together regularly and talk through what each of you noticed.",
+            "The first additional course is required. Impact Texas Teen Drivers (ITTD) is a free, two-hour Texas Department of Public Safety program about the dangers of distracted driving, and you must complete it no more than 90 days before your driving test. You watch it online and print the certificate. If you don't pass the driving test within 90 days of the date on the certificate, you must complete ITTD again. Adults 18 through 24 who take the adult driver education course instead complete a one-hour version called Impact Texas Adult Drivers (ITAD), with the same 90-day window.",
+            "A driving safety course, often called defensive driving, is the course most Texas drivers take next. These courses are approved by TDLR and usually take about six hours, online or in a classroom. People take them for three reasons: a court may allow you to take one to dismiss an eligible traffic ticket, which you can do no more than once in a 12-month period, and which is not available to commercial driver license holders; many insurers give a discount for completing one; and they refresh skills and laws that change over time. Even with no ticket, a driving safety course every few years is a cheap way to stay current.",
+            "If you want to ride a motorcycle, Texas requires more training. A Class M license requires completing a state-approved motorcycle operator training course before you can get the license. The basic course combines classroom lessons with range practice on a closed course, usually on motorcycles the course provides, and teaches balance, braking, swerving, and how to be seen. Motorcyclists are among the most vulnerable people in the highway transportation system, and riders under 21 must wear a helmet in Texas. Advanced rider courses are also available for experienced riders, and taking one can help with insurance.",
+            "Commercial driving has its own path. To drive large trucks, buses, and other commercial vehicles you need a commercial driver license (CDL) in Class A or Class B. You start with a commercial learner permit, and since February 7, 2022, federal rules require new CDL applicants to complete entry-level driver training from a provider listed on the Federal Motor Carrier Safety Administration's Training Provider Registry before taking the skills test. You must hold the learner permit for at least 14 days before that test. You can get a CDL at 18 to drive within Texas, but you must be 21 to drive across state lines or haul hazardous materials. Endorsements such as passenger, school bus, tank, and hazardous materials require more tests, and commercial drivers are held to a 0.04 alcohol concentration limit while driving a commercial vehicle.",
+            "Other courses are worth knowing about. Texas Parks and Wildlife's boater education course, which you learned about in Module 11, is required for many young boat and personal watercraft operators. Towing a trailer, driving a large pickup, or driving in snow on a ski trip are skills worth practicing with an experienced driver before you need them. Advanced car-control and skid-control schools teach emergency braking and recovery in a safe setting. And a first-aid and CPR course prepares you to help at a crash scene while you wait for emergency responders.",
+            "Lifelong learning also means keeping up with the law and the car. The Texas Legislature meets every two years, and many new traffic laws take effect on September 1 after a session. When DPS updates the Texas Driver Handbook (DL-7, or DL-7S in Spanish), skim the changes. Newer cars come with driver-assistance systems such as automatic emergency braking, lane-keeping assist, and adaptive cruise control. Read the owner's manual to learn what each system does and, more important, what it can't do; none of them replaces your attention.",
+            "Finally, the learning goes both ways. Someday you may be the experienced adult supervising a younger sibling or your own child. The habits you build now, and the way you explain your decisions out loud, become what the next new driver learns from you."
+          ],
+          "keyPoints": [
+            "Driver education is the foundation; keep practicing new conditions with your parent after you're licensed",
+            "ITTD: free, 2 hours, DPS; complete no more than 90 days before the driving test (ITAD, 1 hour, for adults 18–24 in the adult course)",
+            "Driving safety (defensive driving) course: TDLR-approved, about 6 hours; ticket dismissal once in 12 months (not for CDL holders) and insurance discounts",
+            "Class M requires a state-approved motorcycle operator training course; riders under 21 must wear a helmet",
+            "CDL path: commercial learner permit, federal entry-level driver training (since Feb. 7, 2022), 14-day wait, then the skills test",
+            "CDL age: 18 within Texas; 21 for interstate driving and hazardous materials; 0.04 alcohol limit in a commercial vehicle",
+            "Laws change after each Legislature (often September 1); know what your car's driver-assistance systems can't do"
+          ],
+          "quiz": [
+            {
+              "q": "When must you complete Impact Texas Teen Drivers (ITTD)?",
+              "options": [
+                "Before you start Module One",
+                "Any time before your 18th birthday",
+                "No more than 90 days before your driving test",
+                "After you receive your provisional license"
+              ],
+              "correct": 2,
+              "why": "The ITTD certificate must be dated within 90 days of your driving test. If you don't pass within 90 days of that date, you complete ITTD again."
+            },
+            {
+              "q": "Which program does a 20-year-old who took the adult driver education course complete before the driving test?",
+              "options": [
+                "Impact Texas Adult Drivers (ITAD), a one-hour program",
+                "Impact Texas Teen Drivers (ITTD), a two-hour program",
+                "No additional program",
+                "A six-hour driving safety course"
+              ],
+              "correct": 0,
+              "why": "Adults 18–24 who take the adult course complete the one-hour ITAD program within 90 days before the test. Those who take a teen course complete ITTD."
+            },
+            {
+              "q": "How often can a Texas driver use a driving safety course to dismiss an eligible traffic ticket?",
+              "options": [
+                "As often as they like",
+                "No more than once in a 12-month period",
+                "Once in a lifetime",
+                "Only for tickets received under age 18"
+              ],
+              "correct": 1,
+              "why": "A court may allow dismissal through a driving safety course no more than once in 12 months, and commercial driver license holders aren't eligible."
+            },
+            {
+              "q": "Besides ticket dismissal, why might a driver with a clean record take a driving safety course?",
+              "options": [
+                "It replaces liability insurance",
+                "It raises the speed limits you may drive",
+                "It's the only way to renew a license",
+                "Many insurers give a discount for completing it, and it refreshes skills and new laws"
+              ],
+              "correct": 3,
+              "why": "Insurance discounts and staying current on laws and skills are the reasons most people take the course without a ticket."
+            },
+            {
+              "q": "What must you complete before Texas will issue a Class M (motorcycle) license?",
+              "options": [
+                "A state-approved motorcycle operator training course",
+                "Only a written test",
+                "A commercial learner permit",
+                "Nothing beyond a Class C license"
+              ],
+              "correct": 0,
+              "why": "Texas requires an approved motorcycle operator training course for a Class M license. The basic course includes classroom lessons and range practice."
+            },
+            {
+              "q": "Since February 7, 2022, a new CDL applicant must complete which training before the skills test?",
+              "options": [
+                "Impact Texas Teen Drivers",
+                "A boater education course",
+                "Entry-level driver training from a provider on the FMCSA Training Provider Registry",
+                "A driving safety course"
+              ],
+              "correct": 2,
+              "why": "Federal entry-level driver training rules took effect February 7, 2022. The training must come from a registered provider."
+            },
+            {
+              "q": "Marcus is 19 and wants to drive a tractor-trailer from Houston to Louisiana. Under CDL age rules:",
+              "options": [
+                "He can, as long as he holds a Class C license",
+                "He can't yet; drivers must be 21 to drive a commercial vehicle across state lines",
+                "He can if he takes ITTD",
+                "Age doesn't matter for CDLs"
+              ],
+              "correct": 1,
+              "why": "At 18 a driver can get a CDL for driving within Texas. Interstate commercial driving and hauling hazardous materials require age 21."
+            },
+            {
+              "q": "What is the legal alcohol concentration limit for a CDL holder driving a commercial vehicle?",
+              "options": [
+                "0.10",
+                "0.08",
+                "0.15",
+                "0.04"
+              ],
+              "correct": 3,
+              "why": "Commercial drivers in a commercial vehicle are held to 0.04, half the general limit. And anyone under 21 may not drink at all."
+            },
+            {
+              "q": "Your new car has lane-keeping assist and automatic emergency braking. What is the responsible approach?",
+              "options": [
+                "Let the systems drive so you can check your phone",
+                "Turn them all off because they're new",
+                "Read the owner's manual to learn what each system does and its limits, and keep your full attention on driving",
+                "Assume they work in heavy rain and fog"
+              ],
+              "correct": 2,
+              "why": "Driver-assistance systems help, but they have limits in weather, on poor lane markings, and in unusual situations. You remain the driver."
+            },
+            {
+              "q": "Which plan best continues the lifelong learning process after you get your provisional license?",
+              "options": [
+                "Stop driving with your parent now that you're licensed",
+                "Keep a written parent-teen agreement and keep practicing new conditions, such as rain and rush-hour freeways, with your parent",
+                "Drive only at night to get experience faster",
+                "Carry as many friends as possible to build confidence"
+              ],
+              "correct": 1,
+              "why": "Experience in new conditions, with a coach beside you, is what lowers crash risk in the first year."
+            }
+          ],
+          "miniScenario": {
+            "prompt": "You get a speeding ticket at 17. The court says you may be eligible to take a driving safety course to have it dismissed. What's the smart move?",
+            "options": [
+              "Ignore the ticket; it will go away on its own.",
+              "Ask the court for permission by the deadline on the ticket, take a TDLR-approved course, and turn in the certificate and required documents on time.",
+              "Take any free online video about driving and send the court a screenshot."
+            ],
+            "correct": 1,
+            "feedback": {
+              "0": {
+                "good": false,
+                "body": "Ignoring a ticket can lead to a warrant, extra fines, and a hold on your license. Respond by the date on the citation."
+              },
+              "1": {
+                "good": true,
+                "body": "Right. Follow the court's steps exactly, use a TDLR-approved course, and file everything on time. The dismissal keeps the ticket off your record, which also protects your family's insurance."
+              },
+              "2": {
+                "good": false,
+                "body": "Only a TDLR-approved driving safety course counts, and the court needs the official completion certificate and any other documents it asks for."
+              }
+            }
+          }
+        },
+        {
+          "id": "12.6",
+          "title": "Careers in the highway transportation system — and your part in it",
+          "minutes": 30,
+          "type": "reading",
+          "body": [
+            "The highway transportation system is people, vehicles, and roadways, and every one of those parts needs workers. Someone designs the interchange you drive through, someone fixes the pothole, someone teaches the next new driver, someone answers the 911 call after a crash, and someone drives the truck that stocked the grocery store. Texas has more miles of public roads than any other state, so these jobs exist in every city and county. Knowing them is part of understanding the system you just joined, and one of them could be your career.",
+            "One career is the one you've been learning from: driver education instructor. In Texas, driver education instructors who teach for a driver education school are licensed by TDLR. An applicant needs a valid Texas Class A, B, or C driver license or a CDL that isn't restricted, must pass a criminal history background check, and applies to TDLR (form DES-LIC-002) after completing the instructor training TDLR requires. Licensed instructors complete continuing education every license cycle to stay current. TDLR also licenses driving safety (defensive driving) instructors and the schools and course providers themselves. A parent-taught instructor, like your parent, is different: that approval covers teaching only their own child.",
+            "Public safety is a large part of the system. Texas Department of Public Safety troopers patrol highways and investigate crashes, and city police officers, sheriff's deputies, and constables enforce traffic laws locally; all are licensed peace officers who complete training under the Texas Commission on Law Enforcement. Crash reconstruction specialists use physics and evidence to figure out how a crash happened. Telecommunicators answer 911 calls and send help. Firefighters, emergency medical technicians, and paramedics free people from wrecked vehicles and treat them on the way to the hospital. Texas Parks and Wildlife game wardens enforce boating law on the water.",
+            "Building and maintaining roads takes engineers and crews. The Texas Department of Transportation (TxDOT) and private contractors employ civil and traffic engineers who design roads, bridges, and signal timing; surveyors; construction inspectors; transportation planners who decide where new roads and transit lines go; and maintenance crews who patch pavement, mow right-of-way, clear crashes, and work in the work zones you learned to protect in Module 11. Cities and counties have their own traffic engineers and signal technicians, and research centers such as the Texas A&M Transportation Institute study how to make roads safer.",
+            "Many careers involve driving itself. Truck drivers move most of the freight in Texas, and transit, motorcoach, and school bus drivers carry passengers; these jobs require a commercial driver license and the training you read about in the previous chapter. Delivery drivers, heavy-equipment operators, tow truck operators, and driving examiners also spend their workday on the road. Tow operators and towing companies in Texas are licensed by TDLR.",
+            "Vehicles create jobs from the factory to the repair shop. Texas has major vehicle assembly plants, including General Motors in Arlington, Toyota in San Antonio, and Tesla near Austin, along with parts suppliers. Automotive and diesel technicians diagnose and repair vehicles, and many earn certifications from the National Institute for Automotive Service Excellence (ASE). Collision repair technicians rebuild damaged cars, and inspection stations still test emissions in several metro areas. Vehicle sales, financing, and parts are careers too.",
+            "Behind the scenes are the people who license, register, and insure. DPS employs driver license customer service staff and examiners. The Texas Department of Motor Vehicles and county tax offices handle titles and registration. TDLR regulates driver education. Insurance agents and claims adjusters, who are licensed by the Texas Department of Insurance, help families choose coverage and settle claims after crashes. Many of these jobs need training after high school, from a short certificate program to a college degree, and some can start with a high school diploma and on-the-job training.",
+            "Whatever job you end up with, you already hold a role in the system: road user. Texas driver education asks you to accept the social responsibility of driving by applying three values. Safety means protecting yourself and everyone around you, especially vulnerable road users such as pedestrians, cyclists, motorcyclists, and people in wheelchairs. Economy means driving in ways that save fuel, keep your record and insurance clean, and avoid crashes that cost families and communities. Civility means patience and courtesy: letting someone merge, not answering an aggressive driver, and treating workers, officers, and other drivers with respect.",
+            "You are also a passenger far more often than most people realize, and passengers have responsibilities. Buckle up every time; Texas requires every occupant to wear a seat belt. Don't distract the driver. Act as a co-pilot: handle the navigation and the phone, watch for signs, and speak up calmly if the driver is speeding, texting, or drowsy. Never ride with a driver who has been drinking or using drugs; call a parent or another safe ride instead. And as a young driver with friends, remember that the provisional license limits non-family passengers under 21 for a reason.",
+            "Finally, teens make a difference in their communities. Younger siblings watch how you drive long before they drive themselves. Peer programs such as Teens in the Driver Seat, developed at the Texas A&M Transportation Institute, let students lead safety campaigns at their own schools. Groups can volunteer with Adopt-a-Highway, and anyone can report hazards such as a broken signal or debris to the city or TxDOT. Every safe trip you make is part of a system that works better because you are in it."
+          ],
+          "keyPoints": [
+            "The HTS needs workers in every part: people, vehicles, and roadways",
+            "TDLR licenses driver education instructors: valid unrestricted license, background check, required instructor training, application, continuing education",
+            "A parent-taught instructor teaches only their own child; that is not a professional instructor license",
+            "Public safety careers: troopers, police, deputies (TCOLE), 911 telecommunicators, firefighters, EMTs, game wardens",
+            "Road careers: TxDOT engineers, planners, inspectors, maintenance crews; researchers at the Texas A&M Transportation Institute",
+            "Driving and vehicle careers: CDL drivers, tow operators (TDLR-licensed), technicians (ASE), Texas vehicle plants",
+            "Your social responsibility: safety, economy, and civility, especially toward vulnerable road users",
+            "Good passengers buckle up, don't distract, act as co-pilot, speak up, and never ride with an impaired driver"
+          ],
+          "quiz": [
+            {
+              "q": "Which agency licenses driver education instructors who teach for driver education schools in Texas?",
+              "options": [
+                "The Texas Department of Licensing and Regulation (TDLR)",
+                "The Texas Department of Motor Vehicles (TxDMV)",
+                "The Texas Department of Insurance",
+                "The Texas Department of Transportation (TxDOT)"
+              ],
+              "correct": 0,
+              "why": "TDLR regulates driver education and driving safety, including the schools, course providers, and instructors."
+            },
+            {
+              "q": "Which is a requirement to become a licensed Texas driver education instructor?",
+              "options": [
+                "Owning a driving school",
+                "A valid, unrestricted Texas Class A, B, or C license or CDL and a passing criminal history background check",
+                "A commercial pilot's license",
+                "Ten years as a parent-taught instructor"
+              ],
+              "correct": 1,
+              "why": "Applicants need a valid, unrestricted driver license and must pass a background check, complete the required instructor training, and apply to TDLR."
+            },
+            {
+              "q": "Your mom is approved by TDLR as your parent-taught instructor. Can she now teach driving to your friends for pay?",
+              "options": [
+                "Yes, parent-taught approval works like a professional license",
+                "Yes, but only on weekends",
+                "No; parent-taught approval covers only her own child, and teaching others requires a professional instructor license through a school",
+                "Yes, if the friends are under 16"
+              ],
+              "correct": 2,
+              "why": "Parent-taught designation is limited to the parent's own child. Teaching other students is done by TDLR-licensed instructors working for licensed schools."
+            },
+            {
+              "q": "Which professional figures out how a crash happened by studying skid marks, vehicle damage, and data?",
+              "options": [
+                "A transportation planner",
+                "A crash reconstruction specialist",
+                "A driver license examiner",
+                "An insurance agent"
+              ],
+              "correct": 1,
+              "why": "Crash reconstructionists, often specially trained officers or engineers, use physics and evidence to rebuild what happened."
+            },
+            {
+              "q": "Who designs the timing of traffic signals and the layout of new interchanges?",
+              "options": [
+                "Tow operators",
+                "Game wardens",
+                "Claims adjusters",
+                "Civil and traffic engineers at TxDOT, cities, counties, and private firms"
+              ],
+              "correct": 3,
+              "why": "Traffic and civil engineers design roads, bridges, and signal systems that the rest of the HTS depends on."
+            },
+            {
+              "q": "Which of these driving jobs requires a commercial driver license?",
+              "options": [
+                "School bus driver",
+                "Pizza delivery driver in a personal car",
+                "Driver education instructor in a sedan",
+                "Driving to work at a factory"
+              ],
+              "correct": 0,
+              "why": "School bus drivers need a CDL with school bus and passenger endorsements. Ordinary driving in a car does not."
+            },
+            {
+              "q": "The POI's three values for the social responsibility of driving are:",
+              "options": [
+                "Speed, style, and status",
+                "Safety, economy, and civility",
+                "Power, comfort, and convenience",
+                "Price, brand, and color"
+              ],
+              "correct": 1,
+              "why": "Safety protects people, economy saves money and resources, and civility keeps the road calm and respectful."
+            },
+            {
+              "q": "You're riding with a friend who starts reading texts at 50 mph. What is the responsible passenger response?",
+              "options": [
+                "Say nothing so you don't seem rude",
+                "Grab the steering wheel",
+                "Offer to handle the phone for them and calmly ask them to keep their eyes on the road",
+                "Record it for social media"
+              ],
+              "correct": 2,
+              "why": "A good passenger acts as a co-pilot: take over the phone and navigation and speak up calmly. Grabbing the wheel can cause a crash."
+            },
+            {
+              "q": "Which statement about seat belts for passengers in Texas is correct?",
+              "options": [
+                "Only front-seat passengers must buckle",
+                "Passengers over 18 may choose",
+                "Only the driver must buckle",
+                "Every occupant must wear a seat belt"
+              ],
+              "correct": 3,
+              "why": "Texas requires all occupants, front and back, to be secured. In a crash, an unbelted back-seat passenger can also injure the people in front."
+            },
+            {
+              "q": "Which is an example of a teen making a difference in their community through traffic safety?",
+              "options": [
+                "Leading a peer safety campaign at school through a program such as Teens in the Driver Seat",
+                "Racing friends on a closed parking lot at night",
+                "Posting videos of fast driving",
+                "Removing a broken stop sign as a joke"
+              ],
+              "correct": 0,
+              "why": "Peer-led programs work because teens listen to other teens. Reporting hazards and volunteering with Adopt-a-Highway are other ways to help."
+            }
+          ],
+          "worked": {
+            "setup": "Diego, 17, loves cars and doesn't want a desk job. His school counselor asks him to list three careers in the highway transportation system and what each would take.",
+            "walkthrough": "Option one: automotive or diesel technician. Diego could take auto tech classes in high school, then a certificate program at a community college, and work toward ASE certifications while he earns. Option two: commercial driver. At 18 he could get a CDL for driving within Texas after the commercial learner permit and federal entry-level training; at 21 he could drive across state lines. His driving record matters from day one, because employers and insurers check it. Option three: driver education instructor. He would need a valid, unrestricted license and a clean background, complete TDLR's required instructor training, apply to TDLR, and keep up with continuing education. All three paths have something in common: a clean driving record. Every ticket he avoids now keeps those doors open."
+          }
         },
         {
           "id": "12.3",

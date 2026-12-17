@@ -1,152 +1,173 @@
-# Specification 01 — Personal Identity Validation
+# Specification 01: Identity at enrolment and personal validation during the course
 
-*This document describes how the APEX online driver education course satisfies the personal validation requirement of 16 TAC §84.501 by issuing periodic identity-challenge questions, scoring responses against a normalized answer bank, and locking the student out of the course when the cumulative wrong-answer rate exceeds the regulatory threshold.*
+Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
+Status: describes the code as of 2026-12-16. Anything not built is under "Known gaps".
 
 ---
 
-## 1. Regulatory Basis
+## 1. Rules this document answers
 
-16 TAC §84.501 requires every alternative method of instruction (AMI) driver education course to verify, during instruction, that the person consuming the course is the enrolled student. The rule permits, among other methods, **periodic personal validation questions** drawn from information the student supplied at registration. This specification describes the design, scheduling, scoring, retention, and lockout behavior of that subsystem as implemented in `backend/compliance/identity.py`.
-
-The system is also designed to permit, at a later date, substitution of a third-party knowledge-based authentication (KBA) provider in the same code path without altering the surrounding course flow.
-
-## 2. Question Bank and Registration
-
-### 2.1 Curated prompt bank
-
-A fixed list of twenty-five (25) personal-validation prompts is maintained server-side in `CURATED_PROMPTS`. Examples include:
-
-- *"What was your first pet's name?"*
-- *"In what city were you born?"*
-- *"What is the name of your elementary school?"*
-- *"What is your mother's maiden name?"*
-- *"What street did you grow up on?"*
-
-The full list is selected to be (a) answerable by a teenage student without consulting external records, (b) stable over the duration of the course, and (c) unlikely to be guessable by another individual sharing the same device or household.
-
-### 2.2 Seeding flow
-
-At registration — and before the student is permitted to begin any instructional content — the student is required to:
-
-1. Select **between five (5) and ten (10) prompts** from the curated bank.
-2. Provide an answer of between 1 and 120 characters for each selected prompt.
-
-The endpoint `POST /api/compliance/identity/seed` enforces these bounds via Pydantic validators (`conlist(SeedItem, min_length=5, max_length=10)`). Submitting fewer than five or more than ten answers is rejected with HTTP 422.
-
-### 2.3 Answer normalization and storage
-
-Each answer is normalized before storage by:
-
-1. Trimming leading and trailing whitespace.
-2. Collapsing internal whitespace runs to a single space.
-3. Converting all characters to lowercase.
-
-The normalized value is written to `identity_questions.answer_norm`. Answers are **not password-hashed**. This is a deliberate design choice: §84.501 contemplates that an auditor may need to inspect what the student registered as their correct answer in order to verify that the system was applying the validation rule correctly. Personal validation answers are not security secrets in the password sense; they are reference values for an identity-comparison routine. They are protected by access control (admin-only audit endpoints) and by the application's session model, not by hashing.
-
-The record persisted at seeding is:
-
-| Column | Contents |
-|---|---|
-| `user_id` | Foreign key to `users.id` |
-| `prompt_id` | Stable identifier from the curated bank (e.g. `first_pet`) |
-| `prompt` | Human-readable prompt text shown to the student |
-| `answer_norm` | Normalized answer, as defined above |
-| `created_at` | UTC timestamp of seeding |
-
-A successful seed writes one row to `audit_events` with `event_type = 'identity_seeded'` and a payload containing the count of questions registered.
-
-## 3. Challenge Scheduling
-
-### 3.1 One challenge per lesson, randomized
-
-The compliance engine issues **at most one identity challenge per (user, lesson)** combination. On the student's first visit to a lesson, the client calls `GET /api/compliance/identity/next?lesson_id={id}`. The server then:
-
-1. Checks `identity_challenges` for any existing row matching `(user_id, lesson_id)`. If one exists, no new challenge is created — the prior outcome stands.
-2. If no row exists, the server draws a uniform random number. With probability **0.70** a new challenge is created; otherwise the call returns `null` and no challenge is recorded.
-3. When a challenge is created, the server selects one of the student's seeded questions uniformly at random and returns the prompt to the client along with the response window.
-
-The 70% scheduling probability means that, across a course composed of multiple chapters with multiple lessons each, the student will be challenged on the order of several dozen times during the 32-hour course. The randomization prevents a memorize-the-pattern bypass strategy.
-
-A test-only `force=1` query parameter bypasses the random draw and is used solely by the automated regression suite.
-
-### 3.2 Audit record at challenge creation
-
-Each created challenge writes:
-
-- A row to `identity_challenges` with `asked_at = CURRENT_TIMESTAMP`, `retain_until = now + 3 years`, and the foreign key to the selected question.
-- A row to `audit_events` with `event_type = 'identity_q_asked'`, the lesson identifier, and a payload containing the `challenge_id` and `question_id`.
-
-## 4. Response Window
-
-The student has **ninety (90) seconds** from the moment the prompt is rendered to submit an answer. The window is enforced in two places:
-
-1. **Client-side:** The browser displays a countdown and auto-submits a timeout response when the window elapses.
-2. **Server-side:** The `POST /api/compliance/identity/check` endpoint accepts a `response_ms` value reported by the client and rejects the response as a timeout (counted as wrong) if `response_ms > 90,000`.
-
-The 90-second window is published by the `/api/compliance/config` endpoint as `identity_response_seconds`, so the value is a single source of truth across backend and frontend.
-
-## 5. Answer Scoring
-
-On `POST /api/compliance/identity/check`:
-
-1. The submitted answer is normalized using the same routine described in §2.3.
-2. The normalized submission is compared by exact string equality against `identity_questions.answer_norm`.
-3. A timeout (per §4) is treated as `correct = 0`.
-4. The challenge row is updated with `answered_at`, `response_ms`, and `correct` (0 or 1). A second answer to the same challenge is rejected with HTTP 409.
-5. An audit record is written with `event_type = 'identity_q_answered'` and a payload containing the challenge ID, the correctness outcome, whether the response timed out, and the recorded response time in milliseconds.
-
-## 6. Lockout Threshold
-
-### 6.1 Math
-
-After every answered challenge, the server recomputes the student's cumulative answered-challenge statistics:
-
-- `total` = count of identity challenges where `answered_at IS NOT NULL`
-- `wrong` = count of identity challenges where `correct = 0`
-
-A lockout is opened if and only if **both** of the following hold:
-
-1. `total >= 10` (the warmup floor, `IDENTITY_WARMUP_MIN_TOTAL`), and
-2. `wrong / total > 0.30` (the wrong-rate threshold, `IDENTITY_WRONG_RATE_LOCKOUT`).
-
-### 6.2 Rationale for warmup
-
-The 10-challenge warmup prevents a single early mistake — for example, a student mistyping "fluffy" as "flufy" at challenge two — from triggering a lockout when statistical reliability is impossible at low sample sizes. Once the student has answered ten or more challenges, the 30% threshold becomes the operative test.
-
-### 6.3 Lockout effect
-
-When the threshold is crossed, the engine calls `open_lockout(user_id, reason='identity_validation_threshold')`. This:
-
-1. Inserts a row into `lockouts` with `opened_at = CURRENT_TIMESTAMP` and `closed_at = NULL`.
-2. Writes an audit record with `event_type = 'lockout_opened'` and a payload identifying the reason.
-3. Causes the per-request lockout middleware (see Specification 04 §3) to respond to subsequent API calls with HTTP 423 Locked.
-
-A locked student can no longer accrue course time or progress until a designated administrator reviews the audit log and closes the lockout via `POST /api/admin/lockouts/{id}/close`. The administrator's email and any notes are recorded on the lockout row.
-
-## 7. Question Re-use Policy
-
-Each call to `GET /api/compliance/identity/next` selects one of the student's seeded questions uniformly at random (`ORDER BY RANDOM() LIMIT 1`). Because the student registered between 5 and 10 questions, every challenge is drawn from the student's own answer bank and not from any pre-populated default set.
-
-## 8. Audit Records
-
-Per §84.501 and §84.81, the following records are retained for not less than three years (`retain_until = occurred_at + 3 years`):
-
-| Table | Records |
-|---|---|
-| `identity_questions` | One row per registered (user, prompt) pair |
-| `identity_challenges` | One row per challenge issued, with asked / answered timestamps, response time, and correctness |
-| `audit_events` | `identity_seeded`, `identity_q_asked`, `identity_q_answered`, `lockout_opened`, `lockout_closed` |
-
-A TDLR auditor reviewing a single student's identity-validation history can reconstruct the full sequence — registration, every challenge issued, every response, the running wrong-rate, and any lockout — by reading those four event types in occurrence order for that `user_id`.
-
-## 9. Configuration Reference
-
-All thresholds are centralized in `backend/compliance/config.py` and exposed at `GET /api/compliance/config`:
-
-| Constant | Value | Rule |
+| Requirement | Source | Section |
 |---|---|---|
-| `IDENTITY_RESPONSE_SECONDS` | 90 | §84.501 |
-| `IDENTITY_WARMUP_MIN_TOTAL` | 10 | §84.501 |
-| `IDENTITY_WRONG_RATE_LOCKOUT` | 0.30 | §84.501 |
+| Reasonable effort to verify the student's identity at enrolment | 16 TAC §84.500(e) | §2 |
+| The person taking the course is the enrolled student; participation, not just presence | Educ. Code §1001.2043(a)(3) | §3, §4 |
+| Personal-validation questions: at least one per unit, 90-second response window, more than 30 % wrong → lockout | 16 TAC §84.501(c) (safe harbor) | §3, §4 |
+| Validation questions and answers kept as records | 16 TAC §84.501(e), §84.81 | §5 |
+| Student's legal name on the certificate matches the enrolment | 16 TAC §84.43(b)(5); TDLR certificate FAQ | §2.3 |
 
-Changes to these values are version-controlled and reflected at the next configuration fetch.
+---
+
+## 2. Identity at enrolment
+
+### 2.1 The parent (account holder, instructor, signer)
+
+Implemented in `backend/main.py` and `backend/family.py`.
+
+- Account by email + password (`main.py: signup`; PBKDF2-SHA256, 600,000 iterations by
+  default, `main.py: hash_password`) or Google sign-in (`backend/auth_google.py`, ID
+  token signature and nonce checked in `validate_id_token`).
+- Age gate: a parent account must be 18 or older (`main.py: _age_gate`).
+- Email must be verified before the contract can be signed (`family.py: sign` →
+  `_email_verified`; verification links from `backend/auth_recovery.py`).
+- Instructor profile (`family.py: save_instructor`, route `POST /api/family/instructor`):
+  legal first and last name, relationship to the student (parent, stepparent, foster
+  parent, legal guardian, grandparent, step-grandparent, or designee, per Educ. Code
+  §1001.112(b)(1)), driver licence number and state, optional TDLR parent-taught
+  designation/receipt number, and one attestation per statutory condition
+  (`family.py: ATTESTATIONS`, `DESIGNEE_ATTESTATIONS`), stored with the attestation
+  version, time, IP and browser.
+- The typed signature on the contract must equal the legal name in the profile
+  (`family.py: sign`, error `typed_name_mismatch`).
+
+What is **not** done: no check of a government ID document, no check of the parent's
+licence against DPS records, and the designation/receipt number is optional and not
+verified (open question for TDLR).
+
+### 2.2 The student
+
+- The parent enters the student's full legal name, date of birth, sex, mailing address
+  and phone on the enrolment (`family.py: create_enrollment`, `EnrollmentIn`). The
+  student must be 14 to 17 (`STUDENT_MIN_AGE`, `STUDENT_MAX_AGE`).
+- The student creates their own account (teen accounts must be at least 14,
+  `main.py: _age_gate`) and links it to the enrolment with a single-use invite code
+  from the parent (`family.py: create_invite`, `join`):
+  - 10 characters, stored only as a SHA-256 hash, expires after 7 days, revoked when a
+    new code is issued or the enrolment is cancelled;
+  - the student account's date of birth must equal the enrolment's date of birth, or
+    the link is refused (`dob_mismatch`, audit-logged);
+  - at most 10 failed code attempts per hour per account.
+- A parent account cannot take the student course: student routes require a `teen`
+  account on an active enrolment (`main.py: _require_track`,
+  `backend/billing.py: allowed_tracks`).
+
+### 2.3 Name on the certificate
+
+The DEE-964 uses the student's legal name and date of birth from the enrolment, not
+from the account profile (`backend/certificates.py: _common_missing`, `_snapshot`).
+
+---
+
+## 3. Personal-validation questions during the course
+
+Implemented in `backend/compliance/identity.py`; client in
+`frontend/scripts/compliance/identity.js`.
+
+### 3.1 Set-up
+- The student picks at least 5 (at most 10) of 25 prompts (`CURATED_PROMPTS`) and
+  answers them on `frontend/identity-setup.html` (route `POST /api/compliance/identity/seed`).
+  The page shows the prompts in English or Spanish.
+- Answers are stored normalised (trimmed, lower-case, single spaces;
+  `normalize_answer`), not hashed, so staff can read what was stored when reviewing a
+  record. They are excluded from the student's own data export
+  (`backend/records.py: identity_record(include_answers=False)`).
+- Answers can be set once. A second set-up returns 409 (`identity_already_seeded`), so
+  the challenge history and the wrong-answer count cannot be reset by re-seeding.
+
+### 3.2 When a question is asked (`identity.py: next_challenge`)
+The server decides; the browser asks on chapter entry (`identity.js: maybeChallenge`).
+- The **first chapter a student opens in each module always gets a question**, so each
+  of the 12 modules has at least one.
+- Other chapters get one with 30 % probability.
+- At most one question per student per chapter.
+- An unanswered question is served again on any chapter until answered; closing the tab
+  does not avoid it.
+
+### 3.3 Answering (`identity.py: check`)
+- The 90-second window (`IDENTITY_RESPONSE_SECONDS = 90`) is measured on the server
+  from the time the question was issued. A late answer counts as wrong.
+- An answer is correct only if its normalised form equals the stored answer.
+- The dialog shows the time left and announces it to screen readers (`aria-live`).
+
+### 3.4 Effect on the course
+- While a question is pending, **no time is credited** (`timer.py:
+  apply_participation_rules`) and no chapter can be completed (`main.py:
+  complete_lesson`, `identity_check_pending`).
+- The last chapter of a module cannot be completed until the student has answered at
+  least one validation question in that module (`identity.module_validated`,
+  `identity_check_required`).
+
+---
+
+## 4. Lockout
+
+Implemented in `backend/compliance/lockouts.py`.
+
+- After each answer, the server counts all of the student's answered questions. When
+  there are at least 10 (`IDENTITY_WARMUP_MIN_TOTAL`) and more than 30 % are wrong
+  (`IDENTITY_WRONG_RATE_LOCKOUT = 0.30`), `open_lockout(user, "identity_validation_threshold")`
+  opens a lockout.
+- While a lockout is open, a middleware (`make_lockout_middleware`) returns HTTP 423 for
+  every API call except the student's own status, data export, sign-out, health and
+  public config (`LOCKOUT_ALLOWLIST_EXACT`). Account deletion is not allowed while
+  locked. The browser redirects to `frontend/lockout.html`
+  (`frontend/scripts/compliance/lockout.js`).
+- Only staff can close a lockout, with notes:
+  - web: `POST /api/admin/lockouts/{id}/close` (page `frontend/admin-lockouts.html`);
+  - command line: `python -m backend.admin_unlock unlock <email> --reason "..."`. In
+    production it refuses unless `--production` is given and the reason is at least
+    15 characters (`backend/admin_unlock.py`).
+- Opening and closing are audit-logged (`lockout_opened`, `lockout_closed`) with who
+  closed it and why.
+- The same lockout is opened by a second wrong answer on a multimedia comprehension
+  gate (`multimedia.py: post_view`); no clips are registered today (Specification 03).
+
+---
+
+## 5. Records
+
+| Record | Table / event | Retention |
+|---|---|---|
+| Prompts chosen and normalised answers | `identity_questions` | kept with the student file; no deletion while records exist (`backend/retention.py: install_delete_guards`) |
+| Every question asked, when, answer time (client and server), correct or not | `identity_challenges` (`retain_until` = 3 years) | 3 years |
+| Set-up, asked, answered (incl. `timed_out`, `server_ms`) | `audit_events`: `identity_seeded`, `identity_q_asked`, `identity_q_answered` | hash-chained, never purged |
+| Lockouts | `lockouts` + `lockout_opened` / `lockout_closed` events | kept with the student file |
+
+All of it appears in the staff student file (`backend/records.py: student_file`,
+section `identity_validation` and `lockouts`).
+
+---
+
+## 6. Known gaps
+
+1. **Set-up is not reachable from the course.** No page links to
+   `identity-setup.html`, and enrolment does not require it. A student who never sets
+   up receives no questions (`next_challenge` returns 409, which the client ignores) and
+   is then blocked at the last chapter of Module 1 with "Answer your identity check
+   first" and no link to set-up. Set-up must become a required step after the student
+   joins.
+2. **Spanish.** The challenge dialog shows the prompt text the server sends, which is
+   English only (`CURATED_PROMPTS`), even for Spanish-language students.
+3. **Lifetime counter.** The 30 % rate is computed over the student's whole history, so
+   after staff close a lockout, the next answer can re-open it. There is also a warm-up:
+   no lockout is possible before 10 answered questions. Both are design choices to
+   confirm with TDLR.
+4. **No correction path.** Answers cannot be changed (re-seeding is refused) and no staff
+   tool exists to correct a mistyped answer with a recorded reason.
+5. **Fixed 90-second window.** There is no per-student extension for a disability
+   accommodation (Specification 06).
+6. **No document check** of the student's or parent's identity, and the parent's TDLR
+   designation/receipt number is optional and unverified (open question).
+7. Identity tables set `retain_until` at 3 × 365 days, one day less than the 3 years +
+   1 day used elsewhere (`identity.py: RETENTION_DAYS`). Records are not purged early
+   in practice, because the purge runs per student from the last transaction
+   (Specification 04), but the value should be aligned.

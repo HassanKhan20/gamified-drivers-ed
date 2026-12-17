@@ -88,6 +88,25 @@ written to the `email_outbox` table, where you can copy the link.
 | `GOOGLE_REDIRECT_URI` | Optional; defaults to `APEX_PUBLIC_URL` + `/api/auth/google/callback`. Must match the URI registered in Google Cloud. |
 | `APEX_SECURE_COOKIE=1`, `APEX_HSTS=1`, `APEX_ALLOWED_ORIGINS` | HTTPS cookie flag, HSTS, extra trusted origins for CORS + the CSRF Origin check. |
 
+### Payments (Stripe)
+
+Stripe turns on only when **both** variables are set. Without them, development
+uses the simulated provider and production checkout returns 503.
+
+| Variable | Purpose |
+|---|---|
+| `STRIPE_SECRET_KEY` | Secret API key (`sk_live_…` / `sk_test_…`). Creates Checkout Sessions and refunds. |
+| `STRIPE_WEBHOOK_SECRET` | Signing secret of the webhook endpoint (`whsec_…`). Every webhook is verified with it. |
+| `APEX_PUBLIC_URL` | Base for the success / cancel URLs Stripe sends the parent back to. |
+
+In the Stripe dashboard (Developers → Webhooks), add an endpoint at
+`https://<domain>/api/payments/stripe/webhook` subscribed to
+`checkout.session.completed`, `checkout.session.expired` and `charge.refunded`.
+Only the signed `checkout.session.completed` webhook activates an enrolment;
+the success redirect grants nothing. Admin refunds for Stripe payments go back
+through the Stripe Refunds API, and the Stripe refund id is stored as proof.
+Code: `backend/payments_stripe.py`.
+
 DB auto-creates at `backend/apex.db`. Delete the file to reset.
 
 ---

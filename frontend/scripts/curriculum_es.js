@@ -2929,10 +2929,21 @@ window.APEX_CURRICULUM_ES = {
       "Configurados así, tus tres espejos se pasan la cobertura entre ellos con casi nada de traslape y casi nada de hueco — un carro que te rebasa pasa de tu retrovisor, a tu espejo lateral, y luego a tu visión periférica directa cuando se empareja contigo. Ese paso suave es todo el punto. Pero escucha esto claramente: el BGE encoge tus puntos ciegos, no los borra. Todavía hay una rebanada de espacio a tu lado y un poco atrás que ningún espejo cacha, por eso un vistazo por encima del hombro antes de cambiar de carril es innegociable, cada vez, haya espejos o no.",
       "El cinturón de seguridad es lo que sigue, y cómo te lo pones decide si te salva o te lastima. El cinturón del hombro debe cruzar tu clavícula y el centro de tu pecho — nunca metido detrás de tu espalda, nunca cruzando tu cuello. El cinturón del regazo debe quedar bajo y ajustado sobre la parte de arriba de los huesos de tu cadera, no subido sobre tu panza blanda. La razón es simple: el hueso puede aguantar fuerzas de choque que el tejido blando no. Un cinturón pasado por puntos duros reparte un alto violento sobre tu estructura más fuerte; un cinturón sobre tu estómago en el mismo choque puede causar lesiones internas graves. Ajustado, plano, sin torceduras.",
       "Una palabra rápida sobre los reposacabezas, porque casi nadie los ajusta. El reposacabezas (el 'cabezal') no es para echarte una siesta — está ahí para evitar que tu cabeza se vaya de golpe hacia atrás en un choque por atrás, que es lo que causa el latigazo cervical. Ajusta la parte de arriba al menos al nivel de la parte de arriba de tus orejas, y tan cerca de la parte de atrás de tu cabeza como sea cómodo. Un reposacabezas dejado abajo a la altura del cuello no hace casi nada en un choque. Treinta segundos ahora, un cuello que todavía puedes voltear después.",
-      "Por último, el teléfono, y esto no es una sugerencia. Antes de prender el motor, el teléfono se va a algún lugar donde no lo puedas alcanzar mientras manejas — la guantera, una bolsa en el asiento de atrás, donde sea menos tu mano o tu regazo. Si eres menor de 18 en Texas, cualquier uso de dispositivo inalámbrico al volante es rotundamente ilegal, y en todo el estado es ilegal que cualquiera textee y maneje bajo el §545.4251. Más allá de la ley, la razón es física: a 55 mph, los dos segundos que pasas viendo un texto son como 160 pies recorridos esencialmente a ciegas. Todo el resto de este curso está construido sobre una sola suposición — que tu teléfono está guardado antes de que el carro se mueva. Haz eso realidad y el resto funciona."
+      "Por último, el teléfono, y esto no es una sugerencia. Antes de prender el motor, el teléfono se va a algún lugar donde no lo puedas alcanzar mientras manejas — la guantera, una bolsa en el asiento de atrás, donde sea menos tu mano o tu regazo. Si eres menor de 18 en Texas, cualquier uso de dispositivo inalámbrico al volante es rotundamente ilegal, y en todo el estado es ilegal que cualquiera textee y maneje bajo el §545.4251. Más allá de la ley, la razón es física: a 55 mph, los dos segundos que pasas viendo un texto son como 160 pies recorridos esencialmente a ciegas. Todo el resto de este curso está construido sobre una sola suposición — que tu teléfono está guardado antes de que el carro se mueva. Haz eso realidad y el resto funciona.",
+      "Antes de siquiera abrir la puerta, dale la vuelta al carro. Esto es parte de lo que el programa de Texas llama tareas de arranque, y toma como 15 segundos. Revisa que las llantas no se vean bajas ni dañadas, mira debajo y detrás del carro por si hay niños, mascotas, juguetes, bicicletas o cualquier otra cosa en el camino, confirma que las ventanas, los espejos y las luces estén limpios y sin grietas, y fíjate hacia dónde apuntan las llantas delanteras. La vuelta alrededor del carro importa más para lo que está bajito y cerca del carro, porque en cuanto te sientas, esas cosas desaparecen de tu vista.",
+      "Ese acto de desaparición tiene nombre. Tu espacio de operación del vehículo es el espacio alrededor de todo tu carro: el frente, la parte de atrás, los lados izquierdo y derecho, y las cuatro esquinas. Una parte la puedes ver desde el asiento del conductor y otra parte está escondida. Las partes escondidas son más grandes de lo que la mayoría de los conductores nuevos cree. Hay un tramo de piso frente a la defensa que no puedes ver por encima del cofre, y detrás del carro el área escondida puede ser lo bastante larga para ocultar a un niño pequeño o una bicicleta, sobre todo en una pickup o una SUV. Las esquinas de atrás a la izquierda y a la derecha son tus puntos ciegos, que cubren tus espejos y el vistazo por encima del hombro. El área baja justo alrededor de las defensas no la cubre nada más que la vuelta que diste antes de subirte, además de las cámaras y los sensores si el carro los tiene.",
+      "Prender el motor es un procedimiento corto, y el orden importa. Con el pie firme en el freno, confirma que la palanca de cambios esté en Park (o en Neutral con el clutch presionado en un carro estándar). Gira la llave o presiona el botón de arranque. Luego mira el tablero: la mayoría de las luces de advertencia se prenden un momento como prueba de focos y deben apagarse en unos segundos. Una luz roja que se queda prendida, como la de presión de aceite, la del sistema de frenos o la de temperatura del motor, significa que no debes manejar hasta que lo revisen. Abróchate el cinturón si todavía no lo has hecho, prende los faros si está oscuro, lloviendo o difícil de ver (muchos conductores los dejan prendidos también de día, porque así el carro se ve más fácil), y deja que el motor se asiente un momento en lugar de acelerarlo.",
+      "Arrancar la marcha es la primera vez que tu espacio de operación de verdad importa. Antes de meter Drive, quita el freno de mano, pon la direccional hacia donde vas, revisa tus espejos y voltea la cabeza para mirar por encima del hombro el punto ciego del lado hacia el que te vas a incorporar, porque un carro o un ciclista que viene por el carril va a estar justo donde tu espejo no ve. Luego sal solo a un hueco lo bastante grande para que nadie tenga que frenar por ti. Si vas a salir en reversa de una entrada de cochera o de un cajón de estacionamiento, el área escondida detrás del carro es el riesgo más grande de todo el viaje, así que retrocede despacio con la cabeza volteada y el pie listo sobre el freno.",
+      "El viaje no termina cuando te detienes. Las tareas después de manejar son la rutina de arranque al revés. Detente por completo, mantén el pie en el freno, pon Park y pon el freno de mano antes de quitar el pie del pedal, siempre, no solo en las subidas. Apaga los faros, los accesorios y el motor, y cierra las ventanas. Antes de abrir tu puerta, revisa el espejo lateral y mira por encima del hombro por si vienen bicicletas o carros, porque una puerta abierta hacia el tráfico puede matar a un ciclista. Luego mira el asiento de atrás por si hay niños, mascotas o algo de valor, llévate la llave y cierra el carro con seguro. Cada verano en Texas, revisar el asiento de atrás es el paso que salva vidas.",
+      "Cada carro hace estas tareas un poco diferente. Un carro tiene llave y otro botón de arranque; uno tiene freno de mano de pedal y otro un botón electrónico; uno cambia con palanca y otro con una perilla; y los símbolos de las luces de advertencia varían según la marca. Antes de manejar cualquier vehículo que no conoces, dedica unos minutos al manual del propietario, o pide al dueño que te enseñe dónde están los faros, los limpiaparabrisas, el desempañador, las intermitentes y el freno de mano, y qué significan los símbolos del tablero. Aprender un control en el acotamiento de una autopista bajo la lluvia es mucho peor que aprenderlo en la cochera."
     ],
     "keyPoints": [
       "Asiento: caderas atrás, ligera flexión de rodilla con el freno presionado hasta el fondo",
+      "Dale la vuelta al carro antes de subirte: llantas, luces, vidrios y cualquier cosa baja enfrente o detrás",
+      "Espacio de operación = frente, atrás, ambos lados y las cuatro esquinas; una parte se ve desde el asiento y otra está escondida",
+      "Arranque: pie en el freno, en Park, prende, y confirma que las luces de advertencia se apaguen",
+      "Después de manejar: detente, Park, freno de mano, motor apagado, revisa si vienen bicis antes de abrir la puerta, revisa el asiento de atrás, cierra con seguro",
+      "Los controles varían según el vehículo; usa el manual del propietario antes de manejar un carro que no conoces",
       "Manos en 9 y 3, nunca 10 y 2 — mantiene las manos fuera de la trayectoria de la explosión de la bolsa de aire",
       "El método de espejos BGE minimiza los puntos ciegos, pero nunca reemplaza el vistazo por encima del hombro",
       "Cinturón del hombro cruzando clavícula/pecho; cinturón del regazo bajo sobre los huesos de la cadera, no la panza",
@@ -3026,6 +3037,72 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 2,
         "why": "55 mph son como 80 pies por segundo, así que dos segundos son aproximadamente 160 pies recorridos sin tus ojos en la calle."
+      },
+      {
+        "q": "Tu espacio de operación del vehículo incluye:",
+        "options": [
+          "Solo el espacio justo delante de tu defensa",
+          "Los carriles a tu izquierda y derecha, pero no detrás de ti",
+          "Lo que se ve en tu espejo retrovisor",
+          "El frente, atrás, ambos lados y las cuatro esquinas, tanto lo visible como lo escondido"
+        ],
+        "correct": 3,
+        "why": "El espacio de operación rodea todo el carro. Una parte la ves desde el asiento; otra (las áreas bajas junto a las defensas, las esquinas de los puntos ciegos) está escondida."
+      },
+      {
+        "q": "¿Por qué darle la vuelta al carro antes de subirte?",
+        "options": [
+          "Los objetos bajos y los niños pequeños cerca del carro quedan escondidos en cuanto te sientas",
+          "El DPS lo exige antes de cada viaje",
+          "Le da tiempo al motor de calentarse",
+          "Deja que la presión de las llantas se asiente"
+        ],
+        "correct": 0,
+        "why": "Desde el asiento del conductor no puedes ver el piso justo alrededor de las defensas. La vuelta alrededor del carro es la única revisión que lo cubre."
+      },
+      {
+        "q": "Después de prender el motor, una luz roja de presión de aceite o del sistema de frenos se queda prendida. Debes:",
+        "options": [
+          "Manejar con cuidado hasta tu destino",
+          "Manejar unos minutos a ver si se apaga",
+          "Subirle al radio e ignorarla",
+          "No manejar hasta que revisen el problema"
+        ],
+        "correct": 3,
+        "why": "Las luces de advertencia deben apagarse unos segundos después de arrancar. Una luz roja que se queda prendida señala un problema que puede hacer inseguro el carro."
+      },
+      {
+        "q": "Cuando te estacionas, ¿cuándo debes poner el freno de mano?",
+        "options": [
+          "Solo en subidas empinadas",
+          "Siempre, después de poner Park y antes de soltar el pedal del freno",
+          "Solo en carros estándar",
+          "Nunca, porque desgasta los frenos de atrás"
+        ],
+        "correct": 1,
+        "why": "Poner el freno de mano siempre, antes de soltar el pedal, evita que el carro se ruede si Park se zafa o falla."
+      },
+      {
+        "q": "Antes de abrir tu puerta después de estacionarte en la calle, debes:",
+        "options": [
+          "Revisar el espejo y mirar por encima del hombro por si vienen bicicletas o carros",
+          "Tocar el claxon para avisar al tráfico",
+          "Abrirla rápido para que esté menos tiempo en el carril",
+          "Prender los limpiaparabrisas"
+        ],
+        "correct": 0,
+        "why": "Una puerta abierta hacia el tráfico puede golpear a un ciclista o ser golpeada por un carro que pasa. Primero mira, luego abre."
+      },
+      {
+        "q": "Vas a manejar el carro de un amigo por primera vez. La mejor forma de manejar los controles que no conoces es:",
+        "options": [
+          "Descifrarlos ya que vas en movimiento",
+          "Suponer que funcionan como los del carro de tu familia",
+          "Aprender las luces, los limpiaparabrisas, el desempañador, las intermitentes y el freno de mano con el manual del propietario o con el dueño antes de manejar",
+          "Evitar usar cualquier control que no reconozcas"
+        ],
+        "correct": 2,
+        "why": "Los controles y los símbolos de advertencia varían de carro a carro. Aprenderlos estacionado evita que andes buscándolos en el tráfico."
       }
     ],
     "worked": {
@@ -3061,7 +3138,23 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "Hacia dónde apuntas tus ojos es lo más grande que separa a un conductor experimentado y tranquilo de uno nuevo y nervioso, y la diferencia no son los reflejos — es la distancia focal. Los conductores nuevos tienden a clavarse en la defensa del carro que va justo enfrente, porque esa es la amenaza más cercana y se siente responsable vigilarla. En realidad es lo contrario. Quedarte viendo el carro de adelante significa que solo te enteras de un problema después de que ese conductor reacciona a él, y para ese punto estás demasiado cerca para hacer algo más que reaccionar de pánico.",
       "La solución es la primera regla del Sistema Smith: apunta alto al manejar. A velocidad de autopista, tus ojos deben pasar la mayor parte del tiempo como 12 a 15 segundos adelante en la calle — como un cuarto de milla a 55+ mph. Eso es lo bastante lejos para ver la reacción en cadena de luces de freno empezando tres carros adelante, el cierre de carril con los conos naranjas, el carro descompuesto en el acotamiento, todo mientras todavía tienes espacio para soltar el acelerador y responder suavemente en vez de pisar el freno de golpe. El carro que va justo enfrente no desaparece de tu conciencia; se queda en tu visión periférica, donde pertenece. Estás manejando toda la escena, no cuidando una sola defensa.",
-      "Apuntar alto no significa quedarte viendo un solo punto lejano y desconectarte. Significa un escaneo constante y deliberado: ojos lejos adelante la mayor parte del tiempo, con chequeos rápidos de tus espejos y la escena inmediata entretejidos. Y esos chequeos tienen que ser breves — la investigación de la NHTSA es contundente en que los vistazos fuera de la calle de dos segundos o más más o menos duplican tu riesgo de choque, por eso el estándar profesional trata medio segundo como lo más que debe durar un solo vistazo. A 55 mph hasta ese medio segundo son como 40 pies recorridos a ciegas. La habilidad no es nunca quitar la vista; es quitarla en rebanaditas disciplinadas y siempre regresar tus ojos lejos adelante en la calle."
+      "Apuntar alto no significa quedarte viendo un solo punto lejano y desconectarte. Significa un escaneo constante y deliberado: ojos lejos adelante la mayor parte del tiempo, con chequeos rápidos de tus espejos y la escena inmediata entretejidos. Y esos chequeos tienen que ser breves — la investigación de la NHTSA es contundente en que los vistazos fuera de la calle de dos segundos o más más o menos duplican tu riesgo de choque, por eso el estándar profesional trata medio segundo como lo más que debe durar un solo vistazo. A 55 mph hasta ese medio segundo son como 40 pies recorridos a ciegas. La habilidad no es nunca quitar la vista; es quitarla en rebanaditas disciplinadas y siempre regresar tus ojos lejos adelante en la calle.",
+      "Mirar lejos adelante es el primer paso de un proceso más grande. El programa de educación vial de Texas llama a ese proceso manejo del espacio y le da nombre a un sistema: SEE iT, que significa Buscar, Evaluar, Ejecutar en Texas (Search, Evaluate, Execute in Texas). El manejo del espacio significa mantener todo el tiempo suficiente espacio libre alrededor de tu carro para que, cuando algo salga mal, tengas el tiempo y el lugar para resolverlo. SEE iT es el ciclo de tres pasos que repites una y otra vez, cada pocos segundos, en cada viaje. Los conductores con experiencia hacen ese mismo ciclo sin pensarlo. Tú lo vas a hacer a propósito hasta que se vuelva automático.",
+      "Buscar significa salir a cazar información de forma activa, no solo apuntar los ojos hacia adelante. Apunta la vista a un área objetivo lejos en tu camino, como de 12 a 15 segundos adelante, y luego recorre toda la escena: la calle de enfrente, ambos lados de la calle, las entradas de cochera y las calles laterales, tus espejos como cada 5 a 8 segundos, y tus indicadores con vistazos rápidos. Buscas tres cosas en particular. Tu trayectoria de viaje es el espacio por donde va a pasar tu carro en los siguientes segundos. Tu línea de visión es qué tan lejos puedes ver de verdad a lo largo de esa trayectoria antes de que una loma, una curva, un camión o un edificio te tape la vista. Y buscas cualquier cosa que pueda meterse en tu camino: un carro asomándose de una cochera, un niño junto a un carro estacionado, luces de freno dos o tres carros adelante.",
+      "Tus ojos hacen dos trabajos distintos mientras buscas. La visión central es un cono angosto, de apenas unos grados, donde ves el detalle nítido. La usas para leer un letrero o para saber si las llantas de un carro empiezan a girar. La visión periférica (lateral) cubre todo lo demás, hasta unos 180 grados. Es mala para el detalle pero excelente para notar movimiento y color. Buscar bien usa las dos: la visión central brinca de objetivo en objetivo, mientras la periférica funciona como una alarma que jala tus ojos hacia cualquier cosa que se mueve en las orillas. Conforme sube la velocidad, los conductores notan menos en las orillas de la escena, y esa es una razón más por la que manejar más rápido exige mirar más lejos y recorrer la escena con más intención. Tus otros sentidos también ayudan. Puedes oír una sirena o un claxon, oler frenos calientes o anticongelante que se tira, y sentir por el asiento y el volante cuando una llanta se baja o el carro empieza a derrapar.",
+      "Evaluar significa decidir qué significa la información. Por cada cosa que encontraste, pregúntate: ¿qué podría hacer?, ¿qué tan probable es?, y ¿qué le haría a mi espacio? Los instructores de manejo describen cada área alrededor de tu carro como abierta, cerrada o cambiante. Un espacio abierto está libre y podrías moverte a él: un carril vacío a tu lado, un hueco completo de cuatro segundos adelante. Un espacio cerrado no está disponible: un carro a tu lado, una banqueta, un vehículo demasiado cerca enfrente. Un espacio cambiante está abierto ahora pero a punto de cerrarse, o cerrado ahora pero a punto de abrirse: un carro que te va alcanzando en el carril de junto, un ciclista al que estás por rebasar, un semáforo que lleva mucho rato en verde. De los espacios cambiantes vienen la mayoría de las sorpresas, así que se llevan la mayor parte de tu atención. Y cuando tu línea de visión es corta, como en la cima de una loma o en una curva cerrada, trata la parte de la calle que no ves como si ahí hubiera algo.",
+      "Ejecutar significa actuar según tu decisión, y solo tienes tres herramientas. Puedes cambiar tu velocidad (bajarle, acelerar o detenerte), cambiar tu posición (moverte dentro de tu carril o cambiar de carril) y comunicarte (direccionales, luces de freno, faros, claxon, contacto visual). Casi siempre la mejor ejecución es pequeña y temprana: soltar un poco el acelerador, recorrerte un poco a la izquierda en tu carril para darle espacio a la puerta de un carro estacionado, tocar el freno para que tus luces de freno avisen al conductor de atrás. Luego el ciclo empieza otra vez con una nueva búsqueda. Si te la pasas haciendo movimientos grandes y repentinos, es señal de que buscaste demasiado cerca o evaluaste demasiado tarde.",
+      "La mejor forma de practicar SEE iT es el manejo comentado: decir en voz alta lo que ves, lo que significa y lo que vas a hacer, mientras está pasando. Por ejemplo: 'Semáforo en verde adelante, y lleva rato en verde, así que puede cambiar. Una pickup esperando para dar vuelta a la izquierda cruzando mi carril. Un niño en bici en la banqueta de la derecha. Suelto el acelerador y pongo el pie listo sobre el freno.' Hablar te obliga a buscar de forma activa en lugar de solo quedarte viendo, y deja que tu padre instructor oiga lo que notas y lo que se te pasa. Los instructores de manejo lo usan tanto con conductores nuevos como con experimentados porque crea el hábito de detectar peligros temprano, que es la habilidad que más separa a los conductores con experiencia de los principiantes.",
+      "Puedes empezar a practicar el manejo comentado antes de tocar el volante. Viaja como pasajero con tu padre instructor y narra el recorrido con frases cortas; luego cambien de papel y escucha a tu papá o mamá narrar. Practica también con situaciones simuladas: mira un video de cámara de tablero o un recorrido en el simulador de práctica de este curso, haz pausa cada 10 a 15 segundos y di qué buscarías, si cada espacio alrededor del carro está abierto, cerrado o cambiante, y qué harías. Ya manejando, mantén los comentarios cortos y tranquilos, y quédate callado en situaciones complicadas si hablar empieza a quitarle atención al camino. La meta no es dar un discurso. Es el hábito de ver temprano y actuar temprano."
+    ],
+    "keyPoints": [
+      "Apunta la vista 12–15 segundos adelante; ningún vistazo fuera de la calle debe durar más de como medio segundo",
+      "SEE iT = Buscar, Evaluar, Ejecutar en Texas, el sistema de manejo del espacio que nombra el programa de Texas",
+      "Busca tu trayectoria de viaje, tu línea de visión y cualquier cosa que pueda meterse en tu camino; revisa los espejos cada 5–8 segundos",
+      "La visión central lee el detalle; la periférica detecta movimiento; a más velocidad notas menos en las orillas",
+      "Evalúa cada espacio como abierto, cerrado o cambiante; los espacios cambiantes causan la mayoría de las sorpresas",
+      "Ejecuta con velocidad, posición y comunicación: pequeño y temprano le gana a grande y tarde",
+      "Manejo comentado: di lo que ves, lo que significa y lo que vas a hacer"
     ],
     "sceneDescription": "Vas crucero en una autopista de 4 carriles. ¿Dónde deben estar enfocados tus ojos la mayor parte del tiempo?",
     "sceneTag": "ESCENARIO 03",
@@ -3174,6 +3267,94 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 2,
         "why": "Se queda en tu conciencia periférica — no necesitas fijarte en él, y hacerlo te ciega a la escena más grande."
+      },
+      {
+        "q": "En el sistema de manejo del espacio SEE iT de Texas, los tres pasos son:",
+        "options": [
+          "Señalar, Entrar, Salir",
+          "Buscar, Evaluar, Ejecutar",
+          "Detenerse, Evaluar, Escapar",
+          "Ver, Explicar, Salir"
+        ],
+        "correct": 1,
+        "why": "SEE iT significa Buscar, Evaluar, Ejecutar en Texas: encuentra la información, decide qué significa y luego actúa."
+      },
+      {
+        "q": "Un carro en el carril de junto te alcanza rápido por detrás y va a estar a tu lado en unos segundos. Ese espacio se describe mejor como:",
+        "options": [
+          "Abierto",
+          "Cerrado",
+          "Cambiante",
+          "Escondido"
+        ],
+        "correct": 2,
+        "why": "Está abierto ahorita pero a punto de cerrarse. Los espacios cambiantes como este causan la mayoría de las sorpresas, así que merecen la mayor parte de tu atención."
+      },
+      {
+        "q": "¿Qué parte de tu visión es la mejor para notar movimiento en las orillas de la escena?",
+        "options": [
+          "La visión periférica",
+          "La visión central",
+          "La visión nocturna",
+          "La percepción de profundidad"
+        ],
+        "correct": 0,
+        "why": "La visión periférica es mala para el detalle pero muy buena para detectar movimiento, así que te avisa para que mires algo con tu visión central."
+      },
+      {
+        "q": "Tu línea de visión es:",
+        "options": [
+          "La raya del carril que sigues al manejar",
+          "El ángulo de tu espejo retrovisor",
+          "La raya central de la calle",
+          "Qué tan lejos puedes ver de verdad a lo largo de tu camino antes de que una loma, una curva o un vehículo te tape la vista"
+        ],
+        "correct": 3,
+        "why": "La línea de visión es la distancia que puedes ver adelante en tu camino. Cuando es corta, bájale y trata la calle escondida como si ahí hubiera algo."
+      },
+      {
+        "q": "En el paso de Ejecutar de SEE iT, tus tres herramientas son:",
+        "options": [
+          "Claxon, luces altas e intermitentes",
+          "Acelerador, freno y radio",
+          "Espejos, direccionales y asiento",
+          "Cambiar la velocidad, cambiar la posición y comunicarte"
+        ],
+        "correct": 3,
+        "why": "Puedes ajustar la velocidad, ajustar tu posición dentro del carril o entre carriles, y comunicarte con direccionales, luces, claxon y contacto visual."
+      },
+      {
+        "q": "¿Cada cuánto debes revisar tus espejos al manejar normalmente?",
+        "options": [
+          "Como cada 5 a 8 segundos",
+          "Solo antes de cambiar de carril",
+          "Como una vez por minuto",
+          "Solo cuando alguien te toca el claxon"
+        ],
+        "correct": 0,
+        "why": "Revisar los espejos cada 5 a 8 segundos mantiene al día tu imagen del espacio detrás y a los lados de ti."
+      },
+      {
+        "q": "El manejo comentado significa:",
+        "options": [
+          "Hablar por un teléfono de manos libres mientras manejas",
+          "Describir en voz alta lo que ves, lo que significa y lo que piensas hacer",
+          "Dejar que un pasajero te diga cuándo dar vuelta",
+          "Escuchar los reportes de tráfico en el radio"
+        ],
+        "correct": 1,
+        "why": "Narrar el recorrido te obliga a buscar de forma activa y deja que tu instructor oiga qué peligros notas y cuáles se te pasan."
+      },
+      {
+        "q": "Te acercas a la cima de una loma y no puedes ver la calle más allá. Usando SEE iT, debes:",
+        "options": [
+          "Acelerar para pasarla rápido",
+          "Cambiarte al carril izquierdo para ver mejor",
+          "Tratar la calle escondida como si ahí hubiera algo: bajarle y estar listo para detenerte",
+          "Prender las luces altas de día"
+        ],
+        "correct": 2,
+        "why": "Una línea de visión corta significa menos tiempo para reaccionar. Bajarle te da espacio para resolver un carro parado o un peatón justo pasando la cima."
       }
     ]
   },
@@ -4575,7 +4756,12 @@ window.APEX_CURRICULUM_ES = {
       "Aquí está el choque que atrapa a más conductores nuevos que casi cualquier otro, y nunca se siente como tu culpa mientras está pasando. Te paras a dar vuelta a la izquierda. Miras el carril de enfrente. No ves carros. Avanzas. Y una motocicleta que jurarías que no estaba ahí hace un segundo se estrella contra tu puerta del conductor. No mentías cuando dijiste que miraste. Sí miraste. Tu cerebro simplemente no registró lo que tus ojos vieron.",
       "Esto se llama el efecto de \"mirar pero no ver\", y no es descuido — es cómo funciona de verdad la percepción humana. Cuando escaneas el tráfico, tu cerebro no está grabando un video. Está comparando con lo que espera encontrar, y en un camino espera manchas con forma de carro. Una motocicleta, una bicicleta o una persona a pie tiene una firma visual más chica y delgada. Cuando tu cerebro está ocupado buscando carros, esa firma chica se filtra antes de que llegue siquiera a tu atención consciente. Miraste directo a la moto y tu cerebro la borró calladito.",
       "La razón por la que esto te importa tanto específicamente: las motos y las bicis no reciben el beneficio de la duda que tu cerebro les da a los objetos grandes. Un vehículo de dos ruedas también es más difícil de juzgar en velocidad y distancia porque es angosto — no hay un ancho que cambie al acercarse para darle a tus ojos una pista clara. Así que una bici que en realidad viene rápido puede verse lenta y lejana, y te le metes enfrente. El arreglo no es \"mirar más fuerte\". Ya miraste. El arreglo es agregar un segundo escaneo aparte donde conscientemente pienses \"¿hay vehículos de dos ruedas? ¿hay peatones?\" — nombrar la cosa obliga a tu cerebro a de veras buscarla. Esa es la decisión que pone a prueba el escenario de abajo.",
-      "La ley de Texas también es más directa de lo que la gente espera aquí. Una motocicleta tiene derecho al uso completo de un carril bajo el §545.060(d) — no puedes pasarle apretado en el mismo carril ni tratarla como medio vehículo. Y aunque Texas NO tiene una ley estatal de paso a tres pies para bicicletas (un proyecto de ley de paso seguro fue famosamente vetado en 2009, así que las únicas reglas así son ordenanzas municipales en lugares como Austin y San Antonio), aun así estás obligado a rebasar a un ciclista a una distancia segura y sigues siendo responsable cuando no lo haces. Trata a cada vehículo de dos ruedas como un usuario completo del camino con un nombre y una familia, porque legal y moralmente, eso es exactamente lo que es."
+      "La ley de Texas también es más directa de lo que la gente espera aquí. Una motocicleta tiene derecho al uso completo de un carril bajo el §545.060(d) — no puedes pasarle apretado en el mismo carril ni tratarla como medio vehículo. Y aunque Texas NO tiene una ley estatal de paso a tres pies para bicicletas (un proyecto de ley de paso seguro fue famosamente vetado en 2009, así que las únicas reglas así son ordenanzas municipales en lugares como Austin y San Antonio), aun así estás obligado a rebasar a un ciclista a una distancia segura y sigues siendo responsable cuando no lo haces. Trata a cada vehículo de dos ruedas como un usuario completo del camino con un nombre y una familia, porque legal y moralmente, eso es exactamente lo que es.",
+      "La educación vial de Texas le da nombre al hábito que previene este choque: SEE iT, siglas en inglés de Buscar, Evaluar y Ejecutar en Texas (Search, Evaluate, Execute in Texas). Buscar significa escanear lejos hacia adelante, a los lados y atrás, incluida una búsqueda a propósito de vehículos de dos ruedas y personas a pie. Evaluar significa predecir lo que podrían hacer esos usuarios de la vía y calcular cuánto espacio y tiempo tienes. Ejecutar significa actuar: ajustar la velocidad, la posición en el carril y la distancia de seguimiento, y comunicarte con direccionales, luces y contacto visual. Hazlo todo el tiempo, no solo cuando algo ya se ve mal.",
+      "En una vuelta a la izquierda, SEE iT se ve así. Buscar: mira a través de la intersección hasta el otro lado, revisa los carriles de frente dos veces, una para carros y otra para motos y bicicletas, y revisa el cruce peatonal que vas a atravesar. Evaluar: un solo faro, o uno que se mueve un poco de lado a lado, probablemente es una moto; calcula su espacio con mucho margen, porque los vehículos angostos parecen más lejanos y más lentos de lo que en realidad están. Ejecutar: si no estás seguro, espera. Unos segundos de paciencia no te cuestan nada. Dar vuelta enfrente de una moto le puede costar la vida a alguien.",
+      "Los ciclistas necesitan el mismo cuidado. Espera que un ciclista se mueva a la izquierda para evitar basura, una coladera o la puerta de un carro que se abre, y espera que tome el carril completo cuando es demasiado angosto para compartirlo. Cuando lo rebases, baja la velocidad y hazte a un lado lo más que puedas con seguridad, de preferencia un cambio de carril completo. Si viene un carro en sentido contrario, quédate detrás del ciclista hasta que puedas rebasar con espacio. Después de rebasar, no te le cierres ni des vuelta a la derecha atravesándote en su camino. De noche, busca reflectores y luces pequeñas; una bicicleta puede llevar solo una lucecita trasera.",
+      "Los peatones son los más vulnerables de todos, y Texas subió las consecuencias en 2021 con la Ley Lisa Torry Smith. Un conductor que no se detiene ni cede el paso a un peatón en un cruce peatonal, o a una persona en bicicleta o scooter ahí, y le causa una lesión corporal comete un delito menor Clase A; si la lesión es grave, es un delito grave de cárcel estatal. Los conductores que dan vuelta son el mayor peligro: cuando das vuelta a la derecha con luz roja o a la izquierda con luz verde, las personas que cruzan la calle a la que vas a entrar tienen el derecho de paso, así que búscalas antes de buscar un hueco en el tráfico.",
+      "Dale a una moto el carril completo y más distancia de seguimiento: al menos cuatro segundos, más de noche o con lluvia. Un motociclista puede frenar rápido soltando el acelerador o bajando de velocidad sin que se prenda la luz de freno, y una moto puede detenerse en menos distancia que tu carro. Revisa tus espejos y tu punto ciego dos veces antes de cambiar de carril, porque una moto cabe fácilmente en un punto ciego. Un motociclista en un choque no tiene cinturón, ni bolsa de aire, ni carrocería de acero, y por eso el conductor del vehículo más grande tiene el mayor deber de cuidado."
     ],
     "sceneDescription": "Estás esperando para dar vuelta a la izquierda en una intersección. Volteas, no ves carros, y arrancas la vuelta. Una motocicleta te pega del lado del conductor.",
     "sceneTag": "ESCENARIO 08",
@@ -4684,6 +4870,72 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "El proyecto de ley estatal de paso seguro fue vetado en 2009; solo las ordenanzas locales fijan una distancia, pero aun así estás obligado a rebasar a una distancia segura y eres responsable si no lo haces."
+      },
+      {
+        "q": "En la educación vial de Texas, SEE iT significa:",
+        "options": [
+          "Detenerse, Entrar y Salir en las vueltas",
+          "Buscar, Evaluar y Ejecutar en Texas",
+          "Ver, Esperar y Escapar en el tráfico",
+          "Señalar, Evaluar y Entrar en Texas"
+        ],
+        "correct": 1,
+        "why": "SEE iT es el sistema de manejo del espacio de Texas: Buscar los riesgos, Evaluarlos y Ejecutar una respuesta segura."
+      },
+      {
+        "q": "Esperando para dar vuelta a la izquierda, ves que se acerca un solo faro. ¿Cuál es la mejor respuesta?",
+        "options": [
+          "Suponer que es un carro con un faro fundido que viene lejos",
+          "Dar vuelta rápido antes de que llegue",
+          "Echarle las luces altas",
+          "Tratarlo como una moto, calcular el espacio con mucho margen y esperar si no estás seguro"
+        ],
+        "correct": 3,
+        "why": "Un solo faro muchas veces es una moto. Los vehículos angostos parecen más lejanos y más lentos de lo que están, así que da margen extra."
+      },
+      {
+        "q": "Un ciclista va cerca de la orilla de tu carril y viene un carro en sentido contrario. Debes:",
+        "options": [
+          "Rebasar cerca y rápido",
+          "Tocar el claxon para que el ciclista se pase al acotamiento",
+          "Bajar la velocidad y quedarte detrás hasta que puedas rebasar con bastante espacio",
+          "Rebasar por la derecha del ciclista"
+        ],
+        "correct": 2,
+        "why": "Nunca te metas apretado junto a un ciclista por el tráfico de frente. Espera y luego rebasa con todo el espacio que puedas con seguridad."
+      },
+      {
+        "q": "Bajo la Ley Lisa Torry Smith, no ceder el paso a un peatón en un cruce peatonal y causarle una lesión corporal es:",
+        "options": [
+          "Un delito menor Clase A, o un delito grave de cárcel estatal si la lesión es grave",
+          "Solo una advertencia",
+          "Una multa de $25",
+          "No es infracción si tenías luz verde"
+        ],
+        "correct": 0,
+        "why": "La ley de 2021 convirtió en delito lesionar a un peatón en un cruce peatonal por no cederle el paso."
+      },
+      {
+        "q": "¿Por qué debes dejar al menos 4 segundos detrás de una moto?",
+        "options": [
+          "Las motos siempre van más lento que los carros",
+          "Un motociclista puede frenar rápido, a veces sin luz de freno, y puede detenerse en menos distancia",
+          "Solo hace falta de noche",
+          "Las motos no pueden frenar fuerte"
+        ],
+        "correct": 1,
+        "why": "Los motociclistas muchas veces frenan soltando el acelerador o bajando de velocidad, y una moto se detiene en menos distancia que tu carro."
+      },
+      {
+        "q": "El paso Ejecutar de SEE iT significa:",
+        "options": [
+          "Mirar lejos buscando peligros",
+          "Adivinar lo que harán otros conductores",
+          "Apuntar los peligros después de manejar",
+          "Actuar: ajustar la velocidad, la posición en el carril y el espacio, y comunicarte"
+        ],
+        "correct": 3,
+        "why": "Ejecutar es el paso de acción: velocidad, posición, distancia de seguimiento y comunicación."
       }
     ]
   },
@@ -4849,7 +5101,12 @@ window.APEX_CURRICULUM_ES = {
     "body": [
       "Imagina a la persona en ese acotamiento. Un policía asomándose a la ventana de un carro detenido. Un operador de grúa enganchando un choque. Un trabajador del TxDOT poniendo conos. Están parados a unos pies de un carril donde el tráfico va a 65, 70, a veces 80 millas por hora, y un carro a esa velocidad recorre como 100 pies cada segundo. Si tu espejo los roza, se acabó. Esa es toda la razón por la que existe la ley Move Over, y Texas la escribió después de enterrar a docenas de sus propios policías muertos en paradas de carretera.",
       "La regla vive en el Código de Transporte de Texas §545.157, y es más simple de lo que la gente cree. Cuando te acercas a un vehículo detenido con sus luces intermitentes en el acotamiento — policía, bomberos, ambulancia, una grúa, O un vehículo del TxDOT — le debes UNA de dos cosas. O te cambias de carril alejándote de él (el move-over), o, si de veras no puedes cambiarte de carril con seguridad, bajas la velocidad a 20 mph por debajo del límite publicado. En una zona de 65 eso significa bajar a 45. No te toca elegir 'mantener velocidad porque no están en mi carril' — estar en el acotamiento es exactamente la situación que cubre la ley.",
-      "El costo de equivocarte corre por dos lados. Legalmente, una primera infracción es una multa de $500 a $1,250, una reincidencia dentro de cinco años es de $1,000 a $2,000, y si causas lesiones corporales se vuelve un delito menor Clase A con hasta un año de cárcel y una multa de $4,000. Pero el costo real es el trabajador, porque a velocidad de carretera no hay segunda oportunidad — un espejo a 65 mph pega como un bate de béisbol. El escenario de abajo te pone en el carril derecho acercándote exactamente a esta situación, y tu trabajo es elegir la maniobra que tanto la ley como el humano en el acotamiento necesitan de ti."
+      "El costo de equivocarte corre por dos lados. Legalmente, una primera infracción es una multa de $500 a $1,250, una reincidencia dentro de cinco años es de $1,000 a $2,000, y si causas lesiones corporales se vuelve un delito menor Clase A con hasta un año de cárcel y una multa de $4,000. Pero el costo real es el trabajador, porque a velocidad de carretera no hay segunda oportunidad — un espejo a 65 mph pega como un bate de béisbol. El escenario de abajo te pone en el carril derecho acercándote exactamente a esta situación, y tu trabajo es elegir la maniobra que tanto la ley como el humano en el acotamiento necesitan de ti.",
+      "Move Over cubre a los vehículos que están detenidos. Otra regla distinta cubre a los vehículos de emergencia que vienen en movimiento hacia ti. Cuando una patrulla, un camión de bomberos, una ambulancia u otro vehículo de emergencia autorizado se acerca con la sirena o las luces intermitentes, debes cederle el paso. Si el tráfico lo permite, oríllate al lado derecho del camino, fuera de cualquier intersección, y detente hasta que pase, a menos que un policía te indique otra cosa. Si no puedes orillarte a la derecha, baja la velocidad y deja un camino libre.",
+      "Hacerlo bien es una secuencia, no un reflejo. Escúchalo a tiempo: mantén la música lo bastante baja para oír una sirena, y revisa tus espejos para ver de dónde viene el vehículo. Pon la direccional, baja la velocidad con suavidad y muévete a la derecha; no frenes de golpe en un carril con gente detrás de ti. Si ya estás dentro de una intersección, sigue hasta cruzarla y oríllate del otro lado. Si estás parado en un semáforo en rojo, quédate donde estás a menos que puedas hacerte a un lado con seguridad. Cuando pase el vehículo, fíjate si viene un segundo, porque muchas veces van en grupo, y luego pon la direccional e incorpórate.",
+      "También hay lugares donde no puedes estar. El manual de DPS dice que no puedes seguir a menos de 500 pies a un camión de bomberos que atiende una alarma, ni a una ambulancia con sus luces rojas intermitentes encendidas. No manejes ni te estaciones en la calle donde un camión de bomberos atendió una alarma, y nunca te estaciones donde bloquees la llegada o salida de una ambulancia. La curiosidad no tiene lugar en una emergencia; cada carro de más es un obstáculo más para la gente que intenta salvar una vida.",
+      "Vale la pena memorizar los números exactos de Move Over. En un camino con dos o más carriles en tu dirección, deja libre el carril más cercano al vehículo detenido. Si no puedes, o si solo hay un carril, baja a 20 mph menos del límite indicado. Si el límite indicado es menor de 25 mph, baja a 5 mph. El manual de DPS agrega un buen hábito para los camiones de correo, de reparto y de basura que se detienen seguido en el camino: avanza con precaución y cámbiate de carril antes de rebasarlos cuando puedas.",
+      "Usa SEE iT aquí también. Busca lejos adelante luces intermitentes en el acotamiento, porque a 65 mph necesitas mucha distancia para cambiar de carril con calma. Evalúa si el carril de tu izquierda está libre y si el tráfico detrás de ti está bajando la velocidad. Ejecuta a tiempo: pon la direccional, revisa tu punto ciego y cámbiate de carril, o empieza a frenar mucho antes de llegar al vehículo. Un cambio de carril tardío y repentino enfrente de un carro rápido puede causar justo el choque que la ley quiere evitar."
     ],
     "sceneDescription": "Vas en el carril derecho de una carretera de Texas. Adelante, en el acotamiento: una camioneta de TxDOT con luces amarillas intermitentes. Límite de velocidad 65. ¿Qué dice la ley?",
     "sceneTag": "ESCENARIO 09",
@@ -4958,6 +5215,61 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "Causar una lesión corporal la vuelve un delito menor Clase A (hasta un año de cárcel y una multa de $4,000); una reincidencia con lesiones es un delito grave de cárcel estatal."
+      },
+      {
+        "q": "Una ambulancia con sirena y luces intermitentes viene detrás de ti en una calle de la ciudad. Debes:",
+        "options": [
+          "Acelerar para mantenerte adelante",
+          "Detenerte de inmediato en tu carril",
+          "Orillarte a la derecha, fuera de la intersección, y detenerte hasta que pase",
+          "Seguirla de cerca para pasar el tráfico"
+        ],
+        "correct": 2,
+        "why": "Cede el paso al vehículo de emergencia que se acerca: oríllate a la derecha, fuera de las intersecciones, y detente hasta que pase."
+      },
+      {
+        "q": "Vas a la mitad de una intersección cuando oyes una sirena detrás de ti. ¿Qué debes hacer?",
+        "options": [
+          "Seguir hasta cruzar la intersección, luego orillarte a la derecha y detenerte",
+          "Detenerte en medio de la intersección",
+          "Echarte en reversa para salir de la intersección",
+          "Dar vuelta a la izquierda de inmediato"
+        ],
+        "correct": 0,
+        "why": "Nunca te detengas dentro de una intersección. Primero crúzala y luego oríllate."
+      },
+      {
+        "q": "¿Qué tan cerca puedes seguir a un camión de bomberos que atiende una alarma?",
+        "options": [
+          "50 pies",
+          "No a menos de 500 pies",
+          "A cualquier distancia si tienes cuidado",
+          "100 pies"
+        ],
+        "correct": 1,
+        "why": "El manual de DPS prohíbe seguir a menos de 500 pies a un camión de bomberos que atiende una alarma."
+      },
+      {
+        "q": "El límite indicado es de 20 mph y hay una grúa con luces intermitentes detenida junto a tu único carril. Move Over te exige bajar a:",
+        "options": [
+          "15 mph",
+          "10 mph",
+          "No necesitas bajar la velocidad",
+          "5 mph"
+        ],
+        "correct": 3,
+        "why": "Cuando el límite indicado es menor de 25 mph, debes bajar a 5 mph si no puedes dejar libre el carril."
+      },
+      {
+        "q": "Después de que te pasa un vehículo de emergencia, antes de volver al tráfico debes:",
+        "options": [
+          "Salir de inmediato para seguirlo",
+          "Fijarte si viene un segundo vehículo de emergencia, luego poner la direccional e incorporarte",
+          "Tocar el claxon para avisar que te mueves",
+          "Esperar el permiso de un policía"
+        ],
+        "correct": 1,
+        "why": "Los vehículos de emergencia muchas veces van en grupo. Revisa antes de volver al tráfico."
       }
     ]
   },
@@ -6018,9 +6330,18 @@ window.APEX_CURRICULUM_ES = {
       "Las penalidades por un DUI de menor de 21 en Texas están hechas para interrumpir tu vida, no solo tu fin de semana. Una primera infracción trae una suspensión de licencia de 60 días, una multa de hasta $500, un curso obligatorio de concientización sobre el alcohol, y posible servicio comunitario. Una segunda infracción empuja la suspensión hacia los 120 a 180 días, y los números suben de ahí.",
       "La suspensión es la parte que los adolescentes subestiman. Sesenta días sin licencia son dos meses de que alguien más te lleve a la escuela, al trabajo y a la práctica — o de que tú no llegues. Y como eres menor de edad, Texas también puede exigir un proceso de licencia ocupacional e involucramiento de tus papás nada más para recuperar privilegios limitados de manejo.",
       "El dinero tampoco para en la multa de $500. Los costos de corte, los honorarios de abogado, la clase de concientización y las cuotas de reinstalación de la licencia se acumulan rápido, pero la verdadera sangría es el seguro. Un DUI en tu historial puede duplicar o triplicar tu prima por tres a cinco años — eso son miles de dólares cobrados poquito a poco, mucho después de la noche que ya olvidaste.",
+      "¿Por qué toman alcohol los adolescentes si la ley es tan clara? Los investigadores señalan los mismos factores una y otra vez. La presión de grupo es el más grande: a veces es abierta (\"ándale, nomás una\"), pero más seguido es silenciosa, la sensación de que todos los demás están tomando y de que vas a llamar la atención si tú no. Otros factores son qué tan fácil es conseguir alcohol en casa o con amigos mayores, las actitudes y los antecedentes de la familia, el estrés, el aburrimiento, las ganas de sentirse mayor, la publicidad y las redes sociales que hacen ver el alcohol como algo normal y divertido, y un cerebro adolescente cuyas zonas de juicio y control de impulsos siguen desarrollándose hasta pasados los 20 años. Conocer estas presiones de antemano hace más fácil reconocerlas cuando aparecen.",
+      "Un dato útil para aterrizar: la mayoría de los adolescentes cree que muchos más de sus compañeros toman de los que en realidad toman. Cuando crees que \"todos lo hacen\", la presión se siente más grande de lo que es. Mucha gente en una fiesta tiene en la mano una bebida que no se está tomando, o un vaso con refresco. No eres el único que no quiere tomar, y casi nunca eres el único buscando cómo salirse.",
+      "Las consecuencias legales van más allá de manejar. Bajo el Código de Bebidas Alcohólicas, cualquier persona menor de 21 que posea, consuma, compre o intente comprar alcohol, o que use una identificación falsa, comete una infracción de menor en posesión, aunque no haya ningún carro de por medio. Como explicó el Módulo 1, una primera condena trae una multa de hasta $500, de 8 a 12 horas de servicio comunitario, un curso de concientización sobre el alcohol y una suspensión de licencia de 30 días, y las penalidades suben con cada reincidencia. Pueden seguir castigos en la escuela, la salida de equipos deportivos o clubes, la pérdida de becas y empleos, y un antecedente que aparece en las solicitudes. Un adulto que le da alcohol a un menor enfrenta hasta un año de cárcel y una multa de $4,000.",
+      "Hay una excepción que debes conocer porque puede salvar una vida. La ley de Texas protege a un menor de un cargo por posesión o consumo cuando ese menor llama al 911 por alguien que podría tener intoxicación por alcohol, es el primero en llamar, se queda en el lugar hasta que llega la ayuda y coopera con el personal médico y la policía. Las señales de intoxicación por alcohol incluyen confusión, vómito, respiración lenta o irregular, piel pálida o azulada, y no poder despertar. Nunca dejes a un amigo \"durmiéndose la borrachera\". Llama.",
+      "Decir que no funciona mejor cuando lo planeas antes de necesitarlo. Hazlo corto y repítelo: \"No, gracias, voy a manejar.\" Da una razón que cierre la plática: \"Tengo partido mañana\" o \"Mis papás me van a revisar.\" Propón otra cosa que hacer, ten tu propia bebida en la mano para que nadie te siga ofreciendo, o vete con un amigo que piense igual. Acuerda con tu papá o tu mamá un mensaje en clave que signifique \"ven por mí, sin preguntas esta noche\". Y nunca te subas a un carro con un conductor que ha estado tomando; vete con alguien sobrio o pide que vengan por ti.",
       "La conclusión limpia: para ti, el único BAC seguro es exactamente cero, y ese también es el legal. No hay cantidad de alcohol que sea a la vez legal para que manejes y no detectable en una prueba. Las matemáticas, la ley y tu tiempo de reacción apuntan todos a la misma respuesta, así que nunca tienes que hacer el cálculo en el momento — la respuesta siempre es cero."
     ],
     "keyPoints": [
+      "Factores del consumo de alcohol en menores: presión de grupo, acceso fácil, actitudes de la familia, estrés, publicidad y redes sociales, un cerebro que aún se desarrolla",
+      "Menor en posesión (menos de 21, no hace falta un carro): hasta $500, servicio comunitario, clase sobre el alcohol, suspensión de licencia de 30 días en la primera condena",
+      "Llamar al 911 por un amigo con intoxicación por alcohol protege al primero en llamar que se queda y coopera",
+      "Plan para negarte: un no corto, una razón, una alternativa, un mensaje en clave a tus papás, nunca subirte con un conductor que tomó",
       "21+: 0.08 es el límite per se de DWI (Código Penal de TX §49.01)",
       "Menor de 21: tolerancia CERO — cualquier alcohol detectable = DUI (Código de Bebidas Alcohólicas §106.041)",
       "Una cerveza puede poner a un adolescente pequeño en ~0.03 — el triple del umbral para menores de 21",
@@ -6108,6 +6429,50 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "La tolerancia cero hace de cero el límite legal, y cero también es el único nivel sin deterioro."
+      },
+      {
+        "q": "¿Qué factor se menciona más seguido como la mayor influencia en el consumo de alcohol de menores?",
+        "options": [
+          "El precio del alcohol",
+          "La presión de grupo, incluida la sensación silenciosa de que todos los demás están tomando",
+          "El clima",
+          "El tipo de carro que maneja el adolescente"
+        ],
+        "correct": 1,
+        "why": "La presión de grupo, abierta o callada, es el factor más común. El acceso, las actitudes de la familia, el estrés, la publicidad y un cerebro que aún se desarrolla también influyen."
+      },
+      {
+        "q": "Un joven de 17 años tiene una cerveza en la mano en una fiesta pero nunca maneja. Bajo la ley de Texas:",
+        "options": [
+          "No aplica nada porque no hay un carro de por medio",
+          "Solo se le puede acusar al anfitrión",
+          "Es legal en cualquier lugar con permiso de un papá",
+          "La posesión por un menor es una infracción que puede traer multa, servicio comunitario, una clase sobre el alcohol y suspensión de licencia"
+        ],
+        "correct": 3,
+        "why": "La infracción de menor en posesión no requiere manejar. Una primera condena puede traer hasta $500, servicio comunitario, un curso de concientización sobre el alcohol y una suspensión de licencia de 30 días."
+      },
+      {
+        "q": "Tu amigo tomó mucho, está vomitando y no despierta. Tienes 16 años. ¿Qué debes hacer?",
+        "options": [
+          "Llamar al 911, quedarte con tu amigo y cooperar; Texas protege al primero en llamar de un cargo de menor por alcohol",
+          "Dejarlo dormir para que nadie se meta en problemas",
+          "Llevarlo tú mismo a su casa en carro",
+          "Irte antes de que llegue la policía"
+        ],
+        "correct": 0,
+        "why": "Son señales de intoxicación por alcohol. Un menor que es el primero en llamar al 911, se queda y coopera está protegido de un cargo por posesión o consumo."
+      },
+      {
+        "q": "¿Cuál es la estrategia más fuerte para negarte?",
+        "options": [
+          "Aceptar una bebida para que dejen de insistir",
+          "Discutir sobre la ley hasta que se rindan",
+          "Un \"No, gracias, voy a manejar\" corto y repetido, más un mensaje en clave ya acordado con tus papás por si necesitas que vengan por ti",
+          "Fingir que tomas y luego manejar a casa"
+        ],
+        "correct": 2,
+        "why": "Un no corto y repetido con una razón funciona mejor, y una salida planeada (mensaje en clave, amigo sobrio) significa que nunca tienes que subirte con un conductor que tomó."
       }
     ],
     "worked": {
@@ -6150,6 +6515,11 @@ window.APEX_CURRICULUM_ES = {
       "La difenhidramina — el antihistamínico del Benadryl y de la mayoría de las medicinas nocturnas para gripa y alergia como el NyQuil — es el ejemplo principal. Los estudios han encontrado que la somnolencia de una dosis normal puede deteriorar el manejo tanto como un BAC alrededor de 0.05. Puedes estar totalmente sobrio según los estándares del alcohol y aun así estar químicamente deteriorado por algo que compraste en una gasolinera.",
       "Por eso importa la advertencia de la etiqueta. Cuando una caja dice \"no operar maquinaria pesada\" o \"puede causar somnolencia\", un carro es la maquinaria pesada — son 3,000 libras moviéndose a 70 mph. La advertencia no es texto legal para ignorar; es el fabricante diciéndote que la droga afecta exactamente los sistemas de los que depende el manejo.",
       "Los casos más traicioneros son las combinaciones y el tiempo. Dos sustancias que cada una se siente leve — una sola bebida más una pastilla para la alergia que da sueño, o THC más una receta — pueden apilarse en un deterioro serio, y \"cada una por sí sola estaba bien\" no es como funciona tu cerebro ni la ley. Lo mismo con el tiempo: una pastilla para dormir tomada a las 11 PM puede seguir en tu sistema, nublándote, en el viaje de la mañana.",
+      "¿Cuánto alcohol tiene en realidad una bebida? Lo puedes calcular. Multiplica el número de onzas por el porcentaje de alcohol (ABV) impreso en la etiqueta. Una cerveza de 12 onzas al 5 por ciento contiene 12 × 0.05 = 0.6 onzas de alcohol puro. Una copa de vino de 5 onzas al 12 por ciento contiene 5 × 0.12 = 0.6 onzas. Un trago de 1.5 onzas de licor de 80 grados proof (el proof es el doble del porcentaje, o sea 40 por ciento) contiene 1.5 × 0.40 = 0.6 onzas. Esas 0.6 onzas son una bebida estándar, y por eso el manual de DPS trata como iguales una cerveza, una copa de vino y un trago.",
+      "Las cuentas importan porque las bebidas reales casi nunca son estándar. Una cerveza artesanal de 16 onzas al 8 por ciento tiene 1.28 onzas de alcohol, un poco más de dos bebidas estándar. Una lata de 24 onzas de una bebida de malta al 8 por ciento tiene como 1.9 onzas, más de tres bebidas en una sola lata. Un vaso de fiesta preparado por un amigo puede tener fácilmente tres onzas de licor: dos bebidas que parecen una. Como el cuerpo elimina solo más o menos una bebida estándar por hora, alguien que \"nomás se tomó una\" de estas puede traer en el cuerpo el alcohol de dos o tres horas.",
+      "Los conductores jóvenes están sobrerrepresentados en los choques por manejar bajo la influencia, en Texas y en todo el país. Por milla manejada, los conductores de 16 a 19 años ya tienen casi tres veces más probabilidad que los de 20 años o más de estar en un choque mortal, porque tienen menos experiencia para detectar peligros y controlar el carro. Si se suma el alcohol u otra droga, las dos debilidades se multiplican: con el mismo BAC, un conductor joven y sin experiencia tiene más probabilidad de chocar que uno mayor y con experiencia. Por eso el límite legal para ti es cero, no 0.08.",
+      "Las drogas también cambian cómo ves, y la mayoría de las decisiones al manejar empiezan con tus ojos. El alcohol estrecha tu campo visual hacia la visión de túnel, hace más lento el reenfoque de tus ojos entre lo cercano y lo lejano, y hace que el deslumbramiento de los faros dure más. El cannabis hace más lento que notes y sigas el movimiento en las orillas de tu visión y altera el cálculo de profundidad y distancia. Los estimulantes como la cocaína, la metanfetamina o los medicamentos para el TDAH mal usados dilatan las pupilas, lo que empeora el deslumbramiento de noche, y cuando se pasa el efecto pueden dejar al conductor agotado de golpe. Los sedantes y los opioides pueden causar visión borrosa o doble y párpados pesados.",
+      "La tolerancia cero funciona mejor como una decisión para toda la vida, no como una regla de una noche. Decide ahora lo que vas a hacer, y no tendrás que decidir bajo presión. Aprende las señales de alerta de un problema en ti o en un amigo: tomar o usar drogas para lidiar con el estrés, necesitar más para sentir el mismo efecto, esconderlo, o que bajen las calificaciones, el deporte y las relaciones. La ayuda es confidencial: un papá o una mamá, un consejero escolar, un médico, o la Línea Nacional de Ayuda gratuita de SAMHSA al 1-800-662-4357, abierta las 24 horas.",
       "La regla limpia corta a través de todo: si una sustancia cambia cómo funciona tu cerebro o tu cuerpo, no manejas con ella — legal, recetada, o lo que sea. No preguntes \"¿esto está permitido?\". Pregunta \"¿esto cambia cómo pienso o me muevo?\". Si la respuesta honesta es sí, las llaves esperan. Esa sola pregunta cubre el cannabis, tus medicinas para la alergia, tu receta, y cualquier otra cosa, sin que tengas que memorizar una lista."
     ],
     "keyPoints": [
@@ -6158,7 +6528,10 @@ window.APEX_CURRICULUM_ES = {
       "Una tarjeta de cannabis medicinal da cero protección contra un DWI por manejar deteriorado",
       "\"Yo manejo mejor pacheco\" es un mito documentado — la velocidad más baja no compensa el déficit",
       "Sedantes de venta libre como la difenhidramina (Benadryl/NyQuil) pueden deteriorar como ~0.05 de BAC",
-      "La regla: si una sustancia cambia cómo funciona tu cerebro o tu cuerpo, no manejas con ella"
+      "La regla: si una sustancia cambia cómo funciona tu cerebro o tu cuerpo, no manejas con ella",
+      "Una bebida estándar = 0.6 oz de alcohol puro; onzas × ABV muestra cuántas bebidas tiene en realidad un vaso",
+      "Los conductores de 16 a 19 años tienen casi 3 veces más probabilidad por milla de estar en un choque mortal; el alcohol o las drogas multiplican ese riesgo",
+      "El alcohol y las drogas cambian la visión: visión de túnel, reenfoque más lento, recuperación más lenta del deslumbramiento"
     ],
     "quiz": [
       {
@@ -6240,6 +6613,61 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "La legalidad no es la prueba — el deterioro lo es. Si cambia cómo piensas o te mueves, no manejas con ella."
+      },
+      {
+        "q": "Una cerveza artesanal de 16 onzas tiene 8% de alcohol. ¿Más o menos cuántas bebidas estándar contiene?",
+        "options": [
+          "Menos de una",
+          "Exactamente una",
+          "Un poco más de dos",
+          "Cinco"
+        ],
+        "correct": 2,
+        "why": "16 × 0.08 = 1.28 onzas de alcohol. Una bebida estándar es 0.6 onzas, así que esta cerveza equivale a unas 2.1 bebidas."
+      },
+      {
+        "q": "¿Qué fórmula da las onzas de alcohol puro de una bebida?",
+        "options": [
+          "Onzas × porcentaje de alcohol (ABV)",
+          "Onzas ÷ proof",
+          "Calorías ÷ 100",
+          "Precio × onzas"
+        ],
+        "correct": 0,
+        "why": "Multiplica el tamaño en onzas por el ABV. Una cerveza de 12 onzas al 5%: 12 × 0.05 = 0.6 onzas, una bebida estándar."
+      },
+      {
+        "q": "¿Por qué los conductores jóvenes están sobrerrepresentados en los choques relacionados con el alcohol?",
+        "options": [
+          "Manejan carros más viejos",
+          "La policía solo les hace pruebas a los jóvenes",
+          "Manejan menos millas",
+          "La falta de experiencia y el alcohol se multiplican, así que los jóvenes chocan más con el mismo BAC"
+        ],
+        "correct": 3,
+        "why": "Los conductores nuevos ya chocan más por milla. El alcohol suma deterioro a la falta de experiencia, y por eso el límite para menores de 21 es cero."
+      },
+      {
+        "q": "Los estimulantes como la cocaína o los medicamentos para el TDAH mal usados pueden afectar el manejo de noche al:",
+        "options": [
+          "Mejorar la visión nocturna",
+          "Dilatar las pupilas, lo que aumenta el deslumbramiento, y luego dejar al conductor agotado cuando se pasa el efecto",
+          "No tener ningún efecto en los ojos",
+          "Afectar solo el oído"
+        ],
+        "correct": 1,
+        "why": "Las pupilas dilatadas dejan entrar más luz, así que los faros de frente deslumbran más tiempo, y el bajón cuando se pasa la droga trae cansancio repentino."
+      },
+      {
+        "q": "¿Cuál es un efecto del alcohol en la visión del conductor?",
+        "options": [
+          "Visión lateral más amplia",
+          "Recuperación más rápida del deslumbramiento",
+          "Un campo visual más estrecho y un reenfoque más lento",
+          "Mejor percepción de profundidad"
+        ],
+        "correct": 2,
+        "why": "El alcohol produce visión de túnel, hace más lento el enfoque y alarga la recuperación del deslumbramiento, así que se pierden los peligros de las orillas."
       }
     ],
     "worked": {
@@ -6476,7 +6904,15 @@ window.APEX_CURRICULUM_ES = {
       "Una cobertura que casi todos deberían agregar es la de Motorista Sin Seguro/Con Seguro Insuficiente, o UM/UIM. Es opcional en Texas, normalmente barata, y cubre TUS lesiones y daños cuando el otro conductor tiene la culpa pero no tiene seguro — o no tiene suficiente. Es la imagen en espejo de la responsabilidad civil: la responsabilidad civil protege a otros de ti, la UM/UIM te protege a ti de los bolsillos vacíos del otro.",
       "Y esos bolsillos vacíos son comunes aquí. Texas tiene una de las tasas más altas de conductores sin seguro del país — más o menos 1 de cada 7 conductores en el camino no carga ningún seguro. Así que el escenario que cubre la UM/UIM no es mala suerte rara; es un martes cualquiera. Si un conductor sin seguro te destroza el carro y te rompe el brazo, sin UM/UIM estás pagando por las dos cosas tú solo.",
       "Las aseguradoras están legalmente obligadas a OFRECERTE cobertura UM/UIM en Texas, y tienes que rechazarla por escrito si no la quieres. Esa regla existe precisamente porque tanta gente se la saltaría de otro modo y quedaría arruinada por un conductor sin seguro. Cuando veas esa línea en el formulario, la respuesta lista por default para un conductor joven es conservarla.",
-      "Júntalo todo y puedes leer tu propia póliza como un adulto. La responsabilidad civil (requerida, mínimo 30/60/25) maneja lo que les debes a otros. La de colisión y la amplia (opcionales) manejan tu propio carro, y solo tienen sentido mientras el carro valga lo suficiente para que valga la pena. La UM/UIM (opcional pero barata) maneja al conductor culpable que no puede pagar. Saber qué cubeta hace qué es la diferencia entre comprar seguro y nada más esperar haber comprado el tipo correcto."
+      "Júntalo todo y puedes leer tu propia póliza como un adulto. La responsabilidad civil (requerida, mínimo 30/60/25) maneja lo que les debes a otros. La de colisión y la amplia (opcionales) manejan tu propio carro, y solo tienen sentido mientras el carro valga lo suficiente para que valga la pena. La UM/UIM (opcional pero barata) maneja al conductor culpable que no puede pagar. Saber qué cubeta hace qué es la diferencia entre comprar seguro y nada más esperar haber comprado el tipo correcto.",
+      "El Departamento de Seguros de Texas (TDI, por sus siglas en inglés), la agencia estatal que regula a las aseguradoras, describe ocho tipos básicos de cobertura de auto. Ya conoces cinco: responsabilidad civil, colisión, amplia, UM/UIM y protección contra lesiones personales (PIP). Las otras tres son pagos médicos, remolque y mano de obra, y reembolso de renta de auto. Solo la responsabilidad civil la exige la ley. Todas las demás son una decisión, y una póliza es simplemente el conjunto de decisiones que tomaste, cada una con su propio límite o deducible.",
+      "La protección contra lesiones personales (PIP) paga las cuentas médicas tuyas y de tus pasajeros después de un choque, sin importar quién lo causó. También paga parte del ingreso que pierdes mientras no puedes trabajar y otros gastos, como pagarle a alguien para hacer tareas de la casa que no puedes hacer mientras estás lesionado. Las aseguradoras de Texas deben incluir PIP en toda póliza de auto, con al menos $2,500 por persona, a menos que la rechaces por escrito. Como la PIP paga rápido y no espera a que alguien decida la culpa, muchas veces es el primer dinero disponible después de un choque.",
+      "La cobertura de pagos médicos, que a menudo se llama MedPay, es una prima más limitada de la PIP. Paga las cuentas médicas y de funeral tuyas y de tus pasajeros, incluso cuando te lastimas viajando en el carro de otra persona o te atropellan mientras caminas o andas en bicicleta. A diferencia de la PIP, no reemplaza el ingreso perdido. Algunas familias cargan las dos; otras escogen una. De cualquier forma, la idea es la misma: la responsabilidad civil protege a otras personas, mientras que la PIP y MedPay protegen a la gente que va en tu propio carro.",
+      "La cobertura de remolque y mano de obra paga para remolcar tu carro cuando no se puede manejar, y paga trabajo en el camino como cambiar una llanta ponchada o pasarle corriente a una batería muerta. El reembolso de renta de auto paga una cantidad fija por día, hasta un límite, por un carro rentado mientras reparan el tuyo después de una pérdida cubierta o después de que te lo roban; algunas pólizas también pagan un taxi o un viaje de aplicación. Las dos son adiciones baratas, y las dos importan más a un conductor que no tiene otro carro y aun así tiene que llegar a la escuela o al trabajo.",
+      "Entiende cómo funcionan los deducibles antes de necesitar uno. El deducible es la parte de un reclamo que pagas tú. Lo pagas en los reclamos de colisión, amplia y UM/UIM de tu propia póliza. No pagas deducible cuando la aseguradora del otro conductor paga tu reclamo porque ese conductor tuvo la culpa. Un deducible más alto baja tu prima, pero escoge uno que de verdad podrías pagar mañana, porque un deducible de $1,000 que no puedes pagar deja tu carro parado en el taller.",
+      "¿Por qué el seguro cuesta tanto para un adolescente? Las aseguradoras fijan las tarifas según el riesgo, y el TDI menciona los factores principales: tu historial de manejo y de reclamos, dónde se guarda el carro (las ciudades cuestan más, y las tarifas pueden cambiar según el código postal), el tipo de carro (los deportivos, los de lujo y los que son caros de reparar cuestan más), cómo se usa el carro (ir y venir del trabajo cuesta más que manejar de vez en cuando) y, con algunas compañías, el historial de crédito. Los conductores nuevos todavía no tienen historial, y los menores de 25 chocan más seguido, así que empiezan alto. Cuando empiezas a manejar, tu familia debe avisarle a su aseguradora. Una compañía que se entera después puede cobrar la prima que faltó, negar un reclamo o negarse a renovar la póliza.",
+      "Puedes bajar ese costo. El TDI menciona descuentos por completar un curso de educación vial o de manejo defensivo, por equipo de seguridad como bolsas de aire, frenos antibloqueo y dispositivos antirrobo, por asegurar más de un carro o comprar otras pólizas con la misma compañía, y por un historial limpio sin reclamos. Muchas aseguradoras también ofrecen un descuento por buen estudiante, normalmente con un promedio de B o mejor, y programas basados en el uso (telemática) que miden cómo frenas, tu velocidad, el uso del teléfono y las millas de noche por medio de una aplicación o un aparato conectado al carro, y premian los hábitos seguros. Los descuentos no son automáticos: pídelos, y mándale tu certificado de Goodlane y tu boleta de calificaciones al agente de tu familia.",
+      "El seguro también se puede negar, cancelar o no renovar, y vale la pena conocer las razones porque la mayoría dependen de ti. En los primeros 60 días de una póliza, una compañía puede cancelarla por casi cualquier razón legal. Después de eso, Texas limita la cancelación a unas pocas causas: no pagar la prima, presentar un reclamo fraudulento, o una licencia de conducir o un registro suspendido o revocado, incluida la licencia de cualquier persona de tu casa que maneje el carro. Una compañía también puede negarse a renovar una póliza cuando se vence, por ejemplo después de infracciones graves como una condena por DWI o varios choques en los que tuviste la culpa, pero no puede negarse a renovar por tu edad. Las compañías deben avisar por escrito antes de cancelar, y la ley de Texas ahora les exige decirte por escrito por qué negaron, cancelaron o no renovaron tu póliza. Un conductor que pierde su cobertura puede tener que presentar un SR-22, comprobante de responsabilidad financiera futura, para conservar su licencia."
     ],
     "keyPoints": [
       "TX exige seguro de responsabilidad civil — ley de responsabilidad financiera, Código de Transporte Cap. 601",
@@ -6484,7 +6920,13 @@ window.APEX_CURRICULUM_ES = {
       "La responsabilidad civil cubre a OTROS, no a ti — tu propio carro y lesiones no quedan cubiertos por ella",
       "Colisión + amplia = \"cobertura amplia\" informal para tu propio carro",
       "La UM/UIM es opcional pero barata, y ~1 de cada 7 conductores de TX no tiene seguro",
-      "Solo responsabilidad civil es racional una vez que un carro vale menos de lo que cuesta cargar la cobertura amplia"
+      "Solo responsabilidad civil es racional una vez que un carro vale menos de lo que cuesta cargar la cobertura amplia",
+      "Las ocho coberturas del TDI: responsabilidad civil, colisión, amplia, UM/UIM, PIP, pagos médicos, remolque y mano de obra, reembolso de renta de auto",
+      "La PIP (al menos $2,500 por persona) paga cuentas médicas e ingreso perdido sin importar la culpa; viene incluida a menos que la rechaces por escrito",
+      "MedPay paga cuentas médicas y de funeral, pero no el ingreso perdido; remolque/mano de obra y renta de auto son adiciones baratas",
+      "Pagas deducible en tus propios reclamos de colisión, amplia y UM/UIM, no en los reclamos contra la aseguradora del conductor culpable",
+      "Descuentos: curso de educación vial o manejo defensivo, buen estudiante, telemática, equipo de seguridad, varios carros, historial limpio; pídelos",
+      "Después de 60 días, una póliza solo se puede cancelar por falta de pago, fraude, o licencia o registro suspendido o revocado"
     ],
     "quiz": [
       {
@@ -6566,6 +7008,83 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "La de colisión/amplia solo paga hasta el valor del carro, así que en un carro barato la prima puede superar cualquier pago."
+      },
+      {
+        "q": "¿Qué cobertura paga tus propias cuentas médicas Y parte de tu ingreso perdido después de un choque, sin importar quién lo causó?",
+        "options": [
+          "Responsabilidad civil por daño a la propiedad",
+          "Amplia",
+          "Reembolso de renta de auto",
+          "Protección contra lesiones personales (PIP)"
+        ],
+        "correct": 3,
+        "why": "La PIP paga cuentas médicas y parte del ingreso perdido tuyos y de tus pasajeros sin importar la culpa. Las aseguradoras de Texas la incluyen (al menos $2,500 por persona) a menos que la rechaces por escrito."
+      },
+      {
+        "q": "¿En qué se diferencia la cobertura de pagos médicos (MedPay) de la PIP?",
+        "options": [
+          "MedPay paga cuentas médicas y de funeral, pero no reemplaza el ingreso perdido",
+          "MedPay solo paga las cuentas del otro conductor",
+          "La ley de Texas exige MedPay y no exige PIP",
+          "MedPay solo aplica si no traías puesto el cinturón"
+        ],
+        "correct": 0,
+        "why": "Las dos pagan cuentas médicas tuyas y de tus pasajeros sin importar la culpa, pero solo la PIP también paga parte del ingreso perdido y otros gastos no médicos."
+      },
+      {
+        "q": "Tu carro no arranca en el estacionamiento de la escuela y necesita que le pasen corriente y un remolque. ¿Qué cobertura paga?",
+        "options": [
+          "Responsabilidad civil",
+          "Remolque y mano de obra",
+          "Motorista sin seguro",
+          "Colisión"
+        ],
+        "correct": 1,
+        "why": "Remolque y mano de obra paga para remolcar un carro que no se puede manejar y el trabajo en el camino, como pasar corriente o cambiar una llanta."
+      },
+      {
+        "q": "Otro conductor se pasa un semáforo en rojo y te choca, y su aseguradora acepta la culpa. ¿Pagas tu deducible de colisión?",
+        "options": [
+          "Sí, siempre",
+          "Solo si el daño pasa de $1,000",
+          "No — no pagas deducible en un reclamo que paga la aseguradora del conductor culpable",
+          "Solo si eres menor de 18"
+        ],
+        "correct": 2,
+        "why": "Los deducibles aplican a los reclamos de tu propia cobertura de colisión, amplia y UM/UIM. Cuando paga el seguro de responsabilidad civil del conductor culpable, no debes deducible."
+      },
+      {
+        "q": "¿Cuál de estas es una forma común en que un conductor adolescente puede bajar la prima del seguro de su familia?",
+        "options": [
+          "No decirle a la aseguradora que en la casa vive un conductor nuevo",
+          "Escoger un carro deportivo",
+          "Mantener un promedio de B o mejor y completar un curso de educación vial",
+          "Manejar sobre todo tarde en la noche, cuando las calles están vacías"
+        ],
+        "correct": 2,
+        "why": "Muchas aseguradoras dan descuentos por buen estudiante y por educación vial. Esconder a un conductor nuevo puede terminar en primas cobradas de atrás, reclamos negados o falta de renovación."
+      },
+      {
+        "q": "La póliza de tu familia lleva un año vigente. ¿Cuál es una razón legal para que la aseguradora la cancele antes de que se venza en Texas?",
+        "options": [
+          "Cumpliste 16 años",
+          "Una granizada dañó el carro",
+          "No se pagó la prima",
+          "Hiciste una pregunta sobre tu cobertura"
+        ],
+        "correct": 2,
+        "why": "Después de los primeros 60 días, una aseguradora de Texas solo puede cancelar por falta de pago, un reclamo fraudulento, o una licencia o registro suspendido o revocado. La edad nunca es una razón legal para no renovar."
+      },
+      {
+        "q": "Un programa de seguro basado en el uso (telemática) te premia por:",
+        "options": [
+          "Frenar suave, respetar los límites, no usar el teléfono y manejar pocas millas de noche",
+          "Manejar la mayor cantidad posible de millas",
+          "Apagar la aplicación en los viajes largos",
+          "Tener más de un teléfono"
+        ],
+        "correct": 0,
+        "why": "Los programas de telemática miden los hábitos de manejo con una aplicación o un aparato conectado al carro y bajan la prima por manejar de forma segura y predecible."
       }
     ],
     "worked": {
@@ -6683,7 +7202,7 @@ window.APEX_CURRICULUM_ES = {
     ]
   },
   "8.3": {
-    "title": "Presión de las llantas, fluidos, y las luces de advertencia que no puedes ignorar",
+    "title": "Mantenimiento, luces de advertencia y cómo planear un viaje",
     "body": [
       "Piensa en el mantenimiento básico del carro como el seguro barato que de verdad controlas. La mayoría de las descomposturas y un número sorprendente de los choques que dejan varados a los conductores adolescentes vienen de tres cosas aburridas que se ignoran: la presión de las llantas, los niveles de fluidos, y las luces de advertencia. Ninguna requiere un mecánico para vigilarla — requieren que tú mires, con un horario, antes de que algo falle a 70 mph.",
       "Empieza con las llantas, porque son la única parte de un carro de 3,000 libras que de verdad toca el camino. Revisa la presión como una vez al mes y antes de cualquier viaje largo, usando un medidor barato mientras las llantas están frías (manejar las calienta y echa a perder la lectura). Las llantas con poca presión se flexionan, se sobrecalientan, pierden agarre, y son la causa principal de reventones — la falla exacta que más probablemente meta a un conductor nuevo contra un guardarrail.",
@@ -6694,7 +7213,20 @@ window.APEX_CURRICULUM_ES = {
       "Más allá del aceite, aprende dónde viven los otros depósitos y más o menos cómo se ve lo \"normal\": el anticongelante (evita que el motor se sobrecaliente — nunca abras uno caliente), el líquido de frenos, y el líquido del limpiaparabrisas. No necesitas ser mecánico; necesitas reconocer cuándo uno está bajo o el color se ve raro, porque agarrarlo temprano es la diferencia entre un rellenado de $20 y un carro remolcado.",
       "Ahora el tablero, donde el color es todo el idioma. Una luz ámbar FIJA (check engine, ABS, tracción) significa \"algo necesita atención pronto, maneja suave y llévalo a revisar\" — es un problema, no una emergencia. Por lo general puedes terminar tu viaje y agendar el taller, pero no la ignores por semanas.",
       "Una luz ámbar de check engine PARPADEANTE es otro animal: significa una falla activa de encendido del motor que puede destruir tu convertidor catalítico — una parte cara — en un viaje corto. El ámbar parpadeante significa reduce la velocidad, deja de manejar en cuanto sea seguro, y llévalo a diagnosticar antes de volver a manejarlo. El parpadeo es el carro subiendo el \"pronto\" a \"ahora\".",
-      "Una luz ROJA es la única regla que nunca puedes doblar: rojo significa para el carro de forma segura tan pronto como te sea posible. Las advertencias rojas de presión de aceite, temperatura y frenos señalan que algo está fallando AHORA MISMO. Una luz roja de presión de aceite con el motor andando puede significar que el motor está perdiendo lubricación, y seguir manejando aunque sean 30 segundos puede convertir un problema de sensor en un motor agarrotado de $4,000. El ámbar pide; el rojo exige."
+      "Una luz ROJA es la única regla que nunca puedes doblar: rojo significa para el carro de forma segura tan pronto como te sea posible. Las advertencias rojas de presión de aceite, temperatura y frenos señalan que algo está fallando AHORA MISMO. Una luz roja de presión de aceite con el motor andando puede significar que el motor está perdiendo lubricación, y seguir manejando aunque sean 30 segundos puede convertir un problema de sensor en un motor agarrotado de $4,000. El ámbar pide; el rojo exige.",
+      "El manual del propietario es la herramienta de mantenimiento más útil que tienes, y casi nadie lo lee. Explica cada luz de advertencia de tu tablero específico, dice el tipo correcto de aceite y la presión de las llantas, y trae el calendario de mantenimiento: qué cambiar o revisar, y a qué millaje o cada cuánto tiempo. La mayoría de los manuales tienen dos calendarios, uno normal y uno de \"servicio severo\". El servicio severo incluye mucho del manejo normal en Texas: temporadas largas a más de 90°F, tráfico de ciudad de arrancar y frenar, muchos viajes cortos, caminos con polvo y remolcar. Si así se usa el carro, sigue el calendario severo. Si no encuentras el manual en papel, la mayoría de los fabricantes lo publican gratis en su sitio web.",
+      "El mantenimiento es de dos tipos. El mantenimiento programado se planea con anticipación según el manual: cambios de aceite y filtro, rotación de llantas (muchas veces cada 5,000 a 7,500 millas para que se gasten parejo), filtros de aire del motor y de la cabina, revisión de frenos y cambios de fluidos a ciertos millajes. El mantenimiento no programado es una reparación que no planeaste porque algo se gastó o se descompuso: una batería muerta, una balata gastada, un clavo en una llanta, una manguera con fuga. Cumplir con el primer tipo hace que el segundo sea menos frecuente y más barato. Guarda todos los recibos en una carpeta o en una nota en tu teléfono; un historial completo le ayuda al mecánico a encontrar problemas y sube el valor del carro cuando lo vendas.",
+      "Las llantas necesitan más que aire. La ley de Texas exige por lo menos 2/32 de pulgada de dibujo, y lo puedes revisar con un centavo (penny) de dólar: mételo en la ranura del dibujo con la cabeza de Lincoln hacia abajo y viéndote a ti. Si puedes ver la parte de arriba de su cabeza, el dibujo está en 2/32 o menos y hay que cambiar la llanta. La mayoría de las llantas también tienen unas barritas de desgaste a lo ancho de las ranuras; cuando el dibujo queda al ras con ellas, la llanta ya no sirve. Busca bultos, cortadas o grietas en el costado, y desgaste disparejo, que puede indicar mala alineación o presión incorrecta. Y revisa la llanta de refacción, que se desinfla en la cajuela igual que cualquier otra.",
+      "Los frenos casi siempre avisan antes de fallar. Un chillido agudo al frenar muchas veces viene de una pequeña lengüeta de metal que trae la balata para avisarte que ya está delgada. Un rechinido áspero, como de metal molido, significa que la balata puede haberse acabado y hay metal contra metal, lo que arruina los discos rápido. Otras señales: el carro se jala hacia un lado al frenar, el pedal se siente esponjoso o baja más de lo normal, o el volante o el pedal vibran. Cualquiera de estas significa revisar los frenos ya, no en el próximo cambio de aceite.",
+      "El calor es duro con los carros, y en Texas sobra. Aquí las baterías muchas veces duran solo de tres a cinco años, y el calor del verano acorta ese tiempo. Las señales de aviso son un arranque lento y forzado, luces débiles en marcha mínima, y una costra blanca o azul en las terminales de la batería. El sol también cuece los limpiaparabrisas hasta que dejan rayas; cámbialos una o dos veces al año y mantén lleno el depósito del líquido. Dale la vuelta al carro más o menos cada semana para revisar que funcionen los faros, las luces traseras, las luces de freno y las direccionales. Un amigo se puede parar detrás del carro mientras pisas el freno.",
+      "Usa tus sentidos. Un olor dulce, como de jarabe, muchas veces indica una fuga de anticongelante. Un olor a quemado puede ser aceite que gotea sobre el motor caliente o frenos que se quedan pegados. Los charcos debajo del carro cuentan una historia por su color: verde, anaranjado o rosa suele ser anticongelante; rojo muchas veces es fluido de transmisión o de dirección hidráulica; café o negro suele ser aceite del motor. Agua clara que gotea cerca del lado del pasajero de adelante en un día caluroso es normal; es la condensación del aire acondicionado. Ruidos, vibraciones u olores nuevos son el carro pidiendo atención mientras el arreglo todavía es barato.",
+      "Por último, revisa si hay llamados a revisión (recalls). Cuando un fabricante o la Administración Nacional de Seguridad del Tráfico en las Carreteras (NHTSA, por sus siglas en inglés) encuentra un defecto de seguridad, como bolsas de aire defectuosas o una fuga de gasolina, el fabricante emite un llamado a revisión y un concesionario tiene que arreglar el problema gratis. Escribe tu VIN de 17 caracteres en nhtsa.gov/recalls para ver si tu carro tiene un llamado pendiente. Hazlo cuando compres cualquier carro usado y más o menos dos veces al año después, porque los avisos se mandan por correo al dueño registrado y puede que nunca te lleguen.",
+      "El mantenimiento también importa antes de cualquier viaje largo, y eso nos lleva a planear el viaje. Planear un viaje significa decidir, antes de salir, a dónde vas, cómo vas a llegar, cuándo vas a manejar, y qué necesitan tú y el carro para el viaje. Su propósito es reducir el riesgo. Un conductor con un plan hace menos cambios de carril de último segundo, no va con prisa, no se sorprende con un camino cerrado, y puede concentrarse en manejar en lugar de en ubicarse. Para un viaje corto por la ciudad, el plan toma un minuto. Para un viaje largo, merece una tarde.",
+      "Empieza con la ruta. Mira todo el viaje en un mapa antes de salir, y escoge una ruta principal y una de respaldo. Revisa DriveTexas.org, el sitio de condiciones de los caminos del TxDOT, para ver construcción, trabajos de mantenimiento, cierres e inundaciones en el camino. Las zonas de trabajo significan carriles desviados, frenones repentinos y límites de velocidad más bajos, y las multas se duplican cuando hay trabajadores presentes, así que planea tiempo extra para ellas o una ruta que las evite. Fíjate también en las carreteras de cuota: muchas en Texas no tienen casetas de efectivo y le cobran al dueño del vehículo por correo o con una calcomanía de peaje (toll tag). Pon el destino en tu navegación antes de que el carro se mueva. Recuerda que los conductores menores de 18 no pueden usar el teléfono para nada mientras manejan, ni siquiera para navegar, así que deja que un pasajero te guíe, o hazte a un lado y estaciónate para cambiar la ruta.",
+      "Luego, escoge cuándo manejar. Evita las horas pico cuando puedas, revisa el pronóstico del tiempo y maneja de día cuando tengas opción, sobre todo en caminos que no conoces. Si se pronostican tormentas o inundaciones, aplaza el viaje; ningún destino vale manejar hacia un camino inundado. Si eres menor de 18, planea alrededor del toque de queda de medianoche a 5 a.m. Luego agrega un colchón de tiempo. Ir tarde empuja a los conductores a acelerar, pegarse demasiado y arriesgarse; salir 15 minutos antes quita la tentación.",
+      "Planea para el cansancio en los viajes largos. Texas es grande: de Houston a El Paso hay como 750 millas, más de un día completo de manejo. Duerme una noche completa antes de salir, y sigue el consejo del manual de parar por lo menos cada dos horas o 100 millas y no manejar más de ocho horas en un día. Planea dónde vas a parar, como las áreas de descanso del TxDOT, los centros de información turística o pueblos con gasolineras. Conoce las señales del sueño: bostezos, párpados pesados, salirte del carril, pasarte una salida o no recordar las últimas millas. Si las notas, sal del camino a un lugar seguro. Una siesta de 15 a 20 minutos ayuda; la cafeína tarda como 30 minutos en hacer efecto y no reemplaza el sueño. Si va contigo otro conductor con licencia, túrnense, siempre que el cambio respete las restricciones de tu licencia.",
+      "Prepara el carro un día antes. Revisa la presión de las llantas en frío, incluida la de refacción, y mira el dibujo. Revisa el aceite y el anticongelante, prueba todas las luces, y asegúrate de que funcionen los limpiaparabrisas y el líquido. Llena el tanque antes de salir de la ciudad, y en zonas apartadas como el oeste de Texas, donde las gasolineras pueden estar a 50 millas o más una de otra, vuelve a llenar cuando el tanque baje a más o menos un cuarto. Empaca un equipo básico de emergencia: agua para tomar, un cargador de teléfono, una linterna, un botiquín de primeros auxilios, cables para pasar corriente, triángulos reflectantes, una cobija y algo de comer. Asegúrate de que el registro y el comprobante de seguro estén en el carro. Acomoda el equipaje para que no te tape la vista, pon lo pesado abajo, y nunca cargues más peso que el límite impreso en la calcomanía del marco de la puerta.",
+      "Por último, comparte tu plan. Dile a tu papá, tu mamá o un amigo tu ruta, cuándo sales y cuándo esperas llegar, y avísales cuando pares o llegues. Si tus planes cambian o se te descompone el carro, alguien sabe dónde empezar a buscar. Un buen plan de viaje hace que el manejo sea más tranquilo y más seguro para todos en el carro."
     ],
     "keyPoints": [
       "Revisa la presión de las llantas cada mes con un medidor mientras las llantas están FRÍAS",
@@ -6702,7 +7234,13 @@ window.APEX_CURRICULUM_ES = {
       "El frío baja la presión ~1 PSI por 10°F; el TPMS (2008+) solo avisa cuando ya está ~25% baja",
       "Revisa el aceite del motor cada mes: carro en plano, motor apagado, limpia-vuelve a meter-vuelve a leer la varilla",
       "Color del tablero: ámbar fijo = precaución, ámbar parpadeante = para pronto, ROJO = para AHORA",
-      "Una luz roja de presión de aceite + 30 segundos de manejo pueden significar un motor de $4,000"
+      "Una luz roja de presión de aceite + 30 segundos de manejo pueden significar un motor de $4,000",
+      "Manual del propietario: luces de advertencia, fluidos y el calendario de mantenimiento; el calor de Texas y el tráfico de ciudad muchas veces piden el calendario de \"servicio severo\"",
+      "El mantenimiento programado se planea (aceite, rotaciones, filtros); el no programado es una reparación después de que algo se gasta o se descompone",
+      "El dibujo debe tener por lo menos 2/32 de pulgada — prueba del centavo: si ves la parte de arriba de la cabeza de Lincoln, cambia la llanta",
+      "Chillido, rechinido de metal, jalón o pedal esponjoso = revisión de frenos ya; busca llamados a revisión con tu VIN en nhtsa.gov/recalls",
+      "Planear un viaje: ruta más una de respaldo, DriveTexas.org para zonas de trabajo y cierres, el clima, un colchón de tiempo, la navegación lista antes de moverte",
+      "Viajes largos: para cada 2 horas o 100 millas, máximo 8 horas al día; prepara el carro, empaca un equipo de emergencia, comparte tu ruta y hora de llegada"
     ],
     "quiz": [
       {
@@ -6784,6 +7322,94 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "Rojo = para AHORA; seguir aunque sean ~30 segundos puede agarrotar el motor en una reparación de ~$4,000."
+      },
+      {
+        "q": "Pones un centavo de cabeza en la ranura del dibujo de una llanta y puedes ver la parte de arriba de la cabeza de Lincoln. ¿Qué te dice eso?",
+        "options": [
+          "La llanta tiene demasiado aire",
+          "El dibujo está bien para otro año",
+          "La llanta necesita rotación, nada más",
+          "El dibujo está en 2/32 de pulgada o menos y hay que cambiar la llanta"
+        ],
+        "correct": 3,
+        "why": "Texas exige por lo menos 2/32 de pulgada de dibujo. Ver la parte de arriba de la cabeza de Lincoln significa que el dibujo está en ese límite o por debajo."
+      },
+      {
+        "q": "¿Cuál es un ejemplo de mantenimiento NO programado?",
+        "options": [
+          "Un cambio de aceite al millaje que dice el manual del propietario",
+          "Cambiar una batería que se murió una mañana fría",
+          "Una rotación de llantas cada 6,000 millas",
+          "Cambiar el filtro de aire de la cabina según el calendario"
+        ],
+        "correct": 1,
+        "why": "El mantenimiento programado se planea con el manual. El no programado es una reparación después de que algo se gasta o falla, como una batería muerta."
+      },
+      {
+        "q": "Tus frenos empezaron a hacer un ruido áspero, como de metal molido. ¿Qué debes hacer?",
+        "options": [
+          "Llevar los frenos a revisar de inmediato — las balatas pueden estar gastadas hasta el metal",
+          "Esperar al próximo cambio de aceite programado",
+          "Subirle al radio; el ruido de los frenos es normal",
+          "Frenar más fuerte para que se quite el ruido"
+        ],
+        "correct": 0,
+        "why": "El chillido es un aviso temprano; el ruido de metal molido muchas veces es metal contra metal. Los frenos gastados alargan la distancia para parar y arruinan los discos rápido."
+      },
+      {
+        "q": "¿Dónde puedes revisar si tu carro tiene un llamado a revisión (recall) de seguridad pendiente?",
+        "options": [
+          "Solo esperando una carta por correo",
+          "En el costado de la llanta",
+          "Escribiendo el VIN en nhtsa.gov/recalls",
+          "En la oficina de impuestos del condado"
+        ],
+        "correct": 2,
+        "why": "La búsqueda de la NHTSA muestra cualquier llamado a revisión pendiente para tu VIN. Las reparaciones por llamado son gratis en un concesionario."
+      },
+      {
+        "q": "Según el manual del conductor, en un viaje largo debes parar por lo menos cada:",
+        "options": [
+          "30 minutos o 25 millas",
+          "Dos horas o 100 millas",
+          "Cinco horas o 300 millas",
+          "Vez que necesites gasolina, y en ningún otro momento"
+        ],
+        "correct": 1,
+        "why": "Para por lo menos cada dos horas o 100 millas y no manejes más de ocho horas al día. Los descansos regulares combaten el cansancio y la hipnosis de carretera."
+      },
+      {
+        "q": "Antes de un viaje por carretera, ¿qué sitio web muestra la información del TxDOT sobre construcción, cierres e inundaciones en las carreteras de Texas?",
+        "options": [
+          "TxDMV.gov",
+          "DriveTexas.org",
+          "nhtsa.gov/recalls",
+          "TexasSure"
+        ],
+        "correct": 1,
+        "why": "DriveTexas.org es el sitio de condiciones de los caminos del TxDOT. Revisarlo te deja planear alrededor de zonas de trabajo y cierres antes de salir."
+      },
+      {
+        "q": "Tienes 17 años y vas manejando a la casa de un primo en otra ciudad. ¿Quién debe hacer los cambios de navegación durante el viaje?",
+        "options": [
+          "Tú, con comandos de voz",
+          "Tú, pero solo en los semáforos en rojo",
+          "Un pasajero, o tú después de hacerte a un lado y estacionarte",
+          "Nadie — nada más adivina el camino"
+        ],
+        "correct": 2,
+        "why": "Los conductores menores de 18 no pueden usar un aparato inalámbrico mientras manejan, ni siquiera con manos libres. Pon la navegación antes de moverte; después, un pasajero te guía o tú te estacionas primero."
+      },
+      {
+        "q": "En un viaje por el oeste de Texas, ¿cuándo debes volver a llenar el tanque de gasolina?",
+        "options": [
+          "Cuando se prenda la luz de gasolina baja",
+          "Solo cuando esté completamente vacío",
+          "Cada vez que baje a más o menos un cuarto de tanque, porque las gasolineras pueden estar lejos",
+          "Una vez al día, sin importar el nivel"
+        ],
+        "correct": 2,
+        "why": "En zonas apartadas las gasolineras pueden estar a 50 millas o más. Llenar con un cuarto de tanque evita que te quedes sin gasolina entre pueblos."
       }
     ],
     "worked": {
@@ -7647,12 +8273,110 @@ window.APEX_CURRICULUM_ES = {
         ],
         "correct": 1,
         "why": "Dirige hacia un acotamiento abierto o una pendiente cuesta arriba donde puedas restar la velocidad restante con seguridad, con las intermitentes prendidas."
+      },
+      {
+        "q": "La parte de atrás de tu carro empieza a deslizarse hacia la derecha en una curva mojada. ¿Qué debes hacer?",
+        "options": [
+          "Pisar el freno de golpe para parar el derrape",
+          "Soltar el acelerador, mirar hacia donde quieres ir y girar suavemente en esa dirección",
+          "Girar el volante con fuerza a la izquierda y dejarlo ahí",
+          "Acelerar fuerte para enderezar el carro"
+        ],
+        "correct": 1,
+        "why": "En un derrape de las llantas traseras, suelta los pedales, mantén la vista en el camino que quieres seguir y dirige hacia allá con correcciones pequeñas y suaves. Corregir de más empieza un coleteo hacia el otro lado."
+      },
+      {
+        "q": "Tienes que frenar fuerte en un carro con frenos antibloqueo (ABS). El pedal vibra y hace ruido bajo tu pie. ¿Qué haces?",
+        "options": [
+          "Bombear el pedal rápido",
+          "Soltar el pedal — los frenos están fallando",
+          "Poner la palanca en estacionamiento",
+          "Mantener presión firme y constante en el pedal y esquivar el peligro con el volante"
+        ],
+        "correct": 3,
+        "why": "Con ABS, presiona firme y sostén. La vibración es el sistema trabajando, y te deja dirigir mientras frenas. Bombear es para frenos sin ABS o para un pedal que perdió presión."
+      },
+      {
+        "q": "Tus llantas derechas se salen del pavimento a un acotamiento blando a 50 mph. ¿Cuál es la forma más segura de recuperarte?",
+        "options": [
+          "Agarrar firme el volante, soltar el acelerador, bajar la velocidad montado en la orilla y regresar suavemente cuando esté libre",
+          "Dar un volantazo a la izquierda de inmediato para volver al camino",
+          "Frenar lo más fuerte que puedas",
+          "Acelerar para que el carro suba de nuevo al pavimento"
+        ],
+        "correct": 0,
+        "why": "Un volantazo a alta velocidad puede mandar el carro al otro lado del camino o voltearlo. Primero baja la velocidad, revisa el tráfico y luego regresa con un giro pequeño y suave."
+      },
+      {
+        "q": "Se te revienta una llanta delantera en la carretera. ¿Cuál es la primera reacción correcta?",
+        "options": [
+          "Frenar fuerte de inmediato",
+          "Girar bruscamente hacia el acotamiento",
+          "Agarrar firme el volante, mantener el carro derecho y soltar poco a poco el acelerador",
+          "Apagar el motor"
+        ],
+        "correct": 2,
+        "why": "Una llanta reventada jala el carro hacia el lado de la llanta. Agarra firme el volante, mantenlo derecho, deja que el carro baje la velocidad, luego frena suave y sal del camino cuando esté bajo control."
+      },
+      {
+        "q": "El acelerador se te atora y el carro sigue acelerando. ¿Qué debes hacer primero?",
+        "options": [
+          "Agacharte y jalar el pedal con la mano",
+          "Poner neutral, frenar firme y dirigir a un lugar seguro",
+          "Girar la llave para trabar el volante",
+          "Bombear el acelerador"
+        ],
+        "correct": 1,
+        "why": "Neutral desconecta la fuerza del motor de las llantas, y así los frenos pueden parar el carro. Apaga el motor solo cuando ya estés parado, para no perder la dirección hidráulica ni la asistencia de los frenos."
+      },
+      {
+        "q": "De repente el cofre se levanta y te tapa la vista a velocidad de carretera. ¿Qué haces?",
+        "options": [
+          "Parar en tu carril de inmediato",
+          "Seguir hasta la próxima salida",
+          "Mirar por el hueco debajo del cofre o por la ventana de un lado, bajar la velocidad, prender las intermitentes y salir del camino",
+          "Bajarte y cerrarlo mientras el carro sigue rodando"
+        ],
+        "correct": 2,
+        "why": "La mayoría de los cofres dejan un hueco abajo o una vista por la ventana de un lado. Úsalo para mantener tu carril mientras bajas la velocidad y sales del camino."
+      },
+      {
+        "q": "Ves humo saliendo de debajo del cofre. Después de orillarte y apagar el motor, ¿qué sigue?",
+        "options": [
+          "Abrir el cofre para ver qué se está quemando",
+          "Sacar a todos y alejarse por lo menos 100 pies, y luego llamar al 911",
+          "Quedarte en el carro con las ventanas cerradas",
+          "Manejar a la gasolinera más cercana"
+        ],
+        "correct": 1,
+        "why": "Abrir el cofre le da aire al fuego. Saca a todos, aléjense bien del carro y del tráfico, y deja que los bomberos se encarguen."
+      },
+      {
+        "q": "Se te descompone el carro y no puedes sacarlo de un carril de una autopista con mucho tráfico. ¿Qué es lo más seguro?",
+        "options": [
+          "Pararte detrás del carro para avisarle al tráfico",
+          "Quedarte adentro sin el cinturón puesto",
+          "Tratar de empujar el carro tú solo",
+          "Prender las intermitentes, sacar a todos por el lado contrario al tráfico y alejarse bien del carro antes de pedir ayuda"
+        ],
+        "correct": 3,
+        "why": "Un carro atorado en un carril con tráfico puede ser chocado. Saca a todos por el lado contrario al tráfico y aléjense bien. Pararse al lado o detrás de un carro descompuesto es uno de los lugares más peligrosos."
       }
     ],
     "body": [
       "Las fallas mecánicas se sienten como lo más aterrador que puede pasar al volante, pero las que se sobreviven comparten un patrón: el pánico mata más gente que la falla en sí. Un derrape o un pedal de freno muerto es un problema con un procedimiento, y el conductor que ha ensayado el procedimiento en su mente se compra los dos o tres segundos que hacen la diferencia. Este capítulo se trata de cargar esos procedimientos ahora, antes de que alguna vez los necesites.",
       "La falla total de frenos — el pedal hundiéndose hasta el fondo sin resistencia — es rara en un carro mantenido, porque los vehículos modernos usan un sistema hidráulico dividido (doble) específicamente para que una fuga todavía te deje algo de frenada. Pero raro no es nunca, y cuando pasa a velocidad tu instinto va a gritar \"pisa más fuerte\", lo cual no hace nada. La respuesta entrenada es una secuencia, y el orden importa tanto como los pasos: estás tratando de restar velocidad usando todo EXCEPTO los frenos hidráulicos fallados.",
-      "Aquí está la secuencia para grabarla: bombea el pedal primero, porque en muchas fallas la presión vuelve parcialmente después de unos cuantos bombeos rápidos. Si eso falla, baja de marcha para dejar que el motor arrastre tu velocidad hacia abajo — en un automático eso significa mover la palanca hacia marchas más bajas (D a 2 a 1), en un manual bajas escalonadamente por las marchas. LUEGO, solo una vez que hayas restado velocidad, aplica el freno de mano gradualmente — un jalón suave y constante, nunca un tirón, porque jalarlo de golpe bloquea las llantas traseras y te derrapa. Todo el tiempo, sigue dirigiendo hacia un acotamiento abierto o un escape cuesta arriba, con las intermitentes prendidas. La única cosa que NO debes hacer es apagar el motor: eso mata tu dirección hidráulica y cualquier asistencia de frenos que quede, convirtiendo una mala situación en una imposible de dirigir. Lee el escenario de abajo y escoge la secuencia que ejecutarías."
+      "Aquí está la secuencia para grabarla: bombea el pedal primero, porque en muchas fallas la presión vuelve parcialmente después de unos cuantos bombeos rápidos. Si eso falla, baja de marcha para dejar que el motor arrastre tu velocidad hacia abajo — en un automático eso significa mover la palanca hacia marchas más bajas (D a 2 a 1), en un manual bajas escalonadamente por las marchas. LUEGO, solo una vez que hayas restado velocidad, aplica el freno de mano gradualmente — un jalón suave y constante, nunca un tirón, porque jalarlo de golpe bloquea las llantas traseras y te derrapa. Todo el tiempo, sigue dirigiendo hacia un acotamiento abierto o un escape cuesta arriba, con las intermitentes prendidas. La única cosa que NO debes hacer es apagar el motor: eso mata tu dirección hidráulica y cualquier asistencia de frenos que quede, convirtiendo una mala situación en una imposible de dirigir.",
+      "Los derrapes son la otra emergencia del título de este capítulo. Un derrape pasa cuando las llantas pierden agarre, normalmente porque el conductor le pidió demasiado al carro en una superficie resbalosa: demasiada velocidad para la curva, demasiado freno, demasiado volante o demasiado acelerador. El peso de todo carro se mueve mientras manejas. Al frenar, el peso se va hacia adelante (cabeceo); al acelerar, se va hacia atrás; y al dar vuelta, el carro se ladea hacia afuera (balanceo), mientras que la guiñada es el carro girando sobre su centro, que es lo que pasa en un trompo. Los movimientos bruscos avientan el peso de un lado a otro y hacen más probable un derrape, por eso girar, frenar y acelerar con suavidad es lo que más importa en caminos mojados o con hielo.",
+      "En un derrape de las llantas traseras, la parte de atrás del carro se desliza de lado; a veces se le dice coleteo o sobreviraje. Suelta el acelerador y el freno, mira hacia donde quieres que vaya el carro y gira suavemente en esa dirección. Cuando el carro se endereza, la parte de atrás puede irse hacia el otro lado; prepárate para regresar el volante con correcciones cada vez más pequeñas. El error más común es corregir de más, un volantazo grande que manda el carro a un trompo hacia el otro lado. En un derrape de las llantas delanteras, o subviraje, el carro sigue derecho aunque las llantas estén giradas. Suelta el acelerador, no gires más el volante y espera un momento a que las llantas delanteras vuelvan a agarrar; luego gira suavemente hacia donde quieres ir.",
+      "Frenar fuerte es distinto con y sin frenos antibloqueo (ABS), y el manual del propietario te dice cuál tiene tu carro. Con ABS, presiona el pedal con firmeza y no lo sueltes. Vas a sentir vibración y tal vez oír un ruido áspero; es el sistema soltando y volviendo a aplicar los frenos muy rápido para que las llantas no se bloqueen, lo que te deja esquivar un peligro mientras frenas. No bombees los frenos ABS. Sin ABS, usa el frenado al límite: presiona firme hasta justo antes del punto en que las llantas se bloquean. Si se bloquean y el carro empieza a deslizarse, suelta lo suficiente para que las llantas vuelvan a rodar y luego aprieta otra vez. El control electrónico de estabilidad (ESC) y el control de tracción ayudan frenando llantas individuales y cortando la potencia del motor, pero ningún sistema puede crear agarre que no existe. Baja la velocidad antes de la curva o del tramo mojado.",
+      "Salirse del pavimento es una causa común de choques de un solo vehículo, y el instinto de dar un volantazo para regresar es lo que lo vuelve mortal. Si tus llantas derechas caen al acotamiento, agarra firme el volante, suelta el acelerador y frena suave si hace falta. Mantén el carro montado en la orilla del pavimento mientras bajas la velocidad. Cuando vayas despacio y no venga tráfico, gira el volante como un cuarto de vuelta para subir al pavimento, y enderézalo en cuanto las llantas delanteras estén de nuevo en el camino.",
+      "Una llanta reventada suena como un estallido y luego el carro jala fuerte hacia el lado de la llanta ponchada. Agarra firme el volante con las dos manos, mantén el carro derecho y suelta poco a poco el acelerador. No frenes fuerte, porque frenar mientras el carro jala puede hacerlo girar. Deja que baje la velocidad, luego frena suave y dirígete al acotamiento cuando esté bajo control. Cambia la llanta solo si estás bien lejos del tráfico; si no, pide ayuda.",
+      "Un acelerador atorado da miedo porque el carro sigue acelerando. Primero revisa si un tapete está trabando el pedal; si puedes zafarlo rápido con la punta del pie, hazlo. Si no, pon neutral, que desconecta el motor de las llantas, luego frena firme y dirige a un lugar seguro. El motor puede rugir fuerte; no pasa nada. Cuando ya estés parado, apaga el motor. En un carro con botón de encendido, normalmente tienes que sostener el botón unos tres segundos o presionarlo varias veces mientras vas en movimiento, así que aprende el método de tu carro en el manual antes de necesitarlo.",
+      "Si el motor se apaga mientras manejas, el carro no deja de funcionar de golpe, pero la dirección y los frenos pierden la asistencia y se vuelven mucho más pesados. Pon neutral y trata de volver a encender el motor. Si no arranca, dirige con firmeza hacia el acotamiento, empujando el volante y el pedal del freno más fuerte de lo normal, y usa el impulso del carro para salir del camino. Si lo que falla es la dirección, prende las intermitentes, suelta el acelerador y frena suave y poco a poco hasta parar. Quedarte sin gasolina funciona como una falla de motor, solo que se puede evitar: vigila el indicador, y si el motor empieza a fallar, pon la direccional y llega al acotamiento mientras todavía tienes velocidad.",
+      "Perder la vista hacia adelante es una emergencia aparte. Si el cofre se levanta, mira por el hueco de abajo o por la ventana del conductor, baja la velocidad, prende las intermitentes y sal del camino. Si los limpiaparabrisas fallan en un aguacero, baja la velocidad, usa las intermitentes y sal del camino en cuanto puedas hacerlo con seguridad. Si se te apagan los faros de noche, prueba el interruptor de los faros, las luces altas y las luces de estacionamiento, prende las intermitentes y sal del camino. Después de pasar por agua profunda, prueba los frenos con suavidad; los frenos mojados pueden quedar débiles hasta que los secas pisando el pedal ligeramente por una distancia corta.",
+      "El fuego es raro, pero debes saber los pasos. Si ves humo o llamas o hueles plástico quemado o gasolina, pon la direccional, sal del camino y apaga el motor. Saca a todos y aléjense por lo menos 100 pies del carro, lejos del tráfico, y llama al 911. No abras el cofre, porque la entrada de aire puede avivar el fuego, y nunca regreses por tus cosas.",
+      "Sea cual sea la falla, la meta es la misma: sacar el carro del camino con seguridad. Prende las intermitentes, pon la direccional, revisa los espejos y usa el impulso del carro para dirigirte lo más lejos que puedas hacia el acotamiento derecho, pasando la línea blanca y de preferencia a un lugar ancho y plano o a una rampa de salida. De noche, prende las luces de adentro. Levanta el cofre o amarra un trapo blanco a la manija de la puerta para mostrar que necesitas ayuda, y pon triángulos reflectantes si es seguro caminar hasta allá. Si el carro está bien fuera del camino, normalmente lo más seguro es quedarte adentro con el cinturón puesto mientras pides ayuda. Si el carro está atorado en un carril con tráfico o hueles gasolina, saca a todos por el lado contrario al tráfico y aléjense bien. Nunca te pares entre un carro descompuesto y el tráfico en movimiento. Lee el escenario de abajo y escoge la secuencia para la falla de frenos que ejecutarías."
     ]
   },
   "10.2": {
@@ -7860,7 +8584,7 @@ window.APEX_CURRICULUM_ES = {
     ]
   },
   "10.4": {
-    "title": "Examen final",
+    "title": "Punto de control del Módulo 10",
     "exam": [
       {
         "q": "Mínimo de horas de aula del curso para adolescentes de TX:",
@@ -8892,7 +9616,7 @@ window.APEX_CURRICULUM_ES = {
     ]
   },
   "12.3": {
-    "title": "Examen final del Módulo 12",
+    "title": "Punto de control final del Módulo 12",
     "exam": [
       {
         "q": "Bajo el Código de Transporte de TX §521.401, la pregunta del donante se hace:",

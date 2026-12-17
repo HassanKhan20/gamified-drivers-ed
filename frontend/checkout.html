@@ -48,6 +48,14 @@
     <p class="fam-err" id="err" role="alert"></p>
   </section>
 
+  <!-- Back from Stripe: access is granted only by Stripe's signed webhook, so we wait for it -->
+  <section class="fam-card" id="activatingView" hidden>
+    <p class="fam-eyebrow" data-en="Step 4 · Payment" data-es="Paso 4 · Pago">Step 4 · Payment</p>
+    <h1 class="fam-h1" data-en="Payment received, activating…" data-es="Pago recibido, activando…">Payment received, activating…</h1>
+    <p class="fam-sub" id="activatingMsg" role="status" data-en="We're confirming your payment with our payment processor. This usually takes a few seconds."
+       data-es="Estamos confirmando tu pago con nuestro procesador de pagos. Suele tardar unos segundos."></p>
+  </section>
+
   <p class="fam-warn" id="closed" hidden data-en="Enrollment opens after Goodlane is approved by the Texas Department of Licensing and Regulation (TDLR). No payment is taken before then."
      data-es="La inscripción abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe a Goodlane. No se cobra nada antes."></p>
 </main>
@@ -88,6 +96,8 @@
       location.href = list.some(function (e) { return e.status === 'active'; }) ? 'parent.html' : 'enroll.html';
       return;
     }
+    var stripeParam = new URLSearchParams(location.search).get('stripe');
+    if (stripeParam === 'success' && enr.id === qid) { waitForActivation(enr.id, enr.status); return; }
     if (enr.status === 'draft') { location.href = 'enroll.html?id=' + enr.id; return; }
     if (enr.status !== 'signed') { location.href = 'parent.html'; return; }
     enrollmentId = enr.id;
@@ -100,13 +110,41 @@
     $('forStudent').textContent = T('Student: ', 'Estudiante: ') + name;
     $('contractLink').href = 'contract.html?id=' + enr.id;
     $('payView').hidden = false;
+    if (stripeParam === 'cancelled') {
+      $('err').textContent = T('Payment cancelled. Nothing was charged.', 'Pago cancelado. No se cobró nada.');
+    }
+  }
+
+  // Polls the enrolment until the webhook has activated it. The redirect
+  // itself grants nothing.
+  function waitForActivation(id, status) {
+    $('activatingView').hidden = false;
+    var tries = 0;
+    async function poll() {
+      if (status === 'active') { location.href = 'parent.html?paid=1'; return; }
+      if (++tries > 45) {
+        $('activatingMsg').textContent = T(
+          'This is taking longer than usual. Your payment is safe. Refresh this page in a minute, or check your parent page.',
+          'Esto está tardando más de lo normal. Tu pago está seguro. Actualiza esta página en un minuto o revisa tu página de padre.');
+        return;
+      }
+      try {
+        var fam = await api('GET', '/api/family/me');
+        var e = (fam.enrollments || []).find(function (x) { return x.id === id; });
+        if (e) status = e.status;
+      } catch (err) {}
+      setTimeout(poll, 2000);
+    }
+    poll();
   }
 
   $('go').addEventListener('click', async function () {
     $('go').disabled = true; $('err').textContent = '';
     try {
-      await api('POST', '/api/checkout', { sku: 'ptde', enrollment_id: enrollmentId });
-      location.href = 'parent.html?paid=1';
+      var res = await api('POST', '/api/checkout', { sku: 'ptde', enrollment_id: enrollmentId });
+      var url = res && res.result && res.result.redirect_url;
+      // Stripe: go to its hosted page. Simulated (development): already paid.
+      location.href = url || 'parent.html?paid=1';
     } catch (e) {
       $('err').textContent = e.status === 503
         ? T('Payments are not available right now. Nothing was charged. Please try again later.',

@@ -63,8 +63,22 @@ export function stopTimer() {
   _state = null;
 }
 
+// Watching a required chapter video (scripts/compliance/required-media.js sets
+// window.APEX_MEDIA) counts as active: the student isn't typing or scrolling,
+// and focus sits inside the YouTube iframe. A hidden tab still pauses.
+function mediaWatching() {
+  try { return !!(window.APEX_MEDIA && window.APEX_MEDIA.isWatching()); } catch (_) { return false; }
+}
+function mediaHoldsFocus() {
+  try { return !!(window.APEX_MEDIA && window.APEX_MEDIA.holdsFocus()); } catch (_) { return false; }
+}
+
 function localTick() {
   if (!_state) return;
+  if (!document.hidden && mediaWatching()) {
+    _state.lastInputAt = Date.now();
+    if (_state.paused) maybeResume();
+  }
   if (document.hidden || _state.paused) return;
   if (window.APEX_TIMER_HOLD) return;  // required break or daily cap: nothing is credited
   if (Date.now() - _state.lastInputAt > _state.idleThresholdMs) {
@@ -81,7 +95,11 @@ function onVisibilityChange() {
   else maybeResume();
 }
 
-function onBlur() { pause('blur'); }
+function onBlur() {
+  // Clicking into the required video's iframe blurs the window; that is not
+  // leaving the lesson. Check after the focus move settles.
+  setTimeout(() => { if (!mediaHoldsFocus()) pause('blur'); }, 0);
+}
 function onFocus() { maybeResume(); }
 
 function pause(reason) {
@@ -102,6 +120,9 @@ async function flush() {
   if (!_state) return;
   const seconds = _state.pendingSeconds;
   if (seconds <= 0) return;
+  // Tamper signals seen since the last tick (tamper.js): the server credits
+  // this tick 0 s when it carries one.
+  const signals = (window.__apexTickSignals || []).splice(0);
   // Zero optimistically. If the server doesn't accept the tick (network drop
   // OR any non-2xx response — 429 rate limit, 500 server error, 401 session
   // expired), we re-credit so the next flush carries the time forward. The
@@ -113,7 +134,7 @@ async function flush() {
       method: 'POST',
       credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ lesson_id: _state.lessonId, seconds, signals: [] }),
+      body: JSON.stringify({ lesson_id: _state.lessonId, seconds, signals }),
       keepalive: true,  // lets the final flush survive page unload
     });
     if (!r.ok) {

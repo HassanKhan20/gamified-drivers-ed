@@ -1,198 +1,158 @@
-# POI-DE Coverage Matrix
+# POI-DE coverage matrix
 
-*Maps every topic in the TDLR Program of Instruction — Driver Education (POI-DE, Dec 2024 revision) to where it is covered in the APEX curriculum. The APEX module structure was authored before strict POI-DE alignment; this document shows that the substantive content is present even where the module names differ.*
-
----
-
-## How to read this document
-
-- **POI-DE topic** — the topic as named in the TDLR Program Guide.
-- **POI-DE module** — the module number TDLR assigns.
-- **APEX chapter(s)** — the chapter ID(s) in `frontend/scripts/curriculum.js` that cover it.
-- **APEX module** — which APEX module that chapter sits in.
-- **Coverage** — `Full`, `Partial`, `Cross-referenced`, or `Pending`.
-
-For TDLR reviewers: the substantive content for every POI-DE topic is delivered. The APEX module numbering reflects an internal pedagogy choice but does not change what is taught. The total instructional minutes (1,995+) and per-chapter time floors enforce the time requirement regardless of the module name on the wrapper.
+Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
+Status: checked on 2026-12-16 against the TDLR *Program of Organized Instruction for
+Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each module
+(units x.1.y).
 
 ---
 
-## Module 1 — Driver Education & the Highway Transportation System
+## 1. Method
 
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Course purpose, TDLR licensing context | 1.1 Welcome | M1 | Full |
-| Graduated licensing system | 1.2 The Texas licensing path | M1 | Full |
-| Highway transportation system overview | 1.1, 1.2 | M1 | Full |
-| Driver responsibility framework | 1.1 | M1 | Full |
-| Texas Driver Handbook reference | 1.1, ongoing throughout | M1 / All | Full |
-
-## Module 2 — Driving Tasks & Procedures
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Pre-drive checks (seat, mirrors, blind spots) | 2.1 Pre-drive | M2 | Full |
-| Visual habits, scanning, the 12-second rule | 2.2 12-second look-ahead | M2 | Full |
-| Smith System defensive driving framework | 2.x (Smith System chapter) | M2 | Full |
-| Lane changes, signals, merging | 2.x + 4.x | M2 / M4 | Full |
-| Acceleration and steady-state | 3.x | M3 | Full |
-
-## Module 3 — Vehicle Movements
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Steering technique, hand position, recovery | 3.1 Steering | M3 | Full |
-| Braking distance and technique | 3.2 Braking distance | M3 | Full |
-| Stability, traction, weight transfer | 3.3 Stability and traction | M3 | Full |
-| Turning, intersections, right-of-way | 4.1 Right-of-way | M4 | Full |
-| Parallel parking, three-point turn, reversing | 4.2 Parallel parking, 4.3 U-turns/3-point | M4 | Full |
-| Freeway entry, exit, merging, lane discipline | 4.4 Freeway entry, exit, and lane discipline | M4 | Full (added) |
-
-## Module 4 — Driver Readiness
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Physical readiness | 6.2 Night driving (fatigue), 7.x impairment | M6 / M7 | Cross-referenced |
-| Emotional / mental readiness | 7.x, 11.4 traffic stops (de-escalation) | M7 / M11 | Full |
-| Risk perception | 5.x, 6.x | M5 / M6 | Full |
-| Community Safety Education Act (TX HB 2305) | 11.4 Traffic stops / CSEA | M11 | Full |
-| Texas Driving with Disabilities Program | 12.2 Disability registry | M12 | Full |
-
-## Module 5 — Risk Management
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Defensive driving principles | 2.x Smith System | M2 | Full |
-| Following distance | 2.2 12-second look-ahead | M2 | Full |
-| Hazard perception | 1.3 Pedestrian pop-up, 1.4 Late yellow, hazard.html | M1 + games | Full |
-| Street racing — TX Transp Code §545.420 | 11.2 Street racing | M11 | Full |
-| Work zones — SB 1366 effective 2026-05-01 | 11.3 Work zones | M11 | Full |
-| Driving with Disabilities registry | 12.2 Disabilities | M12 | Full |
-
-## Module 6 — Environmental Factors
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Weather effects (rain, fog, ice, wind) | 6.1 Rain, 6.3 Fog/dust/ice | M6 | Full |
-| Light conditions (sun glare, night, dawn/dusk) | 6.2 Night driving & glare | M6 | Full |
-| Road conditions (gravel, construction, debris) | 11.3 Work zones, 6.3 mixed | M11 / M6 | Full |
-| Traffic density and time-of-day | 5.x, 9.3 GDL curfew | M5 / M9 | Full |
-
-## Module 7 — Distractions
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Cognitive distraction | 6.4 Distraction chemistry | M6 | Full |
-| Visual / manual distraction | 6.4 phones, 7.x | M6 / M7 | Full |
-| Texas anti-texting law | 9.2 Anti-texting law | M9 | Full |
-| Provisional license phone ban | 1.2 Licensing path | M1 | Full |
-| Passenger distraction (provisional restrictions) | 1.2, 9.3 GDL | M1 / M9 | Full |
-| Other in-vehicle distractions (food, audio, GPS) | 6.4 distraction chemistry | M6 | Full |
-
-*Note: POI-DE structures distraction as its own module. APEX integrates it into "Hazardous Conditions" (M6) and "Texas-Specific Laws" (M9). Content coverage is complete; module name differs.*
-
-## Module 8 — Alcohol and Other Drugs
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| BAC, legal limit, physiological effects | 7.1 BAC and 0.02 | M7 | Full |
-| Texas zero tolerance (under-21) | 7.1 | M7 | Full |
-| Prescription and OTC drugs | 7.x | M7 | Full |
-| Implied consent + ALR refusal | 7.3 Implied consent | M7 | Full |
-| Marijuana and impairment | 7.x | M7 | Full |
-
-## Module 9 — Adverse Conditions
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Extreme weather (rain, ice, fog, wind, dust) | 6.1, 6.3 | M6 | Full |
-| Skid recovery | 10.1 Skid recovery & brake failure | M10 | Full |
-| Mechanical emergencies (brake failure, blowout) | 10.1 | M10 | Full |
-| Vision restrictions (night, glare) | 6.2 Night & glare | M6 | Full |
-| Crash response and emergency procedures | 10.2 After a crash | M10 | Full |
-| First aid basics for crash scenes | 10.3 First aid at a crash scene | M10 | Full (added) |
-
-## Module 10 — Vehicle Requirements
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Texas inspection, registration, insurance | 8.2 Registration, inspection, title transfer | M8 | Full |
-| Vehicle maintenance basics | 8.x | M8 | Full |
-| Minimum insurance requirements (30/60/25) | 8.x + 10.3 final exam | M8 / M10 | Full |
-| Equipment requirements (lights, brakes, tires) | 8.x, 10.x | M8 / M10 | Full |
-| Title transfer, lemon law, consumer protection | 8.4 Buying a used car — title, lemon law, traps | M8 | Full (added) |
-
-## Module 11 — Consumer Responsibilities
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Buying a vehicle: contracts, financing | 8.4 Buying a used car — title, lemon law, traps | M8 | Full (added) |
-| Insurance shopping and claims | 8.x | M8 | Full |
-| Human trafficking awareness — TX SB 9, §1001.107 | 11.1 Human trafficking | M11 | Full |
-
-## Module 12 — Personal Responsibilities
-
-| POI-DE Topic | APEX Chapter | APEX Module | Coverage |
-|---|---|---|---|
-| Anatomical gifts — TX Transp Code §521.401 | 12.1 Anatomical gifts | M12 | Full |
-| Driving with Disabilities — TX HB 1554 / §521.142(g) | 12.2 Disability registry | M12 | Full |
-| Civic duty, traffic-stop interactions (CSEA) | 11.4 Traffic stops | M11 | Full |
-| Mature driver considerations | (deferred) | — | Pending |
+- The instructional text of every chapter in `frontend/scripts/curriculum.js` (body,
+  key points, scenarios and knowledge-check questions) was searched with a regular
+  expression for each POI unit and lettered item checked. The chapter list shows where
+  the topic is actually taught (number of matches in brackets where it helps).
+- **Covered**: the topic is taught in the chapters listed. **Partial**: some lettered
+  items are taught and others are not, or only mentioned in passing. **Not found**: no
+  instructional text matches.
+- A search hit shows the topic is present, not that it is taught to the depth the POI
+  expects. TDLR's reviewer should read the chapters named.
+- Our modules are not numbered like the POI's. The POI's per-module classroom
+  progress assessments (1.1.8, 2.1.7, 3.1.5, …, 12.1.1) are covered by our 12 server-graded
+  module tests and the 30-question final exam, all with 70 % mastery (Specification 03).
+- The POI's in-car phases (x.2, x.3) are delivered by the parent-instructor and recorded
+  in the driving log (`backend/drivelog.py`, Specification 04), not by the online course.
 
 ---
 
-## Cross-cutting topics (Texas statute compliance)
+## 2. Matrix
 
-Topics required by Texas statute that APEX covers regardless of module assignment:
+### POI Module One: Traffic Laws (Module 1 must total at least 6 hours; ours: 420-minute floor)
 
-| Required by | Topic | APEX coverage |
-|---|---|---|
-| TX SB 9 / Ed Code §1001.107 | Human trafficking awareness | 11.1 |
-| TX HB 2305 / Ed Code §1001.110 | Community Safety Education Act | 11.4 |
-| TX SB 1366 (eff. 2026-05-01) | Work-zone penalty enhancements | 11.3 |
-| TX Transp Code §545.420 | Street racing penalties | 11.2 |
-| TX Transp Code §521.401 | Anatomical gifts (organ donor question) | 12.1 |
-| TX HB 1554 / §521.142(g) | Texas Driving with Disabilities Program | 12.2 |
-| TX Transp Code §724.011 | Implied consent | 7.3 |
-| TX Transp Code §545.157 | Move Over / Slow Down law | 9.2, 5.3, 11.3 |
-| TX Transp Code §521 | Graduated Driver License (GDL) | 1.2, 9.3 |
-| Lisa Torry Smith Act | Unmarked crosswalks | 9.2 |
-| TX speed law tiers (§545.351–§545.356) | Reasonable and prudent standard | 9.4 (added) |
-| TX Title Transfer (§501.145) | 30-day title transfer rule | 8.4 (added) |
-| TX Lemon Law (Tex. Occ. Code Ch. 2301) | Used vehicle consumer protection | 8.4 (added) |
-| TX Good Samaritan (Civ Prac §74.151–§74.152) | First aid duty and protections | 10.3 (added) |
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 1.1.1 | Introduction (HTS, driving as a privilege) | 1.1, 1.2, 1.6 | Covered | |
+| 1.1.2 | Your licence to drive (learner licence, classes, restrictions, endorsements, suspension, registration, insurance) | 1.2, 1.6, 1.7, 9.3 | Covered | |
+| 1.1.3 | Right-of-way (intersections, railroad crossings, Move Over §545.157, school buses, pedestrians) | 1.8, 4.1, 5.3, 5.4, 5.6, 11.3 | Covered | |
+| 1.1.4 | Traffic control devices (signs, signals, markings) | 1.9, 1.10 | Covered | |
+| 1.1.5 | Controlling traffic flow (signals incl. hand signals, passing, parking, backing, following interval, oversize vehicles, speed limits incl. beaches, lights, freeways, fatigue, emergencies, work zones) | 1.11, 1.12, 3.2, 4.4, 5.2, 6.6, 9.4, 10.1, 11.3 | Covered | Oversize: 1.11, 5.2. Beaches: 1.12, 9.4. Work zones: 6.6, 11.3 (the 2025 work-zone law, SB 1366, is mentioned once, in 3.2). |
+| 1.1.6 | Alcohol and other drugs (intoxication offences, open container, ALR, implied consent, minors) | 1.13, 7.1, 7.2, 7.3 | Covered | |
+| 1.1.7 | Cooperating with other roadway users (vulnerable users, Good Samaritan, bicycles, motorcycles, trucks, light rail, NEVs, horses, farm equipment, scooters, open truck beds, law-enforcement stops, false ID, DPS keys to safe driving, cargo, carbon monoxide) | 1.14, 1.15, 5.1, 5.2, 10.3, 11.4 | Covered | |
+
+### POI Module Two: Driver Preparation
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 2.1.1 | Pre-drive tasks | 2.1 | Covered | |
+| 2.1.2 | Occupant protection (belts, airbags, child seats, hot cars) | 2.5, 1.15 | Covered | Teen belt-use statistics only in passing (2.5, 9.1). |
+| 2.1.3 | Symbols and devices (warning lights, mirrors, glare) | 8.3, 2.1, 2.3 | Covered | |
+| 2.1.4 | Starting tasks | 2.1, 8.3 | Partial | "Vehicle operating space" (2.1.4(B)) not found. |
+| 2.1.5 | Vehicle operation and control tasks | 2.2, 2.3, 3.1 | Covered | |
+| 2.1.6 | Post-drive tasks | 10.1, 2.5 | Partial | Brief. |
+
+### POI Module Three: Vehicle Movements
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 3.1.1 | Visual and mental attention, communication (fields of vision, targeting, roundabouts) | 2.2, 2.3, 4.1 | Partial | Roundabouts: one mention (4.1). |
+| 3.1.2 | Reference points | 4.2 | Partial | One mention. |
+| 3.1.3 | Vehicle balance (weight transfer) | 3.3 | Partial | Roll / pitch / yaw (3.1.3(E)) not found. |
+| 3.1.4 | Vehicle maneuvers (lane change, turnabouts, parking) | 2.3, 4.2, 4.3, 4.4 | Covered | |
+
+### POI Module Four: Driver Readiness
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 4.1.1 | Driving practices | 1.12, 1.15, 12.2 | Partial | Route planning (D, E) and commentary driving (F, G) not found. |
+| 4.1.2 | Fatigue | 1.12, 7.2 | Covered | |
+| 4.1.3 | Aggressive driving | 1.15 | Partial | Four mentions, one chapter. |
+| 4.1.4 | Community Safety Education Act | 11.4 (with the TDLR "Flashing Lights" video), 1.15 | Covered | Taught in our Module 11. |
+| 4.1.5 | Texas Driving with Disabilities Program (all five items) | 12.2, 1.6 | Covered | Taught in our Module 12. |
+
+### POI Module Five: Risk Reduction (Management)
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 5.1.1 | Risk factors (incl. street racing §545.420) | 1.2, 1.12, 11.2 | Partial | Top five Texas crash contributing factors (K) and crash rates by age (L) only in passing. |
+| 5.1.2 | Space management | 2.2, 5.2, 6.2, 6.3 | Partial | We teach the Smith System and space cushions; the POI's "SEE iT" system is not named. |
+
+### POI Module Six: Environmental Factors
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 6.1.1 | Environmental characteristics (intersections, roadway types) | 1.8, 1.12, 4.1, 4.4 | Covered | |
+| 6.1.2 | Environmental risk factors (night, rain, fog, dust, ice) | 6.1, 6.2, 6.3 | Partial | Low / moderate / complex risk environments named once (2.5). |
+
+### POI Module Seven: Distractions
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 7.1.1 | Distractions (phones, texting law, passengers) | 6.4, 9.2, 9.3 | Covered | |
+| 7.1.2 | Divided-attention performances | 7.1, 9.2 | Partial | Few mentions. |
+
+### POI Module Eight: Alcohol and Other Drugs
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 8.1.1 | The alcohol and other drugs problem | 1.13, 7.1 | Covered | |
+| 8.1.2 | Alcohol-related crash problems | 1.13, 7.1, 7.2 | Partial | Factors behind underage drinking (E) not found. |
+| 8.1.3 | Physiological effects (BAC, elimination) | 1.13, 7.1 | Covered | |
+| 8.1.4 | Psychological effects | 1.13, 7.2 | Covered | |
+| 8.1.5 | Other drugs (incl. combined effects) | 7.2, 1.13 | Covered | |
+| 8.1.6 | Zero tolerance | 7.1, 1.13 | Covered | |
+
+### POI Module Nine: Adverse Conditions
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 9.1.1 | Adverse weather and reduced visibility (incl. Turn Around Don't Drown) | 6.1, 6.2, 6.3, 1.12 | Covered | |
+| 9.1.2 | Traction loss (hydroplaning, skids) | 6.1, 3.3, 10.1 | Covered | |
+| 9.1.3 | Emergencies (crash duties, first aid) | 10.1, 10.2, 10.3 | Covered | |
+
+### POI Module Ten: Vehicle Requirements
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 10.1.1 | Vehicle malfunctions | 8.3, 10.1 | Covered | |
+| 10.1.2 | Vehicle maintenance | 8.3 | Covered | |
+| 10.1.3 | Trip planning | 1.10 | Not found | One passing mention only. |
+
+### POI Module Eleven: Consumer Responsibilities
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 11.1.1 | Vehicle use and ownership (buying, costs, financing, inspection) | 8.4, 8.2 | Covered | |
+| 11.1.2 | Vehicle insurance | 1.7, 8.1 | Partial | Liability, PIP, uninsured/underinsured, collision and comprehensive covered; medical payments not found; towing and rental only in a knowledge-check question (8.1). |
+| 11.1.3 | Environmental protection and litter prevention | 11.7 | Covered | |
+| 11.1.4 | Anatomical gifts | 12.1 | Covered | |
+| 11.1.5 | Recreational water safety (TPWD video) | 11.6 (with the TPWD "Never Happens" video) | Covered | |
+| 11.1.6 | Human trafficking | 11.1 | Covered | |
+
+### POI Module Twelve: Personal Responsibilities
+
+| POI unit | Topic | Goodlane chapters | Status | Notes |
+|---|---|---|---|---|
+| 12.1.1 | Comprehensive classroom progress assessment | Final exam (server test, 30 questions from all 12 banks) | Covered | Specification 03. |
+| 12.1.2 | Driver licensing (A–D privilege and responsibility; E documents) | 1.2, 9.3 | Partial | Insurance discount (E), job opportunities incl. becoming a driver education instructor (F), and additional driver education courses (G) not found. |
 
 ---
 
-## Honest gaps (still pending)
+## 3. Items not found or partial (to add before submission)
 
-The 2026-05-14 gap-fill pass added dedicated chapters for freeway entry/lane discipline (4.4), used-car title/lemon law (8.4), TX speed-law tiers (9.4), and crash-scene first aid (10.3). The following POI-DE-suggested topics remain not covered. None are statutorily required for course approval, but TDLR may request additions during review:
-
-1. **Mature / senior driver-aging considerations** — POI-DE suggests a chapter on age-related physiological changes affecting driving. Not present in APEX. Not statutorily required. Pending.
-2. **Detailed roadway design (curves, hills, intersection geometry)** — partially covered through scenario chapters; no dedicated module.
-3. **Cargo / load securement** — minimal coverage; not central to teen DE.
-4. **Towing basics** — not covered; not central to teen DE.
-
-For each gap above, the APEX team's position is that the topic is either covered by adjacent content (curves discussed in 6.x, intersections in 4.1, etc.) or is not a teen-DE priority. If TDLR's reviewer requests dedicated chapters on any of these during application review, APEX commits to authoring them within 30 days.
-
----
-
-## Summary
-
-| Metric | Value |
+| POI item | What is missing |
 |---|---|
-| POI-DE modules with full coverage | 12 of 12 |
-| POI-DE topics with full coverage | 48 of 50 (96%) |
-| POI-DE topics with partial / cross-referenced coverage | 2 of 50 (4%) |
-| POI-DE topics with no coverage | 0 of 50 (mature-driver topic deferred, not required) |
-| Texas-mandated statutory topics | All present |
-| Total APEX instructional minutes | 2,055 (after gap additions) |
-| AMI minimum floor (§84.501) | 1,920 |
-| Buffer | +135 minutes |
-| Total chapters | 54 across 12 modules |
+| 2.1.4(B) | Vehicle operating space |
+| 3.1.3(E) | Roll, pitch and yaw |
+| 4.1.1(D)–(G) | Route planning; commentary driving and how to practise it |
+| 5.1.1(K)–(L) | Top Texas crash contributing factors; crash rates by age (passing mentions only) |
+| 5.1.2 | The "SEE iT" space management system by name |
+| 8.1.2(E) | Factors that influence underage drinking |
+| 10.1.3 | Trip planning |
+| 11.1.2 | Medical payments coverage; towing and labour, rental reimbursement (only in a quiz) |
+| 12.1.2(E)–(G) | Insurance discount; job opportunities in the HTS incl. driver education instructor; additional courses |
+| 3.1.1, 3.1.2, 4.1.3, 7.1.2 | Present but thin (roundabouts, reference points, aggressive driving, divided attention) |
 
----
-
-*This matrix is maintained alongside `curriculum-table-of-contents.md`. When a chapter is added, moved, or retired in `frontend/scripts/curriculum.js`, this document is updated to reflect the change. The matrix is a living document, not a one-time application artifact.*
-
-**Last reviewed:** 2026-05-14
-**Reviewer:** APEX founder; pending instructor-of-record co-sign
+These gaps are also listed in `README.md` (Known gaps). The content-time shortfall in
+Specification 02 §7 is a separate issue: adding the missing items above would also add
+instructional minutes.

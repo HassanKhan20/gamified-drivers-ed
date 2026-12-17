@@ -1,88 +1,110 @@
-# APEX Driver Education — TDLR Application Packet
+# Goodlane TDLR application packet (draft)
 
-This folder contains the documents that accompany the APEX online driver education provider license application filed with the Texas Department of Licensing and Regulation (TDLR) via the Versa Online Licensing System.
+Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
+Course: online classroom phase of Parent-Taught Driver Education (PTDE), English and
+Spanish.
 
-The intent of the packet is to give TDLR's Education and Examination Division a complete view of:
-1. The provider (who is applying, the bond, the assumed-name registration).
-2. The course (curriculum aligned to POI-DE, 1,995 instructional minutes, mandated content topics).
-3. The technical compliance with 16 TAC §§84.500 and 84.501 (the "adequate testing and security measures" required for online providers).
-4. The accommodations and accessibility plan required by §84.40.
-
----
-
-## Documents in this packet
-
-| File | Purpose | Status |
-|---|---|---|
-| **`00-course-description-cover.md`** | Application cover. Provider info, course summary, attachment list, signature lines for founder + instructor of record. | DRAFT — needs provider legal name, owner info, instructor license number filled in |
-| **`01-identity-validation-spec.md`** | Personal-validation identity questions per §84.501 — 25-prompt curated bank, 90-second window, lockout math. | Complete |
-| **`02-time-on-task-spec.md`** | Anti-skip timer enforcement per §84.501 — chapter_seconds source-of-truth, per-tick cap, minimum-minute floors, 1,920-minute total. | Complete |
-| **`03-multimedia-comprehension-spec.md`** | Comprehension gates for clips >180 seconds per §84.501. Engine in place; zero clips currently registered. | Complete |
-| **`04-records-retention-spec.md`** | Append-only audit event log + 3-year retain_until per §84.81. Sample SQL queries TDLR could run. | Complete |
-| **`05-engagement-and-tamper-signals-spec.md`** | Active-participation monitoring per §84.501 — visibility, multi-tab, devtools, paste-into-quiz, rapid-input bursts. | Complete |
-| **`06-ada-accommodation-plan.md`** | Reasonable accommodation plan per §84.40 — WCAG 2.1 AA target, accommodations by disability category, request process. | Complete |
-| **`curriculum-table-of-contents.md`** | Full 12-module table of contents with minute floors. Mandated-content basis citations. | Complete |
-| **`poi-de-coverage-matrix.md`** | Maps every POI-DE topic to the APEX chapter that covers it. Surfaces 94% full / 6% cross-referenced coverage and explicit pending gaps. | Complete |
-| **`sample-question-bank.md`** | 25 sample questions across all 12 modules. Full bank exceeds 200 questions. | Excerpt |
+**Status (2026-12-16): draft, not filed.** Every statement in these documents was
+checked against the code on this date and names the file and function it relies on.
+Nothing here claims approval, a filing, a bond, or acceptance by any court or agency.
 
 ---
 
-## Attachments to be added separately (not in this folder)
+## Index
 
-- **DES138N surety bond, $10,000** — purchased from a Texas surety bond agency, attached as PDF.
-- **Assumed-name registration** — copies of TX Secretary of State filing + county DBA filing, attached as PDF.
-- **Verification of ownership** — owner list with percentages.
-- **Instructor of record license verification** — copy of the contracted instructor's current TDLR Driver Education Instructor License.
-- **Criminal History Questionnaire** — if any owner or principal has any felony or non-traffic misdemeanor history.
-- **Electronic certificate template** — submitted in a separate Versa transaction for TDLR pre-approval **before** ordering DE-964 certificate numbers.
+| File | Contents |
+|---|---|
+| `00-course-description-cover.md` | Cover letter draft: provider identity, course at a glance, enrolment sequence, rule-to-control map, refunds |
+| `01-identity-validation-spec.md` | Enrolment identity, personal validation questions, lockouts (16 TAC §84.501) |
+| `02-time-on-task-spec.md` | Server-side timer, minute floors, participation rules, daily cap, breaks, attendance; **content-time table** |
+| `03-multimedia-comprehension-spec.md` | Knowledge checks, graded module tests and final exam, retests and course failure, required videos |
+| `04-records-retention-spec.md` | Records kept, audit log, student file, closure and purge, certificates (DEE-964) and Versa reporting (16 TAC §84.81, §84.43, §84.50) |
+| `05-engagement-and-tamper-signals-spec.md` | Browser signals and what the server does with them |
+| `06-ada-accommodation-plan.md` | Accessibility features that exist, deaf/hard-of-hearing (§84.48), planned work |
+| `curriculum-table-of-contents.md` | All 70 chapters with EN/ES titles and minute floors; required videos |
+| `poi-de-coverage-matrix.md` | POI-DE (May 2026) unit → chapters, with partial and missing items |
+| `sample-question-bank.md` | Two questions per module from the real banks, EN + ES, answers shown (reviewer-only) |
 
----
-
-## Sequence of filing
-
-1. Form the LLC (or sole-prop with DBA).
-2. Buy the $10,000 surety bond on Form DES138N.
-3. Contract a licensed Texas Driver Education Instructor as instructor of record.
-4. Register on Versa (`vo.licensing.tdlr.texas.gov`) as a new user.
-5. File the Driver Education Provider application with the **online** endorsement. Upload this packet.
-6. Wait for TDLR review (4–6 months for a new provider with online endorsement).
-7. Once provider license is approved, submit the electronic certificate template for pre-approval.
-8. Once the template is approved, order DE-964 certificate numbers in bulk via Versa.
-9. **Now you can enroll students and sell.**
-
-Until step 9, pre-launch advertising is limited to "Driving School Opening Soon" per 16 TAC §84.80 — no enrollment, no payment collection.
+`_drafts/` is working material and is not part of the packet.
 
 ---
 
-## Three items requiring written confirmation from TDLR
+## Headline numbers
 
-These are documented in `00-course-description-cover.md` §10. APEX has implemented each in a conservative way that can be tightened later if TDLR's interpretation differs:
-
-1. **Operating-hours rule (§84.600).** Does the 5 a.m.–11 p.m. window apply to asynchronous self-paced sessions?
-2. **Gamification UI elements.** Does content-tied XP / badge animation count as "distracting material" under §84.501?
-3. **Final exam structure.** Is the 200+ question bank / 30-question randomized session / 70% pass threshold acceptable?
-
-A separate inquiry through https://www.tdlr.texas.gov/Help to the Education and Examination Division is recommended before final submission.
-
----
-
-## Code repository pointers
-
-The compliance engine described in the spec documents above is implemented at:
-
-- `backend/compliance/` — Python backend modules (identity, multimedia, timer, lockouts, audit, mastery, config)
-- `frontend/scripts/compliance/` — JavaScript frontend modules
-- `backend/compliance/curriculum_minutes.json` — minute floors enforced at chapter completion
-- `backend/tests/` — pytest test suite (37 tests pass)
-
-Engineering design document: `docs/superpowers/specs/2026-05-11-tdlr-ami-compliance-engine-design.md`
-Implementation plan: `docs/superpowers/plans/2026-05-11-tdlr-ami-compliance-engine-plan.md`
+| Measure | Value |
+|---|---|
+| Chapters / modules | 70 / 12 |
+| Chapter minute floors | 2,400 (Module 1: 420) |
+| Minutes required for the certificate | 1,440 (Module 1 half: 360) |
+| Measured instructional content (reading at 180 wpm + 1.5 min per knowledge-check question + required video) | **1,090.1 min** |
+| With graded tests (1.5 min per question) | **1,330.1 min** |
+| Graded question banks | 469 questions |
 
 ---
 
-## Document version
+## Known gaps and open questions for TDLR
 
-**Packet assembled:** 2026-05-13 (curriculum gap-fill + coverage matrix added 2026-05-14)
-**Curriculum total minutes:** 2,055 across 54 chapters (AMI floor: 1,920; buffer: +135)
-**Tests passing:** 39/39
-**Status:** DRAFT — pending provider entity formation, surety bond purchase, instructor-of-record contracting, and instructor review of curriculum content
+### A. Must be fixed before filing (blocking)
+
+1. **Content below 1,440 minutes.** Measured content is 1,090.1 min (1,330.1 with tests)
+   against 1,440 required and 2,400 of floors. Modules 2–12 are the shortfall (02 §7).
+2. **POI-DE items missing or thin**: vehicle operating space; roll/pitch/yaw; route
+   planning and commentary driving; SEE iT; underage-drinking factors; trip planning;
+   medical-payments, towing and rental coverage; insurance discount; HTS jobs incl.
+   driver education instructor; additional courses (matrix §3).
+3. ~~Identity set-up not reachable~~ **Fixed 2026-12-16**: course pages, sign-in, join and the dashboard route a teen without questions to `identity-setup.html` (`/api/compliance/identity/status`); prompts EN/ES (`test_integration_fixes.py`).
+4. ~~Chapter order~~ **Fixed**: `timer.chapter_order()` follows curriculum.js order (test asserts equality).
+5. ~~Chapter titles~~ **Fixed**: 10.4 is "Module 10 checkpoint"; the final exam and module tests are linked from the dashboard course map.
+6. **Required videos — partly fixed**: viewing tracked in `media_views` (IFrame API progress or confirmation after the video's length of active time) and required for completion; watching counts as active time. Still no video comprehension question.
+7. ~~Refund page vs code~~ **Fixed**: `compute_refund` and contract §7 (`PTDE-2026-12-16.2`) match `refunds.html`.
+8. ~~Accessibility page outdated~~ **Fixed**: lists only features verified in code.
+9. **No payment processor** in production (simulated provider is development-only).
+10. **Provider data not set**: DBA filing, licence number, business address, phone,
+    owner/designee name for certificates, representative signing the application.
+11. **Statements not prepared**: Spanish "true and correct" declaration (if the
+    Spanish course must be filed separately) and the §84.85 Statement of Assurance.
+
+### B. Built but limited (disclose)
+
+12. Tamper signals: a tick carrying one credits 0 s (`test_tamper_signals_are_acted_on`); the client now sends multi-tab, paste and burst signals on the next tick. Devtools is logged only.
+13. Operating hours (5 a.m.–11 p.m.) are a warning by device clock, not enforced;
+    the §84.600 citation in `config.py` needs verifying (02 gap 5).
+14. Course deadline (730 days, one 365-day extension) is in the contract but not
+    enforced; no code marks an enrolment `completed` (02 gap 7, 04 gap 7).
+15. Identity lockout rate is lifetime and starts after 10 answers; no correction path for
+    a mistyped answer; no document check of identity (01 gaps 3–6).
+16. Changed test answers are counted but no reason is asked (03 gap 4).
+17. Accessibility: no per-student time extension; read-aloud only on `lesson.html`;
+    no own captions/transcripts; no external audit (06).
+18. Lesson completion still shows "+50 XP" and streak messages (gamification).
+19. Security: admin accounts have no second factor; the Content-Security-Policy allows
+    inline scripts (`'unsafe-inline'`).
+20. Records: audit log kept indefinitely (cannot be purged without breaking the chain);
+    identity and video tables use 3 × 365 days for `retain_until` instead of
+    3 years + 1 day (04 gaps 5–6).
+21. Certificates: email delivery off (`GOODLANE_CERT_EMAIL` unset); contract and other
+    emails need `RESEND_API_KEY`; road-rules / road-signs score fields blank because we do
+    not offer the DPS knowledge test (04 §7.4, gaps 2, 8).
+
+### C. Questions for TDLR
+
+22. Does the parent-taught online endorsement fall under §84.501, and is the content-time
+    method in 02 §7 the measure TDLR will use?
+23. **Daily cap**: our default is 360 minutes per day (`APEX_DAILY_MAX_INSTRUCTION_MINUTES`,
+    configurable); TDLR's parent-taught page says 2 hours per day. Which applies to the
+    online classroom?
+24. Does the 720-minute multimedia cap count interactive scenarios?
+25. Who initials the classroom record for a parent-taught course, and must we verify the
+    parent's PT designation receipt (today it is optional and unverified)?
+26. May a grandparent, step-grandparent or designee sign the enrolment contract? The code
+    records them as instructors but allows only a parent or legal guardian to sign.
+27. Certificates: the DEE-964 electronic template and layout; type code `DE` vs `DEE`;
+    `DU`/`NI` void conventions in Versa; whether certificates may be emailed and signed
+    electronically.
+28. Does the 5 a.m.–11 p.m. window apply to online classroom work?
+29. Are compulsory 5-minute breaks after 60 minutes acceptable, and how should the POI's
+    120-minute remainder be shown?
+30. Submission format, and whether the Spanish course needs separate approval.
+31. May the site show the brand and a waitlist before approval?
+32. Is it acceptable that we do not offer the DPS knowledge test?
+33. Are the gamification elements (XP, streaks, optional games, no credit) acceptable?

@@ -941,7 +941,12 @@
         : err === 'chapter_locked'
         ? L2('Finish the previous chapter first.', 'Termina primero el capítulo anterior.')
         : err === 'identity_check_pending' || err === 'identity_check_required'
-        ? L2('Answer your identity check first.', 'Primero responde tu verificación de identidad.')
+        ? L2('Answer your identity check first. Reload this page to get it.', 'Primero responde tu verificación de identidad. Recarga esta página para recibirla.')
+        : err === 'identity_setup_required'
+        ? (location.href = 'identity-setup.html?next=' + encodeURIComponent(location.pathname + location.search),
+           L2('Set up your identity questions first.', 'Primero configura tus preguntas de identidad.'))
+        : err === 'required_video_not_watched'
+        ? L2('Watch the required video first.', 'Primero mira el video obligatorio.')
         : L2('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.'));
       return;
     }

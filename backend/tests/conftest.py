@@ -31,13 +31,17 @@ def client(tmp_path, monkeypatch):
         if (mod_name == "backend.main"
                 or mod_name == "backend.billing"
                 or mod_name in ("backend.family", "backend.drivelog")  # module-level routers
-                or mod_name in ("backend.legal", "backend.auth_recovery", "backend.auth_google")
+                or mod_name in ("backend.legal", "backend.auth_recovery", "backend.auth_google",
+                                "backend.admin_mfa")
                 or mod_name.startswith("backend.compliance")):
             del sys.modules[mod_name]
 
     from fastapi.testclient import TestClient
     import importlib
     main_module = importlib.import_module("backend.main")
+    # Admin TOTP 2FA gate: off for tests of other features so they can act as
+    # an admin without enrolling; test_admin_2fa.py turns it back on.
+    main_module.ADMIN_MFA_REQUIRED = False
     # Deterministic server clock for the anti-forgery timer. Each read of the
     # clock advances it by `clock.step` seconds (default 120 = a realistic gap
     # between ticks); tests that prove forgery is blocked set step = 0.
@@ -253,9 +257,30 @@ def pass_quiz(client, chapter_id: str) -> dict:
     return last["chapter"]
 
 
+def watch_required_media_start(client, chapter_id: str) -> int:
+    """Open the chapter's required videos (multimedia.py). Returns the longest
+    duration so the caller credits at least that much chapter time."""
+    from backend.compliance.multimedia import required_media
+    longest = 0
+    for m in required_media().get(chapter_id, []):
+        r = client.post("/api/compliance/media/start", json={"lesson_id": chapter_id, "media_id": m["id"]})
+        assert r.status_code == 200, r.text
+        longest = max(longest, int(m["duration_sec"]))
+    return longest
+
+
+def watch_required_media_confirm(client, chapter_id: str) -> None:
+    from backend.compliance.multimedia import required_media
+    for m in required_media().get(chapter_id, []):
+        r = client.post("/api/compliance/media/confirm", json={"lesson_id": chapter_id, "media_id": m["id"]})
+        assert r.status_code == 200, r.text
+
+
 def complete_chapter(client, chapter_id: str) -> None:
     from backend.compliance.timer import _load_curriculum_minutes
-    credit_time(client, chapter_id, _load_curriculum_minutes()[chapter_id] * 60)
+    video = watch_required_media_start(client, chapter_id)
+    credit_time(client, chapter_id, max(_load_curriculum_minutes()[chapter_id] * 60, video))
+    watch_required_media_confirm(client, chapter_id)
     pass_quiz(client, chapter_id)
     r = client.post("/api/progress/lesson", json={"lesson_id": chapter_id})
     assert r.status_code == 200, r.text

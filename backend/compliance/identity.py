@@ -33,35 +33,47 @@ from backend.compliance.config import (
 router = APIRouter(prefix="/api/compliance/identity")
 
 CURATED_PROMPTS: list[dict[str, str]] = [
-    {"id": "favorite_color",        "prompt": "What is your favorite color?"},
-    {"id": "first_pet",             "prompt": "What was your first pet's name?"},
-    {"id": "city_of_birth",         "prompt": "In what city were you born?"},
-    {"id": "elementary_school",     "prompt": "What is the name of your elementary school?"},
-    {"id": "favorite_teacher",      "prompt": "What was your favorite teacher's last name?"},
-    {"id": "best_friend_4th",       "prompt": "Who was your best friend in 4th grade?"},
-    {"id": "family_car_make",       "prompt": "What is the make of your family's car?"},
-    {"id": "childhood_street",      "prompt": "What street did you grow up on?"},
-    {"id": "favorite_food_child",   "prompt": "What was your favorite food as a child?"},
-    {"id": "favorite_cartoon",      "prompt": "What was your favorite cartoon growing up?"},
-    {"id": "family_nickname",       "prompt": "What nickname does your family call you?"},
-    {"id": "mothers_maiden",        "prompt": "What is your mother's maiden name?"},
-    {"id": "first_concert",         "prompt": "What was the first concert you attended?"},
-    {"id": "first_phone",           "prompt": "What was the make of your first phone?"},
-    {"id": "favorite_book_child",   "prompt": "What was your favorite book as a kid?"},
-    {"id": "favorite_video_game",   "prompt": "What is your favorite video game?"},
-    {"id": "first_job",             "prompt": "What was your first job?"},
-    {"id": "favorite_sports_team",  "prompt": "What is your favorite sports team?"},
-    {"id": "city_grew_up",          "prompt": "What city did you grow up in?"},
-    {"id": "favorite_subject",      "prompt": "What is your favorite school subject?"},
-    {"id": "favorite_movie",        "prompt": "What is your favorite movie?"},
-    {"id": "favorite_song",         "prompt": "What is your favorite song?"},
-    {"id": "second_color",          "prompt": "What is your second-favorite color?"},
-    {"id": "first_car",             "prompt": "What was the first car you drove?"},
-    {"id": "best_friend_now",       "prompt": "Who is your best friend?"},
+    {"id": "favorite_color",        "prompt": "What is your favorite color?", "prompt_es": "¿Cuál es tu color favorito?"},
+    {"id": "first_pet",             "prompt": "What was your first pet's name?", "prompt_es": "¿Cómo se llamaba tu primera mascota?"},
+    {"id": "city_of_birth",         "prompt": "In what city were you born?", "prompt_es": "¿En qué ciudad naciste?"},
+    {"id": "elementary_school",     "prompt": "What is the name of your elementary school?", "prompt_es": "¿Cómo se llama tu escuela primaria?"},
+    {"id": "favorite_teacher",      "prompt": "What was your favorite teacher's last name?", "prompt_es": "¿Cuál era el apellido de tu maestro/a favorito/a?"},
+    {"id": "best_friend_4th",       "prompt": "Who was your best friend in 4th grade?", "prompt_es": "¿Quién era tu mejor amigo/a en 4º grado?"},
+    {"id": "family_car_make",       "prompt": "What is the make of your family's car?", "prompt_es": "¿De qué marca es el carro de tu familia?"},
+    {"id": "childhood_street",      "prompt": "What street did you grow up on?", "prompt_es": "¿En qué calle creciste?"},
+    {"id": "favorite_food_child",   "prompt": "What was your favorite food as a child?", "prompt_es": "¿Cuál era tu comida favorita de niño/a?"},
+    {"id": "favorite_cartoon",      "prompt": "What was your favorite cartoon growing up?", "prompt_es": "¿Cuál era tu caricatura favorita de niño/a?"},
+    {"id": "family_nickname",       "prompt": "What nickname does your family call you?", "prompt_es": "¿Qué apodo te dice tu familia?"},
+    {"id": "mothers_maiden",        "prompt": "What is your mother's maiden name?", "prompt_es": "¿Cuál es el apellido de soltera de tu mamá?"},
+    {"id": "first_concert",         "prompt": "What was the first concert you attended?", "prompt_es": "¿Cuál fue el primer concierto al que fuiste?"},
+    {"id": "first_phone",           "prompt": "What was the make of your first phone?", "prompt_es": "¿De qué marca fue tu primer teléfono?"},
+    {"id": "favorite_book_child",   "prompt": "What was your favorite book as a kid?", "prompt_es": "¿Cuál era tu libro favorito de niño/a?"},
+    {"id": "favorite_video_game",   "prompt": "What is your favorite video game?", "prompt_es": "¿Cuál es tu videojuego favorito?"},
+    {"id": "first_job",             "prompt": "What was your first job?", "prompt_es": "¿Cuál fue tu primer trabajo?"},
+    {"id": "favorite_sports_team",  "prompt": "What is your favorite sports team?", "prompt_es": "¿Cuál es tu equipo deportivo favorito?"},
+    {"id": "city_grew_up",          "prompt": "What city did you grow up in?", "prompt_es": "¿En qué ciudad creciste?"},
+    {"id": "favorite_subject",      "prompt": "What is your favorite school subject?", "prompt_es": "¿Cuál es tu materia escolar favorita?"},
+    {"id": "favorite_movie",        "prompt": "What is your favorite movie?", "prompt_es": "¿Cuál es tu película favorita?"},
+    {"id": "favorite_song",         "prompt": "What is your favorite song?", "prompt_es": "¿Cuál es tu canción favorita?"},
+    {"id": "second_color",          "prompt": "What is your second-favorite color?", "prompt_es": "¿Cuál es tu segundo color favorito?"},
+    {"id": "first_car",             "prompt": "What was the first car you drove?", "prompt_es": "¿Cuál fue el primer carro que manejaste?"},
+    {"id": "best_friend_now",       "prompt": "Who is your best friend?", "prompt_es": "¿Quién es tu mejor amigo/a?"},
 ]
 
 VALID_PROMPT_IDS = {p["id"] for p in CURATED_PROMPTS}
 PROMPT_TEXT_BY_ID = {p["id"]: p["prompt"] for p in CURATED_PROMPTS}
+PROMPT_ES_BY_ID = {p["id"]: p["prompt_es"] for p in CURATED_PROMPTS}
+
+
+def prompt_texts(prompt_id: str, stored_en: str) -> dict[str, str]:
+    """EN + ES wording of a stored question. The answer is the student's own
+    data and is matched the same way whatever language the prompt is shown in."""
+    return {"en": PROMPT_TEXT_BY_ID.get(prompt_id, stored_en),
+            "es": PROMPT_ES_BY_ID.get(prompt_id, stored_en)}
+
+
+def is_seeded(db: sqlite3.Connection, user_id: int) -> bool:
+    return db.execute("SELECT 1 FROM identity_questions WHERE user_id = ?", (user_id,)).fetchone() is not None
 
 _WHITESPACE_RX = re.compile(r"\s+")
 RETENTION_DAYS = 365 * 3
@@ -140,6 +152,15 @@ def bind_routes(require_user, db_factory):
     def list_prompts():
         return {"prompts": CURATED_PROMPTS}
 
+    @router.get("/status")
+    def status(user=Depends(require_user)):
+        """Has this student set up their validation questions? Course pages send
+        a student who hasn't to identity-setup.html before the first chapter."""
+        with db_factory() as c:
+            n = c.execute("SELECT COUNT(*) AS n FROM identity_questions WHERE user_id = ?",
+                          (user["id"],)).fetchone()["n"]
+        return {"seeded": n > 0, "count": n, "required": user["role"] == "teen"}
+
     @router.post("/seed")
     def seed(payload: SeedIn, user=Depends(require_user)):
         for item in payload.answers:
@@ -161,7 +182,7 @@ def bind_routes(require_user, db_factory):
         return {"seeded": len(payload.answers)}
 
     @router.get("/next")
-    def next_challenge(lesson_id: str, force: int = 0, user=Depends(require_user)):
+    def next_challenge(lesson_id: str, force: int = 0, lang: str = "en", user=Depends(require_user)):
         """Return the challenge due for this lesson, else null. The SERVER decides:
 
         * An unanswered challenge is always re-served (closing the tab doesn't
@@ -175,7 +196,7 @@ def bind_routes(require_user, db_factory):
         module = lesson_id.split(".", 1)[0]
         with db_factory() as c:
             pending = c.execute(
-                "SELECT c.id, c.asked_at, q.prompt FROM identity_challenges c "
+                "SELECT c.id, c.asked_at, q.prompt, q.prompt_id FROM identity_challenges c "
                 "JOIN identity_questions q ON q.id = c.question_id "
                 "WHERE c.user_id = ? AND c.answered_at IS NULL ORDER BY c.id LIMIT 1",
                 (user["id"],),
@@ -185,9 +206,11 @@ def bind_routes(require_user, db_factory):
                     elapsed = (datetime.utcnow() - datetime.fromisoformat(pending["asked_at"])).total_seconds()
                 except (TypeError, ValueError):
                     elapsed = 0
+                texts = prompt_texts(pending["prompt_id"], pending["prompt"])
                 return {
                     "challenge_id": pending["id"],
-                    "prompt": pending["prompt"],
+                    "prompt": texts["es"] if lang == "es" else texts["en"],
+                    "prompt_en": texts["en"], "prompt_es": texts["es"],
                     "response_seconds": max(0, int(IDENTITY_RESPONSE_SECONDS - elapsed)),
                 }
             existing = c.execute(
@@ -206,12 +229,12 @@ def bind_routes(require_user, db_factory):
                 return None
 
             qs = c.execute(
-                "SELECT id, prompt FROM identity_questions WHERE user_id = ? "
+                "SELECT id, prompt, prompt_id FROM identity_questions WHERE user_id = ? "
                 "ORDER BY RANDOM() LIMIT 1",
                 (user["id"],),
             ).fetchone()
             if not qs:
-                raise HTTPException(status_code=409, detail="Identity questions not seeded")
+                raise HTTPException(status_code=409, detail={"error": "identity_setup_required"})
 
             retain_until = (datetime.utcnow() + timedelta(days=RETENTION_DAYS)).isoformat()
             cur = c.execute(
@@ -223,9 +246,11 @@ def bind_routes(require_user, db_factory):
             log_event(c, user["id"], "identity_q_asked", lesson_id,
                       {"challenge_id": challenge_id, "question_id": qs["id"]})
 
+        texts = prompt_texts(qs["prompt_id"], qs["prompt"])
         return {
             "challenge_id": challenge_id,
-            "prompt": qs["prompt"],
+            "prompt": texts["es"] if lang == "es" else texts["en"],
+            "prompt_en": texts["en"], "prompt_es": texts["es"],
             "response_seconds": IDENTITY_RESPONSE_SECONDS,
         }
 

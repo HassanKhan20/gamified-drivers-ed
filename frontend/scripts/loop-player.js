@@ -197,7 +197,11 @@
       setNext(prior !== undefined); hint.textContent = prior === undefined ? L.hintPick : '';
     }
 
+    // Checkpoints have no beats (lesson.html renders them as the module-test
+    // entry instead). Never index into an empty list.
+    if (!beats.length) return false;
     render();
+    return true;
   }
 
   function injectStyles() {

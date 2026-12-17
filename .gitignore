@@ -37,3 +37,7 @@ Thumbs.db
 *.bak
 *.dump
 backend/db_backups/
+
+# Admin 2FA secret-encryption key (when APEX_MFA_KEY is unset)
+backend/*.mfa.key
+*.mfa.key

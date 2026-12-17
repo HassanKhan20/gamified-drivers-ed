@@ -1,92 +1,85 @@
-# ADA Accommodation Plan
+# Plan 06: Accessibility and accommodation
 
-*Required per 16 TAC §84.40. Describes how APEX provides reasonable accommodations and accessibility aids to students with disabilities, with a particular focus on deaf and hard-of-hearing students.*
-
----
-
-## 1. Purpose and Scope
-
-This document is APEX's plan for ensuring its online driver education course is accessible to students protected under the Americans with Disabilities Act (ADA), Section 504 of the Rehabilitation Act, and Texas Government Code Chapter 121. It covers students who are deaf or hard of hearing, blind or low-vision, students with cognitive or learning disabilities, students with motor disabilities, and students with chronic health conditions that affect course participation.
-
-It applies to all instructional content, all assessment activities, all student-facing communication, and all phases of enrollment, instruction, certification, and post-completion records.
+Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
+Status: describes the code as of 2026-12-16. Section 2 lists only what is built;
+section 5 lists what is planned and not built.
 
 ---
 
-## 2. Accessibility Standard
+## 1. Rules
 
-APEX's user-facing site and course content target conformance with the **Web Content Accessibility Guidelines (WCAG) 2.1 Level AA**. New content and features are reviewed against the WCAG checklist before release. Conformance is tested with automated tools (axe DevTools, WAVE) and with manual testing using a screen reader (NVDA or VoiceOver) and keyboard-only navigation.
-
-Where WCAG and TDLR-specific requirements diverge, APEX applies the stricter of the two.
-
----
-
-## 3. Accommodations by Disability Category
-
-### 3.1 Deaf and Hard-of-Hearing Students
-
-- **All instructional video and animation content** is delivered with synchronized closed captions in English and Spanish. Captions are reviewed by the instructor of record for accuracy and traffic-law specificity (e.g., "right-of-way" not auto-captioned as "right away"). Captions are turned on by default; the student can toggle them but they remain available throughout.
-- **All audio narration** is accompanied by a written transcript published on the same page. Transcripts are time-coded so students can locate specific content.
-- **Interactive scenarios with audio cues** (e.g., siren, horn, screech) include a synchronized text label and a visual indicator (icon plus animation). No safety-critical information is delivered through audio alone.
-- **Behind-the-wheel coordination** with deaf students is supported by sending parents or designated supervised drivers a written guide; APEX does not require students to receive audio-only instructions during the supervised driving phase.
-- **Customer support** is available via text-based channels (email at support@apex.example and an in-app text chat). Phone-only escalation is never required.
-
-### 3.2 Blind and Low-Vision Students
-
-- **All UI elements** are reachable by keyboard, properly labeled for screen readers (ARIA labels, semantic HTML), and rendered in scalable layouts that respect browser zoom up to 200% without loss of functionality.
-- **All visual instructional content** (diagrams, signs, scenarios) is accompanied by a descriptive text alternative that conveys the same instructional intent. A blind student studying right-of-way at a four-way stop receives a textual description of the scenario and the same decision tree, rather than a purely visual scenario.
-- **Color is never the sole carrier of meaning.** Pass/fail states use icons and text alongside color; traffic-sign training includes shape and text in addition to color.
-- **Minimum contrast ratio** is 4.5:1 for text and 3:1 for non-text indicators, meeting WCAG 2.1 AA.
-- **Behind-the-wheel** is, by Texas law, not available to blind students; APEX directs blind students to the parent-taught program documentation if they were enrolled in error, and offers a full refund.
-
-### 3.3 Students with Cognitive or Learning Disabilities
-
-- **Course pacing** is fully self-paced. The TDLR-required minimum minutes per chapter are enforced as a floor, not a ceiling; a student may spend as much additional time as needed.
-- **Quiz retakes** are permitted on the same content. A student may revisit reading material and re-attempt the chapter quiz an unlimited number of times. The TDLR-required 70% mastery score applies, but there is no penalty for multiple attempts.
-- **Reading-level guidance**: course content is written at approximately a 9th-grade reading level, audited annually. Glossary tooltips on traffic-law terminology are available on every page.
-- **Distraction-reduction mode** (a high-contrast, animation-free, text-only view) is available from the global settings menu. This view preserves all instructional content and meets the same mastery requirements.
-
-### 3.4 Students with Motor Disabilities
-
-- **Full keyboard navigation** is supported across every page; no part of the course requires mouse use.
-- **No timed interactions** are presented in the course content except where TDLR rules require them (e.g., the 90-second identity-validation response window per §84.501). For required timed interactions, APEX provides an "extended time" accommodation on documented request, raising the window to 180 seconds in line with common educational-testing accommodations.
-- **Drive-simulator scenes** are available in a non-interactive, observation-only mode for students who cannot operate the keyboard controls. Mastery questions about the scenario remain the same in either mode.
-
-### 3.5 Students with Chronic Health Conditions
-
-- **Course access does not expire** as long as the provider license remains active. A student dealing with a hospitalization or extended treatment can pause progress and resume without losing credit.
-- **Identity-validation lockouts** triggered during a flare-up or medical event can be reopened with documentation forwarded to the instructor of record.
+| Requirement | Source |
+|---|---|
+| Reasonable accommodation for students with disabilities | Americans with Disabilities Act (42 U.S.C. §12101 et seq.) |
+| Instruction for deaf and hard-of-hearing students | 16 TAC §84.48 |
+| Identity validation and time rules still apply to every student | 16 TAC §84.501 |
 
 ---
 
-## 4. Accommodation Request Process
+## 2. What the course has today
 
-A student requesting accommodation beyond the defaults above follows this process:
-
-1. The student sends a request to **support@apex.example** describing the accommodation needed and providing documentation from a qualified professional (medical doctor, audiologist, optometrist, licensed psychologist, or qualified educational diagnostician). APEX accepts documentation from the student's school's Section 504 coordinator or IEP team where applicable.
-2. APEX's compliance officer (initially the founder; ultimately the instructor of record) reviews the request within **5 business days** and responds in writing with either (a) approval and a description of the accommodation, (b) a request for additional documentation, or (c) a denial with a written explanation and a description of an alternative accommodation the school can offer.
-3. If approved, the accommodation is recorded in the student's profile and applied automatically going forward.
-4. A student may appeal a denial by writing to support@apex.example and requesting review. Appeals are reviewed by the instructor of record within 10 business days.
-
-No additional fee is charged for any accommodation.
-
----
-
-## 5. Spanish-Language Accessibility
-
-While Spanish-language support is not strictly an ADA accommodation, APEX is built Spanish-native: every page, every quiz question, every scenario, and every certificate-status message is available in Spanish. Captions, transcripts, and accessibility features described above apply equally in both languages.
-
----
-
-## 6. Records and Audit
-
-APEX retains records of every accommodation request and outcome for **three years** in line with §84.81 record-retention requirements. Records include the request date, the documentation submitted, the accommodation approved or denied, and the staff member who handled the request. TDLR's authorized representatives may request these records during an inspection or audit.
+| Feature | Where in the code |
+|---|---|
+| Whole course in English and Spanish: all 70 chapter texts, knowledge checks (Spanish shown when the Spanish question set lines up with the English one) and all 469 graded test questions; switch at any time | `frontend/scripts/curriculum.js`, `curriculum_es.js`; `scripts/lang-toggle.js`; banks store `*_es` fields (`backend/compliance/assessments.py`) |
+| Classroom chapters are text and multiple-choice questions; 68 of 70 chapters have no audio or video | `curriculum.js` (`media` only on 11.4 and 11.6) |
+| Read-aloud button using the device's speech engine, on interactive lesson pages | `frontend/lesson.html` via `scripts/i18n.js` (`speechSynthesis`) |
+| Visible keyboard focus outline | `frontend/styles/app.css` (`:focus-visible`) |
+| No maximum time on chapters; the timer counts only active time and pauses (it never subtracts) when the tab is hidden, the window loses focus, or after 60 s without input | `frontend/scripts/compliance/timer.js`; Specification 02 |
+| Reduced motion honoured | `@media (prefers-reduced-motion)` in `styles/app.css`, `index.html`, `scripts/onboarding.js` |
+| Identity question dialog: modal dialog, time left in an `aria-live="polite"` region, bilingual instructions | `frontend/scripts/compliance/identity.js` |
+| Graded tests: clock exposed as `role="timer"`, status messages in a `role="status"` live region | `frontend/assessment.html` |
+| Optional camera practice usable from the keyboard, with a reduced-mobility mode (mirror check accepted in place of a shoulder check); it earns no course credit | `frontend/scripts/cv/*` |
+| Accommodation requests: contact form topic "Accessibility / accommodation", or support email; reply target one business day in support hours (Mon–Fri 9 a.m.–5 p.m. Central) | `backend/contact.py: TOPICS`; `backend/provider_info.py`; `frontend/accessibility.html` |
+| Public accessibility statement, EN and ES | `frontend/accessibility.html` |
 
 ---
 
-## 7. Continuous Improvement
+## 3. Deaf and hard-of-hearing students (16 TAC §84.48)
 
-This plan is reviewed annually by APEX leadership and the instructor of record. Changes to TDLR rules, WCAG guidance, or student feedback that surface accessibility gaps drive updates. The most recent revision date is recorded at the top of this document.
+- The classroom course is delivered as written text and questions; a student does not
+  need to hear anything for 68 of the 70 chapters, the knowledge checks, the graded
+  tests, or identity validation.
+- The two required videos (11.4 "Flashing Lights", TDLR; 11.6 "Never Happens", TPWD) are
+  embedded from YouTube (`youtube-nocookie.com`). Any captions are those YouTube
+  provides for the published video; we do not supply our own captions or transcripts.
+  See gap 1.
+- The parent-instructor delivers the in-car instruction; we do not provide interpreters
+  for it.
 
-**Last reviewed:** 2026-05-13
-**Next scheduled review:** 2027-05-13
-**Plan owner:** APEX founder / instructor of record (jointly)
+---
+
+## 4. How a request is handled today
+
+1. The parent or student writes in (contact form topic "accessibility" or support email).
+   The message is stored in `contact_messages` (Specification 04).
+2. Staff reply and agree what can change within the Texas rules.
+3. What staff can change today without code: nothing student-specific. Every time limit
+   (identity 90 s, test 90 s per question) and the daily cap are global settings in
+   `backend/compliance/config.py`. Staff can close an identity lockout or reset a
+   course failure with a recorded reason (`backend/compliance/lockouts.py`,
+   `assessments.py: admin_reset`), but cannot extend a time limit for one student.
+
+---
+
+## 5. Planned, not built
+
+1. Captions and a written transcript (EN and ES) for the two required videos, hosted by
+   us, so §84.48 does not depend on YouTube's captions.
+2. Per-student extended time for identity questions and graded tests, set by staff with
+   a recorded reason.
+3. Read-aloud on the reading page (`read.html`), where most chapter text is read; today
+   it is only on `lesson.html`.
+4. An external accessibility audit (WCAG 2.1 AA) of the course pages.
+5. Update `frontend/accessibility.html`: it says the classroom chapters "don't depend on
+   audio or video", which is no longer true of chapters 11.4 and 11.6.
+
+---
+
+## 6. Known gaps
+
+1. Required videos rely on YouTube captions (§3).
+2. No per-student time accommodation (§4).
+3. The optional 3D simulator and games are visual and timing-based and may not work with
+   screen readers (stated on `accessibility.html`); they earn no credit.
+4. Identity validation prompts are shown in English only (Specification 01, Known gaps).
+5. No external audit yet.

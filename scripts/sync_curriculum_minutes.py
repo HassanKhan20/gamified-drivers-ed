@@ -38,7 +38,9 @@ def main() -> None:
     if not result:
         raise SystemExit("No chapters found")
     OUT_JSON.parent.mkdir(parents=True, exist_ok=True)
-    OUT_JSON.write_text(json.dumps(result, indent=2, sort_keys=True), encoding="utf-8")
+    # Keys stay in curriculum (course-map) order: backend/compliance/timer.py
+    # chapter_order() unlocks chapters in this order. Never sort them.
+    OUT_JSON.write_text(json.dumps(result, indent=2), encoding="utf-8")
     print(f"Wrote {len(result)} chapters ({sum(result.values())} min) to {OUT_JSON}")
 
 

@@ -1,144 +1,238 @@
-# Curriculum Table of Contents
+# Curriculum table of contents
 
-*The full APEX teen driver education curriculum, organized into 12 modules totaling 2,055 minutes across 54 chapters (above the 1,920-minute AMI floor required by 16 TAC §84.501). The 2026-05-14 gap-fill pass added four chapters — freeway lane discipline (4.4), used-car title/lemon law (8.4), TX speed-law tiers (9.4), and crash-scene first aid (10.3) — and renumbered the affected module checkpoints.*
-
-Per-chapter minute floors are enforced server-side via `backend/compliance/curriculum_minutes.json`, automatically generated from this curriculum source. No student can mark a chapter complete before accumulating the required active time on that chapter (tracked in seconds, capped per tick to prevent forging).
-
----
-
-## Module 1 — Driver Education & the Highway Transportation System (200 min)
-
-| Chapter | Title | Min | Type |
-|---|---|---:|---|
-| 1.1 | Welcome — what this course gives you | 30 | reading |
-| 1.2 | The Texas licensing path | 45 | reading |
-| 1.3 | The Pedestrian Pop-Up | 50 | scenario |
-| 1.4 | The Late Yellow | 45 | scenario |
-| 1.5 | Module 1 checkpoint | 30 | checkpoint |
+Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
+Status: generated on 2026-12-16 from `frontend/scripts/curriculum.js` (English),
+`frontend/scripts/curriculum_es.js` (Spanish) and
+`backend/compliance/curriculum_minutes.json` (server floors). The minute floors in the
+two files match chapter for chapter.
 
 ---
 
-## Module 2 — Driving Tasks & Procedures (200 min)
+## 1. Summary
 
-| Chapter | Title | Min | Type |
-|---|---|---:|---|
-| 2.1 | Pre-drive: seat, mirrors, blind spots | 45 | reading |
-| 2.2 | Smith System: a defensive-driving framework | 50 | reading |
-| 2.3 | Lane changes, signals, and merging | 55 | scenario |
-| 2.4 | Module 2 checkpoint | 30 | checkpoint |
+| Module | Title | Chapters | Minute floor | Knowledge-check Qs | Module test (Qs / pool) |
+|---|---|---:|---:|---:|---:|
+| 1 | Driver Education & the Highway Transportation System | 16 | 420 | 172 | 20 / 98 |
+| 2 | Driving Tasks & Procedures | 5 | 205 | 28 | 10 / 35 |
+| 3 | Vehicle Operation | 4 | 175 | 24 | 10 / 30 |
+| 4 | Performing Basic Maneuvers | 5 | 200 | 26 | 10 / 32 |
+| 5 | Sharing the Roadway | 6 | 240 | 38 | 10 / 37 |
+| 6 | Hazardous Conditions | 6 | 240 | 34 | 10 / 36 |
+| 7 | Alcohol, Drugs & Impairment | 4 | 175 | 22 | 10 / 31 |
+| 8 | Buying & Maintaining a Vehicle | 5 | 170 | 28 | 10 / 33 |
+| 9 | Texas-Specific Laws | 5 | 200 | 28 | 10 / 32 |
+| 10 | Emergencies & Crashes | 4 | 175 | 18 | 10 / 30 |
+| 11 | Texas Civic Responsibilities | 7 | 140 | 38 | 10 / 45 |
+| 12 | Personal Responsibilities | 3 | 60 | 12 | 10 / 30 |
+| **Total** | | **70** | **2,400** | **468** | 130 + final 30 / 469 |
 
-(plus authored extension chapters totaling 20 min)
+- **70 chapters in 12 modules; 2,400 minutes of chapter floors** (40 hours). The rule
+  minimum is 1,440 minutes (24 hours), with Module 1 at least 360 minutes; our Module 1
+  floor is 420 minutes. A floor is the minimum active time the server credits before a
+  chapter can be completed (Specification 02). Floors are not a measure of how much
+  content a chapter contains: see the content-time table in Specification 02 §7
+  (content support 1,090.1 minutes).
+- Every chapter exists in English and Spanish.
+- 13 chapters are **module review checkpoints** (1.5, 1.16, 2.4, 3.4, 4.5, 5.5, 6.5,
+  7.4, 8.5, 9.5, 10.4, 11.5, 12.3), 378 floor minutes in total. They carry no new
+  instruction or knowledge-check questions; they are where the student reviews the
+  module and starts the module test.
+- Graded tests are separate from chapters (Specification 03): one per module and a
+  30-question final exam that opens after all 12 module tests are passed.
+- Chapter type: "Reading" = text with knowledge checks; "Scenario" = a worked driving
+  scenario with knowledge checks; "Module review" = checkpoint.
 
----
+## 2. Required videos
 
-## Module 3 — Vehicle Operation (~175 min)
+| Chapter | Video | Producer | Link | Length | Requirement |
+|---|---|---|---|---|---|
+| 11.4 | Flashing Lights (Community Safety Education Act video) | Texas Department of Licensing and Regulation | https://youtu.be/wn9NegqFqlk | 16 min 5 s | Educ. Code §1001.109 |
+| 11.6 | Never Happens: True Stories from Texas Boaters and Swimmers | Texas Parks and Wildlife Department | https://youtu.be/-qZJXEPh6PA | 10 min 36 s | POI-DE 11.1.5(A) |
 
-Chapters 3.1–3.4 cover acceleration, braking, steering inputs, and basic vehicle dynamics; checkpoint at 3.4.
+Both are listed by TDLR at https://www.tdlr.texas.gov/driver/curriculum-resources.htm
+and embedded on the chapter page from `youtube-nocookie.com`. Viewing is not tracked
+(Specification 03, Known gaps). No other chapter has audio or video.
 
----
+## 3. Chapters
 
-## Module 4 — Performing Basic Maneuvers (~195 min)
+Order below is the order of `curriculum.js` (what the student sees).
 
-Chapters 4.1–4.3: right-of-way at every intersection type, parallel parking, U-turns / 3-point / reversing. **4.4 Freeway entry, exit, and lane discipline (NEW, 15 min).** 4.5 checkpoint.
+### Module 1: Driver Education & the Highway Transportation System
+*Educación vial y el sistema de transporte vial*
 
----
+16 chapters · minute floor 420 min · 172 knowledge-check questions · module test 20 questions from a pool of 98
 
-## Module 5 — Sharing the Roadway (~195 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 1.1 | Welcome — how this course works | Bienvenida — cómo funciona este curso | Reading | 30 | 15 |
+| 1.2 | The Texas licensing path | El camino de licencia en Texas | Reading | 31 | 13 |
+| 1.3 | The Pedestrian Pop-Up | El peatón sorpresa | Scenario | 25 | 12 |
+| 1.4 | The Late Yellow | El amarillo tardío | Scenario | 25 | 12 |
+| 1.5 | Module 1 checkpoint — part 1 | Repaso del Módulo 1 — parte 1 | Module review (checkpoint) | 9 | 0 |
+| 1.6 | Your license: classes, restrictions, and keeping the privilege | Tu licencia: clases, restricciones y cómo conservar el privilegio | Reading | 29 | 12 |
+| 1.7 | Registration, insurance, and financial responsibility | Registro, seguro y responsabilidad financiera | Reading | 28 | 12 |
+| 1.8 | Right-of-way: who goes first, and who must yield | Derecho de paso: quién va primero y quién debe ceder el paso | Reading | 29 | 12 |
+| 1.9 | Traffic signs: read the shape and color first | Letreros de tránsito: primero lee la forma y el color | Reading | 29 | 12 |
+| 1.10 | Signals and pavement markings | Semáforos y marcas en el pavimento | Reading | 29 | 12 |
+| 1.11 | Controlling traffic flow: signaling, space, passing, turning, and parking | Control del flujo de tráfico: señales, espacio, rebasar, vueltas y estacionamiento | Reading | 30 | 12 |
+| 1.12 | Controlling traffic flow: speed, lights, freeways, fatigue, and emergencies | Control del flujo de tráfico: velocidad, luces, autopistas, fatiga y emergencias | Reading | 30 | 12 |
+| 1.13 | Alcohol, other drugs, and Texas law | El alcohol, otras drogas y la ley de Texas | Reading | 29 | 12 |
+| 1.14 | Sharing the road with every kind of road user | Compartir el camino con todo tipo de usuarios de la vía | Reading | 28 | 12 |
+| 1.15 | Cooperating on the road: belts, cargo, crashes, and traffic stops | Cooperar en el camino: cinturones, carga, choques y paradas de tránsito | Reading | 30 | 12 |
+| 1.16 | Module 1 checkpoint — part 2 | Repaso del Módulo 1 — parte 2 | Module review (checkpoint) | 9 | 0 |
 
-Chapters 5.1–5.5: cyclists and motorcycles, 18-wheeler blind spots, emergency vehicles and TX Move Over law, school buses and school zones, checkpoint.
+### Module 2: Driving Tasks & Procedures
+*Tareas y procedimientos de manejo*
 
----
+5 chapters · minute floor 205 min · 28 knowledge-check questions · module test 10 questions from a pool of 35
 
-## Module 6 — Hazardous Conditions (~170 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 2.1 | Pre-drive: seat, mirrors, blind spots | Antes de manejar: asiento, espejos, puntos ciegos | Reading | 45 | 8 |
+| 2.2 | The 12-second look-ahead rule | La regla de mirar 12 segundos adelante | Scenario | 50 | 6 |
+| 2.3 | Lane changes that don't kill you | Cambios de carril que no te matan | Scenario | 55 | 6 |
+| 2.5 | Occupant protection — belts, airbags, child seats, and hot cars | Protección de los ocupantes — cinturones, bolsas de aire, asientos infantiles y carros calientes | Reading | 25 | 8 |
+| 2.4 | Module 2 checkpoint | Examen del Módulo 2 | Module review (checkpoint) | 30 | 0 |
 
-Chapters 6.1–6.x cover rain, ice, fog, sun glare, night driving, and similar adverse conditions.
+### Module 3: Vehicle Operation
+*Operación del vehículo*
 
----
+4 chapters · minute floor 175 min · 24 knowledge-check questions · module test 10 questions from a pool of 30
 
-## Module 7 — Alcohol, Drugs & Impairment (~145 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 3.1 | Steering — hand position and recovery | Dirección — posición de las manos y recuperación | Reading | 45 | 8 |
+| 3.2 | Braking distance is not a feeling | La distancia de frenado no es un sentimiento | Scenario | 50 | 8 |
+| 3.3 | Stability, traction, and weight transfer | Estabilidad, tracción y transferencia de peso | Reading | 50 | 8 |
+| 3.4 | Module 3 checkpoint | Examen del Módulo 3 | Module review (checkpoint) | 30 | 0 |
 
-Includes Texas zero-tolerance, implied consent (§724.011), prescription/OTC drug effects, fatigue, and the social pressure scenarios.
+### Module 4: Performing Basic Maneuvers
+*Maniobras básicas*
 
----
+5 chapters · minute floor 200 min · 26 knowledge-check questions · module test 10 questions from a pool of 32
 
-## Module 8 — Buying & Maintaining a Vehicle (~160 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 4.1 | Right-of-way at every intersection type | Derecho de paso en cada tipo de intersección | Scenario | 60 | 6 |
+| 4.2 | Parallel parking without panic | Estacionarse en paralelo sin entrar en pánico | Scenario | 50 | 6 |
+| 4.3 | U-turns, three-points, and reversing | Vueltas en U, vueltas en tres puntos y la reversa | Reading | 45 | 8 |
+| 4.4 | Freeway entry, exit, and lane discipline | Entrada, salida y disciplina de carril en la autopista | Reading | 15 | 6 |
+| 4.5 | Module 4 checkpoint | Punto de control del Módulo 4 | Module review (checkpoint) | 30 | 0 |
 
-Chapters on registration/inspection/title transfer, insurance basics, periodic maintenance. **8.4 Buying a used car — title, lemon law, and the traps (NEW, 15 min).** 8.5 checkpoint.
+### Module 5: Sharing the Roadway
+*Compartir el camino*
 
----
+6 chapters · minute floor 240 min · 38 knowledge-check questions · module test 10 questions from a pool of 37
 
-## Module 9 — Texas-Specific Laws (~165 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 5.1 | Cyclists, motorcycles, and the "looked but didn't see" effect | Ciclistas, motocicletas y el efecto de "mirar pero no ver" | Scenario | 50 | 6 |
+| 5.2 | Sharing with 18-wheelers — blind spots & no-zones | Compartir el camino con tráileres — puntos ciegos y no-zonas | Reading | 50 | 10 |
+| 5.3 | Emergency vehicles & TX Move Over law | Vehículos de emergencia y la ley Move Over de TX | Scenario | 45 | 6 |
+| 5.4 | School buses & school zones (TX) | Autobuses escolares y zonas escolares (TX) | Reading | 40 | 8 |
+| 5.6 | Railroad crossings — the train always wins | Cruces de ferrocarril — el tren siempre gana | Reading | 25 | 8 |
+| 5.5 | Module 5 checkpoint | Punto de control del Módulo 5 | Module review (checkpoint) | 30 | 0 |
 
-Chapters on Texas Transportation Code highlights, the Lisa Torry Smith Act (unmarked crosswalks), GDL restrictions. **9.4 TX speed law — limits, tiers, and "reasonable and prudent" (NEW, 15 min).** 9.5 checkpoint.
+### Module 6: Hazardous Conditions
+*Condiciones peligrosas*
 
----
+6 chapters · minute floor 240 min · 34 knowledge-check questions · module test 10 questions from a pool of 36
 
-## Module 10 — Emergencies & Crashes (~175 min)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 6.1 | Rain & hydroplaning physics | Lluvia y la física del hidroplaneo | Scenario | 50 | 6 |
+| 6.2 | Night driving & glare recovery | Manejar de noche y recuperarte del deslumbramiento | Reading | 45 | 7 |
+| 6.3 | Fog, dust storms, ice (yes, in TX) | Neblina, tormentas de polvo, hielo (sí, en TX) | Reading | 40 | 7 |
+| 6.4 | Distraction is a chemical thing — phones | La distracción es algo químico — los teléfonos | Scenario | 50 | 6 |
+| 6.6 | Work zones — signs, flaggers, and the price of a mistake | Zonas de trabajo — letreros, abanderados y el precio de un error | Reading | 25 | 8 |
+| 6.5 | Module 6 checkpoint | Examen del Módulo 6 | Module review (checkpoint) | 30 | 0 |
 
-Chapters on skid recovery / brake failure, post-crash legal duties (TX 550). **10.3 First aid at a crash scene — buying minutes for paramedics (NEW, 15 min).** 10.4 final exam (60 min).
+### Module 7: Alcohol, Drugs & Impairment
+*Alcohol, drogas e incapacidad*
 
----
+4 chapters · minute floor 175 min · 22 knowledge-check questions · module test 10 questions from a pool of 31
 
-## Module 11 — Texas Civic Responsibilities (90 min) — NEW
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 7.1 | BAC, the legal limit, and zero tolerance for under-21 | BAC, el límite legal y la tolerancia cero para menores de 21 | Reading | 50 | 8 |
+| 7.2 | Cannabis, prescriptions, and "I'm fine to drive" | Cannabis, recetas, y el "yo manejo bien" | Reading | 45 | 8 |
+| 7.3 | TX implied consent + ALR refusal consequences | Consentimiento implícito de TX + consecuencias de la negativa ALR | Scenario | 50 | 6 |
+| 7.4 | Module 7 checkpoint | Examen del Módulo 7 | Module review (checkpoint) | 30 | 0 |
 
-| Chapter | Title | Min | Type |
-|---|---|---:|---|
-| 11.1 | Human trafficking — what drivers actually see | 15 | reading |
-| 11.2 | Street racing — what it costs you in Texas (§545.420) | 15 | reading |
-| 11.3 | Work zones — SB 1366 and the Move Over law (§545.157) | 15 | reading |
-| 11.4 | Traffic stops — your rights, the officer's duties (CSEA, §1001.110) | 15 | reading |
-| 11.5 | Module 11 checkpoint | 30 | checkpoint |
+### Module 8: Buying & Maintaining a Vehicle
+*Comprar y mantener un vehículo*
 
-**Mandated content basis:**
-- 11.1 — TX SB 9 / Texas Education Code §1001.107
-- 11.2 — TX Transportation Code §545.420
-- 11.3 — TX SB 1366 (effective 2026-05-01); TX Transp. Code §545.157
-- 11.4 — TX HB 2305 / Texas Education Code §1001.110 (Community Safety Education Act)
+5 chapters · minute floor 170 min · 28 knowledge-check questions · module test 10 questions from a pool of 33
 
----
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 8.1 | TX insurance minimums and what they don't cover | Los mínimos de seguro de TX y lo que NO cubren | Reading | 45 | 8 |
+| 8.2 | Registration, inspection, title transfer | Registro, inspección, transferencia de título | Reading | 35 | 6 |
+| 8.3 | Tire pressure, fluids, and the warning lights you can't ignore | Presión de las llantas, fluidos, y las luces de advertencia que no puedes ignorar | Reading | 45 | 8 |
+| 8.4 | Buying a used car — title, lemon law, and the traps | Comprar un carro usado — título, ley del limón, y las trampas | Reading | 15 | 6 |
+| 8.5 | Module 8 checkpoint | Examen del Módulo 8 | Module review (checkpoint) | 30 | 0 |
 
-## Module 12 — Personal Responsibilities (60 min) — NEW
+### Module 9: Texas-Specific Laws
+*Leyes específicas de Texas*
 
-| Chapter | Title | Min | Type |
-|---|---|---:|---|
-| 12.1 | Anatomical gifts — the donor question at the DMV (§521.401) | 15 | reading |
-| 12.2 | Driving with Disabilities — the TX voluntary registry (§521.142(g)) | 15 | reading |
-| 12.3 | Module 12 final checkpoint | 30 | checkpoint |
+5 chapters · minute floor 200 min · 28 knowledge-check questions · module test 10 questions from a pool of 32
 
-**Mandated content basis:**
-- 12.1 — TX Transportation Code §521.401 (Donate Life Texas)
-- 12.2 — TX HB 1554 (2021) / TX Transp. Code §521.142(g) (Texas Driving with Disabilities Program)
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 9.1 | TX traffic code highlights you'll be tested on | Puntos clave del código de tránsito de TX que te van a preguntar | Reading | 60 | 8 |
+| 9.2 | Anti-texting, Move Over, Lisa Torry Smith Act | Anti-textos, Quítate del Camino, Ley Lisa Torry Smith | Reading | 50 | 8 |
+| 9.3 | GDL (Graduated Driver License) restrictions | Restricciones de la GDL (Licencia de Conducir Gradual) | Reading | 45 | 6 |
+| 9.4 | TX speed law — limits, tiers, and "reasonable and prudent" | Ley de velocidad de TX — límites, niveles, y "razonable y prudente" | Reading | 15 | 6 |
+| 9.5 | Module 9 checkpoint | Examen del Módulo 9 | Module review (checkpoint) | 30 | 0 |
 
----
+### Module 10: Emergencies & Crashes
+*Emergencias y choques*
 
-## Final exam
+4 chapters · minute floor 175 min · 18 knowledge-check questions · module test 10 questions from a pool of 30
 
-The Module 12 checkpoint serves as the **comprehensive final exam**. Students answer a randomized 30-question subset from a bank of 200+ questions spanning all 12 modules. Pass threshold is **≥70% (21 of 30)** per POI-DE and §84.501.
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 10.1 | Skid recovery & brake failure | Recuperación de derrape y falla de frenos | Scenario | 50 | 6 |
+| 10.2 | After a crash — the legal duties (TX 550) | Después de un choque — los deberes legales (TX 550) | Reading | 50 | 6 |
+| 10.3 | First aid at a crash scene — buying minutes for paramedics | Primeros auxilios en la escena de un choque — ganando minutos para los paramédicos | Reading | 15 | 6 |
+| 10.4 | Final exam | Examen final | Module review (checkpoint) | 60 | 0 |
 
-A separate Module 1 checkpoint also serves as the **Learner License gate** — passing it at 70% triggers issuance of the Learner-License half of the DE-964 certificate so the student can apply for their permit at DPS at age 15.
+### Module 11: Texas Civic Responsibilities
+*Responsabilidades cívicas en Texas*
 
----
+7 chapters · minute floor 140 min · 38 knowledge-check questions · module test 10 questions from a pool of 45
 
-## Total instructional minutes
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 11.1 | Human trafficking — what drivers actually see | Trata de personas — lo que los conductores realmente ven | Reading | 15 | 6 |
+| 11.2 | Street racing — what it costs you in Texas | Carreras callejeras — lo que te cuestan en Texas | Reading | 15 | 6 |
+| 11.3 | Work zones and the Move Over law | Zonas de trabajo y la ley de Cambiarse de Carril | Reading | 15 | 5 |
+| 11.4 | Traffic stops — your rights, the officer's duties (CSEA) | Paradas de tránsito — tus derechos, los deberes del oficial (CSEA) | Reading | 15 | 6 |
+| 11.6 | Recreational water safety — boating laws and the TPWD video | Seguridad en el agua — leyes de navegación y el video de TPWD | Reading | 30 | 8 |
+| 11.7 | Litter prevention and clean air — Don't Mess with Texas | Prevención de la basura y aire limpio — Don't Mess with Texas | Reading | 20 | 7 |
+| 11.5 | Module 11 checkpoint | Examen del Módulo 11 | Module review (checkpoint) | 30 | 0 |
 
-| Module | Title | Min |
-|---|---|---:|
-| 1 | Driver Education & Highway Transportation System | 200 |
-| 2 | Driving Tasks & Procedures | 180 |
-| 3 | Vehicle Operation | 175 |
-| 4 | Performing Basic Maneuvers (+ freeway 4.4) | 200 |
-| 5 | Sharing the Roadway | 215 |
-| 6 | Hazardous Conditions | 215 |
-| 7 | Alcohol, Drugs & Impairment | 175 |
-| 8 | Buying & Maintaining a Vehicle (+ title/lemon 8.4) | 170 |
-| 9 | Texas-Specific Laws (+ speed-law 9.4) | 200 |
-| 10 | Emergencies & Crashes (+ first aid 10.3) | 175 |
-| 11 | Texas Civic Responsibilities | 90 |
-| 12 | Personal Responsibilities | 60 |
-| **Total** | | **2,055** |
+### Module 12: Personal Responsibilities
+*Responsabilidades personales*
 
-**AMI floor (§84.501):** 1,920 minutes
-**APEX total:** 2,055 minutes
-**Buffer:** +135 minutes
+3 chapters · minute floor 60 min · 12 knowledge-check questions · module test 10 questions from a pool of 30
 
-The minute totals above are derived directly from `frontend/scripts/curriculum.js` via `scripts/sync_curriculum_minutes.py`. The authoritative per-chapter manifest is `backend/compliance/curriculum_minutes.json`.
+| Chapter | Title (EN) | Título (ES) | Type | Floor (min) | Knowledge-check Qs |
+|---|---|---|---|---:|---:|
+| 12.1 | Anatomical gifts — the donor question at DPS | Donaciones anatómicas — la pregunta del donante en el DPS | Reading | 15 | 6 |
+| 12.2 | Driving with Disabilities — the Texas Driving with Disability Program | Manejar con Discapacidades — el Programa Texas Driving with Disability | Reading | 15 | 6 |
+| 12.3 | Module 12 final checkpoint | Examen final del Módulo 12 | Module review (checkpoint) | 30 | 0 |
+
+## 4. Notes and known gaps
+
+1. **Order.** The server unlocks chapters in numeric order (`timer.py: chapter_order`).
+   Chapters 2.5, 5.6, 6.6, 11.6 and 11.7 were added after their module's review
+   checkpoint and are listed after it above, but the server opens them only after the
+   checkpoint with the lower number (2.4, 5.5, 6.5, 11.5) is completed. Needs
+   renumbering or an explicit order (Specification 02, Known gaps 3).
+2. **Titles.** 10.4 is titled "Final exam" but is the Module 10 review; 12.3 is
+   "Module 12 final checkpoint". The graded final exam is a separate server test.
+3. **11.4 floor vs video.** Chapter 11.4's floor (15 min) is shorter than its required
+   video (16 min 5 s).
+4. Module structure differs from the POI-DE's twelve modules; see
+   `poi-de-coverage-matrix.md` for where each POI topic is taught.

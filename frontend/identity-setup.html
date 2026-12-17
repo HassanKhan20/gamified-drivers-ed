@@ -4,6 +4,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Identity setup · Goodlane</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles/app.css?v=20261218">
   <style>
     .setup-wrap { max-width: 640px; margin: 0 auto; padding: 48px 20px; }
@@ -12,14 +15,15 @@
     .prompt-row label { display: flex; align-items: center; gap: 10px; font-weight: 500; cursor: pointer; }
     .prompt-row input[type="text"] { margin-top: 8px; padding: 9px 10px; border: 1px solid var(--hairline-strong);
                                      border-radius: 8px; font: inherit; }
-    .prompt-row input[type="text"]:disabled { background: var(--bg-3); color: #9a9180; }
-    .count-pill { display: inline-block; padding: 2px 10px; background: var(--signal); color: white;
+    .prompt-row input[type="text"]:disabled { background: var(--bg-3); color: var(--ink-500); }
+    .count-pill { display: inline-block; padding: 2px 10px; background: var(--warn); color: var(--on-signal);
                   border-radius: 999px; font-size: 13px; font-weight: 600; }
     .small { color: var(--ink-500); font-size: 14px; }
     .err { color: var(--danger); min-height: 1.2em; margin-top: 8px; }
     .btn.primary { display: inline-block; padding: 12px 22px; background: var(--signal-soft); color: var(--signal-ink);
                    border: none; border-radius: 999px; font-weight: 600; cursor: pointer; }
     .btn.primary:disabled { background: var(--ink-900); cursor: default; }
+    .count-pill.ok { background: var(--signal); }
   </style>
 </head>
 <body>
@@ -36,6 +40,7 @@
       registered for the course is the one taking it. Pick <strong>5–10</strong> of these questions
       and answer each with something only you would know. We'll ask one occasionally during lessons.
     </p>
+    <p class="small" id="matchNote"></p>
     <p style="margin: 14px 0;"><span id="selLabel">Selected:</span> <span id="counter" class="count-pill">0 / 5+</span></p>
 
     <form id="identity-form">
@@ -49,41 +54,17 @@
     // Language (same persisted key the rest of the app uses).
     function lang() { try { const v = localStorage.getItem('apex_lang'); if (v === 'es' || v === 'en') return v; } catch (_) {} return 'en'; }
     function T(en, es) { return lang() === 'es' ? es : en; }
-    // Spanish for the 25 curated identity prompts, keyed by their API id.
-    const PROMPT_ES = {
-      favorite_color: '¿Cuál es tu color favorito?',
-      first_pet: '¿Cómo se llamaba tu primera mascota?',
-      city_of_birth: '¿En qué ciudad naciste?',
-      elementary_school: '¿Cómo se llama tu escuela primaria?',
-      favorite_teacher: '¿Cuál era el apellido de tu maestro/a favorito/a?',
-      best_friend_4th: '¿Quién era tu mejor amigo/a en 4º grado?',
-      family_car_make: '¿De qué marca es el carro de tu familia?',
-      childhood_street: '¿En qué calle creciste?',
-      favorite_food_child: '¿Cuál era tu comida favorita de niño/a?',
-      favorite_cartoon: '¿Cuál era tu caricatura favorita de niño/a?',
-      family_nickname: '¿Qué apodo te dice tu familia?',
-      mothers_maiden: '¿Cuál es el apellido de soltera de tu mamá?',
-      first_concert: '¿Cuál fue el primer concierto al que fuiste?',
-      first_phone: '¿De qué marca fue tu primer teléfono?',
-      favorite_book_child: '¿Cuál era tu libro favorito de niño/a?',
-      favorite_video_game: '¿Cuál es tu videojuego favorito?',
-      first_job: '¿Cuál fue tu primer trabajo?',
-      favorite_sports_team: '¿Cuál es tu equipo deportivo favorito?',
-      city_grew_up: '¿En qué ciudad creciste?',
-      favorite_subject: '¿Cuál es tu materia escolar favorita?',
-      favorite_movie: '¿Cuál es tu película favorita?',
-      favorite_song: '¿Cuál es tu canción favorita?',
-      second_color: '¿Cuál es tu segundo color favorito?',
-      first_car: '¿Cuál fue el primer carro que manejaste?',
-      best_friend_now: '¿Quién es tu mejor amigo/a?',
-    };
-
     // Localize the static page chrome.
     document.getElementById('hdr').textContent = T('One quick setup step', 'Un paso rápido de configuración');
     document.getElementById('intro').innerHTML = T(
       'Texas <strong>16 TAC §84.501</strong> requires us to periodically verify that the same person registered for the course is the one taking it. Pick <strong>5–10</strong> of these questions and answer each with something only you would know. We\'ll ask one occasionally during lessons.',
       'La regla de Texas <strong>16 TAC §84.501</strong> nos exige verificar periódicamente que la misma persona inscrita en el curso es la que lo está tomando. Elige <strong>5–10</strong> de estas preguntas y responde cada una con algo que solo tú sabrías. Te preguntaremos una de vez en cuando durante las lecciones.'
     );
+    document.getElementById('matchNote').textContent = T(
+      'Your answers are saved as you type them. Capital letters and extra spaces don\'t matter, and the questions can appear in English or Spanish; the answer stays the same.',
+      'Tus respuestas se guardan tal como las escribes. No importan las mayúsculas ni los espacios de más, y las preguntas pueden aparecer en inglés o en español; la respuesta es la misma.');
+    document.title = T('Identity setup · Goodlane', 'Configuración de identidad · Goodlane');
+    document.documentElement.lang = lang();
     document.getElementById('selLabel').textContent = T('Selected:', 'Seleccionadas:');
     document.getElementById('submit-btn').textContent = T('Save and continue', 'Guardar y continuar');
 
@@ -97,19 +78,30 @@
       const n = promptsList.querySelectorAll('input[type="checkbox"]:checked').length;
       counterEl.textContent = `${n} / 5+`;
       submitBtn.disabled = (n < 5 || n > 10);
-      counterEl.style.background = (n >= 5 && n <= 10) ? '#2e7d5b' : '#f59e0b';
+      counterEl.classList.toggle('ok', n >= 5 && n <= 10);
     }
 
+    function esc(v) { return String(v).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])); }
+    // Where to go after setup: ?next= (same-site path only), else the course.
+    function nextUrl() {
+      const v = new URLSearchParams(location.search).get('next') || '';
+      return (v.charAt(0) === '/' && v.charAt(1) !== '/' && v.charAt(1) !== '\\') ? v : 'dashboard.html';
+    }
     async function load() {
+      // Already set up (answers can only be changed through support): continue.
+      try {
+        const st = await fetch('/api/compliance/identity/status', { credentials: 'include' });
+        if (st.ok && (await st.json()).seeded) { location.replace(nextUrl()); return; }
+      } catch (_) {}
       const r = await fetch('/api/compliance/identity/prompts');
       const { prompts } = await r.json();
       promptsList.innerHTML = prompts.map(p => `
         <div class="prompt-row">
           <label>
-            <input type="checkbox" name="prompt" value="${p.id}">
-            ${(lang() === 'es' && PROMPT_ES[p.id]) || p.prompt}
+            <input type="checkbox" name="prompt" value="${esc(p.id)}">
+            <span id="q_${esc(p.id)}">${esc((lang() === 'es' && p.prompt_es) || p.prompt)}</span>
           </label>
-          <input type="text" name="answer_${p.id}" placeholder="${T('Your answer', 'Tu respuesta')}" disabled autocomplete="off">
+          <input type="text" name="answer_${esc(p.id)}" aria-labelledby="q_${esc(p.id)}" placeholder="${T('Your answer', 'Tu respuesta')}" disabled autocomplete="off">
         </div>
       `).join('');
       promptsList.querySelectorAll('input[type="checkbox"]').forEach(cb => {
@@ -147,20 +139,13 @@
         credentials: 'include',
         body: JSON.stringify({ answers }),
       });
+      if (r.status === 409) { location.href = nextUrl(); return; }  // already set up
       if (!r.ok) {
         errEl.textContent = T('Save failed — please retry.', 'No se pudo guardar — intenta de nuevo.');
         submitBtn.disabled = false; submitBtn.textContent = T('Save and continue', 'Guardar y continuar');
         return;
       }
-      // Route to the right landing for this course mode.
-      const mode = (localStorage.getItem('apex_course_mode') || 'teen');
-      const landing = {
-        teen:      'dashboard.html',
-        adult:     'adult_learn.html',
-        defensive: 'defensive_learn.html',
-        parent:    'parent_learn.html',
-      }[mode] || 'dashboard.html';
-      location.href = landing;
+      location.href = nextUrl();
     });
   </script>
 <script src="scripts/provider.js"></script>
