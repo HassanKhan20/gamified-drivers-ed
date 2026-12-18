@@ -1,0 +1,155 @@
+{
+ "bank": "participation_t2",
+ "questions": [
+  {
+   "id": "P2-001",
+   "en": {
+    "q": "P2 fixture question 1?",
+    "options": [
+     "P21 A",
+     "P21 B",
+     "P21 C",
+     "P21 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 1?",
+    "options": [
+     "P21 A es",
+     "P21 B es",
+     "P21 C es",
+     "P21 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "P2-002",
+   "en": {
+    "q": "P2 fixture question 2?",
+    "options": [
+     "P22 A",
+     "P22 B",
+     "P22 C",
+     "P22 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 2?",
+    "options": [
+     "P22 A es",
+     "P22 B es",
+     "P22 C es",
+     "P22 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "P2-003",
+   "en": {
+    "q": "P2 fixture question 3?",
+    "options": [
+     "P23 A",
+     "P23 B",
+     "P23 C",
+     "P23 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 3?",
+    "options": [
+     "P23 A es",
+     "P23 B es",
+     "P23 C es",
+     "P23 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "P2-004",
+   "en": {
+    "q": "P2 fixture question 4?",
+    "options": [
+     "P24 A",
+     "P24 B",
+     "P24 C",
+     "P24 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 4?",
+    "options": [
+     "P24 A es",
+     "P24 B es",
+     "P24 C es",
+     "P24 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "P2-005",
+   "en": {
+    "q": "P2 fixture question 5?",
+    "options": [
+     "P25 A",
+     "P25 B",
+     "P25 C",
+     "P25 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 5?",
+    "options": [
+     "P25 A es",
+     "P25 B es",
+     "P25 C es",
+     "P25 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "P2-006",
+   "en": {
+    "q": "P2 fixture question 6?",
+    "options": [
+     "P26 A",
+     "P26 B",
+     "P26 C",
+     "P26 D"
+    ]
+   },
+   "es": {
+    "q": "¿P2 pregunta de prueba 6?",
+    "options": [
+     "P26 A es",
+     "P26 B es",
+     "P26 C es",
+     "P26 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  }
+ ]
+}

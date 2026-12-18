@@ -3,185 +3,459 @@
 <head>
 <meta charset="UTF-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-<title>Goodlane — Adult Driver Education</title>
+<title data-en="Adult driver education · Goodlane" data-es="Educación vial para adultos · Goodlane">Adult driver education · Goodlane</title>
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
 <link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
 <style>
-  body { background: var(--bg-1); padding: 0; }
-  .wrap { max-width: 800px; margin: 0 auto; padding: 24px 18px 100px; }
-  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
-  .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  /* Adult six-hour course home. Plain instruction: no XP, streaks or rewards
+     (16 TAC §84.503). Khan-style flat unit cards (DESIGN.md §6). */
+  body { background: var(--bg-1); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px 22px 90px; }
+  .eyebrow { font-size: 11px; letter-spacing: .14em; text-transform: uppercase; font-weight: 700; color: var(--signal-deep); margin: 0 0 10px; }
+  h1.page { font-family: var(--font-display); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; font-size: clamp(28px, 4vw, 36px); color: var(--ink-50); margin: 0 0 10px; }
+  .lead { color: var(--ink-500); line-height: 1.6; margin: 0 0 24px; max-width: 680px; }
+  .sec-title { font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: var(--ink-500); margin: 30px 2px 12px; }
 
-  .hero {
-    margin: 14px 0 22px; padding: 26px 28px;
-    background: linear-gradient(135deg, var(--signal) 0%, var(--signal-deep) 100%);
-    color: var(--lp-on-dark); border-radius: 18px; position: relative; overflow: hidden;
-  }
-  .hero::before {
-    content: ''; position: absolute; top: 0; bottom: 0; left: 0; width: 8px;
-    background: transparent; display: none;
-  }
-  .hero .crumb {
-    font-family: var(--font-body); font-size: 11px; letter-spacing: 0.20em;
-    color: var(--lp-glow-strong); text-transform: uppercase; font-weight: 700; margin-bottom: 10px;
-  }
-  .hero h1{
-    font-family: var(--font-display); color: var(--lp-on-dark); font-size: 30px; font-weight: 800; 
-    letter-spacing: -0.025em; margin: 0 0 6px;
-  }
-  .hero p { color: rgba(250,246,236,0.78); margin: 0; line-height: 1.5; max-width: 580px; }
-  .hero .pill-row { display: flex; gap: 8px; flex-wrap: wrap; margin-top: 16px; }
-  .hero .meta-pill {
-    padding: 5px 12px; border-radius: 999px;
-    background: rgba(250,246,236,0.10); border: 1px solid rgba(250,246,236,0.20);
-    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
-    letter-spacing: 0.10em; color: var(--lp-on-dark);
-  }
+  .kpis { display: grid; grid-template-columns: repeat(4, 1fr); gap: 14px; margin-bottom: 8px; }
+  @media (max-width: 760px) { .kpis { grid-template-columns: 1fr 1fr; } }
+  .kpi { background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 12px; padding: 16px 18px; }
+  .kpi .lbl { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--ink-500); }
+  .kpi .val { font-weight: 800; font-size: 26px; letter-spacing: -.02em; color: var(--ink-50); margin-top: 6px; line-height: 1; }
+  .kpi .val small { font-size: 14px; color: var(--ink-500); font-weight: 600; }
+  .kpi .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 6px; line-height: 1.4; }
+  .bar { margin-top: 10px; height: 6px; background: var(--bg-3); border-radius: 999px; overflow: hidden; }
+  .bar > div { height: 100%; background: var(--signal); border-radius: 999px; }
 
-  .section-title {
-    font-family: var(--font-body); font-size: 11px; font-weight: 700;
-    color: var(--ink-700); letter-spacing: 0.18em; text-transform: uppercase;
-    margin: 30px 4px 12px;
-  }
+  .unit { background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 12px; margin-bottom: 14px; overflow: hidden; scroll-margin-top: 88px; }
+  .unit:hover { border-color: var(--signal); }
+  .unit-h { display: flex; align-items: center; gap: 16px; padding: 18px 20px; }
+  .unit-t { flex: 1; min-width: 0; }
+  .unit-k { font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; color: var(--c); }
+  .unit-t h3 { margin: 2px 0 0; font-size: 18px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); line-height: 1.25; }
+  .unit-t p { margin: 3px 0 0; font-size: 13px; color: var(--ink-500); line-height: 1.45; }
+  .unit-s { text-align: right; flex: 0 0 auto; }
+  .unit-s .u-meta { display: block; margin-top: 6px; font-size: 12px; color: var(--ink-500); font-weight: 600; }
+  .unit.complete .unit-h { background: color-mix(in srgb, var(--c) 6%, var(--bg-2)); }
+  .unit.locked .unit-t h3 { color: var(--ink-500); }
+  .sqs { display: flex; gap: 5px; flex-wrap: wrap; justify-content: flex-end; }
+  .sq { width: 18px; height: 18px; border-radius: 4px; background: var(--bg-3); border: 1px solid var(--hairline-strong); }
+  .sq.done { background: var(--c); border-color: var(--c); }
+  .chapters { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline); }
+  .chapters li { display: flex; align-items: center; gap: 12px; padding: 11px 20px; border-bottom: 1px solid var(--hairline); font-size: 14.5px; }
+  .chapters li:last-child { border-bottom: 0; }
+  .chapters .cid { font-weight: 800; color: var(--ink-500); font-size: 12.5px; min-width: 42px; }
+  .chapters .ct { flex: 1; color: var(--ink-100); }
+  .chapters a.ct { color: var(--ink-50); font-weight: 600; }
+  .chapters a.ct:hover { color: var(--signal); }
+  .chapters .cm { font-size: 12.5px; color: var(--ink-500); white-space: nowrap; }
+  .chapters .ok { color: var(--signal-deep); font-weight: 700; font-size: 12.5px; display: inline-flex; align-items: center; gap: 4px; }
+  .part { border-top: 1px solid var(--hairline); padding: 16px 20px; background: var(--bg-3); }
+  .part h4 { margin: 0 0 4px; font-size: 15px; font-weight: 800; color: var(--ink-50); letter-spacing: -.01em; }
+  .part p { margin: 0 0 10px; font-size: 13.5px; color: var(--ink-500); line-height: 1.5; }
+  .part fieldset { border: 0; padding: 0; margin: 14px 0 0; }
+  .part legend { font-weight: 700; color: var(--ink-50); font-size: 15px; line-height: 1.4; margin-bottom: 8px; padding: 0; }
+  .opt { display: flex; align-items: flex-start; gap: 10px; padding: 11px 14px; margin: 8px 0; border: 1px solid var(--hairline); border-radius: 14px; background: var(--bg-2); cursor: pointer; color: var(--ink-50); line-height: 1.45; font-size: 14.5px; }
+  .opt:hover { border-color: var(--hairline-strong); }
+  .opt input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--signal); flex-shrink: 0; }
+  .opt:has(input:checked) { border-color: var(--signal); background: var(--signal-bg); }
+  .opt:has(input:focus-visible) { box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+  .msg { min-height: 1.2em; margin: 10px 0 0; font-size: 14px; color: var(--ink-500); }
+  .msg.err { color: var(--danger); }
+  .msg.ok { color: var(--signal-deep); font-weight: 600; }
 
-  .topic-card {
-    background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px;
-    padding: 18px 20px; margin-bottom: 12px;
-    display: grid; grid-template-columns: 44px 1fr auto; gap: 14px; align-items: center;
-    transition: all 0.18s; cursor: pointer; text-decoration: none; color: inherit;
+  .panel { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: var(--radius-card); box-shadow: var(--shadow-sm); padding: 22px 24px; margin-bottom: 18px; }
+  .panel h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.02em; font-size: 20px; color: var(--ink-50); margin: 0 0 6px; }
+  .panel p { color: var(--ink-100); line-height: 1.6; margin: 6px 0; font-size: 14.5px; }
+  .panel .muted { color: var(--ink-500); }
+  .row { display: flex; gap: 12px; align-items: center; flex-wrap: wrap; margin-top: 14px; }
+  .chip { display: inline-flex; align-items: center; gap: 6px; padding: 5px 12px; border-radius: 999px; font-size: 12.5px; font-weight: 700; background: var(--bg-3); color: var(--ink-300); border: 1px solid var(--hairline); }
+  .chip.ok { background: var(--signal-bg); color: var(--signal-deep); border-color: var(--signal-bg); }
+  .chip.bad { color: var(--danger); }
+  .scores { display: flex; gap: 22px; flex-wrap: wrap; margin: 10px 0 4px; }
+  .scores .n { font-weight: 800; font-size: 30px; letter-spacing: -.02em; color: var(--ink-50); line-height: 1; }
+  .scores .l { font-size: 11px; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--ink-500); margin-top: 6px; }
+  .failed { border: 1px solid var(--danger); background: var(--ember-50); color: var(--ink-50); border-radius: 14px; padding: 14px 16px; margin: 0 0 18px; line-height: 1.55; }
+  .failed strong { color: var(--danger); }
+  @media (max-width: 640px) {
+    .unit-h { flex-wrap: wrap; padding: 16px; gap: 12px; }
+    .unit-s { width: 100%; text-align: left; display: flex; align-items: center; gap: 10px; }
+    .unit-s .sqs { justify-content: flex-start; }
+    .unit-s .u-meta { margin-top: 0; }
+    .chapters li { padding: 11px 16px; }
   }
-  .topic-card:hover { border-color: var(--signal); transform: translateY(-1px); box-shadow: 0 12px 24px -10px rgba(14,40,26,0.10); }
-  .topic-card.done { background: var(--signal-bg); border-color: var(--hairline); }
-  .topic-card .num {
-    width: 36px; height: 36px; border-radius: 50%;
-    background: var(--lp-pine-900); color: var(--lp-on-dark);
-    display: flex; align-items: center; justify-content: center;
-    font-family: var(--font-body); font-weight: 800; font-size: 14px;
-  }
-  .topic-card.done .num { background: var(--signal); }
-  .topic-card .ttl { font-family: var(--font-body); font-size: 16px; font-weight: 700; color: var(--ink-50); letter-spacing: -0.01em; }
-  .topic-card .sub { font-size: 12.5px; color: var(--ink-500); margin-top: 3px; }
-  .topic-card .cta {
-    background: var(--lp-pine-900); color: var(--lp-on-dark);
-    padding: 8px 14px; border-radius: 999px;
-    font-family: var(--font-body); font-size: 10.5px; font-weight: 700;
-    letter-spacing: 0.16em;
-  }
-  .topic-card.done .cta { background: var(--signal); }
-
-  /* Shorts player modal — same as parent_learn */
-  .ps-mask { position: fixed; inset: 0; background: rgba(14,40,26,0.78); backdrop-filter: blur(8px); z-index: 90; display: none; align-items: center; justify-content: center; padding: 20px; }
-  .ps-mask.show { display: flex; }
-  .ps-card {
-    width: 100%; max-width: 480px; height: 100%; max-height: 740px;
-    background: var(--lp-pine-900); color: var(--lp-on-dark); border-radius: 18px; overflow: hidden;
-    display: flex; flex-direction: column; position: relative;
-    box-shadow: 0 30px 60px -12px rgba(0,0,0,0.55);
-  }
-  .ps-progress { display: flex; gap: 4px; padding: 14px 14px 0; }
-  .ps-progress .seg { flex: 1; height: 4px; border-radius: 999px; background: rgba(250,246,236,0.18); overflow: hidden; }
-  .ps-progress .seg.done { background: var(--signal-soft); }
-  .ps-progress .seg.current::after { content: ''; display: block; height: 100%; background: var(--signal-soft); width: 0%; animation: ps-bar 14s linear forwards; }
-  @keyframes ps-bar { to { width: 100%; } }
-  .ps-close { position: absolute; top: 12px; right: 14px; z-index: 10; background: rgba(250,246,236,0.14); border: 0; border-radius: 50%; width: 36px; height: 36px; cursor: pointer; color: var(--lp-on-dark); display: flex; align-items: center; justify-content: center; }
-  .ps-visual { flex: 1; min-height: 240px; background: linear-gradient(180deg, #1e3a5f 0%, #0d1f33 100%); position: relative; overflow: hidden; display: flex; align-items: center; justify-content: center; }
-  .ps-visual.p-curfew    { background: linear-gradient(180deg, #1a1a2e, #0f0f1f); }
-  .ps-visual.p-phone     { background: linear-gradient(135deg, #7f1d1d, #450a0a); }
-  .ps-visual.p-passengers{ background: linear-gradient(135deg, #1e3a5f, #0d1f33); }
-  .ps-visual.p-hours     { background: linear-gradient(135deg, var(--signal), var(--signal-deep)); }
-  .ps-visual.p-sign      { background: linear-gradient(135deg, #f59e0b, #7c2d12); }
-  .ps-visual.p-variety   { background: linear-gradient(135deg, #4a6b3a, #1c2b1d); }
-  .ps-visual.p-coach     { background: linear-gradient(135deg, #1e293b, #0f172a); }
-  .ps-visual.p-focus     { background: linear-gradient(135deg, var(--signal), var(--signal-deep)); }
-  .ps-visual.p-passenger { background: linear-gradient(135deg, #2c4360, #18242f); }
-  .ps-visual.p-test      { background: linear-gradient(135deg, #f59e0b, #7c2d12); }
-  .ps-visual.p-autofail  { background: linear-gradient(135deg, #7f1d1d, #450a0a); }
-  .ps-visual.p-mirror    { background: linear-gradient(135deg, #1a2230, #0a1018); }
-  .ps-visual.p-insurance { background: linear-gradient(135deg, var(--signal), var(--signal-deep)); }
-  .ps-visual.p-discount  { background: linear-gradient(135deg, #f59e0b, #7c2d12); }
-  .ps-visual.p-coverage  { background: linear-gradient(135deg, #4a6b3a, #1c2b1d); }
-  .ps-visual.p-keys      { background: linear-gradient(135deg, var(--lp-pine-900), var(--lp-pine-700)); }
-  .ps-visual.p-rules     { background: linear-gradient(135deg, #1e293b, #0f172a); }
-  .ps-visual.p-crash     { background: linear-gradient(135deg, #7f1d1d, #450a0a); }
-  .ps-visual.p-photos    { background: linear-gradient(135deg, #f59e0b, #7c2d12); }
-  .ps-visual.p-callins   { background: linear-gradient(135deg, #1e293b, #0f172a); }
-  .ps-visual.p-checklist { background: linear-gradient(135deg, var(--signal), var(--signal-deep)); }
-  .ps-visual.p-car       { background: linear-gradient(135deg, #1a2230, #0a1018); }
-  .ps-visual.p-testday   { background: linear-gradient(135deg, #f59e0b, #7c2d12); }
-  .ps-visual .glyph{ font-family: var(--font-display); font-weight: 800; font-size: 96px; color: rgba(250,246,236,0.16); text-align: center; }
-  .ps-content { padding: 22px 24px 26px; flex-shrink: 0; }
-  .ps-content .ps-tag { font-family: var(--font-body); font-size: 10.5px; color: var(--signal-soft); letter-spacing: 0.18em; text-transform: uppercase; font-weight: 700; }
-  .ps-content h3{ font-family: var(--font-display); font-size: 22px; font-weight: 800;  margin: 8px 0 10px; line-height: 1.25; color: var(--lp-on-dark); }
-  .ps-content p { color: rgba(250,246,236,0.82); font-size: 14px; line-height: 1.55; margin: 0; }
-  .ps-content .ps-actions { display: flex; gap: 10px; margin-top: 16px; }
-  .ps-content button { padding: 11px 16px; border-radius: 999px; border: 0; cursor: pointer; font-family: var(--font-body); font-weight: 700; font-size: 13.5px; }
-  .ps-content .ps-prev { background: rgba(250,246,236,0.14); color: var(--lp-on-dark); }
-  .ps-content .ps-next { background: var(--signal-soft); color: var(--signal-ink); flex: 1; }
 </style>
 <script src="scripts/icons.js"></script>
 </head>
 <body>
-<div class="wrap">
-  <a class="back" href="dashboard.html">
-    <span data-icon="arrow-left" style="font-size:14px" aria-hidden="true"></span>
-    <span>Dashboard</span>
-  </a>
-
-  <div class="hero">
-    <div class="crumb" data-en="Adult driver education · Coming soon" data-es="Educación vial para adultos · Próximamente">Adult driver education · Coming soon</div>
-    <h1 data-en="Adult driver education preview" data-es="Vista previa de educación vial para adultos">Adult driver education preview</h1>
-    <p data-en="A preview of an adult course we plan to offer to first-time license applicants aged 18–24. It is not available yet and is not approved by TDLR, so it does not count toward a license or a certificate." data-es="Una vista previa de un curso para adultos que planeamos ofrecer a quienes sacan su primera licencia entre los 18 y los 24 años. Todavía no está disponible ni aprobado por TDLR, así que no cuenta para una licencia ni para un certificado.">A preview of an adult course we plan to offer to first-time license applicants aged 18–24. It is not available yet and is not approved by TDLR, so it does not count toward a license or a certificate.</p>
-    <div class="pill-row">
-      <span class="meta-pill" id="doneCount">0 / 10 DONE</span>
-      <span class="meta-pill" data-en="Preview" data-es="Vista previa">Preview</span>
-      <span class="meta-pill">EN · ES</span>
-    </div>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="adult_learn.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="adult_learn.html" aria-current="page" data-en="My course" data-es="Mi curso">My course</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
   </div>
+</header>
 
-  <div class="section-title">Topics</div>
-  <div id="topicList"></div>
-</div>
+<main class="wrap" id="main">
+  <p class="eyebrow" data-en="Adult driver education · Ages 18–24" data-es="Educación vial para adultos · 18 a 24 años">Adult driver education · Ages 18–24</p>
+  <h1 class="page" data-en="Six-hour adult course" data-es="Curso para adultos de seis horas">Six-hour adult course</h1>
+  <p class="lead" data-en="Texas requires a driver education course before a first license for applicants aged 18 to 24. This course has 8 units, at least 330 minutes of instruction, and a 30-question final exam (road signs and road rules)."
+     data-es="Texas exige un curso de educación vial antes de la primera licencia para solicitantes de 18 a 24 años. Este curso tiene 8 unidades, al menos 330 minutos de instrucción y un examen final de 30 preguntas (señales de tránsito y reglas de tránsito).">Texas requires a driver education course before a first license for applicants aged 18 to 24.</p>
 
-<div class="ps-mask" id="psMask">
-  <div class="ps-card">
-    <button class="ps-close" id="psClose" aria-label="Close">
-      <span data-icon="x" style="font-size:18px" aria-hidden="true"></span>
-    </button>
-    <div class="ps-progress" id="psProgress"></div>
-    <div class="ps-visual" id="psVisual"><div class="glyph" id="psGlyph"><span data-icon="star" aria-hidden="true"></span></div></div>
-    <div class="ps-content">
-      <div class="ps-tag" id="psTag">SHORT 1 / 1</div>
-      <h3 id="psTitle">—</h3>
-      <p id="psBody">—</p>
-      <div class="ps-actions">
-        <button class="ps-prev" id="psPrev">←</button>
-        <button class="ps-next" id="psNext">Next →</button>
-      </div>
+  <p class="msg" id="loadMsg" role="status" data-en="Loading…" data-es="Cargando…">Loading…</p>
+
+  <!-- Not enrolled: honest availability -->
+  <section id="closedView" hidden>
+    <div class="panel">
+      <h2 id="closedTitle"></h2>
+      <p id="closedText"></p>
+      <p class="muted" data-en="Hold a valid driver license from another state? Texas does not require this course when you surrender it. 25 or older? The course is optional for you."
+         data-es="¿Tienes una licencia de conducir vigente de otro estado? Texas no exige este curso cuando la entregas. ¿Tienes 25 años o más? El curso es opcional para ti."></p>
+      <div class="row" id="closedActions"></div>
     </div>
-  </div>
-</div>
+  </section>
 
-<script src="scripts/api.js"></script>
-<script src="scripts/app.js"></script>
-<script src="scripts/adult_topics.js"></script>
-<script src="scripts/track_player.js"></script>
-<script>
-  APEX_TRACK_PLAYER.mount({
-    topics: window.APEX_ADULT_TOPICS,
-    storageKey: 'apex_adult_done',
-    accentColor: '#57b48c',
-  });
-</script>
+  <!-- Enrolled -->
+  <section id="courseView" hidden>
+    <div id="failedBox"></div>
+    <div class="kpis" id="kpis"></div>
+    <div id="enrollNote"></div>
+  </section>
+
+  <div class="sec-title" id="unitsTitle" hidden data-en="Units" data-es="Unidades">Units</div>
+  <div id="units"></div>
+
+  <section id="finalWrap" hidden>
+    <div class="sec-title" data-en="Final exam and certificate" data-es="Examen final y certificado">Final exam and certificate</div>
+    <div class="panel" id="finalPanel"></div>
+    <div class="panel" id="certPanel"></div>
+  </section>
+</main>
+
+<script src="scripts/adult/app.js"></script>
+<script src="scripts/adult/units_1_4.js"></script>
+<script src="scripts/adult/units_5_8.js"></script>
+<script src="scripts/adult/units_1_4_es.js"></script>
+<script src="scripts/adult/units_5_8_es.js"></script>
+<script src="scripts/adult/adult_curriculum.js"></script>
 <script>
 (function () {
-  var es = false;
-  try { es = localStorage.getItem('apex_lang') === 'es'; } catch (e) {}
-  if (es) document.querySelectorAll('.hero [data-en]').forEach(function (el) { el.textContent = el.getAttribute('data-es'); });
+  'use strict';
+  var G = window.GLA, T = G.T, esc = G.esc, api = G.api;
+  var C = window.APEX_ADULT_CURRICULUM || { units: [], allChapters: [], byId: function () { return null; } };
+  var COLORS = ['c-green', 'c-teal', 'c-indigo', 'c-orange', 'c-sky', 'c-olive', 'c-brown', 'c-red'];
+  var REQUIRED_MIN = 330;
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { me: null, status: null, done: {} };
+
+  function unitText(u) {
+    var es = G.lang() === 'es' && window.APEX_ADULT_CURRICULUM_ES && window.APEX_ADULT_CURRICULUM_ES[u.id];
+    return { title: (es && es.title) || u.title || '', blurb: (es && es.blurb) || u.blurb || '' };
+  }
+  function chTitle(ch) { var l = C.localize ? C.localize(ch, G.lang()) : ch; return l.title || ch.title || ''; }
+
+  // Chapters already completed: from the status payload when it lists them,
+  // else from the account's completed lessons (/api/me).
+  function collectDone(st, me) {
+    var d = {};
+    function add(x) { if (typeof x === 'string') d[x] = true; else if (x && x.id && (x.completed || x.done)) d[x.id] = true; }
+    (st && st.completed_chapters || []).forEach(add);
+    (st && st.units || []).forEach(function (u) {
+      (u.chapters_completed || []).forEach(add);
+      (u.chapters || []).forEach(add);
+    });
+    ((me && me.progress && me.progress.completedLessons) || []).forEach(function (id) { if (/^A\d+\./.test(id)) d[id] = true; });
+    return d;
+  }
+
+  // ---------------- not enrolled ----------------
+  async function renderClosed(st) {
+    var av = await G.availability();
+    if (st && typeof st.plan_available === 'boolean') av.open = st.plan_available;
+    var enr = st && st.enrollment;
+    $('closedView').hidden = false;
+    G.applyLang($('closedView'));
+    if (av.open && enr && (enr.status === 'draft' || enr.status === 'signed')) {
+      $('closedTitle').textContent = T('Finish your enrollment', 'Termina tu inscripción');
+      $('closedText').textContent = enr.status === 'signed'
+        ? T('Your contract is signed. Pay to open the course.', 'Tu contrato está firmado. Paga para abrir el curso.')
+        : T('Your details are saved. Read and sign the contract, then pay.', 'Tus datos están guardados. Lee y firma el contrato y luego paga.');
+      $('closedActions').innerHTML = '<a class="btn btn-primary btn-lg" href="adult-enroll.html">' + esc(T('Continue →', 'Continuar →')) + '</a>';
+    } else if (enr && (enr.status === 'cancelled' || enr.status === 'refunded') && !av.open) {
+      $('closedTitle').textContent = T('Enrollment cancelled', 'Inscripción cancelada');
+      $('closedText').textContent = T('This enrollment was cancelled.', 'Esta inscripción se canceló.');
+    } else if (av.open) {
+      $('closedTitle').textContent = T('Enroll in the adult course', 'Inscríbete en el curso para adultos');
+      $('closedText').textContent = T(
+        'You enroll yourself: enter your legal details, read and sign the enrollment contract, then pay' +
+          (av.plan ? ' ' + G.money(av.plan.price_cents) : '') + '. One payment, no subscription.',
+        'Te inscribes tú mismo: escribe tus datos legales, lee y firma el contrato de inscripción y luego paga' +
+          (av.plan ? ' ' + G.money(av.plan.price_cents) : '') + '. Un solo pago, sin suscripción.');
+      $('closedActions').innerHTML = '<a class="btn btn-primary btn-lg" href="adult-enroll.html">' + esc(T('Enroll now →', 'Inscribirme →')) + '</a>';
+    } else {
+      $('closedTitle').textContent = T('Coming soon', 'Próximamente');
+      $('closedText').textContent = T(
+        'Enrollment opens after the Texas Department of Licensing and Regulation (TDLR) approves Goodlane’s adult course. Until then this course cannot be bought and does not count toward a license. No payment is taken before approval.',
+        'La inscripción abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe el curso para adultos de Goodlane. Hasta entonces este curso no se puede comprar y no cuenta para una licencia. No se cobra nada antes de la aprobación.');
+      $('closedActions').innerHTML = '<a class="btn btn-secondary" href="dashboard.html">' + esc(T('Back to my account', 'Volver a mi cuenta')) + '</a>';
+    }
+    // Outline only: what the course covers (no links, nothing to start).
+    if (C.units.length) renderUnits(null, true);
+  }
+
+  // ---------------- enrolled ----------------
+  function kpi(label, val, sub, pct) {
+    return '<div class="kpi"><div class="lbl">' + esc(label) + '</div><div class="val">' + val + '</div>' +
+      (sub ? '<div class="sub">' + esc(sub) + '</div>' : '') +
+      (pct != null ? '<div class="bar" aria-hidden="true"><div style="width:' + Math.max(0, Math.min(100, pct)) + '%"></div></div>' : '') + '</div>';
+  }
+
+  function renderKpis(st) {
+    var m = st.minutes || {};
+    var req = m.required || REQUIRED_MIN;
+    var cred = G.fmtMin(m.credited);
+    var units = st.units || [];
+    var unitsDone = units.filter(function (u) { return u.completed; }).length;
+    var f = st.final || {};
+    var finalVal = f.passed ? T('Passed', 'Aprobado') : (f.eligible ? T('Open', 'Abierto') : T('Locked', 'Cerrado'));
+    var cert = st.certificate;
+    var certVal = cert ? T('Ready', 'Listo') : T('Not yet', 'Aún no');
+    if (cert && typeof cert === 'object' && cert.status && cert.status !== 'issued') certVal = T('Pending', 'Pendiente');
+    $('kpis').innerHTML =
+      kpi(T('Credited minutes', 'Minutos acreditados'), cred + ' <small>/ ' + req + '</small>',
+          cred >= req ? T('Time requirement met.', 'Requisito de tiempo cumplido.') : T((req - cred) + ' min to go', 'Faltan ' + (req - cred) + ' min'),
+          cred / req * 100) +
+      kpi(T('Units complete', 'Unidades completas'), unitsDone + ' <small>/ ' + (units.length || 8) + '</small>', '', units.length ? unitsDone / units.length * 100 : 0) +
+      kpi(T('Final exam', 'Examen final'), esc(finalVal), f.passed ? '' : T('Needs all units and ' + req + ' minutes', 'Requiere todas las unidades y ' + req + ' minutos')) +
+      kpi(T('Certificate', 'Certificado'), esc(certVal), 'ADEE-1317');
+  }
+
+  function renderEnrollment(st) {
+    var e = st.enrollment;
+    if (!e || typeof e !== 'object') { $('enrollNote').innerHTML = ''; return; }
+    var bits = [];
+    if (e.signed_at) bits.push(T('Contract signed ', 'Contrato firmado el ') + G.mdy(e.signed_at));
+    if (e.cancel_deadline || e.cancel_until) bits.push(T('full refund if you cancel by ', 'reembolso completo si cancelas antes del ') + G.mdy(e.cancel_deadline || e.cancel_until));
+    if (e.deadline || e.course_deadline) bits.push(T('course deadline ', 'fecha límite del curso ') + G.mdy(e.deadline || e.course_deadline));
+    $('enrollNote').innerHTML = bits.length ? '<p class="msg">' + esc(bits.join(' · ')) + '</p>' : '';
+  }
+
+  function unitStatus(id) {
+    var units = (state.status && state.status.units) || [];
+    for (var i = 0; i < units.length; i++) if (units[i].id === id) return units[i];
+    return null;
+  }
+
+  function renderUnits(st, outlineOnly) {
+    $('unitsTitle').hidden = false;
+    G.applyLang($('unitsTitle'));
+    var list = C.units.length ? C.units : ((st && st.units) || []).map(function (u, i) { return { id: u.id, num: i + 1, chapters: [] }; });
+    $('units').innerHTML = list.map(function (u, i) {
+      var us = outlineOnly ? null : unitStatus(u.id);
+      var color = COLORS[((u.num || (i + 1)) - 1) % COLORS.length];
+      var chs = u.chapters || [];
+      var doneN = chs.filter(function (c) { return state.done[c.id]; }).length;
+      var unlocked = !outlineOnly && us && us.unlocked !== false;
+      var complete = !outlineOnly && us && us.completed;
+      var txt = unitText(u);
+      var mins = chs.reduce(function (s, c) { return s + (c.minutes || 0); }, 0);
+      var meta = outlineOnly ? (chs.length + ' ' + T('chapters', 'capítulos') + (mins ? ' · ' + mins + ' min' : ''))
+        : complete ? T('Complete', 'Completa')
+        : !unlocked ? T('Locked', 'Cerrada')
+        : doneN + ' / ' + chs.length + ' ' + T('chapters', 'capítulos');
+      var sqs = outlineOnly ? '' : '<div class="sqs" aria-hidden="true">' + chs.map(function (c) {
+        return '<span class="sq' + (state.done[c.id] ? ' done' : '') + '"></span>'; }).join('') + '</div>';
+      var html = '<section class="unit ' + color + (complete ? ' complete' : '') + (!outlineOnly && !unlocked ? ' locked' : '') + '" id="unit-' + esc(u.id) + '" aria-labelledby="uh-' + esc(u.id) + '">' +
+        '<div class="unit-h"><span class="ico-tile lg ' + color + '" data-icon="' + (complete ? 'check-mark-button' : (!outlineOnly && !unlocked ? 'locked' : 'open-book')) + '" aria-hidden="true"></span>' +
+        '<div class="unit-t"><div class="unit-k">' + esc(T('Unit ', 'Unidad ') + (u.num || i + 1)) + '</div>' +
+        '<h3 id="uh-' + esc(u.id) + '">' + esc(txt.title || u.id) + '</h3>' + (txt.blurb ? '<p>' + esc(txt.blurb) + '</p>' : '') + '</div>' +
+        '<div class="unit-s">' + sqs + '<span class="u-meta">' + esc(meta) + '</span></div></div>';
+      if (chs.length) {
+        html += '<ul class="chapters">' + chs.map(function (c) {
+          var link = !outlineOnly && unlocked;
+          return '<li><span class="cid">' + esc(c.id) + '</span>' +
+            (link ? '<a class="ct" href="adult-read.html?id=' + encodeURIComponent(c.id) + '">' + esc(chTitle(c)) + '</a>'
+                  : '<span class="ct">' + esc(chTitle(c)) + '</span>') +
+            (state.done[c.id] ? '<span class="ok"><span data-icon="tick" aria-hidden="true"></span>' + esc(T('Done', 'Listo')) + '</span>'
+                              : '<span class="cm">' + esc((c.minutes || 0) + ' min') + '</span>') + '</li>';
+        }).join('') + '</ul>';
+      }
+      if (!outlineOnly && us && G.participationRequired(us)) html += participationBlock(u, us, chs, doneN);
+      return html + '</section>';
+    }).join('');
+    $('units').querySelectorAll('[data-part-start]').forEach(function (b) {
+      b.addEventListener('click', function () { startParticipation(b.getAttribute('data-part-start')); });
+    });
+  }
+
+  // ---------------- participation questions (units 2–8) ----------------
+  function participationBlock(u, us, chs, doneN) {
+    var p = us.participation || {};
+    var ok = G.participationDone(us);
+    var ready = typeof p.available === 'boolean' ? p.available : (us.unlocked !== false && (!chs.length || doneN >= chs.length));
+    var body = '<div class="part" id="part-' + esc(u.id) + '"><h4>' + esc(T('Participation questions', 'Preguntas de participación')) + '</h4>';
+    if (ok) {
+      body += '<p class="msg ok">' + esc(T('Answered. This unit’s participation is recorded.', 'Respondidas. La participación de esta unidad quedó registrada.')) + '</p>';
+    } else {
+      body += '<p>' + esc(T('Before this unit is complete, answer ' + (p.required || 2) + ' short questions about it. If one is wrong you get new, different questions and can try again.',
+                            'Antes de completar esta unidad, responde ' + (p.required || 2) + ' preguntas breves sobre ella. Si una es incorrecta, recibes preguntas nuevas y diferentes y puedes intentarlo de nuevo.')) + '</p>' +
+        (ready ? '<div class="pq" id="pq-' + esc(u.id) + '"><button type="button" class="btn btn-primary" data-part-start="' + esc(u.id) + '">' + esc(T('Answer the questions', 'Responder las preguntas')) + '</button></div>'
+               : '<p class="muted">' + esc(T('Opens when every chapter of this unit is done.', 'Se abre cuando termines todos los capítulos de esta unidad.')) + '</p>') +
+        '<p class="msg" id="pmsg-' + esc(u.id) + '" role="status" aria-live="polite"></p>';
+    }
+    return body + '</div>';
+  }
+
+  function normalizeQuestions(body) {
+    if (Array.isArray(body)) return body;
+    return (body && (body.questions || body.items)) || [];
+  }
+
+  async function startParticipation(unitId) {
+    var box = $('pq-' + unitId), msg = $('pmsg-' + unitId);
+    msg.className = 'msg'; msg.textContent = T('Loading questions…', 'Cargando preguntas…');
+    var res;
+    try { res = await api('POST', '/api/adult/units/' + encodeURIComponent(unitId) + '/participation/start', { lang: G.lang() }); }
+    catch (e) { msg.className = 'msg err'; msg.textContent = G.errMsg(e); return; }
+    var qs = normalizeQuestions(res);
+    if (!qs.length) { msg.className = 'msg err'; msg.textContent = G.errMsg({ code: 'bank_unavailable' }); return; }
+    msg.textContent = '';
+    box.innerHTML = '<form id="pf-' + esc(unitId) + '" novalidate>' + qs.map(function (q, i) {
+      var t = G.qText(q);
+      return '<fieldset><legend>' + (i + 1) + '. ' + esc(t.q) + '</legend>' + t.options.map(function (o, oi) {
+        return '<label class="opt"><input type="radio" name="pq' + i + '" value="' + oi + '" required /> <span>' + esc(o) + '</span></label>';
+      }).join('') + '</fieldset>';
+    }).join('') + '<div class="row"><button class="btn btn-primary" type="submit">' + esc(T('Submit answers', 'Enviar respuestas')) + '</button></div></form>';
+    var form = $('pf-' + unitId);
+    var first = form.querySelector('input'); if (first) first.focus();
+    form.addEventListener('submit', async function (ev) {
+      ev.preventDefault();
+      var answers = [];
+      for (var i = 0; i < qs.length; i++) {
+        var sel = form.querySelector('input[name="pq' + i + '"]:checked');
+        if (!sel) { msg.className = 'msg err'; msg.textContent = T('Answer every question first.', 'Primero responde todas las preguntas.'); return; }
+        answers.push({ id: qs[i].id, choice: parseInt(sel.value, 10) });
+      }
+      form.querySelector('button[type="submit"]').disabled = true;
+      var out;
+      var sub = { answers: answers };
+      if (res && res.attempt_id) sub.attempt_id = res.attempt_id;
+      try { out = await api('POST', '/api/adult/units/' + encodeURIComponent(unitId) + '/participation/submit', sub); }
+      catch (e) { msg.className = 'msg err'; msg.textContent = G.errMsg(e); form.querySelector('button[type="submit"]').disabled = false; return; }
+      if (out && out.passed) {
+        msg.className = 'msg ok';
+        msg.textContent = T('Correct. Participation recorded.', 'Correcto. Participación registrada.');
+        await refresh(unitId);
+      } else {
+        // The server never says which answer was wrong; a retry gets different questions.
+        msg.className = 'msg err';
+        msg.textContent = T('Not passed. Review the unit if you like, then try new questions.', 'No aprobado. Repasa la unidad si quieres y luego intenta con preguntas nuevas.');
+        box.innerHTML = '<button type="button" class="btn btn-secondary" data-part-start="' + esc(unitId) + '">' + esc(T('Try new questions', 'Intentar con preguntas nuevas')) + '</button>';
+        box.querySelector('button').addEventListener('click', function () { startParticipation(unitId); });
+      }
+    });
+  }
+
+  // ---------------- final + certificate ----------------
+  function renderFinal(st) {
+    var f = st.final || {};
+    var failed = !!st.failed;
+    var max = f.max_failed_attempts || 3;
+    var used = typeof f.failed_attempts === 'number' ? f.failed_attempts : (f.attempts || 0);
+    var left = typeof f.attempts_remaining === 'number' ? f.attempts_remaining : Math.max(0, max - used);
+    var html = '<h2>' + esc(T('Final exam', 'Examen final')) + '</h2>' +
+      '<p>' + esc(T('30 questions: 15 on road signs and 15 on road rules. You need 70% on each part.', '30 preguntas: 15 de señales de tránsito y 15 de reglas de tránsito. Necesitas 70% en cada parte.')) + '</p>';
+    if (f.passed) {
+      html += '<div class="scores"><div><div class="n">' + esc(pct(f.signs_pct)) + '</div><div class="l">' + esc(T('Road signs', 'Señales')) + '</div></div>' +
+        '<div><div class="n">' + esc(pct(f.laws_pct)) + '</div><div class="l">' + esc(T('Road rules', 'Reglas')) + '</div></div></div>' +
+        '<span class="chip ok">' + esc(T('Passed', 'Aprobado')) + '</span>';
+    } else if (failed) {
+      html += '<span class="chip bad">' + esc(T('Course failed', 'Curso reprobado')) + '</span>';
+    } else {
+      html += '<div class="row"><span class="chip">' + esc(T('Attempts left: ', 'Intentos restantes: ') + left + ' / ' + max) + '</span>' +
+        (f.open ? '<a class="btn btn-primary" href="adult-final.html">' + esc(T('Resume the final exam →', 'Continuar el examen final →')) + '</a>'
+        : f.eligible ? '<a class="btn btn-primary" href="adult-final.html">' + esc(T('Go to the final exam →', 'Ir al examen final →')) + '</a>'
+                    : '<span class="muted">' + esc(T('Opens after every unit is complete and ' + ((st.minutes && st.minutes.required) || REQUIRED_MIN) + ' minutes are credited.',
+                                                     'Se abre cuando completes todas las unidades y tengas ' + ((st.minutes && st.minutes.required) || REQUIRED_MIN) + ' minutos acreditados.')) + '</span>') + '</div>';
+    }
+    $('finalPanel').innerHTML = html;
+
+    var cert = st.certificate;
+    var ch = '<h2>' + esc(T('Certificate (ADEE-1317)', 'Certificado (ADEE-1317)')) + '</h2>';
+    if (!cert) {
+      ch += '<p class="muted">' + esc(T('After you pass the final exam, your certificate is signed by a Texas-licensed instructor and issued here. You take it to the Texas Department of Public Safety (DPS) with your license application.',
+                                       'Después de aprobar el examen final, un instructor con licencia de Texas firma tu certificado y se emite aquí. Lo llevas al Departamento de Seguridad Pública de Texas (DPS) con tu solicitud de licencia.')) + '</p>';
+    } else {
+      var c = typeof cert === 'object' ? cert : {};
+      var parts = [];
+      if (c.number || c.certificate_number) parts.push(T('Number ', 'Número ') + (c.number || c.certificate_number));
+      if (c.issued_at) parts.push(T('issued ', 'emitido el ') + G.mdy(c.issued_at));
+      if (c.status && c.status !== 'issued') parts.push(T('status: ', 'estado: ') + c.status);
+      ch += '<p>' + esc(parts.length ? parts.join(' · ') : T('Your certificate is ready.', 'Tu certificado está listo.')) + '</p>';
+      var url = c.url || c.download_url || c.pdf_url;
+      if (url && /^\/?[A-Za-z0-9_\-./?=&%]+$/.test(url)) ch += '<div class="row"><a class="btn btn-primary" href="' + esc(url) + '" target="_blank" rel="noopener">' + esc(T('Open my certificate', 'Abrir mi certificado')) + '</a></div>';
+    }
+    $('certPanel').innerHTML = ch;
+    $('finalWrap').hidden = false;
+    G.applyLang($('finalWrap'));
+  }
+  function pct(v) { return v == null ? '—' : (typeof v === 'number' ? Math.round(v) + '%' : String(v)); }
+
+  function renderFailed(st) {
+    $('failedBox').innerHTML = st.failed
+      ? '<p class="failed" role="alert"><strong>' + esc(T('Course failed.', 'Curso reprobado.')) + '</strong> ' + esc(G.errMsg({ code: 'course_failed' })) + ' ' +
+        esc(T('Contact us about the refund rules in your contract.', 'Escríbenos sobre las reglas de reembolso de tu contrato.')) + '</p>'
+      : '';
+  }
+
+  async function refresh(focusUnit, st) {
+    if (st) state.status = st;
+    else {
+      try { state.status = await api('GET', '/api/adult/status'); }
+      catch (e) { $('loadMsg').className = 'msg err'; $('loadMsg').textContent = G.errMsg(e); return false; }
+      try { state.me = await api('GET', '/api/me'); } catch (e) {}
+    }
+    state.done = collectDone(state.status, state.me);
+    $('loadMsg').textContent = '';
+    $('courseView').hidden = false;
+    renderFailed(state.status);
+    renderKpis(state.status);
+    renderEnrollment(state.status);
+    renderUnits(state.status, false);
+    renderFinal(state.status);
+    if (focusUnit) { var el = $('unit-' + focusUnit); if (el) el.scrollIntoView({ block: 'start' }); }
+    return true;
+  }
+
+  async function init() {
+    G.applyLang();
+    try { state.me = await api('GET', '/api/me'); }
+    catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/adult_learn.html'); return; }
+    var tracks = state.me.allowedTracks || [];
+    // /api/adult/status answers for any signed-in account: it says whether
+    // the plan is on sale and where this account's adult enrollment stands.
+    var st = null;
+    try { st = await api('GET', '/api/adult/status'); } catch (e) {}
+    var enr = st && st.enrollment;
+    var enrolled = tracks.indexOf('adult') !== -1 ||
+      !!(enr && (enr.status === 'active' || enr.status === 'completed' || enr.status === 'failed'));
+    if (!st || !enrolled) { $('loadMsg').textContent = ''; await renderClosed(st); return; }
+    var focus = new URLSearchParams(location.search).get('unit');
+    var ok = await refresh(focus, st);
+    // Arriving from the last chapter of a unit: open its participation questions.
+    if (ok && focus) {
+      var us = unitStatus(focus);
+      var btn = document.querySelector('[data-part-start="' + focus.replace(/[^A-Za-z0-9.]/g, '') + '"]');
+      if (us && !G.participationDone(us) && btn) btn.focus();
+    }
+  }
+  init();
 })();
 </script>
-<script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
 <script type="module" src="scripts/compliance/bootstrap.js"></script>
 <script src="scripts/provider.js"></script>

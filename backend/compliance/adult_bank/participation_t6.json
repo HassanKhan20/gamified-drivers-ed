@@ -1,0 +1,346 @@
+{
+  "topic": 6,
+  "unit": "A6",
+  "title_en": "Alcohol and other drugs",
+  "title_es": "El alcohol y otras drogas",
+  "questions": [
+    {
+      "id": "T6-001",
+      "chapter": "A6.1",
+      "en": {
+        "q": "At what BAC is any adult driver legally intoxicated per se in Texas?",
+        "options": [
+          "0.05",
+          "0.08",
+          "0.10",
+          "0.15"
+        ]
+      },
+      "es": {
+        "q": "¿Con qué BAC está legalmente intoxicado cualquier conductor adulto en Texas?",
+        "options": [
+          "0.05",
+          "0.08",
+          "0.10",
+          "0.15"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A BAC of 0.08 or more is intoxication under the Penal Code. Loss of normal faculties is a second, separate definition.",
+      "explanation_es": "Un BAC de 0.08 o más es intoxicación según el Código Penal. La pérdida de las facultades normales es una segunda definición aparte.",
+      "source": "Penal Code §49.01; Goodlane A6.1"
+    },
+    {
+      "id": "T6-002",
+      "chapter": "A6.1",
+      "en": {
+        "q": "Which counts as one standard drink?",
+        "options": [
+          "A 24-ounce beer",
+          "A 12-ounce glass of wine",
+          "A 12-ounce beer",
+          "Three ounces of liquor"
+        ]
+      },
+      "es": {
+        "q": "¿Qué cuenta como una bebida estándar?",
+        "options": [
+          "Una cerveza de 24 onzas",
+          "Una copa de vino de 12 onzas",
+          "Una cerveza de 12 onzas",
+          "Tres onzas de licor"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A 12-ounce beer, a 5-ounce glass of wine, and 1.5 ounces of liquor each contain about the same amount of alcohol.",
+      "explanation_es": "Una cerveza de 12 onzas, una copa de vino de 5 onzas y 1.5 onzas de licor contienen más o menos la misma cantidad de alcohol.",
+      "source": "Goodlane A6.1; NHTSA"
+    },
+    {
+      "id": "T6-003",
+      "chapter": "A6.1",
+      "en": {
+        "q": "A driver takes a prescribed sedative that leaves them drowsy and uncoordinated. Can they be charged with DWI?",
+        "options": [
+          "Yes, losing normal faculties from any drug counts",
+          "No, a prescription is a complete defense",
+          "Only if they also drank alcohol",
+          "Only if their BAC is 0.08 or more"
+        ]
+      },
+      "es": {
+        "q": "Un conductor toma un sedante recetado que lo deja somnoliento y sin coordinación. ¿Pueden acusarlo de DWI?",
+        "options": [
+          "Sí, perder las facultades normales por cualquier droga cuenta",
+          "No, la receta es una defensa total",
+          "Solo si también tomó alcohol",
+          "Solo si su BAC es de 0.08 o más"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Intoxication includes losing the normal use of mental or physical faculties from any drug, prescribed or not.",
+      "explanation_es": "La intoxicación incluye perder el uso normal de las facultades mentales o físicas por cualquier droga, recetada o no.",
+      "source": "Penal Code §49.01; Goodlane A6.1"
+    },
+    {
+      "id": "T6-004",
+      "chapter": "A6.1",
+      "en": {
+        "q": "What is DUI by a minor in Texas?",
+        "options": [
+          "Driving with a BAC of 0.08 or more at age 21",
+          "Riding as a passenger after drinking",
+          "Any traffic offense by a person under 18",
+          "A person under 21 driving with any detectable amount of alcohol"
+        ]
+      },
+      "es": {
+        "q": "¿Qué es DUI de menor en Texas?",
+        "options": [
+          "Manejar con un BAC de 0.08 o más a los 21 años",
+          "Ir como pasajero después de tomar",
+          "Cualquier infracción de tránsito de una persona menor de 18 años",
+          "Una persona menor de 21 años que maneja con cualquier cantidad detectable de alcohol"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "For drivers under 21, any detectable alcohol while driving in a public place is DUI by a minor.",
+      "explanation_es": "Para conductores menores de 21 años, cualquier cantidad detectable de alcohol al manejar en un lugar público es DUI de menor.",
+      "source": "Alco. Bev. Code §106.041; Goodlane A6.1"
+    },
+    {
+      "id": "T6-005",
+      "chapter": "A6.1",
+      "en": {
+        "q": "A first DWI with a passenger younger than 15 in the vehicle is what level of offense?",
+        "options": [
+          "Class C misdemeanor",
+          "Class B misdemeanor",
+          "State jail felony",
+          "Traffic infraction only"
+        ]
+      },
+      "es": {
+        "q": "¿Qué nivel de delito es un primer DWI con un pasajero menor de 15 años en el vehículo?",
+        "options": [
+          "Delito menor Clase C",
+          "Delito menor Clase B",
+          "Delito grave de cárcel estatal",
+          "Solo una infracción de tránsito"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "DWI with a child passenger younger than 15 is a state jail felony.",
+      "explanation_es": "El DWI con un pasajero menor de 15 años es un delito grave de cárcel estatal.",
+      "source": "Penal Code §49.045; Goodlane A6.1"
+    },
+    {
+      "id": "T6-006",
+      "chapter": "A6.1",
+      "en": {
+        "q": "An intoxicated driver causes a crash that seriously injures another person. What is the charge?",
+        "options": [
+          "Intoxication assault, a third-degree felony",
+          "Open container",
+          "Public intoxication",
+          "DUI by a minor"
+        ]
+      },
+      "es": {
+        "q": "Un conductor intoxicado causa un choque que lesiona gravemente a otra persona. ¿Cuál es el cargo?",
+        "options": [
+          "Agresión por intoxicación, un delito grave de tercer grado",
+          "Envase abierto",
+          "Intoxicación en público",
+          "DUI de menor"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Causing serious bodily injury while intoxicated is intoxication assault, punishable by 2 to 10 years.",
+      "explanation_es": "Causar una lesión corporal grave estando intoxicado es agresión por intoxicación, castigada con 2 a 10 años.",
+      "source": "Penal Code §49.07; Goodlane A6.1"
+    },
+    {
+      "id": "T6-007",
+      "chapter": "A6.1",
+      "en": {
+        "q": "Your passenger has an open can of beer while your car is parked on a public street. Is that legal?",
+        "options": [
+          "Yes, because the car is parked",
+          "No, the open container law applies whether moving, stopped, or parked",
+          "Yes, if the passenger is over 21",
+          "Yes, if the engine is off"
+        ]
+      },
+      "es": {
+        "q": "Tu pasajero tiene una lata de cerveza abierta mientras tu carro está estacionado en una calle pública. ¿Es legal?",
+        "options": [
+          "Sí, porque el carro está estacionado",
+          "No, la ley de envases abiertos aplica en movimiento, detenido o estacionado",
+          "Sí, si el pasajero tiene más de 21 años",
+          "Sí, si el motor está apagado"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The open container law covers the passenger area of a vehicle on a public highway whether it is moving, stopped, or parked.",
+      "explanation_es": "La ley de envases abiertos cubre el área de pasajeros de un vehículo en una vía pública, ya sea en movimiento, detenido o estacionado.",
+      "source": "Penal Code §49.031; Goodlane A6.1"
+    },
+    {
+      "id": "T6-008",
+      "chapter": "A6.2",
+      "en": {
+        "q": "Who is covered by Texas implied consent?",
+        "options": [
+          "Only drivers with a Texas license",
+          "Only drivers under 21",
+          "Only commercial drivers",
+          "Anyone who drives a motor vehicle in a public place in Texas"
+        ]
+      },
+      "es": {
+        "q": "¿A quién cubre el consentimiento implícito de Texas?",
+        "options": [
+          "Solo a conductores con licencia de Texas",
+          "Solo a conductores menores de 21 años",
+          "Solo a conductores comerciales",
+          "A cualquier persona que maneje un vehículo motorizado en un lugar público en Texas"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Implied consent applies to every driver in Texas, including visitors and unlicensed drivers.",
+      "explanation_es": "El consentimiento implícito aplica a todo conductor en Texas, incluidos visitantes y personas sin licencia.",
+      "source": "Transp. Code §724.011; Goodlane A6.2"
+    },
+    {
+      "id": "T6-009",
+      "chapter": "A6.2",
+      "en": {
+        "q": "A 30-year-old driver fails a breath test with a 0.09 BAC on a first offense. What ALR suspension applies?",
+        "options": [
+          "90 days",
+          "180 days",
+          "Two years",
+          "None until convicted"
+        ]
+      },
+      "es": {
+        "q": "Un conductor de 30 años reprueba la prueba de aliento con un BAC de 0.09 en su primera infracción. ¿Qué suspensión ALR aplica?",
+        "options": [
+          "90 días",
+          "180 días",
+          "Dos años",
+          "Ninguna hasta que lo condenen"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "For drivers 21 and older, a first test failure at 0.08 or more brings a 90-day ALR suspension.",
+      "explanation_es": "Para conductores de 21 años o más, reprobar por primera vez con 0.08 o más trae una suspensión ALR de 90 días.",
+      "source": "Transp. Code §524.022; Goodlane A6.2"
+    },
+    {
+      "id": "T6-010",
+      "chapter": "A6.2",
+      "en": {
+        "q": "A driver with a prior alcohol enforcement contact refuses a breath test. How long is the ALR suspension?",
+        "options": [
+          "90 days",
+          "180 days",
+          "Two years",
+          "30 days"
+        ]
+      },
+      "es": {
+        "q": "Un conductor con un contacto previo con la ley por alcohol se niega a la prueba de aliento. ¿Cuánto dura la suspensión ALR?",
+        "options": [
+          "90 días",
+          "180 días",
+          "Dos años",
+          "30 días"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Refusal with a prior alcohol or drug enforcement contact brings a two-year ALR suspension.",
+      "explanation_es": "La negativa con un contacto previo por alcohol o drogas trae una suspensión ALR de dos años.",
+      "source": "Transp. Code §724.035; Goodlane A6.2"
+    },
+    {
+      "id": "T6-011",
+      "chapter": "A6.2",
+      "en": {
+        "q": "When does an ALR suspension usually take effect after you receive the notice?",
+        "options": [
+          "Immediately",
+          "On the 40th day",
+          "After the criminal trial",
+          "After one year"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo empieza normalmente una suspensión ALR después de recibir el aviso?",
+        "options": [
+          "De inmediato",
+          "El día 40",
+          "Después del juicio penal",
+          "Después de un año"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The notice works as a temporary permit, and the suspension takes effect on the 40th day unless a hearing is requested in time.",
+      "explanation_es": "El aviso funciona como permiso temporal, y la suspensión empieza el día 40 a menos que pidas una audiencia a tiempo.",
+      "source": "Transp. Code §524.021; Goodlane A6.2"
+    },
+    {
+      "id": "T6-012",
+      "chapter": "A6.2",
+      "en": {
+        "q": "What does an ALR hearing decide?",
+        "options": [
+          "Whether you are guilty of DWI",
+          "Your criminal sentence",
+          "Whether your insurance is canceled",
+          "Narrow questions such as whether the stop and arrest were lawful and whether you refused or failed"
+        ]
+      },
+      "es": {
+        "q": "¿Qué decide una audiencia ALR?",
+        "options": [
+          "Si eres culpable de DWI",
+          "Tu sentencia penal",
+          "Si cancelan tu seguro",
+          "Preguntas limitadas, como si la parada y el arresto fueron legales y si te negaste o reprobaste"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The ALR hearing is an administrative proceeding about the license suspension, not a trial about guilt.",
+      "explanation_es": "La audiencia ALR es un procedimiento administrativo sobre la suspensión de la licencia, no un juicio sobre la culpabilidad.",
+      "source": "Transp. Code ch. 524; Goodlane A6.2"
+    },
+    {
+      "id": "T6-013",
+      "chapter": "A6.2",
+      "en": {
+        "q": "What is the most reliable way to avoid DWI, implied consent, and ALR consequences?",
+        "options": [
+          "Refusing all tests",
+          "Driving slowly after drinking",
+          "Deciding before you go out how you will get home without driving impaired",
+          "Drinking coffee before driving"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es la forma más segura de evitar las consecuencias del DWI, el consentimiento implícito y la ALR?",
+        "options": [
+          "Negarte a todas las pruebas",
+          "Manejar despacio después de tomar",
+          "Decidir antes de salir cómo regresarás a casa sin manejar intoxicado",
+          "Tomar café antes de manejar"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A plan made in advance, such as a sober driver or a rideshare, is the only reliable protection.",
+      "explanation_es": "Un plan hecho con anticipación, como un conductor designado o un servicio de transporte, es la única protección confiable.",
+      "source": "Goodlane A6.1–A6.2"
+    }
+  ]
+}

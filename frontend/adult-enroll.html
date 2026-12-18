@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Enroll · Adult course · Goodlane" data-es="Inscripción · Curso para adultos · Goodlane">Enroll · Adult course · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<style>
+  .price { font-size: 52px; font-weight: 800; letter-spacing: -.03em; color: var(--ink-50); margin: 12px 0 2px; line-height: 1; }
+  .terms { margin: 0 0 14px; padding-left: 20px; color: var(--ink-100); font-size: 14px; line-height: 1.6; }
+  .terms li { margin: 4px 0; }
+  .sig-field { margin-top: 16px; }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="adult_learn.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="adult_learn.html" data-en="Adult course" data-es="Curso para adultos">Adult course</a>
+      <a href="adult-enroll.html" aria-current="page" data-en="Enroll" data-es="Inscripción">Enroll</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Adult driver education · Ages 18 and older" data-es="Educación vial para adultos · 18 años o más">Adult driver education · Ages 18 and older</p>
+  <h1 class="fam-h1" data-en="Enroll in the six-hour adult course" data-es="Inscríbete en el curso para adultos de seis horas">Enroll in the six-hour adult course</h1>
+  <p class="fam-lead" data-en="You are the student and the account holder. Three steps: enter your legal details, read and sign the enrollment contract, then pay. You pay only after signing."
+     data-es="Tú eres el estudiante y el titular de la cuenta. Tres pasos: escribe tus datos legales, lee y firma el contrato de inscripción y luego paga. Pagas solo después de firmar.">You are the student and the account holder.</p>
+
+  <p class="fam-err" id="loadErr" role="alert"></p>
+  <div id="closed" class="fam-warn" hidden data-en="Adult enrollment opens after the Texas Department of Licensing and Regulation (TDLR) approves Goodlane’s adult course. Until then the course cannot be bought and no payment is taken."
+       data-es="La inscripción para adultos abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe el curso para adultos de Goodlane. Hasta entonces el curso no se puede comprar y no se cobra nada."></div>
+  <div id="verifyNote" class="fam-warn" hidden data-en="Verify your email address before you sign: open the link we emailed you. You can fill in your details now."
+       data-es="Verifica tu correo antes de firmar: abre el enlace que te enviamos. Puedes llenar tus datos ahora."></div>
+  <p class="fam-note" id="exemptNote" hidden data-en="Not sure you need this course? Texas requires it before a first license for applicants aged 18 to 24. If you hold a valid driver license from another state, or you are 25 or older, it is not required."
+     data-es="¿No sabes si necesitas este curso? Texas lo exige antes de la primera licencia para solicitantes de 18 a 24 años. Si tienes una licencia de conducir vigente de otro estado, o tienes 25 años o más, no es obligatorio."></p>
+
+  <ol class="fam-steps" id="steps" hidden>
+    <li id="st1" data-en="1 · Your details" data-es="1 · Tus datos"></li>
+    <li id="st2" data-en="2 · Contract" data-es="2 · Contrato"></li>
+    <li id="st3" data-en="3 · Payment" data-es="3 · Pago"></li>
+  </ol>
+
+  <!-- STEP 1: legal details (18+) -->
+  <section class="fam-card" id="step1" hidden>
+    <h2 data-en="Your legal details" data-es="Tus datos legales">Your legal details</h2>
+    <p class="fam-sub" data-en="Use your legal name and date of birth exactly as they will appear on your license application and your ADEE-1317 certificate. You must be at least 18."
+       data-es="Usa tu nombre legal y tu fecha de nacimiento tal como aparecerán en tu solicitud de licencia y en tu certificado ADEE-1317. Debes tener al menos 18 años."></p>
+    <form id="f1" novalidate>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="a-first" data-en="Legal first name" data-es="Nombre legal">Legal first name</label><input id="a-first" required maxlength="60" autocomplete="given-name" /></div>
+        <div class="fam-field"><label for="a-middle" data-en="Middle name (optional)" data-es="Segundo nombre (opcional)">Middle name</label><input id="a-middle" maxlength="60" autocomplete="additional-name" /></div>
+        <div class="fam-field"><label for="a-last" data-en="Legal last name" data-es="Apellido legal">Legal last name</label><input id="a-last" required maxlength="60" autocomplete="family-name" /></div>
+        <div class="fam-field"><label for="a-suffix" data-en="Suffix (optional)" data-es="Sufijo (opcional)">Suffix</label><input id="a-suffix" maxlength="10" data-en-placeholder="Jr., III" data-es-placeholder="Jr., III" /></div>
+        <div class="fam-field"><label for="a-dob" data-en="Date of birth" data-es="Fecha de nacimiento">Date of birth</label><input id="a-dob" type="date" required autocomplete="bday" /></div>
+        <div class="fam-field"><label for="a-sex" data-en="Sex (reported to TDLR with your certificate)" data-es="Sexo (se informa a TDLR con tu certificado)">Sex</label>
+          <select id="a-sex" required><option value="" data-en="Choose…" data-es="Elige…"></option><option value="F" data-en="Female" data-es="Femenino"></option><option value="M" data-en="Male" data-es="Masculino"></option></select></div>
+        <div class="fam-field full"><label for="a-a1" data-en="Mailing address" data-es="Dirección postal">Mailing address</label><input id="a-a1" required maxlength="120" autocomplete="address-line1" /></div>
+        <div class="fam-field full"><label for="a-a2" data-en="Apartment, unit (optional)" data-es="Apartamento, unidad (opcional)">Apartment</label><input id="a-a2" maxlength="120" autocomplete="address-line2" /></div>
+        <div class="fam-field"><label for="a-city" data-en="City" data-es="Ciudad">City</label><input id="a-city" required maxlength="60" autocomplete="address-level2" /></div>
+        <div class="fam-field"><label for="a-state" data-en="State" data-es="Estado">State</label><input id="a-state" required maxlength="2" value="TX" autocomplete="address-level1" /></div>
+        <div class="fam-field"><label for="a-zip" data-en="ZIP code" data-es="Código postal">ZIP code</label><input id="a-zip" required maxlength="10" inputmode="numeric" autocomplete="postal-code" /></div>
+        <div class="fam-field"><label for="a-phone" data-en="Phone" data-es="Teléfono">Phone</label><input id="a-phone" required maxlength="20" type="tel" autocomplete="tel" /></div>
+      </div>
+      <p class="fam-warn" id="ageWarn" hidden></p>
+      <div class="fam-actions">
+        <button class="btn btn-primary" type="submit" id="saveBtn" data-en="Save and read the contract →" data-es="Guardar y leer el contrato →">Save and read the contract →</button>
+      </div>
+      <p class="fam-err" id="e1" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- STEP 2: contract + e-sign -->
+  <section class="fam-card" id="step2" hidden>
+    <h2 data-en="Enrollment contract" data-es="Contrato de inscripción">Enrollment contract</h2>
+    <p class="fam-sub" data-en="Read the whole contract. Texas requires it to be signed before any payment. You will get a copy by email."
+       data-es="Lee todo el contrato. Texas exige firmarlo antes de cualquier pago. Recibirás una copia por correo."></p>
+    <h3 data-en="In short" data-es="En resumen">In short</h3>
+    <ul class="terms">
+      <li data-en="Cancel within 72 hours of signing, or by midnight of the 3rd business day if that is later: full refund." data-es="Cancela dentro de las 72 horas después de firmar, o antes de la medianoche del 3.er día hábil si es más tarde: reembolso completo."></li>
+      <li data-en="After that: a refund for the clock hours of instruction you have not completed; we keep at most $50 for administration. Refunds are paid within 30 days." data-es="Después: un reembolso por las horas de instrucción que no hayas completado; nos quedamos como máximo $50 por administración. Los reembolsos se pagan dentro de 30 días."></li>
+      <li data-en="You must score at least 70% on both parts of the final exam (road signs and road rules). Three failed attempts fail the course." data-es="Debes obtener al menos 70% en ambas partes del examen final (señales y reglas de tránsito). Tres intentos fallidos reprueban el curso."></li>
+      <li data-en="The full contract below is what you sign. If anything here differs from it, the contract governs." data-es="Lo que firmas es el contrato completo de abajo. Si algo aquí difiere, rige el contrato."></li>
+    </ul>
+    <div class="contract-text" id="ctext" tabindex="0" role="document" aria-label="Contract"></div>
+    <form id="f2" novalidate>
+      <div class="fam-field sig-field"><label for="sig-name" data-en="Type your full legal name to sign" data-es="Escribe tu nombre legal completo para firmar">Type your full legal name to sign</label><input id="sig-name" required maxlength="130" autocomplete="name" /></div>
+      <label class="fam-check"><input type="checkbox" id="sig-consent" />
+        <span data-en="I have read this contract, I agree to it, and I agree to sign it electronically. My typed name is my signature."
+              data-es="He leído este contrato, lo acepto y acepto firmarlo electrónicamente. Mi nombre escrito es mi firma."></span></label>
+      <div class="fam-actions">
+        <button class="btn btn-secondary" type="button" id="back2" data-en="← Edit details" data-es="← Editar datos">← Edit details</button>
+        <button class="btn btn-secondary" type="button" id="print2" data-en="Print the contract" data-es="Imprimir el contrato">Print the contract</button>
+        <button class="btn btn-primary" type="submit" id="signBtn" data-en="Sign the contract" data-es="Firmar el contrato">Sign the contract</button>
+      </div>
+      <p class="fam-err" id="e2" role="alert"></p>
+    </form>
+  </section>
+
+  <!-- STEP 3: payment -->
+  <section class="fam-card" id="step3" hidden>
+    <h2 data-en="Payment" data-es="Pago">Payment</h2>
+    <p class="fam-sub" id="payFor"></p>
+    <div class="price" id="price"></div>
+    <p class="fam-sub" data-en="One payment · the only charge in your contract · no subscription" data-es="Un solo pago · el único cargo de tu contrato · sin suscripción"></p>
+    <p class="fam-note" id="cancelNote" data-en="Your contract is signed. You can still cancel for a full refund within the cancellation period in your contract."
+       data-es="Tu contrato está firmado. Aún puedes cancelar con reembolso completo dentro del plazo de cancelación de tu contrato."></p>
+    <div class="fam-actions">
+      <button class="btn btn-primary btn-lg" id="payBtn" type="button" data-en="Pay and open the course" data-es="Pagar y abrir el curso">Pay and open the course</button>
+    </div>
+    <p class="fam-err" id="e3" role="alert"></p>
+  </section>
+
+  <!-- Back from the payment processor: access is granted by its signed webhook, so we wait for it -->
+  <section class="fam-card" id="activating" hidden>
+    <h2 data-en="Payment received, activating…" data-es="Pago recibido, activando…">Payment received, activating…</h2>
+    <p class="fam-sub" id="activatingMsg" role="status" data-en="We're confirming your payment with our payment processor. This usually takes a few seconds."
+       data-es="Estamos confirmando tu pago con nuestro procesador de pagos. Suele tardar unos segundos."></p>
+  </section>
+</main>
+
+<script src="scripts/adult/app.js"></script>
+<script>
+(function () {
+  'use strict';
+  var G = window.GLA, T = G.T, api = G.api;
+  var $ = function (id) { return document.getElementById(id); };
+  var state = { me: null, status: null, plan: null, contract: null, enrollmentId: null };
+
+  function show(step) {
+    [1, 2, 3].forEach(function (n) { $('step' + n).hidden = n !== step; });
+    $('steps').hidden = false;
+    [1, 2, 3].forEach(function (n) {
+      var li = $('st' + n);
+      li.className = n < step ? 'done' : '';
+      if (n === step) li.setAttribute('aria-current', 'step'); else li.removeAttribute('aria-current');
+    });
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  }
+  function opt(id) { var v = $(id).value.trim(); return v || null; }
+
+  function ageOn(dob, today) {
+    var d = new Date(dob + 'T00:00:00');
+    if (isNaN(d)) return null;
+    var a = today.getFullYear() - d.getFullYear();
+    var m = today.getMonth() - d.getMonth();
+    if (m < 0 || (m === 0 && today.getDate() < d.getDate())) a--;
+    return a;
+  }
+
+  // POST /api/adult/enroll body (backend/adult.py EnrollIn).
+  function details() {
+    return {
+      student_legal_first: $('a-first').value.trim(), student_legal_middle: opt('a-middle'),
+      student_legal_last: $('a-last').value.trim(), student_suffix: opt('a-suffix'),
+      student_dob: $('a-dob').value, student_sex: $('a-sex').value,
+      student_address_line1: $('a-a1').value.trim(), student_address_line2: opt('a-a2'),
+      student_city: $('a-city').value.trim(), student_state: $('a-state').value.trim().toUpperCase(),
+      student_zip: $('a-zip').value.trim(), student_phone: $('a-phone').value.trim(),
+      language: G.lang(),
+    };
+  }
+  function fillDetails(e) {
+    var map = { 'a-first': 'student_legal_first', 'a-middle': 'student_legal_middle', 'a-last': 'student_legal_last',
+      'a-suffix': 'student_suffix', 'a-dob': 'student_dob', 'a-sex': 'student_sex', 'a-a1': 'student_address_line1',
+      'a-a2': 'student_address_line2', 'a-city': 'student_city', 'a-state': 'student_state', 'a-zip': 'student_zip',
+      'a-phone': 'student_phone' };
+    Object.keys(map).forEach(function (id) { if (e[map[id]]) $(id).value = e[map[id]]; });
+  }
+
+  // ---------- step 1: details → draft enrollment + the contract to sign ----------
+  $('a-dob').addEventListener('change', function () {
+    var a = ageOn($('a-dob').value, new Date());
+    $('ageWarn').hidden = !(a !== null && (a < 18 || a >= 25));
+    if (a !== null && a < 18) $('ageWarn').textContent = G.errMsg({ code: 'student_under_18' });
+    else if (a !== null && a >= 25) $('ageWarn').textContent = T('At 25 or older Texas does not require this course. You can still take it.', 'Con 25 años o más, Texas no exige este curso. Aun así puedes tomarlo.');
+  });
+
+  $('f1').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('e1').textContent = '';
+    var d = details();
+    var missing = ['student_legal_first', 'student_legal_last', 'student_dob', 'student_sex', 'student_address_line1',
+                   'student_city', 'student_state', 'student_zip', 'student_phone'].filter(function (k) { return !d[k]; });
+    if (missing.length) { $('e1').textContent = T('Fill in every required field.', 'Llena todos los campos obligatorios.'); return; }
+    var age = ageOn(d.student_dob, new Date());
+    if (age === null || age < 18) { $('e1').textContent = G.errMsg({ code: 'student_under_18' }); return; }
+    $('saveBtn').disabled = true;
+    try {
+      var res = await api('POST', '/api/adult/enroll', d);
+      state.enrollmentId = res.id;
+      setContract(res.contract);
+      $('sig-name').value = '';
+      show(2);
+    } catch (e) {
+      if (e.code === 'already_enrolled') { location.reload(); return; }
+      $('e1').textContent = G.errMsg(e);
+    }
+    $('saveBtn').disabled = false;
+  });
+
+  // The contract text comes from the server (based on TDLR's ADE-005-2). Its
+  // SHA-256 is sent back with the signature so the server can prove what was signed.
+  function setContract(c) {
+    state.contract = c;
+    $('ctext').textContent = (c && c.text) || '';
+  }
+  async function reloadContract() {
+    setContract(await api('GET', '/api/adult/contract?lang=' + G.lang()));
+  }
+
+  // ---------- step 2: sign ----------
+  $('back2').addEventListener('click', function () { show(1); });
+  $('print2').addEventListener('click', function () { window.print(); });
+
+  $('f2').addEventListener('submit', async function (ev) {
+    ev.preventDefault(); $('e2').textContent = '';
+    if (!$('sig-consent').checked) { $('e2').textContent = G.errMsg({ code: 'consent_required' }); return; }
+    var typed = $('sig-name').value.trim();
+    if (typed.length < 3) { $('e2').textContent = G.errMsg({ code: 'typed_name_mismatch' }); return; }
+    $('signBtn').disabled = true;
+    try {
+      var res = await api('POST', '/api/adult/sign', {
+        typed_name: typed, consent: true,
+        contract_sha256: state.contract && state.contract.sha256,
+        language: (state.contract && state.contract.language) || G.lang(),
+      });
+      state.enrollmentId = res.enrollment_id || state.enrollmentId;
+      showPay(res.cancel_deadline_utc);
+    } catch (e) {
+      $('e2').textContent = G.errMsg(e);
+      if (e.code === 'contract_changed') { try { await reloadContract(); } catch (x) {} }
+      $('signBtn').disabled = false;
+    }
+  });
+
+  // ---------- step 3: pay ----------
+  function fmtDeadline(isoUtc) {
+    try {
+      var d = new Date(String(isoUtc).replace(/Z?$/, 'Z'));
+      return d.toLocaleString(G.lang() === 'es' ? 'es-US' : 'en-US', { timeZone: 'America/Chicago', dateStyle: 'medium', timeStyle: 'short' }) +
+        ' ' + T('(Texas time)', '(hora de Texas)');
+    } catch (e) { return G.mdy(isoUtc); }
+  }
+  function showPay(cancelUtc) {
+    var p = state.plan;
+    $('price').textContent = p ? G.money(p.price_cents) : '';
+    var e = (state.status && state.status.enrollment) || {};
+    var name = [e.student_legal_first || $('a-first').value.trim(), e.student_legal_last || $('a-last').value.trim()].filter(Boolean).join(' ');
+    $('payFor').textContent = T('Adult driver education (18+)', 'Educación vial para adultos (18+)') + (name ? ' · ' + name : '');
+    if (cancelUtc) {
+      $('cancelNote').textContent = T('Your contract is signed. Full refund if you cancel by ' + fmtDeadline(cancelUtc) + '.',
+                                      'Tu contrato está firmado. Reembolso completo si cancelas antes del ' + fmtDeadline(cancelUtc) + '.');
+    }
+    show(3);
+  }
+
+  $('payBtn').addEventListener('click', async function () {
+    $('payBtn').disabled = true; $('e3').textContent = '';
+    try {
+      var res = await api('POST', '/api/checkout', { sku: 'adult', enrollment_id: parseInt(state.enrollmentId, 10) });
+      var url = res && res.result && res.result.redirect_url;
+      // Hosted payment page, or (development, simulated provider) already paid.
+      location.href = url || 'adult_learn.html?paid=1';
+    } catch (e) {
+      $('e3').textContent = e.status === 503
+        ? T('Payments are not available right now. Nothing was charged. Please try again later.', 'Los pagos no están disponibles ahora. No se cobró nada. Inténtalo más tarde.')
+        : (e.code ? G.errMsg(e) : (e.status === 409 ? G.errMsg({ code: 'adult_course_not_available' }) : G.errMsg(e)));
+      $('payBtn').disabled = false;
+    }
+  });
+
+  // Back from the hosted payment page: the webhook activates the enrollment.
+  function waitForActivation() {
+    $('activating').hidden = false;
+    var tries = 0;
+    (async function poll() {
+      try {
+        var st = await api('GET', '/api/adult/status');
+        var s = st.enrollment && st.enrollment.status;
+        if (s === 'active' || s === 'completed') { location.href = 'adult_learn.html?paid=1'; return; }
+      } catch (e) {}
+      if (++tries > 45) {
+        $('activatingMsg').textContent = T('This is taking longer than usual. Your payment is safe. Refresh this page in a minute.',
+                                           'Esto está tardando más de lo normal. Tu pago está seguro. Actualiza esta página en un minuto.');
+        return;
+      }
+      setTimeout(poll, 2000);
+    })();
+  }
+
+  async function init() {
+    G.applyLang();
+    try { state.me = await api('GET', '/api/me'); }
+    catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/adult-enroll.html' + location.search); return; }
+    var qs = new URLSearchParams(location.search);
+    try { state.status = await api('GET', '/api/adult/status'); }
+    catch (e) { $('loadErr').textContent = G.errMsg(e); return; }
+    var enr = state.status.enrollment;
+    var st = enr && enr.status;
+    if (st === 'active' || st === 'completed' || st === 'failed') { location.href = 'adult_learn.html'; return; }
+    if (qs.get('stripe') === 'success' && st === 'signed') { waitForActivation(); return; }
+    $('exemptNote').hidden = false;
+    try { state.plan = ((await api('GET', '/api/plans')).plans || []).find(function (p) { return p.sku === 'adult'; }) || null; } catch (e) {}
+    if (!state.status.plan_available) { $('closed').hidden = false; return; }
+    if (state.me.emailVerified === false) $('verifyNote').hidden = false;
+    if (enr && st === 'signed') {
+      state.enrollmentId = enr.id;
+      showPay(null);
+      if (qs.get('stripe') === 'cancelled') $('e3').textContent = T('Payment cancelled. Nothing was charged.', 'Pago cancelado. No se cobró nada.');
+      return;
+    }
+    if (enr && st === 'draft') {
+      state.enrollmentId = enr.id;
+      fillDetails(enr);
+      try { await reloadContract(); show(2); return; } catch (e) { /* fall through to details */ }
+    }
+    show(1);
+  }
+  init();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

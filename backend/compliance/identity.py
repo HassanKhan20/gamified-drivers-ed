@@ -188,6 +188,52 @@ def has_pending_challenge(db: sqlite3.Connection, user_id: int) -> bool:
     ).fetchone() is not None
 
 
+# ---------- adult course cadence (16 TAC §84.503(c)(1); config.COURSE_PROFILES) ----------
+
+_ADULT_LESSON_SQL = "(lesson_id GLOB 'A[0-9]*')"
+
+
+def adult_challenges_required(db: sqlite3.Connection, user_id: int) -> int:
+    """How many adult identity questions should have been asked by now: one
+    when instruction starts, then one per ADULT_IDENTITY_INTERVAL_MINUTES of
+    credited adult instruction (3 per hour, above the 2-per-hour floor)."""
+    from backend.compliance.config import profile
+    interval = int(profile("adult")["identity_interval_minutes"]) * 60
+    secs = db.execute("SELECT COALESCE(SUM(seconds), 0) AS s FROM chapter_seconds WHERE user_id = ? "
+                      "AND chapter_id GLOB 'A[0-9]*'", (user_id,)).fetchone()["s"]
+    return 1 + int(secs) // interval
+
+
+def adult_challenges_asked(db: sqlite3.Connection, user_id: int) -> int:
+    return db.execute(f"SELECT COUNT(*) AS n FROM identity_challenges WHERE user_id = ? AND {_ADULT_LESSON_SQL}",
+                      (user_id,)).fetchone()["n"]
+
+
+def issue_challenge(db: sqlite3.Connection, user_id: int, lesson_id: str) -> Optional[dict]:
+    """Create (and audit) a challenge for a random stored question. None if the
+    student has not set up their questions."""
+    qs = db.execute("SELECT id, prompt, prompt_id FROM identity_questions WHERE user_id = ? "
+                    "ORDER BY RANDOM() LIMIT 1", (user_id,)).fetchone()
+    if not qs:
+        return None
+    retain_until = (datetime.utcnow() + timedelta(days=RETENTION_DAYS)).isoformat()
+    cur = db.execute("INSERT INTO identity_challenges (user_id, question_id, lesson_id, retain_until) "
+                     "VALUES (?, ?, ?, ?)", (user_id, qs["id"], lesson_id, retain_until))
+    log_event(db, user_id, "identity_q_asked", lesson_id,
+              {"challenge_id": cur.lastrowid, "question_id": qs["id"]})
+    return {"challenge_id": cur.lastrowid, "prompt": qs["prompt"], "prompt_id": qs["prompt_id"]}
+
+
+def issue_adult_challenge_if_due(db: sqlite3.Connection, user_id: int, lesson_id: str) -> bool:
+    """Adult course: issue the next challenge when the cadence says one is due
+    and none is pending. Returns True if one was issued."""
+    if has_pending_challenge(db, user_id):
+        return False
+    if adult_challenges_asked(db, user_id) >= adult_challenges_required(db, user_id):
+        return False
+    return issue_challenge(db, user_id, lesson_id) is not None
+
+
 def bind_routes(require_user, db_factory, require_admin=None):
 
     @router.get("/prompts")
@@ -235,6 +281,8 @@ def bind_routes(require_user, db_factory, require_admin=None):
           (16 TAC §84.501(c)). Other chapters get one ~30% of the time.
         * At most one challenge per (user, lesson).
         """
+        from backend.compliance.config import course_for_lesson
+        adult = course_for_lesson(lesson_id) == "adult"
         module = lesson_id.split(".", 1)[0]
         with db_factory() as c:
             pending = c.execute(
@@ -256,6 +304,18 @@ def bind_routes(require_user, db_factory, require_admin=None):
                     "prompt_en": texts["en"], "prompt_es": texts["es"],
                     "response_seconds": max(0, int(window - elapsed)),
                 }
+            if adult:
+                # §84.503(c)(1): the server's cadence decides, not chance.
+                if not is_seeded(c, user["id"]):
+                    raise HTTPException(status_code=409, detail={"error": "identity_setup_required"})
+                if adult_challenges_asked(c, user["id"]) >= adult_challenges_required(c, user["id"]):
+                    return None
+                made = issue_challenge(c, user["id"], lesson_id)
+                texts = prompt_texts(made["prompt_id"], made["prompt"])
+                return {"challenge_id": made["challenge_id"],
+                        "prompt": texts["es"] if lang == "es" else texts["en"],
+                        "prompt_en": texts["en"], "prompt_es": texts["es"],
+                        "response_seconds": response_seconds_for(c, user["id"])}
             existing = c.execute(
                 "SELECT id FROM identity_challenges WHERE user_id = ? AND lesson_id = ?",
                 (user["id"], lesson_id),
@@ -343,16 +403,22 @@ def bind_routes(require_user, db_factory, require_admin=None):
 
             # Lockout math: total + wrong over the user's full history
             # Counts each answer as corrected by an admin, if it was.
+            # Per course profile: the adult course (§84.503) counts its own
+            # questions with its own warm-up (config.COURSE_PROFILES).
+            from backend.compliance.config import course_for_lesson, profile
+            adult = course_for_lesson(ch["lesson_id"]) == "adult"
+            scope = f" AND {_ADULT_LESSON_SQL.replace('lesson_id', 'c.lesson_id')}" if adult else ""
             row = c.execute(
                 "SELECT COUNT(*) AS total, "
                 f"       SUM(CASE WHEN {effective_correct_sql('c')} = 0 THEN 1 ELSE 0 END) AS wrong "
-                "FROM identity_challenges c WHERE c.user_id = ? AND c.answered_at IS NOT NULL",
+                "FROM identity_challenges c WHERE c.user_id = ? AND c.answered_at IS NOT NULL" + scope,
                 (user["id"],),
             ).fetchone()
             total = row["total"] or 0
             wrong = row["wrong"] or 0
             lockout_opened = False
-            if total >= IDENTITY_WARMUP_MIN_TOTAL and total > 0 and (wrong / total) > IDENTITY_WRONG_RATE_LOCKOUT:
+            warmup = profile("adult")["identity_warmup_min_total"] if adult else IDENTITY_WARMUP_MIN_TOTAL
+            if total >= warmup and total > 0 and (wrong / total) > IDENTITY_WRONG_RATE_LOCKOUT:
                 # Phase 5 wires the actual lockouts table; for now, log the trigger.
                 # When lockouts.open_lockout is available, replace this block.
                 try:

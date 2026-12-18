@@ -282,10 +282,21 @@ def _session(db: sqlite3.Connection, user_id: int) -> sqlite3.Row:
     return db.execute("SELECT * FROM instruction_session WHERE user_id = ?", (user_id,)).fetchone()
 
 
-def daily_status(db: sqlite3.Connection, user_id: int, now: float) -> dict:
+def _cap_for(course: str) -> Optional[int]:
+    """Daily cap in seconds for a course profile; None = no cap (adult, §84.503)."""
+    if course == "adult":
+        mins = _cfg.profile("adult")["daily_max_instruction_minutes"]
+        return None if mins is None else int(mins) * 60
+    return daily_cap_seconds()
+
+
+def daily_status(db: sqlite3.Connection, user_id: int, now: float, course: str = "teen") -> dict:
     day = local_day(now)
     used = daily_seconds(db, user_id, day)
-    cap = daily_cap_seconds()
+    cap = _cap_for(course)
+    if cap is None:
+        return {"day": day, "used_seconds": used, "cap_seconds": None,
+                "remaining_seconds": None, "cap_reached": False}
     return {"day": day, "used_seconds": used, "cap_seconds": cap,
             "remaining_seconds": max(0, cap - used), "cap_reached": used >= cap}
 
@@ -301,9 +312,13 @@ def break_status(db: sqlite3.Connection, user_id: int, now: float) -> dict:
 
 
 def apply_participation_rules(db: sqlite3.Connection, user_id: int, credited: int, now: float,
-                              prev_tick_at: Optional[float], signals: list[str]) -> dict:
+                              prev_tick_at: Optional[float], signals: list[str],
+                              course: str = "teen") -> dict:
     """Reduce a wall-clock-allowed credit by the participation rules. Returns
-    {credited, notes...}. Updates the session + daily rows."""
+    {credited, notes...}. Updates the session + daily rows.
+
+    ``course`` picks the compliance profile (config.COURSE_PROFILES): the adult
+    course (16 TAC §84.503) has no daily cap; attendance is still recorded."""
     from backend.compliance.identity import has_pending_challenge
     s = _session(db, user_id)
     out: dict[str, Any] = {"identity_pending": False, "paused": False, "flagged": [],
@@ -340,10 +355,12 @@ def apply_participation_rules(db: sqlite3.Connection, user_id: int, credited: in
     if flagged:
         credited = 0
         out["flagged"] = flagged
-    # 4. Daily cap (Texas local day).
+    # 4. Daily cap (Texas local day). None = no cap for this course.
+    cap = _cap_for(course)
     day = local_day(now)
-    room_today = max(0, daily_cap_seconds() - daily_seconds(db, user_id, day))
-    credited = min(credited, room_today)
+    if cap is not None:
+        room_today = max(0, cap - daily_seconds(db, user_id, day))
+        credited = min(credited, room_today)
     # 5. Continuous-instruction run → required break.
     if break_due is not None:
         credited = 0
@@ -374,26 +391,42 @@ def apply_participation_rules(db: sqlite3.Connection, user_id: int, credited: in
              (stamp + timedelta(days=RETENTION_DAYS)).isoformat()),
         )
     used = daily_seconds(db, user_id, day)
-    out["daily_cap_reached"] = used >= daily_cap_seconds()
-    out["daily"] = {"day": day, "used_seconds": used, "cap_seconds": daily_cap_seconds(),
-                    "remaining_seconds": max(0, daily_cap_seconds() - used)}
+    out["daily_cap_reached"] = cap is not None and used >= cap
+    out["daily"] = {"day": day, "used_seconds": used, "cap_seconds": cap,
+                    "remaining_seconds": max(0, cap - used) if cap is not None else None}
     out["credited"] = credited
     return out
 
 
-def bind_routes(require_user, db_factory, require_student=None):
-    require_student = require_student or require_user
+def _course_hooks(course: str):
+    """(floors, unlock_state) for a course. Adult chapters (A3.2) take their
+    floors and unlock order from backend/adult.py (adult_minutes.json)."""
+    if course == "adult":
+        from backend import adult
+        return adult.chapter_floors(), adult.unlock_state
+    return _load_curriculum_minutes(), unlock_state
+
+
+def bind_routes(require_user, db_factory, require_student=None, require_adult=None):
+    """``require_student`` / ``require_adult``: track checks (main._require_track
+    deps, called with the signed-in user) for teen and adult chapter ids."""
+
+    def _check_access(user, lesson_id: str):
+        check = require_adult if _cfg.course_for_lesson(lesson_id) == "adult" else require_student
+        return check(user) if check is not None else user
 
     @router.post("/tick")
-    def tick(payload: TickIn, user=Depends(require_student)):
-        floors = _load_curriculum_minutes()
-        if floors and payload.lesson_id not in floors:
+    def tick(payload: TickIn, user=Depends(require_user)):
+        user = _check_access(user, payload.lesson_id)
+        course = _cfg.course_for_lesson(payload.lesson_id)
+        floors, course_unlock_state = _course_hooks(course)
+        if (floors or course == "adult") and payload.lesson_id not in floors:
             raise HTTPException(status_code=422, detail={"error": "unknown_chapter"})
         with db_factory() as c:
             c.execute("BEGIN IMMEDIATE")  # serialize anchor read-modify-write across tabs
             try:
                 if floors:
-                    st = unlock_state(c, user["id"], payload.lesson_id)
+                    st = course_unlock_state(c, user["id"], payload.lesson_id)
                     if not st["unlocked"]:
                         c.execute("COMMIT")  # keep any expired-attempt grading
                         raise HTTPException(status_code=409, detail={
@@ -404,9 +437,15 @@ def bind_routes(require_user, db_factory, require_student=None):
                 prev_tick_at = anchor["last_tick_at"] if anchor else None
                 allowed = wall_clock_credit(c, user["id"], payload.lesson_id, payload.seconds, now)
                 rules = apply_participation_rules(c, user["id"], allowed, now, prev_tick_at,
-                                                  payload.signals)
+                                                  payload.signals, course=course)
                 credited = rules["credited"]
                 total = credit_seconds(c, user["id"], payload.lesson_id, credited)
+                if course == "adult":
+                    # §84.503(c)(1) cadence: the server issues the next identity
+                    # question when one is due; crediting stops until answered.
+                    from backend.compliance.identity import issue_adult_challenge_if_due
+                    if issue_adult_challenge_if_due(c, user["id"], payload.lesson_id):
+                        rules["identity_pending"] = True
                 log_event(c, user["id"], "time_tick", payload.lesson_id, {
                     "seconds_requested": payload.seconds,
                     "seconds_credited": credited,
@@ -444,13 +483,15 @@ def bind_routes(require_user, db_factory, require_student=None):
         """Return the time-floor status for a lesson so the UI can render a
         countdown and gate the "next" button until the minimum is met.
         """
-        floor_min = _load_curriculum_minutes().get(lesson_id)
+        course = _cfg.course_for_lesson(lesson_id)
+        floors, course_unlock_state = _course_hooks(course)
+        floor_min = floors.get(lesson_id)
         now = _now()
         with db_factory() as c:
             total = chapter_seconds_for(c, user["id"], lesson_id)
             st = ({"unlocked": True, "reason": None, "module": None} if floor_min is None
-                  else unlock_state(c, user["id"], lesson_id))
-            daily = daily_status(c, user["id"], now)
+                  else course_unlock_state(c, user["id"], lesson_id))
+            daily = daily_status(c, user["id"], now, course)
             brk = break_status(c, user["id"], now)
         if floor_min is None:
             # No floor for this lesson_id - UI should not gate.

@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Identity corrections · Goodlane Admin" data-es="Correcciones de identidad · Administración de Goodlane">Identity corrections · Goodlane Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<style>
+  .search { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+  .search .fam-field { flex: 1 1 260px; }
+  .pick { background: none; border: 0; padding: 0; color: var(--signal); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; }
+  .fam-table tr.sel td { background: var(--signal-bg); }
+  .fam-field textarea { min-height: 84px; resize: vertical; }
+  .radios { display: flex; gap: 18px; flex-wrap: wrap; margin: 6px 0 12px; }
+  .radios label { display: inline-flex; gap: 8px; align-items: center; font-size: 14px; color: var(--ink-100); }
+  .radios input { width: 18px; height: 18px; accent-color: var(--signal); }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="admin-student.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Admin">
+      <a href="admin-student.html" data-en="Student files" data-es="Expedientes">Student files</a>
+      <a href="admin-certificates.html" data-en="Certificates" data-es="Certificados">Certificates</a>
+      <a href="admin-lockouts.html" data-en="Lockouts" data-es="Bloqueos">Lockouts</a>
+      <a href="admin-identity-corrections.html" aria-current="page" data-en="Identity corrections" data-es="Correcciones de identidad">Identity corrections</a>
+      <a href="admin-accommodations.html" data-en="Accommodations" data-es="Adaptaciones">Accommodations</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Admin · 16 TAC §84.501(c) / §84.503(e)" data-es="Administración · 16 TAC §84.501(c) / §84.503(e)">Admin · 16 TAC §84.501(c) / §84.503(e)</p>
+  <h1 class="fam-h1" data-en="Identity-answer corrections" data-es="Correcciones de respuestas de identidad">Identity-answer corrections</h1>
+  <p class="fam-lead" data-en="Record a corrected result for one identity-validation answer, for example a typo the student proves was theirs. The original answer and result stay on record; the correction keeps your reason, your account and the time, and is written to the audit log. Lockout math uses the corrected result."
+     data-es="Registra un resultado corregido para una respuesta de validación de identidad, por ejemplo un error de escritura que el estudiante demuestra que fue suyo. La respuesta y el resultado originales se conservan; la corrección guarda tu motivo, tu cuenta y la hora, y queda en el registro de auditoría. El cálculo de bloqueos usa el resultado corregido."></p>
+
+  <section class="fam-card">
+    <h2 data-en="1 · Find the student" data-es="1 · Busca al estudiante">1 · Find the student</h2>
+    <form class="search" id="searchForm">
+      <div class="fam-field"><label for="q" data-en="Email, name or ID" data-es="Correo, nombre o ID">Email, name or ID</label><input id="q" maxlength="80" /></div>
+      <button class="btn btn-primary" type="submit" data-en="Search" data-es="Buscar">Search</button>
+    </form>
+    <div class="fam-table-wrap"><table class="fam-table" id="results"></table></div>
+    <p class="fam-err" id="searchErr" role="alert"></p>
+  </section>
+
+  <section class="fam-card" id="chCard" hidden>
+    <h2 id="chTitle"></h2>
+    <p class="fam-sub" data-en="Identity challenges from the student's record (opening it is logged as a records view). Only answered challenges can be corrected."
+       data-es="Verificaciones de identidad del expediente del estudiante (abrirlo queda registrado como consulta). Solo se pueden corregir las verificaciones respondidas."></p>
+    <div class="fam-table-wrap"><table class="fam-table" id="chTable"></table></div>
+  </section>
+
+  <section class="fam-card" id="fixCard" hidden>
+    <h2 id="fixTitle"></h2>
+    <dl class="fam-kv" id="fixKv"></dl>
+    <form id="fixForm" novalidate>
+      <p class="fam-label" id="resLbl" data-en="Corrected result" data-es="Resultado corregido">Corrected result</p>
+      <div class="radios" role="radiogroup" aria-labelledby="resLbl">
+        <label><input type="radio" name="res" value="1" checked /> <span data-en="Count as correct" data-es="Contar como correcta">Count as correct</span></label>
+        <label><input type="radio" name="res" value="0" /> <span data-en="Count as incorrect" data-es="Contar como incorrecta">Count as incorrect</span></label>
+      </div>
+      <div class="fam-field"><label for="fixAns" data-en="Corrected answer (optional)" data-es="Respuesta corregida (opcional)">Corrected answer (optional)</label><input id="fixAns" maxlength="120" autocomplete="off" /></div>
+      <div class="fam-field" style="margin-top:12px;"><label for="fixReason" data-en="Reason (at least 10 characters)" data-es="Motivo (al menos 10 caracteres)">Reason</label>
+        <textarea id="fixReason" maxlength="500" required></textarea></div>
+      <div class="fam-actions">
+        <button class="btn btn-secondary" type="button" id="fixCancel" data-en="Cancel" data-es="Cancelar">Cancel</button>
+        <button class="btn btn-primary" type="submit" id="fixSave" data-en="Record the correction" data-es="Registrar la corrección">Record the correction</button>
+      </div>
+      <p class="fam-err" id="fixErr" role="alert"></p>
+      <p class="fam-ok" id="fixOk" role="status"></p>
+    </form>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var G = window.GLF, T = G.T, esc = G.esc;
+  function $(id) { return document.getElementById(id); }
+  var cur = { userId: null, challenges: [], questions: {}, sel: null };
+
+  function adminErr(e) {
+    if (e && (e.status === 401 || e.status === 403)) return T('Admin access required.', 'Se requiere acceso de administrador.');
+    var code = e && e.code;
+    if (code === 'reason_required') return T('Write a reason of at least 10 characters.', 'Escribe un motivo de al menos 10 caracteres.');
+    if (code === 'challenge_not_answered') return T('That challenge was never answered, so there is nothing to correct.', 'Esa verificación nunca se respondió, así que no hay nada que corregir.');
+    if (code === 'challenge_not_found') return T('Challenge not found.', 'No se encontró la verificación.');
+    return G.errMsg(e);
+  }
+  function result(v) {
+    if (v === null || v === undefined) return T('Unanswered', 'Sin responder');
+    return v ? T('Correct', 'Correcta') : T('Incorrect', 'Incorrecta');
+  }
+  function when(iso) { return iso ? String(iso).replace('T', ' ').slice(0, 19) : ''; }
+
+  async function search(ev) {
+    if (ev) ev.preventDefault();
+    $('searchErr').textContent = '';
+    try {
+      var rows = await G.api('GET', '/api/admin/students?q=' + encodeURIComponent($('q').value));
+      $('results').innerHTML = '<thead><tr><th>ID</th><th>' + esc(T('Email', 'Correo')) + '</th><th>' + esc(T('Name', 'Nombre')) + '</th></tr></thead><tbody>' +
+        (rows.length ? rows.map(function (r) {
+          return '<tr><td><button class="pick" type="button" data-id="' + esc(r.id) + '">' + esc(r.id) + '</button></td><td>' + esc(r.email) +
+                 '</td><td>' + esc([r.student_legal_first, r.student_legal_last].filter(Boolean).join(' ') || r.name || '') + '</td></tr>';
+        }).join('') : '<tr><td colspan="3">' + esc(T('No matches.', 'Sin resultados.')) + '</td></tr>') + '</tbody>';
+      $('results').querySelectorAll('.pick').forEach(function (b) { b.addEventListener('click', function () { openStudent(b.dataset.id); }); });
+    } catch (e) { $('searchErr').textContent = adminErr(e); }
+  }
+
+  // No dedicated list endpoint exists: the challenges come from the student
+  // file (GET /api/admin/students/{id}/file → identity_validation).
+  async function openStudent(id) {
+    $('searchErr').textContent = '';
+    $('fixCard').hidden = true;
+    try {
+      var f = await G.api('GET', '/api/admin/students/' + encodeURIComponent(id) + '/file');
+      var iv = f.identity_validation || {};
+      cur.userId = id;
+      cur.challenges = iv.challenges || [];
+      cur.questions = {};
+      (iv.questions || []).forEach(function (q) { cur.questions[q.id] = q; });
+      var acct = (f.student && f.student.account) || {};
+      $('chTitle').textContent = T('2 · Identity challenges', '2 · Verificaciones de identidad') + ' · #' + id + (acct.email ? ' · ' + acct.email : '');
+      renderChallenges();
+      $('chCard').hidden = false;
+      $('chCard').scrollIntoView({ block: 'start' });
+    } catch (e) { $('searchErr').textContent = adminErr(e); }
+  }
+
+  function renderChallenges() {
+    var list = cur.challenges.slice().reverse();
+    $('chTable').innerHTML = '<thead><tr><th>ID</th><th>' + esc(T('Asked', 'Preguntada')) + '</th><th>' + esc(T('Chapter', 'Capítulo')) +
+      '</th><th>' + esc(T('Question', 'Pregunta')) + '</th><th>' + esc(T('Result', 'Resultado')) + '</th><th>' + esc(T('Response', 'Respuesta')) + '</th><th></th></tr></thead><tbody>' +
+      (list.length ? list.map(function (c) {
+        var answered = !!c.answered_at;
+        return '<tr data-id="' + esc(c.id) + '"' + (cur.sel === c.id ? ' class="sel"' : '') + '><td>' + esc(c.id) + '</td><td>' + esc(when(c.asked_at)) + '</td><td>' + esc(c.lesson_id || '') +
+          '</td><td>' + esc(c.prompt || '') + '</td><td>' + esc(result(answered ? c.correct : null)) + '</td><td>' +
+          esc(c.response_ms != null ? (Math.round(c.response_ms / 100) / 10) + ' s' : '') + '</td><td>' +
+          (answered ? '<button class="btn btn-secondary btn-small" type="button" data-fix="' + esc(c.id) + '">' + esc(T('Correct…', 'Corregir…')) + '</button>' : '') + '</td></tr>';
+      }).join('') : '<tr><td colspan="7">' + esc(T('No identity challenges on record.', 'No hay verificaciones de identidad registradas.')) + '</td></tr>') + '</tbody>';
+    $('chTable').querySelectorAll('[data-fix]').forEach(function (b) {
+      b.addEventListener('click', function () { openFix(parseInt(b.dataset.fix, 10)); });
+    });
+  }
+
+  function openFix(id) {
+    var c = cur.challenges.find(function (x) { return x.id === id; });
+    if (!c) return;
+    cur.sel = id;
+    renderChallenges();
+    var q = cur.questions[c.question_id] || {};
+    $('fixTitle').textContent = T('3 · Correct challenge #', '3 · Corregir la verificación n.º ') + id;
+    $('fixKv').innerHTML =
+      '<dt>' + esc(T('Question', 'Pregunta')) + '</dt><dd>' + esc(c.prompt || q.prompt || '') + '</dd>' +
+      '<dt>' + esc(T('Stored answer', 'Respuesta guardada')) + '</dt><dd>' + esc(q.answer_norm || '—') + '</dd>' +
+      '<dt>' + esc(T('Recorded result', 'Resultado registrado')) + '</dt><dd>' + esc(result(c.correct)) + '</dd>' +
+      '<dt>' + esc(T('Chapter', 'Capítulo')) + '</dt><dd>' + esc(c.lesson_id || '') + '</dd>' +
+      '<dt>' + esc(T('Answered at', 'Respondida el')) + '</dt><dd>' + esc(when(c.answered_at)) + '</dd>';
+    $('fixReason').value = ''; $('fixAns').value = '';
+    $('fixErr').textContent = ''; $('fixOk').textContent = '';
+    $('fixForm').querySelector('input[name="res"][value="' + (c.correct ? '0' : '1') + '"]').checked = true;
+    $('fixSave').disabled = false;
+    $('fixCard').hidden = false;
+    $('fixCard').scrollIntoView({ block: 'start' });
+    $('fixReason').focus();
+  }
+
+  $('fixCancel').addEventListener('click', function () { cur.sel = null; $('fixCard').hidden = true; renderChallenges(); });
+
+  $('fixForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault();
+    $('fixErr').textContent = ''; $('fixOk').textContent = '';
+    var reason = $('fixReason').value.trim();
+    if (reason.length < 10) { $('fixErr').textContent = adminErr({ code: 'reason_required' }); $('fixReason').focus(); return; }
+    var correct = $('fixForm').querySelector('input[name="res"]:checked').value === '1';
+    var body = { correct: correct, reason: reason };
+    var ans = $('fixAns').value.trim();
+    if (ans) body.corrected_answer = ans;
+    $('fixSave').disabled = true;
+    try {
+      var r = await G.api('POST', '/api/admin/identity/challenges/' + encodeURIComponent(cur.sel) + '/correction', body);
+      $('fixOk').textContent = T('Correction #' + r.correction_id + ' recorded at ' + when(r.corrected_at) + ' UTC: ', 'Corrección n.º ' + r.correction_id + ' registrada el ' + when(r.corrected_at) + ' UTC: ') +
+        result(r.original_correct) + ' → ' + result(r.corrected_correct) + '.';
+    } catch (e) { $('fixErr').textContent = adminErr(e); $('fixSave').disabled = false; }
+  });
+
+  $('searchForm').addEventListener('submit', search);
+  G.applyLang();
+  var pre = new URLSearchParams(location.search).get('user');
+  if (pre && /^\d+$/.test(pre)) { $('q').value = pre; openStudent(pre); }
+  search();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

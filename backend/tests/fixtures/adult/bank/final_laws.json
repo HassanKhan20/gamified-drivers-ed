@@ -1,0 +1,1130 @@
+{
+ "bank": "final_laws",
+ "questions": [
+  {
+   "id": "FL-001",
+   "en": {
+    "q": "FL fixture question 1?",
+    "options": [
+     "FL1 A",
+     "FL1 B",
+     "FL1 C",
+     "FL1 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 1?",
+    "options": [
+     "FL1 A es",
+     "FL1 B es",
+     "FL1 C es",
+     "FL1 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-002",
+   "en": {
+    "q": "FL fixture question 2?",
+    "options": [
+     "FL2 A",
+     "FL2 B",
+     "FL2 C",
+     "FL2 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 2?",
+    "options": [
+     "FL2 A es",
+     "FL2 B es",
+     "FL2 C es",
+     "FL2 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-003",
+   "en": {
+    "q": "FL fixture question 3?",
+    "options": [
+     "FL3 A",
+     "FL3 B",
+     "FL3 C",
+     "FL3 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 3?",
+    "options": [
+     "FL3 A es",
+     "FL3 B es",
+     "FL3 C es",
+     "FL3 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-004",
+   "en": {
+    "q": "FL fixture question 4?",
+    "options": [
+     "FL4 A",
+     "FL4 B",
+     "FL4 C",
+     "FL4 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 4?",
+    "options": [
+     "FL4 A es",
+     "FL4 B es",
+     "FL4 C es",
+     "FL4 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-005",
+   "en": {
+    "q": "FL fixture question 5?",
+    "options": [
+     "FL5 A",
+     "FL5 B",
+     "FL5 C",
+     "FL5 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 5?",
+    "options": [
+     "FL5 A es",
+     "FL5 B es",
+     "FL5 C es",
+     "FL5 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-006",
+   "en": {
+    "q": "FL fixture question 6?",
+    "options": [
+     "FL6 A",
+     "FL6 B",
+     "FL6 C",
+     "FL6 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 6?",
+    "options": [
+     "FL6 A es",
+     "FL6 B es",
+     "FL6 C es",
+     "FL6 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-007",
+   "en": {
+    "q": "FL fixture question 7?",
+    "options": [
+     "FL7 A",
+     "FL7 B",
+     "FL7 C",
+     "FL7 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 7?",
+    "options": [
+     "FL7 A es",
+     "FL7 B es",
+     "FL7 C es",
+     "FL7 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-008",
+   "en": {
+    "q": "FL fixture question 8?",
+    "options": [
+     "FL8 A",
+     "FL8 B",
+     "FL8 C",
+     "FL8 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 8?",
+    "options": [
+     "FL8 A es",
+     "FL8 B es",
+     "FL8 C es",
+     "FL8 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-009",
+   "en": {
+    "q": "FL fixture question 9?",
+    "options": [
+     "FL9 A",
+     "FL9 B",
+     "FL9 C",
+     "FL9 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 9?",
+    "options": [
+     "FL9 A es",
+     "FL9 B es",
+     "FL9 C es",
+     "FL9 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-010",
+   "en": {
+    "q": "FL fixture question 10?",
+    "options": [
+     "FL10 A",
+     "FL10 B",
+     "FL10 C",
+     "FL10 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 10?",
+    "options": [
+     "FL10 A es",
+     "FL10 B es",
+     "FL10 C es",
+     "FL10 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-011",
+   "en": {
+    "q": "FL fixture question 11?",
+    "options": [
+     "FL11 A",
+     "FL11 B",
+     "FL11 C",
+     "FL11 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 11?",
+    "options": [
+     "FL11 A es",
+     "FL11 B es",
+     "FL11 C es",
+     "FL11 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-012",
+   "en": {
+    "q": "FL fixture question 12?",
+    "options": [
+     "FL12 A",
+     "FL12 B",
+     "FL12 C",
+     "FL12 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 12?",
+    "options": [
+     "FL12 A es",
+     "FL12 B es",
+     "FL12 C es",
+     "FL12 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-013",
+   "en": {
+    "q": "FL fixture question 13?",
+    "options": [
+     "FL13 A",
+     "FL13 B",
+     "FL13 C",
+     "FL13 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 13?",
+    "options": [
+     "FL13 A es",
+     "FL13 B es",
+     "FL13 C es",
+     "FL13 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-014",
+   "en": {
+    "q": "FL fixture question 14?",
+    "options": [
+     "FL14 A",
+     "FL14 B",
+     "FL14 C",
+     "FL14 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 14?",
+    "options": [
+     "FL14 A es",
+     "FL14 B es",
+     "FL14 C es",
+     "FL14 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-015",
+   "en": {
+    "q": "FL fixture question 15?",
+    "options": [
+     "FL15 A",
+     "FL15 B",
+     "FL15 C",
+     "FL15 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 15?",
+    "options": [
+     "FL15 A es",
+     "FL15 B es",
+     "FL15 C es",
+     "FL15 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-016",
+   "en": {
+    "q": "FL fixture question 16?",
+    "options": [
+     "FL16 A",
+     "FL16 B",
+     "FL16 C",
+     "FL16 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 16?",
+    "options": [
+     "FL16 A es",
+     "FL16 B es",
+     "FL16 C es",
+     "FL16 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-017",
+   "en": {
+    "q": "FL fixture question 17?",
+    "options": [
+     "FL17 A",
+     "FL17 B",
+     "FL17 C",
+     "FL17 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 17?",
+    "options": [
+     "FL17 A es",
+     "FL17 B es",
+     "FL17 C es",
+     "FL17 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-018",
+   "en": {
+    "q": "FL fixture question 18?",
+    "options": [
+     "FL18 A",
+     "FL18 B",
+     "FL18 C",
+     "FL18 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 18?",
+    "options": [
+     "FL18 A es",
+     "FL18 B es",
+     "FL18 C es",
+     "FL18 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-019",
+   "en": {
+    "q": "FL fixture question 19?",
+    "options": [
+     "FL19 A",
+     "FL19 B",
+     "FL19 C",
+     "FL19 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 19?",
+    "options": [
+     "FL19 A es",
+     "FL19 B es",
+     "FL19 C es",
+     "FL19 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-020",
+   "en": {
+    "q": "FL fixture question 20?",
+    "options": [
+     "FL20 A",
+     "FL20 B",
+     "FL20 C",
+     "FL20 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 20?",
+    "options": [
+     "FL20 A es",
+     "FL20 B es",
+     "FL20 C es",
+     "FL20 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-021",
+   "en": {
+    "q": "FL fixture question 21?",
+    "options": [
+     "FL21 A",
+     "FL21 B",
+     "FL21 C",
+     "FL21 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 21?",
+    "options": [
+     "FL21 A es",
+     "FL21 B es",
+     "FL21 C es",
+     "FL21 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-022",
+   "en": {
+    "q": "FL fixture question 22?",
+    "options": [
+     "FL22 A",
+     "FL22 B",
+     "FL22 C",
+     "FL22 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 22?",
+    "options": [
+     "FL22 A es",
+     "FL22 B es",
+     "FL22 C es",
+     "FL22 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-023",
+   "en": {
+    "q": "FL fixture question 23?",
+    "options": [
+     "FL23 A",
+     "FL23 B",
+     "FL23 C",
+     "FL23 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 23?",
+    "options": [
+     "FL23 A es",
+     "FL23 B es",
+     "FL23 C es",
+     "FL23 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-024",
+   "en": {
+    "q": "FL fixture question 24?",
+    "options": [
+     "FL24 A",
+     "FL24 B",
+     "FL24 C",
+     "FL24 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 24?",
+    "options": [
+     "FL24 A es",
+     "FL24 B es",
+     "FL24 C es",
+     "FL24 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-025",
+   "en": {
+    "q": "FL fixture question 25?",
+    "options": [
+     "FL25 A",
+     "FL25 B",
+     "FL25 C",
+     "FL25 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 25?",
+    "options": [
+     "FL25 A es",
+     "FL25 B es",
+     "FL25 C es",
+     "FL25 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-026",
+   "en": {
+    "q": "FL fixture question 26?",
+    "options": [
+     "FL26 A",
+     "FL26 B",
+     "FL26 C",
+     "FL26 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 26?",
+    "options": [
+     "FL26 A es",
+     "FL26 B es",
+     "FL26 C es",
+     "FL26 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-027",
+   "en": {
+    "q": "FL fixture question 27?",
+    "options": [
+     "FL27 A",
+     "FL27 B",
+     "FL27 C",
+     "FL27 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 27?",
+    "options": [
+     "FL27 A es",
+     "FL27 B es",
+     "FL27 C es",
+     "FL27 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-028",
+   "en": {
+    "q": "FL fixture question 28?",
+    "options": [
+     "FL28 A",
+     "FL28 B",
+     "FL28 C",
+     "FL28 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 28?",
+    "options": [
+     "FL28 A es",
+     "FL28 B es",
+     "FL28 C es",
+     "FL28 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-029",
+   "en": {
+    "q": "FL fixture question 29?",
+    "options": [
+     "FL29 A",
+     "FL29 B",
+     "FL29 C",
+     "FL29 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 29?",
+    "options": [
+     "FL29 A es",
+     "FL29 B es",
+     "FL29 C es",
+     "FL29 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-030",
+   "en": {
+    "q": "FL fixture question 30?",
+    "options": [
+     "FL30 A",
+     "FL30 B",
+     "FL30 C",
+     "FL30 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 30?",
+    "options": [
+     "FL30 A es",
+     "FL30 B es",
+     "FL30 C es",
+     "FL30 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-031",
+   "en": {
+    "q": "FL fixture question 31?",
+    "options": [
+     "FL31 A",
+     "FL31 B",
+     "FL31 C",
+     "FL31 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 31?",
+    "options": [
+     "FL31 A es",
+     "FL31 B es",
+     "FL31 C es",
+     "FL31 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-032",
+   "en": {
+    "q": "FL fixture question 32?",
+    "options": [
+     "FL32 A",
+     "FL32 B",
+     "FL32 C",
+     "FL32 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 32?",
+    "options": [
+     "FL32 A es",
+     "FL32 B es",
+     "FL32 C es",
+     "FL32 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-033",
+   "en": {
+    "q": "FL fixture question 33?",
+    "options": [
+     "FL33 A",
+     "FL33 B",
+     "FL33 C",
+     "FL33 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 33?",
+    "options": [
+     "FL33 A es",
+     "FL33 B es",
+     "FL33 C es",
+     "FL33 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-034",
+   "en": {
+    "q": "FL fixture question 34?",
+    "options": [
+     "FL34 A",
+     "FL34 B",
+     "FL34 C",
+     "FL34 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 34?",
+    "options": [
+     "FL34 A es",
+     "FL34 B es",
+     "FL34 C es",
+     "FL34 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-035",
+   "en": {
+    "q": "FL fixture question 35?",
+    "options": [
+     "FL35 A",
+     "FL35 B",
+     "FL35 C",
+     "FL35 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 35?",
+    "options": [
+     "FL35 A es",
+     "FL35 B es",
+     "FL35 C es",
+     "FL35 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-036",
+   "en": {
+    "q": "FL fixture question 36?",
+    "options": [
+     "FL36 A",
+     "FL36 B",
+     "FL36 C",
+     "FL36 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 36?",
+    "options": [
+     "FL36 A es",
+     "FL36 B es",
+     "FL36 C es",
+     "FL36 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-037",
+   "en": {
+    "q": "FL fixture question 37?",
+    "options": [
+     "FL37 A",
+     "FL37 B",
+     "FL37 C",
+     "FL37 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 37?",
+    "options": [
+     "FL37 A es",
+     "FL37 B es",
+     "FL37 C es",
+     "FL37 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-038",
+   "en": {
+    "q": "FL fixture question 38?",
+    "options": [
+     "FL38 A",
+     "FL38 B",
+     "FL38 C",
+     "FL38 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 38?",
+    "options": [
+     "FL38 A es",
+     "FL38 B es",
+     "FL38 C es",
+     "FL38 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-039",
+   "en": {
+    "q": "FL fixture question 39?",
+    "options": [
+     "FL39 A",
+     "FL39 B",
+     "FL39 C",
+     "FL39 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 39?",
+    "options": [
+     "FL39 A es",
+     "FL39 B es",
+     "FL39 C es",
+     "FL39 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-040",
+   "en": {
+    "q": "FL fixture question 40?",
+    "options": [
+     "FL40 A",
+     "FL40 B",
+     "FL40 C",
+     "FL40 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 40?",
+    "options": [
+     "FL40 A es",
+     "FL40 B es",
+     "FL40 C es",
+     "FL40 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-041",
+   "en": {
+    "q": "FL fixture question 41?",
+    "options": [
+     "FL41 A",
+     "FL41 B",
+     "FL41 C",
+     "FL41 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 41?",
+    "options": [
+     "FL41 A es",
+     "FL41 B es",
+     "FL41 C es",
+     "FL41 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-042",
+   "en": {
+    "q": "FL fixture question 42?",
+    "options": [
+     "FL42 A",
+     "FL42 B",
+     "FL42 C",
+     "FL42 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 42?",
+    "options": [
+     "FL42 A es",
+     "FL42 B es",
+     "FL42 C es",
+     "FL42 D es"
+    ]
+   },
+   "correct": 2,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-043",
+   "en": {
+    "q": "FL fixture question 43?",
+    "options": [
+     "FL43 A",
+     "FL43 B",
+     "FL43 C",
+     "FL43 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 43?",
+    "options": [
+     "FL43 A es",
+     "FL43 B es",
+     "FL43 C es",
+     "FL43 D es"
+    ]
+   },
+   "correct": 1,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-044",
+   "en": {
+    "q": "FL fixture question 44?",
+    "options": [
+     "FL44 A",
+     "FL44 B",
+     "FL44 C",
+     "FL44 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 44?",
+    "options": [
+     "FL44 A es",
+     "FL44 B es",
+     "FL44 C es",
+     "FL44 D es"
+    ]
+   },
+   "correct": 0,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  },
+  {
+   "id": "FL-045",
+   "en": {
+    "q": "FL fixture question 45?",
+    "options": [
+     "FL45 A",
+     "FL45 B",
+     "FL45 C",
+     "FL45 D"
+    ]
+   },
+   "es": {
+    "q": "¿FL pregunta de prueba 45?",
+    "options": [
+     "FL45 A es",
+     "FL45 B es",
+     "FL45 C es",
+     "FL45 D es"
+    ]
+   },
+   "correct": 3,
+   "explanation_en": "Fixture.",
+   "explanation_es": "Prueba.",
+   "source": "test fixture"
+  }
+ ]
+}

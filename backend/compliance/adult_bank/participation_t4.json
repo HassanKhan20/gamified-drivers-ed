@@ -1,0 +1,372 @@
+{
+  "topic": 4,
+  "unit": "A4",
+  "title_en": "Signs, Signals, and Pavement Markings",
+  "title_es": "Señales, semáforos y marcas en el pavimento",
+  "questions": [
+    {
+      "id": "T4-001",
+      "chapter": "A4.1",
+      "en": {
+        "q": "A five-sided sign shaped like a house warns of what?",
+        "options": [
+          "A railroad crossing ahead",
+          "A school zone or school crossing",
+          "A no-passing zone",
+          "A hospital or other motorist service"
+        ]
+      },
+      "es": {
+        "q": "¿Sobre qué advierte un letrero de cinco lados con forma de casa?",
+        "options": [
+          "Un cruce de tren más adelante",
+          "Una zona escolar o un cruce escolar",
+          "Una zona donde no se permite rebasar",
+          "Un hospital u otro servicio para automovilistas"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The pentagon is reserved for school zones and school crossings. A round yellow sign means a railroad crossing ahead, and a pennant marks a no-passing zone.",
+      "explanation_es": "El pentágono se usa solo para zonas escolares y cruces escolares. Un letrero redondo amarillo significa cruce de tren adelante, y un banderín marca una zona donde no se permite rebasar.",
+      "source": "Goodlane adult A4.1; Texas MUTCD; DPS Texas Driver Handbook ch. 5"
+    },
+    {
+      "id": "T4-002",
+      "chapter": "A4.1",
+      "en": {
+        "q": "A yellow sign shaped like a sideways triangle (a pennant) appears on the left side of a two-lane road. What does it mark?",
+        "options": [
+          "A yield point for merging traffic",
+          "A detour around a work zone",
+          "The end of a divided highway",
+          "The beginning of a no-passing zone"
+        ]
+      },
+      "es": {
+        "q": "Un letrero amarillo con forma de triángulo acostado (un banderín) aparece del lado izquierdo de un camino de dos carriles. ¿Qué marca?",
+        "options": [
+          "Un punto donde el tráfico que se incorpora debe ceder el paso",
+          "Una desviación alrededor de una zona de obras",
+          "El final de una carretera dividida",
+          "El comienzo de una zona donde no se permite rebasar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The pennant is posted on the left side of the road at the start of a no-passing zone, where a passing driver would be looking.",
+      "explanation_es": "El banderín se coloca del lado izquierdo del camino al comienzo de una zona donde no se permite rebasar, justo donde mira el conductor que quiere rebasar.",
+      "source": "Goodlane adult A4.1; Texas MUTCD"
+    },
+    {
+      "id": "T4-003",
+      "chapter": "A4.1",
+      "en": {
+        "q": "What does a fluorescent yellow-green warning sign usually indicate?",
+        "options": [
+          "School, pedestrian, or bicycle activity",
+          "Construction and maintenance work",
+          "Parks and recreation areas",
+          "Gas, food, and lodging"
+        ]
+      },
+      "es": {
+        "q": "¿Qué indica normalmente un letrero de advertencia amarillo verdoso fluorescente?",
+        "options": [
+          "Actividad de escuelas, peatones o ciclistas",
+          "Obras de construcción y mantenimiento",
+          "Parques y áreas recreativas",
+          "Gasolina, comida y hospedaje"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Fluorescent yellow-green is used for school, pedestrian, and bicycle warnings because it stands out. Orange means work zones, brown means recreation, and blue means motorist services.",
+      "explanation_es": "El amarillo verdoso fluorescente se usa para advertencias de escuelas, peatones y bicicletas porque resalta. El anaranjado indica zonas de obras, el café indica recreación y el azul indica servicios para automovilistas.",
+      "source": "Goodlane adult A4.1; Texas MUTCD"
+    },
+    {
+      "id": "T4-004",
+      "chapter": "A4.1",
+      "en": {
+        "q": "You reach a STOP sign with no stop line and no crosswalk. Where do you stop?",
+        "options": [
+          "Right beside the sign, even if you cannot see cross traffic",
+          "At the point nearest the intersection where you can see approaching traffic, before entering it",
+          "In the middle of the intersection, so cross traffic can see you",
+          "You only need to slow down if no one is coming"
+        ]
+      },
+      "es": {
+        "q": "Llegas a un letrero STOP (alto) sin línea de alto ni cruce peatonal. ¿Dónde te detienes?",
+        "options": [
+          "Justo al lado del letrero, aunque no veas el tráfico que cruza",
+          "En el punto más cercano a la intersección donde puedas ver el tráfico que se acerca, antes de entrar a ella",
+          "En medio de la intersección, para que el tráfico que cruza te vea",
+          "Solo necesitas bajar la velocidad si no viene nadie"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Stop at the stop line if there is one; if not, before the crosswalk; if there is neither, where you can see approaching traffic before entering the intersection. Every stop is a full stop.",
+      "explanation_es": "Detente en la línea de alto si la hay; si no, antes del cruce peatonal; si no hay ninguno, donde puedas ver el tráfico que se acerca antes de entrar a la intersección. Cada alto es un alto total.",
+      "source": "Goodlane adult A4.1; Tex. Transp. Code §544.010"
+    },
+    {
+      "id": "T4-005",
+      "chapter": "A4.1",
+      "en": {
+        "q": "A curve warning sign has a small yellow plaque reading 25 MPH below it. What does the 25 mean?",
+        "options": [
+          "The minimum speed allowed in the curve",
+          "The speed limit that applies for the next 25 miles",
+          "A speed enforced only at night",
+          "The recommended safe speed for the curve in good conditions"
+        ]
+      },
+      "es": {
+        "q": "Un letrero de advertencia de curva tiene debajo una placa amarilla pequeña que dice 25 MPH. ¿Qué significa el 25?",
+        "options": [
+          "La velocidad mínima permitida en la curva",
+          "El límite de velocidad que aplica en las próximas 25 millas",
+          "Una velocidad que solo se hace cumplir de noche",
+          "La velocidad segura recomendada para la curva en buenas condiciones"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "An advisory speed plaque gives the safe speed for the hazard in good conditions. In rain, darkness, or traffic, go slower.",
+      "explanation_es": "Una placa de velocidad recomendada indica la velocidad segura para ese peligro en buenas condiciones. Con lluvia, oscuridad o tráfico, ve más despacio.",
+      "source": "Goodlane adult A4.1; Texas MUTCD"
+    },
+    {
+      "id": "T4-006",
+      "chapter": "A4.1",
+      "en": {
+        "q": "A round yellow sign shows a large X and the letters R R. What should you do?",
+        "options": [
+          "Slow down, look and listen, and be ready to stop: a railroad crossing is ahead",
+          "Nothing; it marks a road that is closed to traffic",
+          "Change lanes, because the right lane ends",
+          "Stop immediately, even if no train is coming"
+        ]
+      },
+      "es": {
+        "q": "Un letrero redondo amarillo muestra una X grande y las letras R R. ¿Qué debes hacer?",
+        "options": [
+          "Bajar la velocidad, mirar y escuchar, y estar listo para detenerte: adelante hay un cruce de tren",
+          "Nada; marca un camino cerrado al tráfico",
+          "Cambiarte de carril, porque el carril derecho termina",
+          "Detenerte de inmediato, aunque no venga ningún tren"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The round yellow advance warning sign means a railroad crossing is a few hundred feet ahead. The white X-shaped crossbuck marks the crossing itself.",
+      "explanation_es": "El letrero redondo amarillo de advertencia significa que hay un cruce de tren a unos cientos de pies. La cruz blanca en forma de X (crossbuck) marca el cruce mismo.",
+      "source": "Goodlane adult A4.1; Texas MUTCD"
+    },
+    {
+      "id": "T4-007",
+      "chapter": "A4.1",
+      "en": {
+        "q": "An orange triangle with a red border is mounted on the back of a tractor ahead of you. What does it tell you?",
+        "options": [
+          "The vehicle is carrying hazardous materials",
+          "The vehicle is part of a funeral procession",
+          "The vehicle is designed to travel at 25 mph or less",
+          "The vehicle is about to turn left"
+        ]
+      },
+      "es": {
+        "q": "Un triángulo anaranjado con borde rojo va en la parte trasera de un tractor delante de ti. ¿Qué te indica?",
+        "options": [
+          "El vehículo transporta materiales peligrosos",
+          "El vehículo forma parte de un cortejo fúnebre",
+          "El vehículo está diseñado para ir a 25 mph o menos",
+          "El vehículo está por dar vuelta a la izquierda"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The slow-moving vehicle emblem marks farm machinery, road equipment, and animal-drawn vehicles designed for 25 mph or less. Slow down early; you close the gap faster than you expect.",
+      "explanation_es": "El emblema de vehículo lento marca maquinaria agrícola, equipo de caminos y vehículos tirados por animales diseñados para 25 mph o menos. Baja la velocidad desde antes; te acercas más rápido de lo que crees.",
+      "source": "Goodlane adult A4.1; Tex. Transp. Code §547.703"
+    },
+    {
+      "id": "T4-008",
+      "chapter": "A4.2",
+      "en": {
+        "q": "A power outage leaves the traffic signals at an intersection completely dark. How do you treat it?",
+        "options": [
+          "As a green light for the busier road",
+          "As an all-way stop",
+          "As a flashing yellow: slow down and proceed",
+          "As an uncontrolled intersection where the faster car goes first"
+        ]
+      },
+      "es": {
+        "q": "Un apagón deja los semáforos de una intersección completamente apagados. ¿Cómo la tratas?",
+        "options": [
+          "Como luz verde para el camino con más tráfico",
+          "Como un alto en todas las direcciones",
+          "Como un amarillo intermitente: bajas la velocidad y avanzas",
+          "Como una intersección no controlada donde el carro más rápido pasa primero"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Treat a dark signal as an all-way stop. A flashing red also means stop like a stop sign; a flashing yellow means slow down and proceed with caution.",
+      "explanation_es": "Trata un semáforo apagado como un alto en todas las direcciones. Un rojo intermitente también significa alto, como un letrero STOP; un amarillo intermitente significa bajar la velocidad y avanzar con precaución.",
+      "source": "Goodlane adult A4.2; Tex. Transp. Code §544.0075"
+    },
+    {
+      "id": "T4-009",
+      "chapter": "A4.2",
+      "en": {
+        "q": "You are in a left-turn lane facing a flashing yellow arrow. What may you do?",
+        "options": [
+          "Turn immediately; oncoming traffic has a red light",
+          "Stop and wait for a steady green arrow",
+          "Make a U-turn only",
+          "Turn left, but only after yielding to oncoming traffic and pedestrians"
+        ]
+      },
+      "es": {
+        "q": "Estás en un carril de vuelta a la izquierda frente a una flecha amarilla intermitente. ¿Qué puedes hacer?",
+        "options": [
+          "Dar vuelta de inmediato; el tráfico de frente tiene luz roja",
+          "Detenerte y esperar una flecha verde fija",
+          "Solo dar vuelta en U",
+          "Dar vuelta a la izquierda, pero solo después de cederle el paso al tráfico de frente y a los peatones"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A flashing yellow arrow permits the turn only after you yield, because oncoming traffic may have a green light. A green arrow is the protected turn.",
+      "explanation_es": "Una flecha amarilla intermitente permite la vuelta solo después de ceder el paso, porque el tráfico de frente puede tener luz verde. La flecha verde es la vuelta protegida.",
+      "source": "Goodlane adult A4.2; Texas MUTCD"
+    },
+    {
+      "id": "T4-010",
+      "chapter": "A4.2",
+      "en": {
+        "q": "When may you turn right on a steady red light in Texas?",
+        "options": [
+          "After a complete stop and yielding to pedestrians and other traffic, unless a sign prohibits it",
+          "Without stopping, if no one is coming",
+          "Only when a green arrow is also lit",
+          "Never; Texas does not allow turns on red"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo puedes dar vuelta a la derecha con luz roja fija en Texas?",
+        "options": [
+          "Después de un alto total y de cederles el paso a los peatones y al demás tráfico, salvo que un letrero lo prohíba",
+          "Sin detenerte, si no viene nadie",
+          "Solo cuando también esté encendida una flecha verde",
+          "Nunca; Texas no permite vueltas con luz roja"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Texas allows a right turn on red, and a left turn from a one-way street onto another one-way street, after a complete stop and yielding, unless a sign says otherwise.",
+      "explanation_es": "Texas permite dar vuelta a la derecha con luz roja, y a la izquierda de una calle de un sentido a otra de un sentido, después de un alto total y de ceder el paso, salvo que un letrero diga lo contrario.",
+      "source": "Goodlane adult A4.2; Tex. Transp. Code §544.007"
+    },
+    {
+      "id": "T4-011",
+      "chapter": "A4.2",
+      "en": {
+        "q": "A lane-use control signal above your freeway lane shows a steady yellow X. What does it mean?",
+        "options": [
+          "The lane is open; continue normally",
+          "The lane is for buses only",
+          "Prepare to leave the lane safely; its use is changing",
+          "Speed up; the lane is ending in a merge"
+        ]
+      },
+      "es": {
+        "q": "Una señal de control de carril sobre tu carril de autopista muestra una X amarilla fija. ¿Qué significa?",
+        "options": [
+          "El carril está abierto; sigue normalmente",
+          "El carril es solo para autobuses",
+          "Prepárate para salir del carril con seguridad; su uso va a cambiar",
+          "Acelera; el carril termina en una incorporación"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A steady yellow X means move out of the lane safely. A steady red X means do not drive in the lane, and a green downward arrow means the lane is open.",
+      "explanation_es": "Una X amarilla fija significa salir del carril con seguridad. Una X roja fija significa no manejar en ese carril, y una flecha verde hacia abajo significa que el carril está abierto.",
+      "source": "Goodlane adult A4.2; Texas MUTCD"
+    },
+    {
+      "id": "T4-012",
+      "chapter": "A4.2",
+      "en": {
+        "q": "On a two-lane road, the center has a solid yellow line on your side and a broken yellow line on the other side. Which is true?",
+        "options": [
+          "Neither direction may pass",
+          "You may not pass, but drivers on the other side may pass when it is safe",
+          "You may pass, but drivers on the other side may not",
+          "Both directions may pass, since one line is broken"
+        ]
+      },
+      "es": {
+        "q": "En un camino de dos carriles, el centro tiene una línea amarilla continua de tu lado y una línea amarilla discontinua del otro lado. ¿Qué es cierto?",
+        "options": [
+          "Ninguna dirección puede rebasar",
+          "Tú no puedes rebasar, pero los del otro lado sí pueden cuando sea seguro",
+          "Tú puedes rebasar, pero los del otro lado no",
+          "Ambas direcciones pueden rebasar, porque una línea es discontinua"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The line closest to you governs you. A solid line on your side means no passing; the broken line on the other side lets those drivers pass when safe. Double solid yellow means no passing either way.",
+      "explanation_es": "La línea más cercana a ti es la que te aplica. Una línea continua de tu lado significa que no puedes rebasar; la línea discontinua del otro lado permite que esos conductores rebasen cuando sea seguro. La doble línea amarilla continua significa que nadie rebasa.",
+      "source": "Goodlane adult A4.2; Texas MUTCD; DPS Texas Driver Handbook ch. 5"
+    },
+    {
+      "id": "T4-013",
+      "chapter": "A4.2",
+      "en": {
+        "q": "A row of white triangles painted across your lane, pointing toward you, appears before a midblock crosswalk. What do they mean?",
+        "options": [
+          "A speed bump is ahead",
+          "The lane is for high-occupancy vehicles",
+          "Yield here to pedestrians and traffic",
+          "Passing is permitted after this point"
+        ]
+      },
+      "es": {
+        "q": "Antes de un cruce peatonal a media cuadra, hay una fila de triángulos blancos pintados a lo ancho de tu carril, apuntando hacia ti. ¿Qué significan?",
+        "options": [
+          "Adelante hay un tope",
+          "El carril es para vehículos de alta ocupación",
+          "Cede el paso aquí a los peatones y al tráfico",
+          "Se permite rebasar a partir de este punto"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Yield lines, nicknamed shark's teeth, show where to yield. A white diamond marks an HOV lane, and a white stop line shows where to stop at a sign or signal.",
+      "explanation_es": "Las líneas de ceda el paso, conocidas como dientes de tiburón, indican dónde ceder el paso. Un rombo blanco marca un carril HOV (de alta ocupación), y una línea blanca de alto indica dónde detenerse ante un letrero o semáforo.",
+      "source": "Goodlane adult A4.2; Texas MUTCD"
+    },
+    {
+      "id": "T4-014",
+      "chapter": "A4.2",
+      "en": {
+        "q": "At night on a freeway ramp, the raised pavement markers ahead of you glow red in your headlights. What should you suspect?",
+        "options": [
+          "The lane is closed for construction ahead",
+          "You are approaching a toll plaza",
+          "The road surface is icy",
+          "You may be going the wrong way; stop safely and check your direction"
+        ]
+      },
+      "es": {
+        "q": "De noche, en una rampa de autopista, los reflectores del pavimento frente a ti brillan en rojo con tus faros. ¿Qué debes sospechar?",
+        "options": [
+          "El carril está cerrado por obras más adelante",
+          "Te acercas a una caseta de cobro",
+          "El pavimento tiene hielo",
+          "Puede que vayas en sentido contrario; detente con seguridad y revisa tu dirección"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Red reflectors face drivers who are traveling the wrong way. If you see red markers or a WRONG WAY sign, stop safely and turn around.",
+      "explanation_es": "Los reflectores rojos están orientados hacia los conductores que van en sentido contrario. Si ves marcadores rojos o un letrero WRONG WAY (sentido contrario), detente con seguridad y da la vuelta.",
+      "source": "Goodlane adult A4.2; Texas MUTCD"
+    }
+  ]
+}

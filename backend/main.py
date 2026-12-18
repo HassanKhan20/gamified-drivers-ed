@@ -13,6 +13,7 @@ import hmac
 import logging
 import os
 import secrets
+import re
 import sqlite3
 import time
 from datetime import date, datetime, timedelta
@@ -561,6 +562,8 @@ def init_db() -> None:
         from backend.retention import init_retention_schema
         init_certificates_schema(c)
         init_retention_schema(c)
+        from backend.adult import init_adult_schema
+        init_adult_schema(c)
 
 
 def _init_auth_schema(c: sqlite3.Connection) -> None:
@@ -770,6 +773,7 @@ def _require_track(track: str):
 
 require_teen = _require_track("teen")
 require_parent = _require_track("parent")
+require_adult = _require_track("adult")   # adult six-hour course (backend/adult.py)
 
 
 # ---------- Schemas ----------
@@ -1830,7 +1834,7 @@ from backend.compliance import spacedrep as compliance_spacedrep
 import backend.billing as billing
 app.include_router(compliance_config_router)
 compliance_audit.bind_routes(require_user, db)
-compliance_timer.bind_routes(require_user, db, require_student=require_teen)
+compliance_timer.bind_routes(require_user, db, require_student=require_teen, require_adult=require_adult)
 from backend.compliance import quiz as compliance_quiz
 compliance_quiz.bind_routes(require_teen, db, compliance_timer.is_unlocked)
 app.include_router(compliance_quiz.router)
@@ -1874,6 +1878,9 @@ app.include_router(_records.build_router(require_admin, db))
 app.include_router(_retention.build_router(require_admin, db)); _retention.install(app, db)
 from backend import payments_stripe as _payments_stripe   # Stripe webhook (inactive without env vars)
 app.include_router(_payments_stripe.build_router(db))
+from backend import adult as _adult   # adult six-hour online course (16 TAC §84.503)
+_adult.bind_routes(require_user, require_adult, require_admin, db, _client_ip)
+app.include_router(_adult.router); app.include_router(_adult.admin_router)
 
 # Debug / test-only routers — never expose in production. They accept authed
 # writes that would let a normal user manufacture audit events, force-close
@@ -1921,14 +1928,19 @@ _SIGNED_IN_PAGES = {
     "/parent_learn.html", "/lockout.html", "/beta.html", "/certificate.html",
     "/assessment.html",
 }
-_ADMIN_PAGES = {"/admin-lockouts.html", "/admin-student.html", "/admin-certificates.html"}
+# Adult course pages (frontend/adult*.html) are signed-in pages; /adult.html
+# (if it exists) is the public "about / coming soon" page.
+_ADULT_PAGE_RX = re.compile(r"^/adult[_\-][A-Za-z0-9_\-]+\.html$")
+_ADMIN_PAGES = {"/admin-lockouts.html", "/admin-student.html", "/admin-certificates.html", "/admin-identity-corrections.html", "/admin-accommodations.html"}
 # Not sellable yet ("Coming soon") or dev-only: admins only.
 _UNRELEASED = {
-    "/adult_learn.html", "/defensive_learn.html", "/preview-loop.html",
+    "/defensive_learn.html", "/preview-loop.html",
     "/scripts/adult_topics.js", "/scripts/defensive_topics.js",
 }
 _TEEN_CONTENT = {"/scripts/curriculum.js", "/scripts/curriculum_es.js"}
 _PARENT_CONTENT = {"/scripts/parent_topics.js"}
+# Adult unit files carry the knowledge-check answers: adult track only.
+_ADULT_CONTENT_RX = re.compile(r"^/scripts/adult/units_[A-Za-z0-9_]+\.js$")
 
 
 def _session_tracks(request: Request):
@@ -1936,7 +1948,7 @@ def _session_tracks(request: Request):
     if not user:
         return None, set()
     if user["role"] == "admin":
-        return user, {"teen", "parent", "admin"}
+        return user, {"teen", "parent", "adult", "admin"}
     import backend.billing as _billing
     with db() as c:
         tracks = set(_billing.allowed_tracks(c, user["id"]))
@@ -1952,12 +1964,21 @@ async def page_and_content_guard(request: Request, call_next):
     path = request.url.path
     if path.startswith("/api/") or request.method not in ("GET", "HEAD"):
         return await call_next(request)
+    adult_content = bool(_ADULT_CONTENT_RX.match(path))
     guarded = (path in _SIGNED_IN_PAGES or path in _ADMIN_PAGES or path in _UNRELEASED
-               or path in _TEEN_CONTENT or path in _PARENT_CONTENT)
+               or path in _TEEN_CONTENT or path in _PARENT_CONTENT or adult_content
+               or bool(_ADULT_PAGE_RX.match(path)))
     if not guarded:
         return await call_next(request)
     user, tracks = _session_tracks(request)
     no_store = {"Cache-Control": "no-store"}
+    if adult_content:
+        if "adult" in tracks:
+            resp = await call_next(request)
+            resp.headers["Cache-Control"] = "no-store"
+            return resp
+        return _RawResponse("/* Available with an active Goodlane adult course. */\n",
+                            media_type="application/javascript", headers=no_store)
     if path in _TEEN_CONTENT or path in _PARENT_CONTENT:
         needed = "teen" if path in _TEEN_CONTENT else "parent"
         if needed in tracks:

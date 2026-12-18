@@ -1,0 +1,372 @@
+{
+  "topic": 8,
+  "unit": "A8",
+  "title_en": "Managing risk",
+  "title_es": "Cómo manejar el riesgo",
+  "questions": [
+    {
+      "id": "T8-001",
+      "chapter": "A8.1",
+      "en": {
+        "q": "What is the fine range for a first offense under Texas's statewide texting law?",
+        "options": [
+          "$25 to $99",
+          "$100 to $200",
+          "$500 to $1,250",
+          "Up to $4,000"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es el rango de multa por una primera infracción de la ley estatal de Texas sobre mensajes de texto?",
+        "options": [
+          "$25 a $99",
+          "$100 a $200",
+          "$500 a $1,250",
+          "Hasta $4,000"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A first offense under §545.4251 is $25 to $99; a repeat is $100 to $200.",
+      "explanation_es": "Una primera infracción del §545.4251 es de $25 a $99; la reincidencia es de $100 a $200.",
+      "source": "Transp. Code §545.4251; Goodlane A8.1"
+    },
+    {
+      "id": "T8-002",
+      "chapter": "A8.1",
+      "en": {
+        "q": "Which is an example of cognitive distraction?",
+        "options": [
+          "Looking at a billboard",
+          "Holding a burger",
+          "Reaching for a dropped phone",
+          "Being absorbed in a hands-free phone argument"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es un ejemplo de distracción cognitiva?",
+        "options": [
+          "Mirar un espectacular",
+          "Sostener una hamburguesa",
+          "Buscar un teléfono que se cayó",
+          "Estar metido en una discusión por teléfono con manos libres"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Cognitive distraction takes your mind off driving, even when your eyes and hands are where they belong.",
+      "explanation_es": "La distracción cognitiva aparta tu mente del manejo, aunque tus ojos y manos estén donde deben estar.",
+      "source": "Goodlane A8.1; NHTSA"
+    },
+    {
+      "id": "T8-003",
+      "chapter": "A8.1",
+      "en": {
+        "q": "About how far does a car travel at 55 mph during a five-second glance at a text?",
+        "options": [
+          "About 20 feet",
+          "About the length of a football field",
+          "About one mile",
+          "About 50 feet"
+        ]
+      },
+      "es": {
+        "q": "¿Más o menos cuánto avanza un carro a 55 mph durante una mirada de cinco segundos a un mensaje?",
+        "options": [
+          "Unos 20 pies",
+          "Más o menos el largo de un campo de fútbol americano",
+          "Más o menos una milla",
+          "Unos 50 pies"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "At 55 mph you cover about 80 feet per second, roughly a football field in five seconds.",
+      "explanation_es": "A 55 mph recorres unos 80 pies por segundo, más o menos un campo de fútbol americano en cinco segundos.",
+      "source": "Goodlane A8.1; NHTSA"
+    },
+    {
+      "id": "T8-004",
+      "chapter": "A8.1",
+      "en": {
+        "q": "A deer suddenly appears in your lane at night and a collision seems unavoidable. What is the standard advice?",
+        "options": [
+          "Swerve hard into the oncoming lane",
+          "Accelerate",
+          "Brake firmly and stay in your lane",
+          "Turn off your headlights"
+        ]
+      },
+      "es": {
+        "q": "De noche aparece de repente un venado en tu carril y el choque parece inevitable. ¿Cuál es el consejo estándar?",
+        "options": [
+          "Volantear fuerte hacia el carril contrario",
+          "Acelerar",
+          "Frenar con firmeza y quedarte en tu carril",
+          "Apagar los faros"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Swerving at speed often causes a worse crash with oncoming traffic or a rollover. Brake and hold your lane.",
+      "explanation_es": "Volantear a alta velocidad muchas veces causa un choque peor con el tráfico contrario o una volcadura. Frena y mantén tu carril.",
+      "source": "Goodlane A8.1"
+    },
+    {
+      "id": "T8-005",
+      "chapter": "A8.2",
+      "en": {
+        "q": "What is the fine range for a child younger than 8 who is not in a required child safety seat system?",
+        "options": [
+          "$25 to $250",
+          "$5 to $10",
+          "$500 to $1,000",
+          "There is no fine"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es el rango de multa por un niño menor de 8 años que no va en el sistema de asiento de seguridad obligatorio?",
+        "options": [
+          "$25 a $250",
+          "$5 a $10",
+          "$500 a $1,000",
+          "No hay multa"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Under §545.412 the fine is $25 to $250.",
+      "explanation_es": "Según el §545.412, la multa es de $25 a $250.",
+      "source": "Transp. Code §545.412; Goodlane A8.2"
+    },
+    {
+      "id": "T8-006",
+      "chapter": "A8.2",
+      "en": {
+        "q": "Where should the lap portion of a seat belt sit?",
+        "options": [
+          "Across the stomach",
+          "Behind your back",
+          "Under your arm",
+          "Low and snug across the hips"
+        ]
+      },
+      "es": {
+        "q": "¿Dónde debe quedar la parte de la cadera del cinturón de seguridad?",
+        "options": [
+          "Sobre el estómago",
+          "Detrás de la espalda",
+          "Debajo del brazo",
+          "Baja y ajustada sobre la cadera"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A lap belt across the stomach can cause internal injuries. It belongs low across the hips.",
+      "explanation_es": "Un cinturón sobre el estómago puede causar lesiones internas. Debe ir bajo, sobre la cadera.",
+      "source": "Goodlane A8.2"
+    },
+    {
+      "id": "T8-007",
+      "chapter": "A8.2",
+      "en": {
+        "q": "You see a child alone in a locked, hot car in a parking lot. What should you do first?",
+        "options": [
+          "Wait 30 minutes for the owner",
+          "Call 911",
+          "Post about it online",
+          "Leave a note on the windshield"
+        ]
+      },
+      "es": {
+        "q": "Ves a un niño solo en un carro cerrado y caliente en un estacionamiento. ¿Qué debes hacer primero?",
+        "options": [
+          "Esperar 30 minutos al dueño",
+          "Llamar al 911",
+          "Publicarlo en línea",
+          "Dejar una nota en el parabrisas"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Call 911 right away. Texas law protects a rescuer who calls 911 first, uses no more force than needed, and stays until help arrives.",
+      "explanation_es": "Llama al 911 de inmediato. La ley de Texas protege al rescatista que primero llama al 911, no usa más fuerza de la necesaria y se queda hasta que llega la ayuda.",
+      "source": "CPRC §92A.002; Goodlane A8.2"
+    },
+    {
+      "id": "T8-008",
+      "chapter": "A8.2",
+      "en": {
+        "q": "Which habit best prevents forgetting a child in the back seat?",
+        "options": [
+          "Cracking the windows",
+          "Parking in the shade",
+          "Putting your phone or bag in the back seat next to the child",
+          "Running the radio"
+        ]
+      },
+      "es": {
+        "q": "¿Qué hábito ayuda más a no olvidar a un niño en el asiento trasero?",
+        "options": [
+          "Abrir un poco las ventanas",
+          "Estacionarte a la sombra",
+          "Poner tu teléfono o bolsa en el asiento trasero junto al niño",
+          "Dejar prendido el radio"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Placing something you need next to the child makes you open the back door every time.",
+      "explanation_es": "Poner algo que necesitas junto al niño te obliga a abrir la puerta trasera cada vez.",
+      "source": "Goodlane A8.2"
+    },
+    {
+      "id": "T8-009",
+      "chapter": "A8.3",
+      "en": {
+        "q": "What happens to a vehicle used in a street race in Texas?",
+        "options": [
+          "Nothing",
+          "It must be repainted",
+          "It receives a warning sticker",
+          "It is towed and held, and the owner pays towing and storage"
+        ]
+      },
+      "es": {
+        "q": "¿Qué le pasa a un vehículo usado en una carrera callejera en Texas?",
+        "options": [
+          "Nada",
+          "Hay que repintarlo",
+          "Le ponen una calcomanía de advertencia",
+          "Se remolca y se retiene, y el dueño paga el remolque y el almacenamiento"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Section 545.420 requires the vehicle to be towed or held, and the owner pays the fees.",
+      "explanation_es": "El §545.420 exige remolcar o retener el vehículo, y el dueño paga los cargos.",
+      "source": "Transp. Code §545.420; Goodlane A8.3"
+    },
+    {
+      "id": "T8-010",
+      "chapter": "A8.3",
+      "en": {
+        "q": "How long is the driver license suspension after a racing conviction?",
+        "options": [
+          "One year",
+          "30 days",
+          "90 days",
+          "No suspension"
+        ]
+      },
+      "es": {
+        "q": "¿Cuánto dura la suspensión de la licencia después de una condena por carreras?",
+        "options": [
+          "Un año",
+          "30 días",
+          "90 días",
+          "No hay suspensión"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A racing conviction brings an automatic one-year license suspension.",
+      "explanation_es": "Una condena por carreras trae una suspensión automática de la licencia por un año.",
+      "source": "Transp. Code §521.350; Goodlane A8.3"
+    },
+    {
+      "id": "T8-011",
+      "chapter": "A8.3",
+      "en": {
+        "q": "Which describes labor trafficking?",
+        "options": [
+          "Working overtime for extra pay",
+          "Forcing someone to work for little or no pay through force, fraud, or coercion",
+          "A temporary job through an agency",
+          "Unpaid volunteering"
+        ]
+      },
+      "es": {
+        "q": "¿Qué describe la trata laboral?",
+        "options": [
+          "Trabajar horas extra por más pago",
+          "Obligar a alguien a trabajar por poco o ningún pago mediante fuerza, fraude o coerción",
+          "Un trabajo temporal por medio de una agencia",
+          "El voluntariado sin pago"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Trafficking requires force, fraud, or coercion to compel labor or commercial sex.",
+      "explanation_es": "La trata requiere fuerza, fraude o coerción para obligar a trabajar o a realizar sexo comercial.",
+      "source": "Goodlane A8.3; National Human Trafficking Hotline"
+    },
+    {
+      "id": "T8-012",
+      "chapter": "A8.4",
+      "en": {
+        "q": "What symbol appears on the license of a Texan who registers as an organ donor at DPS?",
+        "options": [
+          "A star",
+          "A small heart",
+          "A green dot",
+          "The letter D"
+        ]
+      },
+      "es": {
+        "q": "¿Qué símbolo aparece en la licencia de un texano que se registra como donante de órganos en el DPS?",
+        "options": [
+          "Una estrella",
+          "Un pequeño corazón",
+          "Un punto verde",
+          "La letra D"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Registering adds you to the Donate Life Texas registry and puts a small heart on the license.",
+      "explanation_es": "Registrarte te agrega al registro de Donate Life Texas y pone un pequeño corazón en la licencia.",
+      "source": "Transp. Code §521.401; Goodlane A8.4"
+    },
+    {
+      "id": "T8-013",
+      "chapter": "A8.4",
+      "en": {
+        "q": "Your pickup bed is full of loose yard waste. What does Texas law require?",
+        "options": [
+          "Nothing for short trips",
+          "Driving under 30 mph",
+          "Keeping the load enclosed and covered so nothing blows or spills out",
+          "Flashing hazard lights"
+        ]
+      },
+      "es": {
+        "q": "La caja de tu pickup va llena de desechos del jardín sueltos. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Nada en viajes cortos",
+          "Manejar a menos de 30 mph",
+          "Mantener la carga encerrada y cubierta para que nada salga volando ni se caiga",
+          "Prender las intermitentes"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Loose loads must be enclosed and covered so nothing can blow or spill onto the road.",
+      "explanation_es": "Las cargas sueltas deben ir encerradas y cubiertas para que nada salga volando ni se caiga al camino.",
+      "source": "Transp. Code ch. 725; Goodlane A8.4"
+    },
+    {
+      "id": "T8-014",
+      "chapter": "A8.4",
+      "en": {
+        "q": "When is it illegal to operate a personal watercraft in Texas?",
+        "options": [
+          "On weekends",
+          "Between sunset and sunrise",
+          "On any lake",
+          "In the Gulf"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo es ilegal manejar una moto acuática en Texas?",
+        "options": [
+          "Los fines de semana",
+          "Entre la puesta y la salida del sol",
+          "En cualquier lago",
+          "En el Golfo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas prohibits operating a personal watercraft between sunset and sunrise.",
+      "explanation_es": "Texas prohíbe manejar una moto acuática entre la puesta y la salida del sol.",
+      "source": "Parks & Wildlife Code ch. 31; Goodlane A8.4"
+    }
+  ]
+}

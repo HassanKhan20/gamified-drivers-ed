@@ -1,0 +1,546 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Goodlane · Adult course reader</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<style>
+  /* Adult course chapter reader (modelled on read.html).
+     Text-first. No XP, streaks, confetti or other gamification pop-ups
+     (16 TAC §84.503). Compliance (timer, identity, required video) is shared
+     with the teen reader. */
+  html, body { background: var(--bg-1); color: var(--ink-100); }
+  body { padding: 0; }
+  .topbar {
+    position: sticky; top: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg-2) 80%, transparent);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-bottom: 1px solid var(--hairline);
+    padding: 0 22px; height: 60px;
+    display: flex; align-items: center; gap: 14px;
+  }
+  .topbar .back {
+    color: var(--ink-500); font-size: 13px; font-weight: 600; font-family: var(--font-body);
+    padding: 7px 14px; border-radius: 999px; border: 1px solid var(--hairline); background: var(--bg-2);
+  }
+  .topbar .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  .topbar .crumb {
+    font-family: var(--font-body); font-size: 11px; color: var(--ink-500); flex: 1;
+    letter-spacing: 0.14em; text-transform: uppercase; font-weight: 700;
+  }
+  .topbar .brand .brand-logo { height: 26px; }
+  @media (max-width: 600px) {
+    .topbar { padding: 0 12px; gap: 8px; }
+    .topbar .crumb { display: none; }
+    .topbar .brand { margin-right: auto; }
+    .topbar .brand .brand-logo { height: 22px; }
+  }
+  .topbar .lang, .topbar .prog {
+    font-family: var(--font-body); font-size: 12px; font-weight: 700;
+    padding: 5px 12px; border-radius: 999px; cursor: pointer;
+  }
+  .topbar .lang { color: var(--signal-deep); border: 1px solid var(--hairline); background: transparent; line-height: inherit; }
+  .topbar .lang:hover { background: var(--bg-3); color: var(--ink-50); }
+  .topbar .lang[aria-pressed="true"] { background: var(--signal-bg); }
+  .topbar .lang:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--signal-glow); }
+  .topbar .prog { color: var(--signal-deep); background: var(--signal-bg); cursor: default; }
+  .prog-line { position: sticky; top: 60px; z-index: 39; height: 3px; background: var(--bg-3); }
+  .prog-line .fill { height: 100%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 0 999px 999px 0; transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
+
+  .reader {
+    max-width: 640px; margin: 0 auto; padding: 44px 22px 140px;
+    font-family: var(--font-body); font-size: 19px; line-height: 1.7; color: var(--ink-100);
+  }
+  .reader h1 {
+    font-family: var(--font-display); font-size: clamp(30px, 4.6vw, 42px); font-weight: 800;
+    letter-spacing: -0.035em; line-height: 1.08; margin: 0 0 8px; color: var(--ink-50);
+  }
+  .reader .chapter-meta {
+    font-size: 12px; color: var(--signal-deep); letter-spacing: 0.14em;
+    text-transform: uppercase; font-weight: 700; margin-bottom: 34px;
+  }
+  .reader p { margin: 0 0 22px; }
+  .reader .loading { color: var(--ink-500); font-size: 14px; }
+
+  .keypoints {
+    background: var(--bg-2); border: 1px solid var(--hairline); box-shadow: var(--shadow-sm);
+    padding: 22px 26px; border-radius: 20px; margin: 28px 0; font-size: 15px;
+  }
+  .keypoints .kp-heading { font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; color: var(--signal-deep); margin-bottom: 10px; }
+  .keypoints ul { margin: 0; padding-left: 20px; }
+  .keypoints li { margin-bottom: 6px; }
+
+  .quiz-gate { margin-top: 48px; padding-top: 32px; border-top: 1px solid var(--hairline); }
+  .quiz-gate h2 { font-family: var(--font-display); font-size: 26px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink-50); margin: 0 0 8px; }
+  .quiz-gate .quiz-sub { font-size: 13.5px; color: var(--ink-500); margin: 0 0 24px; }
+  .quiz-q { margin-bottom: 26px; }
+  .quiz-q .qtext { font-size: 16px; font-weight: 600; color: var(--ink-100); margin-bottom: 12px; line-height: 1.45; }
+  .quiz-opt {
+    display: block; width: 100%; text-align: left; padding: 13px 18px; border-radius: 16px;
+    background: var(--bg-2); border: 1px solid var(--hairline); margin-bottom: 8px;
+    font: inherit; font-size: 15px; color: var(--ink-100); cursor: pointer;
+    transition: border-color 0.14s, background 0.14s;
+  }
+  .quiz-opt:hover:not(:disabled) { border-color: var(--signal); background: var(--signal-bg); }
+  .quiz-opt.correct { border-color: var(--signal); background: var(--signal-bg); color: var(--signal-deep); font-weight: 700; }
+  .quiz-opt.wrong { border-color: var(--danger); background: var(--ember-50); color: var(--danger); font-weight: 600; }
+  .quiz-opt:disabled { cursor: default; }
+  .quiz-opt:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+  .quiz-explain { margin-top: 6px; font-size: 13px; color: var(--ink-500); padding: 10px 14px; background: var(--bg-3); border-radius: 12px; line-height: 1.5; }
+  .quiz-result { margin-top: 20px; padding: 14px 18px; border-radius: 14px; font-size: 14px; }
+  .quiz-result.pass { background: var(--signal-bg); color: var(--signal-deep); border: 1px solid var(--signal-soft); }
+  .quiz-result.fail { background: var(--ember-50); color: var(--danger); border: 1px solid var(--hairline); }
+  .quiz-result .btn { margin-top: 10px; }
+
+  .next-cta { margin-top: 32px; text-align: center; }
+  .next-cta .hint { display: block; margin-top: 10px; font-size: 12px; color: var(--ink-500); }
+
+  .locked-card { background: var(--bg-2); border: 1px solid var(--hairline); border-radius: 20px; box-shadow: var(--shadow-sm); padding: 24px; font-size: 15px; }
+  .locked-card h1 { font-size: 26px; }
+
+  .bottombar {
+    position: fixed; bottom: 0; left: 0; right: 0; z-index: 40;
+    background: color-mix(in srgb, var(--bg-2) 86%, transparent);
+    backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px);
+    border-top: 1px solid var(--hairline); padding: 12px 22px;
+    display: flex; align-items: center; gap: 18px; font-size: 12.5px; color: var(--ink-500);
+  }
+  .bottombar .time { display: flex; align-items: center; gap: 6px; }
+  .bottombar .time b { color: var(--ink-50); font-weight: 700; font-variant-numeric: tabular-nums; }
+  .bottombar .time.met, .bottombar .time.met b { color: var(--signal-deep); }
+  .bottombar .spacer { flex: 1; }
+  .bottombar .save { color: var(--signal-deep); font-weight: 700; font-size: 13px; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--hairline); }
+  .bottombar .save:hover { color: var(--ink-50); background: var(--bg-3); }
+  .chapter-media { margin: 28px 0; }
+  .chapter-media-frame { position: relative; aspect-ratio: 16 / 9; border-radius: 12px; overflow: hidden; border: 1px solid var(--hairline); background: var(--bg-3); }
+  .chapter-media-frame iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+  .chapter-media figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-500); }
+  .chapter-media figcaption .tag { font-weight: 700; color: var(--signal); letter-spacing: .04em; font-size: 12px; }
+  .chapter-media figcaption a { color: var(--signal); font-weight: 600; }
+  .rm-status { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-300); }
+  .rm-status .rm-msg { margin: 0; flex: 1 1 240px; }
+</style>
+<script src="scripts/icons.js"></script>
+</head>
+<body>
+
+<div class="topbar">
+  <a class="brand" href="adult_learn.html" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+  <a class="back" href="adult_learn.html" data-en="← My course" data-es="← Mi curso">← My course</a>
+  <div class="crumb" id="crumb"></div>
+  <button class="lang" id="langBtn" type="button" data-en="EN / ES" data-es="EN / ES" title="Switch language">EN / ES</button>
+  <button class="lang" id="readAloudBtn" type="button" aria-pressed="false" hidden data-en="Read aloud" data-es="Leer en voz alta">Read aloud</button>
+  <div class="prog" id="progText">—</div>
+</div>
+<div class="prog-line"><div class="fill" id="progFill" style="width: 0%"></div></div>
+
+<main class="reader" id="reader">
+  <p class="loading" data-en="Loading chapter…" data-es="Cargando capítulo…">Loading chapter…</p>
+</main>
+
+<div class="bottombar" id="bottombar">
+  <div class="time" id="timeBox">
+    <span data-en="Time on chapter:" data-es="Tiempo en el capítulo:">Time on chapter:</span> <b id="timeText">0:00</b> / <span id="timeFloor">—</span>
+  </div>
+  <div class="spacer"></div>
+  <a class="save" href="adult_learn.html" data-en="Save + close" data-es="Guardar y cerrar">Save + close</a>
+</div>
+
+<script src="scripts/adult/app.js"></script>
+<script src="scripts/adult/units_1_4.js"></script>
+<script src="scripts/adult/units_5_8.js"></script>
+<script src="scripts/adult/units_1_4_es.js"></script>
+<script src="scripts/adult/units_5_8_es.js"></script>
+<script src="scripts/adult/adult_curriculum.js"></script>
+<script>
+(async function () {
+  'use strict';
+  const G = window.GLA;
+  const params = new URLSearchParams(location.search);
+  const chapterId = params.get('id') || 'A1.1';
+  let lang = G.lang();
+  const T = (en, es) => lang === 'es' ? es : en;
+  const esc = G.esc;
+  const readerEl = document.getElementById('reader');
+  G.applyLang();
+
+  const C = window.APEX_ADULT_CURRICULUM;
+  const chapter = C && C.byId(chapterId);
+  function hideChrome() {
+    document.querySelectorAll('.bottombar, .prog-line, #readAloudBtn').forEach(n => { n.hidden = true; n.style.display = 'none'; });
+    document.getElementById('crumb').textContent = '';
+  }
+  if (!chapter) {
+    window.__apexAdultGate = Promise.resolve(false);
+    hideChrome();
+    readerEl.innerHTML = '<div class="locked-card"><h1>' + esc(T('Chapter not available', 'Capítulo no disponible')) + '</h1><p>' +
+      esc(T('This chapter could not be loaded. It may need an active adult-course enrollment.', 'No se pudo cargar este capítulo. Puede requerir una inscripción activa en el curso para adultos.')) +
+      '</p><a class="btn btn-primary" href="adult_learn.html">' + esc(T('Back to my course', 'Volver a mi curso')) + '</a></div>';
+    return;
+  }
+
+  // ---------- Gate: the server decides whether this chapter is open ----------
+  let gateStatus = {};
+  window.__apexAdultGate = fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'same-origin' })
+    .then(r => {
+      if (r.status === 401) { location.href = 'login.html?next=' + encodeURIComponent(location.pathname + location.search); return false; }
+      return r.ok ? r.json().then(j => { gateStatus = j || {}; return gateStatus.unlocked !== false; }) : true;
+    }).catch(() => true);
+
+  function lockedHtml(st) {
+    let title = T('This chapter is locked', 'Este capítulo está bloqueado');
+    let text = T('Chapters open in order. Finish the previous chapter, and the previous unit’s participation questions, to continue.',
+                 'Los capítulos se abren en orden. Termina el capítulo anterior y las preguntas de participación de la unidad anterior para continuar.');
+    const r = st && st.locked_reason;
+    let href = 'adult_learn.html';
+    if (r === 'previous_chapter') {
+      text = T('Chapters open in order. Finish the previous chapter to continue.', 'Los capítulos se abren en orden. Termina el capítulo anterior para continuar.');
+    } else if (r === 'unit_participation' || r === 'participation_required') {
+      text = T('Answer the previous unit’s participation questions on the course page first.', 'Primero responde las preguntas de participación de la unidad anterior en la página del curso.');
+      if (st.locked_module) href = 'adult_learn.html?unit=' + encodeURIComponent(st.locked_module);
+    } else if (r === 'assessment_in_progress') {
+      title = T('The final exam is open', 'El examen final está abierto');
+      text = T('Course chapters are closed while the final exam is open. Finish and submit it first.', 'Los capítulos están cerrados mientras el examen final está abierto. Primero termínalo y envíalo.');
+      href = 'adult-final.html';
+    } else if (r === 'unknown_chapter') {
+      title = T('Chapter not available', 'Capítulo no disponible');
+      text = G.errMsg({ code: 'unknown_chapter' });
+    } else if (r === 'course_failed') {
+      title = T('Course closed', 'Curso cerrado');
+      text = G.errMsg({ code: 'course_failed' });
+    } else if (r === 'course_deadline_passed') {
+      title = T('Course deadline passed', 'Venció la fecha límite del curso');
+      text = T('The date in your enrollment contract for finishing the course has passed, so course content is closed. Contact us if you think this is wrong.',
+               'Venció la fecha de tu contrato de inscripción para terminar el curso, así que el contenido del curso está cerrado. Escríbenos si crees que es un error.');
+    } else if (r === 'not_enrolled' || r === 'adult_track_required') {
+      text = G.errMsg({ code: 'adult_track_required' });
+    }
+    return '<div class="locked-card"><h1>' + esc(title) + '</h1><p>' + esc(text) + '</p>' +
+      '<a class="btn btn-primary" href="' + esc(href) + '">' + esc(href === 'adult-final.html' ? T('Go to the final exam', 'Ir al examen final') : T('Back to my course', 'Volver a mi curso')) + '</a></div>';
+  }
+
+  // ---------- Read aloud (Web Speech API, device voice) ----------
+  const readBtn = document.getElementById('readAloudBtn');
+  const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  function view() { return C.localize(chapter, lang); }
+  function pickVoice() {
+    const voices = speechSynthesis.getVoices();
+    if (!voices.length) return null;
+    const wanted = lang === 'es' ? /^es/ : /^en/;
+    const score = v => (/(google|natural|neural|premium|enhanced)/i.test(v.name) ? 0 : 1);
+    return voices.filter(v => wanted.test(v.lang)).sort((a, b) => score(a) - score(b))[0] || null;
+  }
+  function setReadBtn(on) {
+    readBtn.textContent = on ? T('Stop reading', 'Detener lectura') : T('Read aloud', 'Leer en voz alta');
+    readBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  if (canSpeak) {
+    readBtn.hidden = false;
+    readBtn.addEventListener('click', () => {
+      if (speechSynthesis.speaking) { speechSynthesis.cancel(); setReadBtn(false); return; }
+      const v = view();
+      const u = new SpeechSynthesisUtterance([v.title].concat(v.body, v.keyPoints).join(' '));
+      u.rate = 0.96;
+      const voice = pickVoice();
+      if (voice) { u.voice = voice; u.lang = voice.lang; } else { u.lang = lang === 'es' ? 'es-MX' : 'en-US'; }
+      u.onend = () => setReadBtn(false);
+      u.onerror = () => setReadBtn(false);
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+      setReadBtn(true);
+    });
+    window.addEventListener('pagehide', () => speechSynthesis.cancel());
+  }
+
+  // ---------- Render ----------
+  const answers = {};
+  let quizPassed = false;
+
+  function render() {
+    if (canSpeak) setReadBtn(speechSynthesis.speaking);
+    const v = view();
+    const unit = C.unitOf(chapter.id);
+    document.getElementById('crumb').textContent =
+      T('Unit ', 'Unidad ') + (unit ? unit.num : '') + ' · ' + T('Chapter ', 'Capítulo ') + chapter.id;
+    document.title = 'Goodlane · ' + chapter.id + ' · ' + v.title;
+
+    const idx = C.allChapters.indexOf(chapter);
+    const pct = C.allChapters.length ? Math.round(idx / C.allChapters.length * 100) : 0;
+    document.getElementById('progText').textContent = (idx + 1) + ' / ' + C.allChapters.length;
+    document.getElementById('progFill').style.width = pct + '%';
+
+    const parts = [];
+    parts.push('<h1>' + esc(v.title) + '</h1>');
+    parts.push('<div class="chapter-meta">' + esc(T(chapter.minutes + ' min · reading', chapter.minutes + ' min · lectura')) + '</div>');
+    v.body.forEach(p => parts.push('<p>' + esc(p) + '</p>'));
+
+    // Required multimedia (e.g. TDLR's CSEA traffic-stop video). Same embed
+    // and tracking as read.html (scripts/compliance/required-media.js).
+    (v.media || []).forEach(m => {
+      const id = String(m.embedUrl || '').match(/youtube\.com\/embed\/([A-Za-z0-9_-]{6,20})/);
+      if (!id) return;
+      const mins = m.durationSec ? Math.round(m.durationSec / 60) : null;
+      const req = m.required ? '&enablejsapi=1&origin=' + encodeURIComponent(location.origin) : '';
+      parts.push('<figure class="chapter-media"><div class="chapter-media-frame"><iframe src="https://www.youtube-nocookie.com/embed/' + id[1] +
+        '?rel=0' + req + '"' + (m.required ? ' data-required-media="' + id[1] + '" data-duration-sec="' + (+m.durationSec || 0) + '"' : '') +
+        ' title="' + esc(m.title || '') + '" loading="lazy" allow="encrypted-media; picture-in-picture; fullscreen" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>' +
+        '<figcaption><span class="tag">' + esc(m.required ? T('REQUIRED VIDEO', 'VIDEO OBLIGATORIO') : 'VIDEO') + '</span> ' +
+        esc(m.title || '') + (m.provider ? ' · ' + esc(m.provider) : '') + (mins ? ' · ' + mins + ' min' : '') +
+        (m.url && /^https:\/\//.test(m.url) ? ' · <a href="' + esc(m.url) + '" target="_blank" rel="noopener">' + esc(T('Open on YouTube', 'Abrir en YouTube')) + '</a>' : '') +
+        '</figcaption></figure>');
+    });
+
+    if (v.keyPoints.length) {
+      parts.push('<div class="keypoints"><div class="kp-heading">' + esc(T('KEY POINTS', 'PUNTOS CLAVE')) + '</div><ul>' +
+        v.keyPoints.map(x => '<li>' + esc(x) + '</li>').join('') + '</ul></div>');
+    }
+
+    const quiz = v.quiz || [];
+    if (quiz.length) {
+      parts.push('<section class="quiz-gate" aria-labelledby="kcH"><h2 id="kcH">' + esc(T('Knowledge check', 'Comprobación de conocimientos')) + '</h2>' +
+        '<p class="quiz-sub">' + esc(T('Score at least 70% to finish the chapter. You can retake it.', 'Obtén al menos 70% para terminar el capítulo. Puedes repetirla.')) + '</p>');
+      quiz.forEach((q, i) => {
+        parts.push('<div class="quiz-q" data-qi="' + i + '" role="group" aria-labelledby="q' + i + '"><div class="qtext" id="q' + i + '">' + (i + 1) + '. ' + esc(q.q) + '</div>');
+        (q.options || []).forEach((opt, oi) => parts.push('<button type="button" class="quiz-opt" data-oi="' + oi + '">' + esc(opt) + '</button>'));
+        parts.push('<div class="quiz-explain" hidden></div></div>');
+      });
+      parts.push('<div class="quiz-result" id="quizResult" role="status" hidden></div></section>');
+    } else {
+      quizPassed = true;
+    }
+
+    const last = chapter.isLastInUnit;
+    const next = C.nextChapter(chapter.id);
+    parts.push('<div class="next-cta"><button type="button" class="btn btn-primary btn-lg" id="nextBtn" disabled>' +
+      esc(last ? T('Finish unit ' + (unit ? unit.num : '') + ' →', 'Terminar la unidad ' + (unit ? unit.num : '') + ' →')
+               : next ? T('Next: ' + next.id + ' →', 'Siguiente: ' + next.id + ' →') : T('Finish →', 'Terminar →')) +
+      '</button><span class="hint" id="nextHint" aria-live="polite"></span></div>');
+
+    readerEl.innerHTML = parts.join('');
+    wireQuiz(quiz);
+    // Re-show answers already given (language switch re-renders).
+    Object.keys(answers).forEach(qi => markQuestion(quiz, +qi, answers[qi]));
+    if (Object.keys(answers).length === quiz.length && quiz.length) showQuizResult(quiz);
+    tryEnableNext();
+    document.dispatchEvent(new CustomEvent('apex:reader-rendered', { detail: { lessonId: chapter.id } }));
+  }
+
+  // ---------- Knowledge check ----------
+  function markQuestion(quiz, qi, oi) {
+    const qEl = readerEl.querySelector('.quiz-q[data-qi="' + qi + '"]');
+    if (!qEl) return;
+    const correct = quiz[qi].correct;
+    qEl.querySelectorAll('.quiz-opt').forEach((b, i) => {
+      b.disabled = true;
+      if (i === correct) b.classList.add('correct');
+      else if (i === oi) b.classList.add('wrong');
+    });
+    const ex = qEl.querySelector('.quiz-explain');
+    if (quiz[qi].why) {
+      ex.textContent = (oi === correct ? T('Correct. ', 'Correcto. ') : T('Not quite. ', 'No exactamente. ')) + quiz[qi].why;
+      ex.hidden = false;
+    }
+  }
+
+  function wireQuiz(quiz) {
+    readerEl.querySelectorAll('.quiz-q').forEach(qEl => {
+      const qi = +qEl.dataset.qi;
+      qEl.querySelectorAll('.quiz-opt').forEach(btn => btn.addEventListener('click', () => {
+        if (answers[qi] !== undefined) return;
+        const oi = +btn.dataset.oi;
+        answers[qi] = oi;
+        // Every answer is recorded and graded server-side (16 TAC §84.503(e));
+        // chapter completion checks the server's score, not this page's.
+        fetch('/api/adult/quiz/answer', { method: 'POST', credentials: 'include', keepalive: true,
+          headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ key: chapter.id + ':' + qi, choice: oi }) }).catch(() => {});
+        markQuestion(quiz, qi, oi);
+        if (Object.keys(answers).length === quiz.length) showQuizResult(quiz);
+      }));
+    });
+    document.getElementById('nextBtn').addEventListener('click', onNext);
+  }
+
+  function showQuizResult(quiz) {
+    let correct = 0;
+    for (const qi in answers) if (answers[qi] === quiz[qi].correct) correct++;
+    quizPassed = correct / quiz.length >= 0.70;
+    const result = document.getElementById('quizResult');
+    result.hidden = false;
+    if (quizPassed) {
+      result.className = 'quiz-result pass';
+      result.textContent = T('Passed: ' + correct + ' of ' + quiz.length + ' correct.', 'Aprobado: ' + correct + ' de ' + quiz.length + ' correctas.');
+    } else {
+      result.className = 'quiz-result fail';
+      result.textContent = T(correct + ' of ' + quiz.length + ' correct. You need 70% to finish the chapter. ',
+                             correct + ' de ' + quiz.length + ' correctas. Necesitas 70% para terminar el capítulo. ');
+      const retry = document.createElement('button');
+      retry.type = 'button';
+      retry.className = 'btn btn-secondary';
+      retry.textContent = T('Try the questions again', 'Intentar las preguntas de nuevo');
+      retry.addEventListener('click', resetQuiz);
+      result.appendChild(document.createElement('br'));
+      result.appendChild(retry);
+    }
+    tryEnableNext();
+  }
+
+  function resetQuiz() {
+    for (const k of Object.keys(answers)) delete answers[k];
+    quizPassed = false;
+    render();
+    const first = readerEl.querySelector('.quiz-q .quiz-opt');
+    if (first) { first.scrollIntoView({ behavior: 'smooth', block: 'center' }); first.focus(); }
+  }
+
+  function completionErrorText(d) {
+    const err = d && d.error;
+    if (err === 'minutes_under_floor') {
+      const rem = Math.max(1, Math.ceil(((d.required_seconds || 0) - (d.have_seconds || 0)) / 60));
+      return T('About ' + rem + ' more minute(s) of reading time are needed for this chapter.', 'Se necesitan unos ' + rem + ' minuto(s) más de lectura en este capítulo.');
+    }
+    if (err === 'quiz_not_passed') return T('Answer the chapter questions and score at least 70% to continue.', 'Responde las preguntas del capítulo con al menos 70% para continuar.');
+    if (err === 'chapter_locked' && d.reason === 'unit_participation') return T('Answer the previous unit’s participation questions first.', 'Primero responde las preguntas de participación de la unidad anterior.');
+    if (err === 'chapter_locked' && d.reason === 'assessment_in_progress') return T('The final exam is open. Finish it first.', 'El examen final está abierto. Termínalo primero.');
+    if (err === 'chapter_locked' && d.reason === 'course_failed') return G.errMsg({ code: 'course_failed' });
+    if (err === 'chapter_locked') return T('Finish the previous chapter first.', 'Termina primero el capítulo anterior.');
+    if (err === 'course_failed') return G.errMsg({ code: 'course_failed' });
+    if (err === 'identity_check_pending' || err === 'identity_check_required') {
+      // The server may issue the next adult identity question at this point
+      // (2+ per instructional hour): show it now, then the student presses again.
+      if (window.__apexChallenge) window.__apexChallenge();
+      return T('Answer your identity check, then press the button again.', 'Responde tu verificación de identidad y luego vuelve a presionar el botón.');
+    }
+    if (err === 'identity_setup_required') {
+      location.href = 'identity-setup.html?next=' + encodeURIComponent(location.pathname + location.search);
+      return T('Set up your identity questions first.', 'Primero configura tus preguntas de identidad.');
+    }
+    if (err === 'required_video_not_watched')
+      return T('Watch the required video, then press "I watched the whole video" under it.', 'Mira el video obligatorio y luego presiona "Vi el video completo" debajo de él.');
+    return T('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.');
+  }
+
+  // ---------- Compliance timer display (the shared timer.js does the counting) ----------
+  let timerFloorSec = 0, timerAccumSec = 0, localActive = 0, floorMet = false, lastInputAt = Date.now();
+  const IDLE_MS = 60000;
+  ['keydown', 'pointerdown', 'wheel', 'scroll', 'touchstart'].forEach(ev =>
+    window.addEventListener(ev, () => { lastInputAt = Date.now(); }, { passive: true }));
+
+  async function loadFloorStatus() {
+    try {
+      const r = await fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'include' });
+      if (!r.ok) return;
+      const st = await r.json();
+      timerFloorSec = st.required_seconds || 0;
+      timerAccumSec = st.accumulated_seconds || 0;
+      localActive = 0;
+      floorMet = !!st.met;
+      renderTimeBox();
+      tryEnableNext();
+    } catch (e) {}
+  }
+  function isPaused() {
+    if (!document.hidden && window.APEX_MEDIA && APEX_MEDIA.isWatching()) lastInputAt = Date.now();
+    return document.hidden || !!window.APEX_TIMER_HOLD || (Date.now() - lastInputAt > IDLE_MS);
+  }
+  function fmt(sec) { const m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+  function renderTimeBox() {
+    const shown = timerAccumSec + localActive;
+    const displaySec = timerFloorSec ? Math.min(timerFloorSec, shown) : shown;
+    const paused = isPaused() && !floorMet;
+    document.getElementById('timeText').textContent = (paused ? T('Paused', 'En pausa') + ' · ' : '') + fmt(displaySec);
+    document.getElementById('timeFloor').textContent = timerFloorSec ? fmt(timerFloorSec) : T('no minimum', 'sin mínimo');
+    const box = document.getElementById('timeBox');
+    box.classList.toggle('met', floorMet);
+    box.title = paused ? T('Timer paused: scroll, tap or press a key to keep counting.', 'Temporizador en pausa: desplázate, toca o presiona una tecla para seguir.') : '';
+  }
+  document.addEventListener('apex:timer-credited', (e) => {
+    if (typeof e.detail.total_seconds === 'number') timerAccumSec = e.detail.total_seconds;
+    localActive = 0;
+    if (timerFloorSec && timerAccumSec >= timerFloorSec && !floorMet) { floorMet = true; tryEnableNext(); }
+    renderTimeBox();
+  });
+
+  function tryEnableNext() {
+    const btn = document.getElementById('nextBtn');
+    const hint = document.getElementById('nextHint');
+    if (!btn) return;
+    const ok = quizPassed && floorMet;
+    btn.disabled = !ok;
+    if (ok) hint.textContent = T('Ready to continue.', 'Listo para continuar.');
+    else if (!quizPassed) hint.textContent = T('Answer the knowledge check to continue.', 'Responde la comprobación de conocimientos para continuar.');
+    else {
+      const rem = Math.max(1, Math.ceil((timerFloorSec - (timerAccumSec + localActive)) / 60));
+      hint.textContent = T('About ' + rem + ' more minute(s) of instruction required.', 'Faltan unos ' + rem + ' minuto(s) de instrucción.');
+    }
+  }
+
+  async function onNext() {
+    const btn = document.getElementById('nextBtn');
+    btn.disabled = true;
+    if (window.__apexFlushTimer) await window.__apexFlushTimer();
+    await loadFloorStatus();
+    try {
+      const r = await fetch('/api/adult/chapters/' + encodeURIComponent(chapter.id) + '/complete', {
+        method: 'POST', credentials: 'include',
+      });
+      if (!r.ok) {
+        const body = await r.json().catch(() => ({}));
+        document.getElementById('nextHint').textContent = completionErrorText(body.detail);
+        btn.disabled = false;
+        return;
+      }
+    } catch (e) {
+      document.getElementById('nextHint').textContent = T('Network error. Try again.', 'Error de red. Intenta de nuevo.');
+      btn.disabled = false;
+      return;
+    }
+    const next = C.nextChapter(chapter.id);
+    // Last chapter of a unit: back to the course page, where the unit's
+    // participation questions (units 2–8) are answered.
+    if (chapter.isLastInUnit || !next) location.href = 'adult_learn.html?unit=' + encodeURIComponent(chapter.unitId);
+    else location.href = 'adult-read.html?id=' + encodeURIComponent(next.id);
+  }
+
+  document.getElementById('langBtn').addEventListener('click', () => {
+    lang = lang === 'en' ? 'es' : 'en';
+    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    if (canSpeak) speechSynthesis.cancel();
+    G.applyLang();
+    document.documentElement.lang = lang;
+    render();
+    renderTimeBox();
+  });
+
+  // ---------- Boot ----------
+  if (!(await window.__apexAdultGate)) { hideChrome(); readerEl.innerHTML = lockedHtml(gateStatus); return; }
+  render();
+  loadFloorStatus();
+  setInterval(() => { if (!isPaused()) localActive += 1; renderTimeBox(); }, 1000);
+})();
+</script>
+<script type="module">
+  // TDLR compliance: shared anti-skip timer + tamper signals + identity check,
+  // with lesson_id = the adult chapter id (e.g. A3.2).
+  import { startTimer, flushNow } from './scripts/compliance/timer.js';
+  import { startTamperWatch } from './scripts/compliance/tamper.js';
+  import { maybeChallenge } from './scripts/compliance/identity.js';
+  const _cid = new URLSearchParams(location.search).get('id') || 'A1.1';
+  // Wait for the classic script above to set the gate promise.
+  await new Promise(r => setTimeout(r, 0));
+  if (_cid && await (window.__apexAdultGate || Promise.resolve(false))) {
+    startTimer(_cid).catch(() => {});
+    startTamperWatch(_cid);
+    maybeChallenge(_cid);
+    window.__apexFlushTimer = flushNow;
+    window.__apexChallenge = () => maybeChallenge(_cid);
+  }
+</script>
+<script type="module" src="scripts/compliance/required-media.js"></script>
+<script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

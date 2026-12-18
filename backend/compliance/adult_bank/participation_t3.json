@@ -1,0 +1,398 @@
+{
+  "topic": 3,
+  "unit": "A3",
+  "title_en": "Right-of-Way",
+  "title_es": "Derecho de paso",
+  "questions": [
+    {
+      "id": "T3-001",
+      "chapter": "A3.1",
+      "en": {
+        "q": "You and another car stop at an all-way stop at the same moment. The other car is on your right. What should happen?",
+        "options": [
+          "You go first because you are on the left",
+          "The larger vehicle goes first",
+          "You yield; the driver on the right goes first",
+          "Both drivers go at once if they are turning"
+        ]
+      },
+      "es": {
+        "q": "Tú y otro carro se detienen al mismo tiempo en un alto en todas las direcciones. El otro carro está a tu derecha. ¿Qué debe pasar?",
+        "options": [
+          "Tú avanzas primero porque estás a la izquierda",
+          "El vehículo más grande avanza primero",
+          "Tú cedes el paso; el conductor de la derecha avanza primero",
+          "Los dos avanzan a la vez si van a dar vuelta"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "At an all-way stop the first vehicle to stop goes first. When two arrive together, the driver on the left yields to the driver on the right.",
+      "explanation_es": "En un alto en todas las direcciones, el primer vehículo en detenerse avanza primero. Si dos llegan juntos, el conductor de la izquierda le cede el paso al de la derecha.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.151"
+    },
+    {
+      "id": "T3-002",
+      "chapter": "A3.1",
+      "en": {
+        "q": "At an intersection with no signs or signals, whom must you yield to?",
+        "options": [
+          "Vehicles already in the intersection or approaching from your right",
+          "Only vehicles approaching from your left",
+          "Nobody, if you are going straight",
+          "Only trucks and buses"
+        ]
+      },
+      "es": {
+        "q": "En una intersección sin señales ni semáforos, ¿a quién debes cederle el paso?",
+        "options": [
+          "A los vehículos que ya están en la intersección o que se acercan por tu derecha",
+          "Solo a los vehículos que se acercan por tu izquierda",
+          "A nadie, si vas derecho",
+          "Solo a camiones y autobuses"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "At an uncontrolled intersection, yield to any vehicle that has already entered it or is approaching from your right, and check left too, because the other driver may not know the rule.",
+      "explanation_es": "En una intersección no controlada, cede el paso a cualquier vehículo que ya haya entrado o que se acerque por tu derecha, y revisa también a la izquierda, porque el otro conductor podría no conocer la regla.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.151"
+    },
+    {
+      "id": "T3-003",
+      "chapter": "A3.1",
+      "en": {
+        "q": "Your street ends at a T-intersection with a through road. No sign is posted. Who has the right-of-way?",
+        "options": [
+          "You do, because you arrived first",
+          "Whoever is turning left",
+          "Whoever is driving the faster vehicle",
+          "Traffic on the through road; you stop and yield"
+        ]
+      },
+      "es": {
+        "q": "Tu calle termina en una intersección en T con un camino que sigue de largo. No hay ningún letrero. ¿Quién tiene el derecho de paso?",
+        "options": [
+          "Tú, porque llegaste primero",
+          "Quien vaya a dar vuelta a la izquierda",
+          "Quien maneje el vehículo más rápido",
+          "El tráfico del camino que sigue de largo; tú te detienes y cedes el paso"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "At a T-intersection, the driver on the road that ends must stop and yield to traffic on the through road.",
+      "explanation_es": "En una intersección en T, el conductor del camino que termina debe detenerse y cederle el paso al tráfico del camino que sigue.",
+      "source": "Goodlane adult A3.1; DPS Texas Driver Handbook ch. 4"
+    },
+    {
+      "id": "T3-004",
+      "chapter": "A3.1",
+      "en": {
+        "q": "You have a steady green light (no arrow) and want to turn left. An oncoming car is going straight. What do you do?",
+        "options": [
+          "Turn first, because left turns have priority on green",
+          "Yield to the oncoming car, then turn when the way is clear",
+          "Flash your headlights and turn",
+          "Stop and wait for the light to turn red, then turn"
+        ]
+      },
+      "es": {
+        "q": "Tienes luz verde fija (sin flecha) y quieres dar vuelta a la izquierda. Un carro viene de frente y va derecho. ¿Qué haces?",
+        "options": [
+          "Das la vuelta primero, porque las vueltas a la izquierda tienen prioridad en verde",
+          "Le cedes el paso al carro que viene de frente y das vuelta cuando esté libre",
+          "Haces cambio de luces y das la vuelta",
+          "Te detienes y esperas a que se ponga en rojo para dar la vuelta"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A driver turning left yields to oncoming vehicles going straight or turning right, and to pedestrians in the crosswalk being crossed.",
+      "explanation_es": "Quien da vuelta a la izquierda cede el paso a los vehículos que vienen de frente derecho o dando vuelta a la derecha, y a los peatones en el cruce peatonal que va a atravesar.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.152"
+    },
+    {
+      "id": "T3-005",
+      "chapter": "A3.1",
+      "en": {
+        "q": "You are leaving a parking lot to enter a street, and a sidewalk crosses the exit. What does Texas law require?",
+        "options": [
+          "Roll slowly across the sidewalk and stop at the curb",
+          "Honk to warn pedestrians, then drive out",
+          "Stop before the sidewalk and yield to pedestrians and to all approaching vehicles",
+          "Stop only if a pedestrian is already in front of your car"
+        ]
+      },
+      "es": {
+        "q": "Vas saliendo de un estacionamiento a una calle, y una banqueta cruza la salida. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Pasar despacio sobre la banqueta y detenerte en la orilla de la calle",
+          "Tocar el claxon para avisar a los peatones y luego salir",
+          "Detenerte antes de la banqueta y cederles el paso a los peatones y a todos los vehículos que se acercan",
+          "Detenerte solo si ya hay un peatón frente a tu carro"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "When leaving a private road, alley, driveway, or parking lot, stop before the sidewalk, yield to pedestrians, then yield to all approaching vehicles before entering the street.",
+      "explanation_es": "Al salir de un camino privado, callejón, entrada de cochera o estacionamiento, detente antes de la banqueta, cede el paso a los peatones y luego a todos los vehículos que se acercan antes de entrar a la calle.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.155, §545.256"
+    },
+    {
+      "id": "T3-006",
+      "chapter": "A3.1",
+      "en": {
+        "q": "A pedestrian using a white cane steps into the street away from any crosswalk. What must you do?",
+        "options": [
+          "Stop or yield and take every precaution to avoid injuring the pedestrian",
+          "Keep going, because pedestrians outside a crosswalk must yield",
+          "Honk so the pedestrian moves back to the curb",
+          "Swerve around the pedestrian without slowing"
+        ]
+      },
+      "es": {
+        "q": "Un peatón con bastón blanco se baja a la calle lejos de cualquier cruce peatonal. ¿Qué debes hacer?",
+        "options": [
+          "Detenerte o cederle el paso y tomar todas las precauciones para no lastimarlo",
+          "Seguir, porque los peatones fuera de un cruce deben ceder el paso",
+          "Tocar el claxon para que regrese a la banqueta",
+          "Rodearlo sin bajar la velocidad"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A pedestrian carrying a white cane or using an assistance animal gets the right-of-way. Drivers must yield and take necessary precautions wherever that pedestrian crosses.",
+      "explanation_es": "Un peatón con bastón blanco o con animal de asistencia tiene el derecho de paso. Los conductores deben cederle el paso y tomar las precauciones necesarias dondequiera que cruce.",
+      "source": "Goodlane adult A3.1; Tex. Hum. Res. Code §121.007"
+    },
+    {
+      "id": "T3-007",
+      "chapter": "A3.1",
+      "en": {
+        "q": "Under the Lisa Torry Smith Act, which situation can make a driver criminally liable?",
+        "options": [
+          "Honking at a pedestrian who is jaywalking",
+          "Parking within 20 feet of a crosswalk",
+          "Driving slowly through a school zone",
+          "Failing to yield and injuring a pedestrian in a crosswalk, including an unmarked crosswalk at an intersection"
+        ]
+      },
+      "es": {
+        "q": "Según la Ley Lisa Torry Smith, ¿qué situación puede hacer a un conductor penalmente responsable?",
+        "options": [
+          "Tocar el claxon a un peatón que cruza a media calle",
+          "Estacionarse a menos de 20 pies de un cruce peatonal",
+          "Manejar despacio por una zona escolar",
+          "No ceder el paso y lastimar a un peatón en un cruce peatonal, incluso un cruce sin marcar en una intersección"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The Lisa Torry Smith Act (§545.428) makes injuring a pedestrian in a crosswalk a crime, from a misdemeanor up to a state-jail felony, and it covers unmarked crosswalks at intersections.",
+      "explanation_es": "La Ley Lisa Torry Smith (§545.428) convierte en delito lastimar a un peatón en un cruce peatonal, desde un delito menor hasta un delito grave de cárcel estatal, e incluye los cruces sin marcar en las intersecciones.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.428"
+    },
+    {
+      "id": "T3-008",
+      "chapter": "A3.1",
+      "en": {
+        "q": "What is the fine for a first conviction of passing a school bus that is stopped with its red lights flashing?",
+        "options": [
+          "$25 to $99",
+          "$500 to $1,250",
+          "$175 to $350",
+          "A warning only for a first offense"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es la multa por una primera condena por rebasar un autobús escolar detenido con sus luces rojas intermitentes?",
+        "options": [
+          "$25 a $99",
+          "$500 a $1,250",
+          "$175 a $350",
+          "Solo una advertencia la primera vez"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A first conviction costs $500 to $1,250. Later convictions cost more and can suspend the license, and seriously injuring someone can bring jail time.",
+      "explanation_es": "Una primera condena cuesta de $500 a $1,250. Las siguientes cuestan más y pueden suspender la licencia, y lastimar gravemente a alguien puede traer cárcel.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.066"
+    },
+    {
+      "id": "T3-009",
+      "chapter": "A3.1",
+      "en": {
+        "q": "You are on the opposite side of a highway divided by a raised concrete median. A school bus across the median stops with red lights flashing. What does the law require of you?",
+        "options": [
+          "Stop until the red lights stop flashing",
+          "Stop, then proceed at 5 mph",
+          "Pull onto the shoulder and wait for the bus to leave",
+          "You are not required to stop, but stay alert for children"
+        ]
+      },
+      "es": {
+        "q": "Vas del otro lado de una carretera dividida por un camellón de concreto. Un autobús escolar del otro lado se detiene con luces rojas intermitentes. ¿Qué te exige la ley?",
+        "options": [
+          "Detenerte hasta que las luces rojas dejen de parpadear",
+          "Detenerte y luego avanzar a 5 mph",
+          "Orillarte al acotamiento y esperar a que el autobús se vaya",
+          "No estás obligado a detenerte, pero mantente alerta por si hay niños"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Traffic in both directions must stop unless the roadways are separated by an intervening space or physical barrier. Painted lines alone do not count; a raised median does.",
+      "explanation_es": "El tráfico en ambas direcciones debe detenerse, salvo que los carriles estén separados por un espacio o una barrera física. Las líneas pintadas no cuentan; un camellón elevado sí.",
+      "source": "Goodlane adult A3.1; Tex. Transp. Code §545.066(c)"
+    },
+    {
+      "id": "T3-010",
+      "chapter": "A3.1",
+      "en": {
+        "q": "Which crash type is among the most common between cars and motorcycles?",
+        "options": [
+          "A motorcycle rear-ending a parked car",
+          "A motorcycle hitting a car stopped at a light",
+          "A car turning left in front of an oncoming motorcycle",
+          "A car backing into a parked motorcycle"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es uno de los tipos de choque más comunes entre carros y motocicletas?",
+        "options": [
+          "Una motocicleta que choca por detrás a un carro estacionado",
+          "Una motocicleta que choca a un carro detenido en un semáforo",
+          "Un carro que da vuelta a la izquierda frente a una motocicleta que viene de frente",
+          "Un carro que se echa en reversa contra una motocicleta estacionada"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Drivers turning left often misjudge or fail to see an oncoming motorcycle. Look twice for two-wheelers, give a motorcycle a full lane, and keep at least 4 seconds of following distance.",
+      "explanation_es": "Los conductores que dan vuelta a la izquierda muchas veces no ven o calculan mal a una motocicleta que viene de frente. Fíjate dos veces en los vehículos de dos ruedas, dale a la motocicleta un carril completo y deja por lo menos 4 segundos de distancia.",
+      "source": "Goodlane adult A3.1; NHTSA motorcycle safety; Texas Motorcycle Safety Coalition"
+    },
+    {
+      "id": "T3-011",
+      "chapter": "A3.2",
+      "en": {
+        "q": "Railroad crossing lights are flashing. Where must you stop?",
+        "options": [
+          "Between 15 and 50 feet from the nearest rail",
+          "Directly on the first rail so the train crew can see you",
+          "At least 100 feet from the crossing",
+          "Anywhere, as long as you are off the tracks"
+        ]
+      },
+      "es": {
+        "q": "Las luces de un cruce de tren están parpadeando. ¿Dónde debes detenerte?",
+        "options": [
+          "Entre 15 y 50 pies del riel más cercano",
+          "Justo sobre el primer riel para que la tripulación del tren te vea",
+          "Por lo menos a 100 pies del cruce",
+          "En cualquier lugar, mientras estés fuera de las vías"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Stop 15 to 50 feet from the nearest rail when signals flash, a gate is down, a flagger signals, or a train is near. A train overhangs the rails and can need a mile or more to stop.",
+      "explanation_es": "Detente a entre 15 y 50 pies del riel más cercano cuando las señales parpadeen, la barrera esté abajo, un abanderado te lo indique o haya un tren cerca. Un tren sobresale de los rieles y puede necesitar una milla o más para detenerse.",
+      "source": "Goodlane adult A3.2; Tex. Transp. Code §545.251"
+    },
+    {
+      "id": "T3-012",
+      "chapter": "A3.2",
+      "en": {
+        "q": "Your car stalls on the tracks and a train is coming. What should you do?",
+        "options": [
+          "Stay inside with seat belts on and keep trying to start the engine",
+          "Get out and run straight down the tracks away from the train",
+          "Get out and push the car off the tracks",
+          "Get everyone out and move away from the tracks toward the train at an angle, then call the number on the blue ENS sign"
+        ]
+      },
+      "es": {
+        "q": "Tu carro se apaga sobre las vías y viene un tren. ¿Qué debes hacer?",
+        "options": [
+          "Quedarte adentro con el cinturón puesto y seguir intentando arrancar",
+          "Salir y correr por las vías alejándote del tren",
+          "Salir y empujar el carro fuera de las vías",
+          "Sacar a todos y alejarse de las vías hacia el tren en diagonal, y luego llamar al número del letrero azul ENS"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Get out immediately. Move toward the train at about a 45-degree angle away from the tracks so flying debris does not hit you. The blue Emergency Notification System sign lists the railroad's number and the crossing ID; with no sign, call 911.",
+      "explanation_es": "Sal de inmediato. Camina hacia el tren en un ángulo de unos 45 grados, alejándote de las vías, para que no te golpeen los escombros. El letrero azul del Sistema de Notificación de Emergencias (ENS) tiene el número del ferrocarril y la identificación del cruce; si no hay letrero, llama al 911.",
+      "source": "Goodlane adult A3.2; Operation Lifesaver; FRA Emergency Notification System"
+    },
+    {
+      "id": "T3-013",
+      "chapter": "A3.2",
+      "en": {
+        "q": "An ambulance with its siren on approaches from behind on a two-lane street. What must you do?",
+        "options": [
+          "Speed up to stay ahead of it",
+          "Pull to the right edge of the road, stop out of any intersection, and wait until it passes",
+          "Stop immediately in your lane, even in an intersection",
+          "Move to the left lane and keep driving at the same speed"
+        ]
+      },
+      "es": {
+        "q": "Una ambulancia con la sirena encendida se acerca por detrás en una calle de dos carriles. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para mantenerte adelante",
+          "Orillarte al borde derecho del camino, detenerte fuera de cualquier intersección y esperar a que pase",
+          "Detenerte de inmediato en tu carril, aunque estés en una intersección",
+          "Pasarte al carril izquierdo y seguir a la misma velocidad"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Yield to an emergency vehicle using a siren or lights by pulling to the right edge and stopping, staying clear of intersections. Afterward, do not follow a fire truck or ambulance with lights on within 500 feet.",
+      "explanation_es": "Cédele el paso a un vehículo de emergencia con sirena o luces orillándote a la derecha y deteniéndote, fuera de las intersecciones. Después, no sigas a menos de 500 pies a un camión de bomberos o una ambulancia con las luces encendidas.",
+      "source": "Goodlane adult A3.2; Tex. Transp. Code §545.156, §545.407"
+    },
+    {
+      "id": "T3-014",
+      "chapter": "A3.2",
+      "en": {
+        "q": "On a highway with a 60 mph limit and two lanes in your direction, a tow truck is stopped on the shoulder with its lights flashing. What does the Move Over or Slow Down law require?",
+        "options": [
+          "Leave the lane closest to the tow truck, or slow to 40 mph",
+          "Slow to 50 mph and stay in your lane",
+          "Nothing; the law covers only police cars",
+          "Stop behind the tow truck until it leaves"
+        ]
+      },
+      "es": {
+        "q": "En una carretera con límite de 60 mph y dos carriles en tu dirección, una grúa está detenida en el acotamiento con las luces intermitentes. ¿Qué exige la ley Move Over or Slow Down?",
+        "options": [
+          "Dejar el carril más cercano a la grúa, o bajar a 40 mph",
+          "Bajar a 50 mph y quedarte en tu carril",
+          "Nada; la ley solo cubre patrullas de policía",
+          "Detenerte detrás de la grúa hasta que se vaya"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Section 545.157 covers police, fire, EMS, tow, TxDOT and work, utility, and other listed vehicles with lights on. Vacate the closest lane or slow to 20 mph below the limit (5 mph if the limit is under 25). A first offense is $500 to $1,250.",
+      "explanation_es": "La sección 545.157 cubre vehículos de policía, bomberos, ambulancias, grúas, del TxDOT y de obras, de servicios públicos y otros vehículos indicados con las luces encendidas. Deja el carril más cercano o baja a 20 mph por debajo del límite (a 5 mph si el límite es menor de 25). La primera infracción cuesta de $500 a $1,250.",
+      "source": "Goodlane adult A3.2; Tex. Transp. Code §545.157"
+    },
+    {
+      "id": "T3-015",
+      "chapter": "A3.2",
+      "en": {
+        "q": "In a highway work zone, a flagger in a safety vest turns the paddle to STOP. Workers are on the road. Which statement is true?",
+        "options": [
+          "You may proceed slowly if the lane ahead looks clear",
+          "The flagger's signal is advice only; the posted sign controls",
+          "You must stop and wait for the flagger's signal to go, and traffic fines are doubled while workers are present",
+          "You must stop only if a police officer is also present"
+        ]
+      },
+      "es": {
+        "q": "En una zona de obras en la carretera, un abanderado con chaleco de seguridad voltea la paleta a STOP. Hay trabajadores en el camino. ¿Qué afirmación es correcta?",
+        "options": [
+          "Puedes avanzar despacio si el carril de adelante se ve libre",
+          "La señal del abanderado es solo un consejo; manda el letrero",
+          "Debes detenerte y esperar la señal del abanderado para avanzar, y las multas de tránsito se duplican mientras haya trabajadores presentes",
+          "Debes detenerte solo si también hay un policía"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A flagger has authority to direct traffic. Stop at the STOP paddle and go only when signaled. Traffic fines double in a work zone when workers are present, and the zone lasts until the END ROAD WORK sign.",
+      "explanation_es": "Un abanderado tiene autoridad para dirigir el tráfico. Detente ante la paleta STOP y avanza solo cuando te lo indique. Las multas de tránsito se duplican en una zona de obras cuando hay trabajadores presentes, y la zona dura hasta el letrero END ROAD WORK (fin de obras).",
+      "source": "Goodlane adult A3.2; Tex. Transp. Code §542.404, §472.022"
+    }
+  ]
+}

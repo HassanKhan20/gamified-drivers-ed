@@ -455,7 +455,9 @@ def _require_parent_role(user) -> None:
 
 def _own_enrollment(c, user, enrollment_id: int):
     row = c.execute("SELECT * FROM enrollments WHERE id = ?", (enrollment_id,)).fetchone()
-    if not row or row["parent_user_id"] != user["id"]:
+    # Adult enrolments (sku 'adult') live in the same table but are managed by
+    # backend/adult.py, never by the parent-taught routes.
+    if not row or row["parent_user_id"] != user["id"] or row["sku"] == "adult":
         raise HTTPException(status_code=404, detail="Enrollment not found")
     return row
 
@@ -1179,8 +1181,9 @@ def bind_routes(require_user, require_admin, db_factory, client_ip: Callable[[Re
         from backend import provider_info
         with db_factory() as c:
             row = c.execute("SELECT * FROM enrollments WHERE id = ?", (enrollment_id,)).fetchone()
-            allowed = row and (row["parent_user_id"] == user["id"] or row["teen_user_id"] == user["id"]
-                               or user["role"] == "admin")
+            allowed = row and row["sku"] != "adult" and (
+                row["parent_user_id"] == user["id"] or row["teen_user_id"] == user["id"]
+                or user["role"] == "admin")
             if not allowed:
                 raise HTTPException(status_code=404, detail="Enrollment not found")
             sig = c.execute("SELECT * FROM contract_signatures WHERE enrollment_id = ? ORDER BY id DESC LIMIT 1",
@@ -1331,8 +1334,8 @@ def bind_routes(require_user, require_admin, db_factory, client_ip: Callable[[Re
                     "end_date": row["end_date"],
                     "instructor_name": f'{prof["legal_first"]} {prof["legal_last"]}' if prof else None}}
             prof = c.execute("SELECT * FROM instructor_profiles WHERE user_id = ?", (user["id"],)).fetchone()
-            rows = c.execute("SELECT * FROM enrollments WHERE parent_user_id = ? ORDER BY id DESC",
-                             (user["id"],)).fetchall()
+            rows = c.execute("SELECT * FROM enrollments WHERE parent_user_id = ? AND sku != 'adult' "
+                             "ORDER BY id DESC", (user["id"],)).fetchall()
             return {"role": user["role"], "profile": _profile_dict(prof) if prof else None,
                     "email_verified": _email_verified(c, user["id"]),
                     "enrollments": [_enrollment_view(c, r) for r in rows]}

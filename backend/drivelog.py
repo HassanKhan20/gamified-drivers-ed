@@ -210,7 +210,7 @@ def _enrollment_for(c, user, enrollment_id: Optional[int]):
             row = c.execute("SELECT * FROM enrollments WHERE teen_user_id = ? ORDER BY id DESC LIMIT 1",
                             (user["id"],)).fetchone()
         else:
-            row = c.execute("SELECT * FROM enrollments WHERE parent_user_id = ? AND status NOT IN ('draft') "
+            row = c.execute("SELECT * FROM enrollments WHERE parent_user_id = ? AND sku != 'adult' AND status NOT IN ('draft') "
                             "ORDER BY (status = 'active') DESC, id DESC LIMIT 1", (user["id"],)).fetchone()
     else:
         row = c.execute("SELECT * FROM enrollments WHERE id = ?", (enrollment_id,)).fetchone()

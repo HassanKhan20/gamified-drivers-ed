@@ -1,0 +1,1432 @@
+{
+  "bank": "final_signs",
+  "title_en": "Final exam: highway signs, signals and markings",
+  "title_es": "Examen final: señales, semáforos y marcas viales",
+  "questions": [
+    {
+      "id": "AS-001",
+      "en": {
+        "q": "You come to a red, eight-sided sign with the white word STOP. What must you do?",
+        "options": [
+          "Slow down and go through if no cars are coming",
+          "Stop only if another vehicle is at the intersection",
+          "Come to a complete stop at the stop line, or before the crosswalk or intersection if there is no line, and go only when it is safe",
+          "Stop only if a pedestrian is waiting to cross"
+        ]
+      },
+      "es": {
+        "q": "Llegas a una señal roja de ocho lados con la palabra blanca STOP. ¿Qué debes hacer?",
+        "options": [
+          "Bajar la velocidad y pasar si no vienen autos",
+          "Detenerte solo si hay otro vehículo en la intersección",
+          "Hacer un alto total en la línea de alto, o antes del cruce peatonal o de la intersección si no hay línea, y avanzar solo cuando sea seguro",
+          "Detenerte solo si un peatón espera para cruzar"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "An octagon always means a full stop. Stop at the line, the crosswalk, or the edge of the intersection, then yield before going.",
+      "explanation_es": "Un octágono siempre significa alto total. Detente en la línea, el cruce peatonal o el borde de la intersección y luego cede el paso antes de avanzar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.010"
+    },
+    {
+      "id": "AS-002",
+      "en": {
+        "q": "Why do STOP signs (octagons) and YIELD signs (downward-pointing triangles) have shapes no other sign uses?",
+        "options": [
+          "So they cost less to make",
+          "So drivers can recognize them even from behind or when the face is covered by dirt, snow or glare",
+          "Because they are only used on state highways",
+          "So they can be seen only at night"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué las señales de STOP (octágonos) y de YIELD (triángulos con la punta hacia abajo) tienen formas que ninguna otra señal usa?",
+        "options": [
+          "Para que cuesten menos fabricarlas",
+          "Para que los conductores las reconozcan incluso por detrás o cuando la cara está cubierta de tierra, nieve o reflejos",
+          "Porque solo se usan en carreteras estatales",
+          "Para que solo se vean de noche"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The unique shapes let drivers know what the sign means even when they cannot read it.",
+      "explanation_es": "Las formas únicas permiten saber qué significa la señal aunque no se pueda leer.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-003",
+      "en": {
+        "q": "A white rectangular sign with black letters reads DO NOT PASS. What does it mean?",
+        "options": [
+          "Passing is allowed only on the right",
+          "Passing is allowed if the road ahead looks clear",
+          "Trucks may not pass, but cars may",
+          "You may not pass other vehicles on this stretch of road"
+        ]
+      },
+      "es": {
+        "q": "Una señal rectangular blanca con letras negras dice DO NOT PASS. ¿Qué significa?",
+        "options": [
+          "Solo se permite rebasar por la derecha",
+          "Se permite rebasar si el camino se ve despejado",
+          "Los camiones no pueden rebasar, pero los autos sí",
+          "No puedes rebasar a otros vehículos en este tramo del camino"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "White rectangles are regulatory signs: they state a law. DO NOT PASS prohibits passing.",
+      "explanation_es": "Los rectángulos blancos son señales reglamentarias: indican una ley. DO NOT PASS prohíbe rebasar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-004",
+      "en": {
+        "q": "On the left side of a two-lane road you see a yellow sign shaped like a pennant (a triangle lying on its side) reading NO PASSING ZONE. What does it mark?",
+        "options": [
+          "The beginning of a zone where you may not pass",
+          "The end of a zone where you may not pass",
+          "A lane that is ending ahead",
+          "A place where only trucks may pass"
+        ]
+      },
+      "es": {
+        "q": "En el lado izquierdo de un camino de dos carriles ves una señal amarilla con forma de banderín (un triángulo acostado) que dice NO PASSING ZONE. ¿Qué indica?",
+        "options": [
+          "El comienzo de una zona donde no puedes rebasar",
+          "El final de una zona donde no puedes rebasar",
+          "Un carril que termina más adelante",
+          "Un lugar donde solo los camiones pueden rebasar"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The pennant is the only sign with that shape. It is posted on the left side, where a passing driver will see it, at the start of a no-passing zone.",
+      "explanation_es": "El banderín es la única señal con esa forma. Se coloca a la izquierda, donde lo ve quien va a rebasar, al inicio de una zona de no rebasar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-005",
+      "en": {
+        "q": "A white rectangular sign with black letters reads PASS WITH CARE. What does it tell you?",
+        "options": [
+          "Passing is never allowed here",
+          "Passing is allowed only on the shoulder",
+          "The no-passing zone has ended, and you may pass when it is safe",
+          "You must pass slower vehicles"
+        ]
+      },
+      "es": {
+        "q": "Una señal rectangular blanca con letras negras dice PASS WITH CARE. ¿Qué te indica?",
+        "options": [
+          "Aquí nunca se permite rebasar",
+          "Solo se permite rebasar por el acotamiento",
+          "La zona de no rebasar terminó y puedes rebasar cuando sea seguro",
+          "Debes rebasar a los vehículos lentos"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "PASS WITH CARE marks the end of a no-passing zone. You must still check that the way is clear.",
+      "explanation_es": "PASS WITH CARE marca el final de una zona de no rebasar. Aún debes comprobar que el camino esté libre.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-006",
+      "en": {
+        "q": "You see a red circle with a white horizontal bar and the white words DO NOT ENTER. What does it mean?",
+        "options": [
+          "Enter only if no traffic is coming",
+          "You may not drive into that road or ramp from your direction",
+          "The road ahead is closed to trucks only",
+          "Stop, then enter when safe"
+        ]
+      },
+      "es": {
+        "q": "Ves un círculo rojo con una barra horizontal blanca y las palabras blancas DO NOT ENTER. ¿Qué significa?",
+        "options": [
+          "Entra solo si no viene tráfico",
+          "No puedes entrar a ese camino o rampa desde tu dirección",
+          "El camino está cerrado solo para camiones",
+          "Detente y luego entra cuando sea seguro"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "DO NOT ENTER is posted where you would be going the wrong way, such as the exit end of a ramp or one-way street.",
+      "explanation_es": "DO NOT ENTER se coloca donde irías en sentido contrario, como la salida de una rampa o una calle de un solo sentido.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-007",
+      "en": {
+        "q": "After turning onto a ramp, you see a red rectangular sign with white letters reading WRONG WAY. What should you do?",
+        "options": [
+          "Speed up to get off the ramp quickly",
+          "Keep going but turn on your hazard lights",
+          "Back down the ramp quickly",
+          "You are going against traffic: pull to the side safely and turn around when it is safe"
+        ]
+      },
+      "es": {
+        "q": "Después de entrar a una rampa, ves una señal roja rectangular con letras blancas que dice WRONG WAY. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para salir rápido de la rampa",
+          "Seguir, pero encender las luces intermitentes",
+          "Bajar la rampa en reversa rápidamente",
+          "Vas en sentido contrario: oríllate con seguridad y da la vuelta cuando sea seguro"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "WRONG WAY usually follows a DO NOT ENTER sign. Get out of the path of traffic and turn around safely.",
+      "explanation_es": "WRONG WAY suele estar después de un DO NOT ENTER. Sal del paso del tráfico y da la vuelta con seguridad.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-008",
+      "en": {
+        "q": "A black rectangular sign with a white arrow and the words ONE WAY is posted at a corner. What does it tell you?",
+        "options": [
+          "Traffic on that street moves only in the direction of the arrow",
+          "You must turn in the direction of the arrow",
+          "Only one lane is open ahead",
+          "Parking is allowed on one side only"
+        ]
+      },
+      "es": {
+        "q": "En una esquina hay una señal rectangular negra con una flecha blanca y las palabras ONE WAY. ¿Qué te indica?",
+        "options": [
+          "El tráfico en esa calle circula solo en la dirección de la flecha",
+          "Debes dar vuelta en la dirección de la flecha",
+          "Solo hay un carril abierto más adelante",
+          "Solo se permite estacionarse de un lado"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "ONE WAY means all traffic on that street travels the way the arrow points.",
+      "explanation_es": "ONE WAY significa que todo el tráfico de esa calle va hacia donde apunta la flecha.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-009",
+      "en": {
+        "q": "At night on a divided highway, the small raised reflectors in your lane glow red at you. What does that most likely mean?",
+        "options": [
+          "The road is wet ahead",
+          "A fire hydrant is nearby",
+          "You are driving the wrong way",
+          "You are in a toll lane"
+        ]
+      },
+      "es": {
+        "q": "De noche, en una carretera dividida, los pequeños reflectores elevados de tu carril brillan en rojo hacia ti. ¿Qué es lo más probable?",
+        "options": [
+          "El camino está mojado más adelante",
+          "Hay un hidrante cerca",
+          "Vas en sentido contrario",
+          "Estás en un carril de peaje"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Raised markers are built to show red only to drivers going the wrong way. Pull off safely and turn around.",
+      "explanation_es": "Los marcadores elevados muestran rojo solo a quien va en sentido contrario. Oríllate con seguridad y da la vuelta.",
+      "source": "Texas MUTCD (TxDOT)"
+    },
+    {
+      "id": "AS-010",
+      "en": {
+        "q": "A single blue raised reflector is set in the middle of the street. What does it mark?",
+        "options": [
+          "A bus stop",
+          "The location of a fire hydrant",
+          "A school crossing",
+          "A disabled parking space"
+        ]
+      },
+      "es": {
+        "q": "Hay un solo reflector elevado azul en medio de la calle. ¿Qué indica?",
+        "options": [
+          "Una parada de autobús",
+          "La ubicación de un hidrante",
+          "Un cruce escolar",
+          "Un espacio de estacionamiento para discapacitados"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Blue raised markers help firefighters find hydrants quickly, especially at night.",
+      "explanation_es": "Los marcadores azules ayudan a los bomberos a encontrar hidrantes rápido, sobre todo de noche.",
+      "source": "Texas MUTCD (TxDOT)"
+    },
+    {
+      "id": "AS-011",
+      "en": {
+        "q": "A yellow diamond sign shows a black arrow bending to the right. Below it, a small yellow square plate reads 35 MPH. What does the plate tell you?",
+        "options": [
+          "The legal minimum speed on the curve",
+          "The speed limit for trucks only",
+          "The speed limit for the next 35 miles",
+          "The recommended safe speed for the curve"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra una flecha negra que se curva a la derecha. Abajo, una pequeña placa amarilla cuadrada dice 35 MPH. ¿Qué te indica la placa?",
+        "options": [
+          "La velocidad mínima legal en la curva",
+          "El límite de velocidad solo para camiones",
+          "El límite de velocidad para las próximas 35 millas",
+          "La velocidad segura recomendada para la curva"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A yellow plate under a warning sign gives an advisory speed. It is the safe speed for good conditions; go slower in rain or at night.",
+      "explanation_es": "Una placa amarilla debajo de una señal preventiva da una velocidad recomendada. Es la velocidad segura en buenas condiciones; ve más despacio con lluvia o de noche.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-012",
+      "en": {
+        "q": "Along the outside edge of a curve, you see a row of yellow rectangular signs, each with a black chevron (>) pointing the way the road bends. What do they tell you?",
+        "options": [
+          "The curve is sharp; slow down and follow the direction of the chevrons",
+          "A lane is being added",
+          "Passing is allowed on the curve",
+          "A detour begins here"
+        ]
+      },
+      "es": {
+        "q": "En el borde exterior de una curva ves una fila de señales amarillas rectangulares, cada una con un galón negro (>) que apunta hacia donde se dobla el camino. ¿Qué te indican?",
+        "options": [
+          "La curva es cerrada; baja la velocidad y sigue la dirección de los galones",
+          "Se agrega un carril",
+          "Se permite rebasar en la curva",
+          "Aquí comienza un desvío"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Chevron signs outline a sharp curve so you can see where the road goes, especially at night.",
+      "explanation_es": "Las señales de galones marcan una curva cerrada para que veas hacia dónde va el camino, sobre todo de noche.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-013",
+      "en": {
+        "q": "A yellow diamond sign shows a car with two wavy skid marks behind it. What does it warn you about?",
+        "options": [
+          "A car wash ahead",
+          "A road that winds for several miles",
+          "The road is slippery when wet",
+          "Loose gravel that may crack your windshield"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra un auto con dos marcas de derrape onduladas detrás. ¿De qué te advierte?",
+        "options": [
+          "Un autolavado más adelante",
+          "Un camino con muchas curvas por varias millas",
+          "El camino se pone resbaloso cuando está mojado",
+          "Grava suelta que puede romper tu parabrisas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "In rain, slow down and avoid sudden braking or steering on this stretch.",
+      "explanation_es": "Con lluvia, baja la velocidad y evita frenar o girar bruscamente en este tramo.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-014",
+      "en": {
+        "q": "A yellow diamond sign reads LOW CLEARANCE 12 FT 6 IN. What does it warn you about?",
+        "options": [
+          "The lanes ahead are 12 feet 6 inches wide",
+          "A bridge or overpass ahead has limited height; taller vehicles may not fit",
+          "The minimum following distance ahead",
+          "A steep drop-off at the road edge"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante dice LOW CLEARANCE 12 FT 6 IN. ¿De qué te advierte?",
+        "options": [
+          "Los carriles miden 12 pies 6 pulgadas de ancho",
+          "Un puente o paso elevado más adelante tiene altura limitada; los vehículos altos podrían no caber",
+          "La distancia mínima de seguimiento más adelante",
+          "Un desnivel pronunciado al borde del camino"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Know your vehicle's height when driving a truck, a van with a roof rack, or a trailer.",
+      "explanation_es": "Conoce la altura de tu vehículo si manejas un camión, una van con portaequipaje o un remolque.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-015",
+      "en": {
+        "q": "A yellow diamond sign shows a truck on a sloping triangle. What should you do?",
+        "options": [
+          "Speed up to climb the hill",
+          "Move to the shoulder and stop",
+          "Watch for trucks entering the road",
+          "Expect a steep downgrade: check your speed and use a lower gear if needed"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra un camión sobre un triángulo inclinado. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar para subir la colina",
+          "Pasarte al acotamiento y detenerte",
+          "Estar atento a camiones que entran al camino",
+          "Esperar una bajada pronunciada: controla tu velocidad y usa una velocidad más baja si es necesario"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The steep-grade sign warns of a long or steep hill. A lower gear saves your brakes on the way down.",
+      "explanation_es": "La señal de pendiente advierte de una bajada larga o empinada. Una velocidad baja protege tus frenos al bajar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-016",
+      "en": {
+        "q": "You are on a road that has been one-way. A yellow diamond sign shows two black arrows, one pointing up and one pointing down. What does it mean?",
+        "options": [
+          "Two-way traffic ahead: oncoming vehicles will share the road",
+          "Two lanes are merging into one",
+          "You may turn around ahead",
+          "The road ahead is divided"
+        ]
+      },
+      "es": {
+        "q": "Vas por un camino de un solo sentido. Una señal amarilla en forma de diamante muestra dos flechas negras, una hacia arriba y otra hacia abajo. ¿Qué significa?",
+        "options": [
+          "Tráfico en dos sentidos más adelante: los vehículos en sentido contrario compartirán el camino",
+          "Dos carriles se unen en uno",
+          "Puedes dar vuelta en U más adelante",
+          "El camino se divide más adelante"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Keep right; traffic will be coming toward you.",
+      "explanation_es": "Mantente a la derecha; vendrá tráfico de frente.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-017",
+      "en": {
+        "q": "A yellow diamond sign shows two lanes splitting apart around a center median. What does it warn you about?",
+        "options": [
+          "The divided highway is ending",
+          "A lane is ending on the left",
+          "A divided highway begins ahead; keep to the right of the median",
+          "A railroad crossing is ahead"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra dos carriles que se separan alrededor de un camellón central. ¿De qué te advierte?",
+        "options": [
+          "Termina la carretera dividida",
+          "Termina un carril a la izquierda",
+          "Comienza una carretera dividida más adelante; mantente a la derecha del camellón",
+          "Hay un cruce de ferrocarril más adelante"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Where the road divides, each direction gets its own roadway. Stay to the right of the median.",
+      "explanation_es": "Donde el camino se divide, cada sentido tiene su propia vía. Mantente a la derecha del camellón.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-018",
+      "en": {
+        "q": "A yellow diamond sign reads RIGHT LANE ENDS. You are in the right lane. What should you do?",
+        "options": [
+          "Speed up and force your way in at the last moment",
+          "Signal, check traffic, and merge left when there is a safe gap",
+          "Stop at the end of the lane and wait",
+          "Drive onto the shoulder to keep going"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante dice RIGHT LANE ENDS. Vas en el carril derecho. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar y meterte a la fuerza al último momento",
+          "Poner la direccional, revisar el tráfico y pasarte a la izquierda cuando haya un espacio seguro",
+          "Detenerte al final del carril y esperar",
+          "Seguir por el acotamiento"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Merge smoothly before the lane ends. Drivers in the other lane should help by leaving space.",
+      "explanation_es": "Incorpórate con suavidad antes de que termine el carril. Los conductores del otro carril deben ayudar dejando espacio.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-019",
+      "en": {
+        "q": "A yellow diamond sign shows a small red octagon with a black arrow below it. What does it tell you?",
+        "options": [
+          "A stop sign is behind you",
+          "Stopping is not allowed ahead",
+          "A four-way stop is ending",
+          "There is a STOP sign ahead; be ready to stop"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra un pequeño octágono rojo con una flecha negra abajo. ¿Qué te indica?",
+        "options": [
+          "Hay una señal de alto detrás de ti",
+          "No se permite detenerse más adelante",
+          "Termina un alto de cuatro sentidos",
+          "Hay una señal de STOP más adelante; prepárate para detenerte"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "This warning sign is used where the STOP sign itself is hard to see in time, such as after a curve or hill.",
+      "explanation_es": "Esta señal preventiva se usa donde el alto es difícil de ver a tiempo, por ejemplo después de una curva o una colina.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-020",
+      "en": {
+        "q": "Where your road ends at a T, you face a wide yellow horizontal rectangle with black arrows pointing both left and right. What does it mean?",
+        "options": [
+          "The road you are on ends; you must turn left or right",
+          "You may go straight through",
+          "Traffic merges from both sides",
+          "Two-way traffic ahead"
+        ]
+      },
+      "es": {
+        "q": "Donde tu camino termina en T, ves de frente un rectángulo amarillo horizontal con flechas negras que apuntan a la izquierda y a la derecha. ¿Qué significa?",
+        "options": [
+          "El camino en el que vas termina; debes dar vuelta a la izquierda o a la derecha",
+          "Puedes seguir derecho",
+          "El tráfico se incorpora desde ambos lados",
+          "Tráfico en dos sentidos más adelante"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The double-arrow sign marks the end of the road at a T. Slow down and get ready to turn.",
+      "explanation_es": "La señal de doble flecha marca el final del camino en una T. Baja la velocidad y prepárate para dar vuelta.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-021",
+      "en": {
+        "q": "A yellow diamond sign shows a straight vertical line with a shorter line joining it from the right. What does it warn you about?",
+        "options": [
+          "Your lane ends on the right",
+          "A sharp right turn",
+          "A side road enters from the right; watch for vehicles coming in",
+          "A bicycle lane begins"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra una línea vertical recta con una línea más corta que se une por la derecha. ¿De qué te advierte?",
+        "options": [
+          "Tu carril termina a la derecha",
+          "Una vuelta cerrada a la derecha",
+          "Un camino lateral entra por la derecha; atento a vehículos que se incorporan",
+          "Comienza un carril para bicicletas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The side-road symbol warns that vehicles may enter from that side.",
+      "explanation_es": "El símbolo de camino lateral advierte que pueden entrar vehículos por ese lado.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-022",
+      "en": {
+        "q": "A yellow diamond sign shows a leaping deer. When is the risk greatest?",
+        "options": [
+          "Only at noon",
+          "At dawn and dusk, when deer are most active",
+          "Only during winter snow",
+          "Only on weekends"
+        ]
+      },
+      "es": {
+        "q": "Una señal amarilla en forma de diamante muestra un venado saltando. ¿Cuándo es mayor el riesgo?",
+        "options": [
+          "Solo al mediodía",
+          "Al amanecer y al anochecer, cuando los venados están más activos",
+          "Solo con nieve en invierno",
+          "Solo los fines de semana"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Deer move most around dawn and dusk. Slow down and scan the road edges; where there is one deer, expect more.",
+      "explanation_es": "Los venados se mueven más al amanecer y al anochecer. Baja la velocidad y revisa los bordes; donde hay un venado, espera más.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-023",
+      "en": {
+        "q": "A fluorescent yellow-green diamond sign shows a walking person. What does it mean?",
+        "options": [
+          "People may not walk on this road",
+          "A park is nearby",
+          "A hiking trail begins here",
+          "Pedestrians may be crossing ahead; be ready to yield"
+        ]
+      },
+      "es": {
+        "q": "Una señal en forma de diamante amarillo verdoso fluorescente muestra a una persona caminando. ¿Qué significa?",
+        "options": [
+          "Las personas no pueden caminar por este camino",
+          "Hay un parque cerca",
+          "Aquí comienza un sendero",
+          "Puede haber peatones cruzando más adelante; prepárate para ceder el paso"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Fluorescent yellow-green is used for pedestrian, bicycle and school warnings so they stand out.",
+      "explanation_es": "El amarillo verdoso fluorescente se usa en avisos de peatones, bicicletas y escuelas para que resalten.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-024",
+      "en": {
+        "q": "A five-sided fluorescent yellow-green sign showing two children walking has a small plate beneath it with a black arrow pointing down at an angle. What does it tell you?",
+        "options": [
+          "The school crosswalk is right here",
+          "A school is one mile ahead",
+          "Children may not cross here",
+          "The school zone has ended"
+        ]
+      },
+      "es": {
+        "q": "Una señal de cinco lados, amarillo verdoso fluorescente, con dos niños caminando, tiene abajo una pequeña placa con una flecha negra que apunta hacia abajo en diagonal. ¿Qué te indica?",
+        "options": [
+          "El cruce peatonal escolar está justo aquí",
+          "Hay una escuela a una milla",
+          "Los niños no pueden cruzar aquí",
+          "Terminó la zona escolar"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The downward arrow plate marks the exact location of the school crossing. Be ready to stop for children.",
+      "explanation_es": "La placa con flecha hacia abajo marca el lugar exacto del cruce escolar. Prepárate para detenerte por los niños.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-025",
+      "en": {
+        "q": "After a school zone you pass a white rectangular sign reading END SCHOOL ZONE. What does it mean?",
+        "options": [
+          "You must keep driving 20 mph for another mile",
+          "Children are crossing ahead",
+          "The reduced school-zone limit ends, and the regular posted limit applies again",
+          "You may now use a hand-held phone in any situation"
+        ]
+      },
+      "es": {
+        "q": "Después de una zona escolar pasas una señal rectangular blanca que dice END SCHOOL ZONE. ¿Qué significa?",
+        "options": [
+          "Debes seguir a 20 mph otra milla",
+          "Hay niños cruzando más adelante",
+          "Termina el límite reducido de la zona escolar y vuelve a aplicar el límite normal",
+          "Ya puedes usar el teléfono en la mano en cualquier situación"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The school-zone limit applies between the school-zone signs. Other laws, like the texting ban, still apply.",
+      "explanation_es": "El límite de zona escolar aplica entre las señales de zona escolar. Las demás leyes, como la prohibición de textear, siguen aplicando.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-026",
+      "en": {
+        "q": "You see a white X-shaped sign (a crossbuck) reading RAILROAD CROSSING. How should you treat it?",
+        "options": [
+          "Like a speed limit sign",
+          "Like a YIELD sign: slow down, look and listen, and stop if a train is coming",
+          "Like a DO NOT ENTER sign",
+          "It applies only to trucks and buses"
+        ]
+      },
+      "es": {
+        "q": "Ves una señal blanca en forma de X (cruz de San Andrés) que dice RAILROAD CROSSING. ¿Cómo debes tratarla?",
+        "options": [
+          "Como una señal de límite de velocidad",
+          "Como una señal YIELD: baja la velocidad, mira y escucha, y detente si viene un tren",
+          "Como una señal DO NOT ENTER",
+          "Solo aplica a camiones y autobuses"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The crossbuck marks the crossing itself. Trains always have the right-of-way.",
+      "explanation_es": "La cruz marca el cruce mismo. Los trenes siempre tienen el derecho de paso.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §545.251"
+    },
+    {
+      "id": "AS-027",
+      "en": {
+        "q": "At a railroad crossing, the red lights begin flashing and the gate arm starts to come down. No train is in sight yet. What must you do?",
+        "options": [
+          "Speed up and cross before the gate closes",
+          "Drive around the gate if you can see no train",
+          "Cross if the car ahead of you crossed",
+          "Stop and stay stopped until the gates are fully up and the lights stop flashing"
+        ]
+      },
+      "es": {
+        "q": "En un cruce de ferrocarril, las luces rojas empiezan a destellar y la pluma comienza a bajar. Todavía no se ve ningún tren. ¿Qué debes hacer?",
+        "options": [
+          "Acelerar y cruzar antes de que se cierre la pluma",
+          "Rodear la pluma si no ves ningún tren",
+          "Cruzar si el auto de adelante cruzó",
+          "Detenerte y seguir detenido hasta que las plumas suban por completo y las luces dejen de destellar"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Texas law forbids driving around, under or through a lowered or lowering gate. Trains are closer and faster than they look.",
+      "explanation_es": "La ley de Texas prohíbe rodear, pasar por debajo o atravesar una pluma que baja o está abajo. Los trenes están más cerca y van más rápido de lo que parece.",
+      "source": "Tex. Transp. Code §545.251; Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-028",
+      "en": {
+        "q": "Leaving a construction area, you pass an orange rectangular sign reading END ROAD WORK. What does it mean?",
+        "options": [
+          "You are leaving the work zone; normal conditions resume",
+          "A new work zone begins",
+          "Workers are present; fines are doubled",
+          "A detour begins"
+        ]
+      },
+      "es": {
+        "q": "Al salir de una zona de obras, pasas una señal rectangular anaranjada que dice END ROAD WORK. ¿Qué significa?",
+        "options": [
+          "Sales de la zona de obras; vuelven las condiciones normales",
+          "Comienza una nueva zona de obras",
+          "Hay trabajadores; las multas se duplican",
+          "Comienza un desvío"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Orange signs are for work zones. END ROAD WORK marks the end of that zone.",
+      "explanation_es": "Las señales anaranjadas son para zonas de obras. END ROAD WORK marca el final de esa zona.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-029",
+      "en": {
+        "q": "A sign in a work zone reads TRAFFIC FINES DOUBLE WHEN WORKERS PRESENT. What does that mean?",
+        "options": [
+          "Fines double only at night",
+          "All fines double for the rest of the trip",
+          "Fines for traffic offenses in this zone can be doubled when workers are present",
+          "Only trucks pay double fines"
+        ]
+      },
+      "es": {
+        "q": "Una señal en una zona de obras dice TRAFFIC FINES DOUBLE WHEN WORKERS PRESENT. ¿Qué significa?",
+        "options": [
+          "Las multas se duplican solo de noche",
+          "Todas las multas se duplican por el resto del viaje",
+          "Las multas por infracciones de tránsito en esta zona pueden duplicarse cuando hay trabajadores",
+          "Solo los camiones pagan doble"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Texas law doubles the minimum and maximum fines for offenses in a posted construction zone when workers are present.",
+      "explanation_es": "La ley de Texas duplica las multas mínima y máxima por infracciones en una zona de obras señalizada cuando hay trabajadores.",
+      "source": "Tex. Transp. Code §542.404"
+    },
+    {
+      "id": "AS-030",
+      "en": {
+        "q": "In a work zone, a flagger holds up a paddle sign showing an orange diamond with the word SLOW. What should you do?",
+        "options": [
+          "Stop and wait for a second signal",
+          "Proceed slowly and carefully, ready to stop",
+          "Change lanes immediately",
+          "Speed up to clear the work zone"
+        ]
+      },
+      "es": {
+        "q": "En una zona de obras, un banderero sostiene una paleta con un diamante anaranjado y la palabra SLOW. ¿Qué debes hacer?",
+        "options": [
+          "Detenerte y esperar una segunda señal",
+          "Avanzar despacio y con cuidado, listo para detenerte",
+          "Cambiar de carril de inmediato",
+          "Acelerar para salir de la zona de obras"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The STOP/SLOW paddle controls traffic in work zones. Obey flaggers as you would a signal.",
+      "explanation_es": "La paleta STOP/SLOW controla el tráfico en zonas de obras. Obedece al banderero como a un semáforo.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-031",
+      "en": {
+        "q": "An orange rectangular sign reads DETOUR with an arrow. What does it tell you?",
+        "options": [
+          "The road ahead is a toll road",
+          "Trucks must exit here",
+          "A rest area is ahead",
+          "The usual route is closed; follow the detour signs around it"
+        ]
+      },
+      "es": {
+        "q": "Una señal rectangular anaranjada dice DETOUR con una flecha. ¿Qué te indica?",
+        "options": [
+          "El camino más adelante es de peaje",
+          "Los camiones deben salir aquí",
+          "Hay un área de descanso adelante",
+          "La ruta habitual está cerrada; sigue las señales de desvío"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Detour signs lead you around a closed road and back to your route.",
+      "explanation_es": "Las señales de desvío te llevan alrededor de un camino cerrado y de regreso a tu ruta.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-032",
+      "en": {
+        "q": "On a highway you see a blue rectangular sign with white symbols for gas, food and lodging. What kind of sign is it?",
+        "options": [
+          "A motorist services sign",
+          "A warning sign",
+          "A regulatory sign",
+          "A construction sign"
+        ]
+      },
+      "es": {
+        "q": "En una carretera ves una señal rectangular azul con símbolos blancos de gasolina, comida y hospedaje. ¿Qué tipo de señal es?",
+        "options": [
+          "Una señal de servicios para automovilistas",
+          "Una señal preventiva",
+          "Una señal reglamentaria",
+          "Una señal de obras"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Blue signs point to services such as gas, food, lodging, hospitals and rest areas.",
+      "explanation_es": "Las señales azules indican servicios como gasolina, comida, hospedaje, hospitales y áreas de descanso.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-033",
+      "en": {
+        "q": "A red, white and blue shield shows the number 35. What does the odd number usually tell you about this Interstate?",
+        "options": [
+          "It is a toll road",
+          "It loops around a city",
+          "It runs mostly north and south",
+          "It runs mostly east and west"
+        ]
+      },
+      "es": {
+        "q": "Un escudo rojo, blanco y azul muestra el número 35. ¿Qué indica normalmente el número impar sobre esta Interestatal?",
+        "options": [
+          "Es una carretera de peaje",
+          "Rodea una ciudad",
+          "Corre principalmente de norte a sur",
+          "Corre principalmente de este a oeste"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Odd-numbered Interstates such as I-35 and I-45 run north-south; even numbers such as I-10 and I-20 run east-west.",
+      "explanation_es": "Las Interestatales impares como I-35 e I-45 van de norte a sur; las pares como I-10 e I-20 van de este a oeste.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-034",
+      "en": {
+        "q": "In San Antonio you see an Interstate shield numbered 410. What does a three-digit number starting with an even digit usually mean?",
+        "options": [
+          "A spur that ends inside the city",
+          "A loop that goes around the city",
+          "A toll road",
+          "A truck-only route"
+        ]
+      },
+      "es": {
+        "q": "En San Antonio ves un escudo de Interestatal con el número 410. ¿Qué significa normalmente un número de tres dígitos que empieza con dígito par?",
+        "options": [
+          "Un ramal que termina dentro de la ciudad",
+          "Un circuito que rodea la ciudad",
+          "Una carretera de peaje",
+          "Una ruta solo para camiones"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Even first digits usually mark loops around a city, such as I-410, I-610 and I-635. Odd first digits usually mark spurs into a city.",
+      "explanation_es": "Un primer dígito par suele marcar un circuito alrededor de una ciudad, como I-410, I-610 e I-635. Un primer dígito impar suele marcar un ramal hacia la ciudad.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-035",
+      "en": {
+        "q": "On a multi-lane highway, a white rectangular sign reads LEFT LANE FOR PASSING ONLY. What does it require?",
+        "options": [
+          "Only trucks may use the left lane",
+          "You may drive in the left lane at any speed",
+          "You must stay in the left lane at night",
+          "Use the left lane only to pass, then move back right"
+        ]
+      },
+      "es": {
+        "q": "En una carretera de varios carriles, una señal rectangular blanca dice LEFT LANE FOR PASSING ONLY. ¿Qué exige?",
+        "options": [
+          "Solo los camiones pueden usar el carril izquierdo",
+          "Puedes manejar en el carril izquierdo a cualquier velocidad",
+          "Debes quedarte en el carril izquierdo de noche",
+          "Usa el carril izquierdo solo para rebasar y luego vuelve a la derecha"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Where this regulatory sign is posted, staying in the left lane when not passing is a violation.",
+      "explanation_es": "Donde está esta señal reglamentaria, quedarte en el carril izquierdo sin rebasar es una infracción.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.011"
+    },
+    {
+      "id": "AS-036",
+      "en": {
+        "q": "A white rectangular sign reads SLOWER TRAFFIC KEEP RIGHT. You are driving slower than most traffic. What should you do?",
+        "options": [
+          "Use the right lane and leave the left lanes for faster traffic and passing",
+          "Stay in the left lane so others drive slower",
+          "Drive on the shoulder",
+          "Speed up to the fastest driver"
+        ]
+      },
+      "es": {
+        "q": "Una señal rectangular blanca dice SLOWER TRAFFIC KEEP RIGHT. Vas más despacio que la mayoría. ¿Qué debes hacer?",
+        "options": [
+          "Usar el carril derecho y dejar los izquierdos para el tráfico más rápido y para rebasar",
+          "Quedarte en el carril izquierdo para que otros vayan más despacio",
+          "Manejar por el acotamiento",
+          "Acelerar hasta la velocidad del más rápido"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Keeping right when slower reduces risky passing and lane weaving.",
+      "explanation_es": "Mantenerte a la derecha cuando vas más lento reduce los rebases peligrosos y los zigzagueos.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-037",
+      "en": {
+        "q": "Below a SPEED LIMIT 70 sign is a white rectangular sign reading MINIMUM SPEED 40. What does it mean?",
+        "options": [
+          "You may drive at 40 only at night",
+          "Trucks must drive at exactly 40",
+          "In normal conditions you may not drive slower than 40 mph",
+          "The speed limit drops to 40 ahead"
+        ]
+      },
+      "es": {
+        "q": "Debajo de una señal SPEED LIMIT 70 hay una señal rectangular blanca que dice MINIMUM SPEED 40. ¿Qué significa?",
+        "options": [
+          "Puedes ir a 40 solo de noche",
+          "Los camiones deben ir exactamente a 40",
+          "En condiciones normales no puedes ir a menos de 40 mph",
+          "El límite de velocidad baja a 40 más adelante"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A posted minimum speed keeps traffic flowing. In bad weather you may go slower for safety.",
+      "explanation_es": "Una velocidad mínima señalizada mantiene el flujo del tráfico. Con mal tiempo puedes ir más despacio por seguridad.",
+      "source": "Tex. Transp. Code §545.363; Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-038",
+      "en": {
+        "q": "In front of a median, a white rectangular sign shows a black arrow curving down and to the right of an island shape. What does it tell you?",
+        "options": [
+          "Turn right at the next street",
+          "Keep to the right of the median or obstruction",
+          "The road ends ahead",
+          "U-turns are allowed"
+        ]
+      },
+      "es": {
+        "q": "Frente a un camellón, una señal rectangular blanca muestra una flecha negra que baja y pasa por la derecha de una isla. ¿Qué te indica?",
+        "options": [
+          "Da vuelta a la derecha en la siguiente calle",
+          "Mantente a la derecha del camellón u obstáculo",
+          "El camino termina más adelante",
+          "Se permiten vueltas en U"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The KEEP RIGHT sign tells you which side of a median or island to pass on.",
+      "explanation_es": "La señal KEEP RIGHT indica por qué lado del camellón o isla debes pasar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-039",
+      "en": {
+        "q": "A white square sign shows a black arrow turning left inside a red circle with a red diagonal slash. What does it mean?",
+        "options": [
+          "Left lane closed",
+          "Left turns allowed only on green",
+          "Left turns only",
+          "No left turn"
+        ]
+      },
+      "es": {
+        "q": "Una señal blanca cuadrada muestra una flecha negra que da vuelta a la izquierda dentro de un círculo rojo con una diagonal roja. ¿Qué significa?",
+        "options": [
+          "Carril izquierdo cerrado",
+          "Vuelta a la izquierda solo con luz verde",
+          "Solo vuelta a la izquierda",
+          "Prohibida la vuelta a la izquierda"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A red circle with a slash always means the action shown is not allowed.",
+      "explanation_es": "Un círculo rojo con diagonal siempre significa que la acción mostrada está prohibida.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-040",
+      "en": {
+        "q": "Above the lanes at an intersection, white signs show an arrow for each lane, and the left one reads ONLY under a left-turn arrow. You are in that lane. What must you do?",
+        "options": [
+          "Turn left",
+          "Go straight or turn left",
+          "Turn right",
+          "Change lanes in the intersection if you want to go straight"
+        ]
+      },
+      "es": {
+        "q": "Sobre los carriles de una intersección, señales blancas muestran una flecha para cada carril, y la de la izquierda dice ONLY debajo de una flecha de vuelta a la izquierda. Vas en ese carril. ¿Qué debes hacer?",
+        "options": [
+          "Dar vuelta a la izquierda",
+          "Seguir derecho o dar vuelta a la izquierda",
+          "Dar vuelta a la derecha",
+          "Cambiar de carril dentro de la intersección si quieres seguir derecho"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Lane-use control signs are regulatory. A lane marked ONLY must be used for that movement.",
+      "explanation_es": "Las señales de uso de carril son reglamentarias. Un carril marcado ONLY debe usarse para ese movimiento.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-041",
+      "en": {
+        "q": "Near the Texas coast, you see a blue circular sign with a white arrow and the words EVACUATION ROUTE. What is it for?",
+        "options": [
+          "It marks a scenic drive",
+          "It marks a toll-free route",
+          "It marks the route to use when officials order people to leave, such as before a hurricane",
+          "It marks the way to the nearest hospital"
+        ]
+      },
+      "es": {
+        "q": "Cerca de la costa de Texas ves una señal circular azul con una flecha blanca y las palabras EVACUATION ROUTE. ¿Para qué sirve?",
+        "options": [
+          "Marca un camino panorámico",
+          "Marca una ruta sin peaje",
+          "Marca la ruta a usar cuando las autoridades ordenan salir, como antes de un huracán",
+          "Marca el camino al hospital más cercano"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Know your local evacuation route before storm season.",
+      "explanation_es": "Conoce tu ruta de evacuación local antes de la temporada de tormentas.",
+      "source": "Texas MUTCD (TxDOT)"
+    },
+    {
+      "id": "AS-042",
+      "en": {
+        "q": "Beside a dip where a creek crosses a rural road, a tall white post is marked with numbers in feet. What is it, and what does it tell you?",
+        "options": [
+          "A mile marker; how far to the next town",
+          "A depth gauge; if water is over the road, turn around rather than drive through",
+          "A speed marker; how fast to cross",
+          "A survey stake; you may ignore it"
+        ]
+      },
+      "es": {
+        "q": "Junto a una hondonada donde un arroyo cruza un camino rural, hay un poste blanco alto marcado con números en pies. ¿Qué es y qué te indica?",
+        "options": [
+          "Un marcador de millas; cuánto falta al siguiente pueblo",
+          "Un medidor de profundidad; si hay agua sobre el camino, da la vuelta en lugar de cruzar",
+          "Un marcador de velocidad; qué tan rápido cruzar",
+          "Una estaca de topografía; puedes ignorarla"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Low-water crossings flood fast in Texas. Moving water a foot deep can float a car. Turn Around, Don't Drown.",
+      "explanation_es": "Los cruces bajos se inundan rápido en Texas. Un pie de agua en movimiento puede arrastrar un auto. Turn Around, Don't Drown.",
+      "source": "TxDOT Turn Around Don't Drown; Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-043",
+      "en": {
+        "q": "What does a steady yellow traffic light mean?",
+        "options": [
+          "Speed up to beat the red light",
+          "Stop only if a police officer is present",
+          "The light will stay yellow for at least 10 seconds",
+          "The light is about to turn red; stop if you can do so safely"
+        ]
+      },
+      "es": {
+        "q": "¿Qué significa una luz amarilla fija en un semáforo?",
+        "options": [
+          "Acelera para ganarle a la luz roja",
+          "Detente solo si hay un policía",
+          "La luz seguirá amarilla al menos 10 segundos",
+          "La luz está por cambiar a roja; detente si puedes hacerlo con seguridad"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A steady yellow warns that red is next. Stop if you can; if you are too close to stop safely, go through with care.",
+      "explanation_es": "La amarilla fija avisa que sigue la roja. Detente si puedes; si estás demasiado cerca para frenar con seguridad, cruza con cuidado.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.007"
+    },
+    {
+      "id": "AS-044",
+      "en": {
+        "q": "A traffic light is flashing red. What must you do?",
+        "options": [
+          "Treat it like a STOP sign: stop completely, then go when it is safe",
+          "Slow down and go through with care",
+          "Wait until it turns green",
+          "Turn right only"
+        ]
+      },
+      "es": {
+        "q": "Un semáforo destella en rojo. ¿Qué debes hacer?",
+        "options": [
+          "Tratarlo como una señal de STOP: detenerte por completo y avanzar cuando sea seguro",
+          "Bajar la velocidad y pasar con cuidado",
+          "Esperar a que cambie a verde",
+          "Solo dar vuelta a la derecha"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "A flashing red light has the same meaning as a STOP sign.",
+      "explanation_es": "Una luz roja intermitente significa lo mismo que una señal de STOP.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.008"
+    },
+    {
+      "id": "AS-045",
+      "en": {
+        "q": "A traffic light is flashing yellow (a round light, not an arrow). What should you do?",
+        "options": [
+          "Stop and wait for green",
+          "Come to a full stop, then go",
+          "Slow down and go through with caution",
+          "Treat it as a red light"
+        ]
+      },
+      "es": {
+        "q": "Un semáforo destella en amarillo (luz redonda, no flecha). ¿Qué debes hacer?",
+        "options": [
+          "Detenerte y esperar la verde",
+          "Hacer alto total y luego avanzar",
+          "Bajar la velocidad y pasar con precaución",
+          "Tratarlo como luz roja"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Flashing yellow means proceed with caution. You do not have to stop, but watch for cross traffic and pedestrians.",
+      "explanation_es": "La amarilla intermitente significa avanzar con precaución. No tienes que detenerte, pero cuida el tráfico cruzado y a los peatones.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.008"
+    },
+    {
+      "id": "AS-046",
+      "en": {
+        "q": "A storm has knocked out power and the traffic lights at a busy intersection are completely dark. What must you do?",
+        "options": [
+          "Go through if you are on the larger road",
+          "Stop as if facing a STOP sign, then go when it is safe and your turn",
+          "Slow down but do not stop",
+          "Honk and go through"
+        ]
+      },
+      "es": {
+        "q": "Una tormenta cortó la luz y los semáforos de una intersección transitada están totalmente apagados. ¿Qué debes hacer?",
+        "options": [
+          "Pasar si vas por el camino más grande",
+          "Detenerte como ante una señal de STOP y avanzar cuando sea seguro y te toque",
+          "Bajar la velocidad pero no detenerte",
+          "Tocar el claxon y pasar"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas law treats an intersection with a dark or inoperative signal like an all-way stop.",
+      "explanation_es": "La ley de Texas trata una intersección con semáforo apagado o descompuesto como un alto en todos los sentidos.",
+      "source": "Tex. Transp. Code §544.0075"
+    },
+    {
+      "id": "AS-047",
+      "en": {
+        "q": "You are first in line at a steady green light (a round light, no arrow) and want to turn left. What is the rule?",
+        "options": [
+          "You have the right-of-way over oncoming traffic",
+          "You must wait for a green arrow",
+          "Left turns are never allowed on a round green",
+          "You may turn, but you must yield to oncoming traffic and to pedestrians"
+        ]
+      },
+      "es": {
+        "q": "Eres el primero en una luz verde fija (redonda, sin flecha) y quieres dar vuelta a la izquierda. ¿Cuál es la regla?",
+        "options": [
+          "Tienes el derecho de paso sobre el tráfico de frente",
+          "Debes esperar una flecha verde",
+          "Nunca se permite la vuelta a la izquierda con verde redonda",
+          "Puedes dar vuelta, pero debes ceder el paso al tráfico de frente y a los peatones"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A round green allows a left turn only after you yield. A green arrow means the turn is protected.",
+      "explanation_es": "La verde redonda permite la vuelta a la izquierda solo después de ceder el paso. Una flecha verde significa vuelta protegida.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-048",
+      "en": {
+        "q": "A pedestrian signal shows a flashing upraised hand with a countdown. What does it mean for people on foot?",
+        "options": [
+          "Do not start crossing; anyone already in the street should finish crossing",
+          "Start crossing quickly",
+          "Cars must stop until the countdown ends",
+          "Only people with strollers may cross"
+        ]
+      },
+      "es": {
+        "q": "Una señal peatonal muestra una mano levantada intermitente con cuenta regresiva. ¿Qué significa para quien va a pie?",
+        "options": [
+          "No empieces a cruzar; quien ya está en la calle debe terminar de cruzar",
+          "Empieza a cruzar rápido",
+          "Los autos deben detenerse hasta que termine la cuenta",
+          "Solo pueden cruzar personas con carriolas"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "As a driver, expect pedestrians to still be finishing their crossing.",
+      "explanation_es": "Como conductor, espera que todavía haya peatones terminando de cruzar.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-049",
+      "en": {
+        "q": "An overhead lane-control signal shows a steady red X above your lane. What does it mean?",
+        "options": [
+          "Slow down in this lane",
+          "The lane is for buses",
+          "Do not drive in this lane",
+          "This lane is for turning left"
+        ]
+      },
+      "es": {
+        "q": "Un semáforo de control de carril elevado muestra una X roja fija sobre tu carril. ¿Qué significa?",
+        "options": [
+          "Baja la velocidad en este carril",
+          "El carril es para autobuses",
+          "No manejes en este carril",
+          "Este carril es para dar vuelta a la izquierda"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A red X closes the lane. Move to a lane with a green arrow.",
+      "explanation_es": "Una X roja cierra el carril. Cámbiate a un carril con flecha verde.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-050",
+      "en": {
+        "q": "What is the difference between yellow and white lane lines?",
+        "options": [
+          "Yellow lines are for trucks; white lines are for cars",
+          "Yellow lines separate traffic going in opposite directions; white lines separate lanes going the same direction",
+          "Yellow lines are temporary; white lines are permanent",
+          "There is no difference"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es la diferencia entre las líneas amarillas y las blancas?",
+        "options": [
+          "Las amarillas son para camiones; las blancas para autos",
+          "Las amarillas separan el tráfico en sentidos opuestos; las blancas separan carriles del mismo sentido",
+          "Las amarillas son temporales; las blancas, permanentes",
+          "No hay diferencia"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Yellow means opposite directions are on the other side. White means the same direction.",
+      "explanation_es": "Amarillo significa que del otro lado va el sentido contrario. Blanco significa el mismo sentido.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-051",
+      "en": {
+        "q": "On a two-lane road, the center has two yellow lines: a solid line on your side and a broken line on the other side. What does that mean for you?",
+        "options": [
+          "You may pass when it is clear",
+          "Only the other side may not pass",
+          "Both sides may pass",
+          "You may not pass; drivers on the broken-line side may pass when safe"
+        ]
+      },
+      "es": {
+        "q": "En un camino de dos carriles, el centro tiene dos líneas amarillas: una continua de tu lado y una discontinua del otro. ¿Qué significa para ti?",
+        "options": [
+          "Puedes rebasar cuando esté libre",
+          "Solo el otro lado no puede rebasar",
+          "Ambos lados pueden rebasar",
+          "No puedes rebasar; quienes tienen la línea discontinua pueden rebasar cuando sea seguro"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The line closest to you is the one that applies to you.",
+      "explanation_es": "La línea más cercana a ti es la que te aplica.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-052",
+      "en": {
+        "q": "A two-lane road has double solid yellow center lines. When may you cross them?",
+        "options": [
+          "Only to turn left into or out of a driveway, alley or side road when it is safe",
+          "To pass a slow vehicle on a straight road",
+          "Whenever there is no oncoming traffic",
+          "Never, for any reason"
+        ]
+      },
+      "es": {
+        "q": "Un camino de dos carriles tiene doble línea amarilla continua al centro. ¿Cuándo puedes cruzarla?",
+        "options": [
+          "Solo para dar vuelta a la izquierda para entrar o salir de una cochera, callejón o calle lateral cuando sea seguro",
+          "Para rebasar a un vehículo lento en un tramo recto",
+          "Siempre que no venga tráfico de frente",
+          "Nunca, por ninguna razón"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Double solid yellow lines mean no passing in either direction. You may cross them only to turn left when safe.",
+      "explanation_es": "La doble línea amarilla continua prohíbe rebasar en ambos sentidos. Solo puedes cruzarla para dar vuelta a la izquierda con seguridad.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-053",
+      "en": {
+        "q": "A center lane is marked on each side by a solid yellow line on the outside and a broken yellow line on the inside, with white arrows pointing in opposite directions. How may you use it?",
+        "options": [
+          "As a passing lane",
+          "As a travel lane during rush hour",
+          "Only to begin or finish a left turn",
+          "As a place to wait to merge into traffic from the right"
+        ]
+      },
+      "es": {
+        "q": "Un carril central está marcado en cada lado por una línea amarilla continua por fuera y una discontinua por dentro, con flechas blancas que apuntan en sentidos opuestos. ¿Cómo puedes usarlo?",
+        "options": [
+          "Como carril para rebasar",
+          "Como carril de circulación en horas pico",
+          "Solo para empezar o terminar una vuelta a la izquierda",
+          "Como lugar para esperar e incorporarte al tráfico desde la derecha"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "This is a two-way left-turn lane shared by both directions. Never use it to pass or to travel.",
+      "explanation_es": "Es un carril de vuelta a la izquierda en ambos sentidos. Nunca lo uses para rebasar ni para circular.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-054",
+      "en": {
+        "q": "A row of white triangles is painted across your lane, with the points facing toward you. What does it mean?",
+        "options": [
+          "A speed bump",
+          "A yield line: this is where you stop if you must yield",
+          "A crosswalk for bicycles",
+          "The end of a school zone"
+        ]
+      },
+      "es": {
+        "q": "Hay una fila de triángulos blancos pintados a lo ancho de tu carril, con las puntas hacia ti. ¿Qué significa?",
+        "options": [
+          "Un tope",
+          "Una línea de ceda el paso: aquí te detienes si debes ceder el paso",
+          "Un cruce para bicicletas",
+          "El final de una zona escolar"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Yield lines (sometimes called shark's teeth) show where to stop when you must yield, often at roundabouts and mid-block crosswalks.",
+      "explanation_es": "Las líneas de ceda el paso (llamadas dientes de tiburón) marcan dónde detenerte si debes ceder el paso, a menudo en glorietas y cruces a mitad de cuadra.",
+      "source": "Texas MUTCD (TxDOT)"
+    },
+    {
+      "id": "AS-055",
+      "en": {
+        "q": "Where an exit ramp splits from the freeway, the area between them is filled with white diagonal stripes. What is the rule?",
+        "options": [
+          "You may use it to slow down",
+          "You may cross it if you are about to miss the exit",
+          "You may park there in an emergency only at night",
+          "Do not drive on it; it separates the ramp from the main lanes"
+        ]
+      },
+      "es": {
+        "q": "Donde una rampa de salida se separa de la autopista, el área entre ambas está llena de franjas blancas diagonales. ¿Cuál es la regla?",
+        "options": [
+          "Puedes usarla para frenar",
+          "Puedes cruzarla si estás por perder la salida",
+          "Puedes estacionarte ahí en emergencias solo de noche",
+          "No manejes sobre ella; separa la rampa de los carriles principales"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "If you miss your exit, go on to the next one. Cutting across the striped area causes crashes.",
+      "explanation_es": "Si pierdes tu salida, sigue a la siguiente. Cruzar el área rayada causa choques.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-056",
+      "en": {
+        "q": "A white diamond is painted in a freeway lane, and a sign above shows the same white diamond. What does it mean?",
+        "options": [
+          "It is a restricted lane, such as a high-occupancy vehicle (HOV) lane",
+          "It is a lane for exiting only",
+          "A railroad crossing is ahead",
+          "The lane is for trucks"
+        ]
+      },
+      "es": {
+        "q": "En un carril de la autopista hay un diamante blanco pintado, y una señal arriba muestra el mismo diamante blanco. ¿Qué significa?",
+        "options": [
+          "Es un carril restringido, como un carril para vehículos de alta ocupación (HOV)",
+          "Es un carril solo de salida",
+          "Hay un cruce de ferrocarril adelante",
+          "El carril es para camiones"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The diamond marks a lane reserved for certain vehicles, such as those with two or more people. Read the sign for the rules and hours.",
+      "explanation_es": "El diamante marca un carril reservado para ciertos vehículos, como los que llevan dos o más personas. Lee la señal para ver reglas y horarios.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings"
+    },
+    {
+      "id": "AS-057",
+      "en": {
+        "q": "At an intersection, a wide solid white line is painted across your lane. What is it?",
+        "options": [
+          "The edge of a parking zone",
+          "The start of a passing zone",
+          "A stop line: where you stop for a STOP sign or red light",
+          "A bike lane"
+        ]
+      },
+      "es": {
+        "q": "En una intersección hay una línea blanca continua y ancha pintada a lo ancho de tu carril. ¿Qué es?",
+        "options": [
+          "El borde de una zona de estacionamiento",
+          "El inicio de una zona para rebasar",
+          "Una línea de alto: donde te detienes ante un STOP o luz roja",
+          "Un carril para bicicletas"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Stop behind the stop line. If there is none, stop before the crosswalk or the edge of the intersection.",
+      "explanation_es": "Detente detrás de la línea de alto. Si no hay, detente antes del cruce peatonal o del borde de la intersección.",
+      "source": "Texas Driver Handbook (DL-7), Signs, Signals and Markings; Tex. Transp. Code §544.010"
+    }
+  ]
+}

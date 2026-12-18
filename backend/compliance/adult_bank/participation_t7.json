@@ -1,0 +1,346 @@
+{
+  "topic": 7,
+  "unit": "A7",
+  "title_en": "Cooperating with other roadway users",
+  "title_es": "Cooperar con los demás usuarios de la vía",
+  "questions": [
+    {
+      "id": "T7-001",
+      "chapter": "A7.1",
+      "en": {
+        "q": "Which information must you give the other driver after a crash?",
+        "options": [
+          "Your name, address, vehicle registration number, and insurance company",
+          "Only your phone number",
+          "Your Social Security number",
+          "Nothing if you were not at fault"
+        ]
+      },
+      "es": {
+        "q": "¿Qué información debes darle al otro conductor después de un choque?",
+        "options": [
+          "Tu nombre, dirección, número de registro del vehículo y compañía de seguros",
+          "Solo tu número de teléfono",
+          "Tu número de Seguro Social",
+          "Nada si no tuviste la culpa"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Chapter 550 requires you to exchange name, address, registration number, and insurance information, and to show your license if asked.",
+      "explanation_es": "El capítulo 550 exige intercambiar nombre, dirección, número de registro e información del seguro, y mostrar tu licencia si te la piden.",
+      "source": "Transp. Code §550.023; Goodlane A7.1"
+    },
+    {
+      "id": "T7-002",
+      "chapter": "A7.1",
+      "en": {
+        "q": "You damage a fence on private property and no one is around. What must you do?",
+        "options": [
+          "Leave, since it is not a vehicle",
+          "Take reasonable steps to notify the owner",
+          "Call your insurer only",
+          "Fix it yourself later without telling anyone"
+        ]
+      },
+      "es": {
+        "q": "Dañas una cerca en una propiedad privada y no hay nadie. ¿Qué debes hacer?",
+        "options": [
+          "Irte, porque no es un vehículo",
+          "Tomar medidas razonables para avisar al dueño",
+          "Solo llamar a tu aseguradora",
+          "Arreglarla tú después sin avisar a nadie"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Striking a fixture such as a fence or sign requires you to notify the owner.",
+      "explanation_es": "Golpear una instalación como una cerca o un letrero te obliga a avisar al dueño.",
+      "source": "Transp. Code §550.025; Goodlane A7.1"
+    },
+    {
+      "id": "T7-003",
+      "chapter": "A7.1",
+      "en": {
+        "q": "Why should you avoid saying \"It was my fault\" at a crash scene?",
+        "options": [
+          "It is illegal to discuss the crash",
+          "Police will arrest you",
+          "You may not know who was at fault, and the statement can be treated as an admission",
+          "It cancels your insurance"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué debes evitar decir «fue mi culpa» en la escena de un choque?",
+        "options": [
+          "Es ilegal hablar del choque",
+          "La policía te arrestará",
+          "Puede que no sepas quién tuvo la culpa, y la frase puede tomarse como una admisión",
+          "Cancela tu seguro"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Stick to facts. Fault is decided by the investigation and insurers.",
+      "explanation_es": "Limítate a los hechos. La culpa la deciden la investigación y las aseguradoras.",
+      "source": "Goodlane A7.1"
+    },
+    {
+      "id": "T7-004",
+      "chapter": "A7.1",
+      "en": {
+        "q": "Which law generally protects a bystander who gives emergency care in good faith at a crash scene?",
+        "options": [
+          "The Move Over law",
+          "The implied consent law",
+          "The open container law",
+          "The Good Samaritan law"
+        ]
+      },
+      "es": {
+        "q": "¿Qué ley generalmente protege a un testigo que da atención de emergencia de buena fe en la escena de un choque?",
+        "options": [
+          "La ley Move Over",
+          "La ley de consentimiento implícito",
+          "La ley de envases abiertos",
+          "La ley del Buen Samaritano"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Civil Practice and Remedies Code §74.151 protects good-faith emergency care unless it is willfully or wantonly negligent.",
+      "explanation_es": "El Código de Práctica y Recursos Civiles §74.151 protege la atención de emergencia de buena fe, salvo negligencia intencional o temeraria.",
+      "source": "CPRC §74.151; Goodlane A7.1"
+    },
+    {
+      "id": "T7-005",
+      "chapter": "A7.2",
+      "en": {
+        "q": "Which Texas law requires driver education courses to teach traffic-stop interactions?",
+        "options": [
+          "The Community Safety Education Act (SB 30, Education Code §1001.109)",
+          "The Lisa Torry Smith Act",
+          "SB 1366",
+          "The Safety Responsibility Act"
+        ]
+      },
+      "es": {
+        "q": "¿Qué ley de Texas exige que los cursos de educación vial enseñen las interacciones en paradas de tráfico?",
+        "options": [
+          "La Ley de Educación sobre Seguridad Comunitaria (SB 30, Código de Educación §1001.109)",
+          "La Ley Lisa Torry Smith",
+          "La SB 1366",
+          "La Ley de Responsabilidad de Seguridad"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The Community Safety Education Act (SB 30, 2017) added Education Code §1001.109.",
+      "explanation_es": "La Ley de Educación sobre Seguridad Comunitaria (SB 30, 2017) agregó el §1001.109 al Código de Educación.",
+      "source": "Educ. Code §1001.109; Goodlane A7.2"
+    },
+    {
+      "id": "T7-006",
+      "chapter": "A7.2",
+      "en": {
+        "q": "You are not sure the car with flashing lights behind you is a real police vehicle. What is a safe response?",
+        "options": [
+          "Speed up and lose it",
+          "Stop immediately on a dark shoulder",
+          "Turn on hazards, drive slowly to a well-lit public place, and call 911 to confirm",
+          "Ignore it"
+        ]
+      },
+      "es": {
+        "q": "No estás seguro de que el carro con luces detrás de ti sea una patrulla de verdad. ¿Qué es una respuesta segura?",
+        "options": [
+          "Acelerar y perderlo",
+          "Detenerte de inmediato en un acotamiento oscuro",
+          "Prender las intermitentes, manejar despacio a un lugar público bien iluminado y llamar al 911 para confirmar",
+          "Ignorarlo"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Signal that you see the vehicle, move slowly to a lit public place, and call 911 to confirm.",
+      "explanation_es": "Indica que viste el vehículo, avanza despacio a un lugar público iluminado y llama al 911 para confirmar.",
+      "source": "DPS Texas Driver Handbook; Goodlane A7.2"
+    },
+    {
+      "id": "T7-007",
+      "chapter": "A7.2",
+      "en": {
+        "q": "An officer asks to search your car and you do not want a search. What may you do?",
+        "options": [
+          "Physically block the officer",
+          "Drive away",
+          "Lock the doors and refuse to roll down the window",
+          "Say calmly that you do not consent, and never physically resist"
+        ]
+      },
+      "es": {
+        "q": "Un oficial pide revisar tu carro y no quieres que lo revise. ¿Qué puedes hacer?",
+        "options": [
+          "Bloquear físicamente al oficial",
+          "Irte manejando",
+          "Cerrar las puertas y negarte a bajar la ventanilla",
+          "Decir con calma que no das tu consentimiento, y nunca resistirte físicamente"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "You may decline consent. An officer with probable cause may still search; challenge it later in court.",
+      "explanation_es": "Puedes negar tu consentimiento. Un oficial con causa probable puede revisar de todos modos; impúgnalo después en la corte.",
+      "source": "Goodlane A7.2; CSEA curriculum"
+    },
+    {
+      "id": "T7-008",
+      "chapter": "A7.2",
+      "en": {
+        "q": "Which is an expected duty of an officer during a traffic stop?",
+        "options": [
+          "Explaining the reason for the stop and acting professionally",
+          "Searching every vehicle",
+          "Requiring passengers to show ID in all cases",
+          "Collecting the fine on the spot"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es un deber esperado de un oficial durante una parada de tráfico?",
+        "options": [
+          "Explicar el motivo de la parada y actuar con profesionalismo",
+          "Revisar todos los vehículos",
+          "Exigir identificación a los pasajeros en todos los casos",
+          "Cobrar la multa ahí mismo"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Officers are expected to identify themselves, explain the reason for the stop, and act professionally.",
+      "explanation_es": "Se espera que los oficiales se identifiquen, expliquen el motivo de la parada y actúen con profesionalismo.",
+      "source": "Goodlane A7.2; CSEA curriculum"
+    },
+    {
+      "id": "T7-009",
+      "chapter": "A7.2",
+      "en": {
+        "q": "Which TxDMV form adds a Communication Impediment notice to a vehicle registration without a specialty plate?",
+        "options": [
+          "DL-101",
+          "VTR-216",
+          "CR-3",
+          "DIC-24"
+        ]
+      },
+      "es": {
+        "q": "¿Qué formulario del TxDMV agrega el aviso Communication Impediment al registro de un vehículo sin placa especial?",
+        "options": [
+          "DL-101",
+          "VTR-216",
+          "CR-3",
+          "DIC-24"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "VTR-216 adds the notice to the registration record; DL-101 is the DPS physician form for the license indicator.",
+      "explanation_es": "El VTR-216 agrega el aviso al registro del vehículo; el DL-101 es el formulario médico del DPS para el indicador en la licencia.",
+      "source": "TxDMV VTR-216; Goodlane A7.2"
+    },
+    {
+      "id": "T7-010",
+      "chapter": "A7.2",
+      "en": {
+        "q": "Which condition is listed as eligible for the Texas Driving with Disabilities Program?",
+        "options": [
+          "Seasonal allergies",
+          "Nearsightedness",
+          "Autism",
+          "A broken arm"
+        ]
+      },
+      "es": {
+        "q": "¿Qué condición aparece como elegible para el Programa de Conducir con Discapacidades de Texas?",
+        "options": [
+          "Alergias de temporada",
+          "Miopía",
+          "Autismo",
+          "Un brazo roto"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Eligible conditions include autism, brain injury, cerebral palsy, Down syndrome, PTSD, Parkinson's disease, speech disorders, and being deaf or hard of hearing.",
+      "explanation_es": "Las condiciones elegibles incluyen autismo, lesión cerebral, parálisis cerebral, síndrome de Down, TEPT, Parkinson, trastornos del habla y ser sordo o tener problemas de audición.",
+      "source": "Educ. Code §1001.10161; Goodlane A7.2"
+    },
+    {
+      "id": "T7-011",
+      "chapter": "A7.3",
+      "en": {
+        "q": "When is it safe to move back in front of a large truck after passing it?",
+        "options": [
+          "When you can see the whole front of the truck in your rearview mirror",
+          "As soon as your rear bumper clears its cab",
+          "After you count one second",
+          "When the truck driver flashes the headlights, no matter what"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo es seguro regresar frente a un camión grande después de rebasarlo?",
+        "options": [
+          "Cuando ves todo el frente del camión en tu espejo retrovisor",
+          "En cuanto tu defensa trasera pasa la cabina",
+          "Después de contar un segundo",
+          "Cuando el trailero hace cambio de luces, pase lo que pase"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Cutting in too soon leaves the truck no room to stop. Wait until the whole front of the truck shows in your rearview mirror.",
+      "explanation_es": "Meterte demasiado pronto deja al camión sin espacio para detenerse. Espera a ver todo el frente del camión en tu espejo retrovisor.",
+      "source": "DPS Texas Driver Handbook; Goodlane A7.3"
+    },
+    {
+      "id": "T7-012",
+      "chapter": "A7.3",
+      "en": {
+        "q": "Why do oversize and overweight loads need extra room?",
+        "options": [
+          "They always travel at night",
+          "They may be wider than a lane, swing wide on turns, and need longer to stop",
+          "They never use escort vehicles",
+          "They are exempt from traffic laws"
+        ]
+      },
+      "es": {
+        "q": "¿Por qué las cargas de gran tamaño y sobrepeso necesitan más espacio?",
+        "options": [
+          "Siempre circulan de noche",
+          "Pueden ser más anchas que un carril, abren mucho las vueltas y tardan más en detenerse",
+          "Nunca usan vehículos de escolta",
+          "Están exentas de las leyes de tránsito"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Oversize and overweight vehicles move under TxDMV permits and handle very differently from cars.",
+      "explanation_es": "Los vehículos de gran tamaño y sobrepeso circulan con permisos del TxDMV y se manejan de forma muy distinta a los carros.",
+      "source": "TxDMV permits; Goodlane A7.3"
+    },
+    {
+      "id": "T7-013",
+      "chapter": "A7.3",
+      "en": {
+        "q": "What following distance is recommended behind a motorcycle?",
+        "options": [
+          "One second",
+          "Two car lengths",
+          "At least four seconds",
+          "Whatever matches the car ahead of it"
+        ]
+      },
+      "es": {
+        "q": "¿Qué distancia de seguimiento se recomienda detrás de una motocicleta?",
+        "options": [
+          "Un segundo",
+          "Dos largos de carro",
+          "Por lo menos cuatro segundos",
+          "La misma que el carro de adelante"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Motorcycles can slow quickly without brake lights, so keep at least four seconds, more at night or in rain.",
+      "explanation_es": "Las motocicletas pueden bajar la velocidad rápidamente sin luces de freno, así que deja por lo menos cuatro segundos, más de noche o con lluvia.",
+      "source": "Goodlane A7.3; DPS Texas Driver Handbook"
+    }
+  ]
+}

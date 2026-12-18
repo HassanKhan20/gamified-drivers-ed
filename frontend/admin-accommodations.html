@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Accommodations · Goodlane Admin" data-es="Adaptaciones · Administración de Goodlane">Accommodations · Goodlane Admin</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<link rel="stylesheet" href="styles/family.css?v=20261216" />
+<style>
+  .search { display: flex; gap: 10px; align-items: flex-end; flex-wrap: wrap; }
+  .search .fam-field { flex: 1 1 260px; }
+  .pick { background: none; border: 0; padding: 0; color: var(--signal); font: inherit; font-weight: 700; cursor: pointer; text-decoration: underline; }
+  .fam-field textarea { min-height: 84px; resize: vertical; }
+  .now { font-size: 34px; font-weight: 800; letter-spacing: -.02em; color: var(--ink-50); line-height: 1; margin: 6px 0 14px; }
+  .now small { font-size: 14px; color: var(--ink-500); font-weight: 600; letter-spacing: 0; }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="admin-student.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Admin">
+      <a href="admin-student.html" data-en="Student files" data-es="Expedientes">Student files</a>
+      <a href="admin-certificates.html" data-en="Certificates" data-es="Certificados">Certificates</a>
+      <a href="admin-lockouts.html" data-en="Lockouts" data-es="Bloqueos">Lockouts</a>
+      <a href="admin-identity-corrections.html" data-en="Identity corrections" data-es="Correcciones de identidad">Identity corrections</a>
+      <a href="admin-accommodations.html" aria-current="page" data-en="Accommodations" data-es="Adaptaciones">Accommodations</a>
+    </nav>
+  </div>
+</header>
+
+<main class="fam-wrap">
+  <p class="fam-eyebrow" data-en="Admin · Accessibility" data-es="Administración · Accesibilidad">Admin · Accessibility</p>
+  <h1 class="fam-h1" data-en="Time accommodations" data-es="Adaptaciones de tiempo">Time accommodations</h1>
+  <p class="fam-lead" data-en="Give a student more time where timing is graded: the time limit of graded tests and the identity-question answer window are multiplied by this value (1.0 to 2.0). It never changes seat-time minimums, the daily cap or breaks. Every change is kept with its reason, your account and the time, and is written to the audit log."
+     data-es="Da más tiempo a un estudiante donde el tiempo cuenta: el límite de tiempo de las pruebas calificadas y el plazo para responder las preguntas de identidad se multiplican por este valor (1.0 a 2.0). Nunca cambia los mínimos de tiempo de clase, el límite diario ni los descansos. Cada cambio se guarda con su motivo, tu cuenta y la hora, y queda en el registro de auditoría."></p>
+
+  <section class="fam-card">
+    <h2 data-en="1 · Find the student" data-es="1 · Busca al estudiante">1 · Find the student</h2>
+    <form class="search" id="searchForm">
+      <div class="fam-field"><label for="q" data-en="Email, name or ID" data-es="Correo, nombre o ID">Email, name or ID</label><input id="q" maxlength="80" /></div>
+      <button class="btn btn-primary" type="submit" data-en="Search" data-es="Buscar">Search</button>
+    </form>
+    <div class="fam-table-wrap"><table class="fam-table" id="results"></table></div>
+    <p class="fam-err" id="searchErr" role="alert"></p>
+  </section>
+
+  <section class="fam-card" id="accCard" hidden>
+    <h2 id="accTitle"></h2>
+    <p class="fam-label" data-en="Current time multiplier" data-es="Multiplicador de tiempo actual">Current time multiplier</p>
+    <div class="now" id="now"></div>
+    <form id="setForm" novalidate>
+      <div class="fam-grid">
+        <div class="fam-field"><label for="mult" data-en="New multiplier (1.0–2.0)" data-es="Nuevo multiplicador (1.0–2.0)">New multiplier</label>
+          <input id="mult" type="number" min="1" max="2" step="0.05" required inputmode="decimal" /></div>
+        <div class="fam-field full"><label for="reason" data-en="Reason (at least 10 characters)" data-es="Motivo (al menos 10 caracteres)">Reason</label>
+          <textarea id="reason" maxlength="500" required data-en-placeholder="e.g. Documented reading accommodation (504 plan) provided by the student on 12/17/2026" data-es-placeholder="p. ej., adaptación de lectura documentada (plan 504) entregada por el estudiante el 17/12/2026"></textarea></div>
+      </div>
+      <div class="fam-actions"><button class="btn btn-primary" type="submit" id="saveBtn" data-en="Save the accommodation" data-es="Guardar la adaptación">Save the accommodation</button></div>
+      <p class="fam-err" id="setErr" role="alert"></p>
+      <p class="fam-ok" id="setOk" role="status"></p>
+    </form>
+    <h3 data-en="History" data-es="Historial">History</h3>
+    <div class="fam-table-wrap"><table class="fam-table" id="hist"></table></div>
+  </section>
+</main>
+
+<script src="scripts/family.js?v=20261216"></script>
+<script>
+(function () {
+  var G = window.GLF, T = G.T, esc = G.esc;
+  function $(id) { return document.getElementById(id); }
+  var userId = null;
+
+  function adminErr(e) {
+    if (e && (e.status === 401 || e.status === 403)) return T('Admin access required.', 'Se requiere acceso de administrador.');
+    if (e && e.code === 'reason_required') return T('Write a reason of at least 10 characters.', 'Escribe un motivo de al menos 10 caracteres.');
+    if (e && e.code === 'user_not_found') return T('Student not found.', 'No se encontró al estudiante.');
+    if (e && e.status === 422) return T('Use a multiplier from 1.0 to 2.0 and a reason of 10 to 500 characters.', 'Usa un multiplicador de 1.0 a 2.0 y un motivo de 10 a 500 caracteres.');
+    return G.errMsg(e);
+  }
+  function when(iso) { return iso ? String(iso).replace('T', ' ').slice(0, 19) : ''; }
+  function x(v) { return '×' + Number(v).toFixed(2); }
+
+  async function search(ev) {
+    if (ev) ev.preventDefault();
+    $('searchErr').textContent = '';
+    try {
+      var rows = await G.api('GET', '/api/admin/students?q=' + encodeURIComponent($('q').value));
+      $('results').innerHTML = '<thead><tr><th>ID</th><th>' + esc(T('Email', 'Correo')) + '</th><th>' + esc(T('Name', 'Nombre')) + '</th></tr></thead><tbody>' +
+        (rows.length ? rows.map(function (r) {
+          return '<tr><td><button class="pick" type="button" data-id="' + esc(r.id) + '">' + esc(r.id) + '</button></td><td>' + esc(r.email) +
+                 '</td><td>' + esc([r.student_legal_first, r.student_legal_last].filter(Boolean).join(' ') || r.name || '') + '</td></tr>';
+        }).join('') : '<tr><td colspan="3">' + esc(T('No matches.', 'Sin resultados.')) + '</td></tr>') + '</tbody>';
+      $('results').querySelectorAll('.pick').forEach(function (b) { b.addEventListener('click', function () { open(b.dataset.id); }); });
+    } catch (e) { $('searchErr').textContent = adminErr(e); }
+  }
+
+  function render(d) {
+    $('now').innerHTML = esc(x(d.time_multiplier)) + (Number(d.time_multiplier) === 1 ? ' <small>' + esc(T('(no accommodation)', '(sin adaptación)')) + '</small>' : '');
+    $('mult').value = Number(d.time_multiplier).toFixed(2);
+    var h = (d.history || []).slice().reverse();
+    $('hist').innerHTML = '<thead><tr><th>' + esc(T('Set at (UTC)', 'Fecha (UTC)')) + '</th><th>' + esc(T('Multiplier', 'Multiplicador')) + '</th><th>' +
+      esc(T('Reason', 'Motivo')) + '</th><th>' + esc(T('Admin ID', 'ID de admin')) + '</th></tr></thead><tbody>' +
+      (h.length ? h.map(function (r) {
+        return '<tr><td>' + esc(when(r.set_at)) + '</td><td>' + esc(x(r.time_multiplier)) + '</td><td>' + esc(r.reason) + '</td><td>' + esc(r.set_by) + '</td></tr>';
+      }).join('') : '<tr><td colspan="4">' + esc(T('No changes recorded.', 'No hay cambios registrados.')) + '</td></tr>') + '</tbody>';
+  }
+
+  async function open(id) {
+    $('searchErr').textContent = ''; $('setErr').textContent = ''; $('setOk').textContent = '';
+    try {
+      var d = await G.api('GET', '/api/admin/accommodations/' + encodeURIComponent(id));
+      userId = id;
+      $('accTitle').textContent = T('2 · Student #', '2 · Estudiante n.º ') + id;
+      $('reason').value = '';
+      render(d);
+      $('accCard').hidden = false;
+      $('accCard').scrollIntoView({ block: 'start' });
+      $('mult').focus();
+    } catch (e) { $('searchErr').textContent = adminErr(e); }
+  }
+
+  $('setForm').addEventListener('submit', async function (ev) {
+    ev.preventDefault();
+    $('setErr').textContent = ''; $('setOk').textContent = '';
+    var m = parseFloat($('mult').value);
+    var reason = $('reason').value.trim();
+    if (!(m >= 1 && m <= 2)) { $('setErr').textContent = T('Use a multiplier from 1.0 to 2.0.', 'Usa un multiplicador de 1.0 a 2.0.'); $('mult').focus(); return; }
+    if (reason.length < 10) { $('setErr').textContent = adminErr({ code: 'reason_required' }); $('reason').focus(); return; }
+    $('saveBtn').disabled = true;
+    try {
+      var d = await G.api('POST', '/api/admin/accommodations/' + encodeURIComponent(userId), { time_multiplier: m, reason: reason });
+      render(d);
+      $('reason').value = '';
+      $('setOk').textContent = T('Saved: ', 'Guardado: ') + x(d.time_multiplier) + '.';
+    } catch (e) { $('setErr').textContent = adminErr(e); }
+    $('saveBtn').disabled = false;
+  });
+
+  $('searchForm').addEventListener('submit', search);
+  G.applyLang();
+  var pre = new URLSearchParams(location.search).get('user');
+  if (pre && /^\d+$/.test(pre)) open(pre);
+  search();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

@@ -50,7 +50,8 @@ PLAN_CATALOG: dict[str, dict] = {
         "price_cents": 3900,
         "status": "coming_soon",
         "tracks": ["adult"],
-        "blurb": "The 6-hour adult course (ADE-1317).",
+        "blurb": "The 6-hour online adult course (18 and older) with the ADEE-1317 certificate.",
+        # status is computed: see plan_status() / adult_plan_available().
     },
     "defensive": {
         "name": "Defensive Driving / Ticket Dismissal",
@@ -60,6 +61,21 @@ PLAN_CATALOG: dict[str, dict] = {
         "blurb": "Defensive driving / ticket dismissal course.",
     },
 }
+
+
+def adult_plan_available() -> bool:
+    """The adult plan is sold only once the provider is licensed (TAC §84.80(e))
+    AND the course is switched on (GOODLANE_ADULT_ENABLED=1, after TDLR approves
+    the Online endorsement / adult course). Otherwise the UI says "coming soon"."""
+    from backend import provider_info
+    return (os.environ.get("GOODLANE_ADULT_ENABLED", "").strip() == "1"
+            and provider_info.enrollment_open())
+
+
+def plan_status(sku: str) -> str:
+    if sku == "adult":
+        return "available" if adult_plan_available() else "coming_soon"
+    return PLAN_CATALOG[sku]["status"]
 
 
 def init_billing_schema(db: sqlite3.Connection) -> None:
@@ -125,6 +141,7 @@ def _active_role(db: sqlite3.Connection, user_id: int) -> Optional[str]:
         row = db.execute(
             "SELECT CASE WHEN parent_user_id = ? THEN 'parent' ELSE 'teen' END AS r FROM enrollments "
             "WHERE status IN ('active', 'completed') AND (parent_user_id = ? OR teen_user_id = ?) "
+            "AND sku != 'adult' "
             "ORDER BY (parent_user_id = ?) DESC, (status = 'active') DESC LIMIT 1",
             (user_id, user_id, user_id, user_id),
         ).fetchone()
@@ -140,7 +157,7 @@ def course_deadline_passed(db: sqlite3.Connection, user_id: int) -> Optional[str
     try:
         row = db.execute(
             "SELECT end_date FROM enrollments WHERE status = 'active' AND teen_user_id = ? "
-            "AND end_date IS NOT NULL ORDER BY id DESC LIMIT 1", (user_id,)).fetchone()
+            "AND sku != 'adult' AND end_date IS NOT NULL ORDER BY id DESC LIMIT 1", (user_id,)).fetchone()
     except sqlite3.OperationalError:
         return None
     if not row:
@@ -149,16 +166,30 @@ def course_deadline_passed(db: sqlite3.Connection, user_id: int) -> Optional[str
     return row["end_date"] if tx_date(_fam_now()).isoformat() > row["end_date"] else None
 
 
+def _adult_active(db: sqlite3.Connection, user_id: int) -> bool:
+    """The user's own adult enrolment (sku 'adult': the student is the account
+    holder, stored in parent_user_id) is paid + active, or completed."""
+    try:
+        return db.execute("SELECT 1 FROM enrollments WHERE sku = 'adult' AND parent_user_id = ? "
+                          "AND status IN ('active', 'completed') LIMIT 1", (user_id,)).fetchone() is not None
+    except sqlite3.OperationalError:
+        return False
+
+
 def active_skus(db: sqlite3.Connection, user_id: int) -> list[str]:
-    return ["ptde"] if _active_role(db, user_id) else []
+    return (["ptde"] if _active_role(db, user_id) else []) + (["adult"] if _adult_active(db, user_id) else [])
 
 
 def allowed_tracks(db: sqlite3.Connection, user_id: int) -> set[str]:
     """Contract-driven access (build contract §Interfaces): {"teen"} for a teen
     linked to an active enrolment, {"parent"} for that enrolment's parent,
-    nothing otherwise. Admins bypass in main._require_track."""
+    {"adult"} for a student with an active adult enrolment, nothing otherwise.
+    Admins bypass in main._require_track."""
     role = _active_role(db, user_id)
-    return {role} if role else set()
+    tracks = {role} if role else set()
+    if _adult_active(db, user_id):
+        tracks.add("adult")
+    return tracks
 
 
 def record_payment(db: sqlite3.Connection, *, enrollment_id: int, payer_user_id: int, sku: str,
@@ -246,7 +277,7 @@ def _public_catalog() -> list[dict]:
             "sku": sku,
             "name": p["name"],
             "price_cents": p["price_cents"],
-            "status": p["status"],
+            "status": plan_status(sku),
             "tracks": p["tracks"],
             "blurb": p["blurb"],
         }
@@ -266,12 +297,14 @@ def bind_routes(require_user, db_factory):
         plan = PLAN_CATALOG.get(payload.sku)
         if not plan:
             raise HTTPException(status_code=404, detail="Unknown plan")
-        if plan["status"] != "available":
+        if plan_status(payload.sku) != "available":
             raise HTTPException(status_code=409, detail="This plan is not available yet.")
         # TAC §84.80(e): no enrolment or payment before the provider is licensed.
         if not provider_info.enrollment_open():
             raise HTTPException(status_code=409, detail={"error": "enrollment_not_open"})
-        if user["role"] != "parent":
+        # PTDE: the parent pays. Adult: the adult student (any non-admin
+        # account) pays for their own enrolment (backend/adult.py).
+        if payload.sku != "adult" and user["role"] != "parent":
             raise HTTPException(status_code=403, detail={"error": "parent_account_required"})
         if not payload.enrollment_id:
             raise HTTPException(status_code=409, detail={"error": "signed_enrollment_required"})
@@ -279,6 +312,8 @@ def bind_routes(require_user, db_factory):
             enr = c.execute("SELECT * FROM enrollments WHERE id = ?", (payload.enrollment_id,)).fetchone()
             if not enr or enr["parent_user_id"] != user["id"]:
                 raise HTTPException(status_code=404, detail="Enrollment not found")
+            if (enr["sku"] == "adult") != (payload.sku == "adult"):
+                raise HTTPException(status_code=409, detail={"error": "sku_mismatch"})
             if enr["status"] == "active":
                 raise HTTPException(status_code=409, detail={"error": "already_paid"})
             # TAC §84.82(a): the contract is executed before any money changes hands.

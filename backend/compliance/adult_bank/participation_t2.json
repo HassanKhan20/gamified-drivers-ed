@@ -1,0 +1,372 @@
+{
+  "topic": 2,
+  "unit": "A2",
+  "title_en": "Your License to Drive",
+  "title_es": "Tu licencia para manejar",
+  "questions": [
+    {
+      "id": "T2-001",
+      "chapter": "A2.1",
+      "en": {
+        "q": "Which first-time Texas license applicants must complete an approved adult driver education course before applying?",
+        "options": [
+          "Everyone 18 or older, at any age",
+          "Applicants who are 18 through 24 years old",
+          "Only applicants who failed the DPS knowledge test",
+          "Only applicants who moved to Texas from another state"
+        ]
+      },
+      "es": {
+        "q": "¿Qué solicitantes de una primera licencia en Texas deben completar un curso aprobado de educación vial para adultos antes de solicitarla?",
+        "options": [
+          "Todas las personas de 18 años o más, de cualquier edad",
+          "Los solicitantes de 18 a 24 años",
+          "Solo los solicitantes que reprobaron el examen de conocimientos del DPS",
+          "Solo los solicitantes que se mudaron a Texas desde otro estado"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas requires first-time applicants aged 18 through 24 to complete a six-hour adult driver education course. Applicants 25 and older may take it voluntarily.",
+      "explanation_es": "Texas exige que los solicitantes de una primera licencia de 18 a 24 años completen un curso de educación vial para adultos de seis horas. Los mayores de 25 pueden tomarlo de forma voluntaria.",
+      "source": "Goodlane adult A2.1; Tex. Transp. Code §521.1601"
+    },
+    {
+      "id": "T2-002",
+      "chapter": "A2.1",
+      "en": {
+        "q": "When must an adult applicant complete Impact Texas Adult Drivers (ITAD)?",
+        "options": [
+          "Any time after the license is issued",
+          "Within one year after finishing this course",
+          "No more than 90 days before the driving test",
+          "Only if the applicant fails the driving test once"
+        ]
+      },
+      "es": {
+        "q": "¿Cuándo debe completar un solicitante adulto el programa Impact Texas Adult Drivers (ITAD)?",
+        "options": [
+          "En cualquier momento después de recibir la licencia",
+          "Dentro de un año después de terminar este curso",
+          "No más de 90 días antes del examen de manejo",
+          "Solo si el solicitante reprueba el examen de manejo una vez"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "ITAD is a free DPS program of about one hour. Its certificate must be completed no more than 90 days before the driving test, so time it close to your road test.",
+      "explanation_es": "El ITAD es un programa gratuito del DPS de aproximadamente una hora. Su certificado debe obtenerse no más de 90 días antes del examen de manejo, así que tómalo cerca de la fecha de tu examen práctico.",
+      "source": "Goodlane adult A2.1; DPS Impact Texas Drivers"
+    },
+    {
+      "id": "T2-003",
+      "chapter": "A2.1",
+      "en": {
+        "q": "You pass the highway sign and traffic law exam inside this course. How long can DPS credit that result in place of its knowledge test?",
+        "options": [
+          "30 days",
+          "90 days",
+          "Six months",
+          "Two years"
+        ]
+      },
+      "es": {
+        "q": "Apruebas el examen de señales y leyes de tránsito dentro de este curso. ¿Por cuánto tiempo puede el DPS aceptar ese resultado en lugar de su examen de conocimientos?",
+        "options": [
+          "30 días",
+          "90 días",
+          "Seis meses",
+          "Dos años"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "The certificate itself does not expire, but a knowledge exam passed with a provider is valid for two years. After that, you would take the DPS knowledge test.",
+      "explanation_es": "El certificado en sí no vence, pero un examen de conocimientos aprobado con un proveedor es válido por dos años. Después de eso, tendrías que presentar el examen de conocimientos del DPS.",
+      "source": "Goodlane adult A2.1; TDLR driver education certificate FAQ"
+    },
+    {
+      "id": "T2-004",
+      "chapter": "A2.1",
+      "en": {
+        "q": "Which vehicle may you drive with only a Class C license?",
+        "options": [
+          "A pickup truck with a gross vehicle weight rating under 26,001 pounds",
+          "A motorcycle, as long as you wear a helmet",
+          "A school bus carrying students",
+          "A tractor-trailer hauling freight between states"
+        ]
+      },
+      "es": {
+        "q": "¿Qué vehículo puedes manejar con solo una licencia Clase C?",
+        "options": [
+          "Una camioneta pickup con un peso bruto vehicular nominal menor de 26,001 libras",
+          "Una motocicleta, siempre que uses casco",
+          "Un autobús escolar con estudiantes",
+          "Un tráiler que transporta carga entre estados"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Class C covers ordinary cars, pickups, and SUVs under 26,001 pounds. Motorcycles need Class M, and buses and heavy trucks need other classes or a CDL.",
+      "explanation_es": "La Clase C cubre carros, pickups y SUV comunes de menos de 26,001 libras. Las motocicletas requieren la Clase M, y los autobuses y camiones pesados requieren otras clases o una CDL.",
+      "source": "Goodlane adult A2.1; Tex. Transp. Code §521.081; DPS Texas Driver Handbook ch. 1"
+    },
+    {
+      "id": "T2-005",
+      "chapter": "A2.1",
+      "en": {
+        "q": "Your license shows restriction code A. What does that require?",
+        "options": [
+          "Driving only vehicles with an automatic transmission",
+          "Driving only during daylight hours",
+          "Wearing corrective lenses whenever you drive",
+          "Having a licensed driver 21 or older in the front seat"
+        ]
+      },
+      "es": {
+        "q": "Tu licencia tiene el código de restricción A. ¿Qué te exige?",
+        "options": [
+          "Manejar solo vehículos con transmisión automática",
+          "Manejar solo de día",
+          "Usar lentes correctivos siempre que manejes",
+          "Llevar a un conductor con licencia de 21 años o más en el asiento delantero"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Code A means corrective lenses. A restriction limits how you may drive, and driving outside it counts as driving in violation of your license. Code T is automatic transmission only; code B is the licensed-adult requirement.",
+      "explanation_es": "El código A significa lentes correctivos. Una restricción limita cómo puedes manejar, y manejar fuera de ella cuenta como manejar en violación de tu licencia. El código T es solo transmisión automática; el código B es el requisito de un adulto con licencia.",
+      "source": "Goodlane adult A2.1; DPS Texas Driver Handbook ch. 1"
+    },
+    {
+      "id": "T2-006",
+      "chapter": "A2.1",
+      "en": {
+        "q": "You move to a new apartment across town. How soon must you report the new address to DPS?",
+        "options": [
+          "Only when the license comes up for renewal",
+          "Within 30 days",
+          "Within 6 months",
+          "Only if you also change vehicles"
+        ]
+      },
+      "es": {
+        "q": "Te mudas a otro departamento al otro lado de la ciudad. ¿En cuánto tiempo debes reportar tu nueva dirección al DPS?",
+        "options": [
+          "Solo cuando tengas que renovar la licencia",
+          "Dentro de 30 días",
+          "Dentro de 6 meses",
+          "Solo si también cambias de vehículo"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Report an address change to DPS within 30 days, online or by mail. Renewal notices go to the address on file, and you are responsible for renewing on time.",
+      "explanation_es": "Reporta un cambio de dirección al DPS dentro de 30 días, en línea o por correo. Los avisos de renovación llegan a la dirección registrada, y tú eres responsable de renovar a tiempo.",
+      "source": "Goodlane adult A2.1; Tex. Transp. Code §521.054"
+    },
+    {
+      "id": "T2-007",
+      "chapter": "A2.1",
+      "en": {
+        "q": "Besides a peace officer or a judge, who else may require you to show your driver license?",
+        "options": [
+          "Anyone involved in a crash with you",
+          "Any store clerk who asks",
+          "Any passenger riding in your car",
+          "Nobody else; only police may ask"
+        ]
+      },
+      "es": {
+        "q": "Además de un oficial de policía o un juez, ¿quién más puede pedirte que muestres tu licencia de manejo?",
+        "options": [
+          "Cualquier persona involucrada en un choque contigo",
+          "Cualquier empleado de una tienda que la pida",
+          "Cualquier pasajero que vaya en tu carro",
+          "Nadie más; solo la policía puede pedirla"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Carry your license whenever you drive. You must show it to a peace officer, sheriff, constable, trooper, judge, or justice of the peace, and to anyone involved in a crash with you.",
+      "explanation_es": "Lleva tu licencia siempre que manejes. Debes mostrarla a un oficial de policía, alguacil, condestable, policía estatal, juez o juez de paz, y a cualquier persona involucrada en un choque contigo.",
+      "source": "Goodlane adult A2.1; Tex. Transp. Code §521.025"
+    },
+    {
+      "id": "T2-008",
+      "chapter": "A2.2",
+      "en": {
+        "q": "What is the difference between a suspension and a revocation?",
+        "options": [
+          "There is no difference; the words mean the same thing",
+          "A suspension is permanent; a revocation lasts a few days",
+          "A revocation applies only to commercial drivers",
+          "A suspension withdraws the privilege for a set period; a revocation ends the license, and you must apply again"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es la diferencia entre una suspensión y una revocación?",
+        "options": [
+          "No hay diferencia; las palabras significan lo mismo",
+          "Una suspensión es permanente; una revocación dura unos días",
+          "Una revocación aplica solo a conductores comerciales",
+          "Una suspensión retira el privilegio por un periodo fijo; una revocación termina la licencia, y debes solicitarla de nuevo"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A suspension is temporary. A revocation ends the license; when the revocation period is over you must reapply. A cancellation means you no longer qualify, and a denial means DPS refuses to issue one.",
+      "explanation_es": "Una suspensión es temporal. Una revocación termina la licencia; cuando acaba el periodo de revocación debes solicitarla otra vez. Una cancelación significa que ya no calificas, y una denegación significa que el DPS se niega a expedirla.",
+      "source": "Goodlane adult A2.2; DPS Texas Driver Handbook ch. 3"
+    },
+    {
+      "id": "T2-009",
+      "chapter": "A2.2",
+      "en": {
+        "q": "For an adult driver, which record can lead DPS to suspend the license after a hearing for repeated violations?",
+        "options": [
+          "Two traffic convictions in 24 months",
+          "Four or more traffic convictions in 12 months, or seven or more in 24 months",
+          "One speeding ticket in a school zone",
+          "Three parking tickets in one year"
+        ]
+      },
+      "es": {
+        "q": "Para un conductor adulto, ¿qué historial puede llevar al DPS a suspender la licencia, después de una audiencia, por infracciones repetidas?",
+        "options": [
+          "Dos condenas de tránsito en 24 meses",
+          "Cuatro o más condenas de tránsito en 12 meses, o siete o más en 24 meses",
+          "Una multa por exceso de velocidad en una zona escolar",
+          "Tres multas de estacionamiento en un año"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "DPS can suspend a habitual violator's license after four or more moving-violation convictions in 12 months or seven or more in 24 months. The lower two-in-12 threshold applies to drivers under 18.",
+      "explanation_es": "El DPS puede suspender la licencia de un infractor habitual después de cuatro o más condenas por infracciones de tránsito en 12 meses, o siete o más en 24 meses. El límite más bajo de dos en 12 meses aplica a los conductores menores de 18.",
+      "source": "Goodlane adult A2.2; Tex. Transp. Code §521.292"
+    },
+    {
+      "id": "T2-010",
+      "chapter": "A2.2",
+      "en": {
+        "q": "Which conviction suspends a Texas driver license automatically?",
+        "options": [
+          "Failing to signal a lane change",
+          "Driving with an expired registration sticker",
+          "Racing on a public street",
+          "A first ticket for going 10 mph over the limit"
+        ]
+      },
+      "es": {
+        "q": "¿Qué condena suspende automáticamente una licencia de manejo de Texas?",
+        "options": [
+          "No usar la direccional al cambiar de carril",
+          "Manejar con la calcomanía de registro vencida",
+          "Hacer carreras en una calle pública",
+          "Una primera multa por ir 10 mph arriba del límite"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Automatic suspensions follow convictions such as DWI, failing to stop and render aid, racing on a public street, evading arrest, driving while license invalid, and lending or altering a license.",
+      "explanation_es": "Las suspensiones automáticas siguen a condenas como DWI (manejar en estado de ebriedad), no detenerse a prestar ayuda, hacer carreras en una calle pública, evadir un arresto, manejar con licencia inválida y prestar o alterar una licencia.",
+      "source": "Goodlane adult A2.2; Tex. Transp. Code §521.341"
+    },
+    {
+      "id": "T2-011",
+      "chapter": "A2.2",
+      "en": {
+        "q": "Under the Texas Motor Vehicle Safety Responsibility Act, minimum liability coverage is written 30/60/25. What does the 25 stand for?",
+        "options": [
+          "$25,000 for damage to other people's property in one crash",
+          "$25,000 to repair your own car",
+          "$25,000 for injury to one person",
+          "A $25 monthly minimum premium"
+        ]
+      },
+      "es": {
+        "q": "Según la Ley de Responsabilidad de Seguridad de Vehículos Motorizados de Texas, la cobertura mínima de responsabilidad civil se escribe 30/60/25. ¿Qué significa el 25?",
+        "options": [
+          "$25,000 por daños a la propiedad de otras personas en un choque",
+          "$25,000 para reparar tu propio carro",
+          "$25,000 por lesiones a una persona",
+          "Una prima mínima de $25 al mes"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "30/60/25 means $30,000 for injury or death of one person, $60,000 for two or more people, and $25,000 for property damage. Liability pays for harm you cause others, not for your own car.",
+      "explanation_es": "30/60/25 significa $30,000 por lesiones o muerte de una persona, $60,000 por dos o más personas y $25,000 por daños a la propiedad. La responsabilidad civil paga el daño que causas a otros, no a tu propio carro.",
+      "source": "Goodlane adult A2.2; Tex. Transp. Code §601.072"
+    },
+    {
+      "id": "T2-012",
+      "chapter": "A2.2",
+      "en": {
+        "q": "What is the fine range for a first conviction of driving without proof of financial responsibility (no insurance)?",
+        "options": [
+          "$25 to $99",
+          "$500 to $1,250",
+          "$1,000 to $2,000",
+          "$175 to $350"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es el rango de la multa por una primera condena por manejar sin prueba de responsabilidad financiera (sin seguro)?",
+        "options": [
+          "$25 a $99",
+          "$500 a $1,250",
+          "$1,000 a $2,000",
+          "$175 a $350"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "A first conviction is $175 to $350. Later convictions bring $350 to $1,000, license suspension, and possible impoundment. An uninsured driver in a crash with injury or $1,000+ damage can lose license and registration until the damages are settled, and may need an SR-22 for two years.",
+      "explanation_es": "Una primera condena es de $175 a $350. Las condenas siguientes traen de $350 a $1,000, suspensión de la licencia y posible confiscación del vehículo. Un conductor sin seguro en un choque con lesiones o $1,000 o más de daños puede perder la licencia y el registro hasta pagar los daños, y puede necesitar un SR-22 por dos años.",
+      "source": "Goodlane adult A2.2; Tex. Transp. Code §601.191, §601.231"
+    },
+    {
+      "id": "T2-013",
+      "chapter": "A2.2",
+      "en": {
+        "q": "A deaf driver wants a communication alert on the front of their driver license. Which form starts that process?",
+        "options": [
+          "Form SR-22, filed by an insurance company",
+          "Form VTR-34, filed at the county tax office",
+          "DPS form DL-101, the Physician's Statement, taken to a driver license office",
+          "No form is needed; DPS adds it automatically after the vision test"
+        ]
+      },
+      "es": {
+        "q": "Un conductor sordo quiere una alerta de comunicación en el frente de su licencia de manejo. ¿Qué formulario inicia ese trámite?",
+        "options": [
+          "El formulario SR-22, presentado por una compañía de seguros",
+          "El formulario VTR-34, presentado en la oficina de impuestos del condado",
+          "El formulario DL-101 del DPS, la Declaración del Médico, llevado a una oficina de licencias",
+          "No se necesita formulario; el DPS la agrega automáticamente después del examen de la vista"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Under the voluntary Texas Driving with Disability program, a doctor completes DL-101 and DPS prints \"Communication Impediment\" or \"Deaf/Hard of Hearing\" on the front of the license or ID.",
+      "explanation_es": "En el programa voluntario Driving with Disability de Texas, un médico llena el DL-101 y el DPS imprime \"Communication Impediment\" o \"Deaf/Hard of Hearing\" en el frente de la licencia o la identificación.",
+      "source": "Goodlane adult A2.2; Tex. Educ. Code §1001.10161; DPS form DL-101"
+    },
+    {
+      "id": "T2-014",
+      "chapter": "A2.2",
+      "en": {
+        "q": "A driver files TxDMV form VTR-216 (Communication Impediment). When does a police officer learn about the condition?",
+        "options": [
+          "Only if the driver mentions it after being ticketed",
+          "When the officer runs the license plate, because the alert is linked to the vehicle registration in TLETS",
+          "Only when the driver's insurance card is shown",
+          "Never; the information stays private with the doctor"
+        ]
+      },
+      "es": {
+        "q": "Un conductor presenta el formulario VTR-216 del TxDMV (Communication Impediment). ¿Cuándo se entera un oficial de policía de la condición?",
+        "options": [
+          "Solo si el conductor lo menciona después de recibir la multa",
+          "Cuando el oficial consulta la placa, porque la alerta está ligada al registro del vehículo en TLETS",
+          "Solo cuando el conductor muestra su tarjeta de seguro",
+          "Nunca; la información se queda privada con el médico"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "The disclosure is attached to the vehicle's registration record in the Texas Law Enforcement Telecommunications System (TLETS), so the officer sees it before walking up to the car. VTR-215 is the version used with a specialty plate.",
+      "explanation_es": "La información queda ligada al registro del vehículo en el Sistema de Telecomunicaciones de las Fuerzas del Orden de Texas (TLETS), así que el oficial la ve antes de acercarse al carro. El VTR-215 es la versión que se usa con placa especial.",
+      "source": "Goodlane adult A2.2; TxDMV forms VTR-216 / VTR-215"
+    }
+  ]
+}

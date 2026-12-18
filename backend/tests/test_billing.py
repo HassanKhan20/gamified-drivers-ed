@@ -138,6 +138,9 @@ def test_app_pages_need_sign_in_and_unreleased_hidden(client):
     r = client.get("/dashboard.html", follow_redirects=False)
     assert r.status_code == 302 and r.headers["location"].startswith("/login.html")
     assert client.get("/index.html").status_code == 200
-    assert client.get("/adult_learn.html", follow_redirects=False).status_code == 404
+    # Adult course pages are released as signed-in pages (2026-12-17 adult contract);
+    # defensive driving is still unreleased.
+    assert client.get("/adult_learn.html", follow_redirects=False).status_code == 302
+    assert client.get("/defensive_learn.html", follow_redirects=False).status_code == 404
     assert client.get("/admin-lockouts.html", follow_redirects=False).status_code == 302
     assert client.get("/enroll.html", follow_redirects=False).status_code == 302

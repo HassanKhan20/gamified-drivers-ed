@@ -254,9 +254,17 @@ def student_file(c, teen_user_id: int) -> dict:
     except (ImportError, AttributeError, sqlite3.OperationalError):
         history = []
 
-    return {
+    adult_course = None
+    try:
+        from backend import adult
+        if adult.has_adult_record(c, teen_user_id):
+            adult_course = adult.adult_record(c, teen_user_id)   # §84.503(e)
+    except (ImportError, AttributeError, sqlite3.OperationalError):
+        adult_course = None
+
+    out = {
         "generated_at": datetime.utcnow().replace(microsecond=0).isoformat(),
-        "basis": "16 TAC §84.81, §84.501(e), §84.43; TDLR certificate FAQ",
+        "basis": "16 TAC §84.81, §84.501(e), §84.503(e), §84.43; TDLR certificate FAQ",
         "provider": _provider(),
         "student": {"account": u, "closure": closure[0] if closure else None},
         "enrollment": {"current": enr, "rows": enrollment_rows},
@@ -286,6 +294,9 @@ def student_file(c, teen_user_id: int) -> dict:
         "audit_events": {"student": _audit(c, teen_user_id),
                          "parent_instructor": _audit(c, parent_id) if parent_id else []},
     }
+    if adult_course is not None:
+        out["adult_course"] = adult_course
+    return out
 
 
 def self_export_extras(c, user_id: int) -> dict:
@@ -327,7 +338,9 @@ def list_students(c, q: Optional[str] = None, limit: int = 100) -> list[dict]:
            + "FROM users u "
            + ("LEFT JOIN enrollments e ON e.id = (SELECT MAX(id) FROM enrollments WHERE teen_user_id = u.id) "
               if has_enr else "")
-           + "WHERE (u.role = 'teen'" + (" OR e.id IS NOT NULL" if has_enr else "") + ")")
+           + "WHERE (u.role = 'teen'" + (" OR e.id IS NOT NULL OR EXISTS (SELECT 1 FROM enrollments a "
+                                          "WHERE a.parent_user_id = u.id AND a.sku = 'adult')"
+                                          if has_enr else "") + ")")
     args: list[Any] = []
     if q:
         like = f"%{q.strip().lower()}%"
@@ -384,14 +397,16 @@ def render_student_file_html(f: dict) -> str:
         "identity_validation": "Identity validation", "lockouts": "Lockouts and unlocks",
         "multimedia_checks": "Multimedia checks", "driving_log": "Driving log (in-car record)",
         "course_completions": "Course completion records", "certificate_signatures": "Certificate signatures",
-        "certificate_holds": "Certificate holds", "audit_events": "Audit events",
+        "certificate_holds": "Certificate holds",
+        "adult_course": "Adult six-hour course (§84.503(e)): questions, responses, time per unit",
+        "audit_events": "Audit events",
     }
     parts = [f'<h1>Student file</h1><p>Generated {_e(f.get("generated_at"))} &middot; {_e(f.get("basis"))}</p>']
     for key, title in titles.items():
         if key in f:
             parts.append(f'<section><h2>{_e(title)}</h2>{_render(f[key])}</section>')
     certs = f.get("certificates") or []
-    parts.append("<section><h2>DEE-964 copies</h2>"
+    parts.append("<section><h2>Certificate copies (DEE-964 / ADEE-1317)</h2>"
                  + ("".join(render_certificate_html(x) for x in certs) or '<p class="sf-empty">None</p>')
                  + "</section>")
     from backend.certificates import CERT_DOCUMENT_CSS

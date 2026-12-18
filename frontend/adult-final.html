@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title data-en="Final exam · Adult course · Goodlane" data-es="Examen final · Curso para adultos · Goodlane">Final exam · Adult course · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<style>
+  /* Adult final exam (POI topic 9): 15 road-sign + 15 road-rule questions,
+     70% on each part. Deliberately plain: no rewards or animation. The result
+     shows only the two percentages and pass/fail, never which answers were wrong. */
+  body { background: var(--bg-1); min-height: 100vh; }
+  .wrap { max-width: 760px; margin: 0 auto; padding: 28px 22px 100px; }
+  .back { color: var(--ink-500); font-size: 13px; font-weight: 600; display: inline-flex; align-items: center; gap: 6px; padding: 6px 10px; border-radius: 999px; }
+  .back:hover { background: var(--bg-3); color: var(--ink-50); }
+  .crumb { font-size: 10.5px; color: var(--signal-deep); letter-spacing: 0.16em; text-transform: uppercase; font-weight: 700; margin-top: 18px; }
+  h1 { font-family: var(--font-display); font-size: 32px; font-weight: 800; letter-spacing: -0.035em; line-height: 1.05; color: var(--ink-50); margin: 6px 0 22px; }
+  h2 { font-family: var(--font-display); font-size: 22px; font-weight: 800; letter-spacing: -0.025em; color: var(--ink-50); margin: 0 0 10px; }
+  .card { margin-bottom: 18px; }
+  .card p { color: var(--ink-100); line-height: 1.6; margin: 8px 0; }
+  .facts { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin: 14px 0 6px; padding: 0; list-style: none; }
+  @media (max-width: 640px) { .facts { grid-template-columns: repeat(2, 1fr); } }
+  .facts li { background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 14px; padding: 12px 14px; }
+  .facts .num { font-size: 24px; font-weight: 800; letter-spacing: -0.02em; color: var(--ink-50); line-height: 1; }
+  .facts .lbl { font-size: 10.5px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-500); margin-top: 6px; }
+  .rules { margin: 12px 0 0; padding-left: 20px; color: var(--ink-100); line-height: 1.6; }
+  .rules li { margin: 6px 0; }
+  .rule-strong { border: 1px solid var(--warn); background: var(--ember-50); color: var(--ink-50); border-radius: 14px; padding: 14px 16px; margin-top: 14px; line-height: 1.55; }
+  .rule-strong strong { color: var(--warn); }
+  .ack { display: flex; gap: 10px; align-items: flex-start; margin-top: 14px; font-weight: 600; color: var(--ink-50); line-height: 1.5; cursor: pointer; }
+  .ack input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--signal); flex-shrink: 0; }
+  .actions { display: flex; gap: 10px; flex-wrap: wrap; justify-content: flex-end; margin-top: 18px; }
+  .msg { min-height: 1.4em; color: var(--ink-500); font-size: 13.5px; margin-top: 10px; }
+  .msg.err { color: var(--danger); }
+
+  .part-h { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin: 8px 0 4px; flex-wrap: wrap; }
+  .part-h .cnt { font-size: 12px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-500); }
+  fieldset { border: 0; padding: 18px 0; margin: 0; border-top: 1px solid var(--hairline); }
+  legend { float: left; width: 100%; font-family: var(--font-display); font-size: 17px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.4; color: var(--ink-50); margin: 0 0 12px; padding: 0; }
+  legend + * { clear: both; }
+  .opt { display: flex; align-items: flex-start; gap: 12px; padding: 12px 16px; margin: 8px 0; border: 1px solid var(--hairline); border-radius: 14px; background: var(--bg-2); cursor: pointer; color: var(--ink-50); line-height: 1.5; }
+  .opt:hover { border-color: var(--hairline-strong); background: var(--bg-3); }
+  .opt input { margin-top: 3px; width: 18px; height: 18px; accent-color: var(--signal); flex-shrink: 0; }
+  .opt:has(input:checked) { border-color: var(--signal); background: var(--signal-bg); }
+  .opt:has(input:focus-visible) { box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+  .sticky-submit { position: sticky; bottom: 0; background: color-mix(in srgb, var(--bg-1) 90%, transparent); backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px); border-top: 1px solid var(--hairline); padding: 12px 0; margin-top: 8px; display: flex; align-items: center; gap: 12px; flex-wrap: wrap; justify-content: space-between; }
+  .sticky-submit .cnt { font-size: 13.5px; color: var(--ink-500); font-weight: 600; }
+  .clock { font-weight: 800; font-size: 15px; color: var(--ink-50); background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 999px; padding: 6px 14px; font-variant-numeric: tabular-nums; }
+  .clock.low { color: var(--danger); border-color: var(--danger); }
+
+  .scores { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; margin: 14px 0; }
+  .scores > div { background: var(--bg-3); border: 1px solid var(--hairline); border-radius: 14px; padding: 16px; }
+  .scores .n { font-size: 44px; font-weight: 800; letter-spacing: -0.02em; line-height: 1; color: var(--ink-50); }
+  .scores .l { font-size: 11px; font-weight: 700; letter-spacing: 0.12em; text-transform: uppercase; color: var(--ink-500); margin-top: 8px; }
+  .verdict { display: inline-block; font-weight: 700; padding: 6px 14px; border-radius: 999px; border: 1px solid var(--hairline); }
+  .verdict.pass { background: var(--signal-bg); color: var(--signal-deep); }
+  .verdict.fail { background: var(--ember-50); color: var(--danger); }
+</style>
+<script src="scripts/icons.js"></script>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="adult_learn.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Main">
+      <a href="adult_learn.html" aria-current="page" data-en="My course" data-es="Mi curso">My course</a>
+      <a href="settings.html" data-en="Settings" data-es="Ajustes">Settings</a>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap" id="main">
+  <a class="back" href="adult_learn.html">
+    <span data-icon="arrow-left" aria-hidden="true"></span>
+    <span data-en="Back to my course" data-es="Volver a mi curso">Back to my course</span>
+  </a>
+  <div class="crumb" data-en="Adult course · Final exam" data-es="Curso para adultos · Examen final">Adult course · Final exam</div>
+  <h1 id="title" tabindex="-1" data-en="Final exam: road signs and road rules" data-es="Examen final: señales y reglas de tránsito">Final exam: road signs and road rules</h1>
+  <div id="view"></div>
+  <p class="msg" id="msg" role="status" aria-live="polite"></p>
+</main>
+
+<script src="scripts/adult/app.js"></script>
+<script>
+(function () {
+  'use strict';
+  var G = window.GLA, T = G.T, esc = G.esc, api = G.api;
+  var view = document.getElementById('view'), msg = document.getElementById('msg');
+  var att = null, clockIv = null, deadline = 0, submitting = false;
+  var SECONDS_PER_QUESTION = 90;   // backend: ASSESSMENT_SECONDS_PER_QUESTION (x accommodation)
+  function say(text, isErr) { msg.textContent = text || ''; msg.classList.toggle('err', !!isErr); }
+  function pct(v) { return v == null ? '—' : (typeof v === 'number' ? Math.round(v) + '%' : String(v)); }
+  function fmt(sec) { sec = Math.max(0, Math.floor(sec)); var m = Math.floor(sec / 60), s = sec % 60; return m + ':' + (s < 10 ? '0' : '') + s; }
+  function maxFails(f) { return (f && f.max_failed_attempts) || 3; }
+  function attemptsLeft(f) {
+    if (typeof f.attempts_remaining === 'number') return f.attempts_remaining;
+    var used = typeof f.failed_attempts === 'number' ? f.failed_attempts : (f.attempts || 0);
+    return Math.max(0, maxFails(f) - used);
+  }
+
+  // Answers are kept in this tab until submit, so a reload doesn't lose them.
+  function storeKey() { return 'goodlane_adult_final_' + (att && att.attemptId); }
+  function saveLocal() {
+    if (!att || !att.attemptId) return;
+    var a = {};
+    view.querySelectorAll('input[type="radio"]:checked').forEach(function (i) { a[i.name] = i.value; });
+    try { sessionStorage.setItem(storeKey(), JSON.stringify(a)); } catch (e) {}
+  }
+  function restoreLocal() {
+    var a = null;
+    try { a = JSON.parse(sessionStorage.getItem(storeKey()) || 'null'); } catch (e) {}
+    if (!a) return;
+    Object.keys(a).forEach(function (name) {
+      var i = view.querySelector('input[name="' + name.replace(/[^a-z0-9]/gi, '') + '"][value="' + String(a[name]).replace(/\D/g, '') + '"]');
+      if (i) i.checked = true;
+    });
+  }
+  function clearLocal() { try { sessionStorage.removeItem(storeKey()); } catch (e) {} }
+
+  function resultHtml(r, left, max) {
+    return '<section class="card" aria-labelledby="resH"><h2 id="resH" tabindex="-1">' + esc(T('Your result', 'Tu resultado')) + '</h2>' +
+      (r.expired ? '<p>' + esc(T('Time ran out, so the exam was submitted.', 'Se acabó el tiempo, así que el examen se envió.')) + '</p>' : '') +
+      '<div class="scores"><div><div class="n">' + esc(pct(r.signs_pct)) + '</div><div class="l">' + esc(T('Road signs', 'Señales de tránsito')) + '</div></div>' +
+      '<div><div class="n">' + esc(pct(r.laws_pct)) + '</div><div class="l">' + esc(T('Road rules', 'Reglas de tránsito')) + '</div></div></div>' +
+      '<span class="verdict ' + (r.passed ? 'pass' : 'fail') + '">' + esc(r.passed ? T('Passed', 'Aprobado') : T('Not passed', 'No aprobado')) + '</span>' +
+      '<p>' + esc(T('70% is needed on each part.', 'Se necesita 70% en cada parte.')) + '</p>' +
+      (r.passed
+        ? '<p>' + esc(T('You finished the course. Your ADEE-1317 certificate is signed by a Texas-licensed instructor; it appears on your course page when it is issued.',
+                         'Terminaste el curso. Un instructor con licencia de Texas firma tu certificado ADEE-1317; aparece en tu página del curso cuando se emite.')) + '</p>'
+        : r.course_failed
+          ? '<p class="rule-strong"><strong>' + esc(T('Course failed.', 'Curso reprobado.')) + '</strong> ' + esc(G.errMsg({ code: 'course_failed' })) + '</p>'
+          : '<p class="rule-strong"><strong>' + esc(T('Attempts left: ' + left + ' of ' + max + '.', 'Intentos restantes: ' + left + ' de ' + max + '.')) + '</strong> ' +
+              esc(T('A retest uses questions you have not seen. A 3rd failed attempt fails the course.', 'Un nuevo intento usa preguntas que no has visto. Un 3.er intento fallido reprueba el curso.')) + '</p>') +
+      '<div class="actions"><a class="btn btn-primary" href="adult_learn.html">' + esc(T('Back to my course', 'Volver a mi curso')) + '</a></div></section>';
+  }
+
+  // ---------------- intro + 3-strikes notice ----------------
+  function renderIntro(st) {
+    var f = st.final || {};
+    var left = attemptsLeft(f), max = maxFails(f);
+    if (st.failed) {
+      view.innerHTML = '<section class="card"><h2>' + esc(T('Course failed', 'Curso reprobado')) + '</h2><p>' + esc(G.errMsg({ code: 'course_failed' })) + '</p></section>';
+      return;
+    }
+    if (f.passed) { view.innerHTML = resultHtml({ signs_pct: f.signs_pct, laws_pct: f.laws_pct, passed: true }, left, max); return; }
+    if (!f.eligible && !f.open) {
+      var m = st.minutes || {};
+      view.innerHTML = '<section class="card"><h2>' + esc(T('Not open yet', 'Aún no está abierto')) + '</h2><p>' +
+        esc(G.errMsg({ code: 'final_not_eligible' })) + '</p><p>' +
+        esc(T('Credited so far: ' + G.fmtMin(m.credited) + ' of ' + (m.required || 330) + ' minutes.', 'Acreditados hasta ahora: ' + G.fmtMin(m.credited) + ' de ' + (m.required || 330) + ' minutos.')) +
+        '</p><div class="actions"><a class="btn btn-primary" href="adult_learn.html">' + esc(T('Back to my course', 'Volver a mi curso')) + '</a></div></section>';
+      return;
+    }
+    var mins = Math.round(30 * SECONDS_PER_QUESTION / 60);
+    view.innerHTML =
+      '<section class="card" aria-labelledby="aboutH"><h2 id="aboutH">' + esc(f.open ? T('Your exam is in progress', 'Tu examen está en curso') : T('Before you start', 'Antes de empezar')) + '</h2>' +
+        '<ul class="facts">' +
+          '<li><div class="num">15 + 15</div><div class="lbl">' + esc(T('Signs + rules', 'Señales + reglas')) + '</div></li>' +
+          '<li><div class="num">70%</div><div class="lbl">' + esc(T('On each part', 'En cada parte')) + '</div></li>' +
+          '<li><div class="num">' + mins + '</div><div class="lbl">' + esc(T('Minutes', 'Minutos')) + '</div></li>' +
+          '<li><div class="num">' + left + ' / ' + max + '</div><div class="lbl">' + esc(T('Attempts left', 'Intentos restantes')) + '</div></li>' +
+        '</ul>' +
+        '<ul class="rules">' +
+          '<li>' + esc(T('30 questions: part 1 has 15 road-sign questions (signs are described in words), part 2 has 15 road-rule questions.', '30 preguntas: la parte 1 tiene 15 preguntas de señales (descritas con palabras) y la parte 2 tiene 15 preguntas de reglas de tránsito.')) + '</li>' +
+          '<li>' + esc(T('You need at least 70% on each part. A high score on one part does not make up for the other.', 'Necesitas al menos 70% en cada parte. Una calificación alta en una parte no compensa la otra.')) + '</li>' +
+          '<li>' + esc(T('You have ' + mins + ' minutes (more with an approved accommodation). The clock keeps running if you leave; when it runs out, the exam is submitted and unanswered questions count as wrong.',
+                         'Tienes ' + mins + ' minutos (más con una adaptación aprobada). El reloj sigue corriendo si sales; cuando se acaba, el examen se envía y las preguntas sin responder cuentan como incorrectas.')) + '</li>' +
+          '<li>' + esc(T('Course chapters are closed while the exam is open.', 'Los capítulos del curso están cerrados mientras el examen está abierto.')) + '</li>' +
+          '<li>' + esc(T('You will see your two percentages and whether you passed, not which answers were right or wrong. A retest uses questions you have not seen.',
+                         'Verás tus dos porcentajes y si aprobaste, no qué respuestas fueron correctas o incorrectas. Un nuevo intento usa preguntas que no has visto.')) + '</li>' +
+        '</ul>' +
+        '<p class="rule-strong"><strong>' + esc(T('3-attempt rule.', 'Regla de 3 intentos.')) + '</strong> ' +
+          esc(T('If you fail the final exam ' + max + ' times, the course is failed and this enrollment ends. You have ' + left + ' of ' + max + ' attempts left.',
+                'Si repruebas el examen final ' + max + ' veces, se reprueba el curso y esta inscripción termina. Te quedan ' + left + ' de ' + max + ' intentos.')) + '</p>' +
+        (f.open ? '' : '<label class="ack"><input type="checkbox" id="ack" /> <span>' + esc(T('I understand the 3-attempt rule.', 'Entiendo la regla de 3 intentos.')) + '</span></label>') +
+        '<div class="actions"><a class="btn btn-secondary" href="adult_learn.html">' + esc(T('Not now', 'Ahora no')) + '</a>' +
+          '<button type="button" class="btn btn-primary btn-lg" id="startBtn"' + (f.open ? '' : ' disabled') + '>' +
+            esc(f.open ? T('Resume the exam', 'Continuar el examen') : T('Start the exam', 'Empezar el examen')) + '</button></div>' +
+      '</section>';
+    var ack = document.getElementById('ack'), b = document.getElementById('startBtn');
+    if (ack) ack.addEventListener('change', function () { b.disabled = !ack.checked; });
+    b.addEventListener('click', start);
+  }
+
+  // ---------------- attempt ----------------
+  // The server sends {attempt_id, questions:[{id, en, es, section:'signs'|'laws'}], seconds_remaining}.
+  function normalize(body) {
+    var signs = [], laws = [];
+    if (body && (Array.isArray(body.signs) || Array.isArray(body.laws))) {
+      signs = body.signs || []; laws = body.laws || [];
+    } else {
+      ((body && body.questions) || []).forEach(function (q) {
+        var s = String(q.section || q.bank || '').toLowerCase();
+        (s.indexOf('sign') !== -1 ? signs : laws).push(q);
+      });
+    }
+    return { attemptId: body && body.attempt_id, signs: signs, laws: laws, all: signs.concat(laws),
+             seconds: body && typeof body.seconds_remaining === 'number' ? body.seconds_remaining : null };
+  }
+
+  async function start() {
+    var b = document.getElementById('startBtn'); if (b) b.disabled = true;
+    say(T('Starting…', 'Iniciando…'));
+    var res;
+    // Starting again while an attempt is open returns that same attempt.
+    try { res = await api('POST', '/api/adult/final/start', { lang: G.lang() }); }
+    catch (e) { say(G.errMsg(e), true); if (b) b.disabled = false; return; }
+    att = normalize(res);
+    if (!att.all.length) { say(G.errMsg({ code: 'bank_unavailable' }), true); att = null; return; }
+    say('');
+    renderAttempt();
+  }
+
+  function partHtml(title, qs, offset, key) {
+    return '<section class="card" aria-labelledby="ph-' + key + '"><div class="part-h"><h2 id="ph-' + key + '">' + esc(title) + '</h2>' +
+      '<span class="cnt">' + qs.length + ' ' + esc(T('questions', 'preguntas')) + '</span></div>' +
+      qs.map(function (q, i) {
+        var n = offset + i, t = G.qText(q);
+        return '<fieldset><legend>' + (n + 1) + '. ' + esc(t.q) + '</legend>' + t.options.map(function (o, oi) {
+          return '<label class="opt"><input type="radio" name="q' + n + '" value="' + oi + '" /> <span>' + esc(o) + '</span></label>';
+        }).join('') + '</fieldset>';
+      }).join('') + '</section>';
+  }
+
+  function answeredCount() { return view.querySelectorAll('input[type="radio"]:checked').length; }
+
+  function renderAttempt() {
+    view.innerHTML = '<form id="exam" novalidate>' +
+      partHtml(T('Part 1 · Road signs', 'Parte 1 · Señales de tránsito'), att.signs, 0, 'signs') +
+      partHtml(T('Part 2 · Road rules', 'Parte 2 · Reglas de tránsito'), att.laws, att.signs.length, 'laws') +
+      '<div class="sticky-submit"><span class="cnt" id="cnt" aria-live="polite"></span>' +
+      (att.seconds != null ? '<span class="clock" id="clock" role="timer" aria-label="' + esc(T('Time left', 'Tiempo restante')) + '"></span>' : '') +
+      '<button type="submit" class="btn btn-primary btn-lg" id="submitBtn">' + esc(T('Submit the exam', 'Enviar el examen')) + '</button></div>' +
+      '<div id="confirmBox"></div></form>';
+    restoreLocal();
+    var form = document.getElementById('exam');
+    function count() { document.getElementById('cnt').textContent = T(answeredCount() + ' of ' + att.all.length + ' answered', answeredCount() + ' de ' + att.all.length + ' respondidas'); }
+    form.addEventListener('change', function () { count(); saveLocal(); });
+    count();
+    form.addEventListener('submit', function (ev) { ev.preventDefault(); confirmSubmit(); });
+    if (att.seconds != null) {
+      deadline = Date.now() + att.seconds * 1000;
+      if (clockIv) clearInterval(clockIv);
+      clockIv = setInterval(tick, 1000);
+      tick();
+    }
+    document.getElementById('title').focus();
+  }
+
+  function tick() {
+    var left = Math.max(0, Math.round((deadline - Date.now()) / 1000));
+    var el = document.getElementById('clock');
+    if (el) {
+      el.textContent = fmt(left);
+      el.classList.toggle('low', left <= 120);
+      if (left === 300 || left === 60) say(T(Math.round(left / 60) + ' minute(s) left.', 'Queda(n) ' + Math.round(left / 60) + ' minuto(s).'));
+    }
+    // Time is up: submit what is answered (the server allows a short grace).
+    if (left <= 0) { clearInterval(clockIv); clockIv = null; submit(true); }
+  }
+
+  function confirmSubmit() {
+    var missing = att.all.length - answeredCount();
+    var box = document.getElementById('confirmBox');
+    box.innerHTML = '<div class="rule-strong" role="alertdialog" aria-labelledby="cfT" aria-describedby="cfD"><strong id="cfT">' + esc(T('Submit now?', '¿Enviar ahora?')) + '</strong> ' +
+      '<span id="cfD">' + esc(missing
+        ? T('You have ' + missing + ' unanswered question(s); they count as wrong. After you submit you cannot change any answer.', 'Tienes ' + missing + ' pregunta(s) sin responder; cuentan como incorrectas. Después de enviar no puedes cambiar ninguna respuesta.')
+        : T('After you submit you cannot change any answer.', 'Después de enviar no puedes cambiar ninguna respuesta.')) + '</span>' +
+      '<div class="actions"><button type="button" class="btn btn-secondary" id="cfNo">' + esc(T('Keep working', 'Seguir trabajando')) + '</button>' +
+      '<button type="button" class="btn btn-primary" id="cfYes">' + esc(T('Yes, submit', 'Sí, enviar')) + '</button></div></div>';
+    document.getElementById('cfNo').addEventListener('click', function () { box.innerHTML = ''; document.getElementById('submitBtn').focus(); });
+    document.getElementById('cfYes').addEventListener('click', function () { submit(false); });
+    document.getElementById('cfYes').focus();
+  }
+
+  async function submit(timedOut) {
+    if (submitting || !att) return;
+    submitting = true;
+    var yes = document.getElementById('cfYes'); if (yes) yes.disabled = true;
+    say(timedOut ? T('Time is up. Submitting your exam…', 'Se acabó el tiempo. Enviando tu examen…') : T('Submitting…', 'Enviando…'));
+    // Unanswered questions are left out (they count as wrong).
+    var answers = [];
+    att.all.forEach(function (q, n) {
+      var sel = view.querySelector('input[name="q' + n + '"]:checked');
+      if (sel) answers.push({ id: q.id, choice: parseInt(sel.value, 10) });
+    });
+    var body = { answers: answers };
+    if (att.attemptId) body.attempt_id = att.attemptId;
+    var r;
+    try { r = await api('POST', '/api/adult/final/submit', body); }
+    catch (e) {
+      submitting = false;
+      if (yes) yes.disabled = false;
+      say(G.errMsg(e) + ' ' + T('Your answers are still on this page.', 'Tus respuestas siguen en esta página.'), true);
+      if (timedOut) setTimeout(function () { submit(true); }, 3000);
+      return;
+    }
+    if (clockIv) { clearInterval(clockIv); clockIv = null; }
+    clearLocal();
+    att = null;
+    submitting = false;
+    say('');
+    var left = typeof r.attempts_remaining === 'number' ? r.attempts_remaining : '—';
+    // Only the two percentages and pass/fail are shown (never per-question results).
+    view.innerHTML = resultHtml(r, left, 3);
+    window.scrollTo({ top: 0 });
+    document.getElementById('resH').focus();
+  }
+
+  window.addEventListener('beforeunload', function (e) { if (att && !submitting) { e.preventDefault(); e.returnValue = ''; } });
+
+  async function boot() {
+    G.applyLang();
+    var st;
+    try { st = await api('GET', '/api/adult/status'); }
+    catch (e) {
+      if (e.status === 401) { location.href = 'login.html?next=' + encodeURIComponent('/adult-final.html'); return; }
+      say(G.errMsg(e), true);
+      return;
+    }
+    var enr = st.enrollment;
+    if (!enr || ['active', 'completed', 'failed'].indexOf(enr.status) === -1) {
+      say(G.errMsg({ code: 'adult_track_required' }), true);
+      view.innerHTML = '<div class="actions"><a class="btn btn-primary" href="adult_learn.html">' + esc(T('Go to the adult course', 'Ir al curso para adultos')) + '</a></div>';
+      return;
+    }
+    renderIntro(st);
+  }
+  boot();
+})();
+</script>
+<script src="scripts/lang-toggle.js"></script>
+<script type="module" src="scripts/compliance/bootstrap.js"></script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

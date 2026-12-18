@@ -1,0 +1,346 @@
+{
+  "topic": 5,
+  "unit": "A5",
+  "title_en": "Controlling traffic flow",
+  "title_es": "Cómo controlar el flujo del tráfico",
+  "questions": [
+    {
+      "id": "T5-001",
+      "chapter": "A5.1",
+      "en": {
+        "q": "You want to pass on a two-lane road. Which location makes passing illegal?",
+        "options": [
+          "A straight, level road with a broken yellow line",
+          "Within 100 feet of a railroad crossing",
+          "A rural road with no traffic ahead",
+          "A road with a 60 mph limit"
+        ]
+      },
+      "es": {
+        "q": "Quieres rebasar en un camino de dos carriles. ¿Qué lugar hace ilegal rebasar?",
+        "options": [
+          "Un camino recto y plano con línea amarilla discontinua",
+          "A menos de 100 pies de un cruce de ferrocarril",
+          "Un camino rural sin tráfico adelante",
+          "Un camino con límite de 60 mph"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Texas prohibits driving on the left side within 100 feet of a railroad crossing, intersection, bridge, viaduct, or tunnel.",
+      "explanation_es": "Texas prohíbe manejar del lado izquierdo a menos de 100 pies de un cruce de ferrocarril, intersección, puente, viaducto o túnel.",
+      "source": "Transp. Code §545.055; Goodlane A5.1"
+    },
+    {
+      "id": "T5-002",
+      "chapter": "A5.1",
+      "en": {
+        "q": "What is the minimum distance you must park from a fire hydrant?",
+        "options": [
+          "15 feet",
+          "5 feet",
+          "30 feet",
+          "50 feet"
+        ]
+      },
+      "es": {
+        "q": "¿A qué distancia mínima de un hidrante debes estacionarte?",
+        "options": [
+          "15 pies",
+          "5 pies",
+          "30 pies",
+          "50 pies"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "You may not park within 15 feet of a fire hydrant.",
+      "explanation_es": "No puedes estacionarte a menos de 15 pies de un hidrante.",
+      "source": "Transp. Code §545.302; Goodlane A5.1"
+    },
+    {
+      "id": "T5-003",
+      "chapter": "A5.1",
+      "en": {
+        "q": "You are parking facing downhill next to a curb. Which way should your front wheels point?",
+        "options": [
+          "Straight ahead",
+          "Away from the curb",
+          "Toward the curb",
+          "It does not matter if the parking brake is set"
+        ]
+      },
+      "es": {
+        "q": "Te estacionas de bajada junto a la banqueta. ¿Hacia dónde deben apuntar las llantas delanteras?",
+        "options": [
+          "Derecho",
+          "En sentido contrario a la banqueta",
+          "Hacia la banqueta",
+          "No importa si pusiste el freno de mano"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "Facing downhill, turn the wheels toward the curb so the car rolls into it if the brake fails.",
+      "explanation_es": "De bajada, gira las llantas hacia la banqueta para que el carro se detenga contra ella si falla el freno.",
+      "source": "DPS Texas Driver Handbook; Goodlane A5.1"
+    },
+    {
+      "id": "T5-004",
+      "chapter": "A5.1",
+      "en": {
+        "q": "Your turn signals stop working. How do you signal a right turn by hand?",
+        "options": [
+          "Left arm bent downward",
+          "Left arm straight out",
+          "Right arm out the passenger window",
+          "Left arm bent upward"
+        ]
+      },
+      "es": {
+        "q": "Tus direccionales dejan de funcionar. ¿Cómo señalas una vuelta a la derecha con la mano?",
+        "options": [
+          "Brazo izquierdo doblado hacia abajo",
+          "Brazo izquierdo extendido",
+          "Brazo derecho por la ventana del pasajero",
+          "Brazo izquierdo doblado hacia arriba"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Left arm bent upward means a right turn. Straight out is a left turn, and bent downward means stop or slow.",
+      "explanation_es": "El brazo izquierdo doblado hacia arriba indica vuelta a la derecha. Extendido es vuelta a la izquierda y doblado hacia abajo es alto o bajar la velocidad.",
+      "source": "DPS Texas Driver Handbook; Goodlane A5.1"
+    },
+    {
+      "id": "T5-005",
+      "chapter": "A5.2",
+      "en": {
+        "q": "What is the default speed limit on a numbered U.S. or state highway outside an urban district when no sign is posted?",
+        "options": [
+          "60 mph",
+          "65 mph",
+          "70 mph",
+          "75 mph"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es el límite predeterminado en una carretera federal o estatal numerada fuera de un distrito urbano cuando no hay letrero?",
+        "options": [
+          "60 mph",
+          "65 mph",
+          "70 mph",
+          "75 mph"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "The statutory default on numbered highways outside urban districts, including FM and RM roads, is 70 mph.",
+      "explanation_es": "El límite legal predeterminado en carreteras numeradas fuera de distritos urbanos, incluidas las FM y RM, es de 70 mph.",
+      "source": "Transp. Code §545.352; Goodlane A5.2"
+    },
+    {
+      "id": "T5-006",
+      "chapter": "A5.2",
+      "en": {
+        "q": "You are driving on a public beach on the Texas coast with no speed sign in sight. What is the maximum speed?",
+        "options": [
+          "15 mph",
+          "20 mph",
+          "25 mph",
+          "30 mph"
+        ]
+      },
+      "es": {
+        "q": "Manejas en una playa pública de la costa de Texas y no ves ningún letrero de velocidad. ¿Cuál es la velocidad máxima?",
+        "options": [
+          "15 mph",
+          "20 mph",
+          "25 mph",
+          "30 mph"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "The speed limit on a Texas beach is 15 mph unless a lower limit is posted.",
+      "explanation_es": "El límite en una playa de Texas es de 15 mph, a menos que se señale uno más bajo.",
+      "source": "Transp. Code §545.352; Goodlane A5.2"
+    },
+    {
+      "id": "T5-007",
+      "chapter": "A5.2",
+      "en": {
+        "q": "Where should you slow down when leaving a freeway?",
+        "options": [
+          "In the left lane before the exit",
+          "On the exit ramp, after leaving the main lanes",
+          "In the main lanes, well before the exit sign",
+          "On the shoulder"
+        ]
+      },
+      "es": {
+        "q": "¿Dónde debes bajar la velocidad al salir de una autopista?",
+        "options": [
+          "En el carril izquierdo antes de la salida",
+          "En la rampa de salida, después de dejar los carriles principales",
+          "En los carriles principales, mucho antes del letrero de salida",
+          "En el acotamiento"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Move into the exit lane early and slow down on the ramp, not on the main lanes, to avoid rear-end crashes.",
+      "explanation_es": "Pásate al carril de salida con anticipación y baja la velocidad en la rampa, no en los carriles principales, para evitar choques por alcance.",
+      "source": "DPS Texas Driver Handbook; Goodlane A5.2"
+    },
+    {
+      "id": "T5-008",
+      "chapter": "A5.2",
+      "en": {
+        "q": "At 4 p.m., heavy rain keeps you from seeing vehicles 1,000 feet ahead. What does Texas law require?",
+        "options": [
+          "Hazard lights only",
+          "Nothing until sunset",
+          "Daytime running lights are enough",
+          "Headlights on"
+        ]
+      },
+      "es": {
+        "q": "A las 4 p. m., la lluvia fuerte no te deja ver vehículos a 1,000 pies. ¿Qué exige la ley de Texas?",
+        "options": [
+          "Solo las intermitentes",
+          "Nada hasta la puesta del sol",
+          "Bastan las luces de circulación diurna",
+          "Faros encendidos"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Headlights are required whenever you cannot clearly see people or vehicles 1,000 feet ahead, day or night.",
+      "explanation_es": "Los faros son obligatorios siempre que no puedas ver con claridad a personas o vehículos a 1,000 pies, de día o de noche.",
+      "source": "Transp. Code §547.302; Goodlane A5.2"
+    },
+    {
+      "id": "T5-009",
+      "chapter": "A5.3",
+      "en": {
+        "q": "Which is a warning sign of highway hypnosis or drowsy driving?",
+        "options": [
+          "Not remembering the last few miles",
+          "Checking mirrors often",
+          "Keeping a 4-second gap",
+          "Feeling hungry"
+        ]
+      },
+      "es": {
+        "q": "¿Cuál es una señal de alerta de hipnosis de carretera o manejo con sueño?",
+        "options": [
+          "No recordar las últimas millas",
+          "Revisar los espejos seguido",
+          "Mantener 4 segundos de distancia",
+          "Tener hambre"
+        ]
+      },
+      "correct": 0,
+      "explanation_en": "Missing exits, drifting, heavy eyelids, and not remembering recent miles all signal dangerous fatigue.",
+      "explanation_es": "Pasarte salidas, salirte del carril, los párpados pesados y no recordar las últimas millas indican un cansancio peligroso.",
+      "source": "DPS Texas Driver Handbook; Goodlane A5.3"
+    },
+    {
+      "id": "T5-010",
+      "chapter": "A5.3",
+      "en": {
+        "q": "A tire blows out at highway speed. What should you do?",
+        "options": [
+          "Brake hard immediately",
+          "Hold the wheel firmly, ease off the gas, steer straight, and brake gently once in control",
+          "Steer sharply to the shoulder",
+          "Shift into neutral and coast"
+        ]
+      },
+      "es": {
+        "q": "Se revienta una llanta a velocidad de carretera. ¿Qué debes hacer?",
+        "options": [
+          "Frenar fuerte de inmediato",
+          "Sujetar el volante con firmeza, soltar el acelerador, seguir derecho y frenar suave cuando tengas el control",
+          "Volantear bruscamente hacia el acotamiento",
+          "Poner neutral y dejarte ir"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "Hard braking or sharp steering after a blowout can cause loss of control. Hold straight and slow gradually.",
+      "explanation_es": "Frenar fuerte o volantear bruscamente después de reventarse una llanta puede hacerte perder el control. Sigue derecho y baja la velocidad poco a poco.",
+      "source": "DPS Texas Driver Handbook; Goodlane A5.3"
+    },
+    {
+      "id": "T5-011",
+      "chapter": "A5.3",
+      "en": {
+        "q": "Which sign wording marks a Texas construction or maintenance work zone under §472.022?",
+        "options": [
+          "SPEED CHECKED BY RADAR",
+          "NO PASSING ZONE",
+          "FINES DOUBLE WHEN WORKERS PRESENT",
+          "DO NOT ENTER"
+        ]
+      },
+      "es": {
+        "q": "¿Qué texto de letrero marca una zona de construcción o mantenimiento en Texas según el §472.022?",
+        "options": [
+          "SPEED CHECKED BY RADAR",
+          "NO PASSING ZONE",
+          "FINES DOUBLE WHEN WORKERS PRESENT",
+          "DO NOT ENTER"
+        ]
+      },
+      "correct": 2,
+      "explanation_en": "A work zone is marked by signs showing where it begins and ends and stating FINES DOUBLE WHEN WORKERS PRESENT.",
+      "explanation_es": "Una zona de obras se marca con letreros que muestran dónde empieza y termina y que dicen FINES DOUBLE WHEN WORKERS PRESENT.",
+      "source": "Transp. Code §472.022; SB 1366 (2025); Goodlane A5.3"
+    },
+    {
+      "id": "T5-012",
+      "chapter": "A5.3",
+      "en": {
+        "q": "A speeding fine would normally be $200. You are cited in a marked work zone with workers present. What range applies?",
+        "options": [
+          "The same range as anywhere else",
+          "Half the normal fine",
+          "Only a warning",
+          "Both the minimum and maximum fines are doubled"
+        ]
+      },
+      "es": {
+        "q": "Una multa por exceso de velocidad normalmente sería de $200. Te multan en una zona de obras señalada con trabajadores presentes. ¿Qué rango aplica?",
+        "options": [
+          "El mismo rango que en cualquier otro lugar",
+          "La mitad de la multa normal",
+          "Solo una advertencia",
+          "Se duplican la multa mínima y la máxima"
+        ]
+      },
+      "correct": 3,
+      "explanation_en": "Under §542.404, both the minimum and maximum fines double for offenses in a work zone when workers are present.",
+      "explanation_es": "Según el §542.404, la multa mínima y la máxima se duplican por infracciones en una zona de obras cuando hay trabajadores presentes.",
+      "source": "Transp. Code §542.404; Goodlane A5.3"
+    },
+    {
+      "id": "T5-013",
+      "chapter": "A5.3",
+      "en": {
+        "q": "Inside a work zone, traffic loosens up and you see no workers. When does the work-zone speed limit end?",
+        "options": [
+          "When you no longer see workers",
+          "At the END ROAD WORK sign",
+          "After the last orange cone in your lane",
+          "At sunset"
+        ]
+      },
+      "es": {
+        "q": "Dentro de una zona de obras, el tráfico se despeja y no ves trabajadores. ¿Cuándo termina el límite de velocidad de la zona?",
+        "options": [
+          "Cuando ya no ves trabajadores",
+          "En el letrero END ROAD WORK",
+          "Después del último cono anaranjado de tu carril",
+          "A la puesta del sol"
+        ]
+      },
+      "correct": 1,
+      "explanation_en": "A posted work-zone limit is regulatory and applies all the way to the END ROAD WORK sign.",
+      "explanation_es": "El límite señalado de la zona de obras es obligatorio y aplica hasta el letrero END ROAD WORK.",
+      "source": "Goodlane A5.3; TxDOT work-zone guidance"
+    }
+  ]
+}

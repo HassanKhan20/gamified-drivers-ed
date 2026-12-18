@@ -1,0 +1,30 @@
+{
+ "A1.1": {
+  "A1.1:0": {
+   "correct": 1,
+   "options": 4
+  },
+  "A1.1:1": {
+   "correct": 0,
+   "options": 3
+  }
+ },
+ "A1.2": {
+  "A1.2:0": {
+   "correct": 2,
+   "options": 4
+  }
+ },
+ "A2.1": {
+  "A2.1:0": {
+   "correct": 0,
+   "options": 4
+  }
+ },
+ "A3.1": {
+  "A3.1:0": {
+   "correct": 3,
+   "options": 4
+  }
+ }
+}

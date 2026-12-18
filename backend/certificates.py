@@ -84,7 +84,8 @@ VERSA_COLUMNS = [
     "Cert. Issue Date", "Instructor Last Name", "Instructor First Name",
     "Instructor License Number", "Void Code", "Replaced Certificate Number",
 ]
-RECORD_TYPES = {"learner": "FLLO", "license": "FDLO"}   # For Learner / Driver License Only
+RECORD_TYPES = {"learner": "FLLO", "license": "FDLO",   # For Learner / Driver License Only
+                "adult": "ADE"}                         # adult course (ADEE-1317), single part
 CERTIFICATE_TYPE = "DEE"              # electronic DEE-964 (allowed: ADE, ADEE, DE, DEE) - unverified pick
 COURSE_TYPE = "PARENT-TAUGHT"
 COURSE_TYPES = {"IN-CAR ONLY", "IN-PERSON TEEN", "IN-PERSON ADULT", "ONLINE TEEN",
@@ -95,6 +96,35 @@ CLASSROOM_HOURS_FULL = 24             # [UPL]: "24 or 32" when all classroom hou
 REPORT_DEADLINE_DAYS = 15             # calendar days, TAC81(g)
 
 HALVES = ("learner", "license")
+
+# ---- adult course: ADEE-1317, single part (reports/Texas adult driver ed
+# requirements.md "ADEE-1317 issuance"; build contract 2026-12-17) ----
+# Signed by a TDLR-licensed instructor (16 TAC §84.503; FAQ: digital signature
+# acceptable), Road Signs / Road Rules results as "P" or a number [FAQ], issued
+# within 15 working days, reported in Versa within 15 calendar days [TAC81(g)].
+# Its numbers come from their own inventory pool ("adult"): an ADE-1317 can
+# never substitute for a DE-964 [TAC43].
+ADULT_HALF = "adult"
+ADULT_FORM = "ADEE-1317"
+ADULT_RECORD_TYPE = "ADE"
+ADULT_CERTIFICATE_TYPE = "ADEE"         # electronic template (allowed: ADE, ADEE) [UPL]
+ADULT_COURSE_TYPE = "ONLINE ADULT"
+ADULT_CLASSROOM_HOURS = 6
+ADULT_SCORE_FORMAT = os.environ.get("GOODLANE_ADULT_SCORE_FORMAT", "percent")   # percent | P
+ADULT_ISSUE_WORKING_DAYS = 15
+POOLS = ("teen", "adult")
+ADULT_CONSENT_TEXT = {
+    "en": ("I certify, as a driver education instructor licensed by TDLR, that the student named on this "
+           "certificate completed the six-hour adult driver education course and passed the road signs and "
+           "road rules examinations with the results shown, and that the information on it is true and "
+           "correct. I understand this certificate is a government record (Texas Penal Code §37.01) and that "
+           "typing my name here is my signature."),
+    "es": ("Certifico, como instructor de educación vial con licencia de TDLR, que el estudiante nombrado en "
+           "este certificado completó el curso de educación vial para adultos de seis horas y aprobó los "
+           "exámenes de señales y de reglas de tránsito con los resultados indicados, y que la información es "
+           "verdadera y correcta. Entiendo que este certificado es un documento gubernamental (Código Penal de "
+           "Texas §37.01) y que escribir mi nombre aquí es mi firma."),
+}
 HOLD_REASON = "unpaid_obligation"     # the only lawful reason to withhold [FAQ]
 
 CONSENT_TEXT = {
@@ -261,6 +291,12 @@ def init_certificates_schema(c: sqlite3.Connection) -> None:
         );
         """
     )
+    # Separate number pools: DE-964 (teen) and ADE-1317 (adult) numbers.
+    for t in ("certificate_batches", "certificate_numbers"):
+        try:
+            c.execute(f"ALTER TABLE {t} ADD COLUMN pool TEXT NOT NULL DEFAULT 'teen'")
+        except sqlite3.OperationalError:
+            pass
 
 
 # ---------------------------------------------------------------- integration adapters
@@ -611,7 +647,9 @@ def parse_number(s: Any) -> int:
 
 
 def import_range(c, first: Any, last: Any, *, purchased_on: Optional[str], reference: Optional[str],
-                 actor_id: Optional[int]) -> dict:
+                 actor_id: Optional[int], pool: str = "teen") -> dict:
+    if pool not in POOLS:
+        raise ValueError("pool must be teen or adult")
     lo, hi = parse_number(first), parse_number(last)
     if hi < lo:
         raise ValueError("last number is below first number")
@@ -623,20 +661,21 @@ def import_range(c, first: Any, last: Any, *, purchased_on: Optional[str], refer
         raise ValueError(f"number {clash} is already in inventory")
     now = _iso(_now())
     cur = c.execute("INSERT INTO certificate_batches (first_number, last_number, count, purchased_on, "
-                    "reference, imported_by, imported_at) VALUES (?,?,?,?,?,?,?)",
-                    (lo, hi, hi - lo + 1, purchased_on, reference, actor_id, now))
+                    "reference, imported_by, imported_at, pool) VALUES (?,?,?,?,?,?,?,?)",
+                    (lo, hi, hi - lo + 1, purchased_on, reference, actor_id, now, pool))
     bid = cur.lastrowid
-    c.executemany("INSERT INTO certificate_numbers (number, batch_id) VALUES (?, ?)",
-                  [(n, bid) for n in range(lo, hi + 1)])
+    c.executemany("INSERT INTO certificate_numbers (number, batch_id, pool) VALUES (?, ?, ?)",
+                  [(n, bid, pool) for n in range(lo, hi + 1)])
     from backend.compliance.audit import log_event
     log_event(c, actor_id, "certificate_numbers_imported", None,
               {"batch_id": bid, "first": lo, "last": hi, "count": hi - lo + 1,
-               "purchased_on": purchased_on, "reference": reference})
-    return {"batch_id": bid, "first": lo, "last": hi, "count": hi - lo + 1}
+               "purchased_on": purchased_on, "reference": reference, "pool": pool})
+    return {"batch_id": bid, "first": lo, "last": hi, "count": hi - lo + 1, "pool": pool}
 
 
-def _next_number(c) -> Optional[int]:
-    row = c.execute("SELECT MIN(number) FROM certificate_numbers WHERE status = 'unissued'").fetchone()
+def _next_number(c, pool: str = "teen") -> Optional[int]:
+    row = c.execute("SELECT MIN(number) FROM certificate_numbers WHERE status = 'unissued' AND pool = ?",
+                    (pool,)).fetchone()
     return row[0] if row and row[0] is not None else None
 
 
@@ -650,9 +689,11 @@ def inventory_report(c) -> dict:
     max_issued = c.execute("SELECT MAX(number) FROM certificate_numbers WHERE status = 'issued'").fetchone()[0]
     # Serial order means nothing unissued may sit below an issued number; such
     # a gap is an unaccounted certificate to report within 15 working days.
+    # Per pool: DE-964 and ADE-1317 numbers are separate serial sequences.
     skipped = [r[0] for r in c.execute(
-        "SELECT number FROM certificate_numbers WHERE status = 'unissued' AND number < ? ORDER BY number",
-        (max_issued or 0,))]
+        "SELECT n.number FROM certificate_numbers n WHERE n.status = 'unissued' AND n.number < "
+        "(SELECT COALESCE(MAX(m.number), 0) FROM certificate_numbers m WHERE m.status = 'issued' "
+        "AND m.pool = n.pool) ORDER BY n.number")]
     # Every issued number must be on a certificate, every certificate on an issued/void number.
     orphan_numbers = [r[0] for r in c.execute(
         "SELECT n.number FROM certificate_numbers n WHERE n.status = 'issued' AND NOT EXISTS "
@@ -670,6 +711,7 @@ def inventory_report(c) -> dict:
         "unissued": counts.get("unissued", 0),
         "void": counts.get("void", 0),
         "next_number": _next_number(c),
+        "next_number_adult": _next_number(c, "adult"),
         "batches": batches,
         "reconciliation": {
             "ok": not (skipped or orphan_numbers or orphan_certs or outside)
@@ -903,6 +945,8 @@ def _issue_from_signature(c, sig_id: int) -> Optional[dict]:
     sig = c.execute("SELECT * FROM certificate_signatures WHERE id = ?", (sig_id,)).fetchone()
     if sig is None or sig["certificate_id"]:
         return None
+    if sig["half"] == ADULT_HALF:
+        return _issue_adult_from_signature(c, sig)
     teen, half, kind = sig["teen_user_id"], sig["half"], sig["kind"]
     if _unpaid_obligation(c, teen):
         return None
@@ -980,6 +1024,166 @@ def void_certificate(c, cert_id: int, code: str, reason: str, actor_id: Optional
     return {"id": cert_id, "status": "void", "void_code": code}
 
 
+# ---------------------------------------------------------------- adult ADEE-1317
+
+def adult_instructor() -> dict:
+    """The licensed instructor who signs ADEE-1317s (env). Name "First Last"."""
+    name = re.sub(r"\s+", " ", os.environ.get("GOODLANE_ADULT_INSTRUCTOR_NAME", "").strip())
+    lic = os.environ.get("GOODLANE_ADULT_INSTRUCTOR_LICENSE", "").strip()
+    parts = name.split(" ") if name else []
+    return {"name": name or None, "first": " ".join(parts[:-1]) or None, "last": parts[-1] if parts else None,
+            "license_number": lic or None}
+
+
+def _adult_score(pct: Optional[int]) -> Optional[str]:
+    if pct is None:
+        return None
+    return "P" if ADULT_SCORE_FORMAT.upper() == "P" else str(pct)
+
+
+def _working_days_since(start: date, end: date) -> int:
+    from backend.family import is_business_day
+    n, d = 0, start
+    while d < end:
+        d += timedelta(days=1)
+        if is_business_day(d):
+            n += 1
+    return n
+
+
+def adult_certificate_status(c, user_id: int) -> Optional[dict]:
+    """None until the course is complete; then the certificate or what's pending."""
+    from backend import adult
+    comp = adult.completion_for(c, user_id)
+    if comp is None:
+        return None
+    cur = _current_certificate(c, user_id, ADULT_HALF)
+    pending = c.execute("SELECT id FROM certificate_signatures WHERE teen_user_id = ? AND half = ? "
+                        "AND certificate_id IS NULL ORDER BY id DESC LIMIT 1", (user_id, ADULT_HALF)).fetchone()
+    done = date.fromisoformat(comp["completion_date"])
+    withheld = _unpaid_obligation(c, user_id)
+    # status: issued | pending_numbers (signed, waiting for a number) |
+    # pending_signature (the licensed instructor hasn't signed yet) | withheld
+    status = ("issued" if cur else "withheld" if withheld
+              else "pending_numbers" if pending else "pending_signature")
+    return {"form": ADULT_FORM, "status": status, "issued": cur is not None,
+            "eligible": not withheld, "missing": ["unpaid_obligation"] if withheld else [],
+            "number": cur["control_number"] if cur else None,
+            "issued_at": cur["issue_date"] if cur else None,
+            "url": f"/api/certificates/{cur['id']}/document" if cur else None,
+            "completion_date": comp["completion_date"],
+            "road_signs": _adult_score(comp["signs_pct"]), "road_rules": _adult_score(comp["laws_pct"]),
+            "certificate": ({"id": cur["id"], "control_number": cur["control_number"],
+                             "issue_date": cur["issue_date"]} if cur else None),
+            "pending_signature_id": pending["id"] if pending else None,
+            "withheld": withheld,
+            "working_days_since_completion": _working_days_since(done, tx_today()),
+            "issue_deadline_working_days": ADULT_ISSUE_WORKING_DAYS}
+
+
+def issue_adult_certificate(c, *, user_id: int, signer: Any, typed_name: str, consent: bool,
+                            ip: Optional[str] = None, user_agent: Optional[str] = None,
+                            lang: str = "en") -> dict:
+    """The licensed instructor (an admin session, typing the instructor's name
+    from GOODLANE_ADULT_INSTRUCTOR_NAME) confirms the completion and signs; the
+    certificate is issued if an adult-pool number is available. Run inside
+    BEGIN IMMEDIATE (serial order)."""
+    from backend import adult
+    from backend.compliance.audit import log_event
+    if not consent:
+        raise CertError(422, "consent_required")
+    ins = adult_instructor()
+    if not ins["name"] or not ins["license_number"]:
+        raise CertError(409, "adult_instructor_not_configured")
+    if _norm(typed_name) != _norm(ins["name"]):
+        raise CertError(422, "typed_name_mismatch")
+    if adult.completion_for(c, user_id) is None:
+        raise CertError(409, "not_eligible", missing=["final_exam_passed"])
+    if adult.adult_enrollment(c, user_id) is None:
+        raise CertError(409, "not_eligible", missing=["adult_enrollment"])
+    if _unpaid_obligation(c, user_id):
+        raise CertError(409, "withheld_unpaid_obligation")
+    if _current_certificate(c, user_id, ADULT_HALF):
+        raise CertError(409, "already_issued")
+    if c.execute("SELECT 1 FROM certificate_signatures WHERE teen_user_id = ? AND half = ? "
+                 "AND certificate_id IS NULL", (user_id, ADULT_HALF)).fetchone():
+        raise CertError(409, "already_signed_pending_numbers")
+    now = _now()
+    cur = c.execute(
+        "INSERT INTO certificate_signatures (teen_user_id, half, kind, replaces_certificate_id, signer_user_id, "
+        "typed_name, consent_text, consent_lang, signed_at, ip, user_agent, reason, retain_until) "
+        "VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
+        (user_id, ADULT_HALF, "original", None, signer["id"], typed_name.strip(),
+         ADULT_CONSENT_TEXT.get(lang, ADULT_CONSENT_TEXT["en"]), lang, _iso(now), ip, (user_agent or "")[:300],
+         f'instructor licence {ins["license_number"]}', _retain(now)))
+    sig_id = cur.lastrowid
+    log_event(c, user_id, "certificate_signed", None,
+              {"signature_id": sig_id, "half": ADULT_HALF, "kind": "original", "signer": signer["id"],
+               "instructor_license": ins["license_number"], "ip": ip})
+    issued = _issue_from_signature(c, sig_id)
+    return {"signature_id": sig_id, "issued": issued is not None,
+            "status": "issued" if issued else "pending_numbers", "certificate": issued}
+
+
+def _issue_adult_from_signature(c, sig) -> Optional[dict]:
+    from backend import adult
+    from backend.compliance.audit import log_event
+    uid = sig["teen_user_id"]
+    if _unpaid_obligation(c, uid):
+        return None
+    comp = adult.completion_for(c, uid)
+    enr = adult.adult_enrollment(c, uid)
+    if comp is None or enr is None:
+        return None
+    number = _next_number(c, "adult")
+    if number is None:
+        return None
+    c.execute("UPDATE certificate_numbers SET status = 'issued', teen_user_id = ?, assigned_at = ? "
+              "WHERE number = ? AND status = 'unissued'", (uid, _iso(_now()), number))
+    try:
+        from backend.provider_info import TDLR_COMPLAINT_CONTACT, licensed_name, provider
+        p = provider()
+        prov = {"licensed_name": licensed_name(), "license_number": p.get("tdlr_license_number"),
+                "address": p.get("address"), "phone": p.get("phone")}
+        complaint = dict(TDLR_COMPLAINT_CONTACT)
+    except Exception:
+        prov, complaint = {}, {}
+    ins = adult_instructor()
+    middle = (enr["student_legal_middle"] or "").strip()
+    now = _now()
+    day = tx_today(now)
+    fields = {
+        "form": ADULT_FORM, "half": ADULT_HALF, "kind": "original", "record_type": ADULT_RECORD_TYPE,
+        "course_type": ADULT_COURSE_TYPE,
+        "student": {"last": enr["student_legal_last"], "first": enr["student_legal_first"],
+                    "middle": middle or None, "middle_initial": middle[:1].upper() or None,
+                    "suffix": enr["student_suffix"], "dob": enr["student_dob"],
+                    "sex": (enr["student_sex"] or "").upper()[:1] or None},
+        "provider": prov,
+        "instructor": {"name": ins["name"], "first": ins["first"], "last": ins["last"],
+                       "license_number": ins["license_number"]},
+        "signature": {"typed_name": sig["typed_name"], "signed_at": sig["signed_at"], "method": "typed electronic"},
+        "classroom_hours": ADULT_CLASSROOM_HOURS,
+        "classroom_completion_date": comp["completion_date"],
+        "road_signs_score": _adult_score(comp["signs_pct"]),
+        "road_rules_score": _adult_score(comp["laws_pct"]),
+        "issue_date": day.isoformat(),
+        "tdlr_complaint_contact": complaint,
+        "control_number": number,
+    }
+    cur = c.execute(
+        "INSERT INTO certificates (teen_user_id, half, kind, control_number, replaces_number, "
+        "replaces_certificate_id, status, issued_at, issue_date, fields_json, signature_id, retain_until) "
+        "VALUES (?,?,?,?,NULL,NULL,'issued',?,?,?,?,?)",
+        (uid, ADULT_HALF, "original", number, _iso(now), day.isoformat(),
+         json.dumps(fields, sort_keys=True, default=str), sig["id"], _retain(now)))
+    cert_id = cur.lastrowid
+    c.execute("UPDATE certificate_signatures SET certificate_id = ? WHERE id = ?", (cert_id, sig["id"]))
+    log_event(c, uid, "certificate_issued", None,
+              {"certificate_id": cert_id, "half": ADULT_HALF, "form": ADULT_FORM, "control_number": number})
+    return certificate_view(c, cert_id)
+
+
 def certificate_view(c, cert_id: int) -> Optional[dict]:
     r = c.execute("SELECT * FROM certificates WHERE id = ?", (cert_id,)).fetchone()
     if not r:
@@ -1028,8 +1232,35 @@ def _clean(v: Any) -> str:
     return re.sub(r"\s+", " ", str(v if v is not None else "").replace(",", " ")).strip()
 
 
+def _adult_cert_row(r: sqlite3.Row, f: dict, *, void: bool) -> dict:
+    """Versa ADE row [UPL]: Record Type ADE, Course Type ONLINE ADULT,
+    Classroom Hours 6, in-car fields blank, the instructor's TDLR licence."""
+    s, ins, p = f.get("student") or {}, f.get("instructor") or {}, f.get("provider") or {}
+    last = s.get("last") or ""
+    if s.get("suffix"):
+        last = f"{last} {s['suffix']}"
+    row = {k: "" for k in VERSA_COLUMNS}
+    row.update({
+        "Record Type": ADULT_RECORD_TYPE, "Certificate Type": ADULT_CERTIFICATE_TYPE,
+        "CertNo": str(r["control_number"]), "Provider Number": p.get("license_number") or _license_number() or "",
+        "Course Type": ADULT_COURSE_TYPE,
+        "LNAME": last, "FNAME": s.get("first") or "", "MINITIAL": s.get("middle_initial") or "",
+        "DOB": mdy(s.get("dob")), "Gender": s.get("sex") or "",
+        "Classroom Hours": str(f.get("classroom_hours", ADULT_CLASSROOM_HOURS)),
+        "Classroom Completion Date": mdy(f.get("classroom_completion_date")),
+        "Cert. Issue Date": mdy(r["issue_date"]),
+        "Instructor Last Name": ins.get("last") or "", "Instructor First Name": ins.get("first") or "",
+        "Instructor License Number": ins.get("license_number") or "",
+    })
+    if void:
+        row["Void Code"] = r["void_code"] or ""
+    return {k: _clean(v) for k, v in row.items()}
+
+
 def _cert_row(c, r: sqlite3.Row, *, void: bool = False) -> dict:
     f = json.loads(r["fields_json"])
+    if r["half"] == ADULT_HALF:
+        return _adult_cert_row(r, f, void=void)
     p = f.get("provider") or {}
     s = f.get("student") or {}
     ins = f.get("instructor") or {}
@@ -1069,7 +1300,10 @@ def _cert_row(c, r: sqlite3.Row, *, void: bool = False) -> dict:
 
 def _number_void_row(n: sqlite3.Row) -> dict:
     row = {k: "" for k in VERSA_COLUMNS}
-    row.update({"Record Type": "FLLO", "Certificate Type": CERTIFICATE_TYPE, "CertNo": str(n["number"]),
+    adult_pool = n["pool"] == "adult"
+    row.update({"Record Type": ADULT_RECORD_TYPE if adult_pool else "FLLO",
+                "Certificate Type": ADULT_CERTIFICATE_TYPE if adult_pool else CERTIFICATE_TYPE,
+                "CertNo": str(n["number"]),
                 "Provider Number": _license_number() or "", "Void Code": n["void_code"] or "NI"})
     return {k: _clean(v) for k, v in row.items()}
 
@@ -1094,9 +1328,12 @@ def validate_versa_row(row: dict, today: Optional[date] = None) -> list[str]:
         if "," in (row.get(k) or ""):
             errs.append(f"{k}: contains a comma")
     rt, vc = row.get("Record Type"), row.get("Void Code") or ""
-    if rt not in ("FLLO", "FDLO"):
-        errs.append("Record Type: must be FLLO or FDLO")
-    if row.get("Certificate Type") not in ("DE", "DEE"):
+    if rt not in ("FLLO", "FDLO", ADULT_RECORD_TYPE):
+        errs.append("Record Type: must be FLLO, FDLO or ADE")
+    if rt == ADULT_RECORD_TYPE:
+        if row.get("Certificate Type") not in ("ADE", "ADEE"):
+            errs.append("Certificate Type: must be ADE or ADEE for the adult course")
+    elif row.get("Certificate Type") not in ("DE", "DEE"):
         errs.append("Certificate Type: must be DE or DEE for a teen course")
     if not _NUM_RX.match(row.get("CertNo") or ""):
         errs.append("CertNo: 6-8 digits, no leading zero, no prefix")
@@ -1132,7 +1369,18 @@ def validate_versa_row(row: dict, today: Optional[date] = None) -> list[str]:
     hours = row.get("Classroom Hours") or ""
     obs, btw = row.get("7Hrs_Observation Hours") or "", row.get("7Hrs_Behind_The_Wheel Hours") or ""
     lab = row.get("Laboratory Completion Date ") or ""
-    if vc == "TR":
+    if rt == ADULT_RECORD_TYPE:
+        if vc in ("TR", "OS"):
+            errs.append("ADE: transfer / out-of-state codes do not apply")
+        if row.get("Course Type") and row["Course Type"] != ADULT_COURSE_TYPE:
+            errs.append("Course Type: ONLINE ADULT for this course")
+        if hours != str(ADULT_CLASSROOM_HOURS):
+            errs.append("Classroom Hours: 6 for the adult course")
+        if obs or btw or lab:
+            errs.append("ADE: leave observation / behind-the-wheel / lab date blank")
+        if not row.get("Classroom Completion Date"):
+            errs.append("Classroom Completion Date: required")
+    elif vc == "TR":
         if rt != "FDLO":
             errs.append("TR: transfers use the FDLO record")
         if not hours.isdigit() or not (6 <= int(hours) < CLASSROOM_HOURS_FULL):
@@ -1178,9 +1426,9 @@ def build_versa_export(c, record_type: str, start: Optional[str], end: Optional[
     """Rows for halves issued (and voids made) in [start, end]. Rows that fail
     validation are left out and listed in `rejected` - one bad row would make
     Versa reject the whole file."""
-    if record_type not in ("FLLO", "FDLO"):
-        raise ValueError("record_type must be FLLO or FDLO")
-    half = "learner" if record_type == "FLLO" else "license"
+    if record_type not in ("FLLO", "FDLO", ADULT_RECORD_TYPE):
+        raise ValueError("record_type must be FLLO, FDLO or ADE")
+    half = {"FLLO": "learner", "FDLO": "license", ADULT_RECORD_TYPE: ADULT_HALF}[record_type]
     start = start or "0000-01-01"
     end = end or "9999-12-31"
     items, rows, rejected = [], [], []
@@ -1200,10 +1448,11 @@ def build_versa_export(c, record_type: str, start: Optional[str], end: Optional[
         errs = validate_versa_row(row, today)
         (rejected.append({"type": "cert_void", "id": r["id"], "CertNo": row["CertNo"], "errors": errs})
          if errs else (rows.append(row), items.append({"type": "cert_void", "id": r["id"]})))
-    if record_type == "FLLO":
+    if record_type in ("FLLO", ADULT_RECORD_TYPE):
+        pool = "adult" if record_type == ADULT_RECORD_TYPE else "teen"
         for n in c.execute(f"SELECT * FROM certificate_numbers WHERE status = 'void' AND void_code = 'NI' "
-                           f"AND substr(voided_at,1,10) BETWEEN ? AND ?{vrep} ORDER BY number",
-                           (start, end)).fetchall():
+                           f"AND pool = ? AND substr(voided_at,1,10) BETWEEN ? AND ?{vrep} ORDER BY number",
+                           (pool, start, end)).fetchall():
             row = _number_void_row(n)
             errs = validate_versa_row(row, today)
             (rejected.append({"type": "number_void", "id": n["number"], "CertNo": row["CertNo"], "errors": errs})
@@ -1300,6 +1549,8 @@ def render_certificate_html(cert: dict) -> str:
     public material describes it - see module docstring). Plain black on white,
     no logo, no colour; classes are styled by certificate.html / the document
     wrapper below."""
+    if cert.get("half") == ADULT_HALF:
+        return render_adult_certificate_html(cert)
     f = cert["fields"]
     s, p, i = f.get("student", {}), f.get("provider", {}), f.get("instructor", {})
     sig = f.get("signature", {})
@@ -1366,6 +1617,52 @@ def render_certificate_html(cert: dict) -> str:
     return f'<section class="dee964{" dee-is-void" if void else ""}" aria-label="DEE-964">{"".join(rows)}</section>'
 
 
+def render_adult_certificate_html(cert: dict) -> str:
+    """ADEE-1317, single part: plain black on white, no logo, no colour [FAQ]."""
+    f = cert["fields"]
+    s, p, i = f.get("student", {}), f.get("provider", {}), f.get("instructor", {})
+    sig, cc = f.get("signature", {}), f.get("tdlr_complaint_contact", {})
+    void = cert["status"] == "void"
+
+    def field(label: str, value: Any, wide: bool = False) -> str:
+        return (f'<div class="dee-field{" dee-wide" if wide else ""}"><span class="dee-label">{_e(label)}</span>'
+                f'<span class="dee-value">{_e(value) if value not in (None, "") else "&nbsp;"}</span></div>')
+
+    rows = ['<div class="dee-head"><div class="dee-agency">TEXAS DEPARTMENT OF LICENSING AND REGULATION<br>'
+            'ADULT DRIVER EDUCATION CERTIFICATE OF COMPLETION &middot; ADEE-1317</div>'
+            f'<div class="dee-control">No. <strong>{_e(cert["control_number"])}</strong></div></div>']
+    if void:
+        rows.append(f'<div class="dee-void">VOID &middot; {_e(cert.get("void_code"))}</div>')
+    rows.append('<div class="dee-grid">'
+                + field("Student last name", (s.get("last") or "") + (f' {s["suffix"]}' if s.get("suffix") else ""))
+                + field("First name", s.get("first")) + field("Middle initial", s.get("middle_initial"))
+                + field("Date of birth", mdy(s.get("dob"))) + field("Gender", s.get("sex")) + "</div>")
+    rows.append('<div class="dee-grid">'
+                + field("Course", "Six-hour adult driver education, online", wide=True)
+                + field("Classroom hours", f.get("classroom_hours"))
+                + field("Course completion date", mdy(f.get("classroom_completion_date"))) + "</div>")
+    rows.append('<div class="dee-grid">'
+                + field("Road signs exam", f.get("road_signs_score"))
+                + field("Road rules exam", f.get("road_rules_score")) + "</div>")
+    rows.append('<div class="dee-grid">'
+                + field("Driver education provider (as licensed)", p.get("licensed_name"), wide=True)
+                + field("Provider licence no.", p.get("license_number")) + "</div>")
+    rows.append('<div class="dee-grid">'
+                + field("Licensed instructor", i.get("name"), wide=True)
+                + field("Instructor TDLR licence no.", i.get("license_number")) + "</div>")
+    rows.append('<div class="dee-grid">'
+                + field("Instructor signature (electronic)", f"/s/ {sig.get('typed_name', '')}", wide=True)
+                + field("Date signed", mdy((sig.get("signed_at") or "")[:10]))
+                + field("Date issued", mdy(f.get("issue_date"))) + "</div>")
+    rows.append('<p class="dee-legal">This certificate is a government record (Texas Penal Code &sect;37.01). '
+                'Altering it or using it falsely is a crime.</p>')
+    if cc:
+        rows.append('<p class="dee-complaint">Complaints about this driver education provider: '
+                    f'{_e(cc.get("name"))}, {_e(cc.get("mail"))}; toll-free {_e(cc.get("phone_toll_free"))}; '
+                    f'{_e(cc.get("phone_local"))}; {_e(cc.get("web"))}</p>')
+    return f'<section class="dee964{" dee-is-void" if void else ""}" aria-label="ADEE-1317">{"".join(rows)}</section>'
+
+
 CERT_DOCUMENT_CSS = """
 body{margin:0;background:#fff;color:#000;font-family:'Manrope',system-ui,sans-serif}
 .dee964{max-width:780px;margin:24px auto;padding:24px;border:1px solid #000;font-size:12px;line-height:1.4}
@@ -1388,7 +1685,7 @@ body{margin:0;background:#fff;color:#000;font-family:'Manrope',system-ui,sans-se
 def render_document(cert: dict) -> str:
     """Standalone printable / PDF-ready document (print to PDF from the browser)."""
     return ("<!DOCTYPE html><html lang=\"en\"><head><meta charset=\"utf-8\">"
-            f"<title>DEE-964 {_e(cert['control_number'])}</title>"
+            f"<title>{_e(cert['fields'].get('form') or 'DEE-964')} {_e(cert['control_number'])}</title>"
             "<link rel=\"stylesheet\" href=\"https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap\">"
             f"<style>{CERT_DOCUMENT_CSS}</style></head><body>{render_certificate_html(cert)}</body></html>")
 
@@ -1416,6 +1713,7 @@ class SignIn(BaseModel):
 class ImportIn(BaseModel):
     first: str = Field(min_length=6, max_length=8)
     last: str = Field(min_length=6, max_length=8)
+    pool: str = Field(default="teen", pattern="^(teen|adult)$")   # DE-964 or ADE-1317 numbers
     purchased_on: Optional[str] = Field(default=None, max_length=10)
     reference: Optional[str] = Field(default=None, max_length=80)
 
@@ -1431,7 +1729,7 @@ class HoldIn(BaseModel):
 
 
 class ExportIn(BaseModel):
-    record_type: str = Field(pattern="^(FLLO|FDLO)$")
+    record_type: str = Field(pattern="^(FLLO|FDLO|ADE)$")
     start: Optional[str] = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
     end: Optional[str] = Field(default=None, pattern=r"^\d{4}-\d{2}-\d{2}$")
     include_reported: bool = False
@@ -1513,7 +1811,7 @@ def build_router(require_user, require_admin, db_factory, client_ip: Callable[[R
             log_event(c, cert["teen_user_id"], "certificate_downloaded", None,
                       {"certificate_id": cert_id, "by": user["id"]})
         return HTMLResponse(render_document(cert), headers={
-            "Content-Disposition": f'inline; filename="DEE-964-{cert["control_number"]}-{cert["half"]}.html"',
+            "Content-Disposition": f'inline; filename="{cert["fields"].get("form") or "DEE-964"}-{cert["control_number"]}-{cert["half"]}.html"',
             "Cache-Control": "no-store"})
 
     @r.post("/api/certificates/{cert_id}/email")
@@ -1551,7 +1849,7 @@ def build_router(require_user, require_admin, db_factory, client_ip: Callable[[R
             try:
                 with _txn(c):
                     res = import_range(c, payload.first, payload.last, purchased_on=payload.purchased_on,
-                                       reference=payload.reference, actor_id=admin["id"])
+                                       reference=payload.reference, actor_id=admin["id"], pool=payload.pool)
                     res["issued_pending"] = issue_pending(c)
             except (ValueError, LookupError) as e:
                 raise _http(e)

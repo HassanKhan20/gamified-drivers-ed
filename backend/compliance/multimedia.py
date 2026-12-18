@@ -98,9 +98,13 @@ def required_media() -> dict[str, list[dict]]:
     from pathlib import Path
     path = Path(__file__).resolve().parent / "required_media.json"
     try:
-        return json.loads(path.read_text(encoding="utf-8"))
+        out = json.loads(path.read_text(encoding="utf-8"))
     except (FileNotFoundError, ValueError):
-        return {}
+        out = {}
+    # Adult course chapters (A7.3 …): adult_required_media.json, written by
+    # scripts/sync_adult_minutes.py. Ids never collide with teen chapter ids.
+    from backend import adult
+    return {**out, **adult.required_media()}
 
 
 def _now() -> float:
