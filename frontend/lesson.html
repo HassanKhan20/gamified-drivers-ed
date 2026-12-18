@@ -65,7 +65,7 @@
   }
   @keyframes pop { 0% { transform: scale(0); } 60% { transform: scale(1.2); } 100% { transform: scale(1); } }
 
-  .reward-row { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin: 24px 0; }
+  .reward-row { display: grid; grid-template-columns: minmax(0, 220px); justify-content: center; gap: 12px; margin: 24px 0; }
   .reward { background: var(--glass); border: 1px solid var(--hairline); border-radius: 10px; padding: 16px; text-align: center; }
   .reward .num{ font-family: var(--font-display); font-size: 26px; font-weight: 800; color: var(--signal); }
   .reward .lbl { font-family: var(--font-body); font-size: 10px; color: var(--ink-500); text-transform: uppercase; letter-spacing: 0.14em; font-weight: 700; margin-top: 6px; }
@@ -795,8 +795,6 @@
         <h2 class="font-display" style="font-size: 32px; font-weight: 800; margin: 0 0 8px; letter-spacing: -0.02em;">${L2('Chapter', 'Capítulo')} ${chapter.id} ${L2('mastered.', 'dominado.')}</h2>
         <p style="color: var(--ink-500); margin: 0 0 8px;" id="completeBlurb"></p>
         <div class="reward-row">
-          <div class="reward"><div class="num">+50</div><div class="lbl">${L2('XP earned', 'XP ganada')}</div></div>
-          <div class="reward"><div class="num">+1</div><div class="lbl">${L2('Streak day', 'Día de racha')}</div></div>
           <div class="reward"><div class="num" id="completedCount">—</div><div class="lbl">${L2('Chapters', 'Capítulos')}</div></div>
         </div>
         <div style="display: flex; gap: 10px; justify-content: center; margin-top: 24px;">
@@ -952,7 +950,8 @@
     }
     stopTimer();
     if (_finishFloorTimer) { clearInterval(_finishFloorTimer); _finishFloorTimer = null; }
-    APEX.bumpStreak();
+    // No XP or streak pop-ups in instruction (16 TAC §84.501(b)); the server
+    // still records XP silently on completion.
     APEX.completeLesson(chapter.id);
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
     try { await APEX.refresh(); } catch (e) {}

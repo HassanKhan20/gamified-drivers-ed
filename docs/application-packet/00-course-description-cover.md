@@ -33,7 +33,7 @@ Taken from `backend/provider_info.py: provider()`. Blank items are not yet set.
 | Language | English and Spanish throughout | `curriculum.js`, `curriculum_es.js` |
 | Structure | 12 modules, 70 chapters | `curriculum-table-of-contents.md` |
 | Classroom time | Chapter floors total 2,400 minutes (Module 1: 420); certificate requires at least 1,440 credited minutes (Module 1 half: 360) | Specification 02 |
-| Instructional content | 1,090.1 minutes measured (1,330.1 with graded tests); below 1,440 | Specification 02 §7 |
+| Instructional content | 1,749.0 min measured content, floors 1,590 min (all floors ≤ measured content; Module One 385 min) | Specification 02 §7 |
 | Graded tests | 12 module tests (Module 1: 20 questions; others: 10) and a 30-question final; 70 % to pass; 3 failures of the same test fail the course | Specification 03 |
 | Banks | 469 questions, English and Spanish | `sample-question-bank.md` |
 | Required videos | TDLR "Flashing Lights" (11.4); TPWD "Never Happens" (11.6) | `curriculum-table-of-contents.md` §2 |

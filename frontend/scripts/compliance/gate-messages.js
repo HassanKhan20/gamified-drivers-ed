@@ -31,6 +31,10 @@
       title = T('Course closed', 'Curso cerrado');
       text = T('The course was failed after 3 failed attempts of the same test (Texas rule 16 TAC §84.501(d)). Course content is closed. Your parent can contact us about the refund rules.',
                'El curso se reprobó después de 3 intentos fallidos de la misma prueba (regla de Texas 16 TAC §84.501(d)). El contenido del curso está cerrado. Tu padre o madre puede contactarnos sobre las reglas de reembolso.');
+    } else if (st.locked_reason === 'course_deadline_passed') {
+      title = T('Course deadline passed', 'Venció la fecha límite del curso');
+      text = T('The date in your enrollment contract for finishing the course has passed, so course content is closed. Your parent can see the details on the parent page and contact us.',
+               'Venció la fecha de tu contrato de inscripción para terminar el curso, así que el contenido del curso está cerrado. Tu padre o madre puede ver los detalles en la página para padres y contactarnos.');
     } else if (st.locked_reason === 'assessment_in_progress') {
       title = T('A test is in progress', 'Hay una prueba en curso');
       text = T('Course chapters are closed while a graded test is open. Finish and submit the test first; it closes by itself when its time runs out.',

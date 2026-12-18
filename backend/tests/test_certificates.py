@@ -396,3 +396,31 @@ def test_drive_totals_from_real_drivelog(client):
     assert t["incar_completed_on"] == "2026-02-04"
     assert t["uncertified_entries"] == 1
     assert t["practice_min"] == 0
+
+
+def test_enrollment_marked_completed_when_license_half_eligible(world):
+    w = world
+    with main_mod().db() as c:
+        eid = c.execute(
+            "INSERT INTO enrollments (parent_user_id, teen_user_id, status, student_legal_first, "
+            "student_legal_last, student_dob, student_address_line1, student_city, student_state, "
+            "student_zip, student_phone, created_at, updated_at, retain_until) VALUES "
+            "(?, ?, 'active', 'Maria', 'Garcia', '2009-03-04', '1 Main St', 'Austin', 'TX', '78701', "
+            "'5125550100', '2026-01-01', '2026-01-01', '2030-01-01')", (w["parent"], w["teen"])).lastrowid
+    w["fam"].enroll(w["teen"], w["parent"], enr_id=eid)
+    login_as(w["client"], w["teen"])
+
+    def status():
+        w["client"].get("/api/certificates/status")
+        with main_mod().db() as c:
+            return c.execute("SELECT status FROM enrollments WHERE id = ?", (eid,)).fetchone()["status"]
+
+    w["fam"].pass_module_one(w["teen"])
+    assert status() == "active"                    # learner half only: still active
+    w["fam"].pass_course(w["teen"])
+    assert status() == "completed"
+    with main_mod().db() as c:
+        ev = [json.loads(r["payload_json"]) for r in c.execute(
+            "SELECT payload_json FROM audit_events WHERE event_type = 'enrollment_status' ORDER BY id")]
+    assert ev[-1]["to"] == "completed" and ev[-1]["enrollment_id"] == eid
+    assert status() == "completed"                 # idempotent

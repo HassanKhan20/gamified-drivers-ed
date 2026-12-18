@@ -169,8 +169,36 @@ def init_retention_schema(c: sqlite3.Connection) -> None:
             c.execute(ddl)
         except sqlite3.OperationalError:
             pass
+    fix_three_year_retention(c)
     backfill_retain_until(c)
     install_delete_guards(c)
+
+
+# Tables that once computed retain_until as 3 x 365 days instead of the shared
+# 3 years + 1 day (RETENTION_DAYS). Their old rows get the missing day once.
+SHORT_RETENTION_TABLES = ("identity_challenges", "clip_views")
+
+
+def fix_three_year_retention(c: sqlite3.Connection) -> dict[str, int]:
+    """One-time: add the missing day to retain_until rows written with 3 x 365.
+    Recorded in data_migrations so it never runs twice."""
+    name = "retain_until_3y_plus_1d_identity_media"
+    c.execute("CREATE TABLE IF NOT EXISTS data_migrations (name TEXT PRIMARY KEY, applied_at TEXT NOT NULL, "
+              "result_json TEXT)")
+    if c.execute("SELECT 1 FROM data_migrations WHERE name = ?", (name,)).fetchone():
+        return {}
+    fixed: dict[str, int] = {}
+    for table in SHORT_RETENTION_TABLES:
+        try:
+            cur = c.execute(f'UPDATE "{table}" SET retain_until = '
+                            "strftime('%Y-%m-%dT%H:%M:%S', retain_until, '+1 day') "
+                            "WHERE retain_until IS NOT NULL")
+            fixed[table] = cur.rowcount
+        except sqlite3.OperationalError:
+            fixed[table] = 0
+    c.execute("INSERT INTO data_migrations (name, applied_at, result_json) VALUES (?, ?, ?)",
+              (name, _iso(_now()), json.dumps(fixed, sort_keys=True)))
+    return fixed
 
 
 def backfill_retain_until(c: sqlite3.Connection) -> dict[str, int]:

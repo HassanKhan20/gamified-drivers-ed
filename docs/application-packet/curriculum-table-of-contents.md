@@ -31,7 +31,7 @@ two files match chapter for chapter.
   floor is 420 minutes. A floor is the minimum active time the server credits before a
   chapter can be completed (Specification 02). Floors are not a measure of how much
   content a chapter contains: see the content-time table in Specification 02 §7
-  (content support 1,090.1 minutes).
+  (content support 1,749.0 minutes; floors 1,590).
 - Every chapter exists in English and Spanish.
 - 13 chapters are **module review checkpoints** (1.5, 1.16, 2.4, 3.4, 4.5, 5.5, 6.5,
   7.4, 8.5, 9.5, 10.4, 11.5, 12.3), 378 floor minutes in total. They carry no new

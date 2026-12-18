@@ -351,7 +351,7 @@ def answer_attempt(client, attempt: dict, n_correct: int | None = None) -> None:
         pos, right = q["position"], key[q["position"]]
         choice = right if pos < n_correct else (right + 1) % len(q["en"]["options"])
         r = client.post(f"/api/assessments/attempts/{attempt['attempt_id']}/answer",
-                        json={"position": pos, "choice": choice})
+                        json={"position": pos, "choice": choice, "change_reason": "reconsidered"})
         assert r.status_code == 200, r.text
 
 

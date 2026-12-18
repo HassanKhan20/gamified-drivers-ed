@@ -48,6 +48,9 @@
   }
   .topbar .lang { color: var(--signal-deep); border: 1px solid var(--hairline); }
   .topbar .lang:hover { background: var(--bg-3); color: var(--ink-50); }
+  .topbar button.lang { background: transparent; line-height: inherit; }
+  .topbar button.lang[aria-pressed="true"] { background: var(--signal-bg); }
+  .topbar button.lang:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--signal-glow); }
   .topbar .prog { color: var(--signal-deep); background: var(--signal-bg); font-weight: 700; cursor: default; }
   .prog-line { position: sticky; top: 60px; z-index: 39; height: 3px; background: var(--bg-3); }
   .prog-line .fill { height: 100%; background: linear-gradient(90deg, var(--signal), var(--signal-soft)); border-radius: 0 999px 999px 0; transition: width 0.5s cubic-bezier(0.16,1,0.3,1); }
@@ -220,6 +223,7 @@
   <a class="back" href="dashboard.html">← Dashboard</a>
   <div class="crumb" id="crumb">Loading…</div>
   <div class="lang" id="langBtn" title="Switch language">EN / ES</div>
+  <button class="lang" id="readAloudBtn" type="button" aria-pressed="false" hidden data-en="Read aloud" data-es="Leer en voz alta">Read aloud</button>
   <div class="prog" id="progText">—</div>
 </div>
 <div class="prog-line"><div class="fill" id="progFill" style="width: 0%"></div></div>
@@ -283,8 +287,47 @@
     return chapter[field];
   }
 
+  // ---------- Read aloud (Web Speech API, same approach as lesson.html's
+  // APEX_SPEAK in scripts/i18n.js: device voice, Spanish or English) ----------
+  const readBtn = document.getElementById('readAloudBtn');
+  const canSpeak = 'speechSynthesis' in window && 'SpeechSynthesisUtterance' in window;
+  function pickVoice() {
+    const voices = speechSynthesis.getVoices();
+    if (!voices.length) return null;
+    const wanted = lang === 'es' ? /^es/ : /^en/;
+    const ranked = voices.filter(v => wanted.test(v.lang)).sort((a, b) => {
+      const score = v => (/(google|natural|neural|premium|enhanced)/i.test(v.name) ? 0 : 1);
+      return score(a) - score(b);
+    });
+    return ranked[0] || null;
+  }
+  function setReadBtn(on) {
+    readBtn.textContent = on ? T('Stop reading', 'Detener lectura') : T('Read aloud', 'Leer en voz alta');
+    readBtn.setAttribute('aria-pressed', on ? 'true' : 'false');
+  }
+  function stopReading() { if (canSpeak) speechSynthesis.cancel(); setReadBtn(false); }
+  if (canSpeak) {
+    readBtn.hidden = false;
+    readBtn.addEventListener('click', () => {
+      if (speechSynthesis.speaking) { stopReading(); return; }
+      const kp = chapterField('keyPoints') || chapter.keyPoints || [];
+      const text = [chapterField('title')].concat(chapterField('body') || [], kp).join(' ');
+      const u = new SpeechSynthesisUtterance(text);
+      u.rate = 0.96; u.pitch = 1.0; u.volume = 1.0;
+      const v = pickVoice();
+      if (v) { u.voice = v; u.lang = v.lang; } else { u.lang = lang === 'es' ? 'es-MX' : 'en-US'; }
+      u.onend = () => setReadBtn(false);
+      u.onerror = () => setReadBtn(false);
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+      setReadBtn(true);
+    });
+    window.addEventListener('pagehide', () => speechSynthesis.cancel());
+  }
+
   // ---------- Render ----------
   function render() {
+    if (canSpeak) setReadBtn(speechSynthesis.speaking);
     const title  = chapterField('title');
     const body   = chapterField('body') || [];
     const rule   = chapterField('rule') || chapter.rule;
@@ -602,7 +645,7 @@
       const r = await fetch('/api/progress/lesson', {
         method: 'POST', credentials: 'include',
         headers: { 'Content-Type': 'application/json' },
-        body: JSON.stringify({ lesson_id: chapter.id, minutes: chapter.minutes, xp: 50 })
+        body: JSON.stringify({ lesson_id: chapter.id })
       });
       if (!r.ok) {
         const body = await r.json().catch(() => ({}));
@@ -623,6 +666,7 @@
   document.getElementById('langBtn').addEventListener('click', () => {
     lang = (lang === 'en') ? 'es' : 'en';
     try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    if (canSpeak) speechSynthesis.cancel();
     render();
     tryEnableNext();
   });
@@ -634,7 +678,7 @@
 
   // ---------- Boot ----------
   try { if (window.APEX && APEX.refresh) await APEX.refresh(); } catch (e) {}
-  if (!(await window.__apexGate)) { showLocked(document.getElementById('reader')); document.querySelectorAll('.bottombar, .prog-line').forEach(n => { n.style.display = 'none'; }); document.getElementById('crumb').textContent = ''; return; }
+  if (!(await window.__apexGate)) { showLocked(document.getElementById('reader')); document.querySelectorAll('.bottombar, .prog-line, #readAloudBtn').forEach(n => { n.style.display = 'none'; }); document.getElementById('crumb').textContent = ''; return; }
   render();
   loadFloorStatus();
   // After a failed module assessment: "review required" note on this chapter.

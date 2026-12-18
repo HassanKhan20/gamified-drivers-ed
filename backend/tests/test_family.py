@@ -254,3 +254,30 @@ def test_reactivate_after_admin_reset(signed_up_client):
         ev = [r["event_type"] for r in c.execute("SELECT event_type FROM audit_events ORDER BY id DESC LIMIT 3")]
         assert "enrollment_reactivated_after_admin_reset" in ev
     assert signed_up_client.get("/api/me").json()["allowedTracks"] == ["teen"]
+
+
+def test_course_content_closes_after_deadline(signed_up_client):
+    """Contract deadline (end_date incl. any extension) passed -> 403 course_deadline_passed."""
+    teen, p, eid = signed_up_client, signed_up_client.parent, signed_up_client.enrollment_id
+    assert teen.get("/api/assessments/status").status_code == 200
+    e = p.get("/api/family/me").json()["enrollments"][0]
+    assert e["deadline_passed"] is False and e["can_extend"] is True and e["days_to_deadline"] > 700
+    full_js = teen.get("/scripts/curriculum.js").text
+    with _db() as c:
+        c.execute("UPDATE enrollments SET end_date = '2020-01-01' WHERE id = ?", (eid,))
+    r = teen.get("/api/assessments/status")
+    assert r.status_code == 403 and r.json()["detail"] == {"error": "course_deadline_passed",
+                                                           "end_date": "2020-01-01"}
+    st = teen.get("/api/compliance/timer/status?lesson_id=1.1").json()
+    assert st["unlocked"] is False and st["locked_reason"] == "course_deadline_passed"
+    assert teen.get("/api/me").json()["courseDeadlinePassed"] == "2020-01-01"
+    assert teen.get("/scripts/curriculum.js").text != full_js        # outline only
+    # The parent sees why, and the extension (which must come before the deadline) is closed.
+    e = p.get("/api/family/me").json()["enrollments"][0]
+    assert e["deadline_passed"] is True and e["can_extend"] is False
+    r = p.post(f"/api/family/enrollments/{eid}/extend")
+    assert r.status_code == 409 and r.json()["detail"]["error"] == "deadline_passed"
+    # An extension granted in time moves end_date, and the course is open again.
+    with _db() as c:
+        c.execute("UPDATE enrollments SET end_date = '2999-01-01' WHERE id = ?", (eid,))
+    assert teen.get("/api/assessments/status").status_code == 200

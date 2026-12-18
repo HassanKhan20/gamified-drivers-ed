@@ -289,7 +289,30 @@ def _minutes(start: str, end: str) -> int:
     return m + 1440 if m <= 0 else m
 
 
+def _clock_min(hhmm: str) -> int:
+    h, m = map(int, hhmm.split(":"))
+    return h * 60 + m
+
+
+def outside_operating_hours(start: str, end: str) -> bool:
+    """True if a drive starts or ends outside 5:00-23:00 local time, or runs
+    past midnight. Behind-the-wheel instruction is limited to 5 a.m.-11 p.m.
+    (16 TAC §84.500(b)(2)(C)); times on the log are the family's local time."""
+    from backend.compliance.config import OPERATING_HOURS_END, OPERATING_HOURS_START
+    lo, hi = OPERATING_HOURS_START * 60, OPERATING_HOURS_END * 60
+    s, e = _clock_min(start), _clock_min(end)
+    return not (lo <= s <= hi and lo <= e <= hi and e > s)
+
+
 def _validate(p: EntryIn, enr) -> dict:
+    if outside_operating_hours(p.start_time, p.end_time):
+        raise HTTPException(status_code=422, detail={
+            "error": "outside_operating_hours", "start_hour": 5, "end_hour": 23,
+            "message_en": "In-car driving can only be logged between 5:00 a.m. and 11:00 p.m. "
+                          "(Texas rule 16 TAC §84.500(b)(2)(C)).",
+            "message_es": "La práctica en el carro solo se puede registrar entre las 5:00 a. m. y las "
+                          "11:00 p. m. (regla de Texas 16 TAC §84.500(b)(2)(C)).",
+        })
     mins = _minutes(p.start_time, p.end_time)
     if mins > 600:
         raise HTTPException(status_code=422, detail={"error": "duration_out_of_range"})

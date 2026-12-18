@@ -279,6 +279,23 @@ def init_assessments_schema(c: sqlite3.Connection) -> None:
             retain_until TEXT NOT NULL
         );
         CREATE INDEX IF NOT EXISTS idx_course_failures_user ON course_failures(user_id);
+
+        -- A changed answer before submission, with the student's reason
+        -- (16 TAC §84.501 changed-answer record). One row per change.
+        CREATE TABLE IF NOT EXISTS assessment_answer_changes (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            item_id INTEGER NOT NULL,
+            attempt_id INTEGER NOT NULL,
+            user_id INTEGER NOT NULL,
+            position INTEGER NOT NULL,
+            from_choice INTEGER NOT NULL,
+            to_choice INTEGER NOT NULL,
+            reason TEXT NOT NULL,
+            reason_note TEXT,
+            changed_at TEXT NOT NULL,
+            retain_until TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_assess_changes_attempt ON assessment_answer_changes(attempt_id);
         """
     )
 
@@ -533,7 +550,8 @@ def test_status(c: sqlite3.Connection, user_id: int, kind: str, module_num: Opti
         "kind": kind,
         "module": module_num,
         "question_count": n,
-        "time_limit_seconds": n * ASSESSMENT_SECONDS_PER_QUESTION,
+        "time_limit_seconds": n * seconds_per_question(c, user_id),
+        "seconds_per_question": seconds_per_question(c, user_id),
         "pass_pct": round(ASSESSMENT_PASS_THRESHOLD * 100),
         "attempts_used": attempts,
         "failed_attempts": failed,
@@ -627,6 +645,13 @@ def _select(c: sqlite3.Connection, user_id: int, kind: str,
 # Attempt lifecycle
 # ---------------------------------------------------------------------------
 
+def seconds_per_question(c: sqlite3.Connection, user_id: int) -> int:
+    """ASSESSMENT_SECONDS_PER_QUESTION scaled by any admin-set accommodation
+    (backend/compliance/accommodations.py, 1.0-2.0)."""
+    from backend.compliance.accommodations import time_multiplier
+    return int(round(ASSESSMENT_SECONDS_PER_QUESTION * time_multiplier(c, user_id)))
+
+
 def _create_attempt(c: sqlite3.Connection, user_id: int, kind: str,
                     module_num: Optional[int], lang: str) -> int:
     n = questions_per_test(kind, module_num)
@@ -638,7 +663,7 @@ def _create_attempt(c: sqlite3.Connection, user_id: int, kind: str,
         (user_id, kind, module_num),
     ).fetchone()["n"] + 1
     now = _utcnow()
-    expires = now + timedelta(seconds=n * ASSESSMENT_SECONDS_PER_QUESTION)
+    expires = now + timedelta(seconds=n * seconds_per_question(c, user_id))
     cur = c.execute(
         "INSERT INTO assessment_attempts (user_id, kind, module_num, attempt_no, lang, question_count, "
         "started_at, expires_at, retain_until) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)",
@@ -855,9 +880,15 @@ class StartIn(BaseModel):
     module: Optional[int] = Field(default=None, ge=1, le=MODULE_COUNT)
 
 
+CHANGE_REASONS = ("misread", "reconsidered", "misclick", "other")
+
+
 class AnswerIn(BaseModel):
     position: int = Field(ge=0, le=99)
     choice: int = Field(ge=0, le=9)
+    # Required when this replaces an answer already given (see answer()).
+    change_reason: Optional[Literal["misread", "reconsidered", "misclick", "other"]] = None
+    change_note: Optional[str] = Field(default=None, max_length=200)
 
 
 class ResetIn(BaseModel):
@@ -957,6 +988,18 @@ def bind_routes(require_student, require_admin, db_factory):
                     raise HTTPException(status_code=422, detail={"error": "invalid_choice"})
                 bank_choice = perm[payload.choice]
                 changed = it["choice"] is not None and it["choice"] != bank_choice
+                if changed and not payload.change_reason:
+                    raise HTTPException(status_code=422, detail={
+                        "error": "change_reason_required", "reasons": list(CHANGE_REASONS)})
+                now = _utcnow()
+                if changed:
+                    c.execute(
+                        "INSERT INTO assessment_answer_changes (item_id, attempt_id, user_id, position, "
+                        "from_choice, to_choice, reason, reason_note, changed_at, retain_until) "
+                        "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                        (it["id"], attempt_id, user["id"], payload.position, it["choice"], bank_choice,
+                         payload.change_reason, (payload.change_note or "").strip() or None,
+                         _ts(now), _retain(now)))
                 c.execute(
                     "UPDATE assessment_items SET choice = ?, display_choice = ?, answered_at = ?, "
                     "answer_changes = answer_changes + ? WHERE id = ?",
@@ -966,6 +1009,7 @@ def bind_routes(require_student, require_admin, db_factory):
                 log_event(c, user["id"], "assessment_answer", None, {
                     "attempt_id": attempt_id, "position": payload.position,
                     "question_id": it["question_id"], "choice": bank_choice, "changed": changed,
+                    "change_reason": payload.change_reason if changed else None,
                 })
                 answered = c.execute(
                     "SELECT COUNT(*) AS n FROM assessment_items WHERE attempt_id = ? AND choice IS NOT NULL",
@@ -993,6 +1037,9 @@ def bind_routes(require_student, require_admin, db_factory):
             resets = [dict(r) for r in c.execute(
                 "SELECT id, kind, module_num, reason, admin_user_id, created_at FROM assessment_resets "
                 "WHERE user_id = ? ORDER BY id", (user_id,))]
+            changes = [dict(r) for r in c.execute(
+                "SELECT attempt_id, position, from_choice, to_choice, reason, reason_note, changed_at "
+                "FROM assessment_answer_changes WHERE user_id = ? ORDER BY id", (user_id,))]
             failures = [dict(r) for r in c.execute(
                 "SELECT id, kind, module_num, attempt_id, failed_at, enrollment_id, reset_id "
                 "FROM course_failures WHERE user_id = ? ORDER BY id", (user_id,))]
@@ -1006,6 +1053,7 @@ def bind_routes(require_student, require_admin, db_factory):
                 "resets": resets,
                 "course_failures": failures,
                 "reviews": reviews,
+                "answer_changes": changes,
             }
 
     @admin_router.post("/users/{user_id}/reset")

@@ -27,7 +27,6 @@ wall_clock_credit`), plus the daily cap, forced breaks and identity rules
 |---|---|---|
 | `frontend/scripts/compliance/timer.js` (`startTimer`) | `read.html`, `lesson.html`, `topic.html` | counts active seconds, pauses, posts ticks |
 | `frontend/scripts/compliance/tamper.js` (`startTamperWatch`) | the same three pages | tamper signals |
-| `frontend/scripts/compliance/hours-banner.js` | pages that load `scripts/compliance/bootstrap.js` (including `read.html`, `lesson.html`, `topic.html`, `assessment.html`) | outside-hours notice (Specification 02) |
 
 Graded tests (`assessment.html`) do not load these scripts; their limits are enforced by
 the server (Specification 03).

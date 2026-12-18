@@ -532,6 +532,8 @@ def init_db() -> None:
         init_audit_schema(c)
         init_timer_schema(c)
         init_identity_schema(c)
+        from backend.compliance.accommodations import init_accommodations_schema
+        init_accommodations_schema(c)
         init_multimedia_schema(c)
         init_lockouts_schema(c)
         from backend.compliance.quiz import init_quiz_schema
@@ -756,6 +758,12 @@ def _require_track(track: str):
             tracks = _billing.allowed_tracks(c, user["id"])
         if track not in tracks:
             raise HTTPException(status_code=402, detail={"error": "not_entitled", "required_track": track})
+        if track == "teen":
+            # Contract completion deadline (+ any extension) passed: content closed.
+            with db() as c:
+                ended = _billing.course_deadline_passed(c, user["id"])
+            if ended:
+                raise HTTPException(status_code=403, detail={"error": "course_deadline_passed", "end_date": ended})
         return user
     return dep
 
@@ -1224,6 +1232,7 @@ def me(user: sqlite3.Row = Depends(require_user)):
     with db() as c:
         skus = _billing.active_skus(c, user["id"])
         tracks = sorted(_billing.allowed_tracks(c, user["id"]))
+        deadline_passed = _billing.course_deadline_passed(c, user["id"])
         needs_legal = _legal.needs_acceptance(c, user["id"])
     # Never include password_hash, google_sub, session or reset tokens here.
     return {
@@ -1231,6 +1240,7 @@ def me(user: sqlite3.Row = Depends(require_user)):
         "progress": serialize_progress(user["id"]),
         "entitlements": skus,
         "allowedTracks": tracks,
+        "courseDeadlinePassed": deadline_passed,
         "emailVerified": bool(user["email_verified_at"]),
         "needsLegalAcceptance": needs_legal,
         "legalVersions": {"terms": _legal.TERMS_VERSION, "privacy": _legal.PRIVACY_VERSION},
@@ -1827,7 +1837,10 @@ app.include_router(compliance_quiz.router)
 from backend.compliance import assessments as compliance_assessments  # ENGINE: graded tests
 compliance_assessments.bind_routes(require_teen, require_admin, db)
 app.include_router(compliance_assessments.router); app.include_router(compliance_assessments.admin_router)
-compliance_identity.bind_routes(require_user, db)
+compliance_identity.bind_routes(require_user, db, require_admin)
+from backend.compliance import accommodations as compliance_accommodations
+compliance_accommodations.bind_routes(require_admin, db)
+app.include_router(compliance_accommodations.admin_router)
 compliance_multimedia.bind_routes(require_user, db)
 compliance_lockouts.bind_routes(require_user, require_admin, db)
 compliance_spacedrep.bind_routes(require_user, db)
@@ -1838,6 +1851,7 @@ family.bind_routes(require_user, require_admin, db, _client_ip)
 drivelog.bind_routes(require_user, db)
 app.include_router(compliance_timer.router)
 app.include_router(compliance_identity.router)
+app.include_router(compliance_identity.admin_router)
 app.include_router(compliance_multimedia.router)
 app.include_router(compliance_lockouts.router)
 app.include_router(compliance_lockouts.admin_router)
@@ -1926,6 +1940,8 @@ def _session_tracks(request: Request):
     import backend.billing as _billing
     with db() as c:
         tracks = set(_billing.allowed_tracks(c, user["id"]))
+        if "teen" in tracks and _billing.course_deadline_passed(c, user["id"]):
+            tracks.discard("teen")  # contract deadline passed: course content closed
     if user["role"] != "teen":
         tracks.discard("teen")  # the student course is for student accounts
     return user, tracks

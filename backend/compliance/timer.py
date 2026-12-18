@@ -186,9 +186,16 @@ def unlock_state(db: sqlite3.Connection, user_id: int, chapter_id: str) -> dict:
     Reasons: ``course_failed`` (3 failed attempts of a test — nothing opens),
     ``assessment_in_progress`` (a graded attempt is open), ``previous_chapter``
     (chapters open in order), ``module_assessment`` (the first chapter of
-    module N+1 needs module N's assessment passed; ``module`` = N).
+    module N+1 needs module N's assessment passed; ``module`` = N),
+    ``course_deadline_passed`` (the contract end date, plus any extension, is past).
     """
     from backend.compliance import assessments
+    try:
+        from backend.billing import course_deadline_passed
+        if course_deadline_passed(db, user_id):
+            return {"unlocked": False, "reason": "course_deadline_passed", "module": None}
+    except ImportError:
+        pass
     lock = assessments.content_lock_reason(db, user_id)
     if lock:
         return {"unlocked": False, "reason": lock, "module": None}

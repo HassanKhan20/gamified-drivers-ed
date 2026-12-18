@@ -29,7 +29,7 @@
 
 ## Working conventions
 
-- **Backend edits** must not break `pytest` (currently 270/270). Run
+- **Backend edits** must not break `pytest` (currently 299/299). Run
   `PYTHONIOENCODING=utf-8 python -m pytest backend/tests/ -q` before claiming done.
 - **Frontend edits** must keep the server responding — hit
   `http://127.0.0.1:8000/api/health` after any change to backend routing.

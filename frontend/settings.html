@@ -174,6 +174,33 @@
   </div>
 
   <!-- PASSWORD -->
+  <div class="card" id="admin-2fa" hidden>
+    <div class="card-head">
+      <span class="ico-tile c-purple" data-icon="locked-with-key"></span>
+      <h2 class="card-title" data-en="Admin two-step sign-in" data-es="Verificación en dos pasos (administrador)">Admin two-step sign-in</h2>
+    </div>
+    <p class="card-sub" id="mfaIntro"></p>
+    <div id="mfaSetup" hidden>
+      <p class="card-sub" data-en="Add this key to an authenticator app (Google Authenticator, 1Password, Authy…), then enter the 6-digit code it shows."
+                         data-es="Agrega esta clave a una app de autenticación (Google Authenticator, 1Password, Authy…) y escribe el código de 6 dígitos que muestra.">Add this key to an authenticator app, then enter the 6-digit code it shows.</p>
+      <p><code id="mfaSecret"></code></p>
+      <p><a id="mfaUri" href="#" data-en="Open in authenticator app" data-es="Abrir en la app de autenticación">Open in authenticator app</a></p>
+    </div>
+    <div id="mfaCodeBox" hidden>
+      <div class="one">
+        <label for="mfaCode" data-en="6-digit code (or a recovery code)" data-es="Código de 6 dígitos (o un código de recuperación)">6-digit code (or a recovery code)</label>
+        <input id="mfaCode" inputmode="text" autocomplete="one-time-code" maxlength="40" />
+      </div>
+      <div class="btn-row"><button class="btn btn-primary" id="mfaSubmit" data-en="Verify" data-es="Verificar">Verify</button></div>
+    </div>
+    <div id="mfaCodes" hidden>
+      <p class="card-sub" data-en="Save these recovery codes somewhere safe. Each works once if you lose your phone. They won't be shown again."
+                         data-es="Guarda estos códigos de recuperación en un lugar seguro. Cada uno funciona una vez si pierdes tu teléfono. No se volverán a mostrar.">Save these recovery codes somewhere safe.</p>
+      <pre id="mfaCodeList"></pre>
+    </div>
+    <p class="card-sub" id="mfaMsg" role="status"></p>
+  </div>
+
   <div class="card">
     <div class="card-head">
       <span class="ico-tile c-purple" data-icon="locked-with-key"></span>
@@ -547,6 +574,7 @@
   });
 })();
 </script>
+<script src="scripts/admin-2fa-settings.js"></script>
 <script src="scripts/provider.js"></script>
 </body>
 </html>

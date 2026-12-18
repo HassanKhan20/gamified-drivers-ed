@@ -127,3 +127,21 @@ def test_legacy_btw_rows_migrate_as_practice(client, monkeypatch):
 
 def test_old_btw_routes_are_gone(signed_up_client):
     assert signed_up_client.parent.post("/api/btw_drives", json={"date": TODAY, "duration_min": 30}).status_code in (404, 405)
+
+
+def test_in_car_entries_limited_to_5am_11pm(signed_up_client):
+    """16 TAC §84.500(b)(2)(C): behind-the-wheel time only 5:00-23:00 local."""
+    p, eid = signed_up_client.parent, signed_up_client.enrollment_id
+    for start, end in (("04:30", "05:30"), ("22:30", "23:15"), ("23:30", "00:30"), ("04:59", "05:00")):
+        r = p.post("/api/drivelog", json=_entry(eid, start_time=start, end_time=end, is_night=True))
+        assert r.status_code == 422, (start, end, r.text)
+        d = r.json()["detail"]
+        assert d["error"] == "outside_operating_hours" and d["message_en"] and d["message_es"]
+    # The edges themselves are allowed.
+    assert p.post("/api/drivelog", json=_entry(eid, start_time="05:00", end_time="06:00")).status_code == 200
+    assert p.post("/api/drivelog", json=_entry(eid, start_time="22:00", end_time="23:00",
+                                               is_night=True)).status_code == 200
+    # Edits are checked too.
+    entry = p.post("/api/drivelog", json=_entry(eid)).json()["entry"]
+    r = p.put(f"/api/drivelog/{entry['id']}", json={**_entry(eid, end_time="23:30"), "reason": "late fix"})
+    assert r.status_code == 422 and r.json()["detail"]["error"] == "outside_operating_hours"

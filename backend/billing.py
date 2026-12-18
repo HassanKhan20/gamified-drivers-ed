@@ -118,17 +118,35 @@ def grant_entitlement(db: sqlite3.Connection, user_id: int, sku: str, source: st
 
 
 def _active_role(db: sqlite3.Connection, user_id: int) -> Optional[str]:
-    """'parent' / 'teen' if the user is on an active enrolment, else None."""
+    """'parent' / 'teen' if the user is on an active or completed enrolment
+    (a completed course stays open for review and certificates), else None.
+    The contract deadline is enforced separately (course_deadline_passed)."""
     try:
         row = db.execute(
             "SELECT CASE WHEN parent_user_id = ? THEN 'parent' ELSE 'teen' END AS r FROM enrollments "
-            "WHERE status = 'active' AND (parent_user_id = ? OR teen_user_id = ?) "
-            "ORDER BY (parent_user_id = ?) DESC LIMIT 1",
+            "WHERE status IN ('active', 'completed') AND (parent_user_id = ? OR teen_user_id = ?) "
+            "ORDER BY (parent_user_id = ?) DESC, (status = 'active') DESC LIMIT 1",
             (user_id, user_id, user_id, user_id),
         ).fetchone()
     except sqlite3.OperationalError:   # enrollments table not created yet
         return None
     return row["r"] if row else None
+
+
+def course_deadline_passed(db: sqlite3.Connection, user_id: int) -> Optional[str]:
+    """The enrolment end date if this student's active enrolment is past its
+    contract deadline (end_date, which already includes any granted
+    extension; Texas calendar date), else None. 16 TAC §84.82(b)(12)."""
+    try:
+        row = db.execute(
+            "SELECT end_date FROM enrollments WHERE status = 'active' AND teen_user_id = ? "
+            "AND end_date IS NOT NULL ORDER BY id DESC LIMIT 1", (user_id,)).fetchone()
+    except sqlite3.OperationalError:
+        return None
+    if not row:
+        return None
+    from backend.family import _now as _fam_now, tx_date
+    return row["end_date"] if tx_date(_fam_now()).isoformat() > row["end_date"] else None
 
 
 def active_skus(db: sqlite3.Connection, user_id: int) -> list[str]:

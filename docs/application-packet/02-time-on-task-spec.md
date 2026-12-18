@@ -167,77 +167,48 @@ not run the timer, and course content stays locked while an attempt is open.
 
 ## 6. Operating hours
 
-`frontend/scripts/compliance/hours-banner.js: checkHours` shows a bilingual warning
-between 11 p.m. and 5 a.m. **by the device clock** and logs
-`outside_hours_session_started`. It does not block and the server still credits the
-time. The hours come from `config.py` (`OPERATING_HOURS_START = 5`, `_END = 23`),
-whose comment cites 16 TAC §84.600; that citation and whether the window applies to
-self-paced online classroom work are open questions (section 8).
+The 5 a.m.–11 p.m. window applies to behind-the-wheel instruction (16 TAC
+§84.500(b)(2)(C)), not online classroom work. `backend/drivelog.py` rejects in-car
+log entries outside 05:00–23:00 local time; the classroom shows no hours warning.
 
 ---
 
 ## 7. Content time (§84.501-style), per module
 
 ### 7.1 Method
+Measured content per chapter = words of all instructional text the student reads
+(body, key points, worked examples, scenarios and their outcomes, rule cards) ÷ 180
+wpm + 1.5 min per knowledge-check question + required video duration. Checkpoint
+chapters count the module key-point review they display. Graded module tests and
+the final exam are **not** counted.
 
-Computed on 2026-12-16 with a script kept outside the repository, from
-`frontend/scripts/curriculum.js` (English) and the assessment banks:
+### 7.2 Results (2026-12-17)
+After the December 2026 content expansion every chapter's minute floor was set to
+**no more than its measured content** (floor = min(previous floor, measured
+content, rounded down)), so no chapter's timer exceeds what its material supports.
 
-- **Words:** all instructional text of each chapter (title, body, key points, worked
-  examples, mini-scenarios, scenario set-up, choices, consequences, rules, walkthroughs).
-  Knowledge-check questions are not counted as words (they are counted as questions),
-  nor are retired `exam[]` items, ids, or URLs.
-- **Reading time:** words ÷ 180.
-- **Knowledge-check time:** 1.5 minutes per chapter knowledge-check question (the
-  §84.501 ceiling of 90 s per question, so this is an upper bound).
-- **Video:** the duration of the two required videos (`media[].durationSec`).
-- **Secure test time:** 1.5 minutes per question of the module test (20 for Module 1,
-  10 for the others) and of the 30-question final exam. Shown separately because test
-  time is not credited by the timer (section 5).
-
-### 7.2 Results
-
-| Module | Chapters | Minute floor | Words | Reading (words ÷ 180) | Knowledge-check Qs | KC time (× 1.5) | Required video | **Content support** | Support − floor | Module test Qs | Test time (× 1.5) | Support + test |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| 1 Driver Education & the Highway Transportation System | 16 | 420 | 21,251 | 118.1 | 172 | 258.0 | 0.0 | **376.1** | −43.9 | 20 | 30.0 | 406.1 |
-| 2 Driving Tasks & Procedures | 5 | 205 | 3,950 | 21.9 | 28 | 42.0 | 0.0 | **63.9** | −141.1 | 10 | 15.0 | 78.9 |
-| 3 Vehicle Operation | 4 | 175 | 3,351 | 18.6 | 24 | 36.0 | 0.0 | **54.6** | −120.4 | 10 | 15.0 | 69.6 |
-| 4 Performing Basic Maneuvers | 5 | 200 | 2,974 | 16.5 | 26 | 39.0 | 0.0 | **55.5** | −144.5 | 10 | 15.0 | 70.5 |
-| 5 Sharing the Roadway | 6 | 240 | 6,218 | 34.5 | 38 | 57.0 | 0.0 | **91.5** | −148.5 | 10 | 15.0 | 106.5 |
-| 6 Hazardous Conditions | 6 | 240 | 6,004 | 33.4 | 34 | 51.0 | 0.0 | **84.4** | −155.6 | 10 | 15.0 | 99.4 |
-| 7 Alcohol, Drugs & Impairment | 4 | 175 | 2,666 | 14.8 | 22 | 33.0 | 0.0 | **47.8** | −127.2 | 10 | 15.0 | 62.8 |
-| 8 Buying & Maintaining a Vehicle | 5 | 170 | 3,699 | 20.6 | 28 | 42.0 | 0.0 | **62.5** | −107.5 | 10 | 15.0 | 77.5 |
-| 9 Texas-Specific Laws | 5 | 200 | 4,901 | 27.2 | 28 | 42.0 | 0.0 | **69.2** | −130.8 | 10 | 15.0 | 84.2 |
-| 10 Emergencies & Crashes | 4 | 175 | 2,713 | 15.1 | 18 | 27.0 | 0.0 | **42.1** | −132.9 | 10 | 15.0 | 57.1 |
-| 11 Texas Civic Responsibilities | 7 | 140 | 5,883 | 32.7 | 38 | 57.0 | 26.7 | **116.4** | −23.6 | 10 | 15.0 | 131.4 |
-| 12 Personal Responsibilities | 3 | 60 | 1,444 | 8.0 | 12 | 18.0 | 0.0 | **26.0** | −34.0 | 10 | 15.0 | 41.0 |
-| **Total** | 70 | **2,400** | 65,054 | 361.4 | 468 | 702.0 | 26.7 | **1,090.1** | −1,309.9 | 130 | 195.0 | 1,285.1 |
-
-Final exam: 30 questions × 1.5 = 45.0 min.
-
-| Summary | Minutes | vs 1,440 required | vs 1,320 POI module minimum |
-|---|---:|---:|---:|
-| Content support (reading + knowledge checks + video) | **1,090.1** | −349.9 | −229.9 |
-| + module tests (195.0) + final exam (45.0) | **1,330.1** | −109.9 | +10.1 |
-| Minute floors enforced by the timer | 2,400 | +960 | +1,080 |
-
-Sensitivity: the knowledge-check explanations shown after each answer ("why" text)
-contain 10,546 words (58.6 min). Counting them as reading raises the content support
-to 1,148.7 min and the total with tests to 1,388.7 min. Both are still below 1,440.
+| Module | Chapters | Floor (min) | Measured content (min) |
+|---|---|---|---|
+| 1 | 16 | 385 | 395.0 |
+| 2 | 5 | 125 | 128.5 |
+| 3 | 4 | 89 | 91.2 |
+| 4 | 5 | 92 | 106.7 |
+| 5 | 6 | 142 | 145.0 |
+| 6 | 6 | 142 | 144.6 |
+| 7 | 4 | 86 | 88.2 |
+| 8 | 5 | 113 | 123.8 |
+| 9 | 5 | 106 | 116.8 |
+| 10 | 4 | 78 | 87.9 |
+| 11 | 7 | 113 | 176.7 |
+| 12 | 6 | 119 | 144.6 |
+| **Total** | 73 | **1590** | **1749.0** |
 
 ### 7.3 What this means
-
-- **Total content support is below the 1,440-minute requirement**, with or without the
-  secure tests. The timer enforces 2,400 floor minutes, but about 1,310 of them are
-  seat time the content does not support under the §84.501 formula.
-- Module One's content (376 min) does support its 360-minute minimum.
-- The 13 module-review ("checkpoint") chapters carry 378 floor minutes but add no new
-  content: they re-display the key points of the module's other chapters.
-- Chapter 11.4's floor (15 min) is shorter than its required video (16 min 5 s).
-
-These are listed in "Known gaps" below and in the packet README.
-
----
+- Total floors: **1590 min** (≥ 1,440 required, 16 TAC §84.500(b)(1)(A)(i)).
+- Module One floors: **385 min** (≥ 360 required for the learner-licence half).
+- Floors are all ≤ measured content; the course is not padded by timers.
+- The measure is an estimate in the spirit of the §84.501 safe harbor; whether TDLR
+  applies it to a parent-taught online course is open question C-22.
 
 ## 8. Known gaps and open questions
 

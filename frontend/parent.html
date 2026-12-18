@@ -36,6 +36,7 @@
   <section class="fam-card parent-only" id="enrCard" hidden>
     <h2 data-en="Enrollment" data-es="Inscripción">Enrollment</h2>
     <dl class="fam-kv" id="enrKv"></dl>
+    <div id="enrDeadline"></div>
     <div class="fam-actions no-print" id="enrActions"></div>
     <div id="inviteBox" hidden>
       <h3 data-en="Invite code for your teen" data-es="Código de invitación para tu adolescente">Invite code</h3>
@@ -206,6 +207,17 @@
     if (e.can_extend) a.push('<button class="btn btn-secondary" type="button" data-act="extend">' + esc(T('Request 1-year extension', 'Pedir prórroga de 1 año')) + '</button>');
     if (['draft', 'signed', 'active', 'failed'].indexOf(e.status) !== -1) a.push('<button class="btn btn-secondary" type="button" data-act="cancel">' + esc(T('Cancel enrollment', 'Cancelar inscripción')) + '</button>');
     $('enrActions').innerHTML = a.join('');
+    // Course deadline (contract end date, incl. any extension).
+    var dl = '';
+    if (e.deadline_passed) {
+      dl = '<p class="fam-warn" role="status">' + esc(T('The course deadline (' + GLF.mdy(e.end_date) + ') has passed, so the course content is closed for your teen. An extension had to be requested before that date. If you think this is wrong, contact us.',
+        'Venció la fecha límite del curso (' + GLF.mdy(e.end_date) + '), así que el contenido del curso está cerrado para tu adolescente. La prórroga se debía pedir antes de esa fecha. Si crees que es un error, escríbenos.')) + '</p>';
+    } else if (e.status === 'active' && e.days_to_deadline != null && e.days_to_deadline <= 90) {
+      dl = '<p class="fam-note" role="status">' + esc(T('The course must be finished by ' + GLF.mdy(e.end_date) + ' (' + e.days_to_deadline + ' days left). After that date course content closes.',
+        'El curso se debe terminar antes del ' + GLF.mdy(e.end_date) + ' (quedan ' + e.days_to_deadline + ' días). Después de esa fecha el contenido del curso se cierra.')) +
+        (e.can_extend ? ' ' + esc(T('You can request a one-time 1-year extension at no charge with the button below.', 'Puedes pedir una sola prórroga de 1 año sin costo con el botón de abajo.')) : '') + '</p>';
+    }
+    $('enrDeadline').innerHTML = dl;
     $('inviteBox').hidden = true;
 
     var m = '';

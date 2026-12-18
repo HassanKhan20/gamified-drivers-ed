@@ -60,6 +60,11 @@
   .chips { display: flex; gap: 8px; flex-wrap: wrap; margin: 10px 0 0; padding: 0; list-style: none; }
   .chips a { display: inline-flex; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--hairline-strong); color: var(--ink-50); font-weight: 600; font-size: 13.5px; }
   .chips a:hover { background: var(--bg-3); }
+  .change-box { border: 1px solid var(--hairline-strong); background: var(--bg-3); border-radius: 14px; padding: 14px 16px; margin: 6px 0 0; }
+  .change-box label { display: block; font-weight: 700; color: var(--ink-50); margin: 0 0 8px; }
+  .change-box select { width: 100%; font: inherit; color: var(--ink-50); background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 10px; padding: 10px 12px; }
+  .change-box select:focus-visible { outline: none; box-shadow: 0 0 0 3px var(--signal-glow); border-color: var(--signal); }
+  .change-box .actions { margin-top: 12px; }
 </style>
 </head>
 <body>
@@ -161,8 +166,8 @@
           '<li><div class="num">' + rem + ' / ' + st.max_failed_attempts + '</div><div class="lbl">' + esc(T('Attempts left', 'Intentos restantes')) + '</div></li>' +
         '</ul>' +
         '<ul class="rules">' +
-          '<li>' + esc(T('One question at a time. You can go back, change answers and see which questions are still unanswered before you submit.',
-                         'Una pregunta a la vez. Puedes regresar, cambiar respuestas y ver qué preguntas faltan antes de enviar.')) + '</li>' +
+          '<li>' + esc(T('One question at a time. You can go back, change answers (you will be asked why) and see which questions are still unanswered before you submit.',
+                         'Una pregunta a la vez. Puedes regresar, cambiar respuestas (te preguntaremos por qué) y ver qué preguntas faltan antes de enviar.')) + '</li>' +
           '<li>' + esc(T('The clock keeps running if you leave. When time runs out, the test is submitted and unanswered questions count as wrong.',
                          'El reloj sigue corriendo si sales. Cuando se acaba el tiempo, la prueba se envía y las preguntas sin responder cuentan como incorrectas.')) + '</li>' +
           '<li>' + esc(T('You will see your score and whether you passed. You will not see which answers were right or wrong.',
@@ -247,6 +252,7 @@
             '<label class="opt"><input type="radio" name="opt" value="' + i + '"' + (q.answer === i ? ' checked' : '') + ' /> <span>' + esc(o) + '</span></label>'
           ).join('') +
           '</fieldset>' +
+          '<div id="changeBox" aria-live="polite"></div>' +
         '</form>' +
         '<div class="actions">' +
           '<button type="button" class="btn btn-secondary" id="prevBtn"' + (idx === 0 ? ' disabled' : '') + '>' + esc(T('← Previous', '← Anterior')) + '</button>' +
@@ -256,20 +262,52 @@
             : '<button type="button" class="btn btn-primary" id="nextBtn">' + esc(T('Review and submit →', 'Revisar y enviar →')) + '</button>') +
         '</div>' +
       '</section>';
-    view.querySelectorAll('input[name="opt"]').forEach(inp => inp.addEventListener('change', () => saveAnswer(parseInt(inp.value, 10))));
+    view.querySelectorAll('input[name="opt"]').forEach(inp => inp.addEventListener('change', () => pickAnswer(parseInt(inp.value, 10))));
     document.getElementById('prevBtn').addEventListener('click', () => { if (idx > 0) { idx--; renderQuestion(true); } });
     document.getElementById('nextBtn').addEventListener('click', () => { if (idx < n - 1) { idx++; renderQuestion(true); } else renderOverview(); });
     document.getElementById('ovBtn').addEventListener('click', renderOverview);
     if (focus) document.getElementById('qLegend').focus();
   }
 
-  function saveAnswer(choice) {
+  // Changing an answer already given needs a short reason, stored with the
+  // change (16 TAC §84.501 changed-answer record). A first answer does not.
+  const CHANGE_REASONS = [
+    ['misread', 'I misread the question', 'Leí mal la pregunta'],
+    ['reconsidered', 'I reconsidered my answer', 'Lo pensé mejor'],
+    ['misclick', 'I clicked by mistake', 'Hice clic por error'],
+    ['other', 'Other', 'Otro'],
+  ];
+  function pickAnswer(choice) {
+    const q = att.questions[idx];
+    const box = document.getElementById('changeBox');
+    if (q.answer === null || q.answer === undefined || q.answer === choice) { if (box) box.innerHTML = ''; saveAnswer(choice); return; }
+    const prev = q.answer;
+    box.innerHTML = '<div class="change-box" role="group" aria-labelledby="chgL">' +
+      '<label id="chgL" for="chgReason">' + esc(T('Why are you changing your answer?', '¿Por qué cambias tu respuesta?')) + '</label>' +
+      '<select id="chgReason"><option value="">' + esc(T('Choose a reason', 'Elige un motivo')) + '</option>' +
+        CHANGE_REASONS.map(r => '<option value="' + r[0] + '">' + esc(T(r[1], r[2])) + '</option>').join('') + '</select>' +
+      '<div class="actions"><button type="button" class="btn btn-secondary" id="chgKeep">' + esc(T('Keep my first answer', 'Mantener mi primera respuesta')) + '</button>' +
+      '<button type="button" class="btn btn-primary" id="chgSave" disabled>' + esc(T('Save the change', 'Guardar el cambio')) + '</button></div></div>';
+    const sel = document.getElementById('chgReason'), save = document.getElementById('chgSave');
+    sel.addEventListener('change', () => { save.disabled = !sel.value; });
+    document.getElementById('chgKeep').addEventListener('click', () => {
+      box.innerHTML = '';
+      const back = view.querySelector('input[name="opt"][value="' + prev + '"]');
+      if (back) { back.checked = true; back.focus(); }
+    });
+    save.addEventListener('click', () => { if (!sel.value) return; box.innerHTML = ''; saveAnswer(choice, sel.value); });
+    sel.focus();
+  }
+
+  function saveAnswer(choice, reason) {
     const q = att.questions[idx];
     const prev = q.answer;
     q.answer = choice;
     const pos = q.position;
+    const body = { position: pos, choice };
+    if (reason) body.change_reason = reason;
     saving = saving.then(async () => {
-      const r = await api('/api/assessments/attempts/' + att.attempt_id + '/answer', { method: 'POST', body: JSON.stringify({ position: pos, choice }) });
+      const r = await api('/api/assessments/attempts/' + att.attempt_id + '/answer', { method: 'POST', body: JSON.stringify(body) });
       if (r.ok) { say(T('Answer saved.', 'Respuesta guardada.')); return; }
       const d = r.body && r.body.detail;
       if (r.status === 409 && d && d.result) { showResult(d.result); return; }

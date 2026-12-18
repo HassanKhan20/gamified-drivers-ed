@@ -65,6 +65,8 @@
     var tracks = Array.isArray(s.allowedTracks) ? s.allowedTracks : [];
     if (s.role === 'parent') location.href = '/parent.html';
     else if (s.role === 'admin') location.href = '/dashboard.html';
+    // Admin whose session hasn't passed TOTP yet: enter / set up the code first.
+    else if (s.role === 'admin_mfa_pending') location.href = '/settings.html#admin-2fa';
     else if (tracks.indexOf('teen') !== -1) location.href = await teenHome();
     else location.href = '/checkout.html';
   }

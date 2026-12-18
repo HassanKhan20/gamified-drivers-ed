@@ -22,7 +22,7 @@ from backend.compliance.audit import log_event
 router = APIRouter(prefix="/api/compliance")
 debug_router = APIRouter(prefix="/api/compliance/_debug")
 
-RETENTION_DAYS = 365 * 3
+RETENTION_DAYS = 3 * 365 + 1          # 16 TAC §84.81: 3 years + 1 day (shared rule)
 
 
 def init_multimedia_schema(db: sqlite3.Connection) -> None:

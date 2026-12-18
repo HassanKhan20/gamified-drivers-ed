@@ -36,7 +36,7 @@ Nothing here claims approval, a filing, a bond, or acceptance by any court or ag
 | Chapters / modules | 70 / 12 |
 | Chapter minute floors | 2,400 (Module 1: 420) |
 | Minutes required for the certificate | 1,440 (Module 1 half: 360) |
-| Measured instructional content (reading at 180 wpm + 1.5 min per knowledge-check question + required video) | **1,090.1 min** |
+| Measured instructional content (all instructional text at 180 wpm + 1.5 min per knowledge-check question + required video) | **1,749.0 min** |
 | With graded tests (1.5 min per question) | **1,330.1 min** |
 | Graded question banks | 469 questions |
 
@@ -46,8 +46,7 @@ Nothing here claims approval, a filing, a bond, or acceptance by any court or ag
 
 ### A. Must be fixed before filing (blocking)
 
-1. **Content below 1,440 minutes.** Measured content is 1,090.1 min (1,330.1 with tests)
-   against 1,440 required and 2,400 of floors. Modules 2–12 are the shortfall (02 §7).
+1. ~~Content below 1,440 minutes~~ **Fixed 2026-12-17:** 1,749.0 min measured content, floors 1,590 min (all floors ≤ measured content; Module One 385 min) (02 §7).
 2. **POI-DE items missing or thin**: vehicle operating space; roll/pitch/yaw; route
    planning and commentary driving; SEE iT; underage-drinking factors; trip planning;
    medical-payments, towing and rental coverage; insurance discount; HTS jobs incl.
@@ -67,21 +66,15 @@ Nothing here claims approval, a filing, a bond, or acceptance by any court or ag
 ### B. Built but limited (disclose)
 
 12. Tamper signals: a tick carrying one credits 0 s (`test_tamper_signals_are_acted_on`); the client now sends multi-tab, paste and burst signals on the next tick. Devtools is logged only.
-13. Operating hours (5 a.m.–11 p.m.) are a warning by device clock, not enforced;
-    the §84.600 citation in `config.py` needs verifying (02 gap 5).
-14. Course deadline (730 days, one 365-day extension) is in the contract but not
-    enforced; no code marks an enrolment `completed` (02 gap 7, 04 gap 7).
-15. Identity lockout rate is lifetime and starts after 10 answers; no correction path for
-    a mistyped answer; no document check of identity (01 gaps 3–6).
-16. Changed test answers are counted but no reason is asked (03 gap 4).
-17. Accessibility: no per-student time extension; read-aloud only on `lesson.html`;
-    no own captions/transcripts; no external audit (06).
-18. Lesson completion still shows "+50 XP" and streak messages (gamification).
+13. Fixed: the 5 a.m.–11 p.m. window is cited as 16 TAC §84.500(b)(2)(C) (in-car only) in `compliance/config.py`; the classroom banner is gone; `drivelog.py` rejects in-car entries outside it (422 `outside_operating_hours`, EN/ES).
+14. Fixed: after `end_date` (incl. the one `family.py` extension) teen content returns 403 `course_deadline_passed` (`main._require_track`, `billing.course_deadline_passed`, `timer.unlock_state`) and the parent page explains it; `certificates.mark_enrollment_completed` sets `completed` when the licence half is eligible.
+15. Partly fixed: admin correction of a validation answer (`POST /api/admin/identity/challenges/{id}/correction`, `identity_corrections`, original kept, reason + admin + time, audit-logged). Still open: lifetime lockout rate after 10 answers; no document check (01 gaps 3–6).
+16. Fixed: changing a given test answer requires a reason (misread / reconsidered / misclick / other), stored in `assessment_answer_changes` (`compliance/assessments.py`, `assessment.html`).
+17. Partly fixed: admin-set `time_multiplier` 1.0–2.0 (`compliance/accommodations.py`, audit-logged with reason) scales test and identity windows; read-aloud on `read.html`; `accessibility.html` updated. Still open: own captions/transcripts; external audit (06).
+18. Fixed: no "+50 XP" / streak messages on chapter completion in `lesson.html` / `read.html`; XP still accrues server-side.
 19. Security: admin accounts have no second factor; the Content-Security-Policy allows
     inline scripts (`'unsafe-inline'`).
-20. Records: audit log kept indefinitely (cannot be purged without breaking the chain);
-    identity and video tables use 3 × 365 days for `retain_until` instead of
-    3 years + 1 day (04 gaps 5–6).
+20. Records: audit log kept indefinitely (cannot be purged without breaking the chain). Fixed: identity and video tables now use 3 years + 1 day; old rows backfilled once (`retention.fix_three_year_retention`) (04 gaps 5–6).
 21. Certificates: email delivery off (`GOODLANE_CERT_EMAIL` unset); contract and other
     emails need `RESEND_API_KEY`; road-rules / road-signs score fields blank because we do
     not offer the DPS knowledge test (04 §7.4, gaps 2, 8).

@@ -14,8 +14,12 @@ IDENTITY_WARMUP_MIN_TOTAL = 10            # don't lock out before this many chal
 IDENTITY_WRONG_RATE_LOCKOUT = 0.30        # SS 84.501 30% wrong -> lockout
 MULTIMEDIA_GATE_MIN_SECONDS = 180         # SS 84.501 clip >180s requires Q
 TIMER_IDLE_PAUSE_SECONDS = 60             # tab-blur / no-input pause threshold
-OPERATING_HOURS_START = 5                 # SS 84.600 5 a.m. local
-OPERATING_HOURS_END = 23                  # SS 84.600 11 p.m. local
+# Behind-the-wheel (in-car) instruction may be given only between 5 a.m. and
+# 11 p.m. local time: 16 TAC §84.500(b)(2)(C). The window does NOT apply to
+# online classroom time, so the course shows no warning and credits classroom
+# minutes at any hour; drivelog.py rejects in-car log entries outside it.
+OPERATING_HOURS_START = 5                 # §84.500(b)(2)(C): 5 a.m. local (in-car only)
+OPERATING_HOURS_END = 23                  # §84.500(b)(2)(C): 11 p.m. local (in-car only)
 
 # Daily instruction cap. 16 TAC §84.50(d) allows up to 6 hours of instruction
 # per day. TDLR's parent-taught web page instead says 2 hours/day (classroom
@@ -52,9 +56,12 @@ def get_config():
         "identity_wrong_rate_lockout": IDENTITY_WRONG_RATE_LOCKOUT,
         "multimedia_gate_min_seconds": MULTIMEDIA_GATE_MIN_SECONDS,
         "timer_idle_pause_seconds": TIMER_IDLE_PAUSE_SECONDS,
+        # In-car (behind-the-wheel) log window only; not classroom time.
         "operating_hours_local": {
             "start_hour": OPERATING_HOURS_START,
             "end_hour": OPERATING_HOURS_END,
+            "applies_to": "in_car",
+            "rule": "16 TAC §84.500(b)(2)(C)",
         },
         "daily_max_instruction_minutes": DAILY_MAX_INSTRUCTION_MINUTES,
         "continuous_instruction_max_minutes": CONTINUOUS_INSTRUCTION_MAX_MINUTES,

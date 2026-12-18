@@ -1048,7 +1048,12 @@ def _enrollment_view(c, row) -> dict:
     d["invite"] = dict(inv) if inv else None
     if row["status"] in ("active", "failed", "signed"):
         d["refund_quote"] = refund_quote(c, row)
-    d["can_extend"] = row["status"] == "active" and row["extensions"] < MAX_EXTENSIONS
+    today = tx_date(_now())
+    end = date.fromisoformat(row["end_date"]) if row["end_date"] else None
+    d["deadline_passed"] = bool(row["status"] == "active" and end and today > end)
+    d["days_to_deadline"] = (end - today).days if (row["status"] == "active" and end) else None
+    d["can_extend"] = (row["status"] == "active" and row["extensions"] < MAX_EXTENSIONS
+                       and not d["deadline_passed"])
     try:
         from backend.drivelog import totals_for_enrollment
         d["drive_totals"] = totals_for_enrollment(c, row["id"])

@@ -31,6 +31,7 @@ from backend.compliance.config import (
 )
 
 router = APIRouter(prefix="/api/compliance/identity")
+admin_router = APIRouter(prefix="/api/admin/identity")
 
 CURATED_PROMPTS: list[dict[str, str]] = [
     {"id": "favorite_color",        "prompt": "What is your favorite color?", "prompt_es": "¿Cuál es tu color favorito?"},
@@ -76,7 +77,7 @@ def is_seeded(db: sqlite3.Connection, user_id: int) -> bool:
     return db.execute("SELECT 1 FROM identity_questions WHERE user_id = ?", (user_id,)).fetchone() is not None
 
 _WHITESPACE_RX = re.compile(r"\s+")
-RETENTION_DAYS = 365 * 3
+RETENTION_DAYS = 3 * 365 + 1          # 16 TAC §84.81: 3 years + 1 day (shared rule)
 
 
 def normalize_answer(s: str) -> str:
@@ -111,8 +112,43 @@ def init_identity_schema(db: sqlite3.Connection) -> None:
             FOREIGN KEY (question_id) REFERENCES identity_questions(id) ON DELETE CASCADE
         );
         CREATE INDEX IF NOT EXISTS idx_identity_c_user ON identity_challenges(user_id);
+
+        -- Corrections of a recorded validation answer (16 TAC §84.501: a
+        -- corrected answer is logged with its reason). The original challenge
+        -- row is never changed; each correction is a new row. No cascade.
+        CREATE TABLE IF NOT EXISTS identity_corrections (
+            id INTEGER PRIMARY KEY AUTOINCREMENT,
+            challenge_id INTEGER NOT NULL,
+            user_id INTEGER NOT NULL,
+            original_correct INTEGER,
+            original_answer TEXT,
+            corrected_correct INTEGER NOT NULL,
+            corrected_answer TEXT,
+            reason TEXT NOT NULL,
+            admin_user_id INTEGER NOT NULL,
+            corrected_at TEXT NOT NULL,
+            retain_until TEXT NOT NULL
+        );
+        CREATE INDEX IF NOT EXISTS idx_identity_corr_ch ON identity_corrections(challenge_id);
         """
     )
+    # The answer the student typed (normalized), so a correction can show it.
+    try:
+        db.execute("ALTER TABLE identity_challenges ADD COLUMN answer_given TEXT")
+    except sqlite3.OperationalError:
+        pass
+
+
+def effective_correct_sql(alias: str = "c") -> str:
+    """SQL for a challenge's correctness after the latest admin correction."""
+    return (f"COALESCE((SELECT ic.corrected_correct FROM identity_corrections ic "
+            f"WHERE ic.challenge_id = {alias}.id ORDER BY ic.id DESC LIMIT 1), {alias}.correct)")
+
+
+def response_seconds_for(db: sqlite3.Connection, user_id: int) -> int:
+    """Identity response window, scaled by any admin-set accommodation."""
+    from backend.compliance.accommodations import time_multiplier
+    return int(round(IDENTITY_RESPONSE_SECONDS * time_multiplier(db, user_id)))
 
 
 class SeedItem(BaseModel):
@@ -122,6 +158,12 @@ class SeedItem(BaseModel):
 
 class SeedIn(BaseModel):
     answers: conlist(SeedItem, min_length=5, max_length=10)
+
+
+class CorrectionIn(BaseModel):
+    correct: bool = True
+    reason: str = Field(min_length=10, max_length=500)
+    corrected_answer: Optional[str] = Field(default=None, max_length=120)
 
 
 class CheckIn(BaseModel):
@@ -146,7 +188,7 @@ def has_pending_challenge(db: sqlite3.Connection, user_id: int) -> bool:
     ).fetchone() is not None
 
 
-def bind_routes(require_user, db_factory):
+def bind_routes(require_user, db_factory, require_admin=None):
 
     @router.get("/prompts")
     def list_prompts():
@@ -207,11 +249,12 @@ def bind_routes(require_user, db_factory):
                 except (TypeError, ValueError):
                     elapsed = 0
                 texts = prompt_texts(pending["prompt_id"], pending["prompt"])
+                window = response_seconds_for(c, user["id"])
                 return {
                     "challenge_id": pending["id"],
                     "prompt": texts["es"] if lang == "es" else texts["en"],
                     "prompt_en": texts["en"], "prompt_es": texts["es"],
-                    "response_seconds": max(0, int(IDENTITY_RESPONSE_SECONDS - elapsed)),
+                    "response_seconds": max(0, int(window - elapsed)),
                 }
             existing = c.execute(
                 "SELECT id FROM identity_challenges WHERE user_id = ? AND lesson_id = ?",
@@ -245,13 +288,14 @@ def bind_routes(require_user, db_factory):
             challenge_id = cur.lastrowid
             log_event(c, user["id"], "identity_q_asked", lesson_id,
                       {"challenge_id": challenge_id, "question_id": qs["id"]})
+            window = response_seconds_for(c, user["id"])
 
         texts = prompt_texts(qs["prompt_id"], qs["prompt"])
         return {
             "challenge_id": challenge_id,
             "prompt": texts["es"] if lang == "es" else texts["en"],
             "prompt_en": texts["en"], "prompt_es": texts["es"],
-            "response_seconds": IDENTITY_RESPONSE_SECONDS,
+            "response_seconds": window,
         }
 
     @router.post("/check")
@@ -275,29 +319,34 @@ def bind_routes(require_user, db_factory):
                 server_ms = int((datetime.utcnow() - asked).total_seconds() * 1000)
             except (TypeError, ValueError):
                 server_ms = payload.response_ms
-            timed_out = max(server_ms, payload.response_ms) > IDENTITY_RESPONSE_SECONDS * 1000
+            window = response_seconds_for(c, user["id"])
+            timed_out = max(server_ms, payload.response_ms) > window * 1000
             correct_match = (
                 normalize_answer(payload.answer) == ch["answer_norm"]
                 and not timed_out
             )
 
             c.execute(
-                "UPDATE identity_challenges SET answered_at = ?, response_ms = ?, correct = ? WHERE id = ?",
-                (datetime.utcnow().isoformat(), payload.response_ms, 1 if correct_match else 0, payload.challenge_id),
+                "UPDATE identity_challenges SET answered_at = ?, response_ms = ?, correct = ?, answer_given = ? "
+                "WHERE id = ?",
+                (datetime.utcnow().isoformat(), payload.response_ms, 1 if correct_match else 0,
+                 normalize_answer(payload.answer), payload.challenge_id),
             )
             log_event(c, user["id"], "identity_q_answered", ch["lesson_id"], {
                 "challenge_id": payload.challenge_id,
                 "correct": correct_match,
                 "timed_out": timed_out,
+                "window_seconds": window,
                 "response_ms": payload.response_ms,
                 "server_ms": server_ms,
             })
 
             # Lockout math: total + wrong over the user's full history
+            # Counts each answer as corrected by an admin, if it was.
             row = c.execute(
                 "SELECT COUNT(*) AS total, "
-                "       SUM(CASE WHEN correct=0 THEN 1 ELSE 0 END) AS wrong "
-                "FROM identity_challenges WHERE user_id = ? AND answered_at IS NOT NULL",
+                f"       SUM(CASE WHEN {effective_correct_sql('c')} = 0 THEN 1 ELSE 0 END) AS wrong "
+                "FROM identity_challenges c WHERE c.user_id = ? AND c.answered_at IS NOT NULL",
                 (user["id"],),
             ).fetchone()
             total = row["total"] or 0
@@ -318,3 +367,37 @@ def bind_routes(require_user, db_factory):
                     lockout_opened = True
 
         return {"correct": correct_match, "timed_out": timed_out, "lockout_opened": lockout_opened}
+
+    if require_admin is None:
+        return
+
+    @admin_router.post("/challenges/{challenge_id}/correction")
+    def correct_answer(challenge_id: int, payload: CorrectionIn, admin=Depends(require_admin)):
+        """Record a corrected validation answer (e.g. a typo the student proves
+        was theirs). The original answer and result stay as recorded; the
+        correction keeps reason, admin and time, and is audit-logged."""
+        reason = payload.reason.strip()
+        if len(reason) < 10:
+            raise HTTPException(status_code=422, detail={"error": "reason_required"})
+        with db_factory() as c:
+            ch = c.execute("SELECT * FROM identity_challenges WHERE id = ?", (challenge_id,)).fetchone()
+            if not ch:
+                raise HTTPException(status_code=404, detail={"error": "challenge_not_found"})
+            if ch["answered_at"] is None:
+                raise HTTPException(status_code=409, detail={"error": "challenge_not_answered"})
+            now = datetime.utcnow().replace(microsecond=0)
+            corrected = normalize_answer(payload.corrected_answer) if payload.corrected_answer else None
+            cur = c.execute(
+                "INSERT INTO identity_corrections (challenge_id, user_id, original_correct, original_answer, "
+                "corrected_correct, corrected_answer, reason, admin_user_id, corrected_at, retain_until) "
+                "VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)",
+                (challenge_id, ch["user_id"], ch["correct"], ch["answer_given"], 1 if payload.correct else 0,
+                 corrected, reason, admin["id"], now.isoformat(),
+                 (now + timedelta(days=RETENTION_DAYS)).isoformat()))
+            log_event(c, ch["user_id"], "identity_answer_corrected", ch["lesson_id"], {
+                "correction_id": cur.lastrowid, "challenge_id": challenge_id,
+                "original_correct": ch["correct"], "corrected_correct": bool(payload.correct),
+                "reason": reason, "admin_user_id": admin["id"]})
+            return {"ok": True, "correction_id": cur.lastrowid, "challenge_id": challenge_id,
+                    "original_correct": ch["correct"], "corrected_correct": bool(payload.correct),
+                    "corrected_at": now.isoformat()}

@@ -510,7 +510,29 @@ def sync_course_completions(c, teen_user_id: int) -> dict:
             log_event(c, teen_user_id, f"course_completion_{kind}", None,
                       {"completed_at": prog["completed_at"]})
             out[kind] = prog["completed_at"]
+    mark_enrollment_completed(c, teen_user_id, enr)
     return out
+
+
+def mark_enrollment_completed(c, teen_user_id: int, enr: Optional[dict]) -> bool:
+    """Set the enrolment to 'completed' once the Driver License half is
+    eligible (every classroom + in-car requirement met). Called wherever
+    course_completions is synced. Idempotent; the status change is
+    audit-logged by family.set_enrollment_status."""
+    if not enr or enr.get("status") != "active" or not enr.get("id"):
+        return False
+    if not license_half_eligible(c, teen_user_id)["eligible"]:
+        return False
+    try:
+        row = c.execute("SELECT status, teen_user_id FROM enrollments WHERE id = ?", (enr["id"],)).fetchone()
+        if not row or row["status"] != "active" or row["teen_user_id"] != teen_user_id:
+            return False
+        from backend import family
+        family.set_enrollment_status(c, enr["id"], "completed",
+                                     "course complete: Driver License certificate eligibility met")
+        return True
+    except (ImportError, sqlite3.OperationalError, ValueError):
+        return False
 
 
 # ---------------------------------------------------------------- eligibility

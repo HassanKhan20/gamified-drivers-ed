@@ -8,4 +8,6 @@ def test_compliance_config_returns_thresholds(client):
     assert body["identity_wrong_rate_lockout"] == 0.30
     assert body["multimedia_gate_min_seconds"] == 180
     assert body["timer_idle_pause_seconds"] == 60
-    assert body["operating_hours_local"] == {"start_hour": 5, "end_hour": 23}
+    hours = body["operating_hours_local"]
+    assert (hours["start_hour"], hours["end_hour"]) == (5, 23)
+    assert hours["applies_to"] == "in_car" and "84.500(b)(2)(C)" in hours["rule"]
