@@ -73,7 +73,7 @@
       <div class="cta"><span class="arrow" data-en="Open →" data-es="Abrir →">Open →</span></div>
     </a>
 
-    <div class="course soon">
+    <div class="course soon" id="adultCard">
       <div class="eyebrow" data-en="Coming soon" data-es="Próximamente">Coming soon</div>
       <h2 data-en="Adult driver education" data-es="Educación vial para adultos">Adult driver education</h2>
       <p data-en="For first-time license applicants aged 18–24. Not available yet and not yet approved by TDLR." data-es="Para quienes sacan su primera licencia entre los 18 y los 24 años. Todavía no está disponible ni aprobado por TDLR.">For first-time license applicants aged 18–24. Not available yet and not yet approved by TDLR.</p>
@@ -95,6 +95,23 @@
     var v = el.getAttribute('data-es'); if (v != null) el.innerHTML = v;
   });
 })();
+</script>
+<script>
+// The adult course card becomes a real link only while the course is on sale.
+fetch('/api/plans', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  var open = d && (d.plans || []).some(function (p) { return p.sku === 'adult' && p.status === 'available'; });
+  var el = document.getElementById('adultCard');
+  if (!open || !el) return;
+  var es = document.documentElement.lang === 'es';
+  var a = document.createElement('a');
+  a.href = 'adult_learn.html'; a.className = el.className.replace(/\bsoon\b/, '').trim(); a.id = 'adultCard';
+  a.innerHTML = el.innerHTML;
+  var tag = a.querySelector('.eyebrow, .soon-tag');
+  if (tag) { tag.setAttribute('data-en', 'Ages 18+ · Six hours'); tag.setAttribute('data-es', '18 años o más · Seis horas'); tag.textContent = es ? '18 años o más · Seis horas' : 'Ages 18+ · Six hours'; }
+  var p = a.querySelector('p:not(.soon-tag)');
+  if (p) { p.setAttribute('data-en', 'The Texas six-hour adult driver education course, required for a first license at ages 18–24. Online, in English or Spanish.'); p.setAttribute('data-es', 'El curso de educación vial para adultos de seis horas de Texas, obligatorio para la primera licencia entre los 18 y los 24 años. En línea, en inglés o español.'); p.textContent = es ? p.getAttribute('data-es') : p.getAttribute('data-en'); }
+  el.replaceWith(a);
+}).catch(function () {});
 </script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>

@@ -257,8 +257,8 @@
       <div>
         <h1 class="welcome" id="welcomeText">Welcome back</h1>
         <p class="welcome-sub"
-           data-en="12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on."
-           data-es="12 módulos, 54 capítulos. Lee a tu ritmo y pasa un examen corto para avanzar.">12 modules, 54 chapters. Read at your own pace and pass a short quiz to move on.</p>
+           data-en="12 modules, 73 chapters. Read at your own pace and pass a short quiz to move on."
+           data-es="12 módulos, 73 capítulos. Lee a tu ritmo y pasa un examen corto para avanzar.">12 modules, 73 chapters. Read at your own pace and pass a short quiz to move on.</p>
       </div>
       <div class="greet-tools">
         <button type="button" class="pill-btn" id="replayIntro"><span data-icon="red-question-mark"></span><span data-en="How it works" data-es="Cómo funciona">How it works</span></button>
@@ -388,6 +388,7 @@
   // Parent-taught: the parent's home is the family page; a teen without a
   // linked, active enrolment is told how to link (checkout.html explains).
   if (me.role === 'parent') { location.href = 'parent.html'; return; }
+  if (me.role === 'adult') { location.href = 'adult_learn.html'; return; }
   if (me.role === 'teen' && !(me.allowedTracks || []).includes('teen')) { location.href = 'checkout.html'; return; }
   // Identity questions (16 TAC §84.501(c)) and the graded tests (module
   // assessments + final exam, backend/compliance/assessments.py).
@@ -415,7 +416,7 @@
   const ES = window.APEX_CURRICULUM_ES || {};
   const completed = state.completedLessons || [];
   const chapterMinutes = state.chapterMinutes || {};
-  const totalCh = C ? C.allChapters.length : 54;
+  const totalCh = C ? C.allChapters.length : 73;
   const I = window.GLIcon;
 
   // Spanish module names + blurbs (curriculum_es.js is keyed by chapter only).
@@ -476,7 +477,7 @@
   // ---------- Stats + mastery ----------
   function renderStats() {
     const totalMin = Object.values(chapterMinutes).reduce((s, m) => s + (m || 0), 0);
-    const courseMin = C ? C.totalMinutes : 2055;
+    const courseMin = C ? C.totalMinutes : 1590;
     const hours = (totalMin / 60).toFixed(1), courseHours = (courseMin / 60).toFixed(1);
     const modsDone = C ? C.modules.filter(m => doneIn(m) === m.chapters.length).length : 0;
     document.getElementById('kChapters').textContent = String(completed.length);

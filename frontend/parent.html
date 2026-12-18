@@ -423,6 +423,7 @@
     GLF.applyLang();
     try { S.me = await api('GET', '/api/me'); }
     catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/parent.html'); return; }
+    if (S.me.user.role === 'adult') { location.href = 'adult_learn.html'; return; }
     var isTeen = S.me.user.role === 'teen';
     show('.parent-only', false); show('.teen-only', false);
     document.querySelectorAll('#nav .parent-only').forEach(function (a) { a.hidden = isTeen; });

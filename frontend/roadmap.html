@@ -413,8 +413,8 @@
   import * as THREE from 'three';
 
   // ---------- Hydrate state ----------
-  let state = window.Goodlane ? APEX.load() : {};
-  try { if (window.Goodlane) await APEX.refresh(); state = APEX.load(); } catch (e) {}
+  let state = window.APEX ? APEX.load() : {};
+  try { if (window.APEX) await APEX.refresh(); state = APEX.load(); } catch (e) {}
 
   // Pull selected car + game/drive completion from server
   let carDef = window.APEX_CAR_BY_ID['sedan-base'];
@@ -432,6 +432,11 @@
   try {
     const gs = await fetch('/api/games/rightofway/best', { credentials: 'include' }).then(r => r.ok ? r.json() : null);
     if (gs && gs.best) gameBest['rightofway'] = gs.best;
+  } catch (e) {}
+  // Hazard drills are saved on the server (game_id 'hazard'), not counted locally.
+  try {
+    const hz = await fetch('/api/games/hazard/best', { credentials: 'include' }).then(r => r.ok ? r.json() : null);
+    if (hz && hz.plays) hazardsCompleted = hz.plays;
   } catch (e) {}
   try {
     const ds = await fetch('/api/drives/recent?limit=20', { credentials: 'include' }).then(r => r.ok ? r.json() : null);
@@ -451,7 +456,7 @@
   // Augment state with practice-node completion data
   const fullState = Object.assign({}, state, {
     gameBest, driveScenariosCompleted, shortsWatched,
-    hazardsCompleted: state.hazardsCompleted || 0,
+    hazardsCompleted,
   });
 
   // ---------- HUD numbers ----------

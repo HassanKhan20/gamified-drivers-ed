@@ -394,18 +394,16 @@
 
   function endGame() {
     const acc = totalAttempts > 0 ? Math.round((totalHits / totalAttempts) * 100) : 0;
-    const xp = Math.max(0, Math.min(100, Math.floor(score / 10)));
     document.getElementById('endScore').textContent = score;
     document.getElementById('endAcc').textContent = acc + '%';
-    document.getElementById('endXp').textContent = '+' + xp;
+    document.getElementById('endXp').textContent = '…';
     document.getElementById('endBlurb').textContent = '5 rounds · ' + acc + '% accuracy · score saved.';
     document.getElementById('endScreen').classList.add('show');
     sceneEl.style.display = 'none';
     fbEl.classList.remove('show');
-    fireXpBurst(xp);
     fireConfetti(80);
-    APEX.awardXP(xp);
-    if (window.APEX_API) APEX.submitGameScoreOnServer('rightofway', score, acc / 100, null);
+    // XP shown is what the server actually awarded (practice XP, once a day).
+    APEX.showServerXp(APEX.submitGameScoreOnServer('rightofway', score, acc / 100, null), 'endXp');
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
     const topicId = new URLSearchParams(location.search).get('topic');
     if (topicId && window.APEX_TOPICS) {

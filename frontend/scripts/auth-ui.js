@@ -64,6 +64,7 @@
     // and links to join.html.
     var tracks = Array.isArray(s.allowedTracks) ? s.allowedTracks : [];
     if (s.role === 'parent') location.href = '/parent.html';
+    else if (s.role === 'adult') location.href = '/adult_learn.html';
     else if (s.role === 'admin') location.href = '/dashboard.html';
     // Admin whose session hasn't passed TOTP yet: enter / set up the code first.
     else if (s.role === 'admin_mfa_pending') location.href = '/settings.html#admin-2fa';
@@ -175,6 +176,8 @@
     'That password is too common. Pick something less guessable.': ['That password is too common. Pick something less guessable.', 'Esa contraseña es muy común. Elige otra más difícil de adivinar.'],
     'Mix letters and numbers (or symbols) — no all-letters or all-digits.': ['Mix letters and numbers (or symbols).', 'Combina letras y números (o símbolos).'],
     'Goodlane is not available for users under 13.': ['Goodlane is not available for users under 13.', 'Goodlane no está disponible para menores de 13 años.'],
+    'Adult learner accounts are for people 18 or older. Students under 18 should sign up as a student.': ['Adult learner accounts are for people 18 or older. Students under 18 should sign up as a student.', 'Las cuentas de estudiante adulto son para mayores de 18 años. Los menores de 18 deben registrarse como estudiante.'],
+    'The adult course is not open yet.': ['The adult course is not open yet.', 'El curso para adultos todavía no está abierto.'],
     'Parent accounts are for adults 18 or older. Students should sign up as a student.': ['Parent accounts are for adults 18 or older. Students should sign up as a student.', 'Las cuentas de padre o madre son para mayores de 18 años. Los estudiantes deben registrarse como estudiante.'],
     'Texas teen driver education requires you to be at least 14. Please come back on your 14th birthday.': ['Texas teen driver education starts at 14. Please come back on your 14th birthday.', 'La educación vial para adolescentes en Texas empieza a los 14 años. Regresa cuando cumplas 14.'],
     'Date of birth cannot be in the future.': ['Date of birth cannot be in the future.', 'La fecha de nacimiento no puede ser futura.'],
@@ -188,6 +191,10 @@
       return T('Our Terms were just updated. Reload the page to see the new version.', 'Nuestros Términos se acaban de actualizar. Recarga la página para ver la nueva versión.');
     }
     if (DETAILS[msg]) return T(DETAILS[msg][0], DETAILS[msg][1]);
+    var det = err && err.body && err.body.detail;
+    if (Array.isArray(det) && det.some(function (d) { return d && d.loc && d.loc.indexOf('email') !== -1; })) {
+      return T('Enter a valid email address.', 'Escribe un correo electrónico válido.');
+    }
     if (msg === 'Failed to fetch') return T('Can\'t reach Goodlane. Check your connection.', 'No podemos conectar con Goodlane. Revisa tu conexión.');
     return T(fallbackEn || 'Something went wrong. Please try again.', fallbackEs || 'Algo salió mal. Inténtalo de nuevo.');
   }
@@ -198,6 +205,19 @@
       if (r.ok) return (await r.json()).terms;
     } catch (e) {}
     return null;
+  }
+
+  // Shows the "Adult learner (18+)" account card only while the adult course
+  // is on sale (/api/plans says so); the server refuses the role otherwise.
+  async function revealAdult(id) {
+    try {
+      var r = await fetch('/api/plans', { credentials: 'same-origin' });
+      if (!r.ok) return false;
+      var open = ((await r.json()).plans || []).some(function (p) { return p.sku === 'adult' && p.status === 'available'; });
+      var el = document.getElementById(id);
+      if (el && open) el.hidden = false;
+      return open;
+    } catch (e) { return false; }
   }
 
   async function postJSON(path, body) {
@@ -247,6 +267,7 @@
       '.gl-role { display: grid; gap: 10px; margin-bottom: 16px; border: 0; padding: 0; }',
       '.gl-role legend { padding: 0; }',
       '.gl-role-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border: 1px solid var(--hairline); border-radius: 16px; background: var(--bg-2); cursor: pointer; text-transform: none; letter-spacing: 0; font-weight: 400; margin: 0; transition: border-color 0.15s, background 0.15s; }',
+      '.gl-role-card[hidden] { display: none; }',
       '.gl-role-card:hover { border-color: var(--hairline-strong); }',
       '.gl-role-card input { margin-top: 3px; width: auto; padding: 0; flex-shrink: 0; accent-color: var(--signal); }',
       '.gl-role-card:has(input:checked) { border-color: var(--signal); background: var(--signal-bg); }',
@@ -270,6 +291,6 @@
   window.GLA = {
     lang: lang, T: T, applyLang: applyLang, safeNext: safeNext, nextParam: nextParam,
     afterSignIn: afterSignIn, teenHome: teenHome, say: say, hide: hide, renderGoogle: renderGoogle, providers: providers,
-    errorText: errorText, detailText: detailText, legalVersion: legalVersion, postJSON: postJSON,
+    errorText: errorText, detailText: detailText, legalVersion: legalVersion, postJSON: postJSON, revealAdult: revealAdult,
   };
 })();

@@ -481,7 +481,7 @@ def google_pending(gl_gpend: Optional[str] = Cookie(default=None, alias=PENDING_
 
 
 class FinishIn(BaseModel):
-    role: str = Field(pattern="^(teen|parent)$")
+    role: str = Field(pattern="^(teen|parent|adult)$")
     name: str = Field(min_length=1, max_length=80)
     date_of_birth: date
     language: Optional[str] = Field(default="en", pattern="^(en|es)$")

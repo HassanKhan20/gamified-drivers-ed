@@ -638,8 +638,8 @@
   }
 
   // Local state hydrate (server → local) so we know level + selected car.
-  try { if (window.Goodlane) await APEX.refresh(); } catch (e) {}
-  const state = (window.Goodlane ? APEX.load() : {}) || {};
+  try { if (window.APEX) await APEX.refresh(); } catch (e) {}
+  const state = (window.APEX ? APEX.load() : {}) || {};
   const userLevel = state.level || 1;
 
   // Pick the player's selected (and unlocked) car. Default = highest unlocked.
@@ -2291,7 +2291,6 @@
     const progressTotal = scn.route ? scn.route.length : (scn.steps ? scn.steps.length : 0);
     // No time bonus — rushing a driving test must never raise the score.
     const score = G.runScore({ progressHit, rubricEarned: sc.earned });
-    const xp = Math.min(150, progressHit * 10 + Math.floor(score / 20));
 
     const toFix = sc.failed + sc.notAttempted;
     document.getElementById('endTitle').textContent =
@@ -2303,7 +2302,7 @@
       : T('Free drive · ' + durationSec + 's', 'Manejo libre · ' + durationSec + 's');
     document.getElementById('endTime').textContent = durationSec + 's';
     document.getElementById('endTopSpeed').textContent = Math.round(topSpeedReached);
-    document.getElementById('endXp').textContent = '+' + xp;
+    document.getElementById('endXp').textContent = '…';
 
     // Rubric rows: fails first, then not attempted, then passes.
     const list = document.getElementById('rubricList');
@@ -2334,11 +2333,11 @@
         T('Speed assist is off for free roam. Press R to retake the tutorial.', 'La asistencia de velocidad está apagada en manejo libre. Presiona R para repetir el tutorial.'));
     }
     document.getElementById('endOverlay').classList.add('show');
-    if (window.fireXpBurst) fireXpBurst(xp);
     if (window.fireConfetti && toFix === 0) fireConfetti(80);
-    // Send to backend (best-effort). The response carries the new level, which
-    // drives the "new car unlocked" notice.
-    fetch('/api/drives', {
+    // Send to backend (best-effort). The response carries the XP the server
+    // actually awarded (shown in endXp) and the new level, which drives the
+    // "new car unlocked" notice.
+    const saved = fetch('/api/drives', {
       method: 'POST', credentials: 'include',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({
@@ -2346,14 +2345,15 @@
         duration_sec: durationSec, distance_m: Math.round(odo), top_speed: topSpeedReached,
         checkpoints_hit: progressHit, checkpoints_total: progressTotal, score,
       })
-    }).then(r => (r.ok ? r.json() : null)).then(data => {
+    }).then(r => (r.ok ? r.json() : null)).catch(() => null);
+    if (window.APEX && APEX.showServerXp) APEX.showServerXp(saved, 'endXp');
+    saved.then(data => {
       const level = data && data.progress && data.progress.level;
       if (level && window.APEX_CAR_UNLOCKS) {
         window.APEX_CAR_UNLOCKS.notify(level, { onSelected: () => location.reload() });
       }
     }).catch(() => {});
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
-    if (window.Goodlane) APEX.awardXP(xp);
     // Hook into topic progress: a guided drill maps back to its topic
     const topicId = new URLSearchParams(location.search).get('topic');
     if (topicId && window.APEX_TOPICS && completed) {

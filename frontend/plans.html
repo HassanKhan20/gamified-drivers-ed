@@ -66,7 +66,7 @@
       <p class="soon-tag" data-en="Coming soon" data-es="Próximamente">Coming soon</p>
       <h3 data-en="Instructor-taught teen course" data-es="Curso para adolescentes con instructor">Instructor-taught teen course</h3>
     </div>
-    <div class="card soon">
+    <div class="card soon" id="adultCard">
       <p class="soon-tag" data-en="Coming soon" data-es="Próximamente">Coming soon</p>
       <h3 data-en="Adult driver education (18–24)" data-es="Educación vial para adultos (18–24)">Adult driver education (18–24)</h3>
     </div>
@@ -112,6 +112,23 @@
   });
   apply();
 })();
+</script>
+<script>
+// The adult course card becomes a real link only while the course is on sale.
+fetch('/api/plans', { credentials: 'same-origin' }).then(function (r) { return r.ok ? r.json() : null; }).then(function (d) {
+  var open = d && (d.plans || []).some(function (p) { return p.sku === 'adult' && p.status === 'available'; });
+  var el = document.getElementById('adultCard');
+  if (!open || !el) return;
+  var es = document.documentElement.lang === 'es';
+  var a = document.createElement('a');
+  a.href = 'signup.html?role=adult'; a.className = el.className.replace(/\bsoon\b/, '').trim(); a.id = 'adultCard';
+  a.innerHTML = el.innerHTML;
+  var tag = a.querySelector('.eyebrow, .soon-tag');
+  if (tag) { tag.setAttribute('data-en', 'Ages 18+ · Six hours'); tag.setAttribute('data-es', '18 años o más · Seis horas'); tag.textContent = es ? '18 años o más · Seis horas' : 'Ages 18+ · Six hours'; }
+  var p = a.querySelector('p:not(.soon-tag)');
+  if (p) { p.setAttribute('data-en', 'The Texas six-hour adult driver education course, required for a first license at ages 18–24. Online, in English or Spanish.'); p.setAttribute('data-es', 'El curso de educación vial para adultos de seis horas de Texas, obligatorio para la primera licencia entre los 18 y los 24 años. En línea, en inglés o español.'); p.textContent = es ? p.getAttribute('data-es') : p.getAttribute('data-en'); }
+  el.replaceWith(a);
+}).catch(function () {});
 </script>
 <script src="scripts/provider.js"></script>
 </body>

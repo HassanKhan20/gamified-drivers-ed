@@ -66,7 +66,9 @@ window.APEX = {
       return merged;
     } catch (e) {
       if (e && e.status === 401) {
-        // not signed in
+        // Not signed in: drop the cached account so no page shows a stale
+        // name, XP or course access the server no longer vouches for.
+        this.reset();
         return null;
       }
       // backend offline — keep using local state
@@ -93,19 +95,8 @@ window.APEX = {
 
   // ---------- write helpers (optimistic local + async server sync) ----------
 
-  awardXP(amount) {
-    const s = this.load();
-    s.xp = (s.xp || 0) + amount;
-    while (s.xp >= s.level * 100) s.level += 1;
-    this.save(s);
-    return s;
-  },
-  bumpStreak() {
-    const s = this.load();
-    s.streak = (s.streak || 0) + 1;
-    this.save(s);
-    return s;
-  },
+  // No client-side XP or streak helpers: XP, level and streak come only from
+  // the server (/api/me progress), so the page can't show numbers it invented.
   completeLesson(id) {
     const s = this.load();
     if (!Array.isArray(s.completedLessons)) s.completedLessons = [];
@@ -113,15 +104,6 @@ window.APEX = {
     this.save(s);
     return s;
   },
-  addChapterMinutes(id, minutes) {
-    if (!minutes || minutes <= 0) return this.load();
-    const s = this.load();
-    if (!s.chapterMinutes || typeof s.chapterMinutes !== 'object') s.chapterMinutes = {};
-    s.chapterMinutes[id] = (s.chapterMinutes[id] || 0) + minutes;
-    this.save(s);
-    return s;
-  },
-
   // Composite: when a lesson is finished, push to backend and refresh local from result.
   async finishLessonOnServer(lessonId, minutes, xp) {
     if (!window.APEX_API) return null;
@@ -147,20 +129,22 @@ window.APEX = {
     }
   },
 
-  // ---------- TDLR clock ----------
+  // Paints the XP the SERVER awarded (response.xp_awarded) into an element and
+  // bursts only when it is > 0. Practice XP is small and paid once a day per
+  // activity (backend/main.py _award_practice_xp), so the page never invents
+  // a number. `pending` is the promise from a submit call; null = not saved.
+  async showServerXp(pending, elId) {
+    const el = elId ? document.getElementById(elId) : null;
+    let out = null;
+    try { out = await pending; } catch (e) { out = null; }
+    const n = out && typeof out.xp_awarded === 'number' ? out.xp_awarded : null;
+    if (el) el.textContent = n === null ? '—' : '+' + n;
+    if (n && window.fireXpBurst) fireXpBurst(n);
+    return n;
+  },
 
-  totalMinutes() {
-    const s = this.load();
-    const m = s.chapterMinutes || {};
-    return Object.values(m).reduce((a, b) => a + (Number(b) || 0), 0);
-  },
-  tdlrProgress(requiredHours) {
-    requiredHours = requiredHours || 32;
-    const total = this.totalMinutes();
-    const hours = total / 55;
-    const percent = Math.min(100, (hours / requiredHours) * 100);
-    return { totalMinutes: total, hours, requiredHours, percent };
-  },
+  // Classroom time is never totalled in the browser: the server's §84.501
+  // timer (/api/compliance/timer/*) is the only clock that counts.
 
   // ---------- session ----------
 
@@ -180,19 +164,6 @@ window.APEX = {
   hasTrack(track) {
     const s = this.load();
     return Array.isArray(s.allowedTracks) && s.allowedTracks.includes(track);
-  },
-
-  // Prototype checkout: grants the SKU's entitlement server-side, then refreshes.
-  async checkout(sku) {
-    if (!window.APEX_API && !window.fetch) throw new Error('offline');
-    const r = await fetch('/api/checkout', {
-      method: 'POST', credentials: 'include',
-      headers: { 'Content-Type': 'application/json' },
-      body: JSON.stringify({ sku }),
-    });
-    if (!r.ok) { const e = new Error('checkout failed'); e.status = r.status; throw e; }
-    await this.refresh();
-    return r.json();
   },
 
   // Hard guard for gated content pages. Confirms session + entitlement against

@@ -41,6 +41,14 @@
                   data-es="Tú tomas el curso. Tu padre o madre te inscribe primero y te envía un enlace de invitación; ábrelo para unirte.">You take the course. Your parent enrolls you first and sends you an invite link; open it to join.</span>
           </span>
         </label>
+        <label class="gl-role-card" id="roleAdultCard" hidden>
+          <input type="radio" name="role" value="adult" id="roleAdult" />
+          <span>
+            <span class="gl-role-title" data-en="Adult learner (18+)" data-es="Estudiante adulto (18 o más)">Adult learner (18+)</span>
+            <span class="gl-role-desc" data-en="You take the six-hour Texas adult driver education course yourself. Required for a first license at ages 18–24."
+                  data-es="Tomas tú mismo el curso de educación vial para adultos de seis horas de Texas. Obligatorio para la primera licencia entre los 18 y los 24 años.">You take the six-hour Texas adult driver education course yourself. Required for a first license at ages 18–24.</span>
+          </span>
+        </label>
       </fieldset>
 
       <div id="googleArea" hidden></div>
@@ -101,6 +109,7 @@
     // page (finish-account.html), so the button doesn't depend on the form.
     GLA.renderGoogle('googleArea', { next: next, label: T('Sign up with Google', 'Registrarse con Google') });
 
+    GLA.revealAdult('roleAdultCard').then(function (open) { if (open && params.get('role') === 'adult') document.getElementById('roleAdult').checked = true; });
     const termsVersion = await GLA.legalVersion();
 
     document.getElementById('signupForm').addEventListener('submit', async function (e) {
@@ -112,7 +121,7 @@
       const dob = document.getElementById('dob').value;
       const email = document.getElementById('email').value.trim();
       const password = document.getElementById('password').value;
-      if (!roleEl) return GLA.say('err', 'err', 'Choose parent or student.', 'Elige padre/madre o estudiante.');
+      if (!roleEl) return GLA.say('err', 'err', 'Choose who is signing up.', 'Elige quién se registra.');
       if (!name) return GLA.say('err', 'err', 'Please enter your first name.', 'Escribe tu nombre.');
       if (!dob) return GLA.say('err', 'err', 'Date of birth is required.', 'La fecha de nacimiento es obligatoria.');
       if (!email) return GLA.say('err', 'err', 'Email is required.', 'El correo es obligatorio.');

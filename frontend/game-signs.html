@@ -269,17 +269,14 @@
     const acc = attempts > 0 ? Math.round((hits / attempts) * 100) : 0;
     // Time bonus if cleared early
     if (complete) score += timeLeft * 5;
-    const xp = Math.max(0, Math.min(100, Math.floor(score / 10)));
     document.getElementById('endScore').textContent = score;
     document.getElementById('endAcc').textContent = acc + '%';
-    document.getElementById('endXp').textContent = '+' + xp;
+    document.getElementById('endXp').textContent = '…';
     document.getElementById('endBlurb').textContent = complete ? 'All 8 signs matched. Time bonus applied.' : "Time's up. Score saved.";
     document.getElementById('endScreen').classList.add('show');
-    fireXpBurst(xp);
     fireConfetti(80);
-    // Submit to backend (optimistic local update too)
-    APEX.awardXP(xp);
-    if (window.APEX_API) APEX.submitGameScoreOnServer('signs', score, acc / 100, TIME_LIMIT - timeLeft);
+    // XP shown is what the server actually awarded (practice XP, once a day).
+    APEX.showServerXp(APEX.submitGameScoreOnServer('signs', score, acc / 100, TIME_LIMIT - timeLeft), 'endXp');
     try { sessionStorage.setItem('apex_just_completed', '1'); } catch(e){}
     // Topic-progress hook
     const topicId = new URLSearchParams(location.search).get('topic');

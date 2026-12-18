@@ -72,6 +72,7 @@
     try { me = await api('GET', '/api/me'); }
     catch (e) { location.href = 'login.html?next=' + encodeURIComponent('/checkout.html' + location.search); return; }
     var tracks = me.allowedTracks || [];
+    if (me.user.role === 'adult') { location.href = 'adult_learn.html'; return; }
     if (me.user.role === 'teen') {
       if (tracks.indexOf('teen') !== -1) { location.href = 'dashboard.html'; return; }
       try {

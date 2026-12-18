@@ -75,6 +75,8 @@
       const password = document.getElementById('password').value;
       GLA.hide('err');
       if (!email || !password) { GLA.say('err', 'err', 'Enter your email and password.', 'Escribe tu correo y contraseña.'); return; }
+      // The server rejects a malformed address with a technical message; say it plainly.
+      if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { GLA.say('err', 'err', 'Enter a valid email address.', 'Escribe un correo válido.'); return; }
       btn.disabled = true; btn.textContent = T('Signing in…', 'Iniciando…');
       try {
         await APEX_API.login({ email, password });

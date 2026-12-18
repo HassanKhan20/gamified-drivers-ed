@@ -363,17 +363,20 @@
 
   applyLang();
 
-  // Engagement-minute timer (counts toward TDLR 32 hr requirement). Pauses when tab is hidden.
-  let engagedSec = 0;
-  let timerHandle = null;
-  function startTimer() { if (!timerHandle) timerHandle = setInterval(tickSec, 1000); }
-  function stopTimer()  { if (timerHandle) { clearInterval(timerHandle); timerHandle = null; } }
-  function tickSec() {
-    engagedSec += 1;
-    document.getElementById('timePill').textContent = Math.floor(engagedSec / 60) + ' MIN';
+  // Time pill: shows only the active seconds the SERVER has credited for this
+  // chapter (/api/compliance/timer/status, then every accepted tick from
+  // scripts/compliance/timer.js). No local counter: what you see is what counts.
+  function paintTimePill(sec) {
+    const pill = document.getElementById('timePill');
+    if (pill && typeof sec === 'number') pill.textContent = Math.floor(sec / 60) + ' MIN';
   }
-  document.addEventListener('visibilitychange', () => { document.hidden ? stopTimer() : startTimer(); });
-  startTimer();
+  fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'include' })
+    .then(r => r.ok ? r.json() : null)
+    .then(st => { if (st) paintTimePill(st.accumulated_seconds); })
+    .catch(() => {});
+  document.addEventListener('apex:timer-credited', (e) => {
+    if (e.detail && typeof e.detail.total_seconds === 'number') paintTimePill(e.detail.total_seconds);
+  });
 
   // Build the right experience based on chapter type.
   // New: the Loop Player renders every chapter type as one-idea beats with
@@ -948,7 +951,6 @@
         : L2('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.'));
       return;
     }
-    stopTimer();
     if (_finishFloorTimer) { clearInterval(_finishFloorTimer); _finishFloorTimer = null; }
     // No XP or streak pop-ups in instruction (16 TAC §84.501(b)); the server
     // still records XP silently on completion.

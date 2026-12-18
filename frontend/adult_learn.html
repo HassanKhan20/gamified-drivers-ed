@@ -188,6 +188,7 @@
     } else if (enr && (enr.status === 'cancelled' || enr.status === 'refunded') && !av.open) {
       $('closedTitle').textContent = T('Enrollment cancelled', 'Inscripción cancelada');
       $('closedText').textContent = T('This enrollment was cancelled.', 'Esta inscripción se canceló.');
+      $('closedActions').innerHTML = '<a class="btn btn-secondary" href="refunds.html">' + esc(T('Refund policy', 'Política de reembolsos')) + '</a>';
     } else if (av.open) {
       $('closedTitle').textContent = T('Enroll in the adult course', 'Inscríbete en el curso para adultos');
       $('closedText').textContent = T(
@@ -201,7 +202,12 @@
       $('closedText').textContent = T(
         'Enrollment opens after the Texas Department of Licensing and Regulation (TDLR) approves Goodlane’s adult course. Until then this course cannot be bought and does not count toward a license. No payment is taken before approval.',
         'La inscripción abrirá cuando el Departamento de Licencias y Regulación de Texas (TDLR) apruebe el curso para adultos de Goodlane. Hasta entonces este curso no se puede comprar y no cuenta para una licencia. No se cobra nada antes de la aprobación.');
-      $('closedActions').innerHTML = '<a class="btn btn-secondary" href="dashboard.html">' + esc(T('Back to my account', 'Volver a mi cuenta')) + '</a>';
+      // An adult-learner account has no other home, so point to Settings
+      // (dashboard.html would just send it back here).
+      var home = state.me && state.me.user && state.me.user.role === 'adult'
+        ? ['settings.html', T('Account settings', 'Ajustes de la cuenta')]
+        : ['dashboard.html', T('Back to my account', 'Volver a mi cuenta')];
+      $('closedActions').innerHTML = '<a class="btn btn-secondary" href="' + home[0] + '">' + esc(home[1]) + '</a>';
     }
     // Outline only: what the course covers (no links, nothing to start).
     if (C.units.length) renderUnits(null, true);

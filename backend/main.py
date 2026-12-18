@@ -56,10 +56,10 @@ IS_PRODUCTION = APEX_ENV != "development"
 # Loud startup warnings for insecure production configs.
 if IS_PRODUCTION:
     import warnings
-    if os.environ.get("APEX_SECURE_COOKIE") != "1":
+    if os.environ.get("APEX_SECURE_COOKIE", "1") != "1":
         warnings.warn(
-            "APEX_ENV=production but APEX_SECURE_COOKIE!=1 — session cookies "
-            "will be sent over HTTP too. Set APEX_SECURE_COOKIE=1 behind HTTPS.",
+            "APEX_ENV=production but APEX_SECURE_COOKIE=0 — session cookies "
+            "will be sent over HTTP too. Remove it behind HTTPS.",
             RuntimeWarning,
         )
     if os.environ.get("APEX_HSTS") != "1":
@@ -323,8 +323,9 @@ def _cleanup_expired_sessions() -> None:
         pass
 
 
-# Cookie security flag — set APEX_SECURE_COOKIE=1 in production (HTTPS only).
-SECURE_COOKIE = os.environ.get("APEX_SECURE_COOKIE") == "1"
+# Cookie security flag — on by default in production (HTTPS only); set
+# APEX_SECURE_COOKIE=0 only for a non-HTTPS staging box.
+SECURE_COOKIE = os.environ.get("APEX_SECURE_COOKIE", "1" if IS_PRODUCTION else "0") == "1"
 
 
 # ---------- DB ----------
@@ -808,7 +809,7 @@ class SignupIn(BaseModel):
     email: EmailStr
     password: str = Field(min_length=10, max_length=128)
     name: Optional[str] = Field(default=None, max_length=80)
-    role: Optional[str] = Field(default="teen", pattern="^(teen|parent)$")
+    role: Optional[str] = Field(default="teen", pattern="^(teen|parent|adult)$")
     language: Optional[str] = Field(default="en", pattern="^(en|es)$")
     date_of_birth: date  # COPPA + TX teen-ed age gate; required on every new account.
     # Server-recorded legal acceptance (backend/legal.py). Must be true and
@@ -833,6 +834,17 @@ def _age_gate(dob: date, role: str) -> None:
             status_code=422,
             detail="Parent accounts are for adults 18 or older. Students should sign up as a student.",
         )
+    if role == "adult":
+        # Adult learner (18+): takes the six-hour adult course on their own
+        # account. Fails closed until the course is approved and switched on.
+        if age_yrs < 18:
+            raise HTTPException(
+                status_code=422,
+                detail="Adult learner accounts are for people 18 or older. Students under 18 should sign up as a student.",
+            )
+        from backend.billing import adult_plan_available
+        if not adult_plan_available():
+            raise HTTPException(status_code=409, detail="The adult course is not open yet.")
     if age_yrs < 14 and role == "teen":
         raise HTTPException(
             status_code=422,
@@ -976,7 +988,10 @@ def serialize_progress(user_id: int) -> dict[str, Any]:
     return {
         "xp": p["xp"],
         "level": p["level"],
-        "streak": p["streak"],
+        # A streak is live only if the last active day is today or yesterday.
+        "streak": p["streak"] if p["last_active_date"] in (
+            datetime.utcnow().date().isoformat(),
+            (datetime.utcnow().date() - timedelta(days=1)).isoformat()) else 0,
         "lastActiveDate": p["last_active_date"],
         "drivesLogged": p["drives_logged"],
         "totalDriveHours": p["total_drive_hours"],
@@ -1012,7 +1027,7 @@ def signup(payload: SignupIn, request: Request, response: Response):
 
     # COPPA + TX teen-ed age gate. Reject under-13 always (COPPA); reject
     # under-14 teen-ed signups (TX eligibility floor); parents must be 18+.
-    role = payload.role or "teen"   # pattern-restricted to teen|parent: admin can't be self-assigned
+    role = payload.role or "teen"   # pattern-restricted to teen|parent|adult: admin can't be self-assigned
     dob = payload.date_of_birth
     _age_gate(dob, role)
 

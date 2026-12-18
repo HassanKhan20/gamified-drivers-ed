@@ -140,7 +140,7 @@
           <h1 class="lesson-title">Spot the hazards in this scene.</h1>
           <p class="lesson-sub">Click everywhere you'd watch out for. There are <strong id="hazardTotal">5</strong> real hazards. Take your time — no fake timer.</p>
         </div>
-        <div class="badge badge-amber" style="white-space: nowrap;">+30 XP for a perfect run</div>
+        <div class="badge badge-amber" style="white-space: nowrap;" data-en="Earns practice XP once a day" data-es="Da XP de práctica una vez al día">Earns practice XP once a day</div>
       </div>
 
       <div class="hazard-stage" id="stage" onclick="missClick(event)">
@@ -426,9 +426,8 @@
 
     // Scoring
     const score = found.size;
-    const xp = score === TOTAL ? 30 : (score >= 3 ? 15 : 5);
     document.getElementById('scoreNum').textContent = score + '/' + TOTAL;
-    document.getElementById('xpEarned').textContent = '+' + xp;
+    document.getElementById('xpEarned').textContent = '…';
     document.getElementById('rankNum').textContent =
       String(TOTAL - score);
 
@@ -457,16 +456,12 @@
     reveal.classList.add('show');
     document.getElementById('doneBtn').style.display = 'none';
 
-    APEX.awardXP(xp);
-    // Bump the local hazard counter and flag a "just completed" event for the roadmap.
-    try {
-      const st = APEX.load();
-      st.hazardsCompleted = (st.hazardsCompleted || 0) + 1;
-      APEX.save(st);
-      sessionStorage.setItem('apex_just_completed', '1');
-    } catch (e) {}
+    // Saved on the server; the XP shown is what the server awarded (practice
+    // XP, once a day). Score is scaled to the server's hazard ceiling (300).
+    APEX.showServerXp(APEX.submitGameScoreOnServer('hazard', score * 60, TOTAL ? score / TOTAL : null, null), 'xpEarned');
+    // Flag a "just completed" event for the roadmap.
+    try { sessionStorage.setItem('apex_just_completed', '1'); } catch (e) {}
     if (score === TOTAL) fireConfetti(60);
-    fireXpBurst(xp);
     // Topic progress hook (when launched from a topic page)
     const topicId = new URLSearchParams(location.search).get('topic');
     if (topicId && window.APEX_TOPICS) {

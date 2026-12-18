@@ -640,9 +640,9 @@
         const correct = i === q.correct;
         b.classList.add(correct ? 'right' : 'wrong');
         if (!correct) optsEl.children[q.correct].classList.add('right');
-        fb.textContent = (correct ? '+10 XP — ' : '') + q.why;
+        // No XP here: these checks are not saved, so none is promised.
+        fb.textContent = q.why;
         fb.style.display = 'block';
-        if (correct && window.Goodlane) APEX.awardXP(10);
       };
       optsEl.appendChild(b);
     });
