@@ -53,6 +53,24 @@ APEX_ENV = "development" if os.environ.get("APEX_ENV", "").strip().lower() == "d
 os.environ["APEX_ENV"] = APEX_ENV
 IS_PRODUCTION = APEX_ENV != "development"
 
+# Optional error monitoring. Off unless SENTRY_DSN is set; never sends PII
+# (no cookies, bodies, IPs or user emails), only stack traces.
+if os.environ.get("SENTRY_DSN", "").strip():
+    try:
+        import sentry_sdk
+
+        def _scrub(event, hint):
+            req = event.get("request") or {}
+            for k in ("cookies", "data", "headers", "query_string"):
+                req.pop(k, None)
+            event.pop("user", None)
+            return event
+
+        sentry_sdk.init(dsn=os.environ["SENTRY_DSN"].strip(), environment=APEX_ENV,
+                        send_default_pii=False, traces_sample_rate=0.0, before_send=_scrub)
+    except ImportError:  # pragma: no cover - sentry-sdk not installed
+        pass
+
 # Loud startup warnings for insecure production configs.
 if IS_PRODUCTION:
     import warnings
@@ -182,10 +200,19 @@ async def csrf_origin_guard(request: Request, call_next):
 #  - dev: no-cache everywhere (fast iteration)
 #  - prod: HTML no-store (never stale auth), JS/CSS cacheable (perf)
 #  - security headers always on
+# script-src carries no 'unsafe-inline': each page's inline <script> blocks
+# are allowed by sha256 (backend/csp_hashes.py). Hashed at startup; in
+# development a page is re-hashed when its file changes.
+from backend.csp_hashes import PageScriptHashes as _PageScriptHashes
+_SCRIPT_HASHES = _PageScriptHashes(STATIC_DIR, live=not IS_PRODUCTION)
+
+
 @app.middleware("http")
 async def security_and_cache_headers(request: Request, call_next):
     response = await call_next(request)
     path = request.url.path
+    _inline = _SCRIPT_HASHES.for_path(path)
+    _inline = (" " + _inline) if _inline else ""
 
     if path.endswith(".html") or path == "/":
         # HTML always no-store — never risk stale auth state or a logged-out
@@ -226,8 +253,8 @@ async def security_and_cache_headers(request: Request, call_next):
         response.headers.setdefault(
             "Content-Security-Policy",
             "default-src 'self'; "
-            "script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval' "
-            "https://unpkg.com https://cdn.jsdelivr.net; "
+            "script-src 'self' 'wasm-unsafe-eval' "
+            "https://unpkg.com https://cdn.jsdelivr.net" + _inline + "; "
             "style-src  'self' 'unsafe-inline' https://fonts.googleapis.com; "
             "font-src   'self' https://fonts.gstatic.com data:; "
             "img-src    'self' data: blob:; "
@@ -256,13 +283,14 @@ async def security_and_cache_headers(request: Request, call_next):
     #   - default: only this origin
     #   - allow Three.js + R3F from unpkg.com (importmap)
     #   - Google Fonts CSS + font files
-    #   - inline script + style needed for our embedded handlers (would tighten in v2)
+    #   - inline <script> blocks by sha256 only (no 'unsafe-inline', no inline
+    #     on*= handlers); inline style attributes still allowed
     response.headers.setdefault(
         "Content-Security-Policy",
         "default-src 'self'; "
         # www.youtube.com: the YouTube IFrame API (iframe_api + widget script)
         # that reports required-video play progress (read.html).
-        "script-src 'self' 'unsafe-inline' https://unpkg.com https://www.youtube.com; "
+        "script-src 'self' https://unpkg.com https://www.youtube.com" + _inline + "; "
         "style-src  'self' 'unsafe-inline' https://fonts.googleapis.com; "
         "font-src   'self' https://fonts.gstatic.com data:; "
         "img-src    'self' data:; "

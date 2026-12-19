@@ -1,0 +1,16 @@
+# Never ship the local database (password hashes + PII) or local state.
+backend/apex.db
+backend/apex.db-*
+backend/*.db
+backend/*.db-*
+**/__pycache__
+**/*.pyc
+.git
+.claude
+reports
+research_notes
+docs
+frontend/scripts/cv/tests
+frontend/scripts/drive/tests
+backend/tests
+*.log

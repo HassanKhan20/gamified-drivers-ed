@@ -13,8 +13,7 @@ import { pick } from './lang.js';
 const POLL_INTERVAL_MS = 15_000;  // re-fetch server status every 15s
 const TICK_INTERVAL_MS = 1_000;   // local UI countdown every 1s
 const GATED_BUTTON_SELECTORS = [
-  'button[onclick="finishLesson()"]',
-  'button[onclick*="finishLesson"]',
+  'button[data-lesson-action="finishLesson"]',
 ];
 
 let _state = null;

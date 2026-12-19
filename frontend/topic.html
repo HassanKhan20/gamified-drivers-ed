@@ -286,7 +286,7 @@
     const isLocked = !isDone && !isAvailable;
 
     const cls = isDone ? 'done' : isAvailable ? 'available' : 'locked';
-    let title, sub, ctaLabel, ctaAction = '';
+    let title, sub, ctaLabel, ctaAction = null;
     let extra = '';
 
     if (s.kind === 'shorts') {
@@ -299,14 +299,14 @@
       ).join('');
       extra = `<div class="child-list">${items}</div>`;
       ctaLabel = isDone ? Tr('Re-watch', 'Repetir') : Tr('Watch', 'Ver');
-      ctaAction = `location.href='shorts.html?topic=${encodeURIComponent(topic.id)}'`;
+      ctaAction = () => { location.href = `shorts.html?topic=${encodeURIComponent(topic.id)}`; };
     }
     if (s.kind === 'article') {
       title = Tr('Read the article', 'Leer el artículo');
       sub = '~' + s.read_minutes + ' min · ' + Tr('article finishes when you scroll to the end.',
                                                   'el artículo termina cuando haces scroll al final.');
       ctaLabel = isDone ? Tr('Review', 'Revisar') : Tr('Read', 'Leer');
-      ctaAction = `location.href='lesson.html?id=${encodeURIComponent(topic.id)}&topic_step=article'`;
+      ctaAction = () => { location.href = `lesson.html?id=${encodeURIComponent(topic.id)}&topic_step=article`; };
     }
     if (s.kind === 'quiz') {
       title = s.type === 'exam'
@@ -316,21 +316,21 @@
       sub = Tr('Pass at ' + passPct + '%+ to unlock the next step.',
                'Aprueba con ' + passPct + '% o más para desbloquear el siguiente paso.');
       ctaLabel = isDone ? Tr('Retake', 'Volver a tomar') : Tr('Start quiz', 'Iniciar');
-      ctaAction = `window._openTopicQuiz('${topic.id}')`;
+      ctaAction = () => window._openTopicQuiz(topic.id);
     }
     if (s.kind === 'game') {
       title = Tr('Game: ' + s.game_id, 'Juego: ' + s.game_id);
       sub = Tr('Hit the pass score (' + s.pass_score + ') to unlock the next step.',
                'Alcanza el puntaje (' + s.pass_score + ') para desbloquear el siguiente paso.');
       ctaLabel = isDone ? Tr('Replay', 'Volver a jugar') : Tr('Play', 'Jugar');
-      ctaAction = `location.href='${s.route}?topic=${encodeURIComponent(topic.id)}'`;
+      ctaAction = () => { location.href = `${s.route}?topic=${encodeURIComponent(topic.id)}`; };
     }
     if (s.kind === 'drive') {
       title = Tr(topic.assets.drive.label_en, topic.assets.drive.label_es || topic.assets.drive.label_en);
       sub = Tr('Guided sim with voice tutor. Complete the scenario without violations.',
                'Simulación guiada con tutor por voz. Completa el escenario sin infracciones.');
       ctaLabel = isDone ? Tr('Re-drive', 'Volver a manejar') : Tr('Drive', 'Manejar');
-      ctaAction = `location.href='${s.route}&topic=${encodeURIComponent(topic.id)}'`;
+      ctaAction = () => { location.href = `${s.route}&topic=${encodeURIComponent(topic.id)}`; };
     }
 
     const div = document.createElement('div');
@@ -342,8 +342,9 @@
         <div class="sub">${esc(sub)}</div>
         ${extra}
       </div>
-      <button class="step-cta" onclick="${ctaAction}">${esc(ctaLabel)}</button>
+      <button class="step-cta">${esc(ctaLabel)}</button>
     `;
+    if (ctaAction) div.querySelector('.step-cta').addEventListener('click', ctaAction);
     stepsEl.appendChild(div);
   });
 

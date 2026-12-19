@@ -226,7 +226,7 @@
     <div class="quiz-opts" id="quizOpts"></div>
     <p class="quiz-feedback" id="quizFB" style="display:none;"></p>
     <div class="quiz-actions">
-      <button class="btn btn-secondary" onclick="closeQuiz()">Close</button>
+      <button class="btn btn-secondary" id="closeQuizBtn">Close</button>
     </div>
   </div>
 </div>
@@ -653,6 +653,7 @@
     resumeAutoplay();
   }
   window.closeQuiz = closeQuiz;
+  document.getElementById('closeQuizBtn').addEventListener('click', closeQuiz);
 
   // ---------- Autoplay timer per visible short ----------
   let activeShort = null;

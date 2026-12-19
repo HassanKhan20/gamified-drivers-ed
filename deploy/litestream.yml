@@ -1,0 +1,16 @@
+# Continuous SQLite replication (WAL shipping) to Cloudflare R2 / any S3 API.
+# Credentials come from LITESTREAM_ACCESS_KEY_ID / LITESTREAM_SECRET_ACCESS_KEY.
+dbs:
+  - path: ${APEX_DB_PATH}
+    replicas:
+      - type: s3
+        bucket: ${LITESTREAM_BUCKET}
+        path: goodlane/apex.db
+        endpoint: ${LITESTREAM_ENDPOINT}
+        region: auto
+        force-path-style: true
+        sync-interval: 10s
+        snapshot-interval: 24h
+        # Point-in-time restore window. Records themselves are kept 3+ years
+        # in the database (retention.py); this is how far back a restore can go.
+        retention: 720h

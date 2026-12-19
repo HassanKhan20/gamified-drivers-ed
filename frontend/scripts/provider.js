@@ -53,7 +53,24 @@
 
   function show(el, on) { el.style.display = on ? '' : 'none'; }
 
+  // Text that is only true once Goodlane is licensed (e.g. "licensed by TDLR")
+  // lives in <template data-provider-if="key" data-tag="span|div">: never
+  // rendered or indexed until the server says the value is set.
+  function unwrapTemplates(p) {
+    var es = document.documentElement.lang === 'es';
+    document.querySelectorAll('template[data-provider-if]').forEach(function (t) {
+      if (!pick(p, t.getAttribute('data-provider-if'))) return;
+      var el = document.createElement(t.getAttribute('data-tag') === 'div' ? 'div' : 'span');
+      el.appendChild(t.content.cloneNode(true));
+      el.querySelectorAll('[data-en]').forEach(function (n) {
+        var v = n.getAttribute(es ? 'data-es' : 'data-en'); if (v != null) n.innerHTML = v;
+      });
+      t.replaceWith(el);
+    });
+  }
+
   function fill(p) {
+    unwrapTemplates(p);
     document.querySelectorAll('[data-provider]').forEach(function (el) {
       var key = el.getAttribute('data-provider');
       var v = pick(p, key);

@@ -1,0 +1,66 @@
+# Render Blueprint. Secrets use sync: false — enter them in the Render dashboard.
+services:
+  - type: web
+    name: goodlane
+    runtime: docker
+    plan: starter            # persistent disks need a paid plan
+    region: ohio
+    healthCheckPath: /api/health
+    autoDeploy: false
+    disk:
+      name: goodlane-data
+      mountPath: /data
+      sizeGB: 1
+    envVars:
+      - key: APEX_PUBLIC_URL
+        value: https://goodlanedriving.com
+      - key: APEX_ALLOWED_ORIGINS
+        value: https://goodlanedriving.com
+      - key: GOODLANE_WEBSITE
+        value: https://goodlanedriving.com
+      - key: APEX_MFA_KEY
+        generateValue: true
+      # --- backups (Cloudflare R2) ---
+      - key: LITESTREAM_BUCKET
+        sync: false
+      - key: LITESTREAM_ENDPOINT
+        sync: false
+      - key: LITESTREAM_ACCESS_KEY_ID
+        sync: false
+      - key: LITESTREAM_SECRET_ACCESS_KEY
+        sync: false
+      # --- provider details (16 TAC §84.51) ---
+      - key: GOODLANE_LEGAL_NAME
+        sync: false
+      - key: GOODLANE_DBA
+        sync: false
+      - key: GOODLANE_ADDRESS
+        sync: false
+      - key: GOODLANE_PHONE
+        sync: false
+      - key: GOODLANE_TDLR_LICENSE
+        sync: false
+      - key: GOODLANE_PROVIDER_REP_NAME
+        sync: false
+      # --- integrations ---
+      - key: STRIPE_SECRET_KEY
+        sync: false
+      - key: STRIPE_WEBHOOK_SECRET
+        sync: false
+      - key: RESEND_API_KEY
+        sync: false
+      - key: GOODLANE_MAIL_FROM
+        sync: false
+      - key: GOOGLE_CLIENT_ID
+        sync: false
+      - key: GOOGLE_CLIENT_SECRET
+        sync: false
+      - key: SENTRY_DSN
+        sync: false
+      # --- adult course (leave unset until TDLR approves) ---
+      - key: GOODLANE_ADULT_ENABLED
+        sync: false
+      - key: GOODLANE_ADULT_INSTRUCTOR_NAME
+        sync: false
+      - key: GOODLANE_ADULT_INSTRUCTOR_LICENSE
+        sync: false

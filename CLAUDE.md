@@ -29,7 +29,7 @@
 
 ## Working conventions
 
-- **Backend edits** must not break `pytest` (currently 326/326). Run
+- **Backend edits** must not break `pytest` (currently 400/400). Run
   `PYTHONIOENCODING=utf-8 python -m pytest backend/tests/ -q` before claiming done.
 - **Frontend edits** must keep the server responding — hit
   `http://127.0.0.1:8000/api/health` after any change to backend routing.
@@ -43,6 +43,8 @@
   `backend/main.py` for what changes (CORS, cache-control, debug routes,
   PBKDF2 iterations, docs endpoint visibility, `admin_unlock` refusal,
   `SimulatedProvider` 503).
+- **Deploy** is Docker on Render with Litestream → R2 backups: see `docs/deploy.md`.
+  `deploy/start.sh` refuses to run production without a backup bucket.
 - **Ask before commit + push.** User must explicitly say "commit" and "push".
 
 ## Domain context

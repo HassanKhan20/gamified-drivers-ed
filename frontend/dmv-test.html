@@ -164,7 +164,7 @@
       <option value="austin-south">Austin South · 6425 S Pleasant Valley</option>
       <option value="austin-east">Austin East · 6425 De Zavala Rd</option>
     </select>
-    <button class="hud-pill" id="restartBtn" onclick="restart()">RESTART</button>
+    <button class="hud-pill" id="restartBtn">RESTART</button>
   </div>
 
   <div class="site-card" id="siteCard">
@@ -214,7 +214,7 @@
       <p id="evalSub">Show your TDLR cert + this evaluation to the examiner.</p>
       <div class="eval-grid" id="evalGrid"></div>
       <div style="display: flex; gap: 10px; flex-wrap: wrap;">
-        <button class="btn btn-secondary" onclick="restart()">Try again</button>
+        <button class="btn btn-secondary" id="evalRestartBtn">Try again</button>
         <a class="btn btn-primary" href="roadmap.html">Back to path →</a>
       </div>
     </div>
@@ -662,6 +662,8 @@
     gateIndex = 0; gateResults.length = 0; score = 100; topSpeedAtGate = 0;
     renderGates();
   };
+  document.getElementById('restartBtn').addEventListener('click', () => window.restart());
+  document.getElementById('evalRestartBtn').addEventListener('click', () => window.restart());
 
   // ---------- Init ----------
   car.group.position.set(0, 0, -25);

@@ -124,7 +124,7 @@
       <span data-icon="shield" aria-hidden="true"></span>
       <span data-i18n="nav.compliance">Compliance</span>
     </a>
-    <button class="signout" onclick="APEX.reset(); location.href='index.html';">
+    <button class="signout" id="signoutBtn">
       <span data-icon="door" style="font-size:18px" aria-hidden="true"></span>
       <span data-i18n="nav.signout">Sign out</span>
     </button>
@@ -143,7 +143,7 @@
         <div class="badge badge-amber" style="white-space: nowrap;" data-en="Earns practice XP once a day" data-es="Da XP de práctica una vez al día">Earns practice XP once a day</div>
       </div>
 
-      <div class="hazard-stage" id="stage" onclick="missClick(event)">
+      <div class="hazard-stage" id="stage">
         <svg viewBox="0 0 800 450" id="scene" preserveAspectRatio="xMidYMid slice">
           <!-- SKY -->
           <defs>
@@ -256,23 +256,23 @@
 
           <!-- 1. Pedestrian behind van -->
           <g class="hotspot-group" data-id="ped">
-            <circle class="hotspot" cx="558" cy="318" r="34" onclick="event.stopPropagation(); spot('ped', 558, 318)"/>
+            <circle class="hotspot" cx="558" cy="318" r="34"/>
           </g>
           <!-- 2. Ball on road -->
           <g class="hotspot-group" data-id="ball">
-            <circle class="hotspot" cx="380" cy="395" r="32" onclick="event.stopPropagation(); spot('ball', 380, 395)"/>
+            <circle class="hotspot" cx="380" cy="395" r="32"/>
           </g>
           <!-- 3. Cyclist -->
           <g class="hotspot-group" data-id="cyc">
-            <circle class="hotspot" cx="705" cy="378" r="38" onclick="event.stopPropagation(); spot('cyc', 705, 378)"/>
+            <circle class="hotspot" cx="705" cy="378" r="38"/>
           </g>
           <!-- 4. Opening car door -->
           <g class="hotspot-group" data-id="door">
-            <ellipse class="hotspot" cx="48" cy="346" rx="34" ry="34" onclick="event.stopPropagation(); spot('door', 48, 346)"/>
+            <ellipse class="hotspot" cx="48" cy="346" rx="34" ry="34"/>
           </g>
           <!-- 5. School zone sign -->
           <g class="hotspot-group" data-id="school">
-            <rect class="hotspot" x="510" y="110" width="80" height="80" rx="6" onclick="event.stopPropagation(); spot('school', 549, 150)"/>
+            <rect class="hotspot" x="510" y="110" width="80" height="80" rx="6"/>
           </g>
 
           <!-- Markers (rendered after hotspots so they appear on top when shown) -->
@@ -305,7 +305,7 @@
           <div class="pip" id="pip-5"></div>
           <span style="font-size: 12px; color: var(--ink-500); margin-left: 8px;">Hazards spotted</span>
         </div>
-        <button id="doneBtn" class="btn btn-primary btn-lg" onclick="finish()">I'm done — score me</button>
+        <button id="doneBtn" class="btn btn-primary btn-lg">I'm done — score me</button>
       </div>
 
       <!-- REVEAL CARD -->
@@ -472,6 +472,18 @@
   }
 
   // Init
+  document.getElementById('signoutBtn').addEventListener('click', () => { APEX.reset(); location.href = 'index.html'; });
+  // Hotspot taps score the hazard; any other tap on the scene is a miss.
+  document.getElementById('stage').addEventListener('click', (event) => {
+    const hot = event.target.closest && event.target.closest('.hotspot');
+    if (hot) {
+      const id = hot.closest('.hotspot-group').getAttribute('data-id');
+      spot(id, HAZARDS[id].x, HAZARDS[id].y);
+      return;
+    }
+    missClick(event);
+  });
+  document.getElementById('doneBtn').addEventListener('click', finish);
   document.getElementById('topbar').innerHTML = APEX_TOPBAR(
     'Daily Hazard Drill',
     'Hazard-perception training is clinically proven to reduce new-driver crash rates.'

@@ -246,7 +246,7 @@
       '<section class="card" aria-labelledby="qLegend">' +
         '<div class="qbar"><span class="qcount">' + esc(T('Question ' + (idx + 1) + ' of ' + n, 'Pregunta ' + (idx + 1) + ' de ' + n)) +
           ' · ' + esc(T(answeredCount() + ' answered', answeredCount() + ' respondidas')) + '</span>' + clockHtml() + '</div>' +
-        '<form id="qForm" onsubmit="return false">' +
+        '<form id="qForm">' +
           '<fieldset><legend id="qLegend" tabindex="-1">' + esc(content.q) + '</legend>' +
           content.options.map((o, i) =>
             '<label class="opt"><input type="radio" name="opt" value="' + i + '"' + (q.answer === i ? ' checked' : '') + ' /> <span>' + esc(o) + '</span></label>'
@@ -262,6 +262,7 @@
             : '<button type="button" class="btn btn-primary" id="nextBtn">' + esc(T('Review and submit →', 'Revisar y enviar →')) + '</button>') +
         '</div>' +
       '</section>';
+    document.getElementById('qForm').addEventListener('submit', e => e.preventDefault());
     view.querySelectorAll('input[name="opt"]').forEach(inp => inp.addEventListener('change', () => pickAnswer(parseInt(inp.value, 10))));
     document.getElementById('prevBtn').addEventListener('click', () => { if (idx > 0) { idx--; renderQuestion(true); } });
     document.getElementById('nextBtn').addEventListener('click', () => { if (idx < n - 1) { idx++; renderQuestion(true); } else renderOverview(); });

@@ -81,16 +81,16 @@
 
     <div class="pretest" id="pretest">
       <span>Already know this? You can test out of the reading.</span>
-      <button class="btn ghost" onclick="alert('Pre-test flow: you would answer the 8 checks cold; whatever you nail collapses to skimmable. (Not wired in this static preview.)')">Test out</button>
+      <button class="btn ghost" id="testOutBtn">Test out</button>
     </div>
 
     <div class="card" id="card"></div>
   </div>
 
   <div class="nav"><div class="inner">
-    <button class="btn ghost" id="prev" onclick="go(-1)">← Back</button>
+    <button class="btn ghost" id="prev">← Back</button>
     <span class="note" id="hint">Read the beat, then continue</span>
-    <button class="btn primary" id="next" onclick="go(1)">Continue →</button>
+    <button class="btn primary" id="next">Continue →</button>
   </div></div>
 
 <script>
@@ -198,7 +198,7 @@ function render() {
 function renderChoices(question, options, correct, fbFor, perOption) {
   const answeredHere = answered[idx];
   card.innerHTML = `<p class="q">${question}</p>
-    <div id="opts">${options.map((o, i) => `<button class="opt" data-i="${i}" onclick="answer(${i},${correct},${perOption})">${o}</button>`).join('')}</div>
+    <div id="opts">${options.map((o, i) => `<button class="opt" data-i="${i}">${o}</button>`).join('')}</div>
     <div class="fb" id="fb"></div>`;
   setNext(!!answeredHere);
   hint.textContent = answeredHere ? 'Continue when ready' : 'Pick an answer';
@@ -231,6 +231,16 @@ window.go = function(d) {
   render();
   window.scrollTo({ top: 0, behavior: 'smooth' });
 };
+
+nextBtn.addEventListener('click', () => window.go(1));
+prevBtn.addEventListener('click', () => window.go(-1));
+card.addEventListener('click', (e) => {
+  const opt = e.target.closest('.opt');
+  if (opt && card.contains(opt)) window.answer(parseInt(opt.dataset.i, 10), card._correct, card._perOption);
+});
+document.getElementById('testOutBtn').addEventListener('click', () => {
+  alert('Pre-test flow: you would answer the 8 checks cold; whatever you nail collapses to skimmable. (Not wired in this static preview.)');
+});
 
 render();
 </script>

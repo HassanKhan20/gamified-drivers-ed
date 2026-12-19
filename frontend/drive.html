@@ -537,7 +537,7 @@
           <div class="onboard-step"><div class="num">4</div><div class="body"><strong>Cámara:</strong> <span class="keys">C</span> cambia entre 1ra y 3ra persona. <span class="keys">R</span> reinicia el ejercicio. ¿Atorado? Usa <span class="keys">SALIR</span> arriba a la izquierda.</div></div>
         </div>
       </div>
-      <button class="btn btn-primary btn-lg btn-block" onclick="closeOnboarding()" data-en="Got it — let's drive →" data-es="Listo — ¡a manejar! →">Got it — let's drive →</button>
+      <button class="btn btn-primary btn-lg btn-block" id="onboardCloseBtn" data-en="Got it — let's drive →" data-es="Listo — ¡a manejar! →">Got it — let's drive →</button>
     </div>
   </div>
 
@@ -563,7 +563,7 @@
       </div>
       <div class="rubric-list" id="rubricList"></div>
       <div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap;">
-        <button class="btn btn-secondary" onclick="document.getElementById('endOverlay').classList.remove('show'); restart();" data-en="Drive again" data-es="Manejar otra vez">Drive again</button>
+        <button class="btn btn-secondary" id="driveAgainBtn" data-en="Drive again" data-es="Manejar otra vez">Drive again</button>
         <a class="btn btn-primary" href="roadmap.html" data-en="Back to path →" data-es="Regresar al camino →">Back to path →</a>
       </div>
     </div>
@@ -2366,6 +2366,7 @@
 
   document.getElementById('cameraBtn').addEventListener('click', toggleCamera);
   document.getElementById('restartBtn').addEventListener('click', restart);
+  document.getElementById('driveAgainBtn').addEventListener('click', restart);
   document.getElementById('scenarioPicker').addEventListener('change', (e) => {
     currentScenario = e.target.value;
     setupScenario(currentScenario);
@@ -2397,6 +2398,7 @@
     document.getElementById('onboardMask').classList.remove('show');
     try { localStorage.setItem('apex_drive_onboarded', '1'); } catch (e) {}
   };
+  document.getElementById('onboardCloseBtn').addEventListener('click', () => window.closeOnboarding());
   if (!new URLSearchParams(location.search).get('scenario')) {
     try {
       if (!localStorage.getItem('apex_drive_onboarded')) {

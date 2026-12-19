@@ -212,10 +212,10 @@
       <span data-en="Back to course" data-es="Volver al curso">Back to course</span>
     </a>
     <div style="display: flex; align-items: center; gap: 10px;">
-      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: var(--font-body);" onclick="toggleReadAloud()" title="Read this chapter aloud" aria-label="Read this chapter aloud"><span data-icon="speaker-high-volume" style="font-size:18px" aria-hidden="true"></span></button>
+      <button id="readAloud" class="time-pill" style="border:0;cursor:pointer;font-family: var(--font-body);" data-lesson-action="toggleReadAloud" title="Read this chapter aloud" aria-label="Read this chapter aloud"><span data-icon="speaker-high-volume" style="font-size:18px" aria-hidden="true"></span></button>
       <div class="lang-pill" style="display:inline-flex;padding:3px;border-radius:7px;background:var(--bg-3);border:1px solid var(--hairline);">
-        <button data-lang="en" onclick="setLang('en')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">EN</button>
-        <button data-lang="es" onclick="setLang('es')" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">ES</button>
+        <button data-lang="en" data-lesson-action="setLang" data-arg="en" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">EN</button>
+        <button data-lang="es" data-lesson-action="setLang" data-arg="es" class="lp" style="border:0;background:transparent;font-family: var(--font-body);font-size:10.5px;font-weight:700;letter-spacing:0.10em;padding:5px 9px;border-radius:5px;cursor:pointer;color:var(--ink-700);">ES</button>
       </div>
       <span class="time-pill" id="timePill">0 MIN</span>
       <div style="font-size: 12px; font-weight: 700; color: var(--ink-500); letter-spacing: 0.08em;">CHAPTER <span id="chapNum">—</span></div>
@@ -436,13 +436,13 @@
         </div>
         <p class="question">${desc}</p>
         <p style="color: var(--ink-500); font-size: 13px; margin: -10px 0 18px;">Pick the response a defensive driver would make. Don't worry about being wrong — that's how you learn.</p>
-        <div class="lesson-actions"><button class="btn btn-primary btn-lg" onclick="goStep(2)">See my options →</button></div>
+        <div class="lesson-actions"><button class="btn btn-primary btn-lg" data-lesson-action="goStep" data-arg="2">See my options →</button></div>
       </section>
       <section class="step" data-step="2">
         <p class="question">Pick one:</p>
         <div id="choiceList" style="display: flex; flex-direction: column; gap: 10px;">
           ${chapter.options.map(o => `
-            <button class="choice" onclick="pickChoice('${o.letter}')">
+            <button class="choice" data-lesson-action="pickChoice" data-arg="${o.letter}">
               <span class="choice-letter">${o.letter}</span>${o.text}
             </button>
           `).join('')}
@@ -452,8 +452,8 @@
         <h2 class="font-display" style="font-size: 22px; font-weight: 700; margin: 18px 0 10px;">Here's what happens.</h2>
         <div id="consequence"></div>
         <div class="skip-row">
-          <button class="btn btn-secondary btn-lg" onclick="goStep(4)">Why? Show me the rule</button>
-          <button class="btn btn-primary btn-lg" onclick="goStep(5)">Skip to quiz →</button>
+          <button class="btn btn-secondary btn-lg" data-lesson-action="goStep" data-arg="4">Why? Show me the rule</button>
+          <button class="btn btn-primary btn-lg" data-lesson-action="goStep" data-arg="5">Skip to quiz →</button>
         </div>
       </section>
       <section class="step" data-step="4">
@@ -469,8 +469,8 @@
         </div>
         <p style="font-size: 13px; color: var(--ink-500); margin-top: 16px;">Quick mastery quiz next — ${chapter.quiz.length} questions. Get them all right and Chapter ${chapter.id} is yours.</p>
         <div class="skip-row">
-          <button class="btn btn-secondary btn-lg" onclick="goStep(3)"><span data-icon="right-arrow-curving-left" style="font-size:18px" aria-hidden="true"></span> Re-read consequence</button>
-          <button class="btn btn-primary btn-lg" onclick="goStep(5)">Take the quiz →</button>
+          <button class="btn btn-secondary btn-lg" data-lesson-action="goStep" data-arg="3"><span data-icon="right-arrow-curving-left" style="font-size:18px" aria-hidden="true"></span> Re-read consequence</button>
+          <button class="btn btn-primary btn-lg" data-lesson-action="goStep" data-arg="5">Take the quiz →</button>
         </div>
       </section>
       <section class="step" data-step="5">
@@ -496,7 +496,7 @@
         <p>Estimated time: <strong>${chapter.minutes} minutes</strong>.</p>
       </div>
       <div class="lesson-actions">
-        <button class="btn btn-primary btn-lg" onclick="finishLesson()">Mark chapter studied →</button>
+        <button class="btn btn-primary btn-lg" data-lesson-action="finishLesson">Mark chapter studied →</button>
       </div>
     `;
   }
@@ -530,7 +530,7 @@
     } else {
       // Graceful fallback if slides.js failed to load
       document.getElementById('deckHost').innerHTML =
-        '<p>' + escapeHtml(chapter.body.join(' ')) + '</p><div class="lesson-actions"><button class="btn btn-primary btn-lg" onclick="goStep(2)">Take the quiz →</button></div>';
+        '<p>' + escapeHtml(chapter.body.join(' ')) + '</p><div class="lesson-actions"><button class="btn btn-primary btn-lg" data-lesson-action="goStep" data-arg="2">Take the quiz →</button></div>';
     }
     renderQuiz();
   }
@@ -575,16 +575,16 @@
         <h3>Shorts done.</h3>
         <p>You can re-watch any of them or move on. The full article is up next, but you can skip straight to the quiz.</p>
         <div class="row">
-          <button class="ghost" onclick="document.querySelector('.shorts-feed').scrollTo({top:0,behavior:'smooth'});">↑ Re-watch</button>
-          <button class="ghost" onclick="goStep(2)">Read article</button>
-          <button class="primary" onclick="goStep(3)">Skip to quiz →</button>
+          <button class="ghost" data-lesson-action="rewatch">↑ Re-watch</button>
+          <button class="ghost" data-lesson-action="goStep" data-arg="2">Read article</button>
+          <button class="primary" data-lesson-action="goStep" data-arg="3">Skip to quiz →</button>
         </div>
       </article>
     `;
     return `<div class="shorts-feed" id="shortsFeed">${feedHtml}${endHtml}</div>
       <div style="margin-top: 12px; display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap;">
-        <button class="btn btn-secondary" onclick="goStep(2)">Read the article</button>
-        <button class="btn btn-primary" onclick="goStep(3)">Skip to quiz →</button>
+        <button class="btn btn-secondary" data-lesson-action="goStep" data-arg="2">Read the article</button>
+        <button class="btn btn-primary" data-lesson-action="goStep" data-arg="3">Skip to quiz →</button>
       </div>`;
   }
 
@@ -659,7 +659,7 @@
         <p style="color: var(--ink-500); font-size: 13px;">Time credited: ${chapter.minutes} minutes.</p>
       </div>
       <div class="lesson-actions">
-        <button class="btn btn-primary btn-lg" onclick="finishLesson()">Done — credit me →</button>
+        <button class="btn btn-primary btn-lg" data-lesson-action="finishLesson">Done — credit me →</button>
       </div>
     `;
   }
@@ -693,7 +693,7 @@
                 'Repasa los puntos clave de cada capítulo de este módulo. Cuando la barra de tiempo de arriba esté completa, termina el repaso. Después presenta la evaluación del módulo ' + n + '.')}</p>
         ${recap}
         <div class="lesson-actions">
-          <button class="btn btn-primary btn-lg" onclick="finishLesson()">${L2('Finish the review', 'Terminar el repaso')}</button>
+          <button class="btn btn-primary btn-lg" data-lesson-action="finishLesson">${L2('Finish the review', 'Terminar el repaso')}</button>
         </div>
       </section>
       <section class="reading-card" style="margin-top: 18px;" aria-labelledby="cpTestH" id="cpTest">
@@ -856,7 +856,7 @@
       <p class="question" style="font-size: 18px;">${q.q}</p>
       <div style="display: flex; flex-direction: column; gap: 10px;">
         ${q.options.map((opt, i) => `
-          <button class="choice" data-i="${i}" onclick="answerQuiz(${i})">
+          <button class="choice" data-i="${i}" data-lesson-action="answerQuiz" data-arg="${i}">
             <span class="choice-letter">${String.fromCharCode(65 + i)}</span>${opt}
           </button>
         `).join('')}
@@ -889,7 +889,7 @@
         </div>
       </div>
       <div class="lesson-actions">
-        <button class="btn btn-primary btn-lg" onclick="nextQuiz()">${qIndex < chapter.quiz.length - 1 ? 'Next question →' : (wrongOnce ? 'Retry the missed ones →' : 'Finish chapter →')}</button>
+        <button class="btn btn-primary btn-lg" data-lesson-action="nextQuiz">${qIndex < chapter.quiz.length - 1 ? 'Next question →' : (wrongOnce ? 'Retry the missed ones →' : 'Finish chapter →')}</button>
       </div>
     `;
   }
@@ -977,6 +977,28 @@
     // No confetti or XP animation: nothing distracting in instructional views (16 TAC §84.501(b)).
   }
   window.finishLesson = finishLesson;
+
+  // One delegated listener for every lesson button (data-lesson-action +
+  // data-arg) instead of inline event-handler attributes, which the CSP blocks.
+  document.addEventListener('click', (e) => {
+    const el = e.target.closest && e.target.closest('[data-lesson-action]');
+    if (!el || el.disabled) return;
+    const arg = el.dataset.arg;
+    switch (el.dataset.lessonAction) {
+      case 'goStep': goStep(parseInt(arg, 10)); break;
+      case 'pickChoice': pickChoice(arg); break;
+      case 'answerQuiz': answerQuiz(parseInt(arg, 10)); break;
+      case 'nextQuiz': nextQuiz(); break;
+      case 'finishLesson': finishLesson(); break;
+      case 'toggleReadAloud': window.toggleReadAloud(); break;
+      case 'setLang': window.setLang(arg); break;
+      case 'rewatch': {
+        const feed = document.querySelector('.shorts-feed');
+        if (feed) feed.scrollTo({ top: 0, behavior: 'smooth' });
+        break;
+      }
+    }
+  });
 
   // Boot
   render();

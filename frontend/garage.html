@@ -82,7 +82,7 @@
     <a class="nav-item active" href="garage.html"><span data-icon="racing-car" aria-hidden="true"></span><span data-i18n="nav.garage">Garage</span></a>
     <div class="nav-section-label" data-en="Trust" data-es="Confianza">Trust</div>
     <a class="nav-item" href="compliance.html"><span data-icon="shield" aria-hidden="true"></span><span data-i18n="nav.compliance">Compliance</span></a>
-    <button class="signout" onclick="signOut()"><span data-icon="door" style="font-size:18px" aria-hidden="true"></span><span data-i18n="nav.signout">Sign out</span></button>
+    <button class="signout" id="signoutBtn"><span data-icon="door" style="font-size:18px" aria-hidden="true"></span><span data-i18n="nav.signout">Sign out</span></button>
   </aside>
 
   <main class="main">
@@ -298,6 +298,7 @@
 
   async function signOut() { try { await APEX.logout(); } catch (e) {} location.href = 'index.html'; }
   window.signOut = signOut;
+  document.getElementById('signoutBtn').addEventListener('click', signOut);
 </script>
 <script src="scripts/i18n.js"></script>
 <script src="scripts/lang-toggle.js"></script>
