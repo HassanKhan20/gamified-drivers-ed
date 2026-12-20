@@ -196,6 +196,13 @@ async def csrf_origin_guard(request: Request, call_next):
     return await call_next(request)
 
 
+# Until TDLR issues the licence the public sees only "Driving School Coming
+# Soon" (16 TAC §84.80(d)-(e)). Registered before the header middleware so its
+# responses get the same security headers.
+from backend import prelaunch as _prelaunch
+app.middleware("http")(_prelaunch.make_middleware(STATIC_DIR, IS_PRODUCTION))
+
+
 # Security + cache headers. One pass:
 #  - dev: no-cache everywhere (fast iteration)
 #  - prod: HTML no-store (never stale auth), JS/CSS cacheable (perf)

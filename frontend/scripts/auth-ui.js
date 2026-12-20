@@ -8,6 +8,8 @@
 //   GLA.renderGoogle(el, { next, mode })  — Google button, ONLY when the server
 //                                           says Google sign-in is configured
 //   GLA.say(el, kind, en, es)             — status / error box
+//   GLA.askLang(el, onChange)             — "English or Spanish?" question (first
+//                                           step of account setup); GLA.langChosen()
 //
 // Styles live in frontend/styles/app.css tokens; the few auth-only rules are
 // injected below so every auth page shares them.
@@ -34,6 +36,39 @@
     document.documentElement.lang = l;
   }
 
+  function storedLang() {
+    try { var v = localStorage.getItem('apex_lang'); return v === 'es' || v === 'en' ? v : null; } catch (e) { return null; }
+  }
+
+  // "English or Spanish?" — the first question when someone sets up an account.
+  // Shown in both languages at once; nothing is preselected unless this person
+  // already picked a language. Changing it translates the page in place, so
+  // nothing typed so far is lost.
+  function askLang(el, onChange) {
+    if (typeof el === 'string') el = document.getElementById(el);
+    if (!el) return;
+    var cur = storedLang();
+    el.innerHTML = '<fieldset class="gl-role gl-lang" data-no-i18n><legend class="lbl">Course language · Idioma del curso</legend>' +
+      [['en', 'English', 'The whole course in English'], ['es', 'Español', 'Todo el curso en español']].map(function (o) {
+        return '<label class="gl-role-card" lang="' + o[0] + '"><input type="radio" name="language" value="' + o[0] + '"' + (cur === o[0] ? ' checked' : '') + ' />' +
+          '<span><span class="gl-role-title">' + o[1] + '</span><span class="gl-role-desc">' + o[2] + '</span></span></label>';
+      }).join('') + '</fieldset>';
+    el.addEventListener('change', function (e) {
+      if (e.target.name !== 'language') return;
+      try { localStorage.setItem('apex_lang', e.target.value); } catch (err) {}
+      applyLang();
+      document.querySelectorAll('#apex-lang-toggle button[data-l]').forEach(function (b) {
+        b.classList.toggle('active', b.getAttribute('data-l') === e.target.value);
+      });
+      document.querySelectorAll('.gl-note.show[role=alert]').forEach(hide);
+      if (onChange) onChange(e.target.value);
+    });
+  }
+  function langChosen() {
+    var r = document.querySelector('input[name=language]:checked');
+    return r ? r.value : null;
+  }
+
   // Mirrors backend/auth_google.py safe_next().
   function safeNext(v) {
     if (!v || typeof v !== 'string' || v.length > 512) return null;
@@ -55,6 +90,10 @@
     next = safeNext(next);
     var s = null;
     try { s = window.APEX && APEX.refresh ? await APEX.refresh() : null; } catch (e) {}
+    // New device: use the language saved on the account.
+    if (s && s.user && !storedLang() && (s.language === 'es' || s.language === 'en')) {
+      try { localStorage.setItem('apex_lang', s.language); } catch (e) {}
+    }
     if (next) { location.href = next; return; }
     if (!s || !s.user) { location.href = '/login.html'; return; }
     // Parent-taught routing (FAMILY): the parent's home is the family page,
@@ -266,7 +305,10 @@
       '.gl-auth footer.gl-foot a { color: var(--ink-500); text-decoration: underline; }',
       '.gl-role { display: grid; gap: 10px; margin-bottom: 16px; border: 0; padding: 0; }',
       '.gl-role legend { padding: 0; }',
-      '.gl-role-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border: 1px solid var(--hairline); border-radius: 16px; background: var(--bg-2); cursor: pointer; text-transform: none; letter-spacing: 0; font-weight: 400; margin: 0; transition: border-color 0.15s, background 0.15s; }',
+      '.gl-lang { grid-template-columns: 1fr 1fr; }',
+      '.gl-lang legend { grid-column: 1 / -1; }',
+      '@media (max-width: 380px) { .gl-lang { grid-template-columns: 1fr; } }',
+      '.gl-auth .gl-role-card { display: flex; gap: 12px; align-items: flex-start; padding: 14px; border: 1px solid var(--hairline); border-radius: 16px; background: var(--bg-2); cursor: pointer; text-transform: none; letter-spacing: 0; font-weight: 400; margin: 0; transition: border-color 0.15s, background 0.15s; }',
       '.gl-role-card[hidden] { display: none; }',
       '.gl-role-card:hover { border-color: var(--hairline-strong); }',
       '.gl-role-card input { margin-top: 3px; width: auto; padding: 0; flex-shrink: 0; accent-color: var(--signal); }',
@@ -289,7 +331,7 @@
   injectStyles();
 
   window.GLA = {
-    lang: lang, T: T, applyLang: applyLang, safeNext: safeNext, nextParam: nextParam,
+    lang: lang, askLang: askLang, langChosen: langChosen, T: T, applyLang: applyLang, safeNext: safeNext, nextParam: nextParam,
     afterSignIn: afterSignIn, teenHome: teenHome, say: say, hide: hide, renderGoogle: renderGoogle, providers: providers,
     errorText: errorText, detailText: detailText, legalVersion: legalVersion, postJSON: postJSON, revealAdult: revealAdult,
   };

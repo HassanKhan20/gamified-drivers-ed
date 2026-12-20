@@ -798,11 +798,12 @@ def student_control_number(c, teen_user_id: int) -> Optional[int]:
 def _snapshot(c, teen_user_id: int, half: str, kind: str, enr: dict, ins: dict,
               sig: dict, issue_day: date, original: Optional[sqlite3.Row]) -> dict:
     try:
-        from backend.provider_info import TDLR_COMPLAINT_CONTACT, licensed_name, provider
+        from backend.provider_info import (TDLR_COMPLAINT_CONTACT, licensed_name,
+                                           owner_or_designee, provider)
         p = provider()
         prov = {"licensed_name": licensed_name(), "license_number": p.get("tdlr_license_number"),
                 "address": p.get("address"), "phone": p.get("phone"),
-                "owner_or_designee": p.get("owner_name")}   # TODO(integration): owner name not in provider_info yet
+                "owner_or_designee": owner_or_designee()}
         complaint = dict(TDLR_COMPLAINT_CONTACT)
     except Exception:
         prov, complaint = {}, {}

@@ -40,13 +40,18 @@ from typing import Any, Callable, Optional
 from fastapi import APIRouter, Depends, HTTPException, Request
 from pydantic import BaseModel, Field
 
+from backend.compliance import config as _compliance_cfg
+
 router = APIRouter(prefix="/api")
 
 RETENTION_DAYS = 3 * 365 + 1          # 16 TAC §84.81: keep student records 3 years
 REQUIRED_CLASSROOM_MINUTES = 1440     # 24 h classroom floor (TDLR PT pages; DE-005-1)
 STATUSES = ("draft", "signed", "active", "cancelled", "refunded", "failed", "completed")
 
-CONTRACT_VERSION = "PTDE-2026-12-16.2"
+# TDLR page where the parent applies for the instructor designation (16 TAC §84.50(a)).
+PT_INSTRUCTOR_URL = "https://www.tdlr.texas.gov/driver/education/parent-taught/parent-instructors.htm"
+
+CONTRACT_VERSION = "PTDE-2026-12-19.1"
 ELIGIBILITY_VERSION = "PT-ELIG-2026-12-16.1"
 
 # Course timeline stated in the contract (16 TAC §84.82(b)(12)). The rules set
@@ -551,7 +556,8 @@ def render_contract(c, enr, lang: str = "en", on: Optional[date] = None) -> str:
                pt_no=(prof["pt_designation_number"] if prof else None), price=_money(price),
                n=n, total_min=total_min, hours=hours, lmin=lmin, lmax=lmax, per_lesson=per_lesson,
                start=_mdy(dates["start_date"]), cend=_mdy(dates["classroom_end_date"]),
-               deadline=_mdy(dates["end_date"]), rep=rep, dob=_mdy(enr["student_dob"]))
+               deadline=_mdy(dates["end_date"]), rep=rep, dob=_mdy(enr["student_dob"]),
+               day_h=f"{_compliance_cfg.DAILY_MAX_INSTRUCTION_MINUTES / 60:g}")
     lines = (_contract_en if lang == "en" else _contract_es)(ctx)
     return "\n".join(lines).strip() + "\n"
 
@@ -637,9 +643,17 @@ def _contract_en(x) -> list[str]:
         "In-car phase: 44 clock hours given by the parent-instructor, not by the provider: 7 hours of "
         "behind-the-wheel instruction, 7 hours of in-car observation, and 30 hours of behind-the-wheel "
         "supervised practice including at least 10 hours at night. Number of in-car lessons given by the provider: 0.",
-        "Only two (2) hours of behind-the-wheel instruction and two (2) hours of supervised practice count per day. "
+        "In-car instruction is limited to two (2) hours per day (16 TAC §84.50), and only two (2) hours of supervised practice count per day. "
         "Practice must be done with a person at least 21 years old who has held a valid driver licence for at least "
         "one year, and the 30 hours must be certified by the parent or guardian.",
+        f'Daily classroom limit: no more than {x["day_h"]} hours of classroom instruction are credited per day.',
+        "Before the course starts (16 TAC §84.50(a)): the parent-instructor must apply to TDLR for the Parent-Taught "
+        "Driver Education Instructor Designation ($20 paid to TDLR, one application per student) at "
+        f"{PT_INSTRUCTOR_URL}, and read the Parent Taught Program Guide that TDLR emails after the application.",
+        "Roles and responsibilities. Provider: the online classroom course, its tests, the student's records, and "
+        "the certificate once its requirements are met. Parent-instructor: stay eligible to teach, hold the TDLR "
+        "designation, follow the Program Guide, teach the in-car phase, and keep and certify the driving log. "
+        "Student: do their own course work and tests, and hold a learner license before any driving.",
         "",
         "5. CHARGES (ITEMIZED) AND TERMS OF PAYMENT",
         f'Course tuition (classroom phase, parent-taught): {x["price"]}',
@@ -773,9 +787,19 @@ def _contract_es(x) -> list[str]:
         "Fase en el carro: 44 horas reloj dadas por el padre o la madre instructor, no por el proveedor: 7 horas de "
         "instrucción al volante, 7 horas de observación dentro del carro y 30 horas de práctica supervisada al "
         "volante, de las cuales al menos 10 de noche. Número de lecciones en el carro dadas por el proveedor: 0.",
-        "Solo cuentan dos (2) horas de instrucción al volante y dos (2) horas de práctica supervisada por día. La "
+        "La instrucción en el carro se limita a dos (2) horas por día (16 TAC §84.50) y solo cuentan dos (2) horas de práctica supervisada por día. La "
         "práctica debe hacerse con una persona de al menos 21 años que tenga licencia de conducir válida desde hace "
         "al menos un año, y el padre, la madre o el tutor debe certificar las 30 horas.",
+        f'Límite diario de clase: no se acreditan más de {x["day_h"]} horas de clase por día.',
+        "Antes de empezar el curso (16 TAC §84.50(a)): el padre o la madre instructor debe solicitar a TDLR la "
+        "designación de instructor de educación vial impartida por los padres ($20 que se pagan a TDLR, una "
+        f"solicitud por estudiante) en {PT_INSTRUCTOR_URL}, y leer la Guía del Programa (Parent Taught Program "
+        "Guide) que TDLR envía por correo electrónico después de la solicitud.",
+        "Funciones y responsabilidades. Proveedor: el curso de clase en línea, sus exámenes, los registros del "
+        "estudiante y el certificado cuando se cumplen sus requisitos. Padre o madre instructor: seguir siendo "
+        "elegible para enseñar, tener la designación de TDLR, seguir la Guía del Programa, enseñar la fase en el "
+        "carro y llevar y certificar la bitácora de manejo. Estudiante: hacer su propio trabajo y exámenes, y tener "
+        "la licencia de aprendiz antes de manejar.",
         "",
         "5. CARGOS (DETALLADOS) Y CONDICIONES DE PAGO",
         f'Matrícula del curso (fase de clases, impartido por los padres): {x["price"]}',

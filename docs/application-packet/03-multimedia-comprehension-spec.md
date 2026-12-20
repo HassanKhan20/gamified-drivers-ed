@@ -1,7 +1,7 @@
 # Specification 03: Comprehension: knowledge checks, graded tests, and multimedia
 
 Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
-Status: describes the code as of 2026-12-16. Anything not built is under "Known gaps".
+Status: describes the code as of 2026-12-19. Anything not built is under "Known gaps".
 
 ---
 
@@ -30,8 +30,8 @@ Status: describes the code as of 2026-12-16. Anything not built is under "Known 
 | Retakes | Unlimited | Up to 3 failed attempts per test, fresh questions each time |
 
 The answer key for knowledge checks is built from the curriculum by
-`scripts/build_answer_keys.js`; on 2026-12-16 every chapter's key count matched its
-question count (468 questions). Module-review ("checkpoint") chapters have no
+`scripts/build_answer_keys.js`; on 2026-12-19 every chapter's key count matched its
+question count (764 questions). Module-review ("checkpoint") chapters have no
 knowledge check; their retired `exam[]` items are neither shown for credit nor graded
 (`quiz.py: knowledge_check_keys` drops them).
 
@@ -141,7 +141,8 @@ history (`GET /api/assessments/history`) shows scores only.
 |---|---|---|
 | Each knowledge-check answer | `quiz_responses` (`retain_until` 3 years + 1 day) | every attempt kept, not overwritten |
 | Each graded attempt | `assessment_attempts` | kind, module, attempt no., language, start, expiry, submit time and reason, score, pass |
-| Each question in an attempt | `assessment_items` | question id, text snapshot (EN + ES), option order, correct index, choice, time answered, **number of answer changes** |
+| Each question in an attempt | `assessment_items` | question id, text snapshot (EN + ES), option order, correct index, choice, time answered, number of answer changes |
+| Each changed answer, with the reason | `assessment_answer_changes` | the student must pick misread / reconsidered / misclick / other |
 | Reviews required / cleared | `assessment_reviews` | |
 | Course failures, staff resets | `course_failures`, `assessment_resets` | reset reason and admin id |
 | Events | `audit_events`: `assessment_started` (with question ids), `assessment_answer` (with `changed` flag), `assessment_submitted`, `assessment_review_required`, `assessment_review_cleared`, `course_failed`, `assessment_reset` | hash-chained |
@@ -168,9 +169,14 @@ Total required multimedia: 26.7 minutes, far below the 720-minute parent-taught 
 ### 6.2 What is enforced for the videos
 
 - The chapter's minute floor and knowledge check apply as for any chapter.
-- **Nothing checks that the video was played.** There is no play tracking and no
-  question after the video. The knowledge-check questions of 11.4 (6) and 11.6 (8)
-  cover the chapter text; none asks about the video itself.
+- **The chapter cannot be completed until each required video is recorded as watched**
+  (`multimedia.py: missing_required_media`; `media_views`). The server accepts "I watched
+  the whole video" only after the player reported at least 90 % watched, or after at least
+  the video's length of active time in the chapter since it was started.
+- Watching counts as active time (`frontend/scripts/compliance/required-media.js`); a hidden
+  tab still pauses the timer.
+- There is no question about the video itself. The knowledge checks of 11.4 and 11.6 cover
+  the chapter text.
 
 ### 6.3 The comprehension-gate engine (built, not in use)
 
@@ -183,7 +189,21 @@ answer opens a lockout (`post_view`); every view is stored in `clip_views`.
 registered through a development-only route.** So the gate does not apply to the two
 required videos today.
 
-### 6.4 Interactive content
+### 6.4 Figures, practice rounds and interactive content
+Every text chapter has section headings, at least two figures (diagrams, step lists or
+number cards; `frontend/scripts/adult/figures.js`, `frontend/scripts/teen/visuals_*.js`)
+and real-text captions in English and Spanish. Figures are still images, not multimedia
+clips: they carry no minutes of their own and are not counted toward any minute total.
+
+A student who passes a chapter's knowledge check before the chapter's minimum time is
+reached can keep reading or open **practice rounds** on the same page
+(`frontend/scripts/teen/practice.js`): matching that chapter's ideas to their meaning,
+matching road signs to their meaning, and working out who goes first at an all-way stop.
+Module review pages offer the same rounds for the whole module. The rounds are on-topic
+review: they have no score, timer, reward or leaderboard, nothing is recorded, and they do
+not shorten or replace the minimum time. The normal chapter clock, idle pause, breaks and
+2-hour daily limit apply while a student practices.
+
 The 13 scenario chapters (decision exercises in `frontend/lesson.html`) are text-based
 and timed like reading chapters. The optional 3D simulator, games and camera practice
 earn **no course credit** and are not part of completion.
@@ -192,16 +212,12 @@ earn **no course credit** and are not part of completion.
 
 ## 7. Known gaps
 
-1. **Video comprehension gate not wired.** The two required videos are longer than
-   180 s but have no comprehension question and no play tracking. Plan: register both as
-   clips with ≥ 4 bilingual questions each and load `clip-gate.js` on chapters 11.4 and
-   11.6.
-2. **Chapter 11.4's floor (15 min) is shorter than its video (16 min 5 s).**
+1. **No video comprehension question.** The two required videos are longer than 180 s;
+   viewing is tracked and required, but no question is asked about the video itself.
+2. **Chapter 11.4's floor (15 min) is shorter than its video (16 min 5 s).** The video must
+   still be watched to complete the chapter, so the chapter takes longer than its floor.
 3. **Captions and transcripts** depend on what YouTube provides for those uploads; we
    do not supply transcripts (Specification 06).
-4. **Changed answers are counted, not explained.** §84.501(e) speaks of changed answers
-   "with reasons"; we record each change (`answer_changes`, `assessment_answer.changed`)
-   but do not ask the student for a reason.
-5. **Ask TDLR:** whether the 720-minute cap counts interactive scenarios, and whether
-   our test sizes, time limits and "fresh questions" rule meet the Accreditation
-   Specialist's expectations for a parent-taught course.
+4. **Ask TDLR:** whether the 720-minute cap counts interactive scenarios, and whether
+   our test sizes, time limits and "fresh questions" rule are acceptable for a
+   parent-taught course.

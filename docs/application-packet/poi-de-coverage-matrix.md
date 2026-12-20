@@ -1,7 +1,7 @@
 # POI-DE coverage matrix
 
 Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
-Status: checked on 2026-12-16 against the TDLR *Program of Organized Instruction for
+Status: checked on 2026-12-19 against the TDLR *Program of Organized Instruction for
 Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each module
 (units x.1.y).
 
@@ -28,7 +28,7 @@ Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each
 
 ## 2. Matrix
 
-### POI Module One: Traffic Laws (Module 1 must total at least 6 hours; ours: 420-minute floor)
+### POI Module One: Traffic Laws (Module 1 must total at least 6 hours; ours: 385-minute floor)
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
@@ -47,26 +47,26 @@ Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each
 | 2.1.1 | Pre-drive tasks | 2.1 | Covered | |
 | 2.1.2 | Occupant protection (belts, airbags, child seats, hot cars) | 2.5, 1.15 | Covered | Teen belt-use statistics only in passing (2.5, 9.1). |
 | 2.1.3 | Symbols and devices (warning lights, mirrors, glare) | 8.3, 2.1, 2.3 | Covered | |
-| 2.1.4 | Starting tasks | 2.1, 8.3 | Partial | "Vehicle operating space" (2.1.4(B)) not found. |
+| 2.1.4 | Starting tasks | 2.1, 8.3 | Covered | Vehicle operating space (2.1.4(B)): 2.1. |
 | 2.1.5 | Vehicle operation and control tasks | 2.2, 2.3, 3.1 | Covered | |
-| 2.1.6 | Post-drive tasks | 10.1, 2.5 | Partial | Brief. |
+| 2.1.6 | Post-drive tasks | 2.1, 2.5, 10.1 | Covered | |
 
 ### POI Module Three: Vehicle Movements
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
-| 3.1.1 | Visual and mental attention, communication (fields of vision, targeting, roundabouts) | 2.2, 2.3, 4.1 | Partial | Roundabouts: one mention (4.1). |
-| 3.1.2 | Reference points | 4.2 | Partial | One mention. |
-| 3.1.3 | Vehicle balance (weight transfer) | 3.3 | Partial | Roll / pitch / yaw (3.1.3(E)) not found. |
+| 3.1.1 | Visual and mental attention, communication (fields of vision, targeting, roundabouts) | 2.2, 2.3, 3.1, 4.1 | Covered | Fields of vision: 2.2. Roundabouts: one paragraph in 4.1. |
+| 3.1.2 | Reference points | 4.2 | Covered | |
+| 3.1.3 | Vehicle balance (weight transfer) | 3.3 | Covered | Roll, pitch and yaw (3.1.3(E)): 3.3. |
 | 3.1.4 | Vehicle maneuvers (lane change, turnabouts, parking) | 2.3, 4.2, 4.3, 4.4 | Covered | |
 
 ### POI Module Four: Driver Readiness
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
-| 4.1.1 | Driving practices | 1.12, 1.15, 12.2 | Partial | Route planning (D, E) and commentary driving (F, G) not found. |
+| 4.1.1 | Driving practices | 1.12, 1.15, 2.2, 4.4, 8.3, 12.2 | Covered | Route planning (D, E): 4.4, 8.3. Commentary driving (F, G): 2.2. |
 | 4.1.2 | Fatigue | 1.12, 7.2 | Covered | |
-| 4.1.3 | Aggressive driving | 1.15 | Partial | Four mentions, one chapter. |
+| 4.1.3 | Aggressive driving | 1.15 | Covered | Signs of an aggressive driver and how to respond. |
 | 4.1.4 | Community Safety Education Act | 11.4 (with the TDLR "Flashing Lights" video), 1.15 | Covered | Taught in our Module 11. |
 | 4.1.5 | Texas Driving with Disabilities Program (all five items) | 12.2, 1.6 | Covered | Taught in our Module 12. |
 
@@ -74,29 +74,29 @@ Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
-| 5.1.1 | Risk factors (incl. street racing §545.420) | 1.2, 1.12, 11.2 | Partial | Top five Texas crash contributing factors (K) and crash rates by age (L) only in passing. |
-| 5.1.2 | Space management | 2.2, 5.2, 6.2, 6.3 | Partial | We teach the Smith System and space cushions; the POI's "SEE iT" system is not named. |
+| 5.1.1 | Risk factors (incl. street racing §545.420) | 1.1, 1.2, 1.12, 11.2 | Covered | Top five Texas crash contributing factors (K) and crash rates by age (L): 1.1. |
+| 5.1.2 | Space management | 2.2, 5.1, 5.2, 5.3, 6.2, 6.3 | Covered | The "SEE iT" system by name: 2.2, 5.1, 5.3. |
 
 ### POI Module Six: Environmental Factors
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
 | 6.1.1 | Environmental characteristics (intersections, roadway types) | 1.8, 1.12, 4.1, 4.4 | Covered | |
-| 6.1.2 | Environmental risk factors (night, rain, fog, dust, ice) | 6.1, 6.2, 6.3 | Partial | Low / moderate / complex risk environments named once (2.5). |
+| 6.1.2 | Environmental risk factors (night, rain, fog, dust, ice) | 2.2, 6.1, 6.2, 6.3 | Covered | Controlled, low, moderate and complex risk levels: 2.2. |
 
 ### POI Module Seven: Distractions
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
 | 7.1.1 | Distractions (phones, texting law, passengers) | 6.4, 9.2, 9.3 | Covered | |
-| 7.1.2 | Divided-attention performances | 7.1, 9.2 | Partial | Few mentions. |
+| 7.1.2 | Divided-attention performances | 6.4, 7.1, 9.2 | Covered | |
 
 ### POI Module Eight: Alcohol and Other Drugs
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
 | 8.1.1 | The alcohol and other drugs problem | 1.13, 7.1 | Covered | |
-| 8.1.2 | Alcohol-related crash problems | 1.13, 7.1, 7.2 | Partial | Factors behind underage drinking (E) not found. |
+| 8.1.2 | Alcohol-related crash problems | 1.13, 7.1, 7.2 | Covered | Factors behind underage drinking (E): 7.1. |
 | 8.1.3 | Physiological effects (BAC, elimination) | 1.13, 7.1 | Covered | |
 | 8.1.4 | Psychological effects | 1.13, 7.2 | Covered | |
 | 8.1.5 | Other drugs (incl. combined effects) | 7.2, 1.13 | Covered | |
@@ -116,14 +116,14 @@ Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each
 |---|---|---|---|---|
 | 10.1.1 | Vehicle malfunctions | 8.3, 10.1 | Covered | |
 | 10.1.2 | Vehicle maintenance | 8.3 | Covered | |
-| 10.1.3 | Trip planning | 1.10 | Not found | One passing mention only. |
+| 10.1.3 | Trip planning | 8.3, 1.10 | Covered | |
 
 ### POI Module Eleven: Consumer Responsibilities
 
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
 | 11.1.1 | Vehicle use and ownership (buying, costs, financing, inspection) | 8.4, 8.2 | Covered | |
-| 11.1.2 | Vehicle insurance | 1.7, 8.1 | Partial | Liability, PIP, uninsured/underinsured, collision and comprehensive covered; medical payments not found; towing and rental only in a knowledge-check question (8.1). |
+| 11.1.2 | Vehicle insurance | 1.7, 8.1, 10.2, 12.4 | Covered | All coverages incl. medical payments, towing and rental: 8.1. Claims: 10.2, 12.4. |
 | 11.1.3 | Environmental protection and litter prevention | 11.7 | Covered | |
 | 11.1.4 | Anatomical gifts | 12.1 | Covered | |
 | 11.1.5 | Recreational water safety (TPWD video) | 11.6 (with the TPWD "Never Happens" video) | Covered | |
@@ -134,25 +134,12 @@ Driver Education and Traffic Safety (POI-DE)*, May 2026, classroom phase of each
 | POI unit | Topic | Goodlane chapters | Status | Notes |
 |---|---|---|---|---|
 | 12.1.1 | Comprehensive classroom progress assessment | Final exam (server test, 30 questions from all 12 banks) | Covered | Specification 03. |
-| 12.1.2 | Driver licensing (A–D privilege and responsibility; E documents) | 1.2, 9.3 | Partial | Insurance discount (E), job opportunities incl. becoming a driver education instructor (F), and additional driver education courses (G) not found. |
+| 12.1.2 | Driver licensing (A–D privilege and responsibility; E documents) | 1.2, 9.3, 12.4, 12.5, 12.6 | Covered | Documents and insurance discount (E): 12.4. Jobs incl. driver education instructor (F): 12.6. Additional courses (G): 12.5. |
 
 ---
 
-## 3. Items not found or partial (to add before submission)
+## 3. Result
 
-| POI item | What is missing |
-|---|---|
-| 2.1.4(B) | Vehicle operating space |
-| 3.1.3(E) | Roll, pitch and yaw |
-| 4.1.1(D)–(G) | Route planning; commentary driving and how to practise it |
-| 5.1.1(K)–(L) | Top Texas crash contributing factors; crash rates by age (passing mentions only) |
-| 5.1.2 | The "SEE iT" space management system by name |
-| 8.1.2(E) | Factors that influence underage drinking |
-| 10.1.3 | Trip planning |
-| 11.1.2 | Medical payments coverage; towing and labour, rental reimbursement (only in a quiz) |
-| 12.1.2(E)–(G) | Insurance discount; job opportunities in the HTS incl. driver education instructor; additional courses |
-| 3.1.1, 3.1.2, 4.1.3, 7.1.2 | Present but thin (roundabouts, reference points, aggressive driving, divided attention) |
-
-These gaps are also listed in `README.md` (Known gaps). The content-time shortfall in
-Specification 02 §7 is a separate issue: adding the missing items above would also add
-instructional minutes.
+Every classroom unit of the POI-DE is taught in at least one chapter. No unit is marked
+partial or not found. The shortest treatments, if a reviewer asks for more depth, are
+roundabouts (one paragraph, 4.1) and reference points (two paragraphs, 4.2).

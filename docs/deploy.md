@@ -24,9 +24,11 @@ staging box only, set `GOODLANE_ALLOW_NO_BACKUP=1`.
 | Variable | What it is | Needed for launch |
 |---|---|---|
 | `LITESTREAM_BUCKET`, `LITESTREAM_ENDPOINT`, `LITESTREAM_ACCESS_KEY_ID`, `LITESTREAM_SECRET_ACCESS_KEY` | R2 backups (step 1) | yes |
-| `GOODLANE_LEGAL_NAME`, `GOODLANE_DBA`, `GOODLANE_ADDRESS`, `GOODLANE_PHONE` | Footer + contract (§84.51) | yes |
-| `GOODLANE_TDLR_LICENSE` | Opens enrollment (§84.80(e)) | yes, after approval |
-| `GOODLANE_PROVIDER_REP_NAME` | Signer on certificates/contracts | yes |
+| `GOODLANE_LEGAL_NAME`, `GOODLANE_DBA`, `GOODLANE_ADDRESS`, `GOODLANE_PHONE` | Footer + contract (§84.51). The phone is also required on the coming-soon page (§84.80(e)); without it the page shows only the email | yes, phone **before** the site is public |
+| `GOODLANE_TDLR_LICENSE` | Replaces the coming-soon page with the full site and opens enrollment (§84.80(e)) | only after TDLR issues it |
+| `GOODLANE_PREVIEW_KEY` | 16+ random characters. `https://goodlanedriving.com/?preview=<key>` shows you the full site for 30 days while the public sees the coming-soon page. Keep it private | recommended |
+| `GOODLANE_PROVIDER_REP_NAME` | Provider representative on contracts | yes |
+| `GOODLANE_OWNER_NAME` | Owner or owner's designee printed on certificates (falls back to the representative). Never shown on the public site | yes |
 | `STRIPE_SECRET_KEY`, `STRIPE_WEBHOOK_SECRET` | Payments. Webhook URL: `https://goodlanedriving.com/api/payments/stripe/webhook` | yes |
 | `RESEND_API_KEY`, `GOODLANE_MAIL_FROM` | Verification + reset emails | yes |
 | `GOOGLE_CLIENT_ID`, `GOOGLE_CLIENT_SECRET` | Google sign-in (button hidden without them) | optional |
@@ -45,6 +47,7 @@ admin 2FA secrets. The image already sets `APEX_DB_PATH=/data/apex.db`,
 
 - `https://goodlanedriving.com/api/health` → `{"status":"ok"}`
 - `/docs` and `/api/debug/*` → 404
+- Before the licence: `/` shows "Driving School Coming Soon" with phone and email, and `/signup.html` redirects to it
 - Sign up → the `apex_sess` cookie shows `Secure; HttpOnly`
 - R2 bucket has `goodlane/apex.db/` with fresh WAL segments
 

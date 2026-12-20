@@ -33,6 +33,18 @@ window.APEX = {
     return Object.assign({}, this.defaults);
   },
   save(state) { localStorage.setItem(this.KEY, JSON.stringify(state)); },
+  // Remember the language here and, when signed in, on the account (emails,
+  // next device).
+  setLanguage(lang) {
+    const v = lang === 'es' ? 'es' : 'en';
+    try { localStorage.setItem('apex_lang', v); } catch (e) {}
+    const s = this.load();
+    s.language = v; this.save(s);
+    if (s.user) fetch('/api/me/profile', {
+      method: 'POST', credentials: 'same-origin', keepalive: true,
+      headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ language: v }),
+    }).catch(() => {});
+  },
   set(patch) {
     const next = Object.assign({}, this.load(), patch);
     this.save(next);

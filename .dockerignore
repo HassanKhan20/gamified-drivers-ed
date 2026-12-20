@@ -3,6 +3,7 @@ backend/apex.db
 backend/apex.db-*
 backend/*.db
 backend/*.db-*
+scripts/test_server.py
 **/__pycache__
 **/*.pyc
 .git

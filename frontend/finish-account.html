@@ -23,6 +23,7 @@
     <div id="note" class="gl-note" role="status" aria-live="polite"></div>
 
     <form id="finishForm" hidden novalidate>
+      <div id="langArea"></div>
       <fieldset class="gl-role">
         <legend class="lbl" data-en="I am the" data-es="Soy">I am the</legend>
         <label class="gl-role-card">
@@ -88,8 +89,12 @@
       return GLA.say('note', 'err', 'This sign-up step expired. Start again with Google.', 'Este paso del registro venció. Empieza de nuevo con Google.');
     }
     const who = document.getElementById('who');
-    who.textContent = T('Signed in with Google as ', 'Conectado con Google como ') + pending.email + '. ' +
-      T('Tell us who you are to finish.', 'Dinos quién eres para terminar.');
+    function sayWho() {
+      who.textContent = T('Signed in with Google as ', 'Conectado con Google como ') + pending.email + '. ' +
+        T('Tell us who you are to finish.', 'Dinos quién eres para terminar.');
+    }
+    sayWho();
+    GLA.askLang('langArea', sayWho);
     who.hidden = false;
     if (pending.given_name) document.getElementById('name').value = pending.given_name;
     document.getElementById('finishForm').hidden = false;
@@ -102,6 +107,8 @@
       const roleEl = document.querySelector('input[name=role]:checked');
       const name = document.getElementById('name').value.trim();
       const dob = document.getElementById('dob').value;
+      const language = GLA.langChosen();
+      if (!language) return GLA.say('err', 'err', 'Choose English or Spanish first. / Primero elige inglés o español.');
       if (!roleEl) return GLA.say('err', 'err', 'Choose who is signing up.', 'Elige quién se registra.');
       if (!name) return GLA.say('err', 'err', 'Please enter your first name.', 'Escribe tu nombre.');
       if (!dob) return GLA.say('err', 'err', 'Date of birth is required.', 'La fecha de nacimiento es obligatoria.');
@@ -110,7 +117,7 @@
       btn.disabled = true; btn.textContent = T('Creating…', 'Creando…');
       try {
         const out = await GLA.postJSON('/api/auth/google/finish', {
-          role: roleEl.value, name, date_of_birth: dob, language: GLA.lang(),
+          role: roleEl.value, name, date_of_birth: dob, language,
           accept_terms: true, terms_version: termsVersion,
         });
         await GLA.afterSignIn(out && out.next);

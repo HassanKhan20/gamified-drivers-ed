@@ -23,12 +23,13 @@ TIMER_IDLE_PAUSE_SECONDS = 60             # tab-blur / no-input pause threshold
 OPERATING_HOURS_START = 5                 # §84.500(b)(2)(C): 5 a.m. local (in-car only)
 OPERATING_HOURS_END = 23                  # §84.500(b)(2)(C): 11 p.m. local (in-car only)
 
-# Daily instruction cap. 16 TAC §84.50(d) allows up to 6 hours of instruction
-# per day. TDLR's parent-taught web page instead says 2 hours/day (classroom
-# included, ≥ 15 days). That conflict is an open "Ask TDLR" item (audit P1 #9,
-# Ask-TDLR #2), so the cap is a config value: set APEX_DAILY_MAX_INSTRUCTION_MINUTES=120
-# if TDLR answers "2 h". The day is the Texas local day (America/Chicago).
-DAILY_MAX_INSTRUCTION_MINUTES = int(os.environ.get("APEX_DAILY_MAX_INSTRUCTION_MINUTES", "360"))
+# Daily classroom cap: 2 hours. 16 TAC §84.50(d) allows up to 6 hours of
+# instruction per day, but the parent-taught provider application makes us
+# certify a 2-hour classroom day, and TDLR's behind-the-wheel page says 2 hours
+# too. 120 satisfies every version. If TDLR confirms 6 h in writing, set
+# APEX_DAILY_MAX_INSTRUCTION_MINUTES=360 (the contract text follows the value).
+# The day is the Texas local day (America/Chicago).
+DAILY_MAX_INSTRUCTION_MINUTES = int(os.environ.get("APEX_DAILY_MAX_INSTRUCTION_MINUTES", "120"))
 INSTRUCTION_TIMEZONE = "America/Chicago"
 # Breaks: 5 minutes per instructional hour (16 TAC §84.500(b)(1)(B)). After
 # 60 minutes of continuous credited instruction the student must take a

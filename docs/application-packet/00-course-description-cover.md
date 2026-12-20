@@ -1,22 +1,24 @@
 # Course description and cover letter (DRAFT)
 
-**Status: draft, not filed.** This packet has not been submitted to TDLR. The course is
-not approved, the provider does not hold a TDLR licence, and no enrolment or payment is
-taken. Facts below describe the code as of 2026-12-16; open items are in `README.md`.
+**Status: draft, not filed.** The provider application has not been submitted to TDLR, the
+provider does not hold a TDLR licence, and no enrolment or payment is taken. Facts below
+describe the code as of 2026-12-19; open items are in `README.md`.
 
 ---
 
 ## 1. Provider
 
-Taken from `backend/provider_info.py: provider()`. Blank items are not yet set.
+Taken from `backend/provider_info.py: provider()`, which reads them from the hosting
+environment. "Copy from the filing" means the value must match the Versa application letter
+for letter before this letter is signed.
 
 | Item | Value |
 |---|---|
 | Legal name | Munawar Limited Company |
-| Brand (assumed name) | Goodlane. The DBA filing is not recorded yet (`GOODLANE_DBA` unset). |
+| Brand (assumed name) | Goodlane. Copy the assumed name exactly from the Secretary of State filing (`GOODLANE_DBA`) |
 | TDLR provider licence number | Pending (`GOODLANE_TDLR_LICENSE` unset) |
-| Business address, phone | Not yet set |
-| Owner / owner's designee (prints on certificates) | Not yet set |
+| Business address, phone | Copy from the filing (`GOODLANE_ADDRESS`, `GOODLANE_PHONE`) |
+| Owner / owner's designee (prints on certificates) | Copy from the filing (`GOODLANE_OWNER_NAME`) |
 | Website | https://goodlanedriving.com |
 | Support | support@goodlanedriving.com, Monday–Friday 9 a.m.–5 p.m. Central |
 | Privacy | privacy@goodlanedriving.com |
@@ -31,9 +33,9 @@ Taken from `backend/provider_info.py: provider()`. Blank items are not yet set.
 | Delivery | Online classroom phase of the Parent-Taught Driver Education (PTDE) program; in-car phase by the parent-instructor | `backend/billing.py: PLAN`, `backend/drivelog.py` |
 | Students | Ages 14–17 at enrolment (teen accounts from 14; under-13 sign-ups refused) | `backend/family.py`, `backend/main.py: _age_gate` |
 | Language | English and Spanish throughout | `curriculum.js`, `curriculum_es.js` |
-| Structure | 12 modules, 70 chapters | `curriculum-table-of-contents.md` |
-| Classroom time | Chapter floors total 2,400 minutes (Module 1: 420); certificate requires at least 1,440 credited minutes (Module 1 half: 360) | Specification 02 |
-| Instructional content | 1,749.0 min measured content, floors 1,590 min (all floors ≤ measured content; Module One 385 min) | Specification 02 §7 |
+| Structure | 12 modules, 73 chapters | `curriculum-table-of-contents.md` |
+| Classroom time | Chapter floors total 1,590 minutes (Module 1: 385); certificate requires at least 1,440 credited minutes (Module 1 half: 360). At most 2 hours count per day | Specification 02 |
+| Instructional content | 1,755.8 min measured content against 1,590 min of floors (Module One: 397.7 against 385) | Specification 02 §7 |
 | Graded tests | 12 module tests (Module 1: 20 questions; others: 10) and a 30-question final; 70 % to pass; 3 failures of the same test fail the course | Specification 03 |
 | Banks | 469 questions, English and Spanish | `sample-question-bank.md` |
 | Required videos | TDLR "Flashing Lights" (11.4); TPWD "Never Happens" (11.6) | `curriculum-table-of-contents.md` §2 |
@@ -51,22 +53,28 @@ Taken from `backend/provider_info.py: provider()`. Blank items are not yet set.
    Educ. Code §1001.112(b) (`family.py: ATTESTATIONS`, `DESIGNEE_ATTESTATIONS`).
 3. The parent enters the student's legal name, date of birth, sex and address
    (`enrollments`).
-4. The parent signs the enrolment contract (version `PTDE-2026-12-16.1`) by typing their
+4. The parent signs the enrolment contract (version `PTDE-2026-12-19.1`) by typing their
    legal name; only a parent or legal guardian may sign (`CONTRACT_SIGNER_RELATIONSHIPS`).
    The full text and its SHA-256 are stored and a copy is emailed (§84.82)
    (`family.py: sign`); without an email key configured the copy is recorded as not
    sent and the parent is told.
-5. The parent pays $29 (`billing.py`); the enrolment becomes `active`.
+   The contract and the enrolment page tell the parent, before the course starts, to apply
+   for TDLR's parent-taught instructor designation and read the Parent Taught Program Guide
+   (§84.50(a)), and state the daily limit and each party's roles and responsibilities.
+5. The parent pays $29 by card (`billing.py`, `payments_stripe.py`); the enrolment becomes
+   `active`.
 6. The parent gives the student a one-time code (valid 7 days); the student creates an
    account and joins by confirming their date of birth (`family.py: join`).
 7. The student takes the course; the parent keeps the driving log and, at the end,
    signs the certificate halves (Specification 04 §7).
 
 **Pre-approval gate.** Steps 4 and 5 are refused until a TDLR licence number is
-configured (`provider_info.py: enrollment_open`). The public site says approval is
-pending and enrolment opens after approval (`frontend/index.html`). No payment processor
-is connected: the simulated provider works only in development, and production returns
-503 (`billing.py`).
+configured (`provider_info.py: enrollment_open`). Until then the public home page is only
+the "Driving School Coming Soon" notice with a phone number and an email address, and no
+provider name, prices, courses or sign-up (16 TAC §84.80(d)-(e); `backend/prelaunch.py`,
+`frontend/coming-soon.html`). The marketing, plan and sign-up pages redirect to it. Payments
+use Stripe once its keys are set (`payments_stripe.py`); without them production refuses
+payment (503).
 
 ---
 
@@ -89,15 +97,17 @@ is connected: the simulated provider works only in development, and production r
 ## 5. Refunds (contract §7; `family.py: compute_refund`)
 
 1. Cancellation within 3 business days of signing (Texas holidays excluded): full
-   refund, unless the course was completed or failed (Educ. Code §1001.401(1)).
-2. Within 14 days of enrolment, course not completed or failed: full refund.
+   refund, always, even if the student has started, finished or failed the course
+   (Educ. Code §1001.401(1)).
+2. Within 14 days of enrolment, course not finished: full refund. A course that ended
+   after three failed attempts at a test is not finished.
 3. Otherwise, pro rata by classroom minutes not completed out of 1,440, with no
    administrative fee.
 4. Refunds are due within 30 days; staff record payment with a proof reference
    (`admin_mark_paid`).
 
-The public refund page (`frontend/refunds.html` §4) says rules 1–3 apply after a failed
-course; the code applies only rule 3. One of them must be corrected (README, Known gaps).
+The public refund page (`frontend/refunds.html`), the contract and the code apply the same
+rules (`backend/tests/test_refunds.py`).
 
 ---
 
@@ -107,5 +117,4 @@ Representative name and title: ______________________
 
 Signature: ______________________ Date: ____________
 
-Not to be signed until the items in `README.md` "Known gaps" marked as blocking are
-resolved.
+Not to be signed until every item in `README.md` section A is ticked.

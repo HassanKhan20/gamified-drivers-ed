@@ -25,9 +25,12 @@
     var v = (lang === 'es' ? 'es' : 'en');
     try { localStorage.setItem('apex_lang', v); } catch (e) {}
     try {
-      if (window.APEX && window.APEX.load && window.APEX.save) {
-        var s = window.APEX.load(); s.language = v; window.APEX.save(s);
-      }
+      if (window.APEX && window.APEX.setLanguage) window.APEX.setLanguage(v);
+      // Pages without app.js (family, contract, checkout): same thing by hand.
+      else if ((JSON.parse(localStorage.getItem('apex_state_v1')) || {}).user) fetch('/api/me/profile', {
+        method: 'POST', credentials: 'same-origin', keepalive: true,
+        headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ language: v }),
+      }).catch(function () {});
     } catch (e) {}
   }
 
@@ -46,6 +49,11 @@
       '  box-shadow: 0 8px 24px -10px rgba(30,70,52,0.20) !important;',
       '  font-family: "Manrope", system-ui, sans-serif !important;',
       '  align-items: center !important;',
+      '}',
+      // Pages with the app top bar: sit inside the menu, not on top of it.
+      '.app-nav-inner #' + BTN_ID + ' {',
+      '  position: static !important; z-index: auto !important; flex-shrink: 0;',
+      '  box-shadow: none !important;',
       '}',
       '#' + BTN_ID + ' .globe { padding: 0 6px 0 10px !important; display: inline-flex !important; align-items: center !important; }',
       '#' + BTN_ID + ' button {',
@@ -85,7 +93,7 @@
       // Reload so dynamic JS-rendered content re-evaluates with the new language.
       location.reload();
     });
-    document.body.appendChild(wrap);
+    (document.querySelector('.app-nav-inner') || document.body).appendChild(wrap);
     console.log('[APEX] language toggle injected (' + lang + ')');
   }
 

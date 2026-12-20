@@ -57,8 +57,8 @@ export function showDailyCap(daily) {
   show(
     pick('Daily limit reached', 'Límite diario alcanzado'),
     hours
-      ? pick(`Texas rules allow ${hours} hours of instruction per day, and you've reached it. You can keep reading, but no more time counts today. Come back tomorrow.`,
-             `Las reglas de Texas permiten ${hours} horas de instrucción por día y ya las cumpliste. Puedes seguir leyendo, pero hoy ya no cuenta más tiempo. Regresa mañana.`)
+      ? pick(`This course counts up to ${hours} hours of class time per day, and you've reached it. You can keep reading, but no more time counts today. Come back tomorrow.`,
+             `Este curso cuenta hasta ${hours} horas de clase por día y ya las cumpliste. Puedes seguir leyendo, pero hoy ya no cuenta más tiempo. Regresa mañana.`)
       : pick("You've reached today's instruction limit. No more time counts today. Come back tomorrow.",
              'Alcanzaste el límite de instrucción de hoy. Hoy ya no cuenta más tiempo. Regresa mañana.')
   );

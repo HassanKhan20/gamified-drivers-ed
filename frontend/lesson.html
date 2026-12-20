@@ -201,6 +201,7 @@
     margin-top: 18px; padding-top: 16px; border-top: 1px dashed var(--hairline);
   }
 </style>
+<link rel="stylesheet" href="styles/figures.css?v=2" />
 <script src="scripts/icons.js"></script>
 </head>
 <body>
@@ -241,6 +242,13 @@
 <script src="scripts/topics.js"></script>
 <script src="scripts/slides.js"></script>
 <script src="scripts/i18n.js"></script>
+<script src="scripts/adult/figures.js"></script>
+<script src="scripts/teen/visuals.js"></script>
+<script src="scripts/teen/visuals_1.js"></script>
+<script src="scripts/teen/visuals_2.js"></script>
+<script src="scripts/teen/visuals_3.js"></script>
+<script src="scripts/teen/visuals_4.js"></script>
+<script src="scripts/teen/practice.js"></script>
 <script src="scripts/loop-player.js"></script>
 <script src="scripts/compliance/gate-messages.js"></script>
 <script>
@@ -382,7 +390,7 @@
   // New: the Loop Player renders every chapter type as one-idea beats with
   // interleaved checks. Falls back to the legacy renderers only if the loop
   // player or required data is unavailable.
-  function render() {
+  function render(opts) {
     const host = document.getElementById('stepHost');
     const stepsEl = document.getElementById('steps');
     // Checkpoint chapters: module review + entry to the server-graded module
@@ -395,6 +403,8 @@
         masteryThreshold: mastery,
         lang: (window.APEX_LANG ? window.APEX_LANG.get() : 'en'),
         onFinish: finishLesson,
+        onBeat: (isLast) => { if (isLast) checkFinishFloor(); else { const p = document.getElementById('lpPractice'); if (p) p.hidden = true; } },
+        startAtQuestions: !!(opts && opts.startAtQuestions),
         onAttempt: function (questionKey, correct) {
           try {
             fetch('/api/compliance/spacedrep/attempt', {
@@ -682,7 +692,7 @@
     const recap = others.map(ch => {
       const o = chapterOverlay(ch);
       return `<details class="article-disclosure"><summary>${escapeHtml(ch.id + ' · ' + o.title)}</summary><div class="body">` +
-        (o.keyPoints.length ? '<ul>' + o.keyPoints.map(k => `<li><p>${escapeHtml(k)}</p></li>`).join('') + '</ul>'
+        (o.keyPoints.length ? GLVisuals.keyPoints(o.keyPoints, ch.keyPoints)
                             : `<p><a href="${ch.type === 'reading' ? 'read.html' : 'lesson.html'}?id=${encodeURIComponent(ch.id)}">${L2('Open the chapter', 'Abrir el capítulo')}</a></p>`) +
         '</div></details>';
     }).join('');
@@ -696,10 +706,12 @@
           <button class="btn btn-primary btn-lg" data-lesson-action="finishLesson">${L2('Finish the review', 'Terminar el repaso')}</button>
         </div>
       </section>
+      <div id="cpPractice"></div>
       <section class="reading-card" style="margin-top: 18px;" aria-labelledby="cpTestH" id="cpTest">
         <h3 id="cpTestH">${L2('Module ' + n + ' assessment', 'Evaluación del módulo ' + n)}</h3>
         <p>${L2('Loading…', 'Cargando…')}</p>
       </section>`;
+    GLPractice.mount(document.getElementById('cpPractice'), { chapterIds: others.map(ch => ch.id), lang: L2('en', 'es'), review: true });
     renderAssessmentStatus();
   }
   async function renderAssessmentStatus() {
@@ -740,18 +752,18 @@
   }
 
   // ---------- FINISH-BUTTON FLOOR GATE ----------
-  // While the loop player is on its last beat ("Finish ✓"), poll the server's
-  // §84.501 active-time status. If the floor isn't met, grey the button out
-  // and update its label with how many minutes remain. Re-color it when met.
+  // While the loop player is on its last beat (#lpNext[data-last]), poll the
+  // server's §84.501 active-time status. If the floor isn't met, grey the
+  // button out, show how many minutes remain and offer practice rounds under
+  // the player. Re-color it when met.
   let _finishFloorTimer = null;
+  let checkFinishFloor = () => {};
   function installFinishFloorGate() {
     if (_finishFloorTimer) clearInterval(_finishFloorTimer);
     const tick = async () => {
       const btn = document.getElementById('lpNext');
       if (!btn) return;
-      const finishLabels = ['Finish ✓', 'Terminar ✓'];
-      const isFinishBeat = finishLabels.includes((btn.textContent || '').trim());
-      if (!isFinishBeat) {
+      if (!btn.dataset.last) {
         btn.classList.remove('floor-pending');
         btn.title = '';
         return;
@@ -760,8 +772,10 @@
         const r = await fetch('/api/compliance/timer/status?lesson_id=' + encodeURIComponent(chapter.id), { credentials: 'include' });
         if (!r.ok) return;
         const st = await r.json();
+        if (!btn.isConnected || !btn.dataset.last) return; // moved on while waiting
         if (st && st.met === false) {
           const remMin = Math.max(1, Math.ceil((st.remaining_seconds || 0) / 60));
+          offerPractice(remMin);
           btn.disabled = true;
           btn.classList.add('floor-pending');
           btn.textContent = L2(remMin + ' more min', remMin + ' min más');
@@ -777,8 +791,17 @@
         }
       } catch (e) { /* offline — leave as-is */ }
     };
+    checkFinishFloor = tick;
     tick();
     _finishFloorTimer = setInterval(tick, 4000);
+  }
+  // Finished early: practice rounds on this chapter (scripts/teen/practice.js).
+  // Mounted once, so a running round is never restarted or cut off.
+  function offerPractice(minutesLeft) {
+    const el = document.getElementById('lpPractice');
+    if (!el || !window.GLPractice) return;
+    if (el.childElementCount) { el.hidden = false; return; }
+    GLPractice.mount(el, { chapterIds: [chapter.id], lang: L2('en', 'es'), minutesLeft });
   }
 
   // ---------- COMPLETE PANEL ----------
@@ -933,8 +956,8 @@
       const d = e && e.body && e.body.detail;
       const err = d && d.error;
       alert(err === 'quiz_not_passed'
-        ? L2('You need at least 70% on this chapter\'s questions to finish. Go back through the questions you missed and try again.',
-             'Necesitas al menos 70% en las preguntas de este capítulo para terminar. Repasa las que fallaste e intenta de nuevo.')
+        ? L2('You need at least 70% on this chapter\'s questions to finish. Answer them again.',
+             'Necesitas al menos 70% en las preguntas de este capítulo para terminar. Respóndelas de nuevo.')
         : err === 'chapter_locked' && d.reason === 'module_assessment'
         ? L2('Pass the Module ' + d.module + ' assessment first.', 'Primero aprueba la evaluación del módulo ' + d.module + '.')
         : err === 'chapter_locked' && d.reason === 'assessment_in_progress'
@@ -949,6 +972,7 @@
         : err === 'required_video_not_watched'
         ? L2('Watch the required video first.', 'Primero mira el video obligatorio.')
         : L2('Could not save your progress. Please try again.', 'No se pudo guardar tu progreso. Intenta de nuevo.'));
+      if (err === 'quiz_not_passed') render({ startAtQuestions: true });
       return;
     }
     if (_finishFloorTimer) { clearInterval(_finishFloorTimer); _finishFloorTimer = null; }

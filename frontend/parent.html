@@ -222,16 +222,16 @@
 
     var m = '';
     if ((e.payments || []).length) {
-      m += '<h3>' + esc(T('Payments', 'Pagos')) + '</h3><table class="fam-table"><tr><th>' + esc(T('Date', 'Fecha')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Reference', 'Referencia')) + '</th></tr>' +
-        e.payments.map(function (p) { return '<tr><td>' + esc(GLF.mdy(p.created_at)) + '</td><td>' + esc(GLF.money(p.amount_cents)) + '</td><td>' + esc(p.status) + '</td><td>' + esc(p.provider_ref || '') + '</td></tr>'; }).join('') + '</table>';
+      m += '<h3>' + esc(T('Payments', 'Pagos')) + '</h3><div class="fam-table-wrap"><table class="fam-table"><tr><th>' + esc(T('Date', 'Fecha')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Reference', 'Referencia')) + '</th></tr>' +
+        e.payments.map(function (p) { return '<tr><td>' + esc(GLF.mdy(p.created_at)) + '</td><td>' + esc(GLF.money(p.amount_cents)) + '</td><td>' + esc(p.status) + '</td><td>' + esc(p.provider_ref || '') + '</td></tr>'; }).join('') + '</table></div>';
     }
     if ((e.refunds || []).length) {
       var BASIS = { three_business_day: ['3-business-day cancellation', 'Cancelación en 3 días hábiles'], fourteen_day: ['Within 14 days', 'Dentro de 14 días'],
         pro_rata: ['Classroom time not completed', 'Tiempo de clase no completado'], course_completed: ['Course completed', 'Curso terminado'], nothing_paid: ['Nothing paid', 'Nada pagado'] };
       var RST = { pending: ['Pending', 'Pendiente'], paid: ['Paid', 'Pagado'], not_due: ['No refund due', 'Sin reembolso'] };
-      m += '<h3>' + esc(T('Refunds', 'Reembolsos')) + '</h3><table class="fam-table"><tr><th>' + esc(T('Requested', 'Solicitado')) + '</th><th>' + esc(T('Basis', 'Base')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Due by', 'Fecha límite')) + '</th></tr>' +
+      m += '<h3>' + esc(T('Refunds', 'Reembolsos')) + '</h3><div class="fam-table-wrap"><table class="fam-table"><tr><th>' + esc(T('Requested', 'Solicitado')) + '</th><th>' + esc(T('Basis', 'Base')) + '</th><th>' + esc(T('Amount', 'Monto')) + '</th><th>' + esc(T('Status', 'Estado')) + '</th><th>' + esc(T('Due by', 'Fecha límite')) + '</th></tr>' +
         e.refunds.map(function (r) { var b = BASIS[r.basis] || [r.basis, r.basis], s = RST[r.status] || [r.status, r.status];
-          return '<tr><td>' + esc(GLF.mdy(r.requested_at)) + '</td><td>' + esc(T(b[0], b[1])) + '</td><td>' + esc(GLF.money(r.refund_cents)) + '</td><td>' + esc(T(s[0], s[1])) + (r.paid_at ? ' · ' + esc(GLF.mdy(r.paid_at)) : '') + '</td><td>' + esc(GLF.mdy(r.due_by)) + '</td></tr>'; }).join('') + '</table>';
+          return '<tr><td>' + esc(GLF.mdy(r.requested_at)) + '</td><td>' + esc(T(b[0], b[1])) + '</td><td>' + esc(GLF.money(r.refund_cents)) + '</td><td>' + esc(T(s[0], s[1])) + (r.paid_at ? ' · ' + esc(GLF.mdy(r.paid_at)) : '') + '</td><td>' + esc(GLF.mdy(r.due_by)) + '</td></tr>'; }).join('') + '</table></div>';
     }
     $('money').innerHTML = m;
     show('#enrCard', true);
@@ -365,9 +365,9 @@
     } else {
       var r = await api('GET', '/api/drivelog/' + id + '/revisions');
       var ACT = { create: ['Created', 'Creada'], edit: ['Corrected', 'Corregida'], void: ['Voided', 'Anulada'], certify: ['Certified', 'Certificada'] };
-      $('revBody').innerHTML = '<table class="fam-table"><tr><th>#</th><th>' + esc(T('Change', 'Cambio')) + '</th><th>' + esc(T('When (UTC)', 'Cuándo (UTC)')) + '</th><th>' + esc(T('Minutes', 'Minutos')) + '</th><th>' + esc(T('Reason', 'Motivo')) + '</th></tr>' +
+      $('revBody').innerHTML = '<div class="fam-table-wrap"><table class="fam-table"><tr><th>#</th><th>' + esc(T('Change', 'Cambio')) + '</th><th>' + esc(T('When (UTC)', 'Cuándo (UTC)')) + '</th><th>' + esc(T('Minutes', 'Minutos')) + '</th><th>' + esc(T('Reason', 'Motivo')) + '</th></tr>' +
         r.revisions.map(function (v) { var a = ACT[v.action] || [v.action, v.action];
-          return '<tr><td>' + v.revision + '</td><td>' + esc(T(a[0], a[1])) + '</td><td>' + esc(v.changed_at.replace('T', ' ')) + '</td><td>' + v.snapshot.minutes + '</td><td>' + esc(v.reason || '') + '</td></tr>'; }).join('') + '</table>';
+          return '<tr><td>' + v.revision + '</td><td>' + esc(T(a[0], a[1])) + '</td><td>' + esc(v.changed_at.replace('T', ' ')) + '</td><td>' + v.snapshot.minutes + '</td><td>' + esc(v.reason || '') + '</td></tr>'; }).join('') + '</table></div>';
       $('revDlg').showModal();
     }
   });

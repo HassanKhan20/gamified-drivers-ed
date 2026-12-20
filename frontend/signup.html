@@ -23,6 +23,7 @@
       Parent-taught driver ed has two accounts: the parent enrolls, signs and pays; the student joins with the parent's invite link.</p>
 
     <form id="signupForm" novalidate>
+      <div id="langArea"></div>
       <fieldset class="gl-role">
         <legend class="lbl" data-en="I am the" data-es="Soy">I am the</legend>
         <label class="gl-role-card">
@@ -97,6 +98,7 @@
   (async function () {
     GLA.applyLang();
     const T = GLA.T;
+    GLA.askLang('langArea', googleButton);
     const next = GLA.nextParam();
     if (next) document.getElementById('loginLink').href = 'login.html?next=' + encodeURIComponent(next);
     // An invite link (FAMILY's /join.html?code=…) means a student is signing up.
@@ -107,7 +109,8 @@
 
     // Google sign-up asks for role, name, birth date and Terms on the next
     // page (finish-account.html), so the button doesn't depend on the form.
-    GLA.renderGoogle('googleArea', { next: next, label: T('Sign up with Google', 'Registrarse con Google') });
+    function googleButton() { GLA.renderGoogle('googleArea', { next: next, label: T('Sign up with Google', 'Registrarse con Google') }); }
+    googleButton();
 
     GLA.revealAdult('roleAdultCard').then(function (open) { if (open && params.get('role') === 'adult') document.getElementById('roleAdult').checked = true; });
     const termsVersion = await GLA.legalVersion();
@@ -121,6 +124,8 @@
       const dob = document.getElementById('dob').value;
       const email = document.getElementById('email').value.trim();
       const password = document.getElementById('password').value;
+      const language = GLA.langChosen();
+      if (!language) return GLA.say('err', 'err', 'Choose English or Spanish first. / Primero elige inglés o español.');
       if (!roleEl) return GLA.say('err', 'err', 'Choose who is signing up.', 'Elige quién se registra.');
       if (!name) return GLA.say('err', 'err', 'Please enter your first name.', 'Escribe tu nombre.');
       if (!dob) return GLA.say('err', 'err', 'Date of birth is required.', 'La fecha de nacimiento es obligatoria.');
@@ -132,7 +137,7 @@
       btn.disabled = true; btn.textContent = T('Creating…', 'Creando…');
       try {
         await APEX_API.signup({
-          email, password, name, role: roleEl.value, language: GLA.lang(), date_of_birth: dob,
+          email, password, name, role: roleEl.value, language, date_of_birth: dob,
           accept_terms: true, terms_version: termsVersion,
         });
         await GLA.afterSignIn(next);

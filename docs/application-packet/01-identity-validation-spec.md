@@ -1,7 +1,7 @@
 # Specification 01: Identity at enrolment and personal validation during the course
 
 Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
-Status: describes the code as of 2026-12-16. Anything not built is under "Known gaps".
+Status: describes the code as of 2026-12-19. Anything not built is under "Known gaps".
 
 ---
 
@@ -82,6 +82,8 @@ Implemented in `backend/compliance/identity.py`; client in
   (`backend/records.py: identity_record(include_answers=False)`).
 - Answers can be set once. A second set-up returns 409 (`identity_already_seeded`), so
   the challenge history and the wrong-answer count cannot be reset by re-seeding.
+- A student without questions is sent to the set-up page from sign-in, join, the dashboard
+  and the course pages (`GET /api/compliance/identity/status`).
 
 ### 3.2 When a question is asked (`identity.py: next_challenge`)
 The server decides; the browser asks on chapter entry (`identity.js: maybeChallenge`).
@@ -94,9 +96,16 @@ The server decides; the browser asks on chapter entry (`identity.js: maybeChalle
 
 ### 3.3 Answering (`identity.py: check`)
 - The 90-second window (`IDENTITY_RESPONSE_SECONDS = 90`) is measured on the server
-  from the time the question was issued. A late answer counts as wrong.
+  from the time the question was issued. A late answer counts as wrong. Staff can lengthen
+  it for one student (1.0–2.0 times) as a recorded disability accommodation
+  (`backend/compliance/accommodations.py`).
 - An answer is correct only if its normalised form equals the stored answer.
-- The dialog shows the time left and announces it to screen readers (`aria-live`).
+- The dialog shows the time left and announces it to screen readers (`aria-live`), and
+  shows the prompt in the student's language (`CURATED_PROMPTS`: `prompt`, `prompt_es`).
+- Staff can correct one answer's result with a written reason
+  (`POST /api/admin/identity/challenges/{id}/correction`). The original stays; the
+  correction is a separate row (`identity_corrections`) with staff id and time, and is
+  audit-logged.
 
 ### 3.4 Effect on the course
 - While a question is pending, **no time is credited** (`timer.py:
@@ -138,7 +147,7 @@ Implemented in `backend/compliance/lockouts.py`.
 | Record | Table / event | Retention |
 |---|---|---|
 | Prompts chosen and normalised answers | `identity_questions` | kept with the student file; no deletion while records exist (`backend/retention.py: install_delete_guards`) |
-| Every question asked, when, answer time (client and server), correct or not | `identity_challenges` (`retain_until` = 3 years) | 3 years |
+| Every question asked, when, answer time (client and server), correct or not | `identity_challenges` (`retain_until`) | 3 years + 1 day |
 | Set-up, asked, answered (incl. `timed_out`, `server_ms`) | `audit_events`: `identity_seeded`, `identity_q_asked`, `identity_q_answered` | hash-chained, never purged |
 | Lockouts | `lockouts` + `lockout_opened` / `lockout_closed` events | kept with the student file |
 
@@ -149,25 +158,9 @@ section `identity_validation` and `lockouts`).
 
 ## 6. Known gaps
 
-1. **Set-up is not reachable from the course.** No page links to
-   `identity-setup.html`, and enrolment does not require it. A student who never sets
-   up receives no questions (`next_challenge` returns 409, which the client ignores) and
-   is then blocked at the last chapter of Module 1 with "Answer your identity check
-   first" and no link to set-up. Set-up must become a required step after the student
-   joins.
-2. **Spanish.** The challenge dialog shows the prompt text the server sends, which is
-   English only (`CURATED_PROMPTS`), even for Spanish-language students.
-3. **Lifetime counter.** The 30 % rate is computed over the student's whole history, so
-   after staff close a lockout, the next answer can re-open it. There is also a warm-up:
-   no lockout is possible before 10 answered questions. Both are design choices to
+1. **Lifetime counter.** The 30 % rate is computed over the student's whole history, so
+   after staff close a lockout, the next wrong answer can re-open it. There is also a
+   warm-up: no lockout is possible before 10 answered questions. Both are design choices to
    confirm with TDLR.
-4. **No correction path.** Answers cannot be changed (re-seeding is refused) and no staff
-   tool exists to correct a mistyped answer with a recorded reason.
-5. **Fixed 90-second window.** There is no per-student extension for a disability
-   accommodation (Specification 06).
-6. **No document check** of the student's or parent's identity, and the parent's TDLR
+2. **No document check** of the student's or parent's identity, and the parent's TDLR
    designation/receipt number is optional and unverified (open question).
-7. Identity tables set `retain_until` at 3 × 365 days, one day less than the 3 years +
-   1 day used elsewhere (`identity.py: RETENTION_DAYS`). Records are not purged early
-   in practice, because the purge runs per student from the last transaction
-   (Specification 04), but the value should be aligned.

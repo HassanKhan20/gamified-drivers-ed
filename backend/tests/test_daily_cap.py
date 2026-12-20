@@ -23,11 +23,11 @@ def _epoch(y, mo, d, h, mi=0) -> float:
     return datetime(y, mo, d, h, mi, tzinfo=timezone.utc).timestamp()
 
 
-def test_default_cap_is_six_hours_and_published(client):
+def test_default_cap_is_two_hours_and_published(client):
     from backend.compliance import config
-    assert config.DAILY_MAX_INSTRUCTION_MINUTES == 360
+    assert config.DAILY_MAX_INSTRUCTION_MINUTES == 120
     cfg = client.get("/api/compliance/config").json()
-    assert cfg["daily_max_instruction_minutes"] == 360
+    assert cfg["daily_max_instruction_minutes"] == 120
     assert cfg["break_minutes"] == 5 and cfg["continuous_instruction_max_minutes"] == 60
 
 

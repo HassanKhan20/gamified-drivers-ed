@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<!-- Shown to the public until TDLR issues the license (backend/prelaunch.py).
+     16 TAC §84.80(d)-(e): the notice, a working phone and email, and no
+     provider name or class sessions. Do not add the brand name or logo here. -->
+<title>Driving School Coming Soon</title>
+<meta name="description" content="Driving School Coming Soon." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="icon" type="image/svg+xml" href="img/icons/automobile.svg" />
+<link rel="stylesheet" href="styles/app.css?v=20261219" />
+<style>
+  .soon { max-width: 640px; margin: 0 auto; padding: clamp(96px, 18vh, 180px) 24px 64px; }
+  .soon-ico { display: block; width: 72px; height: 72px; margin: 0 0 24px; }
+  .soon h1 { font-family: var(--font-display); font-weight: 800; font-size: clamp(36px, 7vw, 60px); letter-spacing: -0.04em; line-height: 1.04; color: var(--ink-50); margin: 0 0 16px; text-wrap: balance; }
+  .soon-es { font-size: 20px; font-weight: 700; color: var(--ink-300); margin: 0 0 12px; }
+  .soon-lead { font-size: 18px; line-height: 1.55; color: var(--ink-300); margin: 0 0 32px; }
+  .soon-contact { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline); }
+  .soon-contact li { display: flex; flex-wrap: wrap; gap: 4px 16px; padding: 18px 0; border-bottom: 1px solid var(--hairline); font-size: 17px; }
+  .soon-contact span { min-width: 84px; color: var(--ink-500); font-weight: 600; }
+  .soon-contact a { color: var(--ink-50); font-weight: 700; overflow-wrap: anywhere; }
+  .soon-legal { margin-top: 40px; font-size: 14px; display: flex; gap: 20px; }
+  .soon-legal a { color: var(--ink-500); }
+</style>
+</head>
+<body>
+<main class="soon">
+  <img class="soon-ico" src="img/icons/automobile.svg" width="72" height="72" alt="" />
+  <h1>Driving School Coming Soon</h1>
+  <p class="soon-es" id="soonEs" lang="es" hidden>Escuela de manejo: próximamente</p>
+  <p class="soon-lead" data-en="Enrollment isn’t open yet. Questions? Call or email us." data-es="La inscripción todavía no está abierta. ¿Preguntas? Llámanos o escríbenos.">Enrollment isn’t open yet. Questions? Call or email us.</p>
+  <ul class="soon-contact">
+    <!-- phone --><li><span data-en="Phone" data-es="Teléfono">Phone</span><a href="tel:{{PHONE_TEL}}">{{PHONE}}</a></li><!-- /phone -->
+    <li><span data-en="Email" data-es="Correo">Email</span><a href="mailto:{{EMAIL}}">{{EMAIL}}</a></li>
+  </ul>
+  <p class="soon-legal">
+    <a href="privacy.html" data-en="Privacy" data-es="Privacidad">Privacy</a>
+    <a href="terms.html" data-en="Terms" data-es="Términos">Terms</a>
+  </p>
+</main>
+<script src="scripts/lang-toggle.js?v=20261219"></script>
+<script src="scripts/coming-soon.js?v=20261219"></script>
+</body>
+</html>

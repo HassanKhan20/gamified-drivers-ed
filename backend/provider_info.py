@@ -59,6 +59,11 @@ def licensed_name() -> str:
     return f'{p["legal_name"]} d/b/a {p["dba"]}' if p["dba"] else p["legal_name"]
 
 
+def owner_or_designee() -> Optional[str]:
+    """Printed on certificates only; kept out of provider() because that is public."""
+    return _env("GOODLANE_OWNER_NAME") or _env("GOODLANE_PROVIDER_REP_NAME")
+
+
 def enrollment_open() -> bool:
     return provider()["tdlr_license_number"] is not None
 

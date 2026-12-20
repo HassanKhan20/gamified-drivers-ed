@@ -4,6 +4,7 @@ backend/apex.db
 backend/apex.db-journal
 backend/apex.db-wal
 backend/apex.db-shm
+backend/test-courses.db*
 backend/*.sqlite
 backend/*.sqlite3
 

@@ -593,7 +593,7 @@ input:focus, textarea:focus, select:focus {
 }
 .app-nav .brand { display: flex; align-items: center; }
 .app-nav .brand-logo { height: 30px; }
-.app-nav-links { display: flex; align-items: center; gap: 6px; }
+.app-nav-links { display: flex; align-items: center; gap: 6px; margin-left: auto; }
 .app-nav-links a {
   font-size: 14px; font-weight: 600; color: var(--ink-300);
   padding: 8px 14px; border-radius: 999px; text-decoration: none;
@@ -601,7 +601,9 @@ input:focus, textarea:focus, select:focus {
 .app-nav-links a:hover { background: var(--bg-3); color: var(--ink-50); }
 .app-nav-links a[aria-current="page"] { background: var(--signal-bg); color: var(--signal-deep); font-weight: 700; }
 @media (max-width: 560px) {
-  .app-nav-inner { padding: 0 14px; height: 58px; }
+  /* Logo + language switch on the first row; the menu drops below when it doesn't fit. */
+  .app-nav-inner { padding: 8px 14px; height: auto; min-height: 58px; flex-wrap: wrap; gap: 6px 10px; }
+  .app-nav-links { order: 1; margin-left: 0; gap: 2px; white-space: nowrap; }
   .app-nav .brand-logo { height: 24px; }
   .app-nav-links a { padding: 7px 10px; font-size: 13px; }
 }

@@ -74,13 +74,7 @@
     color: var(--signal-deep); letter-spacing: 0.14em;
     text-transform: uppercase; font-weight: 700; margin-bottom: 34px;
   }
-  .reader h2 {
-    font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: -0.025em;
-    color: var(--ink-50); margin: 40px 0 12px;
-  }
-  .reader p { margin: 0 0 22px; }
-  .reader ul { margin: 0 0 22px; padding-left: 22px; }
-  .reader li { margin-bottom: 8px; }
+  .reader > p { margin: 0 0 20px; }
 
   /* Rule callout — restrained, no gradient, no icon */
   .rule-callout {
@@ -119,8 +113,6 @@
     font-size: 10.5px; letter-spacing: 0.16em; text-transform: uppercase;
     font-weight: 700; color: var(--signal-deep); margin-bottom: 10px;
   }
-  .keypoints ul { margin: 0; padding-left: 20px; font-family: var(--font-body); }
-  .keypoints li { margin-bottom: 6px; }
 
   /* Quiz gate at end of chapter — plain, sequential */
   .quiz-gate {
@@ -214,6 +206,7 @@
 .rm-status { margin-top: 12px; display: flex; flex-wrap: wrap; align-items: center; gap: 12px; font-size: 14px; color: var(--ink-300); }
 .rm-status .rm-msg { margin: 0; flex: 1 1 240px; }
 </style>
+<link rel="stylesheet" href="styles/figures.css?v=2" />
 <script src="scripts/icons.js"></script>
 </head>
 <body>
@@ -247,6 +240,13 @@
 <script src="scripts/app.js"></script>
 <script src="scripts/curriculum.js"></script>
 <script src="scripts/curriculum_es.js"></script>
+<script src="scripts/adult/figures.js"></script>
+<script src="scripts/teen/visuals.js"></script>
+<script src="scripts/teen/visuals_1.js"></script>
+<script src="scripts/teen/visuals_2.js"></script>
+<script src="scripts/teen/visuals_3.js"></script>
+<script src="scripts/teen/visuals_4.js"></script>
+<script src="scripts/teen/practice.js"></script>
 <script src="scripts/compliance/gate-messages.js"></script>
 <script>
 (async function () {
@@ -311,7 +311,8 @@
     readBtn.addEventListener('click', () => {
       if (speechSynthesis.speaking) { stopReading(); return; }
       const kp = chapterField('keyPoints') || chapter.keyPoints || [];
-      const text = [chapterField('title')].concat(chapterField('body') || [], kp).join(' ');
+      const w = chapterField('worked');
+      const text = [chapterField('title')].concat(chapterField('body') || [], w ? [w.setup, w.walkthrough] : [], kp).join(' ');
       const u = new SpeechSynthesisUtterance(text);
       u.rate = 0.96; u.pitch = 1.0; u.volume = 1.0;
       const v = pickVoice();
@@ -360,7 +361,8 @@
     parts.push('<div class="chapter-meta">' +
       T(chapter.minutes + ' min · reading', chapter.minutes + ' min · lectura') +
       '</div>');
-    body.forEach(p => parts.push('<p>' + escapeHtml(p) + '</p>'));
+    // Section headings, short paragraphs and figures (scripts/teen/visuals.js).
+    body.forEach((p, i) => parts.push(GLVisuals.para(chapter.id, i, p, lang)));
 
     // Required multimedia (e.g. TDLR's CSEA "Flashing Lights" video, TPWD's
     // water-safety video, POI 11.1.5(A)). Embedded from the official source
@@ -399,10 +401,13 @@
       parts.push('</div>');
     }
 
+    parts.push(GLVisuals.worked(chapterField('worked'), lang));
+    parts.push(GLVisuals.mini(chapterField('miniScenario'), lang));
+
     if (kp.length) {
       parts.push('<div class="keypoints">');
       parts.push('<div class="kp-heading">' + T('KEY POINTS', 'PUNTOS CLAVE') + '</div>');
-      parts.push('<ul>' + kp.map(x => '<li>' + escapeHtml(x) + '</li>').join('') + '</ul>');
+      parts.push(GLVisuals.keyPoints(kp, chapter.keyPoints));
       parts.push('</div>');
     }
 
@@ -428,6 +433,9 @@
       parts.push('</div>');
     }
 
+    // Filled by offerPractice() when the student finishes before the time floor.
+    parts.push('<div id="earlyPractice" hidden></div>');
+
     // Next CTA
     parts.push('<div class="next-cta">');
     const next = C.nextChapter(chapter.id);
@@ -442,13 +450,29 @@
     parts.push('</div>');
 
     document.getElementById('reader').innerHTML = parts.join('');
+    GLVisuals.wireMini(document.getElementById('reader'), chapterField('miniScenario'));
     wireQuiz(quiz, next);
+    if (practiceOpen) mountPractice();
     document.dispatchEvent(new CustomEvent('apex:reader-rendered', { detail: { lessonId: chapter.id } }));
   }
 
   // ---------- Quiz behavior ----------
   const answers = {}; // qi -> selected oi
   let quizPassed = false;
+  let practiceOpen = false;
+
+  function secondsLeft() { return Math.max(0, timerFloorSec - (timerAccumSec + localActive)); }
+  function mountPractice() {
+    const el = document.getElementById('earlyPractice');
+    if (el && window.GLPractice) GLPractice.mount(el, { chapterIds: [chapter.id], lang, minutesLeft: secondsLeft() / 60 });
+  }
+  // Knowledge check passed but chapter time is left: offer practice rounds.
+  // Once open they stay open, so a round is never cut off when the time is up.
+  function offerPractice() {
+    if (practiceOpen || !quizPassed || floorMet || !timerFloorSec) return;
+    practiceOpen = true;
+    mountPractice();
+  }
 
   function wireQuiz(quiz, next) {
     document.querySelectorAll('.quiz-q').forEach(qEl => {
@@ -461,20 +485,26 @@
           const oi = +btn.dataset.oi;
           answers[qi] = oi;
           if (window.APEX_API && APEX_API.recordAnswer) APEX_API.recordAnswer(chapter.id + ':' + qi, oi);
-          const correct = quiz[qi].correct;
-          opts.forEach((b, i) => {
-            b.disabled = true;
-            if (i === correct) b.classList.add('correct');
-            else if (i === oi) b.classList.add('wrong');
-          });
-          if (quiz[qi].why) {
-            explain.textContent = (oi === correct ? T('Correct. ', 'Correcto. ') : T('Not quite. ', 'No exactamente. ')) + quiz[qi].why;
-            explain.style.display = 'block';
-          }
+          mark(oi);
           checkQuizComplete(quiz, next);
         });
       });
+      function mark(oi) {
+        const correct = quiz[qi].correct;
+        opts.forEach((b, i) => {
+          b.disabled = true;
+          if (i === correct) b.classList.add('correct');
+          else if (i === oi) b.classList.add('wrong');
+        });
+        if (quiz[qi].why) {
+          explain.textContent = (oi === correct ? T('Correct. ', 'Correcto. ') : T('Not quite. ', 'No exactamente. ')) + quiz[qi].why;
+          explain.style.display = 'block';
+        }
+      }
+      // The page was redrawn in the other language: show earlier answers again.
+      if (answers[qi] !== undefined) mark(answers[qi]);
     });
+    if (quiz.length) checkQuizComplete(quiz, next);
     document.getElementById('nextBtn').addEventListener('click', onNext);
   }
 
@@ -624,6 +654,7 @@
     const hint = document.getElementById('nextHint');
     if (!btn) return;
     const canProceed = quizPassed && floorMet;
+    offerPractice();
     btn.disabled = !canProceed;
     if (canProceed) {
       hint.textContent = T('Ready to continue.', 'Listo para continuar.');
@@ -631,7 +662,7 @@
       hint.textContent = T('Answer the questions above to continue.',
                           'Responde las preguntas arriba para continuar.');
     } else {
-      const rem = Math.max(1, Math.ceil((timerFloorSec - (timerAccumSec + localActive)) / 60));
+      const rem = Math.max(1, Math.ceil(secondsLeft() / 60));
       hint.textContent = T('About ' + rem + ' more minute(s) required (Texas §84.501).',
                           'Faltan unos ' + rem + ' minuto(s) (§84.501 de Texas).');
     }
@@ -665,7 +696,7 @@
   // ---------- Lang toggle ----------
   document.getElementById('langBtn').addEventListener('click', () => {
     lang = (lang === 'en') ? 'es' : 'en';
-    try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+    if (window.APEX && APEX.setLanguage) APEX.setLanguage(lang);
     if (canSpeak) speechSynthesis.cancel();
     render();
     tryEnableNext();

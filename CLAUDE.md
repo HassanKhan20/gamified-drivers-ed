@@ -29,7 +29,7 @@
 
 ## Working conventions
 
-- **Backend edits** must not break `pytest` (currently 400/400). Run
+- **Backend edits** must not break `pytest` (currently 412/412). Run
   `PYTHONIOENCODING=utf-8 python -m pytest backend/tests/ -q` before claiming done.
 - **Frontend edits** must keep the server responding — hit
   `http://127.0.0.1:8000/api/health` after any change to backend routing.
@@ -38,6 +38,10 @@
   and `node --test frontend/scripts/drive/tests/*.test.js` (currently 30/30).
   The grading logic is pure functions over plain objects specifically so it can
   be tested without a camera — keep it that way.
+- **Teen lesson visuals** (`frontend/scripts/teen/*`, keyed by paragraph index): after
+  adding, removing or reordering a paragraph in `curriculum.js`, update the chapter's
+  entry in `visuals_*.js` and run `node scripts/validate_visuals.js` and
+  `node --test frontend/scripts/teen/tests/*.test.js` (currently 5/5).
 - **Production behavior** is the default: `APEX_ENV` defaults to `production`
   (fails closed); local dev and tests set `APEX_ENV=development`. See
   `backend/main.py` for what changes (CORS, cache-control, debug routes,
@@ -54,7 +58,7 @@
 - The compliance engine is built to satisfy 16 TAC §84.501 (Texas AMI rules).
   Config lives in `backend/compliance/config.py`. Don't relax those numbers
   without a citation.
-- Content is bilingual EN + ES. 70 chapters, 2,400 floor-minutes (40 h);
+- Content is bilingual EN + ES. 73 chapters, 1,590 floor-minutes (26.5 h), at most 2 h credited per day;
   TDLR's classroom minimum is 24 h (1,440 min) and Module One must be
   ≥ 360 min. Graded tests are server-only (`backend/compliance/assessments.py`
   + `assessment_bank/`); chapter quizzes are formative knowledge checks.
@@ -70,4 +74,4 @@
 - `backend/compliance/audit.py` — hash-chained audit log; never write direct
   to `audit_events`, always go through `log_event()`
 - `backend/compliance/curriculum_minutes.json` — §84.501 time floors per chapter
-- `frontend/scripts/curriculum.js` (+ `curriculum_es.js`) — full 70-chapter content
+- `frontend/scripts/curriculum.js` (+ `curriculum_es.js`) — full 73-chapter content

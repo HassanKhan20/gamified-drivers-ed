@@ -42,6 +42,11 @@ services:
         sync: false
       - key: GOODLANE_PROVIDER_REP_NAME
         sync: false
+      - key: GOODLANE_OWNER_NAME
+        sync: false
+      # Shows staff the full site while the public sees the coming-soon page.
+      - key: GOODLANE_PREVIEW_KEY
+        sync: false
       # --- integrations ---
       - key: STRIPE_SECRET_KEY
         sync: false

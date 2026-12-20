@@ -1,7 +1,7 @@
 # Specification 05: Engagement and tamper signals
 
 Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
-Status: describes the code as of 2026-12-16. Anything not built is under "Known gaps".
+Status: describes the code as of 2026-12-19. Anything not built is under "Known gaps".
 
 ---
 
@@ -48,7 +48,6 @@ with the chapter id and payload (`event`, via `log_event`).
 | `devtools_open_suspected` | window outer-minus-inner width crosses 200 px | Tamper signal |
 | `paste_into_quiz` | paste into an `input` or `textarea` | Tamper signal |
 | `rapid_input_burst` | more than 15 key presses within 3 s | Tamper signal |
-| `outside_hours_session_started` | the device clock is outside 5:00 a.m.–11:00 p.m. | Logged only |
 
 The browser also stops counting locally while hidden, paused, idle, or while the server
 has told the page that a break or the daily cap is in force (`window.APEX_TIMER_HOLD`).
@@ -58,8 +57,10 @@ has told the page that a break or the daily cap is in force (`window.APEX_TIMER_
   `participation_flag` audit event is written (`{"signals": [...], "source": "event"}`).
   Credit is **not** reduced.
 - Sent **inside a tick** (`signals` list): that tick credits zero seconds and a
-  `participation_flag` event is written (`"source": "tick"`). The current browser code
-  always sends `signals: []`, so this path is not used today.
+  `participation_flag` event is written (`"source": "tick"`). The course pages attach
+  `tab_multi_detected`, `paste_into_quiz` and `rapid_input_burst` to the next tick
+  (`tamper.js: TICK_SIGNALS`). `devtools_open_suspected` is sent as an event only, because
+  resizing a window can trigger it.
 
 No signal by itself locks an account or changes a grade. Lockouts come only from the
 identity validation rule (Specification 01); course failure only from graded tests
@@ -78,18 +79,11 @@ identity validation rule (Specification 01); course failure only from graded tes
 
 ## 5. Known gaps
 
-1. **Tamper flags do not change credit.** A tamper event is logged and counted, but the
-   seconds are still credited; there is no rule that turns repeated flags into a review
-   or a lockout.
-2. **Tick-borne signals unused.** The zero-credit rule for tamper signals inside a tick
-   exists on the server but the browser never sends any.
-3. **Videos and idle pause.** Watching the two required YouTube videos (chapters 11.4 and
-   11.6) involves no keyboard or pointer input, and clicking into the embedded player
-   blurs the page; either pauses the timer. Time spent watching is therefore mostly not
-   credited. There is no video-specific rule (Specification 03, Known gaps).
-4. **False positives.** Normal fast typing can exceed 15 keys in 3 s; a docked or resized
-   window can trip the devtools heuristic. Since flags do not reduce credit, this only
-   affects the log.
-5. **Trust in the browser.** Pause and resume come from the client; a modified client
+1. **No automatic review.** A flagged tick loses its credit (at most about 30 seconds), but
+   no rule turns repeated flags into a review or a lockout. Staff see them in the student
+   file.
+2. **False positives.** Fast typing can exceed 15 keys in 3 s and costs that tick's credit.
+   Chapters have no typing, so this is rare.
+3. **Trust in the browser.** Pause and resume come from the client; a modified client
    could send resumes. The wall-clock limit, daily cap, breaks and identity challenges
    still apply.

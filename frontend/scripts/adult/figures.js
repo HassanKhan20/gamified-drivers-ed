@@ -6,7 +6,7 @@
 //
 // Every figure is drawn here by hand: inline SVG for road scenes, HTML for step
 // lists, penalty ladders and number cards. Colours come only from CSS classes
-// (.f-* / .fg-*) defined in adult-read.html on top of the app.css tokens, so no
+// (.f-* / .fg-*) defined in styles/figures.css on top of the app.css tokens, so no
 // colour value lives in this file. Each SVG has role="img" plus a bilingual
 // aria-label and <title>; every figure has a real-text bilingual caption.
 // Facts here repeat the chapter text — change both together.
@@ -1038,6 +1038,15 @@
   }
 
   window.GLFigures = {
+    // Teen figures (scripts/teen/visuals_*.js) are drawn with the same helpers.
+    define: function (kind, spec) {
+      if (FIG[kind]) throw new Error('figure already defined: ' + kind);
+      FIG[kind] = spec;
+    },
+    h: { t: t, pick: pick, esc: esc, svg: svg, R: R, C: C, Ln: Ln, P: P, Poly: Poly, T: T, head: head, arrow: arrow,
+         car: car, octagon: octagon, person: person, bracket: bracket, rays: rays, steps: steps, grid: grid,
+         ladder: ladder, stats: stats, cards: cards, signalHead: signalHead, speedSign: speedSign,
+         xroads: xroads, bus: bus, stopBar: stopBar, miniRoad: miniRoad },
     render: render,
     has: function (kind) { return Object.prototype.hasOwnProperty.call(FIG, kind); },
     kinds: function () { return Object.keys(FIG); },

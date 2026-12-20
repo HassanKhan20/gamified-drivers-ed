@@ -405,9 +405,7 @@ window.APEX_LANG = (function () {
     const v = (lang === 'es' ? 'es' : 'en');
     try { localStorage.setItem('apex_lang', v); } catch (e) {}
     try {
-      if (window.APEX) {
-        const s = APEX.load(); s.language = v; APEX.save(s);
-      }
+      if (window.APEX && APEX.setLanguage) APEX.setLanguage(v);
     } catch (e) {}
   }
   return { get, set };

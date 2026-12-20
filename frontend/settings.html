@@ -496,6 +496,7 @@
     b.addEventListener('click', () => {
       const lang = b.getAttribute('data-pick');
       try { localStorage.setItem('apex_lang', lang); } catch (e) {}
+      if (window.APEX && APEX.setLanguage) APEX.setLanguage(lang);
       applyLang(lang);
       renderAuth();
     });

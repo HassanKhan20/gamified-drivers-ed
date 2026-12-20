@@ -24,7 +24,8 @@ def admin(client):
     return make_admin(client)
 
 FRONTEND = Path(__file__).resolve().parents[2] / "frontend"
-PAGES = sorted(FRONTEND.glob("*.html"))
+# coming-soon.html is only served before the licence (test_prelaunch.py checks it).
+PAGES = sorted(p for p in FRONTEND.glob("*.html") if p.name != "coming-soon.html")
 _SCRIPT_RX = re.compile(r"<script\b([^>]*)>(.*?)</script\s*>", re.I | re.S)
 _SRC_RX = re.compile(r"(?:^|\s)src\s*=", re.I)
 # An on*= attribute in markup or in an HTML string built by an inline script.

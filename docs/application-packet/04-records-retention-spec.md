@@ -1,7 +1,7 @@
 # Specification 04: Student records, certificates, and retention
 
 Provider: Munawar Limited Company (brand "Goodlane"). TDLR licence: pending.
-Status: describes the code as of 2026-12-16. Anything not built is under "Known gaps".
+Status: describes the code as of 2026-12-19. Anything not built is under "Known gaps".
 
 ---
 
@@ -47,7 +47,7 @@ Status: describes the code as of 2026-12-16. Anything not built is under "Known 
 | Classroom time per chapter, per day | `chapter_seconds`, `daily_instruction`, `completed_lessons` | `backend/compliance/timer.py`, `main.py: complete_lesson` (Specification 02) |
 | Knowledge checks, graded tests | `quiz_responses`, `assessment_attempts`, `assessment_items`, `assessment_reviews`, `assessment_resets`, `course_failures` | Specification 03 |
 | Identity validation, lockouts | `identity_questions`, `identity_challenges`, `lockouts` | Specification 01 |
-| Multimedia gate | `clip_views` (empty: no clips registered) | Specification 03 |
+| Multimedia gate | `media_views` (required videos), `clip_views` (empty: no clips registered) | Specification 03 |
 | In-car log | `drive_log_entries` (category instruction / observation / practice, date, times, minutes, night, DES150N skills, supervisor name, DL number and 21+/1-year attestations, certification), `drive_log_revisions` (snapshot after every create / edit / void / certify, with reason) | `backend/drivelog.py` |
 | Completion | `course_completions` (Module One and full course; evidence snapshot at completion) | `backend/certificates.py: sync_course_completions` |
 | Certificates | `certificate_batches`, `certificate_numbers`, `certificate_signatures`, `certificates`, `certificate_holds`, `versa_exports` | §7 |
@@ -99,7 +99,7 @@ graded attempt with each question, choice and correctness; identity validation
 completion records; certificates and signatures; holds; and the audit events of the
 student and the parent.
 
-Access (admin accounts only):
+Access (admin accounts only; admin sign-in needs a second factor, `backend/admin_mfa.py`):
 - `GET /api/admin/students?q=` search; `GET /api/admin/students/{id}/file` (JSON,
   `?download=1` for a file); `GET /api/admin/students/{id}/file.html` (printable);
   page `frontend/admin-student.html`.
@@ -213,22 +213,15 @@ staff page `frontend/admin-certificates.html`.
    layout. Also unverified: certificate type code `DEE` (vs `DE`), whether `DU` rows
    carry the new number in `CertNo`, and where unissued-number voids (`NI`) are filed.
    The template must be approved by TDLR before numbers are bought.
-2. **Owner / owner's designee name** is not yet in `provider_info.py` (TODO in
-   `certificates.py: _snapshot`); the field prints blank. The road-rules and road-signs
-   exam score fields are blank: we do not offer the DPS knowledge test.
+2. **Test score fields.** The road-rules and road-signs exam score fields on the certificate
+   are blank: we do not offer the DPS knowledge test.
 3. **No TDLR reviewer login.** Records are produced by staff on request (JSON or
-   printable HTML). Admin accounts have no second factor.
+   printable HTML).
 4. **Classroom record "instructor" field.** We record the parent's certificate signature
    and drive-log certification, but no per-unit initials; who initials the classroom
    record for a parent-taught course is an open question.
 5. **Audit log kept indefinitely.** Rows are never purged (doing so would break the
    hash chain). Each row carries a user id, event names, and for sign-in events an IP
    address.
-6. **Retention value inconsistency.** `identity_challenges` and `clip_views` set
-   `retain_until` to 3 × 365 days, one day less than elsewhere; purges are driven by the
-   per-student date in `account_closures`, not by that column.
-7. **Enrolment never marked `completed`.** No code sets the status, so the contract's
-   "course completed" refund basis is never used (the pro-rata rule gives the same
-   result once 1,440 minutes are credited).
-8. **Email.** Without `RESEND_API_KEY`, contract copies are recorded as `not_sent` and
+6. **Email.** Without `RESEND_API_KEY`, contract copies are recorded as `not_sent` and
    the parent is told (`family.py: sign` returns `email_sent: false`).
