@@ -186,6 +186,14 @@ def _csrf_origin_ok(request: Request) -> bool:
 _CSRF_EXEMPT_PATHS = {"/api/payments/stripe/webhook"}
 
 
+# TDLR reviewer login (backend/reviewer.py): read-only, answers every call a
+# reviewer makes. Registered first = innermost, so its answers still get the
+# CSRF check and the security headers. session_user/db are defined further down.
+from backend import reviewer as _reviewer
+app.middleware("http")(_reviewer.make_middleware(
+    STATIC_DIR, lambda token: session_user(token), SESSION_COOKIE, lambda: db()))
+
+
 @app.middleware("http")
 async def csrf_origin_guard(request: Request, call_next):
     if (request.method not in _CSRF_SAFE_METHODS
@@ -600,6 +608,7 @@ def init_db() -> None:
         init_retention_schema(c)
         from backend.adult import init_adult_schema
         init_adult_schema(c)
+        _reviewer.init_reviewer_schema(c)
 
 
 def _init_auth_schema(c: sqlite3.Connection) -> None:
@@ -746,14 +755,16 @@ def session_user(token: Optional[str]) -> Optional[sqlite3.Row]:
     # The computed `role` column comes FIRST: sqlite3.Row returns the first
     # column of a given name, so row["role"] (and dict(row)) see it, not u.role.
     # `account_role` is the stored role; `session_mfa_verified_at` the session's.
+    now = datetime.utcnow().isoformat()
     with db() as c:
         row = c.execute(
             "SELECT CASE WHEN u.role = 'admin' AND s.mfa_verified_at IS NULL AND ? "
             "THEN 'admin_mfa_pending' ELSE u.role END AS role, u.*, "
             "u.role AS account_role, s.mfa_verified_at AS session_mfa_verified_at "
             "FROM users u JOIN sessions s ON s.user_id = u.id "
-            "WHERE s.token = ? AND s.expires_at > ? AND u.deleted_at IS NULL",
-            (1 if ADMIN_MFA_REQUIRED else 0, hash_session_token(token), datetime.utcnow().isoformat()),
+            "WHERE s.token = ? AND s.expires_at > ? AND u.deleted_at IS NULL "
+            f"AND {_reviewer.ACTIVE_SQL}",  # reviewer access that ended = signed out
+            (1 if ADMIN_MFA_REQUIRED else 0, hash_session_token(token), now, now),
         ).fetchone()
     return row
 
@@ -768,6 +779,8 @@ def require_user(apex_sess: Optional[str] = Cookie(default=None, alias=SESSION_C
     user = session_user(apex_sess)
     if not user:
         raise HTTPException(status_code=401, detail="Not signed in")
+    if _reviewer.is_reviewer(user):  # second lock behind the reviewer middleware
+        raise HTTPException(status_code=403, detail={"error": "reviewer_read_only"})
     return user
 
 
@@ -1104,7 +1117,9 @@ def login(payload: LoginIn, request: Request, response: Response,
     _cleanup_expired_sessions()
     with db() as c:
         user = c.execute("SELECT * FROM users WHERE LOWER(email) = ?", (email,)).fetchone()
-    usable = bool(user) and not user["deleted_at"] and password_is_usable(user["password_hash"])
+        reviewer_ended = _reviewer.is_reviewer(user) and not _reviewer.is_active(c, user["id"])
+    usable = (bool(user) and not user["deleted_at"] and password_is_usable(user["password_hash"])
+              and not reviewer_ended)
     if not usable:
         # Unknown email, deleted account or Google-only account: do the same
         # PBKDF2 work so response time doesn't reveal which.
@@ -1125,6 +1140,8 @@ def login(payload: LoginIn, request: Request, response: Response,
     from backend.compliance.audit import log_event
     with db() as c:
         log_event(c, user["id"], "auth_login_ok", None, {"ip": _client_ip(request), "method": "password"})
+    if _reviewer.is_reviewer(user):  # no progress row for a reviewer
+        return _reviewer.me_payload(user)
     return {"user": serialize_user(user), "progress": serialize_progress(user["id"])}
 
 
@@ -1999,6 +2016,8 @@ def _session_tracks(request: Request):
         return None, set()
     if user["role"] == "admin":
         return user, {"teen", "parent", "adult", "admin"}
+    if _reviewer.is_reviewer(user):
+        return user, {"teen", "adult"}
     import backend.billing as _billing
     with db() as c:
         tracks = set(_billing.allowed_tracks(c, user["id"]))

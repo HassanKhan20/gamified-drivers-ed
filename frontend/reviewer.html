@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="robots" content="noindex" />
+<title data-en="TDLR reviewer preview · Goodlane" data-es="Vista previa para revisores de TDLR · Goodlane">TDLR reviewer preview · Goodlane</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles/app.css?v=20261218" />
+<style>
+  /* Landing page of the TDLR reviewer login (backend/reviewer.py). */
+  body { background: var(--bg-1); }
+  .wrap { max-width: 920px; margin: 0 auto; padding: 32px 22px 90px; }
+  .nav-btn { background: none; border: 0; padding: 8px 12px; border-radius: 999px; font: inherit; font-weight: 600; color: var(--ink-300); cursor: pointer; }
+  .nav-btn:hover { background: var(--bg-3); }
+  .notice { background: var(--signal-bg); border: 1px solid var(--hairline-strong); border-radius: var(--radius-card); padding: 18px 22px; color: var(--ink-50); line-height: 1.6; margin: 0 0 28px; }
+  .notice strong { display: block; font-size: 17px; font-weight: 800; letter-spacing: -.02em; }
+  .notice p { margin: 4px 0 0; font-size: 14.5px; }
+  h1 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.035em; line-height: 1.05; font-size: clamp(28px, 4vw, 36px); color: var(--ink-50); margin: 0 0 10px; }
+  .lead { color: var(--ink-500); line-height: 1.6; margin: 0 0 24px; max-width: 680px; }
+  .jump { display: flex; gap: 12px; flex-wrap: wrap; margin: 0 0 8px; }
+  h2 { font-family: var(--font-display); font-weight: 800; letter-spacing: -.025em; line-height: 1.1; font-size: 24px; color: var(--ink-50); margin: 48px 0 6px; scroll-margin-top: 88px; }
+  .sub { color: var(--ink-500); font-size: 14.5px; line-height: 1.6; margin: 0 0 16px; }
+  .mod { background: var(--bg-2); border: 1px solid var(--hairline-strong); border-radius: 12px; margin-bottom: 14px; overflow: hidden; }
+  .mod h3 { margin: 0; padding: 16px 20px; font-size: 17px; font-weight: 800; letter-spacing: -.02em; line-height: 1.25; color: var(--ink-50); }
+  .mod h3 span { display: block; font-size: 11px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; color: var(--signal-deep); margin-bottom: 2px; }
+  .mod ul { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--hairline); }
+  .mod li { display: flex; gap: 12px; align-items: baseline; padding: 11px 20px; border-bottom: 1px solid var(--hairline); font-size: 14.5px; }
+  .mod li:last-child { border-bottom: 0; }
+  .mod .cid { font-weight: 800; color: var(--ink-500); font-size: 12.5px; min-width: 42px; }
+  .mod a { flex: 1; color: var(--ink-50); font-weight: 600; }
+  .mod a:hover { color: var(--signal); }
+  .mod .min { font-size: 12.5px; color: var(--ink-500); white-space: nowrap; }
+  .mod .test { background: var(--bg-3); color: var(--ink-500); font-size: 13.5px; line-height: 1.5; }
+</style>
+</head>
+<body>
+<header class="app-nav">
+  <div class="app-nav-inner">
+    <a href="reviewer.html" class="brand" aria-label="Goodlane"><img class="brand-logo" src="img/logo.png?v=1" width="706" height="196" alt="Goodlane" /></a>
+    <nav class="app-nav-links" aria-label="Account">
+      <button class="nav-btn" id="langBtn" type="button">EN / ES</button>
+      <button class="nav-btn" id="outBtn" type="button" data-en="Sign out" data-es="Cerrar sesión">Sign out</button>
+    </nav>
+  </div>
+</header>
+
+<main class="wrap">
+  <div class="notice" role="note">
+    <strong data-en="TDLR reviewer preview" data-es="Vista previa para revisores de TDLR">TDLR reviewer preview</strong>
+    <p data-en="You can open any chapter in any order, in English or Spanish. Time limits, chapter locks, identity questions and breaks are off for this login. Nothing you do here is recorded as course work, and no student information is shown."
+       data-es="Puedes abrir cualquier capítulo en cualquier orden, en inglés o en español. En este acceso están desactivados los límites de tiempo, los bloqueos de capítulos, las preguntas de identidad y los descansos. Nada de lo que hagas aquí se registra como trabajo del curso y no se muestra información de estudiantes.">You can open any chapter in any order, in English or Spanish. Time limits, chapter locks, identity questions and breaks are off for this login. Nothing you do here is recorded as course work, and no student information is shown.</p>
+    <p id="ends" hidden></p>
+  </div>
+
+  <h1 data-en="Course content" data-es="Contenido de los cursos">Course content</h1>
+  <p class="lead" data-en="Pages look the way students see them, including the chapter knowledge checks. The minutes next to each chapter are the least active time a student must spend on it."
+     data-es="Las páginas se ven como las ven los estudiantes, incluidas las comprobaciones de conocimientos de cada capítulo. Los minutos junto a cada capítulo son el tiempo activo mínimo que un estudiante debe dedicarle.">Pages look the way students see them, including the chapter knowledge checks. The minutes next to each chapter are the least active time a student must spend on it.</p>
+  <div class="jump">
+    <a class="btn btn-secondary" href="#teen" data-en="Teen course" data-es="Curso para adolescentes">Teen course</a>
+    <a class="btn btn-secondary" href="#adult" data-en="Adult course" data-es="Curso para adultos">Adult course</a>
+    <a class="btn btn-secondary" href="#tests" data-en="Graded tests" data-es="Pruebas calificadas">Graded tests</a>
+  </div>
+
+  <h2 id="teen" data-en="Teen course (parent-taught)" data-es="Curso para adolescentes (impartido por los padres)">Teen course (parent-taught)</h2>
+  <p class="sub" id="teenSub"></p>
+  <div id="teenList"></div>
+
+  <h2 id="adult" data-en="Adult course (ages 18 to 24)" data-es="Curso para adultos (18 a 24 años)">Adult course (ages 18 to 24)</h2>
+  <p class="sub" id="adultSub"></p>
+  <div id="adultList"></div>
+
+  <h2 id="tests" data-en="Graded tests" data-es="Pruebas calificadas">Graded tests</h2>
+  <p class="sub" data-en="The graded question banks are kept secure, so they do not open with this login. Contact us to see them."
+     data-es="Los bancos de preguntas calificadas se mantienen protegidos, por lo que no se abren con este acceso. Escríbenos para verlos.">The graded question banks are kept secure, so they do not open with this login. Contact us to see them.</p>
+  <div class="mod"><ul id="testList"></ul></div>
+</main>
+<footer class="wrap" style="padding-top:0;"></footer>
+
+<script src="scripts/api.js"></script>
+<script src="scripts/curriculum.js"></script>
+<script src="scripts/curriculum_es.js"></script>
+<script src="scripts/adult/units_1_4.js"></script>
+<script src="scripts/adult/units_5_8.js"></script>
+<script src="scripts/adult/units_1_4_es.js"></script>
+<script src="scripts/adult/units_5_8_es.js"></script>
+<script src="scripts/adult/adult_curriculum.js"></script>
+<script>
+(function () {
+  'use strict';
+  var TEEN = window.APEX_CURRICULUM, TEEN_ES = window.APEX_CURRICULUM_ES || {}, ADULT = window.APEX_ADULT_CURRICULUM;
+  var info = null;
+  // Module names as on the Spanish course pages (dashboard.html).
+  var MOD_ES = { 1: 'Educación vial y el sistema de transporte', 2: 'Tareas y procedimientos de manejo', 3: 'Operación del vehículo', 4: 'Maniobras básicas', 5: 'Compartir la vía', 6: 'Condiciones peligrosas', 7: 'Alcohol, drogas e incapacidad', 8: 'Comprar y mantener un vehículo', 9: 'Leyes específicas de Texas', 10: 'Emergencias y choques', 11: 'Responsabilidades cívicas en Texas', 12: 'Responsabilidades personales' };
+  // Units 5 to 8 carry their own Spanish titles (units_5_8_es.js).
+  var UNIT_ES = { A1: 'Introducción al curso: manejar es un privilegio', A2: 'Tu licencia de conducir', A3: 'El derecho de paso', A4: 'Los dispositivos de control de tránsito' };
+
+  function lang() { try { return localStorage.getItem('apex_lang') === 'es' ? 'es' : 'en'; } catch (e) { return 'en'; } }
+  function T(en, es) { return lang() === 'es' ? es : en; }
+  function el(tag, cls, text) { var n = document.createElement(tag); if (cls) n.className = cls; if (text) n.textContent = text; return n; }
+  function sum(list) { return list.reduce(function (t, ch) { return t + (ch.minutes || 0); }, 0).toLocaleString('en-US'); }
+
+  function card(mount, kicker, title, chapters, hrefOf, titleOf) {
+    var box = el('section', 'mod'), h = el('h3');
+    h.appendChild(el('span', '', kicker));
+    h.appendChild(document.createTextNode(title));
+    var ul = el('ul');
+    chapters.forEach(function (ch) {
+      var li = el('li'), a = el('a', '', titleOf(ch));
+      a.href = hrefOf(ch) + '?id=' + encodeURIComponent(ch.id);
+      li.appendChild(el('span', 'cid', ch.id));
+      li.appendChild(a);
+      li.appendChild(el('span', 'min', ch.minutes + ' min'));
+      ul.appendChild(li);
+    });
+    box.appendChild(h); box.appendChild(ul);
+    mount.appendChild(box);
+  }
+
+  function render() {
+    var l = lang();
+    document.documentElement.lang = l;
+    document.querySelectorAll('[data-en]').forEach(function (n) {
+      var v = n.getAttribute(l === 'es' ? 'data-es' : 'data-en');
+      if (n.tagName === 'TITLE') document.title = v; else n.textContent = v;
+    });
+    var teen = document.getElementById('teenList'), adult = document.getElementById('adultList'), tests = document.getElementById('testList');
+    teen.textContent = adult.textContent = tests.textContent = '';
+
+    document.getElementById('teenSub').textContent = T(
+      TEEN.allChapters.length + ' chapters, at least ' + sum(TEEN.allChapters) + ' minutes in total.',
+      TEEN.allChapters.length + ' capítulos, al menos ' + sum(TEEN.allChapters) + ' minutos en total.');
+    TEEN.modules.forEach(function (m) {
+      card(teen, T('Module ', 'Módulo ') + m.num, T(m.title, MOD_ES[m.num] || m.title), m.chapters,
+        function (ch) { return ch.type === 'reading' ? 'read.html' : 'lesson.html'; },
+        function (ch) { return (l === 'es' && TEEN_ES[ch.id] && TEEN_ES[ch.id].title) || ch.title; });
+    });
+
+    document.getElementById('adultSub').textContent = T(
+      ADULT.allChapters.length + ' chapters, at least ' + sum(ADULT.allChapters) + ' minutes in total.',
+      ADULT.allChapters.length + ' capítulos, al menos ' + sum(ADULT.allChapters) + ' minutos en total.');
+    ADULT.units.forEach(function (u) {
+      card(adult, T('Unit ', 'Unidad ') + u.num, T(u.title, ((window.APEX_ADULT_UNITS_ES || {})[u.id] || {}).title || UNIT_ES[u.id] || u.title), u.chapters,
+        function () { return 'adult-read.html'; },
+        function (ch) { return ADULT.localize(ch, l).title; });
+    });
+
+    if (!info) return;
+    var ends = document.getElementById('ends');
+    if (info.expires_at) {
+      var d = new Date(info.expires_at + 'Z').toLocaleDateString(l === 'es' ? 'es-US' : 'en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+      ends.textContent = T('This login works until ' + d + '.', 'Este acceso funciona hasta el ' + d + '.');
+      ends.hidden = false;
+    }
+    function row(name, t) {
+      var mins = t.time_limit_seconds ? Math.round(t.time_limit_seconds / 60) : null;
+      tests.appendChild(el('li', 'test', name + ': ' +
+        T(t.question_count + ' questions, ', t.question_count + ' preguntas, ') + (mins ? mins + T(' minutes, ', ' minutos, ') : '') +
+        T('pass at ' + t.pass_pct + '%. Failing it ' + t.max_failed_attempts + ' times fails the course.',
+          'se aprueba con ' + t.pass_pct + '%. Reprobarla ' + t.max_failed_attempts + ' veces reprueba el curso.')));
+    }
+    var tt = info.teen_tests;
+    row(T('Teen, Module 1 assessment', 'Adolescentes, evaluación del módulo 1'), tt.modules[0]);
+    row(T('Teen, assessments for Modules 2 to 12 (each)', 'Adolescentes, evaluaciones de los módulos 2 a 12 (cada una)'), tt.modules[1]);
+    row(T('Teen, final exam', 'Adolescentes, examen final'), tt.final);
+    row(T('Adult, final exam (road signs and road rules)', 'Adultos, examen final (señales y reglas de tránsito)'), info.adult_final);
+  }
+
+  document.getElementById('langBtn').addEventListener('click', function () {
+    try { localStorage.setItem('apex_lang', lang() === 'es' ? 'en' : 'es'); } catch (e) {}
+    render();
+  });
+  document.getElementById('outBtn').addEventListener('click', async function () {
+    try { await APEX_API.logout(); } catch (e) {}
+    try { localStorage.removeItem('apex_state_v1'); } catch (e) {}
+    location.href = '/login.html';
+  });
+  render();
+  fetch('/api/reviewer/info', { credentials: 'same-origin' })
+    .then(function (r) { return r.ok ? r.json() : null; })
+    .then(function (j) { info = j; render(); }).catch(function () {});
+})();
+</script>
+<script src="scripts/provider.js"></script>
+</body>
+</html>

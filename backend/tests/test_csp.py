@@ -82,7 +82,8 @@ def test_every_inline_script_hash_is_in_its_page_csp(admin):
     total = 0
     for page in PAGES:
         r = admin.get(_url(page), follow_redirects=False)
-        assert r.status_code == 200, (page.name, r.status_code)
+        # reviewer.html opens only for the TDLR reviewer login; its CSP is sent anyway.
+        assert r.status_code == (404 if page.name == "reviewer.html" else 200), (page.name, r.status_code)
         src = _script_src(r.headers["content-security-policy"])
         for h in _expected_hashes(page):
             total += 1

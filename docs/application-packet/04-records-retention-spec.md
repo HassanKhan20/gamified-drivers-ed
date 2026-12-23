@@ -215,8 +215,11 @@ staff page `frontend/admin-certificates.html`.
    The template must be approved by TDLR before numbers are bought.
 2. **Test score fields.** The road-rules and road-signs exam score fields on the certificate
    are blank: we do not offer the DPS knowledge test.
-3. **No TDLR reviewer login.** Records are produced by staff on request (JSON or
-   printable HTML).
+3. **The TDLR reviewer login shows the courses, not records.** TDLR can be given a
+   read-only login (`backend/reviewer.py`) that opens every teen and adult chapter in
+   English and Spanish, with no time minimums or locks, and records nothing. It shows no
+   student data and not the graded test questions (`sample-question-bank.md` has samples).
+   Student records are still produced by staff on request (JSON or printable HTML).
 4. **Classroom record "instructor" field.** We record the parent's certificate signature
    and drive-log certification, but no per-unit initials; who initials the classroom
    record for a parent-taught course is an open question.

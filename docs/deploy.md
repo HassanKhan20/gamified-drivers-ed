@@ -43,6 +43,27 @@ admin 2FA secrets. The image already sets `APEX_DB_PATH=/data/apex.db`,
 4. First admin: open a Render shell and run
    `python -m backend.promote_admin you@example.com --reason "founder"`, then sign in and set up 2FA.
 
+## 2a. TDLR reviewer login
+
+A read-only login for TDLR: every teen and adult chapter in English and Spanish, no time
+minimums or locks, nothing recorded, no student data. It works while the public site says
+"Coming Soon". In the Render shell:
+
+```sh
+python -m backend.reviewer_access create tdlr.review@goodlanedriving.com --production --reason "TDLR course review login"
+```
+
+It prints a password once. Give TDLR that email, the password and
+`https://goodlanedriving.com/login.html`. Nothing is emailed to the address, so it doesn't need
+an inbox, but it must not already have an account. Access ends after 180 days (`--days` changes
+that, up to 365).
+
+```sh
+python -m backend.reviewer_access status
+python -m backend.reviewer_access reset-password tdlr.review@goodlanedriving.com --production --reason "TDLR asked for a new password"
+python -m backend.reviewer_access disable tdlr.review@goodlanedriving.com --production --reason "TDLR review finished"
+```
+
 ## 3. Check it after each deploy
 
 - `https://goodlanedriving.com/api/health` → `{"status":"ok"}`

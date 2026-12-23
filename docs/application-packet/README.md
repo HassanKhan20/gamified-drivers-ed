@@ -34,6 +34,8 @@ Before going public:
       `GOODLANE_OWNER_NAME`, `GOODLANE_PROVIDER_REP_NAME` set in the hosting dashboard
       (`docs/deploy.md`)
 - [ ] The public home page shows "Driving School Coming Soon" with that phone and email
+- [ ] A TDLR reviewer login created (`docs/deploy.md` §2a) and its details given to TDLR. It
+      works while the public site says "Coming Soon"
 - [ ] After the licence is issued: set `GOODLANE_TDLR_LICENSE`. The full site and
       enrolment open, with the provider name and number on the website and registration page
 

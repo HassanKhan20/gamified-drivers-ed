@@ -33,6 +33,8 @@ def change_role(c, email: str, *, revoke: bool, reason: str, operator: str) -> s
         raise LookupError(f"No user with email {email}")
     if not revoke and row["role"] == "teen":
         raise ValueError("student (teen) accounts cannot be made admin; use a separate staff account")
+    if not revoke and row["role"] == "tdlr_reviewer":
+        raise ValueError("a TDLR reviewer login cannot be made admin; use a separate staff account")
     new_role = "admin"
     if revoke:
         # Back to the role held before promotion, from the audit trail.

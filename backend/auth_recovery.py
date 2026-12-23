@@ -174,7 +174,8 @@ def _send_reset(email: str, base: Optional[str]) -> None:
     with m.db() as c:
         user = c.execute("SELECT * FROM users WHERE LOWER(email) = ? AND deleted_at IS NULL",
                          (email,)).fetchone()
-        if not user:
+        # Reviewer logins are reset only by backend/reviewer_access.py.
+        if not user or user["role"] == "tdlr_reviewer":
             return
         raw = issue_token(c, user["id"], "password_reset", user["email"], RESET_TTL)
         subject, text = _reset_email(user, f"{base}/reset.html#token={raw}")
@@ -238,7 +239,8 @@ def reset(payload: ResetIn, request: Request, response: Response):
         tok = consume_token(c, payload.token, "password_reset")
         user = tok and c.execute("SELECT * FROM users WHERE id = ? AND deleted_at IS NULL",
                                  (tok["user_id"],)).fetchone()
-        if not tok or not user or user["email"].lower() != tok["email"].lower():
+        if (not tok or not user or user["email"].lower() != tok["email"].lower()
+                or user["role"] == "tdlr_reviewer"):
             raise HTTPException(status_code=400, detail="reset_link_invalid")
         c.execute("UPDATE users SET password_hash = ? WHERE id = ?", (new_hash, user["id"]))
         # The link reached this inbox, which proves the address.
